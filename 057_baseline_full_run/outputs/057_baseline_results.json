@@ -1,0 +1,846 @@
+{
+  "aggregation": {
+    "accuracy_over_all": 0.75,
+    "correct_count": 18,
+    "failed_count": 4,
+    "failure_rate": 0.166667,
+    "incorrect_count": 2,
+    "mean_score": 0.924754,
+    "per_expected_label": {
+      "irrelevant": 7,
+      "nonexistent_label": 1,
+      "partial": 6,
+      "relevant": 10
+    },
+    "per_failure_category": {
+      "invalid_input": 3,
+      "runtime_exception": 1
+    },
+    "per_predicted_label": {
+      "": 4,
+      "irrelevant": 7,
+      "partial": 4,
+      "relevant": 9
+    },
+    "per_status": {
+      "failed": 4,
+      "success": 20
+    },
+    "score_max": 1.0,
+    "score_median": 1.0,
+    "score_min": 0.554153,
+    "score_quantiles": {
+      "q25": 0.904705,
+      "q50": 1.0,
+      "q75": 1.0
+    },
+    "success_accuracy": 0.9,
+    "success_count": 20,
+    "total": 24
+  },
+  "artifact": "057_baseline_results.json",
+  "config": {
+    "confidence_mode": "normalized_margin",
+    "config_sha256": "b6ff5534749a42347e570f96bffee0a11fe71eeeba24674937cee9b14b1b2f39",
+    "jitter_amplitude": 0.05,
+    "label_count": 3,
+    "max_input_chars": 4096,
+    "normalization": "nfkd_fold_lower",
+    "seed": 20261115,
+    "tie_break": "lexicographic_label"
+  },
+  "conservation": {
+    "equation": "total = success + failed",
+    "equation_holds": true,
+    "failed_count": 4,
+    "failed_retained": 4,
+    "full_run_no_sampling": true,
+    "input_sample_count": 24,
+    "result_record_count": 24,
+    "success_count": 20
+  },
+  "coverage": {
+    "all_result_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024"
+    ],
+    "all_sample_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024"
+    ],
+    "extra_ids": [],
+    "full_coverage": true,
+    "missing_ids": [],
+    "no_duplicate_input_ids": true,
+    "no_duplicate_result_ids": true
+  },
+  "environment": {
+    "snapshot_id": "ENV-057-CPU-01",
+    "snapshot_record": {
+      "blas": "none",
+      "captured_at_utc": "2026-11-15T08:00:00Z",
+      "config_sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9",
+      "locale": "C.UTF-8",
+      "platform": "win32",
+      "python": "3.13.12",
+      "snapshot_id": "ENV-057-CPU-01"
+    },
+    "source_fingerprint_ref": "SRC-057-BASELINE-01",
+    "source_fingerprint_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+  },
+  "generated_at_utc": "2026-11-15T09:42:17Z",
+  "hash_scope": "sha256(canonical_json(records)) where canonical_json=sort_keys+compact",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "protocol": {
+    "protocol_record": {
+      "frozen_at_utc": "2026-11-14T23:00:00Z",
+      "protocol_id": "PROTO-057-FROZEN-01",
+      "relates_to_step": 56,
+      "retry_rule": "no_retry_keep_failure",
+      "rounds": 1,
+      "sampling_policy": "full_census_no_sampling",
+      "seed_policy": "fixed_from_input",
+      "status": "frozen"
+    },
+    "protocol_ref": "PROTO-057-FROZEN-01",
+    "upstream_056": {
+      "available": true,
+      "files": [
+        "056_protocol.md"
+      ],
+      "note": "已读取上游 056 冻结协议产物并纳入数据血缘",
+      "path": "E:/research_project/056_experiment_protocol/outputs/056_protocol.md",
+      "sha256": "ccebd0da51b8641bdb7899459a37948cc548068a65b01d653f340c53cd0edae6",
+      "step": 56
+    }
+  },
+  "records": [
+    {
+      "duration_ms": 1.392,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "4dd0c037d30f87d43de7116ace9d3b2eb0410be4844f4bc36ff58727c503fa9c",
+      "is_correct": true,
+      "output": {
+        "confidence": 0.922551,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "gene expression in cohort",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.377895,
+          "relevant": 4.501404
+        },
+        "predicted_label": "relevant",
+        "token_count": 4
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S001",
+      "score": 0.922551,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 2.019,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "95ce08bfd06948a3455f4d1cf7215e6f495130d204b0af87e291e0dfe63bcbe7",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "weather forecast and traffic",
+        "per_label_scores": {
+          "irrelevant": 4.79865,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 4
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S002",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.669,
+      "expected_label": "partial",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "72c2dd2f339e216350894bbb067cc473b75b94d16fb7a567bf27ffc55703d76a",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "limited evidence unclear",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 2.704717,
+          "relevant": 0.0
+        },
+        "predicted_label": "partial",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "partial",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S003",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.593,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "468aecf9c7f4e33985de19b6694507e1b40a8157b4cde18e114782b6321be302",
+      "is_correct": true,
+      "output": {
+        "confidence": 0.913245,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "assay significant gene",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.409219,
+          "relevant": 4.307743
+        },
+        "predicted_label": "relevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S004",
+      "score": 0.913245,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.954,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "b2567a4b10fe5999e2a7b7835088c96572238fb60f4bac5dc63905cec5f4f5e4",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "sports menu forecast",
+        "per_label_scores": {
+          "irrelevant": 3.3607,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S005",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.897,
+      "expected_label": "partial",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "a2c8dd0e77c52b878f69ebf5a22c7efd9d7e3e145a47754a9df008c8df8ba285",
+      "is_correct": false,
+      "output": {
+        "confidence": 0.554153,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "cohort assay borderline",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 1.789765,
+          "relevant": 2.22454
+        },
+        "predicted_label": "relevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S006",
+      "score": 0.554153,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 2.011,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "e69752ad31492f55d6fef4f22999cc9cac57e6c0f06601dce930a5c4b65ed1d7",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "gene gene gene significant",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.0,
+          "relevant": 7.053943
+        },
+        "predicted_label": "relevant",
+        "token_count": 4
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S007",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.554,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "7ff4abafdd6ddf6f474b6d053501d452c545c70a25db0331c04be79e33573762",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "traffic weather sports",
+        "per_label_scores": {
+          "irrelevant": 5.102486,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S008",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.754,
+      "expected_label": "partial",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "c81fff16cc81cf05867797820c583a1bae2dcd4db1dc590e517b8bfd18d164d3",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "unclear borderline limited",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 3.707369,
+          "relevant": 0.0
+        },
+        "predicted_label": "partial",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "partial",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S009",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.919,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "1a1064784eec56048bde14ff4bb8b61a00bc6679ce19e748bad86a4d9a461984",
+      "is_correct": true,
+      "output": {
+        "confidence": 0.860164,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "expression cohort assay significant",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.787113,
+          "relevant": 4.841712
+        },
+        "predicted_label": "relevant",
+        "token_count": 4
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S010",
+      "score": 0.860164,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.771,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "f1519cb8c6775adc91a4d677590cfa5f15bf70cc171cc74c284cc142b14c0fe8",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "menu forecast traffic",
+        "per_label_scores": {
+          "irrelevant": 3.837041,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S011",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.395,
+      "expected_label": "partial",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "f84d94d929e2706f6c1fbae4f8b0a7beeea54a0e35336e8da0b2e5c56fcac669",
+      "is_correct": false,
+      "output": {
+        "confidence": 0.611427,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "limited cohort gene",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 1.898303,
+          "relevant": 2.987022
+        },
+        "predicted_label": "relevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S012",
+      "score": 0.611427,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.39,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "1b056b073933e23dea91c0319093d5c96413a8fcf2e9760870980bf374eb176a",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "expression significant",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.0,
+          "relevant": 2.617172
+        },
+        "predicted_label": "relevant",
+        "token_count": 2
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S013",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.296,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "ea4b9d67c858644a9aea33aae4c177a23cd5986aee28a2c360bae4ac58ca79dc",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "weather menu",
+        "per_label_scores": {
+          "irrelevant": 3.002314,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 2
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S014",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.874,
+      "expected_label": "partial",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "d7e553312c93eb65b6353649f27def179d49317e3364215634109af1112f564f",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "unclear unclear borderline",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 3.37127,
+          "relevant": 0.0
+        },
+        "predicted_label": "partial",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "partial",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S015",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.519,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "a3c7b075dc9d3baa5f0e548a368fca263d3bbada2505b138ed013ef9733493d7",
+      "is_correct": true,
+      "output": {
+        "confidence": 0.879087,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "assay cohort gene expression",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.787113,
+          "relevant": 5.72264
+        },
+        "predicted_label": "relevant",
+        "token_count": 4
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S016",
+      "score": 0.879087,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.751,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "b4d9f979b6df1060245da083d4fe2d84bf6f0ef55caee7b7289f8785ada0af38",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "traffic sports forecast",
+        "per_label_scores": {
+          "irrelevant": 4.13878,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S017",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.923,
+      "expected_label": "partial",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "f4e2476d07b9c4d1272498676424a03dc62e04d216063b0e3583ef7ba3ad9b63",
+      "is_correct": true,
+      "output": {
+        "confidence": 0.754448,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "limited unclear cohort",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 3.082612,
+          "relevant": 1.003304
+        },
+        "predicted_label": "partial",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "partial",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S018",
+      "score": 0.754448,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 2.055,
+      "expected_label": "relevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "37995da64d0ee068beb14f5ff351dbd025925706e99f3d4dc92673d1633dc05c",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "significant gene expression",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.0,
+          "relevant": 4.60089
+        },
+        "predicted_label": "relevant",
+        "token_count": 3
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "relevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S019",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.602,
+      "expected_label": "irrelevant",
+      "failure_category": "",
+      "failure_reason": "",
+      "input_hash": "7449a2445bd54edf757a825d5ce07e18705bc2223901522c6f518871868ed8f6",
+      "is_correct": true,
+      "output": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "weather traffic menu sports",
+        "per_label_scores": {
+          "irrelevant": 6.122839,
+          "partial": 0.0,
+          "relevant": 0.0
+        },
+        "predicted_label": "irrelevant",
+        "token_count": 4
+      },
+      "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+      "predicted_label": "irrelevant",
+      "raw_output_status": "produced",
+      "retry_count": 0,
+      "sample_id": "S020",
+      "score": 1.0,
+      "status": "success",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.323,
+      "expected_label": "relevant",
+      "failure_category": "invalid_input",
+      "failure_reason": "BaselineInputError: 输入为空字符串，缺少待判定内容",
+      "input_hash": "8b7f6147ecbc7215e94b2c716ce2cedaaa8fd5b397a68e1360116b89c91dc151",
+      "is_correct": false,
+      "output": null,
+      "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+      "predicted_label": "",
+      "raw_output_status": "not_produced",
+      "retry_count": 0,
+      "sample_id": "S021",
+      "score": 0.0,
+      "status": "failed",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.551,
+      "expected_label": "relevant",
+      "failure_category": "invalid_input",
+      "failure_reason": "BaselineInputError: 输入类型不合规：int，期望字符串",
+      "input_hash": "498ddb7f7655fc67fe46d6f089e18f66f702cfce5fb243d99976a8a912856a0a",
+      "is_correct": false,
+      "output": null,
+      "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+      "predicted_label": "",
+      "raw_output_status": "not_produced",
+      "retry_count": 0,
+      "sample_id": "S022",
+      "score": 0.0,
+      "status": "failed",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.767,
+      "expected_label": "nonexistent_label",
+      "failure_category": "invalid_input",
+      "failure_reason": "BaselineInputError: gold 标签 'nonexistent_label' 不在基线标签集合内",
+      "input_hash": "dd84ee5fbca025f95a37eb4c0ed9ada2d3570e2d5d0dc8bab77ffd01a7691bfa",
+      "is_correct": false,
+      "output": null,
+      "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+      "predicted_label": "",
+      "raw_output_status": "not_produced",
+      "retry_count": 0,
+      "sample_id": "S023",
+      "score": 0.0,
+      "status": "failed",
+      "system_id": "baseline-token-prototype-v0"
+    },
+    {
+      "duration_ms": 1.374,
+      "expected_label": "relevant",
+      "failure_category": "runtime_exception",
+      "failure_reason": "BaselineRuntimeError: 注入的运行期异常：基线执行器在判定阶段被显式标记为失败",
+      "input_hash": "464ff2d1084fe321136dbb3e5e2aa03b4abfe402e3c34e175f8b3ffa587272e6",
+      "is_correct": false,
+      "output": null,
+      "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+      "predicted_label": "",
+      "raw_output_status": "not_produced",
+      "retry_count": 0,
+      "sample_id": "S024",
+      "score": 0.0,
+      "status": "failed",
+      "system_id": "baseline-token-prototype-v0"
+    }
+  ],
+  "reference_resolution": {
+    "environment_snapshot": {
+      "record": {
+        "blas": "none",
+        "captured_at_utc": "2026-11-15T08:00:00Z",
+        "config_sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9",
+        "locale": "C.UTF-8",
+        "platform": "win32",
+        "python": "3.13.12",
+        "snapshot_id": "ENV-057-CPU-01"
+      },
+      "ref_id": "ENV-057-CPU-01",
+      "registry_key": "snapshot_id",
+      "resolved": true
+    },
+    "protocol": {
+      "record": {
+        "frozen_at_utc": "2026-11-14T23:00:00Z",
+        "protocol_id": "PROTO-057-FROZEN-01",
+        "relates_to_step": 56,
+        "retry_rule": "no_retry_keep_failure",
+        "rounds": 1,
+        "sampling_policy": "full_census_no_sampling",
+        "seed_policy": "fixed_from_input",
+        "status": "frozen"
+      },
+      "ref_id": "PROTO-057-FROZEN-01",
+      "registry_key": "protocol_id",
+      "resolved": true
+    },
+    "source_fingerprint": {
+      "record": {
+        "fingerprint_id": "SRC-057-BASELINE-01",
+        "note": "基线执行器源码指纹登记项",
+        "path": "057_baseline_full_run/s057_baseline_full_run.py",
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+      },
+      "ref_id": "SRC-057-BASELINE-01",
+      "registry_key": "fingerprint_id",
+      "resolved": true
+    }
+  },
+  "results_sha256": "ab5b63377f550dfc99052d85b2b1f06b2500d463b0ba1bdacd1eb28fc805e3ba",
+  "run_label": "baseline_full_run_selftest",
+  "seed": 20261115,
+  "slug": "baseline_full_run",
+  "spec_acceptance": "全量无抽样；失败样本保留并计数；结果含时间戳与环境引用",
+  "step": 57,
+  "system_id": "baseline-token-prototype-v0",
+  "timing": {
+    "finished_at_utc": "2026-11-15T09:42:17Z",
+    "started_at_utc": "2026-11-15T09:00:00Z",
+    "timestamp_source": "input_run_registry (no wall-clock in results)",
+    "timezone": "UTC"
+  }
+}

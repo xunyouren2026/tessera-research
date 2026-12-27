@@ -1,0 +1,201 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "dataset_label": "040 结构化脚本合成输入",
+  "schema": {
+    "name": "obs_record",
+    "version": "1.2.0",
+    "fields": [
+      {
+        "name": "record_id",
+        "type": "string",
+        "required": true,
+        "unique": true,
+        "aliases": [
+          "id",
+          "ID",
+          "编号",
+          "uuid"
+        ]
+      },
+      {
+        "name": "group",
+        "type": "enum",
+        "required": true,
+        "enum": [
+          "A",
+          "B",
+          "C"
+        ],
+        "aliases": [
+          "grp",
+          "group",
+          "组别"
+        ]
+      },
+      {
+        "name": "score",
+        "type": "float",
+        "required": true,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "aliases": [
+          "val",
+          "value",
+          "分数"
+        ]
+      },
+      {
+        "name": "count",
+        "type": "int",
+        "required": false,
+        "minimum": 0,
+        "maximum": 1000,
+        "aliases": [
+          "n",
+          "cnt",
+          "计数"
+        ]
+      },
+      {
+        "name": "active",
+        "type": "bool",
+        "required": false,
+        "aliases": [
+          "flag",
+          "enabled"
+        ]
+      },
+      {
+        "name": "observed_on",
+        "type": "date",
+        "required": false,
+        "aliases": [
+          "date",
+          "obs",
+          "日期"
+        ]
+      },
+      {
+        "name": "note",
+        "type": "string",
+        "required": false,
+        "aliases": [
+          "备注",
+          "comment",
+          "note"
+        ]
+      }
+    ]
+  },
+  "mapping": {
+    "record_id": [
+      "id",
+      "ID",
+      "编号",
+      "uuid"
+    ],
+    "group": [
+      "grp",
+      "group",
+      "组别"
+    ],
+    "score": [
+      "val",
+      "value",
+      "分数"
+    ],
+    "count": [
+      "n",
+      "cnt",
+      "计数"
+    ],
+    "active": [
+      "flag",
+      "enabled"
+    ],
+    "observed_on": [
+      "date",
+      "obs",
+      "日期"
+    ],
+    "note": [
+      "备注",
+      "comment",
+      "note"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "csv_core",
+      "format": "delimited",
+      "delimiter": ",",
+      "has_header": true,
+      "text": "id,grp,val,n,flag,date,备注\nR-001,A,88.5,12,true,2025-01-11,基线记录\nR-002,B,92.0,7,false,2025-02-03,复核通过\nR-003,Z,76.5,3,yes,2025-03-07,组别非法\nR-004,A,130.5,9,true,2025-04-19,分数越界\nR-005,B,55.0,abc,true,2025-05-21,计数非整数\nR-006,C,60.0,5,maybe,2025-13-40,日期与布尔非法\n, , , , , ,\n# 注释行应忽略\nR-002,A,70.0,2,false,2025-06-01,重复编号\n"
+    },
+    {
+      "source_id": "pipe_survey",
+      "format": "delimited",
+      "delimiter": "|",
+      "has_header": true,
+      "text": "ID|group|value|cnt|enabled|obs|comment\nP-101|C|45.5|20|no|2025-07-04|管道分隔\nP-102|A|NA|0|yes|2025-08-15|分数缺失\nP-103|B|33.0|-|false|NA|缺失token\n"
+    },
+    {
+      "source_id": "fixed_block",
+      "format": "fixed_width",
+      "columns": [
+        {
+          "name": "id",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "name": "grp",
+          "start": 6,
+          "end": 9
+        },
+        {
+          "name": "val",
+          "start": 9,
+          "end": 16
+        },
+        {
+          "name": "n",
+          "start": 16,
+          "end": 20
+        },
+        {
+          "name": "date",
+          "start": 20,
+          "end": 30
+        }
+      ],
+      "text": "F-201 A  12.5   3   2025-09-01\nF-202 B  99.0   8   2025/10/02\nF-203 C  50.0   1   2025-11-11\n"
+    },
+    {
+      "source_id": "json_batch",
+      "format": "json",
+      "text": "[{\"id\":\"J-301\",\"grp\":\"A\",\"val\":71.0,\"n\":4,\"flag\":true,\"date\":\"2025-12-01\",\"note\":\"JSON 记录\"},{\"id\":\"J-302\",\"grp\":\"B\",\"val\":null,\"n\":2,\"flag\":false},{\"id\":\"J-303\",\"grp\":\"C\",\"val\":88.0,\"n\":1001,\"flag\":true,\"date\":\"2025-12-25\",\"note\":\"计数越界\"}]"
+    }
+  ],
+  "options": {
+    "missing_tokens": [
+      "",
+      "NA",
+      "N/A",
+      "null",
+      "NULL",
+      "-",
+      "?",
+      "none"
+    ],
+    "enum_case_sensitive": true,
+    "comment_prefixes": [
+      "#",
+      "//"
+    ],
+    "sort_by": "source_order_line_no",
+    "output_delimiter": "|",
+    "fixed_width_pad": " "
+  }
+}

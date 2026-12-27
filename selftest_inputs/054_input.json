@@ -1,0 +1,89 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 54,
+  "purpose": "为 version_tag 步骤提供确定性自检材料：clean 工作树分支、故意 dirty 分支、环境快照登记、前序标签、DVC 同步登记。所有哈希为对给定文本内容真实计算的 SHA-256，便于程序逐文件复算比对。",
+  "tag_candidate": {
+    "tag_name": "v0.1-experiment",
+    "semantic_version": "0.1.0",
+    "created_at": "2026-11-15T09:30:00Z",
+    "commit_fingerprint": "3f7a1c9e5b2d4806fe1a0c3d8e7b9456a1c2d0e9",
+    "environment_snapshot_ref": "ENV-2026-11-15-001",
+    "description": "实验基线代码、配置、依赖与环境快照的首个可复现版本标签"
+  },
+  "bump_level": "minor",
+  "registered_baseline": [
+    {"path": "README.md", "baseline_sha256": "692d7d8f061b0a3e63133a5075dea15ee0cc655f5ba054335c490e41d68901f3"},
+    {"path": "requirements.txt", "baseline_sha256": "56515f5b3cecdebeac9c82fc3ef670be9e8b49ef02dfbcb98a2886581cd9c6c1"},
+    {"path": "src/config.yaml", "baseline_sha256": "6256bdabe0e0798f4c197b3d948438c00d14ac65738cfbd6baced96c10e1b7f3"},
+    {"path": "src/evaluate.py", "baseline_sha256": "afb3a7f773f2dd3408f8ca394f5ac45ea4a30188451c04645105a34f6d8776ed"},
+    {"path": "src/pipeline.py", "baseline_sha256": "b86f8202465bc419e1a99ec1e73330fd626ae73dac1157d403641b8b89880387"}
+  ],
+  "working_tree": [
+    {"path": "README.md", "content": "# Experiment baseline\nReproducible tag fixture.\n"},
+    {"path": "requirements.txt", "content": "numpy==2.1.0\n"},
+    {"path": "src/config.yaml", "content": "seed: 20261115\nalpha: 0.05\n"},
+    {"path": "src/evaluate.py", "content": "def score(values):\n    return sum(values)\n"},
+    {"path": "src/pipeline.py", "content": "def run(seed):\n    return seed * 2\n"}
+  ],
+  "snapshot_registry": [
+    {
+      "snapshot_id": "ENV-2026-11-15-001",
+      "created_at": "2026-11-15T08:00:00Z",
+      "python_version": "3.13.14",
+      "os": "Windows 10 Education",
+      "seed": 20261115,
+      "hardware": "x86_64",
+      "sha256": "f2a98bf98f60a16a5ba9b39bc1516b541ad7bccbca9cf7b522b3ec0af99d5c92"
+    },
+    {
+      "snapshot_id": "ENV-2026-11-14-001",
+      "created_at": "2026-11-14T08:00:00Z",
+      "python_version": "3.13.14",
+      "os": "Windows 10 Education",
+      "seed": 20261115,
+      "hardware": "x86_64",
+      "sha256": "308a1038bb5cd5f9b2b7d64a880621d852da7761cf2ce5c9e5477d749c77c634"
+    }
+  ],
+  "previous_tags": [
+    {
+      "tag_name": "v0.0.1-init",
+      "semantic_version": "0.0.1",
+      "created_at": "2026-11-10T10:00:00Z",
+      "commit_fingerprint": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4",
+      "environment_snapshot_ref": "ENV-2026-11-14-001",
+      "content_fingerprint": "665d77397596f60a2e351df5c6ea5e622a53cdadeae8fdb18593ab58a0cef164",
+      "file_manifest": [
+        {"path": "requirements.txt", "sha256": "56515f5b3cecdebeac9c82fc3ef670be9e8b49ef02dfbcb98a2886581cd9c6c1"},
+        {"path": "src/config.yaml", "sha256": "6256bdabe0e0798f4c197b3d948438c00d14ac65738cfbd6baced96c10e1b7f3"},
+        {"path": "src/pipeline.py", "sha256": "665d77397596f60a2e351df5c6ea5e622a53cdadeae8fdb18593ab58a0cef164"}
+      ]
+    }
+  ],
+  "dvc": {
+    "declared": true,
+    "remote": "s3://research-bucket/054",
+    "data_files": [
+      {"path": "data/train.csv", "sha256": "08f682d1962d04546fceca677bd34f784a782dba3718696b33a442c20c9b0bbb", "size_bytes": 45},
+      {"path": "data/valid.csv", "sha256": "a694476ab34714db04cebd43c78c8406c9d020fbe649c1bb228d58e7d4c001d7", "size_bytes": 27}
+    ],
+    "sync_state": [
+      {"path": "data/train.csv", "sha256": "08f682d1962d04546fceca677bd34f784a782dba3718696b33a442c20c9b0bbb", "status": "synced", "remote": "s3://research-bucket/054"},
+      {"path": "data/valid.csv", "sha256": "a694476ab34714db04cebd43c78c8406c9d020fbe649c1bb228d58e7d4c001d7", "status": "synced", "remote": "s3://research-bucket/054"}
+    ]
+  },
+  "dirty_sample": {
+    "note": "故意构造的脏工作树分支：pipeline.py 内容被改动（实测哈希与登记基线不符）、vanished.py 登记后缺失、untracked.py 未登记却出现在工作树。用于验证拦截打标签逻辑。",
+    "registered_baseline": [
+      {"path": "README.md", "baseline_sha256": "692d7d8f061b0a3e63133a5075dea15ee0cc655f5ba054335c490e41d68901f3"},
+      {"path": "src/pipeline.py", "baseline_sha256": "b86f8202465bc419e1a99ec1e73330fd626ae73dac1157d403641b8b89880387"},
+      {"path": "src/vanished.py", "baseline_sha256": "afb3a7f773f2dd3408f8ca394f5ac45ea4a30188451c04645105a34f6d8776ed"}
+    ],
+    "working_tree": [
+      {"path": "README.md", "content": "# Experiment baseline\nReproducible tag fixture.\n"},
+      {"path": "src/pipeline.py", "content": "def run(seed):\n    return seed * 3\n"},
+      {"path": "src/untracked.py", "content": "print('extra')\n"}
+    ]
+  }
+}

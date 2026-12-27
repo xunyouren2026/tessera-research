@@ -1,0 +1,213 @@
+{
+  "synthetic": false,
+  "notice": "【040 结构化数据诚信声明 / dry-run 演练性质】\n本结构化数据集由研究者（research_agent 代执行）对 039 规划性演练原始批次（BATCH-039-DRYRUN-20261118）做结构化，性质为 dry-run 流程验证，用于验证 040 结构化脚本的解析/映射/校验/确定性重跑代码路径是否真实可执行。\n源数据为 039 规划演练 CSV（dryrun_lap_shear_C01.csv / C02.csv，各 3 行共 6 条记录，9 字段承接 029 DS01 F01-F09、026 V01-V09），数值均为规划演练值，非真实试片测量、非真实实验观测；source_uri 为内部演练标识 internal://dryrun/...。\n本输出不构成真实科研证据、不构成正式研究数据、不得冒充真实采集。\n038 design_approval 人工闸门前置状态 gate=BLOCKED（confirmed_count=0/8），如实披露，不声称已通过导师审批、不声称已进入正式数据采集。\n真实结构化须待 038 门禁取得真人导师书面确认后，用 029 DS01 真实采集数据执行。\n【上游披露】007 实为 RAG 主题与本课题无关，血缘一律引用本课题 021-038，不冒充 007；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false）；所有确认/审批为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批。\ndata_origin=RESEARCHER_INPUT 仅表示本输入由研究者录入（区别于 selftest 合成自检材料），不代表真实实验数据。",
+  "dataset_label": "039 dry-run planning batch structured (dry-run, NOT real experiment)",
+  "schema": {
+    "name": "dryrun_lap_shear_record",
+    "version": "1.0.0",
+    "fields": [
+      {
+        "name": "chirality_pair",
+        "type": "enum",
+        "required": true,
+        "unique": false,
+        "enum": [
+          "homo",
+          "rac",
+          "hetero"
+        ],
+        "aliases": [
+          "chirality_pair",
+          "chirality",
+          "手性配对"
+        ]
+      },
+      {
+        "name": "orientation_deg",
+        "type": "enum",
+        "required": true,
+        "unique": false,
+        "enum": [
+          "deg0",
+          "deg45",
+          "deg90"
+        ],
+        "aliases": [
+          "orientation_deg",
+          "orientation",
+          "取向角"
+        ]
+      },
+      {
+        "name": "catechol_molpct",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "aliases": [
+          "catechol_molpct",
+          "catechol",
+          "儿茶酚摩尔百分比"
+        ]
+      },
+      {
+        "name": "lap_shear_kpa",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 0.0,
+        "maximum": 500.0,
+        "aliases": [
+          "lap_shear_kpa",
+          "lap_shear",
+          "搭接剪切"
+        ]
+      },
+      {
+        "name": "interface_energy_jm2",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "aliases": [
+          "interface_energy_jm2",
+          "interface_energy",
+          "界面能"
+        ]
+      },
+      {
+        "name": "substrate_ra_um",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 0.0,
+        "maximum": 10.0,
+        "aliases": [
+          "substrate_ra_um",
+          "substrate_ra",
+          "粗糙度"
+        ]
+      },
+      {
+        "name": "cure_temp_c",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 20.0,
+        "maximum": 80.0,
+        "aliases": [
+          "cure_temp_c",
+          "cure_temp",
+          "固化温度"
+        ]
+      },
+      {
+        "name": "ambient_humidity_pct",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "aliases": [
+          "ambient_humidity_pct",
+          "ambient_humidity",
+          "湿度"
+        ]
+      },
+      {
+        "name": "dry_film_um",
+        "type": "float",
+        "required": true,
+        "unique": false,
+        "minimum": 0.0,
+        "maximum": 200.0,
+        "aliases": [
+          "dry_film_um",
+          "dry_film",
+          "干膜厚度"
+        ]
+      }
+    ]
+  },
+  "mapping": {
+    "chirality_pair": [
+      "chirality_pair",
+      "chirality",
+      "手性配对"
+    ],
+    "orientation_deg": [
+      "orientation_deg",
+      "orientation",
+      "取向角"
+    ],
+    "catechol_molpct": [
+      "catechol_molpct",
+      "catechol",
+      "儿茶酚摩尔百分比"
+    ],
+    "lap_shear_kpa": [
+      "lap_shear_kpa",
+      "lap_shear",
+      "搭接剪切"
+    ],
+    "interface_energy_jm2": [
+      "interface_energy_jm2",
+      "interface_energy",
+      "界面能"
+    ],
+    "substrate_ra_um": [
+      "substrate_ra_um",
+      "substrate_ra",
+      "粗糙度"
+    ],
+    "cure_temp_c": [
+      "cure_temp_c",
+      "cure_temp",
+      "固化温度"
+    ],
+    "ambient_humidity_pct": [
+      "ambient_humidity_pct",
+      "ambient_humidity",
+      "湿度"
+    ],
+    "dry_film_um": [
+      "dry_film_um",
+      "dry_film",
+      "干膜厚度"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "SRC-DRYRUN-01",
+      "format": "delimited",
+      "delimiter": ",",
+      "has_header": true,
+      "text": "chirality_pair,orientation_deg,catechol_molpct,lap_shear_kpa,interface_energy_jm2,substrate_ra_um,cure_temp_c,ambient_humidity_pct,dry_film_um\nrac,deg0,2.0,118.5,28.4,0.9,37.0,46.0,52.0\nrac,deg0,2.0,124.3,30.1,1.1,37.0,48.0,55.0\nrac,deg0,2.0,112.7,26.8,0.8,37.0,45.0,50.0\n"
+    },
+    {
+      "source_id": "SRC-DRYRUN-02",
+      "format": "delimited",
+      "delimiter": ",",
+      "has_header": true,
+      "text": "chirality_pair,orientation_deg,catechol_molpct,lap_shear_kpa,interface_energy_jm2,substrate_ra_um,cure_temp_c,ambient_humidity_pct,dry_film_um\nhomo,deg0,2.0,186.2,44.7,1.0,37.0,47.0,54.0\nhomo,deg0,2.0,192.8,46.3,1.2,37.0,49.0,57.0\nhomo,deg0,2.0,180.5,43.1,0.9,37.0,46.0,51.0\n"
+    }
+  ],
+  "options": {
+    "missing_tokens": [
+      "",
+      "NA",
+      "N/A",
+      "null",
+      "NULL"
+    ],
+    "enum_case_sensitive": true,
+    "comment_prefixes": [
+      "#"
+    ],
+    "sort_by": "source_order_line_no",
+    "output_delimiter": "|",
+    "fixed_width_pad": " "
+  }
+}

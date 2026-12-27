@@ -1,0 +1,1919 @@
+{
+  "artifact_rel": "007_hypotheses.json",
+  "bijection": {
+    "duplicate_links": [],
+    "duplicate_subquestion_ids": [],
+    "hypothesis_count": 3,
+    "hypothesis_links": [
+      "SQ1",
+      "SQ2",
+      "SQ3"
+    ],
+    "is_bijective": true,
+    "missing_hypothesis_for": [],
+    "orphan_hypothesis_links": [],
+    "subquestion_count": 3,
+    "subquestion_ids": [
+      "SQ1",
+      "SQ2",
+      "SQ3"
+    ]
+  },
+  "config": {
+    "alpha": 0.05,
+    "correction": "holm",
+    "family_alpha": 0.05,
+    "max_subquestions": 3,
+    "min_design_coverage": 1.0,
+    "min_subquestions": 2,
+    "near_duplicate_threshold": 0.9,
+    "power": 0.8,
+    "testability_threshold": 1.0
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "dataset": {
+    "bijection": {
+      "duplicate_links": [],
+      "duplicate_subquestion_ids": [],
+      "hypothesis_count": 3,
+      "hypothesis_links": [
+        "SQ1",
+        "SQ2",
+        "SQ3"
+      ],
+      "is_bijective": true,
+      "missing_hypothesis_for": [],
+      "orphan_hypothesis_links": [],
+      "subquestion_count": 3,
+      "subquestion_ids": [
+        "SQ1",
+        "SQ2",
+        "SQ3"
+      ]
+    },
+    "bindings": [
+      {
+        "all_dv_measurable": true,
+        "all_iv_measurable": true,
+        "binding_complete": true,
+        "controlled_names": [
+          "基座模型版本",
+          "解码温度",
+          "提示模板"
+        ],
+        "dependent_names": [
+          "事实性错误率"
+        ],
+        "hypothesis_id": "H1",
+        "independent_names": [
+          "生成条件",
+          "检索片段数"
+        ],
+        "issues": [],
+        "outcome_measurable": true,
+        "outcome_metric_id": "M-FACT-ERR",
+        "outcome_name": "事实性错误率",
+        "outcome_scale": "continuous",
+        "subquestion_id": "SQ1"
+      },
+      {
+        "all_dv_measurable": true,
+        "all_iv_measurable": true,
+        "binding_complete": true,
+        "controlled_names": [
+          "引用风格约束",
+          "检索库快照"
+        ],
+        "dependent_names": [
+          "引用可核验比例"
+        ],
+        "hypothesis_id": "H2",
+        "independent_names": [
+          "生成条件"
+        ],
+        "issues": [],
+        "outcome_measurable": true,
+        "outcome_metric_id": "M-CITE-VER",
+        "outcome_name": "引用可核验比例",
+        "outcome_scale": "binary",
+        "subquestion_id": "SQ2"
+      },
+      {
+        "all_dv_measurable": true,
+        "all_iv_measurable": true,
+        "binding_complete": true,
+        "controlled_names": [
+          "并发度",
+          "硬件型号"
+        ],
+        "dependent_names": [
+          "端到端响应时延"
+        ],
+        "hypothesis_id": "H3",
+        "independent_names": [
+          "生成条件"
+        ],
+        "issues": [],
+        "outcome_measurable": true,
+        "outcome_metric_id": "M-LATENCY",
+        "outcome_name": "端到端响应时延",
+        "outcome_scale": "continuous",
+        "subquestion_id": "SQ3"
+      }
+    ],
+    "config": {
+      "alpha": 0.05,
+      "correction": "holm",
+      "family_alpha": 0.05,
+      "max_subquestions": 3,
+      "min_design_coverage": 1.0,
+      "min_subquestions": 2,
+      "near_duplicate_threshold": 0.9,
+      "power": 0.8,
+      "testability_threshold": 1.0
+    },
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "directionality_checks": [
+      {
+        "complementarity_ok": true,
+        "direction": "one_sided_less",
+        "h0_operator": "≥",
+        "h1_operator": "<",
+        "margin_ok": true,
+        "one_sided_uses_strict_inequality": true,
+        "passed": true,
+        "reasons": [],
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ1",
+        "symbolic_h0_has_operator": true,
+        "symbolic_h1_has_operator": true
+      },
+      {
+        "complementarity_ok": true,
+        "direction": "one_sided_greater",
+        "h0_operator": "≤",
+        "h1_operator": ">",
+        "margin_ok": true,
+        "one_sided_uses_strict_inequality": true,
+        "passed": true,
+        "reasons": [],
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ2",
+        "symbolic_h0_has_operator": true,
+        "symbolic_h1_has_operator": true
+      },
+      {
+        "complementarity_ok": true,
+        "direction": "noninferiority",
+        "h0_operator": "≤",
+        "h1_operator": ">",
+        "margin_ok": true,
+        "one_sided_uses_strict_inequality": true,
+        "passed": true,
+        "reasons": [],
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ3",
+        "symbolic_h0_has_operator": true,
+        "symbolic_h1_has_operator": true
+      }
+    ],
+    "families": [
+      {
+        "bonferroni_alpha": 0.025,
+        "correction": "holm",
+        "family_alpha": 0.05,
+        "family_id": "FAM-01",
+        "holm_thresholds": [
+          0.025,
+          0.05
+        ],
+        "member_count": 2,
+        "member_ids": [
+          "H1",
+          "H2"
+        ],
+        "per_hypothesis_alpha": 0.025,
+        "sidak_alpha": 0.025320565519103666,
+        "source_family": "F-EFFECT"
+      },
+      {
+        "bonferroni_alpha": 0.05,
+        "correction": "holm",
+        "family_alpha": 0.05,
+        "family_id": "FAM-02",
+        "holm_thresholds": [
+          0.05
+        ],
+        "member_count": 1,
+        "member_ids": [
+          "H3"
+        ],
+        "per_hypothesis_alpha": 0.05,
+        "sidak_alpha": 0.050000000000000044,
+        "source_family": "F-SAFETY"
+      }
+    ],
+    "gap_id": "G01",
+    "hypotheses": [
+      {
+        "alpha": 0.05,
+        "alpha_allocated": 0.025,
+        "design_step_coverage": 1.0,
+        "direction": "one_sided_less",
+        "family_id": "FAM-01",
+        "family_label": "F-EFFECT/H1a",
+        "h0_operator": "≥",
+        "h0_statement": "零假设：在 α=0.05 水平下，针对“检索增强相对无检索基线是否降低长文本生成中的事实性错误率？”，所关心的效应不存在或组间差异不具统计显著性。",
+        "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 事实性错误率; 指标: M-FACT-ERR) ≥ 0",
+        "h1_operator": "<",
+        "h1_statement": "备择假设（声明方向：one_sided_less）：针对“检索增强相对无检索基线是否降低长文本生成中的事实性错误率？”，在 事实性错误率 上存在与所声明方向一致的效应或组间差异。",
+        "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 事实性错误率; 指标: M-FACT-ERR) < 0",
+        "hypothesis_id": "H1",
+        "margin": 0.0,
+        "parameter": "θ = μ_T − μ_C  (结局: 事实性错误率; 指标: M-FACT-ERR)",
+        "power": 0.8,
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ1",
+        "test_method": "配对 t 检验（差值均值）",
+        "testability_score": 1.0,
+        "testable": true
+      },
+      {
+        "alpha": 0.05,
+        "alpha_allocated": 0.025,
+        "design_step_coverage": 1.0,
+        "direction": "one_sided_greater",
+        "family_id": "FAM-01",
+        "family_label": "F-EFFECT/H2b",
+        "h0_operator": "≤",
+        "h0_statement": "零假设：在 α=0.05 水平下，针对“检索增强相对无检索基线是否提升生成文本中可被文献佐证的引用比例？”，所关心的效应不存在或组间差异不具统计显著性。",
+        "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 引用可核验比例; 指标: M-CITE-VER) ≤ 0",
+        "h1_operator": ">",
+        "h1_statement": "备择假设（声明方向：one_sided_greater）：针对“检索增强相对无检索基线是否提升生成文本中可被文献佐证的引用比例？”，在 引用可核验比例 上存在与所声明方向一致的效应或组间差异。",
+        "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 引用可核验比例; 指标: M-CITE-VER) > 0",
+        "hypothesis_id": "H2",
+        "margin": 0.0,
+        "parameter": "θ = μ_T − μ_C  (结局: 引用可核验比例; 指标: M-CITE-VER)",
+        "power": 0.8,
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ2",
+        "test_method": "两比例 z 检验 / McNemar（成对）",
+        "testability_score": 1.0,
+        "testable": true
+      },
+      {
+        "alpha": 0.05,
+        "alpha_allocated": 0.05,
+        "design_step_coverage": 1.0,
+        "direction": "noninferiority",
+        "family_id": "FAM-02",
+        "family_label": "F-SAFETY/H3",
+        "h0_operator": "≤",
+        "h0_statement": "零假设：在 α=0.05 水平下，针对“引入检索增强后，端到端响应时延是否仍不劣于基线加预设裕度？”，所关心的效应不存在或组间差异不具统计显著性。",
+        "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 端到端响应时延; 指标: M-LATENCY) ≤ −0.5",
+        "h1_operator": ">",
+        "h1_statement": "备择假设（声明方向：noninferiority）：针对“引入检索增强后，端到端响应时延是否仍不劣于基线加预设裕度？”，在 端到端响应时延 上存在与所声明方向一致的效应或组间差异。",
+        "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 端到端响应时延; 指标: M-LATENCY) > −0.5",
+        "hypothesis_id": "H3",
+        "margin": 0.5,
+        "parameter": "θ = μ_T − μ_C  (结局: 端到端响应时延; 指标: M-LATENCY)",
+        "power": 0.8,
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ3",
+        "test_method": "非劣效单侧置信区间（TOST 变体）",
+        "testability_score": 1.0,
+        "testable": true
+      }
+    ],
+    "main_question": "在科研智能体长文本生成中，相较于无检索基线，检索增强是否会改变事实性错误率、引用可核验率与响应时延？",
+    "multiple_correction": {
+      "bonferroni_alphas": [
+        0.025,
+        0.05
+      ],
+      "family_count": 2,
+      "holm_threshold_lengths": [
+        2,
+        1
+      ],
+      "per_family_alpha": [
+        0.025,
+        0.05
+      ],
+      "reference_bh_adjusted": [
+        0.04,
+        0.04,
+        0.04,
+        0.04
+      ],
+      "reference_holm_adjusted": [
+        0.04,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "sidak_alphas": [
+        0.02532057,
+        0.05
+      ],
+      "total_hypotheses": 3
+    },
+    "near_duplicates": [],
+    "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+    "project_title": "科研智能体可验证流程研究（子问题分解自检材料）",
+    "reference_date": "2026-11-15",
+    "reports": [
+      {
+        "applicable_count": 10,
+        "design_steps_declared": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "hypothesis_id": "H1",
+        "passed_count": 10,
+        "passed_weight": 11.5,
+        "required_failures": [],
+        "rule_results": [
+          {
+            "applicable": true,
+            "design_steps": [
+              26
+            ],
+            "label": "变量操作化齐备",
+            "passed": true,
+            "reason": "自变量/因变量齐备且均可测量",
+            "rule_id": "R01",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              27
+            ],
+            "label": "结局指标已定义",
+            "passed": true,
+            "reason": "结局指标编号与量表齐备",
+            "rule_id": "R02",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              28
+            ],
+            "label": "对照条件已声明",
+            "passed": true,
+            "reason": "对照条件已声明",
+            "rule_id": "R03",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              29
+            ],
+            "label": "数据来源与采集已声明",
+            "passed": true,
+            "reason": "数据来源与采集方式齐备",
+            "rule_id": "R04",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              30
+            ],
+            "label": "样本量满足功效",
+            "passed": true,
+            "reason": "功效所需样本量约 49.46/组，计划 400，满足",
+            "rule_id": "R05",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": false,
+            "design_steps": [
+              31,
+              32,
+              33
+            ],
+            "label": "人工标注规范闭环",
+            "passed": true,
+            "reason": "结局不依赖人工标注，规则不适用",
+            "rule_id": "R06",
+            "severity": "conditional",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              34,
+              35,
+              36
+            ],
+            "label": "预实验与失败点闭环",
+            "passed": true,
+            "reason": "预实验/失败点/设计修订已绑定",
+            "rule_id": "R07",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              37,
+              38
+            ],
+            "label": "方法章节与审批闸门",
+            "passed": true,
+            "reason": "方法章节与设计审批闸门已绑定",
+            "rule_id": "R08",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [],
+            "label": "H0/H1 形式互补",
+            "passed": true,
+            "reason": "H0/H1 形式互补且方向一致",
+            "rule_id": "R09",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "label": "设计步骤覆盖 026-038",
+            "passed": true,
+            "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+            "rule_id": "R10",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [],
+            "label": "族系与多重校正编号",
+            "passed": true,
+            "reason": "族系编号与 α 分配齐备",
+            "rule_id": "R11",
+            "severity": "required",
+            "weight": 1.0
+          }
+        ],
+        "score": 1.0,
+        "subquestion_id": "SQ1",
+        "threshold": 1.0,
+        "total_weight": 11.5,
+        "verdict": "testable"
+      },
+      {
+        "applicable_count": 11,
+        "design_steps_declared": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "hypothesis_id": "H2",
+        "passed_count": 11,
+        "passed_weight": 12.5,
+        "required_failures": [],
+        "rule_results": [
+          {
+            "applicable": true,
+            "design_steps": [
+              26
+            ],
+            "label": "变量操作化齐备",
+            "passed": true,
+            "reason": "自变量/因变量齐备且均可测量",
+            "rule_id": "R01",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              27
+            ],
+            "label": "结局指标已定义",
+            "passed": true,
+            "reason": "结局指标编号与量表齐备",
+            "rule_id": "R02",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              28
+            ],
+            "label": "对照条件已声明",
+            "passed": true,
+            "reason": "对照条件已声明",
+            "rule_id": "R03",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              29
+            ],
+            "label": "数据来源与采集已声明",
+            "passed": true,
+            "reason": "数据来源与采集方式齐备",
+            "rule_id": "R04",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              30
+            ],
+            "label": "样本量满足功效",
+            "passed": true,
+            "reason": "功效所需样本量约 196.79/组，计划 600，满足",
+            "rule_id": "R05",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              31,
+              32,
+              33
+            ],
+            "label": "人工标注规范闭环",
+            "passed": true,
+            "reason": "标注规范与 031-033 已绑定",
+            "rule_id": "R06",
+            "severity": "conditional",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              34,
+              35,
+              36
+            ],
+            "label": "预实验与失败点闭环",
+            "passed": true,
+            "reason": "预实验/失败点/设计修订已绑定",
+            "rule_id": "R07",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              37,
+              38
+            ],
+            "label": "方法章节与审批闸门",
+            "passed": true,
+            "reason": "方法章节与设计审批闸门已绑定",
+            "rule_id": "R08",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [],
+            "label": "H0/H1 形式互补",
+            "passed": true,
+            "reason": "H0/H1 形式互补且方向一致",
+            "rule_id": "R09",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "label": "设计步骤覆盖 026-038",
+            "passed": true,
+            "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+            "rule_id": "R10",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [],
+            "label": "族系与多重校正编号",
+            "passed": true,
+            "reason": "族系编号与 α 分配齐备",
+            "rule_id": "R11",
+            "severity": "required",
+            "weight": 1.0
+          }
+        ],
+        "score": 1.0,
+        "subquestion_id": "SQ2",
+        "threshold": 1.0,
+        "total_weight": 12.5,
+        "verdict": "testable"
+      },
+      {
+        "applicable_count": 10,
+        "design_steps_declared": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "hypothesis_id": "H3",
+        "passed_count": 10,
+        "passed_weight": 11.5,
+        "required_failures": [],
+        "rule_results": [
+          {
+            "applicable": true,
+            "design_steps": [
+              26
+            ],
+            "label": "变量操作化齐备",
+            "passed": true,
+            "reason": "自变量/因变量齐备且均可测量",
+            "rule_id": "R01",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              27
+            ],
+            "label": "结局指标已定义",
+            "passed": true,
+            "reason": "结局指标编号与量表齐备",
+            "rule_id": "R02",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              28
+            ],
+            "label": "对照条件已声明",
+            "passed": true,
+            "reason": "对照条件已声明",
+            "rule_id": "R03",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              29
+            ],
+            "label": "数据来源与采集已声明",
+            "passed": true,
+            "reason": "数据来源与采集方式齐备",
+            "rule_id": "R04",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              30
+            ],
+            "label": "样本量满足功效",
+            "passed": true,
+            "reason": "功效所需样本量约 445.14/组，计划 500，满足",
+            "rule_id": "R05",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": false,
+            "design_steps": [
+              31,
+              32,
+              33
+            ],
+            "label": "人工标注规范闭环",
+            "passed": true,
+            "reason": "结局不依赖人工标注，规则不适用",
+            "rule_id": "R06",
+            "severity": "conditional",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              34,
+              35,
+              36
+            ],
+            "label": "预实验与失败点闭环",
+            "passed": true,
+            "reason": "预实验/失败点/设计修订已绑定",
+            "rule_id": "R07",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              37,
+              38
+            ],
+            "label": "方法章节与审批闸门",
+            "passed": true,
+            "reason": "方法章节与设计审批闸门已绑定",
+            "rule_id": "R08",
+            "severity": "required",
+            "weight": 1.0
+          },
+          {
+            "applicable": true,
+            "design_steps": [],
+            "label": "H0/H1 形式互补",
+            "passed": true,
+            "reason": "H0/H1 形式互补且方向一致",
+            "rule_id": "R09",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "label": "设计步骤覆盖 026-038",
+            "passed": true,
+            "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+            "rule_id": "R10",
+            "severity": "required",
+            "weight": 1.5
+          },
+          {
+            "applicable": true,
+            "design_steps": [],
+            "label": "族系与多重校正编号",
+            "passed": true,
+            "reason": "族系编号与 α 分配齐备",
+            "rule_id": "R11",
+            "severity": "required",
+            "weight": 1.0
+          }
+        ],
+        "score": 1.0,
+        "subquestion_id": "SQ3",
+        "threshold": 1.0,
+        "total_weight": 11.5,
+        "verdict": "testable"
+      }
+    ],
+    "source_file": "007_input",
+    "subquestions": [
+      {
+        "alpha": 0.05,
+        "annotation_protocol_id": "",
+        "approval_gate": "038_design_approval",
+        "collection_method": "成对生成（同一prompt分别走检索增强与基线），盲态标注",
+        "comparator": "无检索基线（关闭检索注入，其余条件一致）",
+        "controlled_variables": [
+          {
+            "description": "固定同一基座模型与权重",
+            "metric_id": "M-MODEL-01",
+            "name": "基座模型版本",
+            "role": "controlled",
+            "scale": "categorical",
+            "unit": "版本号"
+          },
+          {
+            "description": "固定采样温度",
+            "metric_id": "M-DECODE-01",
+            "name": "解码温度",
+            "role": "controlled",
+            "scale": "continuous",
+            "unit": "无量纲"
+          },
+          {
+            "description": "统一提示模板",
+            "metric_id": "M-PROMPT-01",
+            "name": "提示模板",
+            "role": "controlled",
+            "scale": "categorical",
+            "unit": "模板编号"
+          }
+        ],
+        "data_source": "自建评测集：同题prompt与人工核验参考片段",
+        "dependent_variables": [
+          {
+            "description": "每百句中被判定为事实错误的句子占比",
+            "metric_id": "M-FACT-ERR",
+            "name": "事实性错误率",
+            "role": "dependent",
+            "scale": "continuous",
+            "unit": "比例"
+          }
+        ],
+        "design_steps": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "direction": "one_sided_less",
+        "effect": {
+          "baseline": 0.18,
+          "expected": 0.12,
+          "kind": "mean_difference",
+          "margin": 0.0,
+          "variance": 0.0144
+        },
+        "family": "F-EFFECT",
+        "independent_variables": [
+          {
+            "description": "检索增强开关与无检索基线二水平",
+            "metric_id": "M-COND-01",
+            "name": "生成条件",
+            "role": "independent",
+            "scale": "categorical",
+            "unit": "条件编码"
+          },
+          {
+            "description": "注入上下文的检索片段数量",
+            "metric_id": "M-RETR-01",
+            "name": "检索片段数",
+            "role": "independent",
+            "scale": "count",
+            "unit": "段"
+          }
+        ],
+        "method_chapter_binding": "037_method_chapter_draft",
+        "outcome": {
+          "annotation_protocol_id": "",
+          "direction_of_improvement": "decrease",
+          "measurement": "人工标注每百句事实错误句数除以总句数",
+          "metric_id": "M-FACT-ERR",
+          "name": "事实性错误率",
+          "requires_human_annotation": false,
+          "scale": "continuous",
+          "unit": "比例"
+        },
+        "pilot_binding": "034_pilot_experiment",
+        "planned_n": 400,
+        "power": 0.8,
+        "rationale": "该子问题直接对应主问题中的事实性维度，且存在明确的对照条件与可量化结局。",
+        "requires_human_annotation": false,
+        "role": "primary",
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ1",
+        "test_method": "配对 t 检验（差值均值）",
+        "text": "检索增强相对无检索基线是否降低长文本生成中的事实性错误率？"
+      },
+      {
+        "alpha": 0.05,
+        "annotation_protocol_id": "AP-V2-CITATION",
+        "approval_gate": "038_design_approval",
+        "collection_method": "双标注员独立判定，第三人仲裁分歧",
+        "comparator": "无检索基线（不提供可引用片段）",
+        "controlled_variables": [
+          {
+            "description": "统一引用格式要求",
+            "metric_id": "M-STYLE-01",
+            "name": "引用风格约束",
+            "role": "controlled",
+            "scale": "categorical",
+            "unit": "风格编号"
+          },
+          {
+            "description": "固定同一检索库版本",
+            "metric_id": "M-INDEX-01",
+            "name": "检索库快照",
+            "role": "controlled",
+            "scale": "categorical",
+            "unit": "快照号"
+          }
+        ],
+        "data_source": "自建评测集：带文献标注的引用核验样本",
+        "dependent_variables": [
+          {
+            "description": "可回溯到真实文献的引用句占比",
+            "metric_id": "M-CITE-VER",
+            "name": "引用可核验比例",
+            "role": "dependent",
+            "scale": "binary",
+            "unit": "比例"
+          }
+        ],
+        "design_steps": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "direction": "one_sided_greater",
+        "effect": {
+          "baseline": 0.3,
+          "expected": 0.42,
+          "kind": "proportion_difference",
+          "margin": 0.0,
+          "variance": 0.0
+        },
+        "family": "F-EFFECT",
+        "independent_variables": [
+          {
+            "description": "检索增强与无检索基线",
+            "metric_id": "M-COND-01",
+            "name": "生成条件",
+            "role": "independent",
+            "scale": "categorical",
+            "unit": "条件编码"
+          }
+        ],
+        "method_chapter_binding": "037_method_chapter_draft",
+        "outcome": {
+          "annotation_protocol_id": "AP-V2-CITATION",
+          "direction_of_improvement": "increase",
+          "measurement": "逐条引用由标注员判定能否回溯到真实文献",
+          "metric_id": "M-CITE-VER",
+          "name": "引用可核验比例",
+          "requires_human_annotation": true,
+          "scale": "binary",
+          "unit": "比例"
+        },
+        "pilot_binding": "034_pilot_experiment",
+        "planned_n": 600,
+        "power": 0.8,
+        "rationale": "该子问题对应主问题的可核验性维度，结局为二分类比例且依赖人工判定，需要标注规范闭环。",
+        "requires_human_annotation": true,
+        "role": "primary",
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ2",
+        "test_method": "两比例 z 检验 / McNemar（成对）",
+        "text": "检索增强相对无检索基线是否提升生成文本中可被文献佐证的引用比例？"
+      },
+      {
+        "alpha": 0.05,
+        "annotation_protocol_id": "",
+        "approval_gate": "038_design_approval",
+        "collection_method": "同一时段交替发送请求以抵消负载漂移",
+        "comparator": "无检索基线时延加上非劣效裕度",
+        "controlled_variables": [
+          {
+            "description": "固定并发请求数",
+            "metric_id": "M-CONC-01",
+            "name": "并发度",
+            "role": "controlled",
+            "scale": "count",
+            "unit": "路"
+          },
+          {
+            "description": "固定推理硬件",
+            "metric_id": "M-HW-01",
+            "name": "硬件型号",
+            "role": "controlled",
+            "scale": "categorical",
+            "unit": "型号"
+          }
+        ],
+        "data_source": "压测日志：同并发度下的成对请求记录",
+        "dependent_variables": [
+          {
+            "description": "从请求到完整响应的墙钟时间",
+            "metric_id": "M-LATENCY",
+            "name": "端到端响应时延",
+            "role": "dependent",
+            "scale": "continuous",
+            "unit": "秒"
+          }
+        ],
+        "design_steps": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "direction": "noninferiority",
+        "effect": {
+          "baseline": 2.4,
+          "expected": 2.5,
+          "kind": "mean_difference",
+          "margin": 0.5,
+          "variance": 0.36
+        },
+        "family": "F-SAFETY",
+        "independent_variables": [
+          {
+            "description": "检索增强与无检索基线",
+            "metric_id": "M-COND-01",
+            "name": "生成条件",
+            "role": "independent",
+            "scale": "categorical",
+            "unit": "条件编码"
+          }
+        ],
+        "method_chapter_binding": "037_method_chapter_draft",
+        "outcome": {
+          "annotation_protocol_id": "",
+          "direction_of_improvement": "decrease",
+          "measurement": "服务端埋点记录墙钟时间并取中位数",
+          "metric_id": "M-LATENCY",
+          "name": "端到端响应时延",
+          "requires_human_annotation": false,
+          "scale": "continuous",
+          "unit": "秒"
+        },
+        "pilot_binding": "034_pilot_experiment",
+        "planned_n": 500,
+        "power": 0.8,
+        "rationale": "该子问题刻画可行性代价，采用非劣效方向并显式给出裕度，避免只检验均值相等。",
+        "requires_human_annotation": false,
+        "role": "secondary",
+        "sidedness": "one_sided",
+        "subquestion_id": "SQ3",
+        "test_method": "非劣效单侧置信区间（TOST 变体）",
+        "text": "引入检索增强后，端到端响应时延是否仍不劣于基线加预设裕度？"
+      }
+    ],
+    "synthetic": true
+  },
+  "design_step_labels": {
+    "26": "operationalization",
+    "27": "metric_definition",
+    "28": "condition_design",
+    "29": "data_source_design",
+    "30": "power_analysis",
+    "31": "annotation_protocol_v1",
+    "32": "interannotator_pilot",
+    "33": "annotation_protocol_v2",
+    "34": "pilot_experiment",
+    "35": "failure_point_log",
+    "36": "design_revision",
+    "37": "method_chapter_draft",
+    "38": "design_approval"
+  },
+  "directionality_checks": [
+    {
+      "complementarity_ok": true,
+      "direction": "one_sided_less",
+      "h0_operator": "≥",
+      "h1_operator": "<",
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": [],
+      "sidedness": "one_sided",
+      "subquestion_id": "SQ1",
+      "symbolic_h0_has_operator": true,
+      "symbolic_h1_has_operator": true
+    },
+    {
+      "complementarity_ok": true,
+      "direction": "one_sided_greater",
+      "h0_operator": "≤",
+      "h1_operator": ">",
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": [],
+      "sidedness": "one_sided",
+      "subquestion_id": "SQ2",
+      "symbolic_h0_has_operator": true,
+      "symbolic_h1_has_operator": true
+    },
+    {
+      "complementarity_ok": true,
+      "direction": "noninferiority",
+      "h0_operator": "≤",
+      "h1_operator": ">",
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": [],
+      "sidedness": "one_sided",
+      "subquestion_id": "SQ3",
+      "symbolic_h0_has_operator": true,
+      "symbolic_h1_has_operator": true
+    }
+  ],
+  "families": [
+    {
+      "bonferroni_alpha": 0.025,
+      "correction": "holm",
+      "family_alpha": 0.05,
+      "family_id": "FAM-01",
+      "holm_thresholds": [
+        0.025,
+        0.05
+      ],
+      "member_count": 2,
+      "member_ids": [
+        "H1",
+        "H2"
+      ],
+      "per_hypothesis_alpha": 0.025,
+      "sidak_alpha": 0.025320565519103666,
+      "source_family": "F-EFFECT"
+    },
+    {
+      "bonferroni_alpha": 0.05,
+      "correction": "holm",
+      "family_alpha": 0.05,
+      "family_id": "FAM-02",
+      "holm_thresholds": [
+        0.05
+      ],
+      "member_count": 1,
+      "member_ids": [
+        "H3"
+      ],
+      "per_hypothesis_alpha": 0.05,
+      "sidak_alpha": 0.050000000000000044,
+      "source_family": "F-SAFETY"
+    }
+  ],
+  "generated_at": "2026-12-27T04:56:22+00:00",
+  "multiple_correction": {
+    "bonferroni_alphas": [
+      0.025,
+      0.05
+    ],
+    "family_count": 2,
+    "holm_threshold_lengths": [
+      2,
+      1
+    ],
+    "per_family_alpha": [
+      0.025,
+      0.05
+    ],
+    "reference_bh_adjusted": [
+      0.04,
+      0.04,
+      0.04,
+      0.04
+    ],
+    "reference_holm_adjusted": [
+      0.04,
+      0.06,
+      0.06,
+      0.06
+    ],
+    "sidak_alphas": [
+      0.02532057,
+      0.05
+    ],
+    "total_hypotheses": 3
+  },
+  "near_duplicates": [],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "operator_table": {
+    "equivalence": {
+      "h0": "≥",
+      "h1": "<",
+      "sidedness": "two_sided"
+    },
+    "noninferiority": {
+      "h0": "≤",
+      "h1": ">",
+      "sidedness": "one_sided"
+    },
+    "one_sided_greater": {
+      "h0": "≤",
+      "h1": ">",
+      "sidedness": "one_sided"
+    },
+    "one_sided_less": {
+      "h0": "≥",
+      "h1": "<",
+      "sidedness": "one_sided"
+    },
+    "two_sided": {
+      "h0": "=",
+      "h1": "≠",
+      "sidedness": "two_sided"
+    }
+  },
+  "reference_date": "2026-11-15",
+  "slug": "subquestions_hypotheses",
+  "spec_acceptance": "每个子问题有方向性假设；假设可被 026-038 的设计检验",
+  "spec_duty": "拆 2-3 个子问题，对应可检验假设 H0/H1",
+  "step": 7,
+  "summary": {
+    "all_bindings_complete": true,
+    "all_directionality_pass": true,
+    "all_have_h0_h1": true,
+    "all_testable": true,
+    "bijective": true,
+    "directions": [
+      "noninferiority",
+      "one_sided_greater",
+      "one_sided_less"
+    ],
+    "family_count": 2,
+    "hypothesis_count": 3,
+    "mean_testability_score": 1.0,
+    "near_duplicate_pairs": 0,
+    "one_sided_count": 3,
+    "subquestion_count": 3,
+    "testable_count": 3
+  },
+  "synthetic": true,
+  "testability_reports": [
+    {
+      "applicable_count": 10,
+      "design_steps_declared": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "hypothesis_id": "H1",
+      "passed_count": 10,
+      "passed_weight": 11.5,
+      "required_failures": [],
+      "rule_results": [
+        {
+          "applicable": true,
+          "design_steps": [
+            26
+          ],
+          "label": "变量操作化齐备",
+          "passed": true,
+          "reason": "自变量/因变量齐备且均可测量",
+          "rule_id": "R01",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            27
+          ],
+          "label": "结局指标已定义",
+          "passed": true,
+          "reason": "结局指标编号与量表齐备",
+          "rule_id": "R02",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            28
+          ],
+          "label": "对照条件已声明",
+          "passed": true,
+          "reason": "对照条件已声明",
+          "rule_id": "R03",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            29
+          ],
+          "label": "数据来源与采集已声明",
+          "passed": true,
+          "reason": "数据来源与采集方式齐备",
+          "rule_id": "R04",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            30
+          ],
+          "label": "样本量满足功效",
+          "passed": true,
+          "reason": "功效所需样本量约 49.46/组，计划 400，满足",
+          "rule_id": "R05",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": false,
+          "design_steps": [
+            31,
+            32,
+            33
+          ],
+          "label": "人工标注规范闭环",
+          "passed": true,
+          "reason": "结局不依赖人工标注，规则不适用",
+          "rule_id": "R06",
+          "severity": "conditional",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            34,
+            35,
+            36
+          ],
+          "label": "预实验与失败点闭环",
+          "passed": true,
+          "reason": "预实验/失败点/设计修订已绑定",
+          "rule_id": "R07",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            37,
+            38
+          ],
+          "label": "方法章节与审批闸门",
+          "passed": true,
+          "reason": "方法章节与设计审批闸门已绑定",
+          "rule_id": "R08",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [],
+          "label": "H0/H1 形式互补",
+          "passed": true,
+          "reason": "H0/H1 形式互补且方向一致",
+          "rule_id": "R09",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "label": "设计步骤覆盖 026-038",
+          "passed": true,
+          "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+          "rule_id": "R10",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [],
+          "label": "族系与多重校正编号",
+          "passed": true,
+          "reason": "族系编号与 α 分配齐备",
+          "rule_id": "R11",
+          "severity": "required",
+          "weight": 1.0
+        }
+      ],
+      "score": 1.0,
+      "subquestion_id": "SQ1",
+      "threshold": 1.0,
+      "total_weight": 11.5,
+      "verdict": "testable"
+    },
+    {
+      "applicable_count": 11,
+      "design_steps_declared": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "hypothesis_id": "H2",
+      "passed_count": 11,
+      "passed_weight": 12.5,
+      "required_failures": [],
+      "rule_results": [
+        {
+          "applicable": true,
+          "design_steps": [
+            26
+          ],
+          "label": "变量操作化齐备",
+          "passed": true,
+          "reason": "自变量/因变量齐备且均可测量",
+          "rule_id": "R01",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            27
+          ],
+          "label": "结局指标已定义",
+          "passed": true,
+          "reason": "结局指标编号与量表齐备",
+          "rule_id": "R02",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            28
+          ],
+          "label": "对照条件已声明",
+          "passed": true,
+          "reason": "对照条件已声明",
+          "rule_id": "R03",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            29
+          ],
+          "label": "数据来源与采集已声明",
+          "passed": true,
+          "reason": "数据来源与采集方式齐备",
+          "rule_id": "R04",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            30
+          ],
+          "label": "样本量满足功效",
+          "passed": true,
+          "reason": "功效所需样本量约 196.79/组，计划 600，满足",
+          "rule_id": "R05",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            31,
+            32,
+            33
+          ],
+          "label": "人工标注规范闭环",
+          "passed": true,
+          "reason": "标注规范与 031-033 已绑定",
+          "rule_id": "R06",
+          "severity": "conditional",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            34,
+            35,
+            36
+          ],
+          "label": "预实验与失败点闭环",
+          "passed": true,
+          "reason": "预实验/失败点/设计修订已绑定",
+          "rule_id": "R07",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            37,
+            38
+          ],
+          "label": "方法章节与审批闸门",
+          "passed": true,
+          "reason": "方法章节与设计审批闸门已绑定",
+          "rule_id": "R08",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [],
+          "label": "H0/H1 形式互补",
+          "passed": true,
+          "reason": "H0/H1 形式互补且方向一致",
+          "rule_id": "R09",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "label": "设计步骤覆盖 026-038",
+          "passed": true,
+          "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+          "rule_id": "R10",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [],
+          "label": "族系与多重校正编号",
+          "passed": true,
+          "reason": "族系编号与 α 分配齐备",
+          "rule_id": "R11",
+          "severity": "required",
+          "weight": 1.0
+        }
+      ],
+      "score": 1.0,
+      "subquestion_id": "SQ2",
+      "threshold": 1.0,
+      "total_weight": 12.5,
+      "verdict": "testable"
+    },
+    {
+      "applicable_count": 10,
+      "design_steps_declared": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "hypothesis_id": "H3",
+      "passed_count": 10,
+      "passed_weight": 11.5,
+      "required_failures": [],
+      "rule_results": [
+        {
+          "applicable": true,
+          "design_steps": [
+            26
+          ],
+          "label": "变量操作化齐备",
+          "passed": true,
+          "reason": "自变量/因变量齐备且均可测量",
+          "rule_id": "R01",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            27
+          ],
+          "label": "结局指标已定义",
+          "passed": true,
+          "reason": "结局指标编号与量表齐备",
+          "rule_id": "R02",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            28
+          ],
+          "label": "对照条件已声明",
+          "passed": true,
+          "reason": "对照条件已声明",
+          "rule_id": "R03",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            29
+          ],
+          "label": "数据来源与采集已声明",
+          "passed": true,
+          "reason": "数据来源与采集方式齐备",
+          "rule_id": "R04",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            30
+          ],
+          "label": "样本量满足功效",
+          "passed": true,
+          "reason": "功效所需样本量约 445.14/组，计划 500，满足",
+          "rule_id": "R05",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": false,
+          "design_steps": [
+            31,
+            32,
+            33
+          ],
+          "label": "人工标注规范闭环",
+          "passed": true,
+          "reason": "结局不依赖人工标注，规则不适用",
+          "rule_id": "R06",
+          "severity": "conditional",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            34,
+            35,
+            36
+          ],
+          "label": "预实验与失败点闭环",
+          "passed": true,
+          "reason": "预实验/失败点/设计修订已绑定",
+          "rule_id": "R07",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            37,
+            38
+          ],
+          "label": "方法章节与审批闸门",
+          "passed": true,
+          "reason": "方法章节与设计审批闸门已绑定",
+          "rule_id": "R08",
+          "severity": "required",
+          "weight": 1.0
+        },
+        {
+          "applicable": true,
+          "design_steps": [],
+          "label": "H0/H1 形式互补",
+          "passed": true,
+          "reason": "H0/H1 形式互补且方向一致",
+          "rule_id": "R09",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "label": "设计步骤覆盖 026-038",
+          "passed": true,
+          "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+          "rule_id": "R10",
+          "severity": "required",
+          "weight": 1.5
+        },
+        {
+          "applicable": true,
+          "design_steps": [],
+          "label": "族系与多重校正编号",
+          "passed": true,
+          "reason": "族系编号与 α 分配齐备",
+          "rule_id": "R11",
+          "severity": "required",
+          "weight": 1.0
+        }
+      ],
+      "score": 1.0,
+      "subquestion_id": "SQ3",
+      "threshold": 1.0,
+      "total_weight": 11.5,
+      "verdict": "testable"
+    }
+  ],
+  "variable_bindings": [
+    {
+      "all_dv_measurable": true,
+      "all_iv_measurable": true,
+      "binding_complete": true,
+      "controlled_names": [
+        "基座模型版本",
+        "解码温度",
+        "提示模板"
+      ],
+      "dependent_names": [
+        "事实性错误率"
+      ],
+      "hypothesis_id": "H1",
+      "independent_names": [
+        "生成条件",
+        "检索片段数"
+      ],
+      "issues": [],
+      "outcome_measurable": true,
+      "outcome_metric_id": "M-FACT-ERR",
+      "outcome_name": "事实性错误率",
+      "outcome_scale": "continuous",
+      "subquestion_id": "SQ1"
+    },
+    {
+      "all_dv_measurable": true,
+      "all_iv_measurable": true,
+      "binding_complete": true,
+      "controlled_names": [
+        "引用风格约束",
+        "检索库快照"
+      ],
+      "dependent_names": [
+        "引用可核验比例"
+      ],
+      "hypothesis_id": "H2",
+      "independent_names": [
+        "生成条件"
+      ],
+      "issues": [],
+      "outcome_measurable": true,
+      "outcome_metric_id": "M-CITE-VER",
+      "outcome_name": "引用可核验比例",
+      "outcome_scale": "binary",
+      "subquestion_id": "SQ2"
+    },
+    {
+      "all_dv_measurable": true,
+      "all_iv_measurable": true,
+      "binding_complete": true,
+      "controlled_names": [
+        "并发度",
+        "硬件型号"
+      ],
+      "dependent_names": [
+        "端到端响应时延"
+      ],
+      "hypothesis_id": "H3",
+      "independent_names": [
+        "生成条件"
+      ],
+      "issues": [],
+      "outcome_measurable": true,
+      "outcome_metric_id": "M-LATENCY",
+      "outcome_name": "端到端响应时延",
+      "outcome_scale": "continuous",
+      "subquestion_id": "SQ3"
+    }
+  ]
+}

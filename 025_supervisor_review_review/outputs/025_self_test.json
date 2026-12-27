@@ -1,0 +1,1166 @@
+{
+  "cases": [
+    {
+      "actual": "supervisor_review_review",
+      "expected": "supervisor_review_review",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "025_review_notes.md",
+      "expected": "025_review_notes.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "severity_levels_len",
+      "passed": true
+    },
+    {
+      "actual": [
+        "pending",
+        "acknowledged",
+        "resolved"
+      ],
+      "expected": [
+        "pending",
+        "acknowledged",
+        "resolved"
+      ],
+      "name": "statuses_tuple",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_ws",
+      "passed": true
+    },
+    {
+      "actual": "Cafe",
+      "expected": "Cafe",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": "study x",
+      "expected": "study x",
+      "name": "normalize_title_stable",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a430d84680aabd0b",
+      "expected": "a430d84680aabd0b",
+      "name": "fnv_stable",
+      "passed": true
+    },
+    {
+      "actual": "de4d85865b464156",
+      "expected": "de4d85865b464156",
+      "name": "title_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": "ct-001",
+      "expected": "ct-001",
+      "name": "normalize_id",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "fingerprint_id_len",
+      "passed": true
+    },
+    {
+      "actual": "e726b1190547",
+      "expected": "e726b1190547",
+      "name": "fingerprint_id_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_id_distinct",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-01",
+      "expected": "2025-03-01",
+      "name": "date_month",
+      "passed": true
+    },
+    {
+      "actual": "2025-01-01",
+      "expected": "2025-01-01",
+      "name": "date_year",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_cn",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_datetime",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        "2026-10-20"
+      ],
+      "expected": [
+        true,
+        "2026-10-20"
+      ],
+      "name": "valid_past_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        false,
+        ""
+      ],
+      "expected": [
+        false,
+        ""
+      ],
+      "name": "valid_past_future_reject",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "valid_date_iso_bad",
+      "passed": true
+    },
+    {
+      "actual": "acknowledged",
+      "expected": "acknowledged",
+      "name": "transition_pending_ack",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "transition_ack_resolve",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_illegal_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "terminal_rejects_ack",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "terminal_rejects_resolve",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_terminal_resolved",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_terminal_pending",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "replay_full_final",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "replay_full_log_len",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "replay_empty_final",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "confirm_complete",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "confirm_missing_approver",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "confirm_missing_approver_reasons",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "confirm_false_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_root_resolved_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_root_resolved_bad",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "detect_unresolved_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "replay_comment_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "replay_comment_terminal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "replay_comment_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_closed_resolved",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_closed_pending",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "severity_weight_blocker",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "severity_counts_blocker",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "severity_counts_major",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "status_counts_resolved",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "count_unclosed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "unclosed_comments_len",
+      "passed": true
+    },
+    {
+      "actual": 9.0,
+      "expected": 9.0,
+      "name": "severity_weight_sum",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "severity_load_all_blocker",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "severity_load_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "severity_load_bounded",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "completeness_resolved_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "completeness_confirmed_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "completeness_score",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bindings_clean",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bindings_bad_section_detects",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bindings_bad_citation_detects",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "comment_schema_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "comment_schema_bad_status",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "root_schema_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RC-1"
+      ],
+      "expected": [
+        "RC-1"
+      ],
+      "name": "comments_for_root_intersection",
+      "passed": true
+    },
+    {
+      "actual": "P1",
+      "expected": "P1",
+      "name": "priority_blocker_link",
+      "passed": true
+    },
+    {
+      "actual": "P3",
+      "expected": "P3",
+      "name": "priority_no_link_default",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "build_agenda_count",
+      "passed": true
+    },
+    {
+      "actual": "P2",
+      "expected": "P2",
+      "name": "build_agenda_priority_p2",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_agenda_id_prefix",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedup_exact_kept",
+      "passed": true
+    },
+    {
+      "actual": "duplicate_source_id",
+      "expected": "duplicate_source_id",
+      "name": "dedup_exact_removed_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dedup_exact_merged_sources",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dedup_fuzzy_merges",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dedup_fuzzy_conserves",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_holds",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "conservation_expected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_detects_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ct-z"
+      ],
+      "expected": [
+        "ct-z"
+      ],
+      "name": "conservation_missing_list",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ct-b",
+        "ct-f"
+      ],
+      "expected": [
+        "ct-b",
+        "ct-f"
+      ],
+      "name": "unresolved_ids_of",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "session_schema_no_errors",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "stats_comment_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "stats_agenda_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "stats_unresolved_root_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "citation_refs": [
+          "REF-1"
+        ],
+        "comment": "需明确矛盾根源口径",
+        "created_at": "",
+        "date": "2026-10-21",
+        "id": "RC-1",
+        "reviewer": "审阅人甲",
+        "section": "矛盾",
+        "severity": "blocker",
+        "status": "resolved",
+        "suggestion": "补充纳入标准对照表",
+        "transitions": [
+          "acknowledge",
+          "resolve"
+        ]
+      },
+      "expected": {
+        "citation_refs": [
+          "REF-1"
+        ],
+        "comment": "需明确矛盾根源口径",
+        "created_at": "",
+        "date": "2026-10-21",
+        "id": "RC-1",
+        "reviewer": "审阅人甲",
+        "section": "矛盾",
+        "severity": "blocker",
+        "status": "resolved",
+        "suggestion": "补充纳入标准对照表",
+        "transitions": [
+          "acknowledge",
+          "resolve"
+        ]
+      },
+      "name": "roundtrip_comment",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confirmed": true,
+        "confirmed_at": "2026-10-20",
+        "confirmed_by": "审阅人甲",
+        "contradiction_id": "CT-G",
+        "description": "样本选取口径不一致",
+        "related_citations": [
+          "REF-1"
+        ],
+        "root_id": "CR-G",
+        "source_section": "矛盾",
+        "understanding": "来自不同纳入标准"
+      },
+      "expected": {
+        "confirmed": true,
+        "confirmed_at": "2026-10-20",
+        "confirmed_by": "审阅人甲",
+        "contradiction_id": "CT-G",
+        "description": "样本选取口径不一致",
+        "related_citations": [
+          "REF-1"
+        ],
+        "root_id": "CR-G",
+        "source_section": "矛盾",
+        "understanding": "来自不同纳入标准"
+      },
+      "name": "roundtrip_root",
+      "passed": true
+    },
+    {
+      "actual": {
+        "agenda_id": "AG-075-512bad107d",
+        "created_at": "2026-11-15T00:00:00",
+        "dedup_key": "测量工具版本不同",
+        "linked_comment_ids": [
+          "RC-2"
+        ],
+        "priority": "P2",
+        "rationale": "矛盾根源 ct-b 的导师理解确认未闭环（确认人为空、确认日期为空）；关联评审意见 1 条，其中未闭环 1 条；按验收要求进入 075 讨论议程",
+        "source_contradiction_id": "ct-b",
+        "source_contradiction_ids": [
+          "ct-b"
+        ],
+        "title": "测量工具版本不同"
+      },
+      "expected": {
+        "agenda_id": "AG-075-512bad107d",
+        "created_at": "2026-11-15T00:00:00",
+        "dedup_key": "测量工具版本不同",
+        "linked_comment_ids": [
+          "RC-2"
+        ],
+        "priority": "P2",
+        "rationale": "矛盾根源 ct-b 的导师理解确认未闭环（确认人为空、确认日期为空）；关联评审意见 1 条，其中未闭环 1 条；按验收要求进入 075 讨论议程",
+        "source_contradiction_id": "ct-b",
+        "source_contradiction_ids": [
+          "ct-b"
+        ],
+        "title": "测量工具版本不同"
+      },
+      "name": "roundtrip_agenda",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "m",
+        "path": "p",
+        "severity": "error"
+      },
+      "expected": {
+        "message": "m",
+        "path": "p",
+        "severity": "error"
+      },
+      "name": "roundtrip_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "agenda_count": 2,
+        "by_severity": {
+          "blocker": 1,
+          "major": 1,
+          "minor": 1,
+          "suggestion": 0
+        },
+        "by_status": {
+          "acknowledged": 1,
+          "pending": 1,
+          "resolved": 1
+        },
+        "comment_count": 3,
+        "completeness_score": 0.333333,
+        "confirmed_ratio": 0.333333,
+        "confirmed_root_count": 1,
+        "resolved_ratio": 0.333333,
+        "root_count": 3,
+        "unclosed_comment_count": 2,
+        "unresolved_root_count": 2
+      },
+      "expected": {
+        "agenda_count": 2,
+        "by_severity": {
+          "blocker": 1,
+          "major": 1,
+          "minor": 1,
+          "suggestion": 0
+        },
+        "by_status": {
+          "acknowledged": 1,
+          "pending": 1,
+          "resolved": 1
+        },
+        "comment_count": 3,
+        "completeness_score": 0.333333,
+        "confirmed_ratio": 0.333333,
+        "confirmed_root_count": 1,
+        "resolved_ratio": 0.333333,
+        "root_count": 3,
+        "unclosed_comment_count": 2,
+        "unresolved_root_count": 2
+      },
+      "name": "roundtrip_stats",
+      "passed": true
+    },
+    {
+      "actual": {
+        "agenda_items": [
+          {
+            "agenda_id": "AG-075-512bad107d",
+            "created_at": "2026-11-15T00:00:00",
+            "dedup_key": "测量工具版本不同",
+            "linked_comment_ids": [
+              "RC-2"
+            ],
+            "priority": "P2",
+            "rationale": "矛盾根源 ct-b 的导师理解确认未闭环（确认人为空、确认日期为空）；关联评审意见 1 条，其中未闭环 1 条；按验收要求进入 075 讨论议程",
+            "source_contradiction_id": "ct-b",
+            "source_contradiction_ids": [
+              "ct-b"
+            ],
+            "title": "测量工具版本不同"
+          },
+          {
+            "agenda_id": "AG-075-35c5c64298",
+            "created_at": "2026-11-15T00:00:00",
+            "dedup_key": "随访时长不同",
+            "linked_comment_ids": [
+              "RC-3"
+            ],
+            "priority": "P3",
+            "rationale": "矛盾根源 ct-f 的导师理解确认未闭环（confirmed 布尔为假）；关联评审意见 1 条，其中未闭环 1 条；按验收要求进入 075 讨论议程",
+            "source_contradiction_id": "ct-f",
+            "source_contradiction_ids": [
+              "ct-f"
+            ],
+            "title": "随访时长不同"
+          }
+        ],
+        "citations": [
+          "REF-1",
+          "REF-2",
+          "REF-3",
+          "REF-4",
+          "REF-5"
+        ],
+        "comments": [
+          {
+            "citation_refs": [
+              "REF-1"
+            ],
+            "comment": "需明确矛盾根源口径",
+            "created_at": "",
+            "date": "2026-10-21",
+            "id": "RC-1",
+            "reviewer": "审阅人甲",
+            "section": "矛盾",
+            "severity": "blocker",
+            "status": "resolved",
+            "suggestion": "补充纳入标准对照表",
+            "transitions": [
+              "acknowledge",
+              "resolve"
+            ]
+          },
+          {
+            "citation_refs": [
+              "REF-2"
+            ],
+            "comment": "共识段引用不全",
+            "created_at": "",
+            "date": "2026-10-21",
+            "id": "RC-2",
+            "reviewer": "审阅人甲",
+            "section": "共识",
+            "severity": "major",
+            "status": "pending",
+            "suggestion": "补充两篇原始文献",
+            "transitions": []
+          },
+          {
+            "citation_refs": [
+              "REF-3"
+            ],
+            "comment": "空白论述偏短",
+            "created_at": "",
+            "date": "2026-10-22",
+            "id": "RC-3",
+            "reviewer": "审阅人乙",
+            "section": "空白",
+            "severity": "minor",
+            "status": "acknowledged",
+            "suggestion": "扩写一段",
+            "transitions": [
+              "acknowledge"
+            ]
+          }
+        ],
+        "config": {
+          "k": "v"
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "review_date": "2026-10-22",
+        "review_draft_ref": "024_review_draft.md",
+        "reviewer": "审阅人甲",
+        "roots": [
+          {
+            "confirmed": true,
+            "confirmed_at": "2026-10-20",
+            "confirmed_by": "审阅人甲",
+            "contradiction_id": "CT-G",
+            "description": "样本选取口径不一致",
+            "related_citations": [
+              "REF-1"
+            ],
+            "root_id": "CR-G",
+            "source_section": "矛盾",
+            "understanding": "来自不同纳入标准"
+          },
+          {
+            "confirmed": true,
+            "confirmed_at": "",
+            "confirmed_by": "",
+            "contradiction_id": "CT-B",
+            "description": "测量工具版本不同",
+            "related_citations": [
+              "REF-2"
+            ],
+            "root_id": "CR-B",
+            "source_section": "矛盾",
+            "understanding": "仪器校准差异"
+          },
+          {
+            "confirmed": false,
+            "confirmed_at": "2026-10-20",
+            "confirmed_by": "审阅人甲",
+            "contradiction_id": "CT-F",
+            "description": "随访时长不同",
+            "related_citations": [
+              "REF-3"
+            ],
+            "root_id": "CR-F",
+            "source_section": "方法",
+            "understanding": "删失处理差异"
+          }
+        ],
+        "sections": [
+          "问题",
+          "共识",
+          "矛盾",
+          "空白",
+          "方法"
+        ],
+        "session_id": "SESS-025-01",
+        "synthetic": true
+      },
+      "expected": {
+        "agenda_items": [
+          {
+            "agenda_id": "AG-075-512bad107d",
+            "created_at": "2026-11-15T00:00:00",
+            "dedup_key": "测量工具版本不同",
+            "linked_comment_ids": [
+              "RC-2"
+            ],
+            "priority": "P2",
+            "rationale": "矛盾根源 ct-b 的导师理解确认未闭环（确认人为空、确认日期为空）；关联评审意见 1 条，其中未闭环 1 条；按验收要求进入 075 讨论议程",
+            "source_contradiction_id": "ct-b",
+            "source_contradiction_ids": [
+              "ct-b"
+            ],
+            "title": "测量工具版本不同"
+          },
+          {
+            "agenda_id": "AG-075-35c5c64298",
+            "created_at": "2026-11-15T00:00:00",
+            "dedup_key": "随访时长不同",
+            "linked_comment_ids": [
+              "RC-3"
+            ],
+            "priority": "P3",
+            "rationale": "矛盾根源 ct-f 的导师理解确认未闭环（confirmed 布尔为假）；关联评审意见 1 条，其中未闭环 1 条；按验收要求进入 075 讨论议程",
+            "source_contradiction_id": "ct-f",
+            "source_contradiction_ids": [
+              "ct-f"
+            ],
+            "title": "随访时长不同"
+          }
+        ],
+        "citations": [
+          "REF-1",
+          "REF-2",
+          "REF-3",
+          "REF-4",
+          "REF-5"
+        ],
+        "comments": [
+          {
+            "citation_refs": [
+              "REF-1"
+            ],
+            "comment": "需明确矛盾根源口径",
+            "created_at": "",
+            "date": "2026-10-21",
+            "id": "RC-1",
+            "reviewer": "审阅人甲",
+            "section": "矛盾",
+            "severity": "blocker",
+            "status": "resolved",
+            "suggestion": "补充纳入标准对照表",
+            "transitions": [
+              "acknowledge",
+              "resolve"
+            ]
+          },
+          {
+            "citation_refs": [
+              "REF-2"
+            ],
+            "comment": "共识段引用不全",
+            "created_at": "",
+            "date": "2026-10-21",
+            "id": "RC-2",
+            "reviewer": "审阅人甲",
+            "section": "共识",
+            "severity": "major",
+            "status": "pending",
+            "suggestion": "补充两篇原始文献",
+            "transitions": []
+          },
+          {
+            "citation_refs": [
+              "REF-3"
+            ],
+            "comment": "空白论述偏短",
+            "created_at": "",
+            "date": "2026-10-22",
+            "id": "RC-3",
+            "reviewer": "审阅人乙",
+            "section": "空白",
+            "severity": "minor",
+            "status": "acknowledged",
+            "suggestion": "扩写一段",
+            "transitions": [
+              "acknowledge"
+            ]
+          }
+        ],
+        "config": {
+          "k": "v"
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "review_date": "2026-10-22",
+        "review_draft_ref": "024_review_draft.md",
+        "reviewer": "审阅人甲",
+        "roots": [
+          {
+            "confirmed": true,
+            "confirmed_at": "2026-10-20",
+            "confirmed_by": "审阅人甲",
+            "contradiction_id": "CT-G",
+            "description": "样本选取口径不一致",
+            "related_citations": [
+              "REF-1"
+            ],
+            "root_id": "CR-G",
+            "source_section": "矛盾",
+            "understanding": "来自不同纳入标准"
+          },
+          {
+            "confirmed": true,
+            "confirmed_at": "",
+            "confirmed_by": "",
+            "contradiction_id": "CT-B",
+            "description": "测量工具版本不同",
+            "related_citations": [
+              "REF-2"
+            ],
+            "root_id": "CR-B",
+            "source_section": "矛盾",
+            "understanding": "仪器校准差异"
+          },
+          {
+            "confirmed": false,
+            "confirmed_at": "2026-10-20",
+            "confirmed_by": "审阅人甲",
+            "contradiction_id": "CT-F",
+            "description": "随访时长不同",
+            "related_citations": [
+              "REF-3"
+            ],
+            "root_id": "CR-F",
+            "source_section": "方法",
+            "understanding": "删失处理差异"
+          }
+        ],
+        "sections": [
+          "问题",
+          "共识",
+          "矛盾",
+          "空白",
+          "方法"
+        ],
+        "session_id": "SESS-025-01",
+        "synthetic": true
+      },
+      "name": "roundtrip_session",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_comment_rows_len",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_root_rows_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_root_rows_complete_flag",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_agenda_rows_len",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_transition_records_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_comment_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_agenda_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_declares_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_has_doctype",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_has_table",
+      "passed": true
+    },
+    {
+      "actual": "a&amp;b",
+      "expected": "a&amp;b",
+      "name": "html_escapes_amp",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_conserved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_replay_consistent",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-15",
+      "expected": "2026-11-15",
+      "name": "effective_config_reference",
+      "passed": true
+    }
+  ],
+  "passed": 115,
+  "total": 115
+}

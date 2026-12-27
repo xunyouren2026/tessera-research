@@ -1,0 +1,107 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 35,
+  "slug": "failure_point_log",
+  "metadata": {
+    "pilot_batch": "P-2026-11",
+    "source_hint": "034 预实验日志（合成）",
+    "reviewer": "self-test"
+  },
+  "failures": [
+    {
+      "id": "FP-0001",
+      "timestamp_utc": "2026-11-10T08:15:00Z",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_run",
+      "cause_category": "encoding",
+      "description": "CSV 导入时列编码声明与实际字节不一致导致解析中断",
+      "impact": "data_integrity",
+      "severity": "high",
+      "evidence_ref": "034_pilot_logs/run_01.csv:line_12",
+      "status": "open",
+      "blocks_downstream": true
+    },
+    {
+      "id": "FP-0002",
+      "timestamp_utc": "2026-11-10T09:40:00+00:00",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_run",
+      "cause_category": "instrument",
+      "description": "恒温槽温控探头读数间歇性跳变超出允许误差带",
+      "impact": "safety",
+      "severity": "critical",
+      "evidence_ref": "034_pilot_logs/temp_probe.log:line_77",
+      "status": "open",
+      "blocks_downstream": true
+    },
+    {
+      "id": "FP-0003",
+      "timestamp_utc": "2026-11-10T11:05:00Z",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_analysis",
+      "cause_category": "software",
+      "description": "批量脚本在空输入目录上抛出未捕获异常而非显式跳过",
+      "impact": "operational",
+      "severity": "low",
+      "evidence_ref": "034_pilot_logs/scheduler.err:line_3",
+      "status": "open",
+      "blocks_downstream": false
+    },
+    {
+      "id": "FP-0004",
+      "timestamp_utc": "2026-11-11T02:20:00Z",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_run",
+      "cause_category": "calibration",
+      "description": "天平未在读数前充分预热造成零点漂移",
+      "impact": "scientific_validity",
+      "severity": "high",
+      "evidence_ref": "034_pilot_logs/balance.txt:line_3",
+      "status": "open",
+      "blocks_downstream": false
+    },
+    {
+      "id": "FP-0005",
+      "timestamp_utc": "2026-11-11T06:00:00Z",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_setup",
+      "cause_category": "environment",
+      "description": "实验室市电瞬时波动使两台采集机重启",
+      "impact": "schedule",
+      "severity": "medium",
+      "evidence_ref": "034_pilot_logs/power.log:line_19",
+      "status": "open",
+      "blocks_downstream": false
+    },
+    {
+      "id": "FP-0006",
+      "timestamp_utc": "2026-11-11T08:45:00Z",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_report",
+      "cause_category": "data_loss",
+      "description": "本地缓存盘写满导致一批中间结果文件被截断",
+      "impact": "resource",
+      "severity": "high",
+      "evidence_ref": "034_pilot_logs/disk.log:line_44",
+      "status": "open",
+      "blocks_downstream": true
+    },
+    {
+      "id": "FP-0007",
+      "timestamp_utc": "2026-11-11T10:10:00Z",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_analysis",
+      "cause_category": "software",
+      "description": "批量脚本在空输入目录上抛出未捕获异常而非显式跳过",
+      "impact": "operational",
+      "severity": "low",
+      "evidence_ref": "034_pilot_logs/scheduler.err:line_9",
+      "status": "open",
+      "blocks_downstream": false
+    }
+  ],
+  "status_updates": [
+    {"id": "FP-0001", "target_status": "acknowledged"}
+  ]
+}

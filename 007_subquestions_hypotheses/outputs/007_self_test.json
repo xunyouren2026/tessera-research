@@ -1,0 +1,2226 @@
+{
+  "cases": [
+    {
+      "actual": "subquestions_hypotheses",
+      "expected": "subquestions_hypotheses",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "007_hypotheses.json",
+      "expected": "007_hypotheses.json",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "project_root_contains_module",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "jaccard_partial",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_same",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_whitespace_folds",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021048517796,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.9599639845400545,
+      "expected": 1.9599639845400545,
+      "name": "normal_ppf_975",
+      "passed": true
+    },
+    {
+      "actual": 0.8416212335729141,
+      "expected": 0.8416212335729141,
+      "name": "normal_ppf_80",
+      "passed": true
+    },
+    {
+      "actual": 1.6448536269514715,
+      "expected": 1.6448536269514715,
+      "name": "normal_ppf_95",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_ppf_bad_domain",
+      "passed": true
+    },
+    {
+      "actual": 15.697759468698182,
+      "expected": 15.697759468698182,
+      "name": "min_n_mean_two_sided",
+      "passed": true
+    },
+    {
+      "actual": 49.460457856158094,
+      "expected": 49.460457856158094,
+      "name": "min_n_mean_one_sided",
+      "passed": true
+    },
+    {
+      "actual": 155.574998744345,
+      "expected": 155.574998744345,
+      "name": "min_n_prop_one_sided",
+      "passed": true
+    },
+    {
+      "actual": 197.65523953011163,
+      "expected": 197.65523953011163,
+      "name": "min_n_prop_two_sided",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "min_n_bad_effect",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "z_alpha_one_sided_lower_than_two",
+      "passed": true
+    },
+    {
+      "actual": "one_sided_greater",
+      "expected": "one_sided_greater",
+      "name": "dir_alias_positive",
+      "passed": true
+    },
+    {
+      "actual": "noninferiority",
+      "expected": "noninferiority",
+      "name": "dir_alias_noninferiority",
+      "passed": true
+    },
+    {
+      "actual": "two_sided",
+      "expected": "two_sided",
+      "name": "dir_alias_two_sided",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dir_reject_unknown",
+      "passed": true
+    },
+    {
+      "actual": "one_sided",
+      "expected": "one_sided",
+      "name": "sidedness_one",
+      "passed": true
+    },
+    {
+      "actual": "two_sided",
+      "expected": "two_sided",
+      "name": "sidedness_two",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "complement_gt_le",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "complement_neq_eq",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "complement_bad_pair",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_margin_required",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_margin_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.04,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "expected": [
+        0.04,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "name": "holm_reference",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.04,
+        0.04,
+        0.04,
+        0.04
+      ],
+      "expected": [
+        0.04,
+        0.04,
+        0.04,
+        0.04
+      ],
+      "name": "bh_reference",
+      "passed": true
+    },
+    {
+      "actual": 0.0125,
+      "expected": 0.0125,
+      "name": "bonferroni_alpha",
+      "passed": true
+    },
+    {
+      "actual": 0.012741455098566168,
+      "expected": 0.012741455098566168,
+      "name": "sidak_alpha",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "holm_thresholds_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "holm_thresholds_sorted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sidak_greater_than_bonferroni",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_full",
+      "passed": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "coverage_partial",
+      "passed": true
+    },
+    {
+      "actual": [
+        28,
+        29
+      ],
+      "expected": [
+        28,
+        29
+      ],
+      "name": "uncovered_sorted",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "required_steps_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "annotation_steps_count",
+      "passed": true
+    },
+    {
+      "actual": "<",
+      "expected": "<",
+      "name": "formalize_h1_operator",
+      "passed": true
+    },
+    {
+      "actual": "≥",
+      "expected": "≥",
+      "name": "formalize_h0_operator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formalize_h1_has_lt",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formalize_h0_has_ge",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "directionality_passed",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "directionality_reasons_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parameter_contains_metric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "binding_complete",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "binding_issues_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "binding_outcome_measurable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "require_binding_ok",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "",
+        "metric_id": "M-C",
+        "name": "条件",
+        "role": "independent",
+        "scale": "categorical",
+        "unit": "编码"
+      },
+      "expected": {
+        "description": "",
+        "metric_id": "M-C",
+        "name": "条件",
+        "role": "independent",
+        "scale": "categorical",
+        "unit": "编码"
+      },
+      "name": "variable_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotation_protocol_id": "",
+        "direction_of_improvement": "decrease",
+        "measurement": "人工计数",
+        "metric_id": "M-DEMO",
+        "name": "错误率",
+        "requires_human_annotation": false,
+        "scale": "continuous",
+        "unit": "比例"
+      },
+      "expected": {
+        "annotation_protocol_id": "",
+        "direction_of_improvement": "decrease",
+        "measurement": "人工计数",
+        "metric_id": "M-DEMO",
+        "name": "错误率",
+        "requires_human_annotation": false,
+        "scale": "continuous",
+        "unit": "比例"
+      },
+      "name": "outcome_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "baseline": 0.2,
+        "expected": 0.14,
+        "kind": "mean_difference",
+        "margin": 0.0,
+        "variance": 0.01
+      },
+      "expected": {
+        "baseline": 0.2,
+        "expected": 0.14,
+        "kind": "mean_difference",
+        "margin": 0.0,
+        "variance": 0.01
+      },
+      "name": "effect_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alpha": 0.05,
+        "annotation_protocol_id": "",
+        "approval_gate": "",
+        "collection_method": "",
+        "comparator": "",
+        "controlled_variables": [
+          {
+            "description": "",
+            "metric_id": "M-T",
+            "name": "温度",
+            "role": "controlled",
+            "scale": "continuous",
+            "unit": "无量纲"
+          }
+        ],
+        "data_source": "",
+        "dependent_variables": [
+          {
+            "description": "",
+            "metric_id": "M-DEMO",
+            "name": "错误率",
+            "role": "dependent",
+            "scale": "continuous",
+            "unit": "比例"
+          }
+        ],
+        "design_steps": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "direction": "one_sided_less",
+        "effect": {
+          "baseline": 0.2,
+          "expected": 0.14,
+          "kind": "mean_difference",
+          "margin": 0.0,
+          "variance": 0.01
+        },
+        "family": "F-DEMO",
+        "independent_variables": [
+          {
+            "description": "",
+            "metric_id": "M-C",
+            "name": "条件",
+            "role": "independent",
+            "scale": "categorical",
+            "unit": "编码"
+          }
+        ],
+        "method_chapter_binding": "",
+        "outcome": {
+          "annotation_protocol_id": "",
+          "direction_of_improvement": "decrease",
+          "measurement": "人工计数",
+          "metric_id": "M-DEMO",
+          "name": "错误率",
+          "requires_human_annotation": false,
+          "scale": "continuous",
+          "unit": "比例"
+        },
+        "pilot_binding": "",
+        "planned_n": 200,
+        "power": 0.8,
+        "rationale": "",
+        "requires_human_annotation": false,
+        "role": "primary",
+        "sidedness": "one_sided",
+        "subquestion_id": "SQD",
+        "test_method": "",
+        "text": "检索增强是否降低错误率？"
+      },
+      "expected": {
+        "alpha": 0.05,
+        "annotation_protocol_id": "",
+        "approval_gate": "",
+        "collection_method": "",
+        "comparator": "",
+        "controlled_variables": [
+          {
+            "description": "",
+            "metric_id": "M-T",
+            "name": "温度",
+            "role": "controlled",
+            "scale": "continuous",
+            "unit": "无量纲"
+          }
+        ],
+        "data_source": "",
+        "dependent_variables": [
+          {
+            "description": "",
+            "metric_id": "M-DEMO",
+            "name": "错误率",
+            "role": "dependent",
+            "scale": "continuous",
+            "unit": "比例"
+          }
+        ],
+        "design_steps": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "direction": "one_sided_less",
+        "effect": {
+          "baseline": 0.2,
+          "expected": 0.14,
+          "kind": "mean_difference",
+          "margin": 0.0,
+          "variance": 0.01
+        },
+        "family": "F-DEMO",
+        "independent_variables": [
+          {
+            "description": "",
+            "metric_id": "M-C",
+            "name": "条件",
+            "role": "independent",
+            "scale": "categorical",
+            "unit": "编码"
+          }
+        ],
+        "method_chapter_binding": "",
+        "outcome": {
+          "annotation_protocol_id": "",
+          "direction_of_improvement": "decrease",
+          "measurement": "人工计数",
+          "metric_id": "M-DEMO",
+          "name": "错误率",
+          "requires_human_annotation": false,
+          "scale": "continuous",
+          "unit": "比例"
+        },
+        "pilot_binding": "",
+        "planned_n": 200,
+        "power": 0.8,
+        "rationale": "",
+        "requires_human_annotation": false,
+        "role": "primary",
+        "sidedness": "one_sided",
+        "subquestion_id": "SQD",
+        "test_method": "",
+        "text": "检索增强是否降低错误率？"
+      },
+      "name": "subquestion_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alpha": 0.05,
+        "alpha_allocated": 0.05,
+        "design_step_coverage": 0.0,
+        "direction": "one_sided_less",
+        "family_id": "",
+        "family_label": "",
+        "h0_operator": "≥",
+        "h0_statement": "",
+        "h0_symbolic": "",
+        "h1_operator": "<",
+        "h1_statement": "",
+        "h1_symbolic": "",
+        "hypothesis_id": "H1",
+        "margin": 0.0,
+        "parameter": "",
+        "power": 0.8,
+        "sidedness": "one_sided",
+        "subquestion_id": "SQD",
+        "test_method": "",
+        "testability_score": 0.0,
+        "testable": false
+      },
+      "expected": {
+        "alpha": 0.05,
+        "alpha_allocated": 0.05,
+        "design_step_coverage": 0.0,
+        "direction": "one_sided_less",
+        "family_id": "",
+        "family_label": "",
+        "h0_operator": "≥",
+        "h0_statement": "",
+        "h0_symbolic": "",
+        "h1_operator": "<",
+        "h1_statement": "",
+        "h1_symbolic": "",
+        "hypothesis_id": "H1",
+        "margin": 0.0,
+        "parameter": "",
+        "power": 0.8,
+        "sidedness": "one_sided",
+        "subquestion_id": "SQD",
+        "test_method": "",
+        "testability_score": 0.0,
+        "testable": false
+      },
+      "name": "hypothesis_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_dv_measurable": true,
+        "all_iv_measurable": true,
+        "binding_complete": true,
+        "controlled_names": [
+          "温度"
+        ],
+        "dependent_names": [
+          "错误率"
+        ],
+        "hypothesis_id": "H1",
+        "independent_names": [
+          "条件"
+        ],
+        "issues": [],
+        "outcome_measurable": true,
+        "outcome_metric_id": "M-DEMO",
+        "outcome_name": "错误率",
+        "outcome_scale": "continuous",
+        "subquestion_id": "SQD"
+      },
+      "expected": {
+        "all_dv_measurable": true,
+        "all_iv_measurable": true,
+        "binding_complete": true,
+        "controlled_names": [
+          "温度"
+        ],
+        "dependent_names": [
+          "错误率"
+        ],
+        "hypothesis_id": "H1",
+        "independent_names": [
+          "条件"
+        ],
+        "issues": [],
+        "outcome_measurable": true,
+        "outcome_metric_id": "M-DEMO",
+        "outcome_name": "错误率",
+        "outcome_scale": "continuous",
+        "subquestion_id": "SQD"
+      },
+      "name": "binding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "e2e_hypothesis_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_bijective",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_all_testable",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "e2e_family_count",
+      "passed": true
+    },
+    {
+      "actual": "H2",
+      "expected": "H2",
+      "name": "e2e_h2_id",
+      "passed": true
+    },
+    {
+      "actual": 0.025,
+      "expected": 0.025,
+      "name": "e2e_alpha_allocated",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_all_directionality",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_all_bindings",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bijection": {
+          "duplicate_links": [],
+          "duplicate_subquestion_ids": [],
+          "hypothesis_count": 2,
+          "hypothesis_links": [
+            "SQ1",
+            "SQ2"
+          ],
+          "is_bijective": true,
+          "missing_hypothesis_for": [],
+          "orphan_hypothesis_links": [],
+          "subquestion_count": 2,
+          "subquestion_ids": [
+            "SQ1",
+            "SQ2"
+          ]
+        },
+        "bindings": [
+          {
+            "all_dv_measurable": true,
+            "all_iv_measurable": true,
+            "binding_complete": true,
+            "controlled_names": [
+              "温度"
+            ],
+            "dependent_names": [
+              "错误率"
+            ],
+            "hypothesis_id": "H1",
+            "independent_names": [
+              "条件"
+            ],
+            "issues": [],
+            "outcome_measurable": true,
+            "outcome_metric_id": "M-DEMO",
+            "outcome_name": "错误率",
+            "outcome_scale": "continuous",
+            "subquestion_id": "SQ1"
+          },
+          {
+            "all_dv_measurable": true,
+            "all_iv_measurable": true,
+            "binding_complete": true,
+            "controlled_names": [
+              "温度"
+            ],
+            "dependent_names": [
+              "错误率"
+            ],
+            "hypothesis_id": "H2",
+            "independent_names": [
+              "条件"
+            ],
+            "issues": [],
+            "outcome_measurable": true,
+            "outcome_metric_id": "M-DEMO",
+            "outcome_name": "错误率",
+            "outcome_scale": "continuous",
+            "subquestion_id": "SQ2"
+          }
+        ],
+        "config": {
+          "alpha": 0.05,
+          "correction": "holm",
+          "family_alpha": 0.05,
+          "max_subquestions": 3,
+          "min_design_coverage": 1.0,
+          "min_subquestions": 2,
+          "near_duplicate_threshold": 0.9,
+          "power": 0.8,
+          "testability_threshold": 1.0
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "directionality_checks": [
+          {
+            "complementarity_ok": true,
+            "direction": "one_sided_less",
+            "h0_operator": "≥",
+            "h1_operator": "<",
+            "margin_ok": true,
+            "one_sided_uses_strict_inequality": true,
+            "passed": true,
+            "reasons": [],
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ1",
+            "symbolic_h0_has_operator": true,
+            "symbolic_h1_has_operator": true
+          },
+          {
+            "complementarity_ok": true,
+            "direction": "one_sided_greater",
+            "h0_operator": "≤",
+            "h1_operator": ">",
+            "margin_ok": true,
+            "one_sided_uses_strict_inequality": true,
+            "passed": true,
+            "reasons": [],
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ2",
+            "symbolic_h0_has_operator": true,
+            "symbolic_h1_has_operator": true
+          }
+        ],
+        "families": [
+          {
+            "bonferroni_alpha": 0.025,
+            "correction": "holm",
+            "family_alpha": 0.05,
+            "family_id": "FAM-01",
+            "holm_thresholds": [
+              0.025,
+              0.05
+            ],
+            "member_count": 2,
+            "member_ids": [
+              "H1",
+              "H2"
+            ],
+            "per_hypothesis_alpha": 0.025,
+            "sidak_alpha": 0.025320565519103666,
+            "source_family": "F-A"
+          }
+        ],
+        "gap_id": "",
+        "hypotheses": [
+          {
+            "alpha": 0.05,
+            "alpha_allocated": 0.025,
+            "design_step_coverage": 1.0,
+            "direction": "one_sided_less",
+            "family_id": "FAM-01",
+            "family_label": "F-A/H1a",
+            "h0_operator": "≥",
+            "h0_statement": "零假设：在 α=0.05 水平下，针对“检索增强是否降低错误率？”，所关心的效应不存在或组间差异不具统计显著性。",
+            "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) ≥ 0",
+            "h1_operator": "<",
+            "h1_statement": "备择假设（声明方向：one_sided_less）：针对“检索增强是否降低错误率？”，在 错误率 上存在与所声明方向一致的效应或组间差异。",
+            "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) < 0",
+            "hypothesis_id": "H1",
+            "margin": 0.0,
+            "parameter": "θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO)",
+            "power": 0.8,
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ1",
+            "test_method": "配对 t 检验",
+            "testability_score": 1.0,
+            "testable": true
+          },
+          {
+            "alpha": 0.05,
+            "alpha_allocated": 0.025,
+            "design_step_coverage": 1.0,
+            "direction": "one_sided_greater",
+            "family_id": "FAM-01",
+            "family_label": "F-A/H2b",
+            "h0_operator": "≤",
+            "h0_statement": "零假设：在 α=0.05 水平下，针对“检索增强是否提升可核验引用比例？”，所关心的效应不存在或组间差异不具统计显著性。",
+            "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) ≤ 0",
+            "h1_operator": ">",
+            "h1_statement": "备择假设（声明方向：one_sided_greater）：针对“检索增强是否提升可核验引用比例？”，在 错误率 上存在与所声明方向一致的效应或组间差异。",
+            "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) > 0",
+            "hypothesis_id": "H2",
+            "margin": 0.0,
+            "parameter": "θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO)",
+            "power": 0.8,
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ2",
+            "test_method": "两比例检验",
+            "testability_score": 1.0,
+            "testable": true
+          }
+        ],
+        "main_question": "主问题示例",
+        "multiple_correction": {
+          "bonferroni_alphas": [
+            0.025
+          ],
+          "family_count": 1,
+          "holm_threshold_lengths": [
+            2
+          ],
+          "per_family_alpha": [
+            0.025
+          ],
+          "reference_bh_adjusted": [
+            0.04,
+            0.04,
+            0.04,
+            0.04
+          ],
+          "reference_holm_adjusted": [
+            0.04,
+            0.06,
+            0.06,
+            0.06
+          ],
+          "sidak_alphas": [
+            0.02532057
+          ],
+          "total_hypotheses": 2
+        },
+        "near_duplicates": [],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "",
+        "reference_date": "",
+        "reports": [
+          {
+            "applicable_count": 10,
+            "design_steps_declared": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "hypothesis_id": "H1",
+            "passed_count": 10,
+            "passed_weight": 11.5,
+            "required_failures": [],
+            "rule_results": [
+              {
+                "applicable": true,
+                "design_steps": [
+                  26
+                ],
+                "label": "变量操作化齐备",
+                "passed": true,
+                "reason": "自变量/因变量齐备且均可测量",
+                "rule_id": "R01",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  27
+                ],
+                "label": "结局指标已定义",
+                "passed": true,
+                "reason": "结局指标编号与量表齐备",
+                "rule_id": "R02",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  28
+                ],
+                "label": "对照条件已声明",
+                "passed": true,
+                "reason": "对照条件已声明",
+                "rule_id": "R03",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  29
+                ],
+                "label": "数据来源与采集已声明",
+                "passed": true,
+                "reason": "数据来源与采集方式齐备",
+                "rule_id": "R04",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  30
+                ],
+                "label": "样本量满足功效",
+                "passed": true,
+                "reason": "功效所需样本量约 34.35/组，计划 200，满足",
+                "rule_id": "R05",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": false,
+                "design_steps": [
+                  31,
+                  32,
+                  33
+                ],
+                "label": "人工标注规范闭环",
+                "passed": true,
+                "reason": "结局不依赖人工标注，规则不适用",
+                "rule_id": "R06",
+                "severity": "conditional",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  34,
+                  35,
+                  36
+                ],
+                "label": "预实验与失败点闭环",
+                "passed": true,
+                "reason": "预实验/失败点/设计修订已绑定",
+                "rule_id": "R07",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  37,
+                  38
+                ],
+                "label": "方法章节与审批闸门",
+                "passed": true,
+                "reason": "方法章节与设计审批闸门已绑定",
+                "rule_id": "R08",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "H0/H1 形式互补",
+                "passed": true,
+                "reason": "H0/H1 形式互补且方向一致",
+                "rule_id": "R09",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38
+                ],
+                "label": "设计步骤覆盖 026-038",
+                "passed": true,
+                "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+                "rule_id": "R10",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "族系与多重校正编号",
+                "passed": true,
+                "reason": "族系编号与 α 分配齐备",
+                "rule_id": "R11",
+                "severity": "required",
+                "weight": 1.0
+              }
+            ],
+            "score": 1.0,
+            "subquestion_id": "SQ1",
+            "threshold": 1.0,
+            "total_weight": 11.5,
+            "verdict": "testable"
+          },
+          {
+            "applicable_count": 10,
+            "design_steps_declared": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "hypothesis_id": "H2",
+            "passed_count": 10,
+            "passed_weight": 11.5,
+            "required_failures": [],
+            "rule_results": [
+              {
+                "applicable": true,
+                "design_steps": [
+                  26
+                ],
+                "label": "变量操作化齐备",
+                "passed": true,
+                "reason": "自变量/因变量齐备且均可测量",
+                "rule_id": "R01",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  27
+                ],
+                "label": "结局指标已定义",
+                "passed": true,
+                "reason": "结局指标编号与量表齐备",
+                "rule_id": "R02",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  28
+                ],
+                "label": "对照条件已声明",
+                "passed": true,
+                "reason": "对照条件已声明",
+                "rule_id": "R03",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  29
+                ],
+                "label": "数据来源与采集已声明",
+                "passed": true,
+                "reason": "数据来源与采集方式齐备",
+                "rule_id": "R04",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  30
+                ],
+                "label": "样本量满足功效",
+                "passed": true,
+                "reason": "功效所需样本量约 34.35/组，计划 200，满足",
+                "rule_id": "R05",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": false,
+                "design_steps": [
+                  31,
+                  32,
+                  33
+                ],
+                "label": "人工标注规范闭环",
+                "passed": true,
+                "reason": "结局不依赖人工标注，规则不适用",
+                "rule_id": "R06",
+                "severity": "conditional",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  34,
+                  35,
+                  36
+                ],
+                "label": "预实验与失败点闭环",
+                "passed": true,
+                "reason": "预实验/失败点/设计修订已绑定",
+                "rule_id": "R07",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  37,
+                  38
+                ],
+                "label": "方法章节与审批闸门",
+                "passed": true,
+                "reason": "方法章节与设计审批闸门已绑定",
+                "rule_id": "R08",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "H0/H1 形式互补",
+                "passed": true,
+                "reason": "H0/H1 形式互补且方向一致",
+                "rule_id": "R09",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38
+                ],
+                "label": "设计步骤覆盖 026-038",
+                "passed": true,
+                "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+                "rule_id": "R10",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "族系与多重校正编号",
+                "passed": true,
+                "reason": "族系编号与 α 分配齐备",
+                "rule_id": "R11",
+                "severity": "required",
+                "weight": 1.0
+              }
+            ],
+            "score": 1.0,
+            "subquestion_id": "SQ2",
+            "threshold": 1.0,
+            "total_weight": 11.5,
+            "verdict": "testable"
+          }
+        ],
+        "source_file": "007_input",
+        "subquestions": [
+          {
+            "alpha": 0.05,
+            "annotation_protocol_id": "",
+            "approval_gate": "038",
+            "collection_method": "成对生成",
+            "comparator": "基线",
+            "controlled_variables": [
+              {
+                "description": "",
+                "metric_id": "M-T",
+                "name": "温度",
+                "role": "controlled",
+                "scale": "continuous",
+                "unit": "无量纲"
+              }
+            ],
+            "data_source": "评测集",
+            "dependent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-DEMO",
+                "name": "错误率",
+                "role": "dependent",
+                "scale": "continuous",
+                "unit": "比例"
+              }
+            ],
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "direction": "one_sided_less",
+            "effect": {
+              "baseline": 0.2,
+              "expected": 0.14,
+              "kind": "mean_difference",
+              "margin": 0.0,
+              "variance": 0.01
+            },
+            "family": "F-A",
+            "independent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-C",
+                "name": "条件",
+                "role": "independent",
+                "scale": "categorical",
+                "unit": "编码"
+              }
+            ],
+            "method_chapter_binding": "037",
+            "outcome": {
+              "annotation_protocol_id": "",
+              "direction_of_improvement": "decrease",
+              "measurement": "人工计数",
+              "metric_id": "M-DEMO",
+              "name": "错误率",
+              "requires_human_annotation": false,
+              "scale": "continuous",
+              "unit": "比例"
+            },
+            "pilot_binding": "034",
+            "planned_n": 200,
+            "power": 0.8,
+            "rationale": "",
+            "requires_human_annotation": false,
+            "role": "primary",
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ1",
+            "test_method": "配对 t 检验",
+            "text": "检索增强是否降低错误率？"
+          },
+          {
+            "alpha": 0.05,
+            "annotation_protocol_id": "",
+            "approval_gate": "038",
+            "collection_method": "双标注",
+            "comparator": "基线",
+            "controlled_variables": [
+              {
+                "description": "",
+                "metric_id": "M-T",
+                "name": "温度",
+                "role": "controlled",
+                "scale": "continuous",
+                "unit": "无量纲"
+              }
+            ],
+            "data_source": "评测集",
+            "dependent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-DEMO",
+                "name": "错误率",
+                "role": "dependent",
+                "scale": "continuous",
+                "unit": "比例"
+              }
+            ],
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "direction": "one_sided_greater",
+            "effect": {
+              "baseline": 0.2,
+              "expected": 0.14,
+              "kind": "mean_difference",
+              "margin": 0.0,
+              "variance": 0.01
+            },
+            "family": "F-A",
+            "independent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-C",
+                "name": "条件",
+                "role": "independent",
+                "scale": "categorical",
+                "unit": "编码"
+              }
+            ],
+            "method_chapter_binding": "037",
+            "outcome": {
+              "annotation_protocol_id": "",
+              "direction_of_improvement": "decrease",
+              "measurement": "人工计数",
+              "metric_id": "M-DEMO",
+              "name": "错误率",
+              "requires_human_annotation": false,
+              "scale": "continuous",
+              "unit": "比例"
+            },
+            "pilot_binding": "034",
+            "planned_n": 200,
+            "power": 0.8,
+            "rationale": "",
+            "requires_human_annotation": false,
+            "role": "primary",
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ2",
+            "test_method": "两比例检验",
+            "text": "检索增强是否提升可核验引用比例？"
+          }
+        ],
+        "synthetic": false
+      },
+      "expected": {
+        "bijection": {
+          "duplicate_links": [],
+          "duplicate_subquestion_ids": [],
+          "hypothesis_count": 2,
+          "hypothesis_links": [
+            "SQ1",
+            "SQ2"
+          ],
+          "is_bijective": true,
+          "missing_hypothesis_for": [],
+          "orphan_hypothesis_links": [],
+          "subquestion_count": 2,
+          "subquestion_ids": [
+            "SQ1",
+            "SQ2"
+          ]
+        },
+        "bindings": [
+          {
+            "all_dv_measurable": true,
+            "all_iv_measurable": true,
+            "binding_complete": true,
+            "controlled_names": [
+              "温度"
+            ],
+            "dependent_names": [
+              "错误率"
+            ],
+            "hypothesis_id": "H1",
+            "independent_names": [
+              "条件"
+            ],
+            "issues": [],
+            "outcome_measurable": true,
+            "outcome_metric_id": "M-DEMO",
+            "outcome_name": "错误率",
+            "outcome_scale": "continuous",
+            "subquestion_id": "SQ1"
+          },
+          {
+            "all_dv_measurable": true,
+            "all_iv_measurable": true,
+            "binding_complete": true,
+            "controlled_names": [
+              "温度"
+            ],
+            "dependent_names": [
+              "错误率"
+            ],
+            "hypothesis_id": "H2",
+            "independent_names": [
+              "条件"
+            ],
+            "issues": [],
+            "outcome_measurable": true,
+            "outcome_metric_id": "M-DEMO",
+            "outcome_name": "错误率",
+            "outcome_scale": "continuous",
+            "subquestion_id": "SQ2"
+          }
+        ],
+        "config": {
+          "alpha": 0.05,
+          "correction": "holm",
+          "family_alpha": 0.05,
+          "max_subquestions": 3,
+          "min_design_coverage": 1.0,
+          "min_subquestions": 2,
+          "near_duplicate_threshold": 0.9,
+          "power": 0.8,
+          "testability_threshold": 1.0
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "directionality_checks": [
+          {
+            "complementarity_ok": true,
+            "direction": "one_sided_less",
+            "h0_operator": "≥",
+            "h1_operator": "<",
+            "margin_ok": true,
+            "one_sided_uses_strict_inequality": true,
+            "passed": true,
+            "reasons": [],
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ1",
+            "symbolic_h0_has_operator": true,
+            "symbolic_h1_has_operator": true
+          },
+          {
+            "complementarity_ok": true,
+            "direction": "one_sided_greater",
+            "h0_operator": "≤",
+            "h1_operator": ">",
+            "margin_ok": true,
+            "one_sided_uses_strict_inequality": true,
+            "passed": true,
+            "reasons": [],
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ2",
+            "symbolic_h0_has_operator": true,
+            "symbolic_h1_has_operator": true
+          }
+        ],
+        "families": [
+          {
+            "bonferroni_alpha": 0.025,
+            "correction": "holm",
+            "family_alpha": 0.05,
+            "family_id": "FAM-01",
+            "holm_thresholds": [
+              0.025,
+              0.05
+            ],
+            "member_count": 2,
+            "member_ids": [
+              "H1",
+              "H2"
+            ],
+            "per_hypothesis_alpha": 0.025,
+            "sidak_alpha": 0.025320565519103666,
+            "source_family": "F-A"
+          }
+        ],
+        "gap_id": "",
+        "hypotheses": [
+          {
+            "alpha": 0.05,
+            "alpha_allocated": 0.025,
+            "design_step_coverage": 1.0,
+            "direction": "one_sided_less",
+            "family_id": "FAM-01",
+            "family_label": "F-A/H1a",
+            "h0_operator": "≥",
+            "h0_statement": "零假设：在 α=0.05 水平下，针对“检索增强是否降低错误率？”，所关心的效应不存在或组间差异不具统计显著性。",
+            "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) ≥ 0",
+            "h1_operator": "<",
+            "h1_statement": "备择假设（声明方向：one_sided_less）：针对“检索增强是否降低错误率？”，在 错误率 上存在与所声明方向一致的效应或组间差异。",
+            "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) < 0",
+            "hypothesis_id": "H1",
+            "margin": 0.0,
+            "parameter": "θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO)",
+            "power": 0.8,
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ1",
+            "test_method": "配对 t 检验",
+            "testability_score": 1.0,
+            "testable": true
+          },
+          {
+            "alpha": 0.05,
+            "alpha_allocated": 0.025,
+            "design_step_coverage": 1.0,
+            "direction": "one_sided_greater",
+            "family_id": "FAM-01",
+            "family_label": "F-A/H2b",
+            "h0_operator": "≤",
+            "h0_statement": "零假设：在 α=0.05 水平下，针对“检索增强是否提升可核验引用比例？”，所关心的效应不存在或组间差异不具统计显著性。",
+            "h0_symbolic": "H0: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) ≤ 0",
+            "h1_operator": ">",
+            "h1_statement": "备择假设（声明方向：one_sided_greater）：针对“检索增强是否提升可核验引用比例？”，在 错误率 上存在与所声明方向一致的效应或组间差异。",
+            "h1_symbolic": "H1: θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO) > 0",
+            "hypothesis_id": "H2",
+            "margin": 0.0,
+            "parameter": "θ = μ_T − μ_C  (结局: 错误率; 指标: M-DEMO)",
+            "power": 0.8,
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ2",
+            "test_method": "两比例检验",
+            "testability_score": 1.0,
+            "testable": true
+          }
+        ],
+        "main_question": "主问题示例",
+        "multiple_correction": {
+          "bonferroni_alphas": [
+            0.025
+          ],
+          "family_count": 1,
+          "holm_threshold_lengths": [
+            2
+          ],
+          "per_family_alpha": [
+            0.025
+          ],
+          "reference_bh_adjusted": [
+            0.04,
+            0.04,
+            0.04,
+            0.04
+          ],
+          "reference_holm_adjusted": [
+            0.04,
+            0.06,
+            0.06,
+            0.06
+          ],
+          "sidak_alphas": [
+            0.02532057
+          ],
+          "total_hypotheses": 2
+        },
+        "near_duplicates": [],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "",
+        "reference_date": "",
+        "reports": [
+          {
+            "applicable_count": 10,
+            "design_steps_declared": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "hypothesis_id": "H1",
+            "passed_count": 10,
+            "passed_weight": 11.5,
+            "required_failures": [],
+            "rule_results": [
+              {
+                "applicable": true,
+                "design_steps": [
+                  26
+                ],
+                "label": "变量操作化齐备",
+                "passed": true,
+                "reason": "自变量/因变量齐备且均可测量",
+                "rule_id": "R01",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  27
+                ],
+                "label": "结局指标已定义",
+                "passed": true,
+                "reason": "结局指标编号与量表齐备",
+                "rule_id": "R02",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  28
+                ],
+                "label": "对照条件已声明",
+                "passed": true,
+                "reason": "对照条件已声明",
+                "rule_id": "R03",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  29
+                ],
+                "label": "数据来源与采集已声明",
+                "passed": true,
+                "reason": "数据来源与采集方式齐备",
+                "rule_id": "R04",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  30
+                ],
+                "label": "样本量满足功效",
+                "passed": true,
+                "reason": "功效所需样本量约 34.35/组，计划 200，满足",
+                "rule_id": "R05",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": false,
+                "design_steps": [
+                  31,
+                  32,
+                  33
+                ],
+                "label": "人工标注规范闭环",
+                "passed": true,
+                "reason": "结局不依赖人工标注，规则不适用",
+                "rule_id": "R06",
+                "severity": "conditional",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  34,
+                  35,
+                  36
+                ],
+                "label": "预实验与失败点闭环",
+                "passed": true,
+                "reason": "预实验/失败点/设计修订已绑定",
+                "rule_id": "R07",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  37,
+                  38
+                ],
+                "label": "方法章节与审批闸门",
+                "passed": true,
+                "reason": "方法章节与设计审批闸门已绑定",
+                "rule_id": "R08",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "H0/H1 形式互补",
+                "passed": true,
+                "reason": "H0/H1 形式互补且方向一致",
+                "rule_id": "R09",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38
+                ],
+                "label": "设计步骤覆盖 026-038",
+                "passed": true,
+                "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+                "rule_id": "R10",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "族系与多重校正编号",
+                "passed": true,
+                "reason": "族系编号与 α 分配齐备",
+                "rule_id": "R11",
+                "severity": "required",
+                "weight": 1.0
+              }
+            ],
+            "score": 1.0,
+            "subquestion_id": "SQ1",
+            "threshold": 1.0,
+            "total_weight": 11.5,
+            "verdict": "testable"
+          },
+          {
+            "applicable_count": 10,
+            "design_steps_declared": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "hypothesis_id": "H2",
+            "passed_count": 10,
+            "passed_weight": 11.5,
+            "required_failures": [],
+            "rule_results": [
+              {
+                "applicable": true,
+                "design_steps": [
+                  26
+                ],
+                "label": "变量操作化齐备",
+                "passed": true,
+                "reason": "自变量/因变量齐备且均可测量",
+                "rule_id": "R01",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  27
+                ],
+                "label": "结局指标已定义",
+                "passed": true,
+                "reason": "结局指标编号与量表齐备",
+                "rule_id": "R02",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  28
+                ],
+                "label": "对照条件已声明",
+                "passed": true,
+                "reason": "对照条件已声明",
+                "rule_id": "R03",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  29
+                ],
+                "label": "数据来源与采集已声明",
+                "passed": true,
+                "reason": "数据来源与采集方式齐备",
+                "rule_id": "R04",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  30
+                ],
+                "label": "样本量满足功效",
+                "passed": true,
+                "reason": "功效所需样本量约 34.35/组，计划 200，满足",
+                "rule_id": "R05",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": false,
+                "design_steps": [
+                  31,
+                  32,
+                  33
+                ],
+                "label": "人工标注规范闭环",
+                "passed": true,
+                "reason": "结局不依赖人工标注，规则不适用",
+                "rule_id": "R06",
+                "severity": "conditional",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  34,
+                  35,
+                  36
+                ],
+                "label": "预实验与失败点闭环",
+                "passed": true,
+                "reason": "预实验/失败点/设计修订已绑定",
+                "rule_id": "R07",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  37,
+                  38
+                ],
+                "label": "方法章节与审批闸门",
+                "passed": true,
+                "reason": "方法章节与设计审批闸门已绑定",
+                "rule_id": "R08",
+                "severity": "required",
+                "weight": 1.0
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "H0/H1 形式互补",
+                "passed": true,
+                "reason": "H0/H1 形式互补且方向一致",
+                "rule_id": "R09",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38
+                ],
+                "label": "设计步骤覆盖 026-038",
+                "passed": true,
+                "reason": "026-038 设计步骤覆盖率 1.000，阈值 1.000",
+                "rule_id": "R10",
+                "severity": "required",
+                "weight": 1.5
+              },
+              {
+                "applicable": true,
+                "design_steps": [],
+                "label": "族系与多重校正编号",
+                "passed": true,
+                "reason": "族系编号与 α 分配齐备",
+                "rule_id": "R11",
+                "severity": "required",
+                "weight": 1.0
+              }
+            ],
+            "score": 1.0,
+            "subquestion_id": "SQ2",
+            "threshold": 1.0,
+            "total_weight": 11.5,
+            "verdict": "testable"
+          }
+        ],
+        "source_file": "007_input",
+        "subquestions": [
+          {
+            "alpha": 0.05,
+            "annotation_protocol_id": "",
+            "approval_gate": "038",
+            "collection_method": "成对生成",
+            "comparator": "基线",
+            "controlled_variables": [
+              {
+                "description": "",
+                "metric_id": "M-T",
+                "name": "温度",
+                "role": "controlled",
+                "scale": "continuous",
+                "unit": "无量纲"
+              }
+            ],
+            "data_source": "评测集",
+            "dependent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-DEMO",
+                "name": "错误率",
+                "role": "dependent",
+                "scale": "continuous",
+                "unit": "比例"
+              }
+            ],
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "direction": "one_sided_less",
+            "effect": {
+              "baseline": 0.2,
+              "expected": 0.14,
+              "kind": "mean_difference",
+              "margin": 0.0,
+              "variance": 0.01
+            },
+            "family": "F-A",
+            "independent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-C",
+                "name": "条件",
+                "role": "independent",
+                "scale": "categorical",
+                "unit": "编码"
+              }
+            ],
+            "method_chapter_binding": "037",
+            "outcome": {
+              "annotation_protocol_id": "",
+              "direction_of_improvement": "decrease",
+              "measurement": "人工计数",
+              "metric_id": "M-DEMO",
+              "name": "错误率",
+              "requires_human_annotation": false,
+              "scale": "continuous",
+              "unit": "比例"
+            },
+            "pilot_binding": "034",
+            "planned_n": 200,
+            "power": 0.8,
+            "rationale": "",
+            "requires_human_annotation": false,
+            "role": "primary",
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ1",
+            "test_method": "配对 t 检验",
+            "text": "检索增强是否降低错误率？"
+          },
+          {
+            "alpha": 0.05,
+            "annotation_protocol_id": "",
+            "approval_gate": "038",
+            "collection_method": "双标注",
+            "comparator": "基线",
+            "controlled_variables": [
+              {
+                "description": "",
+                "metric_id": "M-T",
+                "name": "温度",
+                "role": "controlled",
+                "scale": "continuous",
+                "unit": "无量纲"
+              }
+            ],
+            "data_source": "评测集",
+            "dependent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-DEMO",
+                "name": "错误率",
+                "role": "dependent",
+                "scale": "continuous",
+                "unit": "比例"
+              }
+            ],
+            "design_steps": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "direction": "one_sided_greater",
+            "effect": {
+              "baseline": 0.2,
+              "expected": 0.14,
+              "kind": "mean_difference",
+              "margin": 0.0,
+              "variance": 0.01
+            },
+            "family": "F-A",
+            "independent_variables": [
+              {
+                "description": "",
+                "metric_id": "M-C",
+                "name": "条件",
+                "role": "independent",
+                "scale": "categorical",
+                "unit": "编码"
+              }
+            ],
+            "method_chapter_binding": "037",
+            "outcome": {
+              "annotation_protocol_id": "",
+              "direction_of_improvement": "decrease",
+              "measurement": "人工计数",
+              "metric_id": "M-DEMO",
+              "name": "错误率",
+              "requires_human_annotation": false,
+              "scale": "continuous",
+              "unit": "比例"
+            },
+            "pilot_binding": "034",
+            "planned_n": 200,
+            "power": 0.8,
+            "rationale": "",
+            "requires_human_annotation": false,
+            "role": "primary",
+            "sidedness": "one_sided",
+            "subquestion_id": "SQ2",
+            "test_method": "两比例检验",
+            "text": "检索增强是否提升可核验引用比例？"
+          }
+        ],
+        "synthetic": false
+      },
+      "name": "e2e_set_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_summary_all_testable",
+      "passed": true
+    }
+  ],
+  "passed": 75,
+  "total": 75
+}

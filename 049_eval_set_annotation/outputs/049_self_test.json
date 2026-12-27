@@ -1,0 +1,2151 @@
+{
+  "cases": [
+    {
+      "actual": "eval_set_annotation",
+      "expected": "eval_set_annotation",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "049_annotations_v1.json",
+      "expected": "049_annotations_v1.json",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_text",
+      "passed": true
+    },
+    {
+      "actual": 17,
+      "expected": 17,
+      "name": "required_main_keys_count",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "AB - 1",
+      "expected": "AB - 1",
+      "name": "normalize_id",
+      "passed": true
+    },
+    {
+      "actual": "strasse",
+      "expected": "strasse",
+      "name": "fold_case",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "tokenize",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_levenshtein_sim",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "jaccard_overlap",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "token_jaccard",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "erf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.024997826108223875,
+      "expected": 0.0249979,
+      "name": "normal_cdf_neg_1_96",
+      "passed": true
+    },
+    {
+      "actual": -4.547473508864641e-12,
+      "expected": 0.0,
+      "name": "normal_ppf_half",
+      "passed": true
+    },
+    {
+      "actual": 1.9599628032710825,
+      "expected": 1.959964,
+      "name": "normal_ppf_975",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_clamp_high",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_clamp_low",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shannon_entropy_balanced",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shannon_entropy_pure",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "shannon_entropy_4way",
+      "passed": true
+    },
+    {
+      "actual": 0.23658959361548731,
+      "expected": 0.2366,
+      "name": "wilson_lo",
+      "passed": true
+    },
+    {
+      "actual": 0.7634104063845126,
+      "expected": 0.7634,
+      "name": "wilson_hi",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0.0,
+        0.0
+      ],
+      "name": "wilson_empty_n",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "mean_values",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "mean_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clamp_high",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "clamp_low",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-05T09:00:00+00:00",
+      "expected": "2026-01-05T09:00:00+00:00",
+      "name": "parse_timestamp_z",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "parse_timestamp_offset_hour",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_timestamp_no_tz_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_timestamp_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "utc_declared_z",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "utc_declared_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_not_after",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamps_non_decreasing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sequence_strict_increasing",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "sequence_not_strict",
+      "passed": true
+    },
+    {
+      "actual": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+      "expected": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_content_sensitive",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "rule_id_set_size",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "直接支持",
+        "expected_label": "entailment",
+        "rule_id": "R1",
+        "scope": "direct"
+      },
+      "expected": {
+        "description": "直接支持",
+        "expected_label": "entailment",
+        "rule_id": "R1",
+        "scope": "direct"
+      },
+      "name": "roundtrip_manual_rule",
+      "passed": true
+    },
+    {
+      "actual": {
+        "effective_from": "2026-01-01T00:00:00Z",
+        "label_enum": [
+          "entailment",
+          "contradiction",
+          "neutral"
+        ],
+        "manual_id": "SELF-MANUAL",
+        "rules": [
+          {
+            "description": "直接支持",
+            "expected_label": "entailment",
+            "rule_id": "R1",
+            "scope": "direct"
+          },
+          {
+            "description": "复述支持",
+            "expected_label": "entailment",
+            "rule_id": "R2",
+            "scope": "paraphrase"
+          },
+          {
+            "description": "明确否定",
+            "expected_label": "contradiction",
+            "rule_id": "R3",
+            "scope": "negation"
+          },
+          {
+            "description": "证据不足",
+            "expected_label": "neutral",
+            "rule_id": "R4",
+            "scope": "weak"
+          }
+        ],
+        "version": "1.0.0"
+      },
+      "expected": {
+        "effective_from": "2026-01-01T00:00:00Z",
+        "label_enum": [
+          "entailment",
+          "contradiction",
+          "neutral"
+        ],
+        "manual_id": "SELF-MANUAL",
+        "rules": [
+          {
+            "description": "直接支持",
+            "expected_label": "entailment",
+            "rule_id": "R1",
+            "scope": "direct"
+          },
+          {
+            "description": "复述支持",
+            "expected_label": "entailment",
+            "rule_id": "R2",
+            "scope": "paraphrase"
+          },
+          {
+            "description": "明确否定",
+            "expected_label": "contradiction",
+            "rule_id": "R3",
+            "scope": "negation"
+          },
+          {
+            "description": "证据不足",
+            "expected_label": "neutral",
+            "rule_id": "R4",
+            "scope": "weak"
+          }
+        ],
+        "version": "1.0.0"
+      },
+      "name": "roundtrip_manual",
+      "passed": true
+    },
+    {
+      "actual": {
+        "active": true,
+        "annotator_id": "A1",
+        "display_name": "甲",
+        "independence_group": "G1",
+        "role": "primary",
+        "trained_manual_version": "1.0.0"
+      },
+      "expected": {
+        "active": true,
+        "annotator_id": "A1",
+        "display_name": "甲",
+        "independence_group": "G1",
+        "role": "primary",
+        "trained_manual_version": "1.0.0"
+      },
+      "name": "roundtrip_annotator",
+      "passed": true
+    },
+    {
+      "actual": {
+        "content": "样本四",
+        "exclude_annotators": [
+          "A2"
+        ],
+        "sample_id": "S4",
+        "source_ref": "src/4"
+      },
+      "expected": {
+        "content": "样本四",
+        "exclude_annotators": [
+          "A2"
+        ],
+        "sample_id": "S4",
+        "source_ref": "src/4"
+      },
+      "name": "roundtrip_sample",
+      "passed": true
+    },
+    {
+      "actual": {
+        "ambiguity_flag": false,
+        "annotation_id": "AN1",
+        "annotator_id": "A1",
+        "compliance_status": "",
+        "confidence": 0.95,
+        "decision_trace": [],
+        "evidence_ref": "S1::1-9",
+        "label": "entailment",
+        "manual_version": "1.0.0",
+        "rule_refs": [
+          "R1"
+        ],
+        "sample_id": "S1",
+        "sequence": 1,
+        "status": "submitted",
+        "terminal_state": "",
+        "timestamp": "2026-01-05T09:00:00Z"
+      },
+      "expected": {
+        "ambiguity_flag": false,
+        "annotation_id": "AN1",
+        "annotator_id": "A1",
+        "compliance_status": "",
+        "confidence": 0.95,
+        "decision_trace": [],
+        "evidence_ref": "S1::1-9",
+        "label": "entailment",
+        "manual_version": "1.0.0",
+        "rule_refs": [
+          "R1"
+        ],
+        "sample_id": "S1",
+        "sequence": 1,
+        "status": "submitted",
+        "terminal_state": "",
+        "timestamp": "2026-01-05T09:00:00Z"
+      },
+      "name": "roundtrip_annotation",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotation_id": "AN1",
+        "evidence": {
+          "confidence": 0.4
+        },
+        "is_ambiguous": true,
+        "reasons": [
+          "low_confidence"
+        ],
+        "sample_id": "S1"
+      },
+      "expected": {
+        "annotation_id": "AN1",
+        "evidence": {
+          "confidence": 0.4
+        },
+        "is_ambiguous": true,
+        "reasons": [
+          "low_confidence"
+        ],
+        "sample_id": "S1"
+      },
+      "name": "roundtrip_verdict",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotation_id": "AN1",
+        "annotator_id": "A1",
+        "confidence": 0.4,
+        "evidence": {
+          "x": 1
+        },
+        "label": "neutral",
+        "manual_version": "1.0.0",
+        "queued_at": "2026-02-01T00:00:00Z",
+        "reasons": [
+          "low_confidence"
+        ],
+        "resolution": "",
+        "rule_refs": [
+          "R4"
+        ],
+        "sample_id": "S1",
+        "status": "pending_adjudication"
+      },
+      "expected": {
+        "annotation_id": "AN1",
+        "annotator_id": "A1",
+        "confidence": 0.4,
+        "evidence": {
+          "x": 1
+        },
+        "label": "neutral",
+        "manual_version": "1.0.0",
+        "queued_at": "2026-02-01T00:00:00Z",
+        "reasons": [
+          "low_confidence"
+        ],
+        "resolution": "",
+        "rule_refs": [
+          "R4"
+        ],
+        "sample_id": "S1",
+        "status": "pending_adjudication"
+      },
+      "name": "roundtrip_ambiguity_item",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotations": [
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN1",
+            "annotator_id": "A1",
+            "compliance_status": "",
+            "confidence": 0.95,
+            "decision_trace": [],
+            "evidence_ref": "S1::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1"
+            ],
+            "sample_id": "S1",
+            "sequence": 1,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:00:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN2",
+            "annotator_id": "A2",
+            "compliance_status": "",
+            "confidence": 0.9,
+            "decision_trace": [],
+            "evidence_ref": "S2::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R2"
+            ],
+            "sample_id": "S2",
+            "sequence": 2,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:10:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN3",
+            "annotator_id": "A1",
+            "compliance_status": "",
+            "confidence": 0.93,
+            "decision_trace": [],
+            "evidence_ref": "S3::1-9",
+            "label": "contradiction",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R3"
+            ],
+            "sample_id": "S3",
+            "sequence": 3,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:20:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN4",
+            "annotator_id": "A1",
+            "compliance_status": "",
+            "confidence": 0.88,
+            "decision_trace": [],
+            "evidence_ref": "S4::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S4",
+            "sequence": 4,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:30:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN5",
+            "annotator_id": "A2",
+            "compliance_status": "",
+            "confidence": 0.4,
+            "decision_trace": [],
+            "evidence_ref": "S5::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S5",
+            "sequence": 5,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:40:00Z"
+          },
+          {
+            "ambiguity_flag": true,
+            "annotation_id": "AN6",
+            "annotator_id": "A2",
+            "compliance_status": "",
+            "confidence": 0.87,
+            "decision_trace": [],
+            "evidence_ref": "S6::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1",
+              "R3"
+            ],
+            "sample_id": "S6",
+            "sequence": 6,
+            "status": "flagged",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:50:00Z"
+          }
+        ],
+        "annotators": [
+          {
+            "active": true,
+            "annotator_id": "A1",
+            "display_name": "甲",
+            "independence_group": "G1",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          },
+          {
+            "active": true,
+            "annotator_id": "A2",
+            "display_name": "乙",
+            "independence_group": "G2",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          }
+        ],
+        "config": {
+          "confidence_threshold": 0.65,
+          "future_tolerance_seconds": 0,
+          "min_evidence_chars": 1,
+          "multi_rule_threshold": 2
+        },
+        "config_override": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "manual": {
+          "effective_from": "2026-01-01T00:00:00Z",
+          "label_enum": [
+            "entailment",
+            "contradiction",
+            "neutral"
+          ],
+          "manual_id": "SELF-MANUAL",
+          "rules": [
+            {
+              "description": "直接支持",
+              "expected_label": "entailment",
+              "rule_id": "R1",
+              "scope": "direct"
+            },
+            {
+              "description": "复述支持",
+              "expected_label": "entailment",
+              "rule_id": "R2",
+              "scope": "paraphrase"
+            },
+            {
+              "description": "明确否定",
+              "expected_label": "contradiction",
+              "rule_id": "R3",
+              "scope": "negation"
+            },
+            {
+              "description": "证据不足",
+              "expected_label": "neutral",
+              "rule_id": "R4",
+              "scope": "weak"
+            }
+          ],
+          "version": "1.0.0"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检标注材料",
+        "reference_time": "2026-02-01T00:00:00Z",
+        "samples": [
+          {
+            "content": "样本一",
+            "exclude_annotators": [],
+            "sample_id": "S1",
+            "source_ref": "src/1"
+          },
+          {
+            "content": "样本二",
+            "exclude_annotators": [],
+            "sample_id": "S2",
+            "source_ref": "src/2"
+          },
+          {
+            "content": "样本三",
+            "exclude_annotators": [],
+            "sample_id": "S3",
+            "source_ref": "src/3"
+          },
+          {
+            "content": "样本四",
+            "exclude_annotators": [
+              "A2"
+            ],
+            "sample_id": "S4",
+            "source_ref": "src/4"
+          },
+          {
+            "content": "样本五",
+            "exclude_annotators": [],
+            "sample_id": "S5",
+            "source_ref": "src/5"
+          },
+          {
+            "content": "样本六",
+            "exclude_annotators": [],
+            "sample_id": "S6",
+            "source_ref": "src/6"
+          }
+        ],
+        "synthetic": true
+      },
+      "expected": {
+        "annotations": [
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN1",
+            "annotator_id": "A1",
+            "compliance_status": "",
+            "confidence": 0.95,
+            "decision_trace": [],
+            "evidence_ref": "S1::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1"
+            ],
+            "sample_id": "S1",
+            "sequence": 1,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:00:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN2",
+            "annotator_id": "A2",
+            "compliance_status": "",
+            "confidence": 0.9,
+            "decision_trace": [],
+            "evidence_ref": "S2::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R2"
+            ],
+            "sample_id": "S2",
+            "sequence": 2,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:10:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN3",
+            "annotator_id": "A1",
+            "compliance_status": "",
+            "confidence": 0.93,
+            "decision_trace": [],
+            "evidence_ref": "S3::1-9",
+            "label": "contradiction",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R3"
+            ],
+            "sample_id": "S3",
+            "sequence": 3,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:20:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN4",
+            "annotator_id": "A1",
+            "compliance_status": "",
+            "confidence": 0.88,
+            "decision_trace": [],
+            "evidence_ref": "S4::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S4",
+            "sequence": 4,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:30:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN5",
+            "annotator_id": "A2",
+            "compliance_status": "",
+            "confidence": 0.4,
+            "decision_trace": [],
+            "evidence_ref": "S5::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S5",
+            "sequence": 5,
+            "status": "submitted",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:40:00Z"
+          },
+          {
+            "ambiguity_flag": true,
+            "annotation_id": "AN6",
+            "annotator_id": "A2",
+            "compliance_status": "",
+            "confidence": 0.87,
+            "decision_trace": [],
+            "evidence_ref": "S6::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1",
+              "R3"
+            ],
+            "sample_id": "S6",
+            "sequence": 6,
+            "status": "flagged",
+            "terminal_state": "",
+            "timestamp": "2026-01-05T09:50:00Z"
+          }
+        ],
+        "annotators": [
+          {
+            "active": true,
+            "annotator_id": "A1",
+            "display_name": "甲",
+            "independence_group": "G1",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          },
+          {
+            "active": true,
+            "annotator_id": "A2",
+            "display_name": "乙",
+            "independence_group": "G2",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          }
+        ],
+        "config": {
+          "confidence_threshold": 0.65,
+          "future_tolerance_seconds": 0,
+          "min_evidence_chars": 1,
+          "multi_rule_threshold": 2
+        },
+        "config_override": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "manual": {
+          "effective_from": "2026-01-01T00:00:00Z",
+          "label_enum": [
+            "entailment",
+            "contradiction",
+            "neutral"
+          ],
+          "manual_id": "SELF-MANUAL",
+          "rules": [
+            {
+              "description": "直接支持",
+              "expected_label": "entailment",
+              "rule_id": "R1",
+              "scope": "direct"
+            },
+            {
+              "description": "复述支持",
+              "expected_label": "entailment",
+              "rule_id": "R2",
+              "scope": "paraphrase"
+            },
+            {
+              "description": "明确否定",
+              "expected_label": "contradiction",
+              "rule_id": "R3",
+              "scope": "negation"
+            },
+            {
+              "description": "证据不足",
+              "expected_label": "neutral",
+              "rule_id": "R4",
+              "scope": "weak"
+            }
+          ],
+          "version": "1.0.0"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检标注材料",
+        "reference_time": "2026-02-01T00:00:00Z",
+        "samples": [
+          {
+            "content": "样本一",
+            "exclude_annotators": [],
+            "sample_id": "S1",
+            "source_ref": "src/1"
+          },
+          {
+            "content": "样本二",
+            "exclude_annotators": [],
+            "sample_id": "S2",
+            "source_ref": "src/2"
+          },
+          {
+            "content": "样本三",
+            "exclude_annotators": [],
+            "sample_id": "S3",
+            "source_ref": "src/3"
+          },
+          {
+            "content": "样本四",
+            "exclude_annotators": [
+              "A2"
+            ],
+            "sample_id": "S4",
+            "source_ref": "src/4"
+          },
+          {
+            "content": "样本五",
+            "exclude_annotators": [],
+            "sample_id": "S5",
+            "source_ref": "src/5"
+          },
+          {
+            "content": "样本六",
+            "exclude_annotators": [],
+            "sample_id": "S6",
+            "source_ref": "src/6"
+          }
+        ],
+        "synthetic": true
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "说明",
+        "path": "a.b",
+        "severity": "error"
+      },
+      "expected": {
+        "message": "说明",
+        "path": "a.b",
+        "severity": "error"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "build_manual_rule_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "entailment",
+        "contradiction",
+        "neutral"
+      ],
+      "expected": [
+        "entailment",
+        "contradiction",
+        "neutral"
+      ],
+      "name": "build_manual_label_enum",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_manual_ok",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_dataset_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_rule_ref_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "empty_rule_refs_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manual_version_mismatch_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "illegal_label_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unregistered_annotator_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "excluded_annotator_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "confidence_out_of_range_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_sample_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_sample_detected",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "collect_dangling_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "low_confidence"
+      ],
+      "expected": [
+        "low_confidence"
+      ],
+      "name": "detect_low_confidence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_multi_rule_and_conflict",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "detect_normal_not_ambiguous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verdict_reasons_in_enum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verdict_evidence_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "classify_decided_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "classify_queue_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "classify_verdict_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_queue_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_queue_resolution_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_disjoint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_union_samples",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_complete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "terminal_states_closed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decision_trace_length",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "stats_annotation_count",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "stats_ambiguity_rate",
+      "passed": true
+    },
+    {
+      "actual": {
+        "contradiction": 1,
+        "entailment": 2,
+        "neutral": 1
+      },
+      "expected": {
+        "contradiction": 1,
+        "entailment": 2,
+        "neutral": 1
+      },
+      "name": "stats_label_distribution",
+      "passed": true
+    },
+    {
+      "actual": 0.89,
+      "expected": 0.89,
+      "name": "stats_confidence_median_recompute",
+      "passed": true
+    },
+    {
+      "actual": 1.5,
+      "expected": 1.5,
+      "name": "stats_label_entropy_recompute",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "stats_reason_distribution",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "stats_coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "stats_wilson_ci_pair",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_main_keys_complete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_main_queue_separate_key",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "render_main_dangling_zero",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_csv_rows_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "annotation_id",
+        "sample_id",
+        "label",
+        "annotator_id",
+        "manual_version",
+        "timestamp",
+        "sequence",
+        "rule_refs",
+        "evidence_ref",
+        "confidence",
+        "submitted_status",
+        "compliance_status",
+        "terminal_state",
+        "reasons"
+      ],
+      "expected": [
+        "annotation_id",
+        "sample_id",
+        "label",
+        "annotator_id",
+        "manual_version",
+        "timestamp",
+        "sequence",
+        "rule_refs",
+        "evidence_ref",
+        "confidence",
+        "submitted_status",
+        "compliance_status",
+        "terminal_state",
+        "reasons"
+      ],
+      "name": "render_csv_fields",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_queue_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_jsonl_records_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_jsonl_has_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_data_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_queue_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_verification_keys",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_selftest_payload_passed",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotations": [
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN1",
+            "annotator_id": "A1",
+            "compliance_status": "compliant",
+            "confidence": 0.95,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:00:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R1"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S1::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1"
+            ],
+            "sample_id": "S1",
+            "sequence": 1,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:00:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN2",
+            "annotator_id": "A2",
+            "compliance_status": "compliant",
+            "confidence": 0.9,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:10:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R2"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S2::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R2"
+            ],
+            "sample_id": "S2",
+            "sequence": 2,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:10:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN3",
+            "annotator_id": "A1",
+            "compliance_status": "compliant",
+            "confidence": 0.93,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:20:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R3"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S3::1-9",
+            "label": "contradiction",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R3"
+            ],
+            "sample_id": "S3",
+            "sequence": 3,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:20:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN4",
+            "annotator_id": "A1",
+            "compliance_status": "compliant",
+            "confidence": 0.88,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:30:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R4"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S4::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S4",
+            "sequence": 4,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:30:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN5",
+            "annotator_id": "A2",
+            "compliance_status": "compliant",
+            "confidence": 0.4,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:40:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R4"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "queued",
+                "reasons": [
+                  "low_confidence"
+                ],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S5::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S5",
+            "sequence": 5,
+            "status": "submitted",
+            "terminal_state": "queued",
+            "timestamp": "2026-01-05T09:40:00Z"
+          },
+          {
+            "ambiguity_flag": true,
+            "annotation_id": "AN6",
+            "annotator_id": "A2",
+            "compliance_status": "compliant",
+            "confidence": 0.87,
+            "decision_trace": [
+              {
+                "outcome": "flagged",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:50:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R1",
+                  "R3"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "queued",
+                "reasons": [
+                  "multi_rule_hit",
+                  "rule_label_conflict",
+                  "annotator_flag"
+                ],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S6::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1",
+              "R3"
+            ],
+            "sample_id": "S6",
+            "sequence": 6,
+            "status": "flagged",
+            "terminal_state": "queued",
+            "timestamp": "2026-01-05T09:50:00Z"
+          }
+        ],
+        "annotators": [
+          {
+            "active": true,
+            "annotator_id": "A1",
+            "display_name": "甲",
+            "independence_group": "G1",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          },
+          {
+            "active": true,
+            "annotator_id": "A2",
+            "display_name": "乙",
+            "independence_group": "G2",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          }
+        ],
+        "config": {
+          "confidence_threshold": 0.65,
+          "future_tolerance_seconds": 0,
+          "min_evidence_chars": 1,
+          "multi_rule_threshold": 2
+        },
+        "config_override": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "manual": {
+          "effective_from": "2026-01-01T00:00:00Z",
+          "label_enum": [
+            "entailment",
+            "contradiction",
+            "neutral"
+          ],
+          "manual_id": "SELF-MANUAL",
+          "rules": [
+            {
+              "description": "直接支持",
+              "expected_label": "entailment",
+              "rule_id": "R1",
+              "scope": "direct"
+            },
+            {
+              "description": "复述支持",
+              "expected_label": "entailment",
+              "rule_id": "R2",
+              "scope": "paraphrase"
+            },
+            {
+              "description": "明确否定",
+              "expected_label": "contradiction",
+              "rule_id": "R3",
+              "scope": "negation"
+            },
+            {
+              "description": "证据不足",
+              "expected_label": "neutral",
+              "rule_id": "R4",
+              "scope": "weak"
+            }
+          ],
+          "version": "1.0.0"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检标注材料",
+        "reference_time": "2026-02-01T00:00:00Z",
+        "samples": [
+          {
+            "content": "样本一",
+            "exclude_annotators": [],
+            "sample_id": "S1",
+            "source_ref": "src/1"
+          },
+          {
+            "content": "样本二",
+            "exclude_annotators": [],
+            "sample_id": "S2",
+            "source_ref": "src/2"
+          },
+          {
+            "content": "样本三",
+            "exclude_annotators": [],
+            "sample_id": "S3",
+            "source_ref": "src/3"
+          },
+          {
+            "content": "样本四",
+            "exclude_annotators": [
+              "A2"
+            ],
+            "sample_id": "S4",
+            "source_ref": "src/4"
+          },
+          {
+            "content": "样本五",
+            "exclude_annotators": [],
+            "sample_id": "S5",
+            "source_ref": "src/5"
+          },
+          {
+            "content": "样本六",
+            "exclude_annotators": [],
+            "sample_id": "S6",
+            "source_ref": "src/6"
+          }
+        ],
+        "synthetic": true
+      },
+      "expected": {
+        "annotations": [
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN1",
+            "annotator_id": "A1",
+            "compliance_status": "compliant",
+            "confidence": 0.95,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:00:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R1"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S1::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1"
+            ],
+            "sample_id": "S1",
+            "sequence": 1,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:00:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN2",
+            "annotator_id": "A2",
+            "compliance_status": "compliant",
+            "confidence": 0.9,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:10:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R2"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S2::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R2"
+            ],
+            "sample_id": "S2",
+            "sequence": 2,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:10:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN3",
+            "annotator_id": "A1",
+            "compliance_status": "compliant",
+            "confidence": 0.93,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:20:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R3"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S3::1-9",
+            "label": "contradiction",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R3"
+            ],
+            "sample_id": "S3",
+            "sequence": 3,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:20:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN4",
+            "annotator_id": "A1",
+            "compliance_status": "compliant",
+            "confidence": 0.88,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:30:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R4"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "decided",
+                "reasons": [],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S4::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S4",
+            "sequence": 4,
+            "status": "submitted",
+            "terminal_state": "decided",
+            "timestamp": "2026-01-05T09:30:00Z"
+          },
+          {
+            "ambiguity_flag": false,
+            "annotation_id": "AN5",
+            "annotator_id": "A2",
+            "compliance_status": "compliant",
+            "confidence": 0.4,
+            "decision_trace": [
+              {
+                "outcome": "submitted",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:40:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R4"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "queued",
+                "reasons": [
+                  "low_confidence"
+                ],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S5::1-9",
+            "label": "neutral",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R4"
+            ],
+            "sample_id": "S5",
+            "sequence": 5,
+            "status": "submitted",
+            "terminal_state": "queued",
+            "timestamp": "2026-01-05T09:40:00Z"
+          },
+          {
+            "ambiguity_flag": true,
+            "annotation_id": "AN6",
+            "annotator_id": "A2",
+            "compliance_status": "compliant",
+            "confidence": 0.87,
+            "decision_trace": [
+              {
+                "outcome": "flagged",
+                "stage": "submitted",
+                "ts": "2026-01-05T09:50:00Z"
+              },
+              {
+                "manual_fingerprint": "d71360346742ac2f1e8d3b5eb73a866d5e92e7f521426deb2913751a04217a67",
+                "manual_version": "1.0.0",
+                "outcome": "compliant",
+                "rule_refs": [
+                  "R1",
+                  "R3"
+                ],
+                "stage": "manual_validated",
+                "ts": "2026-02-01T00:00:00Z"
+              },
+              {
+                "outcome": "queued",
+                "reasons": [
+                  "multi_rule_hit",
+                  "rule_label_conflict",
+                  "annotator_flag"
+                ],
+                "stage": "classified",
+                "ts": "2026-02-01T00:00:00Z"
+              }
+            ],
+            "evidence_ref": "S6::1-9",
+            "label": "entailment",
+            "manual_version": "1.0.0",
+            "rule_refs": [
+              "R1",
+              "R3"
+            ],
+            "sample_id": "S6",
+            "sequence": 6,
+            "status": "flagged",
+            "terminal_state": "queued",
+            "timestamp": "2026-01-05T09:50:00Z"
+          }
+        ],
+        "annotators": [
+          {
+            "active": true,
+            "annotator_id": "A1",
+            "display_name": "甲",
+            "independence_group": "G1",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          },
+          {
+            "active": true,
+            "annotator_id": "A2",
+            "display_name": "乙",
+            "independence_group": "G2",
+            "role": "primary",
+            "trained_manual_version": "1.0.0"
+          }
+        ],
+        "config": {
+          "confidence_threshold": 0.65,
+          "future_tolerance_seconds": 0,
+          "min_evidence_chars": 1,
+          "multi_rule_threshold": 2
+        },
+        "config_override": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "manual": {
+          "effective_from": "2026-01-01T00:00:00Z",
+          "label_enum": [
+            "entailment",
+            "contradiction",
+            "neutral"
+          ],
+          "manual_id": "SELF-MANUAL",
+          "rules": [
+            {
+              "description": "直接支持",
+              "expected_label": "entailment",
+              "rule_id": "R1",
+              "scope": "direct"
+            },
+            {
+              "description": "复述支持",
+              "expected_label": "entailment",
+              "rule_id": "R2",
+              "scope": "paraphrase"
+            },
+            {
+              "description": "明确否定",
+              "expected_label": "contradiction",
+              "rule_id": "R3",
+              "scope": "negation"
+            },
+            {
+              "description": "证据不足",
+              "expected_label": "neutral",
+              "rule_id": "R4",
+              "scope": "weak"
+            }
+          ],
+          "version": "1.0.0"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检标注材料",
+        "reference_time": "2026-02-01T00:00:00Z",
+        "samples": [
+          {
+            "content": "样本一",
+            "exclude_annotators": [],
+            "sample_id": "S1",
+            "source_ref": "src/1"
+          },
+          {
+            "content": "样本二",
+            "exclude_annotators": [],
+            "sample_id": "S2",
+            "source_ref": "src/2"
+          },
+          {
+            "content": "样本三",
+            "exclude_annotators": [],
+            "sample_id": "S3",
+            "source_ref": "src/3"
+          },
+          {
+            "content": "样本四",
+            "exclude_annotators": [
+              "A2"
+            ],
+            "sample_id": "S4",
+            "source_ref": "src/4"
+          },
+          {
+            "content": "样本五",
+            "exclude_annotators": [],
+            "sample_id": "S5",
+            "source_ref": "src/5"
+          },
+          {
+            "content": "样本六",
+            "exclude_annotators": [],
+            "sample_id": "S6",
+            "source_ref": "src/6"
+          }
+        ],
+        "synthetic": true
+      },
+      "name": "detail_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_ppf_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_manual_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "merge_config_override",
+      "passed": true
+    }
+  ],
+  "passed": 116,
+  "step": 49,
+  "total": 116
+}

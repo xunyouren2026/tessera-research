@@ -1,0 +1,94 @@
+{
+  "edge_count": 6,
+  "edges": [
+    {
+      "from": "load",
+      "to": "validate"
+    },
+    {
+      "from": "validate",
+      "to": "structure"
+    },
+    {
+      "from": "validate",
+      "to": "annotate"
+    },
+    {
+      "from": "structure",
+      "to": "review"
+    },
+    {
+      "from": "annotate",
+      "to": "review"
+    },
+    {
+      "from": "review",
+      "to": "aggregate"
+    }
+  ],
+  "stage_count": 6,
+  "stages": [
+    {
+      "depends_on": [],
+      "kind": "io",
+      "label": "装载演练样本（断口失效判读候选集）",
+      "note": "",
+      "stage_id": "load"
+    },
+    {
+      "depends_on": [
+        "load"
+      ],
+      "kind": "check",
+      "label": "校验（编号唯一／数值性／条件枚举 C01-C05）",
+      "note": "",
+      "stage_id": "validate"
+    },
+    {
+      "depends_on": [
+        "validate"
+      ],
+      "kind": "transform",
+      "label": "结构化映射（029 九字段↔九变量，V04 tau 为主变量）",
+      "note": "",
+      "stage_id": "structure"
+    },
+    {
+      "depends_on": [
+        "validate"
+      ],
+      "kind": "transform",
+      "label": "标注（033 v2 四标签规划判读占位＋确定性分箱）",
+      "note": "",
+      "stage_id": "annotate"
+    },
+    {
+      "depends_on": [
+        "structure",
+        "annotate"
+      ],
+      "kind": "check",
+      "label": "复核（标注与 tau 对应一致性复算）",
+      "note": "",
+      "stage_id": "review"
+    },
+    {
+      "depends_on": [
+        "review"
+      ],
+      "kind": "reduce",
+      "label": "汇总（按 C01-C05 条件汇总 tau）",
+      "note": "",
+      "stage_id": "aggregate"
+    }
+  ],
+  "topological_order": [
+    "load",
+    "validate",
+    "structure",
+    "annotate",
+    "review",
+    "aggregate"
+  ],
+  "topologically_valid": true
+}

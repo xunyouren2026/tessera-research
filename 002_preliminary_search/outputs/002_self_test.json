@@ -1,0 +1,1286 @@
+{
+  "cases": [
+    {
+      "actual": "preliminary_search",
+      "expected": "preliminary_search",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "002_search_log.md",
+      "expected": "002_search_log.md",
+      "name": "artifact_md_name",
+      "passed": true
+    },
+    {
+      "actual": "002_search_log.md",
+      "expected": "002_search_log.md",
+      "name": "artifact_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_collapse",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "graph-neural",
+      "expected": "graph-neural",
+      "name": "normalize_term_case",
+      "passed": true
+    },
+    {
+      "actual": "graph neural",
+      "expected": "graph neural",
+      "name": "normalize_phrase_spaces",
+      "passed": true
+    },
+    {
+      "actual": "graph_neural",
+      "expected": "graph_neural",
+      "name": "slugify_term",
+      "passed": true
+    },
+    {
+      "actual": [
+        "TERM",
+        "AND",
+        "TERM"
+      ],
+      "expected": [
+        "TERM",
+        "AND",
+        "TERM"
+      ],
+      "name": "tokenize_and",
+      "passed": true
+    },
+    {
+      "actual": [
+        "TERM",
+        "OR",
+        "TERM",
+        "NOT",
+        "TERM"
+      ],
+      "expected": [
+        "TERM",
+        "OR",
+        "TERM",
+        "NOT",
+        "TERM"
+      ],
+      "name": "tokenize_mixed_ops",
+      "passed": true
+    },
+    {
+      "actual": [
+        "PHRASE",
+        "AND",
+        "TERM"
+      ],
+      "expected": [
+        "PHRASE",
+        "AND",
+        "TERM"
+      ],
+      "name": "tokenize_phrase",
+      "passed": true
+    },
+    {
+      "actual": [
+        "FIELDTERM"
+      ],
+      "expected": [
+        "FIELDTERM"
+      ],
+      "name": "tokenize_field_phrase",
+      "passed": true
+    },
+    {
+      "actual": "abstract",
+      "expected": "abstract",
+      "name": "tokenize_field_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_field_is_phrase",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LPAREN",
+        "TERM",
+        "OR",
+        "TERM",
+        "RPAREN",
+        "AND",
+        "TERM"
+      ],
+      "expected": [
+        "LPAREN",
+        "TERM",
+        "OR",
+        "TERM",
+        "RPAREN",
+        "AND",
+        "TERM"
+      ],
+      "name": "tokenize_parens",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_unclosed_quote",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_stray_colon",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "parse_and_root",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "parse_or_vs_and_precedence",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "parse_parens_precedence",
+      "passed": true
+    },
+    {
+      "actual": "OR",
+      "expected": "OR",
+      "name": "parse_parens_left_child",
+      "passed": true
+    },
+    {
+      "actual": "NOT",
+      "expected": "NOT",
+      "name": "parse_not_root",
+      "passed": true
+    },
+    {
+      "actual": "NOT",
+      "expected": "NOT",
+      "name": "parse_not_precedence",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "parse_implicit_and",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_unbalanced_paren_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_trailing_operator_raises",
+      "passed": true
+    },
+    {
+      "actual": "a AND b",
+      "expected": "a AND b",
+      "name": "canonical_simple",
+      "passed": true
+    },
+    {
+      "actual": "a AND b",
+      "expected": "a AND b",
+      "name": "canonical_case_fold",
+      "passed": true
+    },
+    {
+      "actual": "\"graph neural\"",
+      "expected": "\"graph neural\"",
+      "name": "canonical_phrase",
+      "passed": true
+    },
+    {
+      "actual": "title:\"graph neural\"",
+      "expected": "title:\"graph neural\"",
+      "name": "canonical_field",
+      "passed": true
+    },
+    {
+      "actual": "abstract:verification",
+      "expected": "abstract:verification",
+      "name": "canonical_field_word",
+      "passed": true
+    },
+    {
+      "actual": "(a OR b) AND c",
+      "expected": "(a OR b) AND c",
+      "name": "canonical_parens",
+      "passed": true
+    },
+    {
+      "actual": "NOT (a OR b)",
+      "expected": "NOT (a OR b)",
+      "name": "canonical_not_parens",
+      "passed": true
+    },
+    {
+      "actual": "\"a\" AND \"b\"",
+      "expected": "\"a\" AND \"b\"",
+      "name": "canonical_implicit",
+      "passed": true
+    },
+    {
+      "actual": "(title:x OR abstract:y) AND NOT survey",
+      "expected": "(title:x OR abstract:y) AND NOT survey",
+      "name": "canonical_idempotent_1",
+      "passed": true
+    },
+    {
+      "actual": "\"systematic review\" OR \"evidence synthesis\"",
+      "expected": "\"systematic review\" OR \"evidence synthesis\"",
+      "name": "canonical_idempotent_2",
+      "passed": true
+    },
+    {
+      "actual": "NOT (a OR b) AND c",
+      "expected": "NOT (a OR b) AND c",
+      "name": "canonical_idempotent_3",
+      "passed": true
+    },
+    {
+      "actual": "title:\"large language model\" AND abstract:\"fact checking\" AND NOT (survey OR review)",
+      "expected": "title:\"large language model\" AND abstract:\"fact checking\" AND NOT (survey OR review)",
+      "name": "canonical_idempotent_4",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b c",
+        "d"
+      ],
+      "expected": [
+        "a",
+        "b c",
+        "d"
+      ],
+      "name": "extract_terms_set",
+      "passed": true
+    },
+    {
+      "actual": [
+        "AND",
+        "NOT",
+        "OR"
+      ],
+      "expected": [
+        "AND",
+        "NOT",
+        "OR"
+      ],
+      "name": "collect_operators",
+      "passed": true
+    },
+    {
+      "actual": [
+        "abstract",
+        "title"
+      ],
+      "expected": [
+        "abstract",
+        "title"
+      ],
+      "name": "collect_fields",
+      "passed": true
+    },
+    {
+      "actual": "a AND \"graph neural\"",
+      "expected": "a AND \"graph neural\"",
+      "name": "build_query_and",
+      "passed": true
+    },
+    {
+      "actual": "title:\"graph neural\" OR title:agent",
+      "expected": "title:\"graph neural\" OR title:agent",
+      "name": "build_query_or_field",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "build_query_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_differs",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedupe_unique_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedupe_removed_count",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "token_jaccard_partial",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": "Semantic Scholar",
+      "expected": "Semantic Scholar",
+      "name": "normalize_db_s2",
+      "passed": true
+    },
+    {
+      "actual": "Web of Science",
+      "expected": "Web of Science",
+      "name": "normalize_db_wos",
+      "passed": true
+    },
+    {
+      "actual": "CNKI",
+      "expected": "CNKI",
+      "name": "normalize_db_cnki",
+      "passed": true
+    },
+    {
+      "actual": "Semantic Scholar",
+      "expected": "Semantic Scholar",
+      "name": "normalize_db_canonical",
+      "passed": true
+    },
+    {
+      "actual": "Web of Science",
+      "expected": "Web of Science",
+      "name": "normalize_db_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_db_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_db_bad",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "normalize_db_unknown",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_db_raises",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-15",
+      "expected": "2026-01-15",
+      "name": "reference_date_iso",
+      "passed": true
+    },
+    {
+      "actual": 84,
+      "expected": 84,
+      "name": "window_year_range_span",
+      "passed": true
+    },
+    {
+      "actual": 96,
+      "expected": 96,
+      "name": "window_year_range_2",
+      "passed": true
+    },
+    {
+      "actual": 54,
+      "expected": 54,
+      "name": "window_month_range",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "window_single_year",
+      "passed": true
+    },
+    {
+      "actual": 60,
+      "expected": 60,
+      "name": "window_relative",
+      "passed": true
+    },
+    {
+      "actual": [
+        2020,
+        2026
+      ],
+      "expected": [
+        2020,
+        2026
+      ],
+      "name": "window_bounds",
+      "passed": true
+    },
+    {
+      "actual": "2022-01",
+      "expected": "2022-01",
+      "name": "window_start_label",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "window_span_years",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "window_bad_order_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "window_bad_text_raises",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "hit_count_int",
+      "passed": true
+    },
+    {
+      "actual": 100,
+      "expected": 100,
+      "name": "hit_count_str",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hit_count_negative_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hit_count_bool_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hit_count_float_raises",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median_even",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "percentile_quartile",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": 25.0,
+      "expected": 25.0,
+      "name": "percentile_p75",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "log_heat_9",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "log_heat_0",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "log_heat_99",
+      "passed": true
+    },
+    {
+      "actual": 60.0,
+      "expected": 60.0,
+      "name": "aggregate_total",
+      "passed": true
+    },
+    {
+      "actual": 20.0,
+      "expected": 20.0,
+      "name": "aggregate_mean",
+      "passed": true
+    },
+    {
+      "actual": 20.0,
+      "expected": 20.0,
+      "name": "aggregate_median",
+      "passed": true
+    },
+    {
+      "actual": {
+        "OpenAlex": 10,
+        "PubMed": 30,
+        "arXiv": 20
+      },
+      "expected": {
+        "OpenAlex": 10,
+        "PubMed": 30,
+        "arXiv": 20
+      },
+      "name": "aggregate_per_db",
+      "passed": true
+    },
+    {
+      "actual": 60,
+      "expected": 60,
+      "name": "merge_grand_total",
+      "passed": true
+    },
+    {
+      "actual": {
+        "OpenAlex": 10,
+        "PubMed": 30,
+        "arXiv": 20
+      },
+      "expected": {
+        "OpenAlex": 10,
+        "PubMed": 30,
+        "arXiv": 20
+      },
+      "name": "merge_per_db",
+      "passed": true
+    },
+    {
+      "actual": [
+        30,
+        30
+      ],
+      "expected": [
+        30,
+        30
+      ],
+      "name": "merge_group_totals",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "coverage_group_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "coverage_distinct_databases",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "coverage_db_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.6666666666666666,
+      "name": "coverage_operator_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_term_uniqueness",
+      "passed": true
+    },
+    {
+      "actual": 60,
+      "expected": 60,
+      "name": "hotcold_grand_total",
+      "passed": true
+    },
+    {
+      "actual": 30.0,
+      "expected": 30.0,
+      "name": "hotcold_mean",
+      "passed": true
+    },
+    {
+      "actual": 30.0,
+      "expected": 30.0,
+      "name": "hotcold_p25",
+      "passed": true
+    },
+    {
+      "actual": "hot",
+      "expected": "hot",
+      "name": "hotcold_band",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "hotcold_band_counts",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "FIELDTERM",
+        "position": 7,
+        "value": {
+          "field": "title",
+          "is_phrase": true,
+          "term": "x y"
+        }
+      },
+      "expected": {
+        "kind": "FIELDTERM",
+        "position": 7,
+        "value": {
+          "field": "title",
+          "is_phrase": true,
+          "term": "x y"
+        }
+      },
+      "name": "roundtrip_token",
+      "passed": true
+    },
+    {
+      "actual": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "a"
+              },
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "b"
+              }
+            ],
+            "kind": "OR",
+            "value": null
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "PHRASE",
+                "value": "c d"
+              }
+            ],
+            "kind": "NOT",
+            "value": null
+          }
+        ],
+        "kind": "AND",
+        "value": null
+      },
+      "expected": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "a"
+              },
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "b"
+              }
+            ],
+            "kind": "OR",
+            "value": null
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "PHRASE",
+                "value": "c d"
+              }
+            ],
+            "kind": "NOT",
+            "value": null
+          }
+        ],
+        "kind": "AND",
+        "value": null
+      },
+      "name": "roundtrip_boolnode",
+      "passed": true
+    },
+    {
+      "actual": {
+        "database": "arXiv",
+        "hit_count": 12,
+        "note": "n",
+        "retrieved_at": "2026-01-01"
+      },
+      "expected": {
+        "database": "arXiv",
+        "hit_count": 12,
+        "note": "n",
+        "retrieved_at": "2026-01-01"
+      },
+      "name": "roundtrip_hitrecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "end_month": 12,
+        "end_year": 2026,
+        "granularity": "year",
+        "raw": "2020-2026",
+        "span_months": 84,
+        "start_month": 1,
+        "start_year": 2020
+      },
+      "expected": {
+        "end_month": 12,
+        "end_year": 2026,
+        "granularity": "year",
+        "raw": "2020-2026",
+        "span_months": 84,
+        "start_month": 1,
+        "start_year": 2020
+      },
+      "name": "roundtrip_windowspec",
+      "passed": true
+    },
+    {
+      "actual": {
+        "canonical_query": "a AND \"graph neural\"",
+        "field_scope": "all",
+        "fingerprint": "",
+        "group_id": "T1",
+        "hits": [
+          {
+            "database": "OpenAlex",
+            "hit_count": 10,
+            "note": "",
+            "retrieved_at": ""
+          },
+          {
+            "database": "arXiv",
+            "hit_count": 20,
+            "note": "",
+            "retrieved_at": ""
+          }
+        ],
+        "keywords": [
+          "a",
+          "graph neural"
+        ],
+        "note": "",
+        "operator": "AND",
+        "query": "a AND \"graph neural\"",
+        "time_window_raw": "2020-2021",
+        "window": {
+          "end_month": 12,
+          "end_year": 2021,
+          "granularity": "year",
+          "raw": "2020-2021",
+          "span_months": 24,
+          "start_month": 1,
+          "start_year": 2020
+        }
+      },
+      "expected": {
+        "canonical_query": "a AND \"graph neural\"",
+        "field_scope": "all",
+        "fingerprint": "",
+        "group_id": "T1",
+        "hits": [
+          {
+            "database": "OpenAlex",
+            "hit_count": 10,
+            "note": "",
+            "retrieved_at": ""
+          },
+          {
+            "database": "arXiv",
+            "hit_count": 20,
+            "note": "",
+            "retrieved_at": ""
+          }
+        ],
+        "keywords": [
+          "a",
+          "graph neural"
+        ],
+        "note": "",
+        "operator": "AND",
+        "query": "a AND \"graph neural\"",
+        "time_window_raw": "2020-2021",
+        "window": {
+          "end_month": 12,
+          "end_year": 2021,
+          "granularity": "year",
+          "raw": "2020-2021",
+          "span_months": 24,
+          "start_month": 1,
+          "start_year": 2020
+        }
+      },
+      "name": "roundtrip_querygroup",
+      "passed": true
+    },
+    {
+      "actual": {
+        "database_coverage_ratio": 0.25,
+        "distinct_databases": 3,
+        "distinct_fields": [],
+        "field_coverage_ratio": 0.0,
+        "group_count": 2,
+        "operator_coverage_ratio": 0.666667,
+        "operators": [
+          "AND",
+          "OR"
+        ],
+        "overall_score": 0.403333,
+        "term_uniqueness": 1.0,
+        "total_terms": 4,
+        "unique_terms": 4,
+        "window_coverage_ratio": 0.3,
+        "window_union_years": 3
+      },
+      "expected": {
+        "database_coverage_ratio": 0.25,
+        "distinct_databases": 3,
+        "distinct_fields": [],
+        "field_coverage_ratio": 0.0,
+        "group_count": 2,
+        "operator_coverage_ratio": 0.666667,
+        "operators": [
+          "AND",
+          "OR"
+        ],
+        "overall_score": 0.403333,
+        "term_uniqueness": 1.0,
+        "total_terms": 4,
+        "unique_terms": 4,
+        "window_coverage_ratio": 0.3,
+        "window_union_years": 3
+      },
+      "name": "roundtrip_coveragemetrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "band_counts": {
+          "cold": 0,
+          "hot": 2,
+          "warm": 0
+        },
+        "grand_total": 60,
+        "group_count": 2,
+        "max_hits": 30,
+        "mean_hits": 30.0,
+        "median_hits": 30.0,
+        "min_hits": 30,
+        "p25": 30.0,
+        "p75": 30.0,
+        "per_group": [
+          {
+            "group_id": "T1",
+            "heat_band": "hot",
+            "hit_share": 0.5,
+            "log_heat": 1.491362,
+            "total_hits": 30
+          },
+          {
+            "group_id": "T2",
+            "heat_band": "hot",
+            "hit_share": 0.5,
+            "log_heat": 1.491362,
+            "total_hits": 30
+          }
+        ],
+        "thresholds": {
+          "log_base": 10.0,
+          "p25": 30.0,
+          "p75": 30.0
+        }
+      },
+      "expected": {
+        "band_counts": {
+          "cold": 0,
+          "hot": 2,
+          "warm": 0
+        },
+        "grand_total": 60,
+        "group_count": 2,
+        "max_hits": 30,
+        "mean_hits": 30.0,
+        "median_hits": 30.0,
+        "min_hits": 30,
+        "p25": 30.0,
+        "p75": 30.0,
+        "per_group": [
+          {
+            "group_id": "T1",
+            "heat_band": "hot",
+            "hit_share": 0.5,
+            "log_heat": 1.491362,
+            "total_hits": 30
+          },
+          {
+            "group_id": "T2",
+            "heat_band": "hot",
+            "hit_share": 0.5,
+            "log_heat": 1.491362,
+            "total_hits": 30
+          }
+        ],
+        "thresholds": {
+          "log_base": 10.0,
+          "p25": 30.0,
+          "p75": 30.0
+        }
+      },
+      "name": "roundtrip_hotcoldmetrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "log_base": 10.0,
+          "max_groups": 5,
+          "min_groups": 3,
+          "min_hits_for_coverage": 1,
+          "min_query_terms": 1,
+          "reference_window_years": 10
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "groups": [
+          {
+            "canonical_query": "a AND \"graph neural\"",
+            "field_scope": "all",
+            "fingerprint": "",
+            "group_id": "T1",
+            "hits": [
+              {
+                "database": "OpenAlex",
+                "hit_count": 10,
+                "note": "",
+                "retrieved_at": ""
+              },
+              {
+                "database": "arXiv",
+                "hit_count": 20,
+                "note": "",
+                "retrieved_at": ""
+              }
+            ],
+            "keywords": [
+              "a",
+              "graph neural"
+            ],
+            "note": "",
+            "operator": "AND",
+            "query": "a AND \"graph neural\"",
+            "time_window_raw": "2020-2021",
+            "window": {
+              "end_month": 12,
+              "end_year": 2021,
+              "granularity": "year",
+              "raw": "2020-2021",
+              "span_months": 24,
+              "start_month": 1,
+              "start_year": 2020
+            }
+          },
+          {
+            "canonical_query": "c OR d",
+            "field_scope": "all",
+            "fingerprint": "",
+            "group_id": "T2",
+            "hits": [
+              {
+                "database": "PubMed",
+                "hit_count": 30,
+                "note": "",
+                "retrieved_at": ""
+              }
+            ],
+            "keywords": [
+              "c",
+              "d"
+            ],
+            "note": "",
+            "operator": "OR",
+            "query": "c OR d",
+            "time_window_raw": "2021-2022",
+            "window": {
+              "end_month": 12,
+              "end_year": 2022,
+              "granularity": "year",
+              "raw": "2021-2022",
+              "span_months": 24,
+              "start_month": 1,
+              "start_year": 2021
+            }
+          }
+        ],
+        "notice": "n",
+        "project_title": "T",
+        "reference_date": "2026-01-15",
+        "synthetic": true
+      },
+      "expected": {
+        "config": {
+          "log_base": 10.0,
+          "max_groups": 5,
+          "min_groups": 3,
+          "min_hits_for_coverage": 1,
+          "min_query_terms": 1,
+          "reference_window_years": 10
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "groups": [
+          {
+            "canonical_query": "a AND \"graph neural\"",
+            "field_scope": "all",
+            "fingerprint": "",
+            "group_id": "T1",
+            "hits": [
+              {
+                "database": "OpenAlex",
+                "hit_count": 10,
+                "note": "",
+                "retrieved_at": ""
+              },
+              {
+                "database": "arXiv",
+                "hit_count": 20,
+                "note": "",
+                "retrieved_at": ""
+              }
+            ],
+            "keywords": [
+              "a",
+              "graph neural"
+            ],
+            "note": "",
+            "operator": "AND",
+            "query": "a AND \"graph neural\"",
+            "time_window_raw": "2020-2021",
+            "window": {
+              "end_month": 12,
+              "end_year": 2021,
+              "granularity": "year",
+              "raw": "2020-2021",
+              "span_months": 24,
+              "start_month": 1,
+              "start_year": 2020
+            }
+          },
+          {
+            "canonical_query": "c OR d",
+            "field_scope": "all",
+            "fingerprint": "",
+            "group_id": "T2",
+            "hits": [
+              {
+                "database": "PubMed",
+                "hit_count": 30,
+                "note": "",
+                "retrieved_at": ""
+              }
+            ],
+            "keywords": [
+              "c",
+              "d"
+            ],
+            "note": "",
+            "operator": "OR",
+            "query": "c OR d",
+            "time_window_raw": "2021-2022",
+            "window": {
+              "end_month": 12,
+              "end_year": 2022,
+              "granularity": "year",
+              "raw": "2021-2022",
+              "span_months": 24,
+              "start_month": 1,
+              "start_year": 2021
+            }
+          }
+        ],
+        "notice": "n",
+        "project_title": "T",
+        "reference_date": "2026-01-15",
+        "synthetic": true
+      },
+      "name": "roundtrip_searchdataset",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_hit_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_query_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_group",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_verification_keys",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        1
+      ],
+      "name": "render_selftest_counts",
+      "passed": true
+    }
+  ],
+  "passed": 121,
+  "total": 121
+}

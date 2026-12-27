@@ -1,0 +1,208 @@
+{
+  "enum_sets": {
+    "chirality_pair": [
+      "homo",
+      "rac",
+      "hetero"
+    ],
+    "orientation_deg": [
+      "deg0",
+      "deg45",
+      "deg90"
+    ]
+  },
+  "field_count": 9,
+  "field_names": [
+    "chirality_pair",
+    "orientation_deg",
+    "catechol_molpct",
+    "lap_shear_kpa",
+    "interface_energy_jm2",
+    "substrate_ra_um",
+    "cure_temp_c",
+    "ambient_humidity_pct",
+    "dry_film_um"
+  ],
+  "fields": [
+    {
+      "aliases": [
+        "chirality_pair",
+        "chirality",
+        "手性配对"
+      ],
+      "enum": [
+        "homo",
+        "rac",
+        "hetero"
+      ],
+      "maximum": null,
+      "minimum": null,
+      "name": "chirality_pair",
+      "required": true,
+      "type": "enum",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "orientation_deg",
+        "orientation",
+        "取向角"
+      ],
+      "enum": [
+        "deg0",
+        "deg45",
+        "deg90"
+      ],
+      "maximum": null,
+      "minimum": null,
+      "name": "orientation_deg",
+      "required": true,
+      "type": "enum",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "catechol_molpct",
+        "catechol",
+        "儿茶酚摩尔百分比"
+      ],
+      "enum": [],
+      "maximum": 100.0,
+      "minimum": 0.0,
+      "name": "catechol_molpct",
+      "required": true,
+      "type": "float",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "lap_shear_kpa",
+        "lap_shear",
+        "搭接剪切"
+      ],
+      "enum": [],
+      "maximum": 500.0,
+      "minimum": 0.0,
+      "name": "lap_shear_kpa",
+      "required": true,
+      "type": "float",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "interface_energy_jm2",
+        "interface_energy",
+        "界面能"
+      ],
+      "enum": [],
+      "maximum": 100.0,
+      "minimum": 0.0,
+      "name": "interface_energy_jm2",
+      "required": true,
+      "type": "float",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "substrate_ra_um",
+        "substrate_ra",
+        "粗糙度"
+      ],
+      "enum": [],
+      "maximum": 10.0,
+      "minimum": 0.0,
+      "name": "substrate_ra_um",
+      "required": true,
+      "type": "float",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "cure_temp_c",
+        "cure_temp",
+        "固化温度"
+      ],
+      "enum": [],
+      "maximum": 80.0,
+      "minimum": 20.0,
+      "name": "cure_temp_c",
+      "required": true,
+      "type": "float",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "ambient_humidity_pct",
+        "ambient_humidity",
+        "湿度"
+      ],
+      "enum": [],
+      "maximum": 100.0,
+      "minimum": 0.0,
+      "name": "ambient_humidity_pct",
+      "required": true,
+      "type": "float",
+      "unique": false
+    },
+    {
+      "aliases": [
+        "dry_film_um",
+        "dry_film",
+        "干膜厚度"
+      ],
+      "enum": [],
+      "maximum": 200.0,
+      "minimum": 0.0,
+      "name": "dry_film_um",
+      "required": true,
+      "type": "float",
+      "unique": false
+    }
+  ],
+  "fingerprint_algorithm": "sha256(dumps_json(sort_keys(name,version,fields)))",
+  "ranges": {
+    "ambient_humidity_pct": {
+      "maximum": 100.0,
+      "minimum": 0.0
+    },
+    "catechol_molpct": {
+      "maximum": 100.0,
+      "minimum": 0.0
+    },
+    "cure_temp_c": {
+      "maximum": 80.0,
+      "minimum": 20.0
+    },
+    "dry_film_um": {
+      "maximum": 200.0,
+      "minimum": 0.0
+    },
+    "interface_energy_jm2": {
+      "maximum": 100.0,
+      "minimum": 0.0
+    },
+    "lap_shear_kpa": {
+      "maximum": 500.0,
+      "minimum": 0.0
+    },
+    "substrate_ra_um": {
+      "maximum": 10.0,
+      "minimum": 0.0
+    }
+  },
+  "required_fields": [
+    "chirality_pair",
+    "orientation_deg",
+    "catechol_molpct",
+    "lap_shear_kpa",
+    "interface_energy_jm2",
+    "substrate_ra_um",
+    "cure_temp_c",
+    "ambient_humidity_pct",
+    "dry_film_um"
+  ],
+  "schema_fingerprint": "ea0d2523486a9062bb8a0e2a767f21256e279c0f276e5c121d2985d1faa36de6",
+  "schema_name": "dryrun_lap_shear_record",
+  "schema_version": "1.0.0",
+  "unique_fields": []
+}

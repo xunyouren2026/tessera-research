@@ -1,0 +1,552 @@
+{
+  "cases": [
+    {
+      "actual": "method_chapter_draft",
+      "expected": "method_chapter_draft",
+      "name": "spec_num_slug",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "required_section_count",
+      "passed": true
+    },
+    {
+      "actual": "037_method_chapter.md",
+      "expected": "037_method_chapter.md",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_basic",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "normalize_whitespace_empty",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "alpha beta",
+      "expected": "alpha beta",
+      "name": "normalize_token_mixed",
+      "passed": true
+    },
+    {
+      "actual": "research_subjects",
+      "expected": "research_subjects",
+      "name": "slugify_key_basic",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "slugify_key_cjk",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "levenshtein_flaw_lawn",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1,
+      "name": "percentile_low_clamp",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "240",
+      "expected": "240",
+      "name": "canonical_number_int_str",
+      "passed": true
+    },
+    {
+      "actual": "0.8",
+      "expected": "0.8",
+      "name": "canonical_number_float_trim",
+      "passed": true
+    },
+    {
+      "actual": "3",
+      "expected": "3",
+      "name": "canonical_number_int_obj",
+      "passed": true
+    },
+    {
+      "actual": "240",
+      "expected": "240",
+      "name": "canonical_number_float_obj",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R01",
+        "R02"
+      ],
+      "expected": [
+        "R01",
+        "R02"
+      ],
+      "name": "citation_extract_two",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "citation_extract_none",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R02",
+        "R003"
+      ],
+      "expected": [
+        "R02",
+        "R003"
+      ],
+      "name": "citation_extract_min_two_digits",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "citation_validate_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R99"
+      ],
+      "expected": [
+        "R99"
+      ],
+      "name": "citation_validate_unresolved",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R02"
+      ],
+      "expected": [
+        "R02"
+      ],
+      "name": "citation_validate_unused",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "repro_full_section",
+      "passed": true
+    },
+    {
+      "actual": [
+        "reproduction_steps"
+      ],
+      "expected": [
+        "reproduction_steps"
+      ],
+      "name": "repro_missing_steps",
+      "passed": true
+    },
+    {
+      "actual": [
+        "source_refs_unresolved"
+      ],
+      "expected": [
+        "source_refs_unresolved"
+      ],
+      "name": "repro_unresolved_refs",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "repro_all_three_missing",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "schema_all_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_order_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "reproduction_environment"
+      ],
+      "expected": [
+        "reproduction_environment"
+      ],
+      "name": "schema_missing_one",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "schema_swapped_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numbering_continuity_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "numbering_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S1"
+      ],
+      "expected": [
+        "S1"
+      ],
+      "name": "numbering_malformed",
+      "passed": true
+    },
+    {
+      "actual": [
+        3,
+        8
+      ],
+      "expected": [
+        3,
+        8
+      ],
+      "name": "parse_section_number_ok",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_section_number_bad",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "provenance_no_dangling",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "provenance_dangling_detected",
+      "passed": true
+    },
+    {
+      "actual": "dangling_failure_point",
+      "expected": "dangling_failure_point",
+      "name": "provenance_dangling_code",
+      "passed": true
+    },
+    {
+      "actual": "unknown_provenance_kind",
+      "expected": "unknown_provenance_kind",
+      "name": "provenance_unknown_kind",
+      "passed": true
+    },
+    {
+      "actual": "origin_step_mismatch",
+      "expected": "origin_step_mismatch",
+      "name": "provenance_origin_mismatch",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bindings_all_present",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bindings_dangling",
+      "passed": true
+    },
+    {
+      "actual": 0.6,
+      "expected": 0.6,
+      "name": "failure_point_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "failure_point_ratio_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "failure_point_ratio_all",
+      "passed": true
+    },
+    {
+      "actual": 0.65,
+      "expected": 0.65,
+      "name": "reproducibility_index_mixed",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "reproducibility_index_full",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "reproducibility_index_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "240",
+          "条"
+        ],
+        [
+          "6",
+          "名"
+        ]
+      ],
+      "expected": [
+        [
+          "240",
+          "条"
+        ],
+        [
+          "6",
+          "名"
+        ]
+      ],
+      "name": "number_unit_extract",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "number_unit_consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "number_unit_unknown_pair",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "number_unit_unknown_count",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "glossary_consistent",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "glossary_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": "6449e2683a5920f53b6ae86e6f239f1d4909586e2e1ad97710f14cc784395072",
+      "expected": "6449e2683a5920f53b6ae86e6f239f1d4909586e2e1ad97710f14cc784395072",
+      "name": "fingerprint_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_method_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_method_decision",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_provenance_entry",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_provenance_registry",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_bibliography",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_glossary_term",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_quantity",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_repro_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_method_chapter",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_audit_report",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "audit_no_blocking_on_good_input",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "audit_detects_dangling_provenance",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "provenance_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "repro_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_table_header",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "sha256_known_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "selftest_case_count_ge_40",
+      "passed": true
+    }
+  ],
+  "passed": 81,
+  "total": 81
+}

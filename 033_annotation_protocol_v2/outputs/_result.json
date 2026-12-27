@@ -1,0 +1,204 @@
+{
+  "acceptance_criteria": "每条分歧案例在 v2 中有对应规则；版本变更记录在案",
+  "artifacts": [
+    "033_annotation_v2.md",
+    "033_protocol_v2.json",
+    "033_rules.csv",
+    "033_disagreements.csv",
+    "033_changelog.jsonl",
+    "033_diff.json",
+    "033_self_test.json",
+    "033_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "分歧 3 条，未覆盖 无，覆盖率 1.0000",
+      "evidence": "033_annotation_v2.md",
+      "name": "every_disagreement_has_rule",
+      "passed": true
+    },
+    {
+      "detail": "双向绑定异常：无",
+      "evidence": "033_protocol_v2.json",
+      "name": "bidirectional_binding_consistent",
+      "passed": true
+    },
+    {
+      "detail": "变更记录 11 条，字段齐全=True",
+      "evidence": "033_changelog.jsonl",
+      "name": "change_log_recorded",
+      "passed": true
+    },
+    {
+      "detail": "v1=1.0.0 -> v2=2.0.0；问题=无",
+      "evidence": "033_protocol_v2.json",
+      "name": "version_semver_incremented",
+      "passed": true
+    },
+    {
+      "detail": "产物指纹 6130d934b8f3ebc30b14dd280ef19bbe408198d9f13e991e10c3c3820db262f0 / 复算 6130d934b8f3ebc30b14dd280ef19bbe408198d9f13e991e10c3c3820db262f0",
+      "evidence": "033_protocol_v2.json",
+      "name": "content_fingerprint_matches",
+      "passed": true
+    },
+    {
+      "detail": "冲突规则对 0 个",
+      "evidence": "033_verification.json",
+      "name": "no_rule_conflicts",
+      "passed": true
+    },
+    {
+      "detail": "重复规则对 0 个",
+      "evidence": "033_verification.json",
+      "name": "no_duplicate_rules",
+      "passed": true
+    },
+    {
+      "detail": "守恒问题：无",
+      "evidence": "033_verification.json",
+      "name": "v1_rule_conservation_holds",
+      "passed": true
+    },
+    {
+      "detail": "四要素问题：无",
+      "evidence": "033_annotation_v2.md",
+      "name": "four_elements_complete",
+      "passed": true
+    },
+    {
+      "detail": "块序列可逆重建 v1 与 v2",
+      "evidence": "033_diff.json",
+      "name": "lcs_diff_rebuilds_both_versions",
+      "passed": true
+    },
+    {
+      "detail": "块统计：equal=4, insert=1, delete=1, modify=3",
+      "evidence": "033_diff.json",
+      "name": "lcs_diff_has_all_change_blocks",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 字节 12407，含全部 3 个案例 ID",
+      "evidence": "033_annotation_v2.md",
+      "name": "markdown_lists_all_disagreements",
+      "passed": true
+    },
+    {
+      "detail": "protocol 对象 JSON 往返一致",
+      "evidence": "033_protocol_v2.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 11 / 规则数 11",
+      "evidence": "033_rules.csv",
+      "name": "rules_csv_wellformed",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行数 11 / changelog 11",
+      "evidence": "033_changelog.jsonl",
+      "name": "changelog_jsonl_wellformed",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 119/119 通过",
+      "evidence": "033_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 033_annotation_v2.md 存在",
+      "evidence": "033_annotation_protocol_v2/outputs/033_annotation_v2.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 16 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_031', 'UPSTREAM_STEP_032']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:25+00:00",
+  "metrics": {
+    "bidirectional_consistent": true,
+    "change_block_counts": {
+      "delete": 1,
+      "equal": 4,
+      "insert": 1,
+      "modify": 3
+    },
+    "changelog_count": 11,
+    "conflict_rule_pairs": 0,
+    "conservation_ok": true,
+    "coverage_ratio": 1.0,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "033_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/033_input.json",
+        "rows": 1,
+        "sha256": "d9aa5f62a6a04374cd9b148886565a57346535453865bc50a7f5ad774dac5462"
+      },
+      {
+        "name": "upstream_031",
+        "origin": "UPSTREAM_STEP_031",
+        "path": "031_annotation_protocol_v1/outputs/031_annotation_v1.md",
+        "rows": 1,
+        "sha256": "216f80304b92705884b4229b63344c2c45775eebd10015d00ea9c9257c642e3e"
+      },
+      {
+        "name": "upstream_032",
+        "origin": "UPSTREAM_STEP_032",
+        "path": "032_interannotator_pilot/outputs/032_kappa.json",
+        "rows": 1,
+        "sha256": "efc430da8e4d85dd30ee51c791a05604a9d63a8991ae8d9b2559ed04311fc548"
+      }
+    ],
+    "diff_rebuild_ok": true,
+    "disagreement_count": 3,
+    "duplicate_rule_pairs": 0,
+    "four_element_issues": 0,
+    "mode": "real",
+    "rule_count": 11,
+    "self_test_passed": 119,
+    "self_test_total": 119,
+    "tag_count": 4,
+    "uncovered_disagreements": [],
+    "upstream_031_available": true,
+    "upstream_032_available": true,
+    "v1_version": "1.0.0",
+    "v2_content_sha256": "6130d934b8f3ebc30b14dd280ef19bbe408198d9f13e991e10c3c3820db262f0",
+    "v2_version": "2.0.0"
+  },
+  "mode": "real",
+  "note": "分歧案例与 v2 规则来自输入材料；程序完成 LCS 逐行 diff、双向绑定覆盖率、变更记录、版本与指纹、冲突重复守恒四要素校验",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "annotation_protocol_v2",
+  "started_at": "2026-12-27T04:37:25+00:00",
+  "step": 33
+}

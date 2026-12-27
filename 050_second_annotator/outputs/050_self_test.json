@@ -1,0 +1,1467 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "second_annotator",
+      "expected": "second_annotator",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "050_agreement.json",
+      "expected": "050_agreement.json",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "normalize_label_case",
+      "passed": true
+    },
+    {
+      "actual": "firstlabel",
+      "expected": "firstlabel",
+      "name": "normalize_field",
+      "passed": true
+    },
+    {
+      "actual": "A_Study__2026",
+      "expected": "A_Study__2026",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-02T09:00:00+00:00",
+      "expected": "2026-11-02T09:00:00+00:00",
+      "name": "parse_timestamp_z",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_timestamp_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ordered_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ordered_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "within_window_true",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_p0",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_p100",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_ratio_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clamp",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "expected": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "name": "linear_weights_2",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "quadratic_weights_3",
+      "passed": true
+    },
+    {
+      "actual": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "expected": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_differs",
+      "passed": true
+    },
+    {
+      "actual": 0.8125,
+      "expected": 0.8125,
+      "name": "ref_po",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "ref_pe",
+      "passed": true
+    },
+    {
+      "actual": 0.625,
+      "expected": 0.625,
+      "name": "cohens_kappa_reference_0625",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "kappa_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "kappa_chance",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "kappa_pe_one_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.625,
+      "expected": 0.625,
+      "name": "weighted_linear_k2_equals_unweighted",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "weighted_quadratic_perfect",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "weighted_unknown_scheme_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "expected": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "name": "marginal_sums",
+      "passed": true
+    },
+    {
+      "actual": 0.8125,
+      "expected": 0.8125,
+      "name": "per_label_psa",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "pair_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pair_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pair_all_agree",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S999"
+      ],
+      "expected": [
+        "S999"
+      ],
+      "name": "pair_extra_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S004",
+        "S005"
+      ],
+      "expected": [
+        "S004",
+        "S005"
+      ],
+      "name": "pair_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S001"
+      ],
+      "expected": [
+        "S001"
+      ],
+      "name": "pair_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "name": "confusion_from_pairs",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "confusion_sum_equals_n",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bootstrap_reproducible",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bootstrap_reproducible_high",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bootstrap_perfect_ci_low",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bootstrap_perfect_ci_high",
+      "passed": true
+    },
+    {
+      "actual": 120,
+      "expected": 120,
+      "name": "bootstrap_kept",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bootstrap_ci_ordered",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bootstrap_empty_kept",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "annotator_distinct",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "annotator_same_id_rejected",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "protocol_consistent",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "temporal_order_valid",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "attestation_valid",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "no_leakage_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leakage_field_token_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leakage_value_echo_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leakage_any_label_in_metadata_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "blinding_audit_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "blinding_audit_checks_all_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "blinding_audit_same_id_fails",
+      "passed": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "config_override_kappa",
+      "passed": true
+    },
+    {
+      "actual": 0.6,
+      "expected": 0.6,
+      "name": "threshold_from_payload",
+      "passed": true
+    },
+    {
+      "actual": 0.6,
+      "expected": 0.6,
+      "name": "threshold_fallback",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "perfect_kappa",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "threshold_pass_overall",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "threshold_fail_overall",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "threshold_fail_requires_revision",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "disagreement_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "disagreement_needs_adjudication",
+      "passed": true
+    },
+    {
+      "actual": "ADJ-1",
+      "expected": "ADJ-1",
+      "name": "disagreement_ref",
+      "passed": true
+    },
+    {
+      "actual": "sporadic_confusion",
+      "expected": "sporadic_confusion",
+      "name": "disagreement_systematic",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "revision_valid",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "revision_action_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "revision_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "revision_unbound_detected",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "revision_optional_when_pass",
+      "passed": true
+    },
+    {
+      "actual": "CLOSED",
+      "expected": "CLOSED",
+      "name": "state_machine_closed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "state_chain_linked",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "name": "state_seq_increments",
+      "passed": true
+    },
+    {
+      "actual": "BLIND_VIOLATION",
+      "expected": "BLIND_VIOLATION",
+      "name": "state_blind_violation",
+      "passed": true
+    },
+    {
+      "actual": "CLOSED",
+      "expected": "CLOSED",
+      "name": "state_revision_closed",
+      "passed": true
+    },
+    {
+      "actual": "REVISION_INCOMPLETE",
+      "expected": "REVISION_INCOMPLETE",
+      "name": "state_revision_incomplete",
+      "passed": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "name": "verdict_pass",
+      "passed": true
+    },
+    {
+      "actual": "REVISE",
+      "expected": "REVISE",
+      "name": "verdict_revise",
+      "passed": true
+    },
+    {
+      "actual": "BLIND_FAIL",
+      "expected": "BLIND_FAIL",
+      "name": "verdict_blind_fail",
+      "passed": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "name": "verdict_fail",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotated_at": "2026-11-02T09:00:00Z",
+        "annotator_id": "A",
+        "blind_form_id": "BF-02",
+        "label": "yes",
+        "protocol_version": "1.3.0",
+        "sample_id": "S1"
+      },
+      "expected": {
+        "annotated_at": "2026-11-02T09:00:00Z",
+        "annotator_id": "A",
+        "blind_form_id": "BF-02",
+        "label": "yes",
+        "protocol_version": "1.3.0",
+        "sample_id": "S1"
+      },
+      "name": "roundtrip_annotation_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotator_id": "ANNOT-B2",
+        "blind_attestation": {
+          "attested_at": "2026-11-03T17:10:00Z",
+          "did_not_view_first_labels": true,
+          "form_id": "BF-02",
+          "method": "sealed_form",
+          "witness": "office"
+        },
+        "finished_at": "2026-11-03T17:00:00Z",
+        "name": "B",
+        "role": "independent_secondary",
+        "started_at": "2026-11-03T09:00:00Z"
+      },
+      "expected": {
+        "annotator_id": "ANNOT-B2",
+        "blind_attestation": {
+          "attested_at": "2026-11-03T17:10:00Z",
+          "did_not_view_first_labels": true,
+          "form_id": "BF-02",
+          "method": "sealed_form",
+          "witness": "office"
+        },
+        "finished_at": "2026-11-03T17:00:00Z",
+        "name": "B",
+        "role": "independent_secondary",
+        "started_at": "2026-11-03T09:00:00Z"
+      },
+      "name": "roundtrip_annotator_profile",
+      "passed": true
+    },
+    {
+      "actual": {
+        "blinding_instructions": "b",
+        "frozen_at": "2026-11-01T12:00:00Z",
+        "guideline": "g",
+        "kappa_convention": "",
+        "label_set": [
+          "relevant",
+          "irrelevant",
+          "partial"
+        ],
+        "protocol_id": "P1",
+        "version": "1.3.0"
+      },
+      "expected": {
+        "blinding_instructions": "b",
+        "frozen_at": "2026-11-01T12:00:00Z",
+        "guideline": "g",
+        "kappa_convention": "",
+        "label_set": [
+          "relevant",
+          "irrelevant",
+          "partial"
+        ],
+        "protocol_id": "P1",
+        "version": "1.3.0"
+      },
+      "name": "roundtrip_protocol_spec",
+      "passed": true
+    },
+    {
+      "actual": {
+        "agree": false,
+        "label_first": "yes",
+        "label_second": "no",
+        "order_index": 3,
+        "sample_id": "S1"
+      },
+      "expected": {
+        "agree": false,
+        "label_first": "yes",
+        "label_second": "no",
+        "order_index": 3,
+        "sample_id": "S1"
+      },
+      "name": "roundtrip_pair_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudication_ref": "ADJ-1",
+        "category": "systematic_confusion",
+        "confusion_count": 2,
+        "label_first": "yes",
+        "label_second": "no",
+        "needs_adjudication": false,
+        "sample_id": "S1"
+      },
+      "expected": {
+        "adjudication_ref": "ADJ-1",
+        "category": "systematic_confusion",
+        "confusion_count": 2,
+        "label_first": "yes",
+        "label_second": "no",
+        "needs_adjudication": false,
+        "sample_id": "S1"
+      },
+      "name": "roundtrip_disagreement",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action": "澄清边界",
+        "action_id": "R1",
+        "due": "2026-12-01",
+        "label": "no",
+        "owner": "lead",
+        "sample_ids": [
+          "S1"
+        ],
+        "target_type": "label"
+      },
+      "expected": {
+        "action": "澄清边界",
+        "action_id": "R1",
+        "due": "2026-12-01",
+        "label": "no",
+        "owner": "lead",
+        "sample_ids": [
+          "S1"
+        ],
+        "target_type": "label"
+      },
+      "name": "roundtrip_revision_action",
+      "passed": true
+    },
+    {
+      "actual": {
+        "evidence_ref": "050_input.json:annotators",
+        "from_state": "PROTOCOL_FROZEN",
+        "note": "",
+        "seq": 1,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "ANNOTATORS_REGISTERED"
+      },
+      "expected": {
+        "evidence_ref": "050_input.json:annotators",
+        "from_state": "PROTOCOL_FROZEN",
+        "note": "",
+        "seq": 1,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "ANNOTATORS_REGISTERED"
+      },
+      "name": "roundtrip_blinding_transition",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bootstrap": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "confidence_level": 0.9,
+          "kept": 20,
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "replications": 20,
+          "seed": 7
+        },
+        "cohens_kappa": 1.0,
+        "confusion": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected_agreement": 1.0,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "n": 5,
+        "per_label": [
+          {
+            "col_total": 5,
+            "hits": 5,
+            "label": "yes",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 5,
+            "support": 10
+          },
+          {
+            "col_total": 0,
+            "hits": 0,
+            "label": "no",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 0,
+            "support": 0
+          }
+        ],
+        "percent_agreement": 1.0,
+        "weighted_linear": 1.0,
+        "weighted_quadratic": 1.0
+      },
+      "expected": {
+        "bootstrap": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "confidence_level": 0.9,
+          "kept": 20,
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "replications": 20,
+          "seed": 7
+        },
+        "cohens_kappa": 1.0,
+        "confusion": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected_agreement": 1.0,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "n": 5,
+        "per_label": [
+          {
+            "col_total": 5,
+            "hits": 5,
+            "label": "yes",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 5,
+            "support": 10
+          },
+          {
+            "col_total": 0,
+            "hits": 0,
+            "label": "no",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 0,
+            "support": 0
+          }
+        ],
+        "percent_agreement": 1.0,
+        "weighted_linear": 1.0,
+        "weighted_quadratic": 1.0
+      },
+      "name": "roundtrip_agreement_metrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "checks": {
+          "annotator_ids_distinct": true,
+          "blind_attestation_valid": true,
+          "no_field_or_value_leakage": true,
+          "protocol_version_consistent": true,
+          "record_schema_valid": true,
+          "temporal_order_valid": true
+        },
+        "evidence_refs": [
+          "050_input.json:annotators.first",
+          "050_input.json:annotators.second",
+          "050_input.json:second_annotations",
+          "050_input.json:protocol",
+          "050_agreement.json:blinding"
+        ],
+        "is_blind": true,
+        "leak_findings": [],
+        "violations": []
+      },
+      "expected": {
+        "checks": {
+          "annotator_ids_distinct": true,
+          "blind_attestation_valid": true,
+          "no_field_or_value_leakage": true,
+          "protocol_version_consistent": true,
+          "record_schema_valid": true,
+          "temporal_order_valid": true
+        },
+        "evidence_refs": [
+          "050_input.json:annotators.first",
+          "050_input.json:annotators.second",
+          "050_input.json:second_annotations",
+          "050_input.json:protocol",
+          "050_agreement.json:blinding"
+        ],
+        "is_blind": true,
+        "leak_findings": [],
+        "violations": []
+      },
+      "name": "roundtrip_blinding_audit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudication_records": [],
+        "data_origin": "",
+        "first": {
+          "annotator_id": "ANNOT-A1",
+          "blind_attestation": {
+            "attested_at": "",
+            "did_not_view_first_labels": false,
+            "form_id": "",
+            "method": "",
+            "witness": ""
+          },
+          "finished_at": "2026-11-02T17:00:00Z",
+          "name": "A",
+          "role": "primary",
+          "started_at": "2026-11-02T09:00:00Z"
+        },
+        "first_records": [
+          {
+            "annotated_at": "2026-11-02T09:01:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S001"
+          },
+          {
+            "annotated_at": "2026-11-02T09:02:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S002"
+          },
+          {
+            "annotated_at": "2026-11-02T09:03:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S003"
+          },
+          {
+            "annotated_at": "2026-11-02T09:04:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S004"
+          },
+          {
+            "annotated_at": "2026-11-02T09:05:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S005"
+          },
+          {
+            "annotated_at": "2026-11-02T09:06:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S006"
+          },
+          {
+            "annotated_at": "2026-11-02T09:07:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S007"
+          },
+          {
+            "annotated_at": "2026-11-02T09:08:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S008"
+          }
+        ],
+        "notice": "",
+        "protocol": {
+          "blinding_instructions": "b",
+          "frozen_at": "2026-11-01T12:00:00Z",
+          "guideline": "g",
+          "kappa_convention": "",
+          "label_set": [
+            "relevant",
+            "irrelevant",
+            "partial"
+          ],
+          "protocol_id": "P1",
+          "version": "1.3.0"
+        },
+        "revision_plan": {},
+        "second": {
+          "annotator_id": "ANNOT-B2",
+          "blind_attestation": {
+            "attested_at": "2026-11-03T17:10:00Z",
+            "did_not_view_first_labels": true,
+            "form_id": "BF-02",
+            "method": "sealed_form",
+            "witness": "office"
+          },
+          "finished_at": "2026-11-03T17:00:00Z",
+          "name": "B",
+          "role": "independent_secondary",
+          "started_at": "2026-11-03T09:00:00Z"
+        },
+        "second_records": [
+          {
+            "annotated_at": "2026-11-03T09:01:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S001"
+          },
+          {
+            "annotated_at": "2026-11-03T09:02:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S002"
+          },
+          {
+            "annotated_at": "2026-11-03T09:03:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S003"
+          },
+          {
+            "annotated_at": "2026-11-03T09:04:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S004"
+          },
+          {
+            "annotated_at": "2026-11-03T09:05:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S005"
+          },
+          {
+            "annotated_at": "2026-11-03T09:06:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S006"
+          },
+          {
+            "annotated_at": "2026-11-03T09:07:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S007"
+          },
+          {
+            "annotated_at": "2026-11-03T09:08:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S008"
+          }
+        ],
+        "thresholds_raw": {},
+        "upstream_available": false
+      },
+      "expected": {
+        "adjudication_records": [],
+        "data_origin": "",
+        "first": {
+          "annotator_id": "ANNOT-A1",
+          "blind_attestation": {
+            "attested_at": "",
+            "did_not_view_first_labels": false,
+            "form_id": "",
+            "method": "",
+            "witness": ""
+          },
+          "finished_at": "2026-11-02T17:00:00Z",
+          "name": "A",
+          "role": "primary",
+          "started_at": "2026-11-02T09:00:00Z"
+        },
+        "first_records": [
+          {
+            "annotated_at": "2026-11-02T09:01:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S001"
+          },
+          {
+            "annotated_at": "2026-11-02T09:02:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S002"
+          },
+          {
+            "annotated_at": "2026-11-02T09:03:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S003"
+          },
+          {
+            "annotated_at": "2026-11-02T09:04:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S004"
+          },
+          {
+            "annotated_at": "2026-11-02T09:05:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S005"
+          },
+          {
+            "annotated_at": "2026-11-02T09:06:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S006"
+          },
+          {
+            "annotated_at": "2026-11-02T09:07:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S007"
+          },
+          {
+            "annotated_at": "2026-11-02T09:08:00Z",
+            "annotator_id": "ANNOT-A1",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S008"
+          }
+        ],
+        "notice": "",
+        "protocol": {
+          "blinding_instructions": "b",
+          "frozen_at": "2026-11-01T12:00:00Z",
+          "guideline": "g",
+          "kappa_convention": "",
+          "label_set": [
+            "relevant",
+            "irrelevant",
+            "partial"
+          ],
+          "protocol_id": "P1",
+          "version": "1.3.0"
+        },
+        "revision_plan": {},
+        "second": {
+          "annotator_id": "ANNOT-B2",
+          "blind_attestation": {
+            "attested_at": "2026-11-03T17:10:00Z",
+            "did_not_view_first_labels": true,
+            "form_id": "BF-02",
+            "method": "sealed_form",
+            "witness": "office"
+          },
+          "finished_at": "2026-11-03T17:00:00Z",
+          "name": "B",
+          "role": "independent_secondary",
+          "started_at": "2026-11-03T09:00:00Z"
+        },
+        "second_records": [
+          {
+            "annotated_at": "2026-11-03T09:01:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S001"
+          },
+          {
+            "annotated_at": "2026-11-03T09:02:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S002"
+          },
+          {
+            "annotated_at": "2026-11-03T09:03:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S003"
+          },
+          {
+            "annotated_at": "2026-11-03T09:04:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S004"
+          },
+          {
+            "annotated_at": "2026-11-03T09:05:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S005"
+          },
+          {
+            "annotated_at": "2026-11-03T09:06:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S006"
+          },
+          {
+            "annotated_at": "2026-11-03T09:07:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S007"
+          },
+          {
+            "annotated_at": "2026-11-03T09:08:00Z",
+            "annotator_id": "ANNOT-B2",
+            "blind_form_id": "BF-02",
+            "label": "relevant",
+            "protocol_version": "1.3.0",
+            "sample_id": "S008"
+          }
+        ],
+        "thresholds_raw": {},
+        "upstream_available": false
+      },
+      "name": "roundtrip_annotation_dataset",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bootstrap": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "confidence_level": 0.9,
+          "kept": 20,
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "replications": 20,
+          "seed": 7
+        },
+        "cohens_kappa": 1.0,
+        "confusion": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected_agreement": 1.0,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "n": 5,
+        "per_label": [
+          {
+            "col_total": 5,
+            "hits": 5,
+            "label": "yes",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 5,
+            "support": 10
+          },
+          {
+            "col_total": 0,
+            "hits": 0,
+            "label": "no",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 0,
+            "support": 0
+          }
+        ],
+        "percent_agreement": 1.0,
+        "weighted_linear": 1.0,
+        "weighted_quadratic": 1.0
+      },
+      "expected": {
+        "bootstrap": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "confidence_level": 0.9,
+          "kept": 20,
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "replications": 20,
+          "seed": 7
+        },
+        "cohens_kappa": 1.0,
+        "confusion": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected_agreement": 1.0,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "n": 5,
+        "per_label": [
+          {
+            "col_total": 5,
+            "hits": 5,
+            "label": "yes",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 5,
+            "support": 10
+          },
+          {
+            "col_total": 0,
+            "hits": 0,
+            "label": "no",
+            "one_vs_rest_kappa": 1.0,
+            "one_vs_rest_percent": 1.0,
+            "psa": 1.0,
+            "row_total": 0,
+            "support": 0
+          }
+        ],
+        "percent_agreement": 1.0,
+        "weighted_linear": 1.0,
+        "weighted_quadratic": 1.0
+      },
+      "name": "roundtrip_agreement_computed",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "render_pairs_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_confusion_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_disagreement_records_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_passed": true,
+        "cases": [
+          {
+            "name": "x",
+            "passed": true
+          }
+        ],
+        "passed": 1,
+        "total": 1
+      },
+      "expected": {
+        "all_passed": true,
+        "cases": [
+          {
+            "name": "x",
+            "passed": true
+          }
+        ],
+        "passed": 1,
+        "total": 1
+      },
+      "name": "self_test_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "expect_raises_true",
+      "passed": true
+    }
+  ],
+  "passed": 103,
+  "total": 103
+}

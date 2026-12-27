@@ -1,0 +1,11 @@
+test_id,method,assumption,premise_label,check_method,statistic,p_value,criterion,conclusion,detail
+T070_01,independent_t,normality,正态性,jarque_bera(+ks_asymptotic_approx),2.838897864,0.2418472545,Jarque-Bera p >= alpha(0.05),satisfied,"偏度=1.0181, 峰度=3.3345, JB=2.8389, 卡方 df=2 上尾 p=0.2418；KS 近似 D=0.3580, p≈0.0243"
+T070_01,independent_t,variance_homogeneity,方差齐性,levene_median_brown_forsythe,38.20013108,2.391292312e-05,"Levene W 的 F(df1=1,df2=14) 上尾 p >= alpha(0.05)",violated,"Brown-Forsythe W=38.2001, p=2.391e-05, df1=1, df2=14; 均值中心 W=38.5473（对照）"
+T070_01,independent_t,independence,独立性,wald_wolfowitz_runs(+lag1_autocorr),2.587745848,0.009660622997,游程正态近似双侧 p >= alpha(0.05),violated,"游程 R=14(期望9.00,方差3.733) z=2.588 p=0.009661; 滞后一阶自相关 r1=-0.4538 (临界 0.4900)"
+T070_01,independent_t,sample_size,样本量/自由度,power_based_required_n(normal_approx),8,,每组最少样本量 per_group_min >= required_per_group(63),violated,实际每组最少 8，达到 power=0.8 所需每组 63（正态近似）；残差自由度 df=14 为正
+T070_01,independent_t,measurement_level,测量层级,ordinal_level_comparison,0,,actual_level(interval) >= required_level(interval),satisfied,方法 independent_t 要求最小层级 interval，输入声明 interval，层级差 0
+T070_02,paired_t,normality,正态性,jarque_bera(+ks_asymptotic_approx),9.56508818,0.008374665939,Jarque-Bera p >= alpha(0.05),violated,"偏度=-2.2152, 峰度=6.0110, JB=9.5651, 卡方 df=2 上尾 p=0.008375；KS 近似 D=0.4509, p≈0.0531"
+T070_02,paired_t,variance_homogeneity,方差齐性,levene_median_brown_forsythe,0.8673835125,0.3674637634,"Levene W 的 F(df1=1,df2=14) 上尾 p >= alpha(0.05)",satisfied,"Brown-Forsythe W=0.8674, p=0.3675, df1=1, df2=14; 均值中心 W=4.1849（对照）"
+T070_02,paired_t,independence,独立性,wald_wolfowitz_runs(+lag1_autocorr),-0.6179143807,0.536631779,游程正态近似双侧 p >= alpha(0.05),satisfied,"游程 R=4(期望4.75,方差1.473) z=-0.618 p=0.5366; 滞后一阶自相关 r1=0.0157 (临界 0.6930)"
+T070_02,paired_t,sample_size,样本量/自由度,power_based_required_n(normal_approx),8,,每组最少样本量 per_group_min >= required_per_group(63),violated,实际每组最少 8，达到 power=0.8 所需每组 63（正态近似）；残差自由度 df=14 为正
+T070_02,paired_t,measurement_level,测量层级,ordinal_level_comparison,0,,actual_level(interval) >= required_level(interval),satisfied,方法 paired_t 要求最小层级 interval，输入声明 interval，层级差 0

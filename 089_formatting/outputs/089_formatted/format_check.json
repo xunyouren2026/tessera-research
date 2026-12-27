@@ -1,0 +1,1571 @@
+{
+  "compliant": false,
+  "contributions": {
+    "author_total": 2,
+    "categories": [
+      "data_curation",
+      "methodology"
+    ],
+    "category_total": 2,
+    "complete": false,
+    "conflicting_author_names": [],
+    "min_statement_chars": 67,
+    "missing_categories": [],
+    "per_author_counts": {
+      "A-01": 1,
+      "A-02": 1
+    },
+    "problem_total": 2,
+    "required_categories": [
+      "methodology"
+    ],
+    "rows": [
+      {
+        "author_id": "A-01",
+        "author_name": "合成作者甲",
+        "category": "methodology",
+        "contribution_id": "C-02",
+        "description": "合成贡献描述：设计 venue 规则清单的求值方法与参考文献排序口径的选取办法。",
+        "ok": false,
+        "problems": [
+          "贡献描述 40 字符 < 下限 67"
+        ]
+      },
+      {
+        "author_id": "A-02",
+        "author_name": "合成作者乙",
+        "category": "data_curation",
+        "contribution_id": "C-03",
+        "description": "合成贡献描述：整理自检输入材料并核对字段完整性，登记缺失项。",
+        "ok": false,
+        "problems": [
+          "贡献描述 30 字符 < 下限 67"
+        ]
+      }
+    ],
+    "total": 2,
+    "unnamed_authors": []
+  },
+  "criteria": [
+    {
+      "comparison": "==",
+      "criterion": "venue_checklist_fully_passed",
+      "detail": "适用规则 15 条，通过 9 条，失败 6 条（VR-02, VR-03, VR-04, VR-12, VR-14）",
+      "measured": 0.6,
+      "ok": false,
+      "requirement": "venue 格式清单中所有适用条目必须逐条通过（无失败项）",
+      "threshold": 1.0
+    },
+    {
+      "comparison": "==",
+      "criterion": "supplementary_materials_standalone",
+      "detail": "补充材料 1 份，可独立打开 0 份",
+      "measured": 0.0,
+      "ok": false,
+      "requirement": "每份补充材料必须可独立打开：自带说明、约定小节齐全、无包外依赖",
+      "threshold": 1.0
+    },
+    {
+      "comparison": "==",
+      "criterion": "data_availability_statement_complete",
+      "detail": "必备字段 3 个，缺失 1 个",
+      "measured": 0.0,
+      "ok": false,
+      "requirement": "数据可用性声明的必备字段必须齐全",
+      "threshold": 1.0
+    },
+    {
+      "comparison": "==",
+      "criterion": "material_package_complete",
+      "detail": "文献 2 条（缺字段 0），图 1 / 表 1，补充材料 1 份",
+      "measured": 0.6,
+      "ok": false,
+      "requirement": "材料包必须含主稿、文献表、图表清单、补充材料与两类声明，且索引可复算",
+      "threshold": 1.0
+    }
+  ],
+  "data_availability": {
+    "complete": false,
+    "declared_field_count": 4,
+    "min_statement_chars": 67,
+    "missing_count": 1,
+    "missing_fields": [
+      "statement"
+    ],
+    "required_fields": [
+      "identifier",
+      "license",
+      "contact"
+    ],
+    "rows": [
+      {
+        "field": "identifier",
+        "present": true,
+        "value": "合成标识 SYN-2026-001"
+      },
+      {
+        "field": "license",
+        "present": true,
+        "value": "合成许可 CC-BY-4.0"
+      },
+      {
+        "field": "contact",
+        "present": true,
+        "value": "合成联系人（自检用）"
+      }
+    ],
+    "statement": "合成数据可用性声明：本步使用的全部数据与材料均为合成自检材料，不代表任何真实研究数据；仓储、标识、许可与联系方式见下表。",
+    "statement_chars": 60
+  },
+  "figures": {
+    "figure_count_ok": false,
+    "figure_ok": true,
+    "figure_problem_total": 0,
+    "figure_total": 1,
+    "figures": [
+      {
+        "alt_text": "合成示意图：文献表按引用键排序后的分布",
+        "caption": "合成图二：参考文献表排序结果",
+        "figure_id": "FIG-02",
+        "file": "fig_2.svg",
+        "number": 1,
+        "ok": true,
+        "problems": [],
+        "section_id": "SEC-RESULT"
+      }
+    ],
+    "min_figures": 10,
+    "min_tables": 10,
+    "table_count_ok": false,
+    "table_ok": true,
+    "table_problem_total": 0,
+    "table_total": 1,
+    "tables": [
+      {
+        "caption": "合成表二：文献字段完整性核对",
+        "column_count": 2,
+        "columns": [
+          "缺失字段",
+          "完整"
+        ],
+        "file": "tab_2.csv",
+        "number": 1,
+        "ok": true,
+        "problems": [],
+        "row_count": 16,
+        "section_id": "SEC-RESULT",
+        "table_id": "TAB-02"
+      }
+    ]
+  },
+  "fingerprint": "6767577f85413d5f1f887a986a66b80f4f814849bdf88b771dae6d890ab48599",
+  "fingerprint_payload": {
+    "contributions": [
+      {
+        "author_id": "A-01",
+        "author_name": "合成作者甲",
+        "category": "methodology",
+        "contribution_id": "C-02",
+        "description": "合成贡献描述：设计 venue 规则清单的求值方法与参考文献排序口径的选取办法。",
+        "description_chars": 40
+      },
+      {
+        "author_id": "A-02",
+        "author_name": "合成作者乙",
+        "category": "data_curation",
+        "contribution_id": "C-03",
+        "description": "合成贡献描述：整理自检输入材料并核对字段完整性，登记缺失项。",
+        "description_chars": 30
+      }
+    ],
+    "data_availability": {
+      "field_count": 4,
+      "fields": {
+        "contact": "合成联系人（自检用）",
+        "identifier": "合成标识 SYN-2026-001",
+        "license": "合成许可 CC-BY-4.0",
+        "repository": "合成仓储 A"
+      },
+      "identifier": "合成标识 SYN-2026-001",
+      "license": "合成许可 CC-BY-4.0",
+      "repository": "合成仓储 A",
+      "restrictions": "仅限自检使用",
+      "statement": "合成数据可用性声明：本步使用的全部数据与材料均为合成自检材料，不代表任何真实研究数据；仓储、标识、许可与联系方式见下表。"
+    },
+    "figure_rows": [
+      {
+        "alt_text": "合成示意图：文献表按引用键排序后的分布",
+        "caption": "合成图二：参考文献表排序结果",
+        "figure_id": "FIG-02",
+        "file": "fig_2.svg",
+        "number": 1,
+        "ok": true,
+        "problems": [],
+        "section_id": "SEC-RESULT"
+      }
+    ],
+    "figures": [
+      {
+        "alt_text": "合成示意图：文献表按引用键排序后的分布",
+        "caption": "合成图二：参考文献表排序结果",
+        "figure_id": "FIG-02",
+        "file": "fig_2.svg",
+        "height": 2407,
+        "number": 0,
+        "section_id": "SEC-RESULT",
+        "width": 3607
+      }
+    ],
+    "formatting_meta": {
+      "manuscript_id": "MS-001",
+      "prepared_by": "自检夹具",
+      "venue_name": "合成示例期刊"
+    },
+    "manuscript": {
+      "abstract": "本段为合成摘要，用于验证格式化与格式核对的代码路径，不对应任何真实研究结论或投稿材料。",
+      "abstract_chars": 43,
+      "keywords": [
+        "参考文献",
+        "补充材料"
+      ],
+      "language": "zh",
+      "manuscript_id": "MS-001",
+      "sections": [
+        {
+          "body": "合成方法段落，记录格式化规则如何逐条求值，并按 venue 清单给出通过与失败的证据；每条判定都带实测值与阈值，可由读者独立复算。",
+          "body_chars": 65,
+          "body_words": 54,
+          "heading": "方法",
+          "order": 13,
+          "section_id": "SEC-METHOD"
+        },
+        {
+          "body": "合成结果段落，列出规则求值汇总与文献条目核对结果，并引用已有条目 [ref_a]；失败项按规则编号逐条列出，不做任何汇总性评价。",
+          "body_chars": 64,
+          "body_words": 53,
+          "heading": "结果",
+          "order": 16,
+          "section_id": "SEC-RESULT"
+        }
+      ],
+      "target_venue": "合成示例期刊",
+      "title": "合成示例稿件：格式化流程核对",
+      "title_chars": 14,
+      "version": "v1",
+      "word_count": 160
+    },
+    "policy": {
+      "citation_style": "numeric",
+      "citation_templates": {
+        "author_year": "{authors} ({year}). {title}. {container}. {doi}",
+        "numeric": "[{index}] {authors}. {title}. {container}, {volume}({issue}), {pages} ({year}). {doi}",
+        "plain": "{authors}. {title}. {container} ({year}). {doi}"
+      },
+      "min_abstract_chars": 97,
+      "min_figures": 10,
+      "min_keywords": 16,
+      "min_manuscript_chars": 607,
+      "min_statement_chars": 67,
+      "min_supplement_chars": 187,
+      "min_supplements": 10,
+      "min_tables": 10,
+      "reference_sort": "citation_key",
+      "required_contribution_categories": [
+        "methodology"
+      ],
+      "required_data_fields": [
+        "identifier",
+        "license",
+        "contact"
+      ],
+      "required_reference_fields": [
+        "year",
+        "title"
+      ],
+      "required_supplement_sections": [
+        "数据说明"
+      ]
+    },
+    "reference_rows": [
+      {
+        "authors": "Gamma, Cara",
+        "container": "合成期刊乙",
+        "doi": "10.1234/synthetic.gamma",
+        "index": 1,
+        "issue": "1",
+        "kind": "article",
+        "pages": "20-33",
+        "ref_key": "ref_b",
+        "rendered": "[1] Gamma, Cara. 合成条目二：补充材料独立打开. 合成期刊乙, 5(1), 20-33 (6067). 10.1234/synthetic.gamma",
+        "source_dict": {
+          "authors": [
+            {
+              "affiliation": "",
+              "family": "Gamma",
+              "given": "Cara"
+            }
+          ],
+          "container": "合成期刊乙",
+          "doi": "10.1234/synthetic.gamma",
+          "issue": "1",
+          "kind": "article",
+          "note": "",
+          "pages": "20-33",
+          "ref_key": "ref_b",
+          "title": "合成条目二：补充材料独立打开",
+          "url": "",
+          "volume": "5",
+          "year": 6067
+        },
+        "title": "合成条目二：补充材料独立打开",
+        "volume": "5",
+        "year": 6067
+      },
+      {
+        "authors": "Delta, Dan",
+        "container": "合成期刊丙",
+        "doi": "10.1234/synthetic.delta",
+        "index": 2,
+        "issue": "4",
+        "kind": "article",
+        "pages": "200-219",
+        "ref_key": "ref_c",
+        "rendered": "[2] Delta, Dan. 合成条目三：数据可用性声明写法. 合成期刊丙, 8(4), 200-219 (6070). 10.1234/synthetic.delta",
+        "source_dict": {
+          "authors": [
+            {
+              "affiliation": "",
+              "family": "Delta",
+              "given": "Dan"
+            }
+          ],
+          "container": "合成期刊丙",
+          "doi": "10.1234/synthetic.delta",
+          "issue": "4",
+          "kind": "article",
+          "note": "",
+          "pages": "200-219",
+          "ref_key": "ref_c",
+          "title": "合成条目三：数据可用性声明写法",
+          "url": "",
+          "volume": "8",
+          "year": 6070
+        },
+        "title": "合成条目三：数据可用性声明写法",
+        "volume": "8",
+        "year": 6070
+      }
+    ],
+    "references": [
+      {
+        "authors": [
+          {
+            "affiliation": "",
+            "family": "Gamma",
+            "given": "Cara"
+          }
+        ],
+        "container": "合成期刊乙",
+        "doi": "10.1234/synthetic.gamma",
+        "issue": "1",
+        "kind": "article",
+        "note": "",
+        "pages": "20-33",
+        "ref_key": "ref_b",
+        "title": "合成条目二：补充材料独立打开",
+        "url": "",
+        "volume": "5",
+        "year": 6067
+      },
+      {
+        "authors": [
+          {
+            "affiliation": "",
+            "family": "Delta",
+            "given": "Dan"
+          }
+        ],
+        "container": "合成期刊丙",
+        "doi": "10.1234/synthetic.delta",
+        "issue": "4",
+        "kind": "article",
+        "note": "",
+        "pages": "200-219",
+        "ref_key": "ref_c",
+        "title": "合成条目三：数据可用性声明写法",
+        "url": "",
+        "volume": "8",
+        "year": 6070
+      }
+    ],
+    "rule_outcomes": [
+      {
+        "applicable": true,
+        "check_item": "摘要长度",
+        "comparison": ">=",
+        "detail": "1 项短于 97 字符：MS-001(43)",
+        "failed_items": [
+          "MS-001"
+        ],
+        "measured": 43.0,
+        "passed": false,
+        "required": false,
+        "rule": "摘要不少于 30 字符",
+        "rule_id": "VR-02",
+        "rule_type": "min_length",
+        "status": "fail",
+        "status_label": "未通过",
+        "target": "manuscript.abstract",
+        "threshold": 97.0
+      },
+      {
+        "applicable": true,
+        "check_item": "关键词数量",
+        "comparison": ">=",
+        "detail": "条目数 2 < 下限 16",
+        "failed_items": [],
+        "measured": 2.0,
+        "passed": false,
+        "required": false,
+        "rule": "关键词至少 3 个",
+        "rule_id": "VR-03",
+        "rule_type": "count_min",
+        "status": "fail",
+        "status_label": "未通过",
+        "target": "manuscript.keywords",
+        "threshold": 16.0
+      },
+      {
+        "applicable": true,
+        "check_item": "文献条目数",
+        "comparison": ">=",
+        "detail": "条目数 2 < 下限 16",
+        "failed_items": [],
+        "measured": 2.0,
+        "passed": false,
+        "required": false,
+        "rule": "参考文献至少 3 条",
+        "rule_id": "VR-04",
+        "rule_type": "count_min",
+        "status": "fail",
+        "status_label": "未通过",
+        "target": "references.entries",
+        "threshold": 16.0
+      },
+      {
+        "applicable": true,
+        "check_item": "文献 DOI 格式",
+        "comparison": "==",
+        "detail": "2 项全部匹配 /^10\\.\\d{4,9}/\\S+$/",
+        "failed_items": [],
+        "measured": 2.0,
+        "passed": true,
+        "required": false,
+        "rule": "每条文献须有 10.xxxx/xxx 形式的 DOI",
+        "rule_id": "VR-05",
+        "rule_type": "regex",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "references.doi",
+        "threshold": 2.0
+      },
+      {
+        "applicable": true,
+        "check_item": "图题注齐全",
+        "comparison": "==",
+        "detail": "1 项全部非空",
+        "failed_items": [],
+        "measured": 1.0,
+        "passed": true,
+        "required": false,
+        "rule": "每张图必须有题注",
+        "rule_id": "VR-06",
+        "rule_type": "presence",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "figures.captions",
+        "threshold": 1.0
+      },
+      {
+        "applicable": true,
+        "check_item": "表列定义",
+        "comparison": "==",
+        "detail": "1 项全部非空",
+        "failed_items": [],
+        "measured": 1.0,
+        "passed": true,
+        "required": false,
+        "rule": "每张表必须定义列",
+        "rule_id": "VR-07",
+        "rule_type": "presence",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "tables.columns",
+        "threshold": 1.0
+      },
+      {
+        "applicable": true,
+        "check_item": "补充材料自带说明",
+        "comparison": "==",
+        "detail": "1 项全部非空",
+        "failed_items": [],
+        "measured": 1.0,
+        "passed": true,
+        "required": false,
+        "rule": "每份补充材料必须自带可独立打开的说明",
+        "rule_id": "VR-08",
+        "rule_type": "presence",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "supplements.standalone_notes",
+        "threshold": 1.0
+      },
+      {
+        "applicable": true,
+        "check_item": "数据声明必备字段",
+        "comparison": "==",
+        "detail": "4 项全部非空",
+        "failed_items": [],
+        "measured": 4.0,
+        "passed": true,
+        "required": false,
+        "rule": "数据可用性声明必须写明仓储、标识、许可与联系方式",
+        "rule_id": "VR-09",
+        "rule_type": "presence",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "data_availability.fields",
+        "threshold": 4.0
+      },
+      {
+        "applicable": true,
+        "check_item": "贡献声明非空",
+        "comparison": "==",
+        "detail": "2 项全部非空",
+        "failed_items": [],
+        "measured": 2.0,
+        "passed": true,
+        "required": false,
+        "rule": "每条贡献声明必须有描述",
+        "rule_id": "VR-10",
+        "rule_type": "presence",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "contributions.descriptions",
+        "threshold": 2.0
+      },
+      {
+        "applicable": true,
+        "check_item": "图归属分节可解析",
+        "comparison": "==",
+        "detail": "1 个引用均可解析到 sections 表",
+        "failed_items": [],
+        "measured": 1.0,
+        "passed": true,
+        "required": false,
+        "rule": "图引用的分节编号必须在正文中登记",
+        "rule_id": "VR-11",
+        "rule_type": "cross_reference",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "figures.sections",
+        "threshold": 1.0
+      },
+      {
+        "applicable": true,
+        "check_item": "正文引用可解析",
+        "comparison": "==",
+        "detail": "1 个引用在 references 表中不存在：ref_a→ref_a",
+        "failed_items": [
+          "ref_a→ref_a"
+        ],
+        "measured": 0.0,
+        "passed": false,
+        "required": false,
+        "rule": "正文引用标记必须能落到文献条目",
+        "rule_id": "VR-12",
+        "rule_type": "cross_reference",
+        "status": "fail",
+        "status_label": "未通过",
+        "target": "manuscript.citations",
+        "threshold": 1.0
+      },
+      {
+        "applicable": true,
+        "check_item": "文献引用键唯一",
+        "comparison": "==",
+        "detail": "2 项的编号与取值均唯一",
+        "failed_items": [],
+        "measured": 2.0,
+        "passed": true,
+        "required": false,
+        "rule": "文献引用键不得重复",
+        "rule_id": "VR-13",
+        "rule_type": "unique_keys",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "references.doi",
+        "threshold": 2.0
+      },
+      {
+        "applicable": true,
+        "check_item": "补充材料数量",
+        "comparison": ">=",
+        "detail": "条目数 1 < 下限 10",
+        "failed_items": [],
+        "measured": 1.0,
+        "passed": false,
+        "required": false,
+        "rule": "至少 1 份补充材料",
+        "rule_id": "VR-14",
+        "rule_type": "count_min",
+        "status": "fail",
+        "status_label": "未通过",
+        "target": "supplements.titles",
+        "threshold": 10.0
+      },
+      {
+        "applicable": true,
+        "check_item": "图数量",
+        "comparison": ">=",
+        "detail": "条目数 1 < 下限 10",
+        "failed_items": [],
+        "measured": 1.0,
+        "passed": false,
+        "required": false,
+        "rule": "至少 1 张图",
+        "rule_id": "VR-15",
+        "rule_type": "count_min",
+        "status": "fail",
+        "status_label": "未通过",
+        "target": "figures.captions",
+        "threshold": 10.0
+      },
+      {
+        "applicable": true,
+        "check_item": "关键词上限",
+        "comparison": "<=",
+        "detail": "条目数 2 ≤ 上限 31",
+        "failed_items": [],
+        "measured": 2.0,
+        "passed": true,
+        "required": true,
+        "rule": "关键词不超过 8 个",
+        "rule_id": "VR-16",
+        "rule_type": "count_max",
+        "status": "pass",
+        "status_label": "通过",
+        "target": "manuscript.keywords",
+        "threshold": 31.0
+      }
+    ],
+    "slug": "formatting",
+    "step": 89,
+    "supplement_checks": [
+      {
+        "block_count": 1,
+        "body_chars": 32,
+        "external_dependencies": [],
+        "headings": [
+          "数据说明"
+        ],
+        "missing_sections": [],
+        "problems": [
+          "内容长度 32 字符 < 策略下限 187"
+        ],
+        "standalone_ok": false,
+        "supplement_id": "SUP-B",
+        "title": "合成补充材料二：声明字段清单"
+      }
+    ],
+    "supplements": [
+      {
+        "block_count": 1,
+        "blocks": [
+          {
+            "body": "表 S3 列出每个声明字段的取值与是否填齐，缺失项在汇总行标出。",
+            "body_chars": 32,
+            "body_words": 27,
+            "heading": "数据说明",
+            "order": 13,
+            "section_id": "SUP-B-DATA"
+          }
+        ],
+        "body_chars": 32,
+        "file": "sup_b.md",
+        "number": 0,
+        "resources": [
+          "表 S3：声明字段清单"
+        ],
+        "standalone_note": "本文件是自包含的合成补充材料，单独打开即可阅读声明字段清单，无需打开材料包内其他文件。",
+        "supplement_id": "SUP-B",
+        "title": "合成补充材料二：声明字段清单"
+      }
+    ],
+    "table_rows": [
+      {
+        "caption": "合成表二：文献字段完整性核对",
+        "column_count": 2,
+        "columns": [
+          "缺失字段",
+          "完整"
+        ],
+        "file": "tab_2.csv",
+        "number": 1,
+        "ok": true,
+        "problems": [],
+        "row_count": 16,
+        "section_id": "SEC-RESULT",
+        "table_id": "TAB-02"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "合成表二：文献字段完整性核对",
+        "columns": [
+          "缺失字段",
+          "完整"
+        ],
+        "file": "tab_2.csv",
+        "number": 0,
+        "row_count": 16,
+        "section_id": "SEC-RESULT",
+        "table_id": "TAB-02"
+      }
+    ],
+    "venue_rules": [
+      {
+        "check_item": "摘要长度",
+        "params": {
+          "min_chars": 97
+        },
+        "required": false,
+        "rule": "摘要不少于 30 字符",
+        "rule_id": "VR-02",
+        "rule_type": "min_length",
+        "target": "manuscript.abstract"
+      },
+      {
+        "check_item": "关键词数量",
+        "params": {
+          "min_count": 16
+        },
+        "required": false,
+        "rule": "关键词至少 3 个",
+        "rule_id": "VR-03",
+        "rule_type": "count_min",
+        "target": "manuscript.keywords"
+      },
+      {
+        "check_item": "文献条目数",
+        "params": {
+          "min_count": 16
+        },
+        "required": false,
+        "rule": "参考文献至少 3 条",
+        "rule_id": "VR-04",
+        "rule_type": "count_min",
+        "target": "references.entries"
+      },
+      {
+        "check_item": "文献 DOI 格式",
+        "params": {
+          "pattern": "^10\\.\\d{4,9}/\\S+$"
+        },
+        "required": false,
+        "rule": "每条文献须有 10.xxxx/xxx 形式的 DOI",
+        "rule_id": "VR-05",
+        "rule_type": "regex",
+        "target": "references.doi"
+      },
+      {
+        "check_item": "图题注齐全",
+        "params": {},
+        "required": false,
+        "rule": "每张图必须有题注",
+        "rule_id": "VR-06",
+        "rule_type": "presence",
+        "target": "figures.captions"
+      },
+      {
+        "check_item": "表列定义",
+        "params": {},
+        "required": false,
+        "rule": "每张表必须定义列",
+        "rule_id": "VR-07",
+        "rule_type": "presence",
+        "target": "tables.columns"
+      },
+      {
+        "check_item": "补充材料自带说明",
+        "params": {},
+        "required": false,
+        "rule": "每份补充材料必须自带可独立打开的说明",
+        "rule_id": "VR-08",
+        "rule_type": "presence",
+        "target": "supplements.standalone_notes"
+      },
+      {
+        "check_item": "数据声明必备字段",
+        "params": {},
+        "required": false,
+        "rule": "数据可用性声明必须写明仓储、标识、许可与联系方式",
+        "rule_id": "VR-09",
+        "rule_type": "presence",
+        "target": "data_availability.fields"
+      },
+      {
+        "check_item": "贡献声明非空",
+        "params": {},
+        "required": false,
+        "rule": "每条贡献声明必须有描述",
+        "rule_id": "VR-10",
+        "rule_type": "presence",
+        "target": "contributions.descriptions"
+      },
+      {
+        "check_item": "图归属分节可解析",
+        "params": {
+          "registry": "sections"
+        },
+        "required": false,
+        "rule": "图引用的分节编号必须在正文中登记",
+        "rule_id": "VR-11",
+        "rule_type": "cross_reference",
+        "target": "figures.sections"
+      },
+      {
+        "check_item": "正文引用可解析",
+        "params": {
+          "registry": "references"
+        },
+        "required": false,
+        "rule": "正文引用标记必须能落到文献条目",
+        "rule_id": "VR-12",
+        "rule_type": "cross_reference",
+        "target": "manuscript.citations"
+      },
+      {
+        "check_item": "文献引用键唯一",
+        "params": {},
+        "required": false,
+        "rule": "文献引用键不得重复",
+        "rule_id": "VR-13",
+        "rule_type": "unique_keys",
+        "target": "references.doi"
+      },
+      {
+        "check_item": "补充材料数量",
+        "params": {
+          "min_count": 10
+        },
+        "required": false,
+        "rule": "至少 1 份补充材料",
+        "rule_id": "VR-14",
+        "rule_type": "count_min",
+        "target": "supplements.titles"
+      },
+      {
+        "check_item": "图数量",
+        "params": {
+          "min_count": 10
+        },
+        "required": false,
+        "rule": "至少 1 张图",
+        "rule_id": "VR-15",
+        "rule_type": "count_min",
+        "target": "figures.captions"
+      },
+      {
+        "check_item": "关键词上限",
+        "params": {
+          "max_count": 31
+        },
+        "required": true,
+        "rule": "关键词不超过 8 个",
+        "rule_id": "VR-16",
+        "rule_type": "count_max",
+        "target": "manuscript.keywords"
+      }
+    ]
+  },
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "limits": [
+    "本步只做格式层面的可复算校验，不代表已通过 venue 审稿",
+    "venue 规则、排序口径与引用样式全部来自录入材料，程序不预置期刊细节",
+    "程序不改写正文，不补写缺失文献字段，不替作者分配贡献角色",
+    "非必填规则在目标缺失时记为不适用，不计入通过率分母"
+  ],
+  "manuscript_structure": {
+    "abstract_chars": 43,
+    "blank_heading_ids": [],
+    "headings": [
+      "方法",
+      "结果"
+    ],
+    "keyword_total": 2,
+    "limits": {
+      "min_abstract_chars": 97,
+      "min_keywords": 16,
+      "min_manuscript_chars": 607
+    },
+    "ok": false,
+    "problem_total": 3,
+    "problems": [
+      "正文总长 189 字符 < 策略下限 607",
+      "摘要长度 43 字符 < 策略下限 97",
+      "关键词数 2 < 策略下限 16"
+    ],
+    "section_orders": [
+      13,
+      16
+    ],
+    "section_total": 2,
+    "total_chars": 189,
+    "total_words": 160
+  },
+  "mode": "selftest",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "policy": {
+    "citation_style": "numeric",
+    "citation_templates": {
+      "author_year": "{authors} ({year}). {title}. {container}. {doi}",
+      "numeric": "[{index}] {authors}. {title}. {container}, {volume}({issue}), {pages} ({year}). {doi}",
+      "plain": "{authors}. {title}. {container} ({year}). {doi}"
+    },
+    "min_abstract_chars": 97,
+    "min_figures": 10,
+    "min_keywords": 16,
+    "min_manuscript_chars": 607,
+    "min_statement_chars": 67,
+    "min_supplement_chars": 187,
+    "min_supplements": 10,
+    "min_tables": 10,
+    "reference_sort": "citation_key",
+    "required_contribution_categories": [
+      "methodology"
+    ],
+    "required_data_fields": [
+      "identifier",
+      "license",
+      "contact"
+    ],
+    "required_reference_fields": [
+      "year",
+      "title"
+    ],
+    "required_supplement_sections": [
+      "数据说明"
+    ]
+  },
+  "references": {
+    "field_rows": [
+      {
+        "authors": "Gamma, Cara",
+        "complete": true,
+        "container": "合成期刊乙",
+        "doi": "10.1234/synthetic.gamma",
+        "missing_count": 0,
+        "missing_fields": [],
+        "ref_key": "ref_b",
+        "required_fields": [
+          "year",
+          "title"
+        ],
+        "title": "合成条目二：补充材料独立打开",
+        "year": 6067
+      },
+      {
+        "authors": "Delta, Dan",
+        "complete": true,
+        "container": "合成期刊丙",
+        "doi": "10.1234/synthetic.delta",
+        "missing_count": 0,
+        "missing_fields": [],
+        "ref_key": "ref_c",
+        "required_fields": [
+          "year",
+          "title"
+        ],
+        "title": "合成条目三：数据可用性声明写法",
+        "year": 6070
+      }
+    ],
+    "missing_field_total": 0,
+    "rows": [
+      {
+        "authors": "Gamma, Cara",
+        "container": "合成期刊乙",
+        "doi": "10.1234/synthetic.gamma",
+        "index": 1,
+        "issue": "1",
+        "kind": "article",
+        "pages": "20-33",
+        "ref_key": "ref_b",
+        "rendered": "[1] Gamma, Cara. 合成条目二：补充材料独立打开. 合成期刊乙, 5(1), 20-33 (6067). 10.1234/synthetic.gamma",
+        "source_dict": {
+          "authors": [
+            {
+              "affiliation": "",
+              "family": "Gamma",
+              "given": "Cara"
+            }
+          ],
+          "container": "合成期刊乙",
+          "doi": "10.1234/synthetic.gamma",
+          "issue": "1",
+          "kind": "article",
+          "note": "",
+          "pages": "20-33",
+          "ref_key": "ref_b",
+          "title": "合成条目二：补充材料独立打开",
+          "url": "",
+          "volume": "5",
+          "year": 6067
+        },
+        "title": "合成条目二：补充材料独立打开",
+        "volume": "5",
+        "year": 6067
+      },
+      {
+        "authors": "Delta, Dan",
+        "container": "合成期刊丙",
+        "doi": "10.1234/synthetic.delta",
+        "index": 2,
+        "issue": "4",
+        "kind": "article",
+        "pages": "200-219",
+        "ref_key": "ref_c",
+        "rendered": "[2] Delta, Dan. 合成条目三：数据可用性声明写法. 合成期刊丙, 8(4), 200-219 (6070). 10.1234/synthetic.delta",
+        "source_dict": {
+          "authors": [
+            {
+              "affiliation": "",
+              "family": "Delta",
+              "given": "Dan"
+            }
+          ],
+          "container": "合成期刊丙",
+          "doi": "10.1234/synthetic.delta",
+          "issue": "4",
+          "kind": "article",
+          "note": "",
+          "pages": "200-219",
+          "ref_key": "ref_c",
+          "title": "合成条目三：数据可用性声明写法",
+          "url": "",
+          "volume": "8",
+          "year": 6070
+        },
+        "title": "合成条目三：数据可用性声明写法",
+        "volume": "8",
+        "year": 6070
+      }
+    ],
+    "sort_mode": "citation_key",
+    "style": "numeric",
+    "total": 2
+  },
+  "rule_outcomes": [
+    {
+      "applicable": true,
+      "check_item": "摘要长度",
+      "comparison": ">=",
+      "detail": "1 项短于 97 字符：MS-001(43)",
+      "failed_items": [
+        "MS-001"
+      ],
+      "measured": 43.0,
+      "passed": false,
+      "required": false,
+      "rule": "摘要不少于 30 字符",
+      "rule_id": "VR-02",
+      "rule_type": "min_length",
+      "status": "fail",
+      "status_label": "未通过",
+      "target": "manuscript.abstract",
+      "threshold": 97.0
+    },
+    {
+      "applicable": true,
+      "check_item": "关键词数量",
+      "comparison": ">=",
+      "detail": "条目数 2 < 下限 16",
+      "failed_items": [],
+      "measured": 2.0,
+      "passed": false,
+      "required": false,
+      "rule": "关键词至少 3 个",
+      "rule_id": "VR-03",
+      "rule_type": "count_min",
+      "status": "fail",
+      "status_label": "未通过",
+      "target": "manuscript.keywords",
+      "threshold": 16.0
+    },
+    {
+      "applicable": true,
+      "check_item": "文献条目数",
+      "comparison": ">=",
+      "detail": "条目数 2 < 下限 16",
+      "failed_items": [],
+      "measured": 2.0,
+      "passed": false,
+      "required": false,
+      "rule": "参考文献至少 3 条",
+      "rule_id": "VR-04",
+      "rule_type": "count_min",
+      "status": "fail",
+      "status_label": "未通过",
+      "target": "references.entries",
+      "threshold": 16.0
+    },
+    {
+      "applicable": true,
+      "check_item": "文献 DOI 格式",
+      "comparison": "==",
+      "detail": "2 项全部匹配 /^10\\.\\d{4,9}/\\S+$/",
+      "failed_items": [],
+      "measured": 2.0,
+      "passed": true,
+      "required": false,
+      "rule": "每条文献须有 10.xxxx/xxx 形式的 DOI",
+      "rule_id": "VR-05",
+      "rule_type": "regex",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "references.doi",
+      "threshold": 2.0
+    },
+    {
+      "applicable": true,
+      "check_item": "图题注齐全",
+      "comparison": "==",
+      "detail": "1 项全部非空",
+      "failed_items": [],
+      "measured": 1.0,
+      "passed": true,
+      "required": false,
+      "rule": "每张图必须有题注",
+      "rule_id": "VR-06",
+      "rule_type": "presence",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "figures.captions",
+      "threshold": 1.0
+    },
+    {
+      "applicable": true,
+      "check_item": "表列定义",
+      "comparison": "==",
+      "detail": "1 项全部非空",
+      "failed_items": [],
+      "measured": 1.0,
+      "passed": true,
+      "required": false,
+      "rule": "每张表必须定义列",
+      "rule_id": "VR-07",
+      "rule_type": "presence",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "tables.columns",
+      "threshold": 1.0
+    },
+    {
+      "applicable": true,
+      "check_item": "补充材料自带说明",
+      "comparison": "==",
+      "detail": "1 项全部非空",
+      "failed_items": [],
+      "measured": 1.0,
+      "passed": true,
+      "required": false,
+      "rule": "每份补充材料必须自带可独立打开的说明",
+      "rule_id": "VR-08",
+      "rule_type": "presence",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "supplements.standalone_notes",
+      "threshold": 1.0
+    },
+    {
+      "applicable": true,
+      "check_item": "数据声明必备字段",
+      "comparison": "==",
+      "detail": "4 项全部非空",
+      "failed_items": [],
+      "measured": 4.0,
+      "passed": true,
+      "required": false,
+      "rule": "数据可用性声明必须写明仓储、标识、许可与联系方式",
+      "rule_id": "VR-09",
+      "rule_type": "presence",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "data_availability.fields",
+      "threshold": 4.0
+    },
+    {
+      "applicable": true,
+      "check_item": "贡献声明非空",
+      "comparison": "==",
+      "detail": "2 项全部非空",
+      "failed_items": [],
+      "measured": 2.0,
+      "passed": true,
+      "required": false,
+      "rule": "每条贡献声明必须有描述",
+      "rule_id": "VR-10",
+      "rule_type": "presence",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "contributions.descriptions",
+      "threshold": 2.0
+    },
+    {
+      "applicable": true,
+      "check_item": "图归属分节可解析",
+      "comparison": "==",
+      "detail": "1 个引用均可解析到 sections 表",
+      "failed_items": [],
+      "measured": 1.0,
+      "passed": true,
+      "required": false,
+      "rule": "图引用的分节编号必须在正文中登记",
+      "rule_id": "VR-11",
+      "rule_type": "cross_reference",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "figures.sections",
+      "threshold": 1.0
+    },
+    {
+      "applicable": true,
+      "check_item": "正文引用可解析",
+      "comparison": "==",
+      "detail": "1 个引用在 references 表中不存在：ref_a→ref_a",
+      "failed_items": [
+        "ref_a→ref_a"
+      ],
+      "measured": 0.0,
+      "passed": false,
+      "required": false,
+      "rule": "正文引用标记必须能落到文献条目",
+      "rule_id": "VR-12",
+      "rule_type": "cross_reference",
+      "status": "fail",
+      "status_label": "未通过",
+      "target": "manuscript.citations",
+      "threshold": 1.0
+    },
+    {
+      "applicable": true,
+      "check_item": "文献引用键唯一",
+      "comparison": "==",
+      "detail": "2 项的编号与取值均唯一",
+      "failed_items": [],
+      "measured": 2.0,
+      "passed": true,
+      "required": false,
+      "rule": "文献引用键不得重复",
+      "rule_id": "VR-13",
+      "rule_type": "unique_keys",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "references.doi",
+      "threshold": 2.0
+    },
+    {
+      "applicable": true,
+      "check_item": "补充材料数量",
+      "comparison": ">=",
+      "detail": "条目数 1 < 下限 10",
+      "failed_items": [],
+      "measured": 1.0,
+      "passed": false,
+      "required": false,
+      "rule": "至少 1 份补充材料",
+      "rule_id": "VR-14",
+      "rule_type": "count_min",
+      "status": "fail",
+      "status_label": "未通过",
+      "target": "supplements.titles",
+      "threshold": 10.0
+    },
+    {
+      "applicable": true,
+      "check_item": "图数量",
+      "comparison": ">=",
+      "detail": "条目数 1 < 下限 10",
+      "failed_items": [],
+      "measured": 1.0,
+      "passed": false,
+      "required": false,
+      "rule": "至少 1 张图",
+      "rule_id": "VR-15",
+      "rule_type": "count_min",
+      "status": "fail",
+      "status_label": "未通过",
+      "target": "figures.captions",
+      "threshold": 10.0
+    },
+    {
+      "applicable": true,
+      "check_item": "关键词上限",
+      "comparison": "<=",
+      "detail": "条目数 2 ≤ 上限 31",
+      "failed_items": [],
+      "measured": 2.0,
+      "passed": true,
+      "required": true,
+      "rule": "关键词不超过 8 个",
+      "rule_id": "VR-16",
+      "rule_type": "count_max",
+      "status": "pass",
+      "status_label": "通过",
+      "target": "manuscript.keywords",
+      "threshold": 31.0
+    }
+  ],
+  "slug": "formatting",
+  "step": 89,
+  "summary": {
+    "citation_marker_total": 1,
+    "citation_unresolved": [
+      "ref_a"
+    ],
+    "citation_unresolved_total": 1,
+    "contribution_author_total": 2,
+    "contribution_missing_categories": [],
+    "contribution_problem_total": 2,
+    "contribution_total": 2,
+    "criteria_failed": 4,
+    "criteria_passed": 0,
+    "data_missing_count": 1,
+    "data_missing_fields": [
+      "statement"
+    ],
+    "failed_rule_ids": [
+      "VR-02",
+      "VR-03",
+      "VR-04",
+      "VR-12",
+      "VR-14",
+      "VR-15"
+    ],
+    "figure_problem_total": 0,
+    "figure_total": 1,
+    "keyword_total": 2,
+    "manuscript_chars": 189,
+    "manuscript_problem_total": 3,
+    "manuscript_structure_ok": false,
+    "manuscript_words": 160,
+    "reference_incomplete_keys": [],
+    "reference_missing_field_total": 0,
+    "reference_sort_mode": "citation_key",
+    "reference_style": "numeric",
+    "reference_total": 2,
+    "rule_applicable": 15,
+    "rule_failed": 6,
+    "rule_pass_ratio": 0.6,
+    "rule_passed": 9,
+    "rule_skipped": 0,
+    "rule_total": 15,
+    "section_total": 2,
+    "skipped_rule_ids": [],
+    "supplement_problem_total": 1,
+    "supplement_standalone_ok": false,
+    "supplement_total": 1,
+    "table_problem_total": 0,
+    "table_total": 1
+  },
+  "supplements": {
+    "checks": [
+      {
+        "block_count": 1,
+        "body_chars": 32,
+        "external_dependencies": [],
+        "headings": [
+          "数据说明"
+        ],
+        "missing_sections": [],
+        "problems": [
+          "内容长度 32 字符 < 策略下限 187"
+        ],
+        "standalone_ok": false,
+        "supplement_id": "SUP-B",
+        "title": "合成补充材料二：声明字段清单"
+      }
+    ],
+    "standalone_ok": false,
+    "total": 1
+  },
+  "synthetic": false,
+  "upstream": [
+    {
+      "artifact": "088_final_review.md",
+      "available": true,
+      "detail": "读取终审稿 12109 字节",
+      "label": "final_supervisor_review",
+      "path": "088_final_supervisor_review/outputs/088_final_review.md",
+      "reason": "",
+      "sha256": "2beab35a89e1d47deab0486445d1d1c6d6ec808fc4e1d6fee5ad8efad59afae9",
+      "step": 88
+    }
+  ],
+  "venue_rules": [
+    {
+      "check_item": "摘要长度",
+      "params": {
+        "min_chars": 97
+      },
+      "required": false,
+      "rule": "摘要不少于 30 字符",
+      "rule_id": "VR-02",
+      "rule_type": "min_length",
+      "target": "manuscript.abstract"
+    },
+    {
+      "check_item": "关键词数量",
+      "params": {
+        "min_count": 16
+      },
+      "required": false,
+      "rule": "关键词至少 3 个",
+      "rule_id": "VR-03",
+      "rule_type": "count_min",
+      "target": "manuscript.keywords"
+    },
+    {
+      "check_item": "文献条目数",
+      "params": {
+        "min_count": 16
+      },
+      "required": false,
+      "rule": "参考文献至少 3 条",
+      "rule_id": "VR-04",
+      "rule_type": "count_min",
+      "target": "references.entries"
+    },
+    {
+      "check_item": "文献 DOI 格式",
+      "params": {
+        "pattern": "^10\\.\\d{4,9}/\\S+$"
+      },
+      "required": false,
+      "rule": "每条文献须有 10.xxxx/xxx 形式的 DOI",
+      "rule_id": "VR-05",
+      "rule_type": "regex",
+      "target": "references.doi"
+    },
+    {
+      "check_item": "图题注齐全",
+      "params": {},
+      "required": false,
+      "rule": "每张图必须有题注",
+      "rule_id": "VR-06",
+      "rule_type": "presence",
+      "target": "figures.captions"
+    },
+    {
+      "check_item": "表列定义",
+      "params": {},
+      "required": false,
+      "rule": "每张表必须定义列",
+      "rule_id": "VR-07",
+      "rule_type": "presence",
+      "target": "tables.columns"
+    },
+    {
+      "check_item": "补充材料自带说明",
+      "params": {},
+      "required": false,
+      "rule": "每份补充材料必须自带可独立打开的说明",
+      "rule_id": "VR-08",
+      "rule_type": "presence",
+      "target": "supplements.standalone_notes"
+    },
+    {
+      "check_item": "数据声明必备字段",
+      "params": {},
+      "required": false,
+      "rule": "数据可用性声明必须写明仓储、标识、许可与联系方式",
+      "rule_id": "VR-09",
+      "rule_type": "presence",
+      "target": "data_availability.fields"
+    },
+    {
+      "check_item": "贡献声明非空",
+      "params": {},
+      "required": false,
+      "rule": "每条贡献声明必须有描述",
+      "rule_id": "VR-10",
+      "rule_type": "presence",
+      "target": "contributions.descriptions"
+    },
+    {
+      "check_item": "图归属分节可解析",
+      "params": {
+        "registry": "sections"
+      },
+      "required": false,
+      "rule": "图引用的分节编号必须在正文中登记",
+      "rule_id": "VR-11",
+      "rule_type": "cross_reference",
+      "target": "figures.sections"
+    },
+    {
+      "check_item": "正文引用可解析",
+      "params": {
+        "registry": "references"
+      },
+      "required": false,
+      "rule": "正文引用标记必须能落到文献条目",
+      "rule_id": "VR-12",
+      "rule_type": "cross_reference",
+      "target": "manuscript.citations"
+    },
+    {
+      "check_item": "文献引用键唯一",
+      "params": {},
+      "required": false,
+      "rule": "文献引用键不得重复",
+      "rule_id": "VR-13",
+      "rule_type": "unique_keys",
+      "target": "references.doi"
+    },
+    {
+      "check_item": "补充材料数量",
+      "params": {
+        "min_count": 10
+      },
+      "required": false,
+      "rule": "至少 1 份补充材料",
+      "rule_id": "VR-14",
+      "rule_type": "count_min",
+      "target": "supplements.titles"
+    },
+    {
+      "check_item": "图数量",
+      "params": {
+        "min_count": 10
+      },
+      "required": false,
+      "rule": "至少 1 张图",
+      "rule_id": "VR-15",
+      "rule_type": "count_min",
+      "target": "figures.captions"
+    },
+    {
+      "check_item": "关键词上限",
+      "params": {
+        "max_count": 31
+      },
+      "required": true,
+      "rule": "关键词不超过 8 个",
+      "rule_id": "VR-16",
+      "rule_type": "count_max",
+      "target": "manuscript.keywords"
+    }
+  ]
+}

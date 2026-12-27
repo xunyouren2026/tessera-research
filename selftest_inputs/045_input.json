@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "ruleset_version": "1.0.0",
+  "metric_definition_note": "字段口径参照 027 指标定义；本文件为合成自检材料，不是科研证据",
+  "valid_source_ids": ["SRC-A", "SRC-B", "SRC-C"],
+  "rules": [
+    {"rule_id": "R001", "field": "record_id", "constraint": "required", "params": {}, "severity": "error", "message": "record_id 为必填字段，当前记录缺失该字段"},
+    {"rule_id": "R002", "field": "metric_value", "constraint": "required", "params": {}, "severity": "error", "message": "metric_value 为必填字段，当前记录缺失该字段"},
+    {"rule_id": "R003", "field": "label", "constraint": "required", "params": {}, "severity": "error", "message": "label 为必填字段，当前记录缺失该字段"},
+    {"rule_id": "R004", "field": "source_ref", "constraint": "required", "params": {}, "severity": "error", "message": "source_ref 为必填字段，当前记录缺失该字段"},
+    {"rule_id": "R005", "field": "record_id", "constraint": "type", "params": {"type": "str"}, "severity": "error", "message": "record_id 必须为字符串类型"},
+    {"rule_id": "R006", "field": "metric_value", "constraint": "type", "params": {"type": "number"}, "severity": "error", "message": "metric_value 必须为数值类型"},
+    {"rule_id": "R007", "field": "label", "constraint": "type", "params": {"type": "str"}, "severity": "error", "message": "label 必须为字符串类型"},
+    {"rule_id": "R008", "field": "metric_value", "constraint": "range", "params": {"min": 0.0, "max": 1.0}, "severity": "error", "message": "metric_value 取值越界，应位于 [0.0, 1.0] 区间"},
+    {"rule_id": "R009", "field": "label", "constraint": "enum", "params": {"allowed": ["alpha", "beta", "gamma"]}, "severity": "error", "message": "label 取值不在允许的枚举集合内"},
+    {"rule_id": "R010", "field": "record_id", "constraint": "regex", "params": {"pattern": "^[A-Z]{2}-[0-9]{4}$"}, "severity": "error", "message": "record_id 不满足规定的格式约束"},
+    {"rule_id": "R011", "field": "record_id", "constraint": "unique", "params": {"scope": "dataset"}, "severity": "error", "message": "record_id 在数据集中重复出现"},
+    {"rule_id": "R012", "field": "source_ref", "constraint": "reference", "params": {"ref_pool": "valid_refs"}, "severity": "error", "message": "source_ref 引用了不存在的来源标识"},
+    {"rule_id": "R013", "field": "note", "constraint": "type", "params": {"type": "str"}, "severity": "warning", "message": "note 建议为字符串类型（警告级，不构成判失败）"}
+  ],
+  "known_errors": [
+    {"case_id": "E01", "category": "missing_field", "expected": "error", "record": {"metric_value": 0.5, "label": "alpha", "source_ref": "SRC-A", "note": "absent record_id"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E02", "category": "missing_field", "expected": "error", "record": {"record_id": "AB-0002", "label": "beta", "source_ref": "SRC-B", "note": "absent metric_value"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E03", "category": "type_error", "expected": "error", "record": {"record_id": "AB-0003", "metric_value": "0.5", "label": "alpha", "source_ref": "SRC-A", "note": "value is text"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E04", "category": "type_error", "expected": "error", "record": {"record_id": 123, "metric_value": 0.4, "label": "gamma", "source_ref": "SRC-C", "note": "id is number"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E05", "category": "range_violation", "expected": "error", "record": {"record_id": "AB-0005", "metric_value": 1.42, "label": "alpha", "source_ref": "SRC-A", "note": "above upper bound"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E06", "category": "range_violation", "expected": "error", "record": {"record_id": "AB-0006", "metric_value": -0.3, "label": "beta", "source_ref": "SRC-B", "note": "below lower bound"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E07", "category": "enum_illegal", "expected": "error", "record": {"record_id": "AB-0007", "metric_value": 0.6, "label": "delta", "source_ref": "SRC-B", "note": "label not allowed"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E08", "category": "format_error", "expected": "error", "record": {"record_id": "bad-id", "metric_value": 0.7, "label": "beta", "source_ref": "SRC-C", "note": "id malformed"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E09", "category": "duplicate_id", "expected": "error", "record": {"record_id": "AB-0009", "metric_value": 0.55, "label": "alpha", "source_ref": "SRC-A", "note": "id already present"}, "context": {"known_ids": ["AB-0009", "XY-0001"], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E10", "category": "dangling_reference", "expected": "error", "record": {"record_id": "AB-0010", "metric_value": 0.33, "label": "gamma", "source_ref": "SRC-X", "note": "ref not in pool"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "E11", "category": "dangling_reference", "expected": "error", "record": {"record_id": "CD-0011", "metric_value": 0.21, "label": "alpha", "source_ref": "SRC-Z", "note": "ref absent"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}}
+  ],
+  "known_correct": [
+    {"case_id": "C01", "category": "valid", "expected": "pass", "record": {"record_id": "AB-0001", "metric_value": 0.42, "label": "alpha", "source_ref": "SRC-A", "note": "ordinary record"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "C02", "category": "valid", "expected": "pass", "record": {"record_id": "CD-0002", "metric_value": 0.0, "label": "beta", "source_ref": "SRC-B", "note": ""}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "C03", "category": "valid", "expected": "pass", "record": {"record_id": "EF-0003", "metric_value": 1.0, "label": "gamma", "source_ref": "SRC-C", "note": "upper boundary"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "C04", "category": "valid", "expected": "pass", "record": {"record_id": "GH-0004", "metric_value": 0.875, "label": "alpha", "source_ref": "SRC-A", "note": "fraction"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}},
+    {"case_id": "C05", "category": "valid", "expected": "pass", "record": {"record_id": "IJ-0005", "metric_value": 0.125, "label": "beta", "source_ref": "SRC-B", "note": "lower side"}, "context": {"known_ids": [], "valid_refs": ["SRC-A", "SRC-B", "SRC-C"]}}
+  ]
+}

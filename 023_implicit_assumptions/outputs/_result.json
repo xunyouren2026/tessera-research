@@ -1,0 +1,236 @@
+{
+  "acceptance_criteria": "每条假设注明「谁默认接受」「从未被检验的证据」；与主问题相关",
+  "artifacts": [
+    "023_assumptions.json",
+    "023_assumptions.csv",
+    "023_rule_hits.csv",
+    "023_dependency_graph.json",
+    "023_contradictions.json",
+    "023_self_test.json",
+    "023_verification.json",
+    "023_assumptions.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物字节长度 7248（阈值 400）",
+      "evidence": "023_assumptions.md",
+      "name": "main_artifact_exists_and_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "每条假设注明「谁默认接受」",
+      "evidence": "023_assumptions.json",
+      "name": "each_assumption_names_accepter",
+      "passed": true
+    },
+    {
+      "detail": "每条假设注明「从未被检验的证据」",
+      "evidence": "023_assumptions.json",
+      "name": "each_assumption_has_untested_evidence",
+      "passed": true
+    },
+    {
+      "detail": "每条假设与主问题相关（来自录入字段）",
+      "evidence": "023_assumptions.json",
+      "name": "each_assumption_related_to_main",
+      "passed": true
+    },
+    {
+      "detail": "全部类别属于分类体系",
+      "evidence": "023_assumptions.json",
+      "name": "all_categories_in_taxonomy",
+      "passed": true
+    },
+    {
+      "detail": "显式/隐含区分已逐条标注",
+      "evidence": "023_assumptions.json",
+      "name": "all_explicitness_classified",
+      "passed": true
+    },
+    {
+      "detail": "可检验性已逐条分级",
+      "evidence": "023_assumptions.json",
+      "name": "all_testability_graded",
+      "passed": true
+    },
+    {
+      "detail": "影响范围已逐条评估",
+      "evidence": "023_assumptions.json",
+      "name": "all_impact_assessed",
+      "passed": true
+    },
+    {
+      "detail": "待核条目 0 条，均写明理由（证据不足标待核而非臆断）",
+      "evidence": "023_assumptions.json",
+      "name": "pending_items_have_reason",
+      "passed": true
+    },
+    {
+      "detail": "每条假设绑定来源定位并含逐字校验标记",
+      "evidence": "023_assumptions.json",
+      "name": "verbatim_binding_recorded",
+      "passed": true
+    },
+    {
+      "detail": "标待核的假设不含有逐字命中的来源（状态自洽）",
+      "evidence": "023_assumptions.json",
+      "name": "verbatim_binding_self_consistent",
+      "passed": true
+    },
+    {
+      "detail": "假设-论断依赖有向图无环（DFS 三色标记）",
+      "evidence": "023_dependency_graph.json",
+      "name": "dependency_graph_acyclic",
+      "passed": true
+    },
+    {
+      "detail": "拓扑序覆盖 7/7 个节点",
+      "evidence": "023_dependency_graph.json",
+      "name": "topological_order_covers_nodes",
+      "passed": true
+    },
+    {
+      "detail": "矛盾对 0 组，重算 0 组一致",
+      "evidence": "023_contradictions.json",
+      "name": "contradiction_pairs_consistent",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 4 == 假设数 4",
+      "evidence": "023_assumptions.csv",
+      "name": "csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 中假设记录可无损往返",
+      "evidence": "023_assumptions.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 101/101 通过",
+      "evidence": "023_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物逐条包含假设陈述",
+      "evidence": "023_assumptions.md",
+      "name": "report_contains_all_statements",
+      "passed": true
+    },
+    {
+      "detail": "主产物声明数据来源 RESEARCHER_INPUT",
+      "evidence": "023_assumptions.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "触发词命中 9 条，均带规则 id 与解释",
+      "evidence": "023_rule_hits.csv",
+      "name": "rule_hits_are_explainable",
+      "passed": true
+    },
+    {
+      "detail": "主产物 023_assumptions.md 存在",
+      "evidence": "023_implicit_assumptions/outputs/023_assumptions.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_021', 'UPSTREAM_STEP_022']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:01+00:00",
+  "metrics": {
+    "assumption_count": 4,
+    "category_distribution": {
+      "causal": 0,
+      "definitional": 1,
+      "distributional": 0,
+      "generalization": 1,
+      "independence": 0,
+      "measurement": 1,
+      "methodological": 1,
+      "missing_data": 0,
+      "resource": 0,
+      "statistical": 0,
+      "temporal": 0,
+      "unclassified": 0
+    },
+    "claim_count": 3,
+    "contradicted_count": 0,
+    "contradiction_count": 0,
+    "cycle_size": 0,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "023_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/023_input.json",
+        "rows": 1,
+        "sha256": "d39e1a5b4df8a502c4e37cd2c8267920d17480e68b02a6c8b0e9e48979664102"
+      },
+      {
+        "name": "upstream_021",
+        "origin": "UPSTREAM_STEP_021",
+        "path": "021_consensus_identification/outputs/021_consensus.md",
+        "rows": 1,
+        "sha256": "33a23cc09511bccb7ab3a75f76f2d1caefcc38a07e67f6170b8636f05fa7b5a3"
+      },
+      {
+        "name": "upstream_022",
+        "origin": "UPSTREAM_STEP_022",
+        "path": "022_contradiction_identification/outputs/022_contradictions.json",
+        "rows": 1,
+        "sha256": "a0578819eb7755da10da08d7a6eb5af71ff82c918bd38bf1419a59f1c452cc54"
+      }
+    ],
+    "document_count": 4,
+    "edge_count": 5,
+    "has_cycle": false,
+    "mode": "real",
+    "node_count": 7,
+    "pending_count": 0,
+    "quote_verified_count": 4,
+    "registered_count": 4,
+    "rule_hit_total": 9,
+    "self_test_passed": 101,
+    "self_test_total": 101,
+    "upstream_steps_used": [
+      21,
+      22
+    ]
+  },
+  "mode": "real",
+  "note": "隐含假设清单与影响分析完成；假设、引句、依赖边均来自输入材料，程序只做识别、逐字校验、分级与验收，不代写研究内容、不臆断证据不足的条目",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "implicit_assumptions",
+  "started_at": "2026-12-27T05:01:01+00:00",
+  "step": 23
+}

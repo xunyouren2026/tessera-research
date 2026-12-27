@@ -1,0 +1,19 @@
+{
+  "acceptance_criteria": "正文-表-图-摘要四层数字一致；不一致项 100% 修复",
+  "artifacts": [],
+  "blocked": false,
+  "checks": [],
+  "error": "PolicyError: tol_abs 必须是 >= 0 的有限数",
+  "finished_at": "2026-12-27T05:44:02+00:00",
+  "metrics": {
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\research_project\\research_agent\\core.py\", line 527, in execute\n    result = self.run()\n  File \"E:\\research_project\\085_internal_consistency\\s085_internal_consistency.py\", line 4845, in run\n    parsed = parse_input(payload)\n  File \"E:\\research_project\\085_internal_consistency\\s085_internal_consistency.py\", line 1994, in parse_input\n    policy = parse_policy(data.get(\"policy\"))\n  File \"E:\\research_project\\085_internal_consistency\\s085_internal_consistency.py\", line 1898, in parse_policy\n    return Policy.from_dict(dict(raw))\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"E:\\research_project\\085_internal_consistency\\s085_internal_consistency.py\", line 1392, in from_dict\n    policy.validate()\n    ~~~~~~~~~~~~~~~^^\n  File \"E:\\research_project\\085_internal_consistency\\s085_internal_consistency.py\", line 1272, in validate\n    raise PolicyError(\"tol_abs 必须是 >= 0 的有限数\")\n_probe_085.PolicyError: tol_abs 必须是 >= 0 的有限数\n"
+  },
+  "mode": "selftest",
+  "note": "执行异常",
+  "ok": false,
+  "passed": false,
+  "requires_human": false,
+  "slug": "internal_consistency",
+  "started_at": "2026-12-27T05:44:02+00:00",
+  "step": 85
+}

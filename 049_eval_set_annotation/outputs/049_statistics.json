@@ -1,0 +1,66 @@
+{
+  "conservation": {
+    "annotation_count": 12,
+    "complete": true,
+    "count_conserved": true,
+    "decided_count": 8,
+    "disjoint": true,
+    "no_duplicate_decided": true,
+    "no_duplicate_queue": true,
+    "queue_count": 4,
+    "sample_count": 12,
+    "union_equals_annotations": true,
+    "union_equals_samples": true
+  },
+  "formula_notes": {
+    "confidence_median": "linear-interpolated percentile p=0.5",
+    "decided_ratio_wilson_ci": "Wilson score interval with z=normal_ppf(0.975)",
+    "label_entropy_bits": "-sum(p*log2(p)) over decided labels"
+  },
+  "manual_fingerprint": "23ef979469cd69d375812e639468c070aeee788f71273ddfd09fb01d3b449b42",
+  "step": 49,
+  "summary": {
+    "ambiguity_count": 4,
+    "ambiguity_rate": 0.333333,
+    "ambiguity_reason_distribution": {
+      "annotator_flag": 1,
+      "low_confidence": 1,
+      "multi_rule_hit": 2,
+      "rule_label_conflict": 2
+    },
+    "annotation_count": 12,
+    "confidence_max": 0.95,
+    "confidence_mean": 0.854167,
+    "confidence_median": 0.895,
+    "confidence_min": 0.4,
+    "confidence_p25": 0.8675,
+    "confidence_p75": 0.9125,
+    "config": {
+      "confidence_threshold": 0.65,
+      "future_tolerance_seconds": 0,
+      "min_evidence_chars": 1,
+      "multi_rule_threshold": 2
+    },
+    "coverage_ratio": 1.0,
+    "decided_count": 8,
+    "decided_ratio_wilson_ci": [
+      0.390622,
+      0.86188
+    ],
+    "label_distribution": {
+      "abstain": 1,
+      "contradiction": 2,
+      "entailment": 3,
+      "neutral": 2
+    },
+    "label_entropy_bits": 1.905639,
+    "label_enum_size": 4,
+    "manual_rule_count": 6,
+    "per_annotator_count": {
+      "ANN-01": 6,
+      "ANN-02": 6
+    },
+    "sample_count": 12,
+    "wilson_z": 1.959963
+  }
+}

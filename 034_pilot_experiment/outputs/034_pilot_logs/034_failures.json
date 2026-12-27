@@ -1,0 +1,48 @@
+{
+  "count": 1,
+  "failures": [
+    {
+      "context": {
+        "depends_on": [
+          "load"
+        ],
+        "exception_category": "input_validation",
+        "exception_class": "StageValidationError",
+        "input_hash": "b3338f63bdfcbc53320d1fdaa9721f60230f0956d26c4ce2197f7098a20ef807",
+        "input_keys": [
+          "_config",
+          "_direct_input_digests",
+          "_stage_depends_on",
+          "_stage_kind",
+          "load_meta",
+          "loaded_count",
+          "pilot_id",
+          "raw_records",
+          "records",
+          "seed",
+          "source_digest"
+        ],
+        "stage_kind": "check",
+        "violations": [
+          {
+            "issues": [
+              "record_id 重复",
+              "value 非数值"
+            ],
+            "order": 10,
+            "record_id": "C05-01",
+            "value_repr": "'未量化'"
+          }
+        ]
+      },
+      "error_type": "StageValidationError",
+      "failure_id": "FAIL-002-validate",
+      "input_hash": "b3338f63bdfcbc53320d1fdaa9721f60230f0956d26c4ce2197f7098a20ef807",
+      "reason": "校验阶段发现 1 条不合规记录：C05-01(record_id 重复,value 非数值)",
+      "seq": 2,
+      "stage_id": "validate",
+      "ts": "2026-01-01T09:00:00.020+00:00"
+    }
+  ],
+  "policy": "异常显式捕获并登记；失败不静默跳过，且计入日志守恒"
+}

@@ -1,0 +1,16 @@
+{
+  "step": 1,
+  "slug": "topic_scoping",
+  "passed": false,
+  "ok": false,
+  "blocked": false,
+  "error": "DirectionSchemaError: 输入材料不满足 001 验收标准，停止产出：\n  - [error] supervisor_confirmation.confirmed_at: 确认日期 2026-11-17 晚于运行日期 2026-11-15",
+  "note": "执行异常",
+  "artifacts": [],
+  "metrics": {
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\research_project\\research_agent\\core.py\", line 527, in execute\n    result = self.run()\n  File \"E:\\research_project\\001_topic_scoping\\s001_topic_scoping.py\", line 1787, in run\n    self._validate()\n    ~~~~~~~~~~~~~~^^\n  File \"E:\\research_project\\001_topic_scoping\\s001_topic_scoping.py\", line 1710, in _validate\n    raise DirectionSchemaError(\n    ...<2 lines>...\n    )\n_research_step_001.DirectionSchemaError: 输入材料不满足 001 验收标准，停止产出：\n  - [error] supervisor_confirmation.confirmed_at: 确认日期 2026-11-17 晚于运行日期 2026-11-15\n"
+  },
+  "checks": [],
+  "started_at": "2026-11-17T04:49:05+00:00",
+  "finished_at": "2026-11-17T04:49:05+00:00"
+}

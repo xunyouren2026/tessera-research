@@ -1,0 +1,29 @@
+{
+  "artifact": "041_sampling_plan.json",
+  "fraction_is_consistent": true,
+  "plan": {
+    "coverage": 1.0,
+    "method": "simple_random",
+    "method_text": "简单随机抽样：固定种子 20261118，对 6 条总体索引做确定性洗牌，取前 6 个索引并按原序还原；样本无重复；目标比例 1.0000。",
+    "population_size": 6,
+    "realized_fraction": 1.0,
+    "sample_ids": [
+      "SRC-DRYRUN-01-L2",
+      "SRC-DRYRUN-01-L3",
+      "SRC-DRYRUN-01-L4",
+      "SRC-DRYRUN-02-L2",
+      "SRC-DRYRUN-02-L3",
+      "SRC-DRYRUN-02-L4"
+    ],
+    "sample_size": 6,
+    "seed": 20261118,
+    "strata_covered": 2,
+    "strata_total": 2,
+    "stratify_field": "chirality_pair",
+    "systematic_step": 4,
+    "target_fraction": 1.0
+  },
+  "recomputed_fraction": 1.0,
+  "sample_ids_unique": true,
+  "step": 41
+}

@@ -1,0 +1,2412 @@
+{
+  "cases": [
+    {
+      "actual": "title_abstract_screening",
+      "expected": "title_abstract_screening",
+      "name": "spec_slug",
+      "passed": true
+    },
+    {
+      "actual": "016_screening_ta.csv",
+      "expected": "016_screening_ta.csv",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": [
+        "exclude",
+        "include"
+      ],
+      "expected": [
+        "exclude",
+        "include"
+      ],
+      "name": "decisions_set",
+      "passed": true
+    },
+    {
+      "actual": [
+        "exclude",
+        "include",
+        "maybe"
+      ],
+      "expected": [
+        "exclude",
+        "include",
+        "maybe"
+      ],
+      "name": "stage_decisions",
+      "passed": true
+    },
+    {
+      "actual": [
+        "exclude",
+        "include",
+        "pending"
+      ],
+      "expected": [
+        "exclude",
+        "include",
+        "pending"
+      ],
+      "name": "prisma_buckets",
+      "passed": true
+    },
+    {
+      "actual": "INSUFFICIENT_EVIDENCE",
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "name": "reason_insufficient",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_has_decision",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_has_reason",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_ws",
+      "passed": true
+    },
+    {
+      "actual": "low resource ner",
+      "expected": "low resource ner",
+      "name": "normalize_text",
+      "passed": true
+    },
+    {
+      "actual": "中文 ner 2024",
+      "expected": "中文 ner 2024",
+      "name": "normalize_text_cjk",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": [
+        "low",
+        "resource",
+        "ner"
+      ],
+      "expected": [
+        "low",
+        "resource",
+        "ner"
+      ],
+      "name": "tokenize_latin",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": "81336067803f46ae",
+      "expected": "81336067803f46ae",
+      "name": "fnv1a_stable",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "fnv1a_length",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": "10.1234/abc.2025",
+      "expected": "10.1234/abc.2025",
+      "name": "parse_doi",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "parse_doi_cjk",
+      "passed": true
+    },
+    {
+      "actual": 2021,
+      "expected": 2021,
+      "name": "normalize_year",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "normalize_year_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "phrase_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "phrase_no_substring",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "phrase_false",
+      "passed": true
+    },
+    {
+      "actual": 3.5,
+      "expected": 3.5,
+      "name": "to_number_ok",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "to_number_bad",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021048517795,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 1.9599639845400545,
+      "expected": 1.959963984540054,
+      "name": "normal_ppf_975",
+      "passed": true
+    },
+    {
+      "actual": -6.957291062474898e-17,
+      "expected": 0.0,
+      "name": "normal_ppf_median",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_ppf_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_contains_any_hit",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ner",
+        "large language model"
+      ],
+      "expected": [
+        "ner",
+        "large language model"
+      ],
+      "name": "criterion_contains_any_terms",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_contains_all",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_equals",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "criterion_in_miss",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_gte",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "criterion_lte_miss",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_regex",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_not_contains",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_bad_operator_raises",
+      "passed": true
+    },
+    {
+      "actual": "exclude",
+      "expected": "exclude",
+      "name": "decide_exclusion_priority",
+      "passed": true
+    },
+    {
+      "actual": "WRONG_TYPE",
+      "expected": "WRONG_TYPE",
+      "name": "decide_exclusion_code",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "decide_inclusion",
+      "passed": true
+    },
+    {
+      "actual": "maybe",
+      "expected": "maybe",
+      "name": "decide_maybe",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decide_maybe_reason_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decide_reason_has_rule_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_reason_explain",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "stage1_r1_include",
+      "passed": true
+    },
+    {
+      "actual": "exclude",
+      "expected": "exclude",
+      "name": "stage1_r2_exclude",
+      "passed": true
+    },
+    {
+      "actual": "maybe",
+      "expected": "maybe",
+      "name": "stage1_r3_maybe",
+      "passed": true
+    },
+    {
+      "actual": "maybe",
+      "expected": "maybe",
+      "name": "stage1_r4_maybe",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "R4"
+      ],
+      "expected": [
+        "R3",
+        "R4"
+      ],
+      "name": "stage2_only_maybe",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "stage2_r3_include",
+      "passed": true
+    },
+    {
+      "actual": "maybe",
+      "expected": "maybe",
+      "name": "stage2_r4_maybe",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_ok",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bind_bound_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_detects_violation",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "bucket_include",
+      "passed": true
+    },
+    {
+      "actual": "exclude",
+      "expected": "exclude",
+      "name": "bucket_exclude",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "bucket_s2_include",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "bucket_pending",
+      "passed": true
+    },
+    {
+      "actual": "exclude",
+      "expected": "exclude",
+      "name": "machine_of_pending",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_transition_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "confusion_offdiag",
+      "passed": true
+    },
+    {
+      "actual": 50,
+      "expected": 50,
+      "name": "confusion_total",
+      "passed": true
+    },
+    {
+      "actual": 0.6000000000000001,
+      "expected": 0.6,
+      "name": "kappa_known",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "kappa_po_known",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "kappa_pe_known",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "percent_agreement_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "kappa_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "kappa_chance",
+      "passed": true
+    },
+    {
+      "actual": 0.625,
+      "expected": 0.625,
+      "name": "kappa_2x2_classic",
+      "passed": true
+    },
+    {
+      "actual": 0.85,
+      "expected": 0.85,
+      "name": "kappa_2x2_po",
+      "passed": true
+    },
+    {
+      "actual": 0.6,
+      "expected": 0.6,
+      "name": "kappa_2x2_pe",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "kappa_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kappa_bad_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kappa_length_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kappa_se_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kappa_ci_contains_point",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "agreement_report_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "agreement_report_formula",
+      "passed": true
+    },
+    {
+      "actual": "not_required",
+      "expected": "not_required",
+      "name": "adj_initial_agree",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "adj_initial_disagree",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "adj_resolve",
+      "passed": true
+    },
+    {
+      "actual": "escalated",
+      "expected": "escalated",
+      "name": "adj_escalate",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "adj_no_action",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "adj_terminal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adj_terminal_rejects",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adj_unknown_state",
+      "passed": true
+    },
+    {
+      "actual": "not_required",
+      "expected": "not_required",
+      "name": "agreement_not_required",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "resolved_state",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "resolved_final",
+      "passed": true
+    },
+    {
+      "actual": "escalated",
+      "expected": "escalated",
+      "name": "escalated_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "escalated_needs",
+      "passed": true
+    },
+    {
+      "actual": "exclude",
+      "expected": "exclude",
+      "name": "escalated_final_is_machine",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "disagreement_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "unadjudicated_count",
+      "passed": true
+    },
+    {
+      "actual": "R6",
+      "expected": "R6",
+      "name": "unadjudicated_record",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "resolve_missing_arbiter_falls_back",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_criteria_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_criteria_bad",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_records_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_records_duplicate",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "independence_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "independence_same_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "independence_off_roster",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "reason_nonempty_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Z"
+      ],
+      "expected": [
+        "Z"
+      ],
+      "name": "reason_nonempty_detects",
+      "passed": true
+    },
+    {
+      "actual": [
+        "exclude",
+        "include",
+        "pending"
+      ],
+      "expected": [
+        "exclude",
+        "include",
+        "pending"
+      ],
+      "name": "reason_categories_has_groups",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "reason_categories_sum",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "prisma_to_screen",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_stage1_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_stage2_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_global_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_conserved",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "prisma_included",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "prisma_excluded",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "prisma_pending",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "prisma_detects_missing_stage2",
+      "passed": true
+    },
+    {
+      "actual": {
+        "criterion_id": "INC_T",
+        "description": "",
+        "expected": "",
+        "field": "title",
+        "kind": "inclusion",
+        "operator": "contains_any",
+        "priority": 10,
+        "reason_code": "TOPIC_TITLE_HIT",
+        "terms": [
+          "ner",
+          "large language model"
+        ],
+        "weight": 2
+      },
+      "expected": {
+        "criterion_id": "INC_T",
+        "description": "",
+        "expected": "",
+        "field": "title",
+        "kind": "inclusion",
+        "operator": "contains_any",
+        "priority": 10,
+        "reason_code": "TOPIC_TITLE_HIT",
+        "terms": [
+          "ner",
+          "large language model"
+        ],
+        "weight": 2
+      },
+      "name": "roundtrip_criterion",
+      "passed": true
+    },
+    {
+      "actual": {
+        "criterion_id": "INC_T",
+        "description": "",
+        "explain": "任一主题词命中：ner, large language model",
+        "field_name": "title",
+        "kind": "inclusion",
+        "matched_terms": [
+          "ner",
+          "large language model"
+        ],
+        "operator": "contains_any",
+        "priority": 10,
+        "reason_code": "TOPIC_TITLE_HIT",
+        "weight": 2
+      },
+      "expected": {
+        "criterion_id": "INC_T",
+        "description": "",
+        "explain": "任一主题词命中：ner, large language model",
+        "field_name": "title",
+        "kind": "inclusion",
+        "matched_terms": [
+          "ner",
+          "large language model"
+        ],
+        "operator": "contains_any",
+        "priority": 10,
+        "reason_code": "TOPIC_TITLE_HIT",
+        "weight": 2
+      },
+      "name": "roundtrip_hit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract": "named entity recognition",
+        "adjudicated_decision": "",
+        "adjudication_action": "",
+        "adjudication_note": "",
+        "arbiter_id": "",
+        "doi": "",
+        "fingerprint": "",
+        "record_id": "R1",
+        "reviewer_a": "include",
+        "reviewer_a_id": "RA",
+        "reviewer_b": "include",
+        "reviewer_b_id": "RB",
+        "source_db": "",
+        "title": "Large language model for NER",
+        "title_norm": "",
+        "venue": "",
+        "year": 0
+      },
+      "expected": {
+        "abstract": "named entity recognition",
+        "adjudicated_decision": "",
+        "adjudication_action": "",
+        "adjudication_note": "",
+        "arbiter_id": "",
+        "doi": "",
+        "fingerprint": "",
+        "record_id": "R1",
+        "reviewer_a": "include",
+        "reviewer_a_id": "RA",
+        "reviewer_b": "include",
+        "reviewer_b_id": "RB",
+        "source_db": "",
+        "title": "Large language model for NER",
+        "title_norm": "",
+        "venue": "",
+        "year": 0
+      },
+      "name": "roundtrip_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "decision": "include",
+        "exclusion_hit_count": 0,
+        "hits": [
+          {
+            "criterion_id": "INCT",
+            "description": "",
+            "explain": "任一主题词命中：ner, large language model",
+            "field_name": "title",
+            "kind": "inclusion",
+            "matched_terms": [
+              "ner",
+              "large language model"
+            ],
+            "operator": "contains_any",
+            "priority": 10,
+            "reason_code": "TOPIC_TITLE_HIT",
+            "weight": 2
+          }
+        ],
+        "inclusion_hit_count": 1,
+        "reason_code": "TOPIC_TITLE_HIT",
+        "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+        "record_id": "R1",
+        "rule_id": "INCT",
+        "stage": "title",
+        "weighted_inclusion": 2
+      },
+      "expected": {
+        "decision": "include",
+        "exclusion_hit_count": 0,
+        "hits": [
+          {
+            "criterion_id": "INCT",
+            "description": "",
+            "explain": "任一主题词命中：ner, large language model",
+            "field_name": "title",
+            "kind": "inclusion",
+            "matched_terms": [
+              "ner",
+              "large language model"
+            ],
+            "operator": "contains_any",
+            "priority": 10,
+            "reason_code": "TOPIC_TITLE_HIT",
+            "weight": 2
+          }
+        ],
+        "inclusion_hit_count": 1,
+        "reason_code": "TOPIC_TITLE_HIT",
+        "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+        "record_id": "R1",
+        "rule_id": "INCT",
+        "stage": "title",
+        "weighted_inclusion": 2
+      },
+      "name": "roundtrip_stage",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract_stage": {
+          "decision": "maybe",
+          "exclusion_hit_count": 0,
+          "hits": [],
+          "inclusion_hit_count": 0,
+          "reason_code": "INSUFFICIENT_EVIDENCE",
+          "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+          "record_id": "R4",
+          "rule_id": "RULE_INSUFFICIENT",
+          "stage": "abstract",
+          "weighted_inclusion": 0
+        },
+        "adjudicated": true,
+        "adjudication_action": "resolve",
+        "adjudication_note": "仲裁纳入",
+        "adjudication_state": "resolved",
+        "agreement": false,
+        "arbiter_id": "RC",
+        "final_decision": "include",
+        "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+        "machine_decision": "exclude",
+        "matched_criteria": [],
+        "needs_adjudication": false,
+        "prisma_bucket": "pending",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "reason_nonempty": true,
+        "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 双人标记分歧（筛查员A=include/筛查员B=exclude）；仲裁状态=resolved；仲裁员=RC；动作=resolve；终裁=include；仲裁依据=仲裁纳入。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+        "record_id": "R5",
+        "reviewer_a": "include",
+        "reviewer_a_id": "RA",
+        "reviewer_b": "exclude",
+        "reviewer_b_id": "RB",
+        "reviewer_independent": true,
+        "stage_binding_ok": true,
+        "title_stage": {
+          "decision": "maybe",
+          "exclusion_hit_count": 0,
+          "hits": [],
+          "inclusion_hit_count": 0,
+          "reason_code": "INSUFFICIENT_EVIDENCE",
+          "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+          "record_id": "R4",
+          "rule_id": "RULE_INSUFFICIENT",
+          "stage": "title",
+          "weighted_inclusion": 0
+        }
+      },
+      "expected": {
+        "abstract_stage": {
+          "decision": "maybe",
+          "exclusion_hit_count": 0,
+          "hits": [],
+          "inclusion_hit_count": 0,
+          "reason_code": "INSUFFICIENT_EVIDENCE",
+          "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+          "record_id": "R4",
+          "rule_id": "RULE_INSUFFICIENT",
+          "stage": "abstract",
+          "weighted_inclusion": 0
+        },
+        "adjudicated": true,
+        "adjudication_action": "resolve",
+        "adjudication_note": "仲裁纳入",
+        "adjudication_state": "resolved",
+        "agreement": false,
+        "arbiter_id": "RC",
+        "final_decision": "include",
+        "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+        "machine_decision": "exclude",
+        "matched_criteria": [],
+        "needs_adjudication": false,
+        "prisma_bucket": "pending",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "reason_nonempty": true,
+        "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 双人标记分歧（筛查员A=include/筛查员B=exclude）；仲裁状态=resolved；仲裁员=RC；动作=resolve；终裁=include；仲裁依据=仲裁纳入。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+        "record_id": "R5",
+        "reviewer_a": "include",
+        "reviewer_a_id": "RA",
+        "reviewer_b": "exclude",
+        "reviewer_b_id": "RB",
+        "reviewer_independent": true,
+        "stage_binding_ok": true,
+        "title_stage": {
+          "decision": "maybe",
+          "exclusion_hit_count": 0,
+          "hits": [],
+          "inclusion_hit_count": 0,
+          "reason_code": "INSUFFICIENT_EVIDENCE",
+          "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+          "record_id": "R4",
+          "rule_id": "RULE_INSUFFICIENT",
+          "stage": "title",
+          "weighted_inclusion": 0
+        }
+      },
+      "name": "roundtrip_decision",
+      "passed": true
+    },
+    {
+      "actual": {
+        "agreement_count": 4,
+        "categories": [
+          "include",
+          "exclude"
+        ],
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "cohens_kappa": 1.0,
+        "confidence": 0.95,
+        "confusion": {
+          "exclude": {
+            "exclude": 2,
+            "include": 0
+          },
+          "include": {
+            "exclude": 0,
+            "include": 2
+          }
+        },
+        "disagreement_count": 0,
+        "expected_agreement": 0.5,
+        "formula": "kappa=(po-pe)/(1-pe); po=diag/n; pe=sum(row[c]*col[c])/n^2; se≈sqrt(po(1-po)/(n(1-pe)^2))",
+        "kappa_standard_error": 0.0,
+        "observed_agreement": 1.0,
+        "percent_agreement": 1.0,
+        "total": 4
+      },
+      "expected": {
+        "agreement_count": 4,
+        "categories": [
+          "include",
+          "exclude"
+        ],
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "cohens_kappa": 1.0,
+        "confidence": 0.95,
+        "confusion": {
+          "exclude": {
+            "exclude": 2,
+            "include": 0
+          },
+          "include": {
+            "exclude": 0,
+            "include": 2
+          }
+        },
+        "disagreement_count": 0,
+        "expected_agreement": 0.5,
+        "formula": "kappa=(po-pe)/(1-pe); po=diag/n; pe=sum(row[c]*col[c])/n^2; se≈sqrt(po(1-po)/(n(1-pe)^2))",
+        "kappa_standard_error": 0.0,
+        "observed_agreement": 1.0,
+        "percent_agreement": 1.0,
+        "total": 4
+      },
+      "name": "roundtrip_agreement",
+      "passed": true
+    },
+    {
+      "actual": {
+        "conserved": true,
+        "detail": "to_screen=4, s1=(1,1,2), s2=(1,0,1), included=2, excluded=1, pending=1",
+        "excluded": 1,
+        "global_ok": true,
+        "included": 2,
+        "pending": 1,
+        "stage1_exclude": 1,
+        "stage1_include": 1,
+        "stage1_maybe": 2,
+        "stage1_ok": true,
+        "stage2_exclude": 0,
+        "stage2_include": 1,
+        "stage2_maybe": 1,
+        "stage2_ok": true,
+        "to_screen": 4
+      },
+      "expected": {
+        "conserved": true,
+        "detail": "to_screen=4, s1=(1,1,2), s2=(1,0,1), included=2, excluded=1, pending=1",
+        "excluded": 1,
+        "global_ok": true,
+        "included": 2,
+        "pending": 1,
+        "stage1_exclude": 1,
+        "stage1_include": 1,
+        "stage1_maybe": 2,
+        "stage1_ok": true,
+        "stage2_exclude": 0,
+        "stage2_include": 1,
+        "stage2_maybe": 1,
+        "stage2_ok": true,
+        "to_screen": 4
+      },
+      "name": "roundtrip_prisma",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract_outcomes": {
+          "R3": {
+            "decision": "include",
+            "exclusion_hit_count": 0,
+            "hits": [
+              {
+                "criterion_id": "INCA",
+                "description": "",
+                "explain": "任一主题词命中：named entity recognition",
+                "field_name": "abstract",
+                "kind": "inclusion",
+                "matched_terms": [
+                  "named entity recognition"
+                ],
+                "operator": "contains_any",
+                "priority": 9,
+                "reason_code": "TOPIC_ABSTRACT_HIT",
+                "weight": 2
+              }
+            ],
+            "inclusion_hit_count": 1,
+            "reason_code": "TOPIC_ABSTRACT_HIT",
+            "reason_text": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R3",
+            "rule_id": "INCA",
+            "stage": "abstract",
+            "weighted_inclusion": 2
+          },
+          "R4": {
+            "decision": "maybe",
+            "exclusion_hit_count": 0,
+            "hits": [],
+            "inclusion_hit_count": 0,
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "record_id": "R4",
+            "rule_id": "RULE_INSUFFICIENT",
+            "stage": "abstract",
+            "weighted_inclusion": 0
+          }
+        },
+        "agreement": {
+          "agreement_count": 4,
+          "categories": [
+            "include",
+            "exclude"
+          ],
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "cohens_kappa": 1.0,
+          "confidence": 0.95,
+          "confusion": {
+            "exclude": {
+              "exclude": 2,
+              "include": 0
+            },
+            "include": {
+              "exclude": 0,
+              "include": 2
+            }
+          },
+          "disagreement_count": 0,
+          "expected_agreement": 0.5,
+          "formula": "kappa=(po-pe)/(1-pe); po=diag/n; pe=sum(row[c]*col[c])/n^2; se≈sqrt(po(1-po)/(n(1-pe)^2))",
+          "kappa_standard_error": 0.0,
+          "observed_agreement": 1.0,
+          "percent_agreement": 1.0,
+          "total": 4
+        },
+        "bindings": {
+          "abstract_ids": [
+            "R3",
+            "R4"
+          ],
+          "bound_count": 2,
+          "maybe_ids": [
+            "R3",
+            "R4"
+          ],
+          "ok": true,
+          "total_records": 4,
+          "violations": []
+        },
+        "confidence": 0.95,
+        "config": {},
+        "criteria": [
+          {
+            "criterion_id": "INCT",
+            "description": "",
+            "expected": "",
+            "field": "title",
+            "kind": "inclusion",
+            "operator": "contains_any",
+            "priority": 10,
+            "reason_code": "TOPIC_TITLE_HIT",
+            "terms": [
+              "ner",
+              "large language model"
+            ],
+            "weight": 2
+          },
+          {
+            "criterion_id": "INCA",
+            "description": "",
+            "expected": "",
+            "field": "abstract",
+            "kind": "inclusion",
+            "operator": "contains_any",
+            "priority": 9,
+            "reason_code": "TOPIC_ABSTRACT_HIT",
+            "terms": [
+              "named entity recognition"
+            ],
+            "weight": 2
+          },
+          {
+            "criterion_id": "EXCT",
+            "description": "",
+            "expected": "",
+            "field": "any",
+            "kind": "exclusion",
+            "operator": "contains_any",
+            "priority": 30,
+            "reason_code": "WRONG_PUBLICATION_TYPE",
+            "terms": [
+              "survey"
+            ],
+            "weight": 0
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "decisions": [
+          {
+            "abstract_stage": null,
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "include",
+            "hit_explain": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "machine_decision": "include",
+            "matched_criteria": [
+              "INCT"
+            ],
+            "needs_adjudication": false,
+            "prisma_bucket": "include",
+            "reason_code": "TOPIC_TITLE_HIT",
+            "reason_nonempty": true,
+            "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R1",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "include",
+              "exclusion_hit_count": 0,
+              "hits": [
+                {
+                  "criterion_id": "INCT",
+                  "description": "",
+                  "explain": "任一主题词命中：ner, large language model",
+                  "field_name": "title",
+                  "kind": "inclusion",
+                  "matched_terms": [
+                    "ner",
+                    "large language model"
+                  ],
+                  "operator": "contains_any",
+                  "priority": 10,
+                  "reason_code": "TOPIC_TITLE_HIT",
+                  "weight": 2
+                }
+              ],
+              "inclusion_hit_count": 1,
+              "reason_code": "TOPIC_TITLE_HIT",
+              "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+              "record_id": "R1",
+              "rule_id": "INCT",
+              "stage": "title",
+              "weighted_inclusion": 2
+            }
+          },
+          {
+            "abstract_stage": null,
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "exclude",
+            "hit_explain": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+            "machine_decision": "exclude",
+            "matched_criteria": [
+              "EXCT"
+            ],
+            "needs_adjudication": false,
+            "prisma_bucket": "exclude",
+            "reason_code": "WRONG_PUBLICATION_TYPE",
+            "reason_nonempty": true,
+            "reason_text": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+            "record_id": "R2",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "exclude",
+              "exclusion_hit_count": 1,
+              "hits": [
+                {
+                  "criterion_id": "EXCT",
+                  "description": "",
+                  "explain": "任一主题词命中：survey",
+                  "field_name": "any",
+                  "kind": "exclusion",
+                  "matched_terms": [
+                    "survey"
+                  ],
+                  "operator": "contains_any",
+                  "priority": 30,
+                  "reason_code": "WRONG_PUBLICATION_TYPE",
+                  "weight": 0
+                }
+              ],
+              "inclusion_hit_count": 0,
+              "reason_code": "WRONG_PUBLICATION_TYPE",
+              "reason_text": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+              "record_id": "R2",
+              "rule_id": "EXCT",
+              "stage": "title",
+              "weighted_inclusion": 0
+            }
+          },
+          {
+            "abstract_stage": {
+              "decision": "include",
+              "exclusion_hit_count": 0,
+              "hits": [
+                {
+                  "criterion_id": "INCA",
+                  "description": "",
+                  "explain": "任一主题词命中：named entity recognition",
+                  "field_name": "abstract",
+                  "kind": "inclusion",
+                  "matched_terms": [
+                    "named entity recognition"
+                  ],
+                  "operator": "contains_any",
+                  "priority": 9,
+                  "reason_code": "TOPIC_ABSTRACT_HIT",
+                  "weight": 2
+                }
+              ],
+              "inclusion_hit_count": 1,
+              "reason_code": "TOPIC_ABSTRACT_HIT",
+              "reason_text": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+              "record_id": "R3",
+              "rule_id": "INCA",
+              "stage": "abstract",
+              "weighted_inclusion": 2
+            },
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "include",
+            "hit_explain": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "machine_decision": "include",
+            "matched_criteria": [
+              "INCA"
+            ],
+            "needs_adjudication": false,
+            "prisma_bucket": "include",
+            "reason_code": "TOPIC_ABSTRACT_HIT",
+            "reason_nonempty": true,
+            "reason_text": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R3",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "maybe",
+              "exclusion_hit_count": 0,
+              "hits": [],
+              "inclusion_hit_count": 0,
+              "reason_code": "INSUFFICIENT_EVIDENCE",
+              "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+              "record_id": "R3",
+              "rule_id": "RULE_INSUFFICIENT",
+              "stage": "title",
+              "weighted_inclusion": 0
+            }
+          },
+          {
+            "abstract_stage": {
+              "decision": "maybe",
+              "exclusion_hit_count": 0,
+              "hits": [],
+              "inclusion_hit_count": 0,
+              "reason_code": "INSUFFICIENT_EVIDENCE",
+              "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+              "record_id": "R4",
+              "rule_id": "RULE_INSUFFICIENT",
+              "stage": "abstract",
+              "weighted_inclusion": 0
+            },
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "exclude",
+            "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "machine_decision": "exclude",
+            "matched_criteria": [],
+            "needs_adjudication": false,
+            "prisma_bucket": "pending",
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_nonempty": true,
+            "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+            "record_id": "R4",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "maybe",
+              "exclusion_hit_count": 0,
+              "hits": [],
+              "inclusion_hit_count": 0,
+              "reason_code": "INSUFFICIENT_EVIDENCE",
+              "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+              "record_id": "R4",
+              "rule_id": "RULE_INSUFFICIENT",
+              "stage": "title",
+              "weighted_inclusion": 0
+            }
+          }
+        ],
+        "disagreements": [],
+        "independence_violations": [],
+        "min_inclusion_hits": 2,
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "prisma": {
+          "conserved": true,
+          "detail": "to_screen=4, s1=(1,1,2), s2=(1,0,1), included=2, excluded=1, pending=1",
+          "excluded": 1,
+          "global_ok": true,
+          "included": 2,
+          "pending": 1,
+          "stage1_exclude": 1,
+          "stage1_include": 1,
+          "stage1_maybe": 2,
+          "stage1_ok": true,
+          "stage2_exclude": 0,
+          "stage2_include": 1,
+          "stage2_maybe": 1,
+          "stage2_ok": true,
+          "to_screen": 4
+        },
+        "project_title": "自检",
+        "protocol": "",
+        "reason_categories": {
+          "exclude": {
+            "INSUFFICIENT_EVIDENCE": 1,
+            "WRONG_PUBLICATION_TYPE": 1
+          },
+          "include": {
+            "TOPIC_ABSTRACT_HIT": 1,
+            "TOPIC_TITLE_HIT": 1
+          },
+          "pending": {}
+        },
+        "reason_violations": [],
+        "records": [
+          {
+            "abstract": "named entity recognition",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R1",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "Large language model for NER",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          },
+          {
+            "abstract": "this survey covers",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R2",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "A survey of methods",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          },
+          {
+            "abstract": "we study named entity recognition here",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R3",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "Generic title",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          },
+          {
+            "abstract": "general discussion only",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R4",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "Another generic title",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          }
+        ],
+        "reference_date": "",
+        "reviewer_roster": [
+          "RA",
+          "RB",
+          "RC"
+        ],
+        "schema_issues": [],
+        "source_file": "",
+        "source_label": "",
+        "title_outcomes": {
+          "R1": {
+            "decision": "include",
+            "exclusion_hit_count": 0,
+            "hits": [
+              {
+                "criterion_id": "INCT",
+                "description": "",
+                "explain": "任一主题词命中：ner, large language model",
+                "field_name": "title",
+                "kind": "inclusion",
+                "matched_terms": [
+                  "ner",
+                  "large language model"
+                ],
+                "operator": "contains_any",
+                "priority": 10,
+                "reason_code": "TOPIC_TITLE_HIT",
+                "weight": 2
+              }
+            ],
+            "inclusion_hit_count": 1,
+            "reason_code": "TOPIC_TITLE_HIT",
+            "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R1",
+            "rule_id": "INCT",
+            "stage": "title",
+            "weighted_inclusion": 2
+          },
+          "R2": {
+            "decision": "exclude",
+            "exclusion_hit_count": 1,
+            "hits": [
+              {
+                "criterion_id": "EXCT",
+                "description": "",
+                "explain": "任一主题词命中：survey",
+                "field_name": "any",
+                "kind": "exclusion",
+                "matched_terms": [
+                  "survey"
+                ],
+                "operator": "contains_any",
+                "priority": 30,
+                "reason_code": "WRONG_PUBLICATION_TYPE",
+                "weight": 0
+              }
+            ],
+            "inclusion_hit_count": 0,
+            "reason_code": "WRONG_PUBLICATION_TYPE",
+            "reason_text": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+            "record_id": "R2",
+            "rule_id": "EXCT",
+            "stage": "title",
+            "weighted_inclusion": 0
+          },
+          "R3": {
+            "decision": "maybe",
+            "exclusion_hit_count": 0,
+            "hits": [],
+            "inclusion_hit_count": 0,
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "record_id": "R3",
+            "rule_id": "RULE_INSUFFICIENT",
+            "stage": "title",
+            "weighted_inclusion": 0
+          },
+          "R4": {
+            "decision": "maybe",
+            "exclusion_hit_count": 0,
+            "hits": [],
+            "inclusion_hit_count": 0,
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "record_id": "R4",
+            "rule_id": "RULE_INSUFFICIENT",
+            "stage": "title",
+            "weighted_inclusion": 0
+          }
+        },
+        "unadjudicated": []
+      },
+      "expected": {
+        "abstract_outcomes": {
+          "R3": {
+            "decision": "include",
+            "exclusion_hit_count": 0,
+            "hits": [
+              {
+                "criterion_id": "INCA",
+                "description": "",
+                "explain": "任一主题词命中：named entity recognition",
+                "field_name": "abstract",
+                "kind": "inclusion",
+                "matched_terms": [
+                  "named entity recognition"
+                ],
+                "operator": "contains_any",
+                "priority": 9,
+                "reason_code": "TOPIC_ABSTRACT_HIT",
+                "weight": 2
+              }
+            ],
+            "inclusion_hit_count": 1,
+            "reason_code": "TOPIC_ABSTRACT_HIT",
+            "reason_text": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R3",
+            "rule_id": "INCA",
+            "stage": "abstract",
+            "weighted_inclusion": 2
+          },
+          "R4": {
+            "decision": "maybe",
+            "exclusion_hit_count": 0,
+            "hits": [],
+            "inclusion_hit_count": 0,
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "record_id": "R4",
+            "rule_id": "RULE_INSUFFICIENT",
+            "stage": "abstract",
+            "weighted_inclusion": 0
+          }
+        },
+        "agreement": {
+          "agreement_count": 4,
+          "categories": [
+            "include",
+            "exclude"
+          ],
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "cohens_kappa": 1.0,
+          "confidence": 0.95,
+          "confusion": {
+            "exclude": {
+              "exclude": 2,
+              "include": 0
+            },
+            "include": {
+              "exclude": 0,
+              "include": 2
+            }
+          },
+          "disagreement_count": 0,
+          "expected_agreement": 0.5,
+          "formula": "kappa=(po-pe)/(1-pe); po=diag/n; pe=sum(row[c]*col[c])/n^2; se≈sqrt(po(1-po)/(n(1-pe)^2))",
+          "kappa_standard_error": 0.0,
+          "observed_agreement": 1.0,
+          "percent_agreement": 1.0,
+          "total": 4
+        },
+        "bindings": {
+          "abstract_ids": [
+            "R3",
+            "R4"
+          ],
+          "bound_count": 2,
+          "maybe_ids": [
+            "R3",
+            "R4"
+          ],
+          "ok": true,
+          "total_records": 4,
+          "violations": []
+        },
+        "confidence": 0.95,
+        "config": {},
+        "criteria": [
+          {
+            "criterion_id": "INCT",
+            "description": "",
+            "expected": "",
+            "field": "title",
+            "kind": "inclusion",
+            "operator": "contains_any",
+            "priority": 10,
+            "reason_code": "TOPIC_TITLE_HIT",
+            "terms": [
+              "ner",
+              "large language model"
+            ],
+            "weight": 2
+          },
+          {
+            "criterion_id": "INCA",
+            "description": "",
+            "expected": "",
+            "field": "abstract",
+            "kind": "inclusion",
+            "operator": "contains_any",
+            "priority": 9,
+            "reason_code": "TOPIC_ABSTRACT_HIT",
+            "terms": [
+              "named entity recognition"
+            ],
+            "weight": 2
+          },
+          {
+            "criterion_id": "EXCT",
+            "description": "",
+            "expected": "",
+            "field": "any",
+            "kind": "exclusion",
+            "operator": "contains_any",
+            "priority": 30,
+            "reason_code": "WRONG_PUBLICATION_TYPE",
+            "terms": [
+              "survey"
+            ],
+            "weight": 0
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "decisions": [
+          {
+            "abstract_stage": null,
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "include",
+            "hit_explain": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "machine_decision": "include",
+            "matched_criteria": [
+              "INCT"
+            ],
+            "needs_adjudication": false,
+            "prisma_bucket": "include",
+            "reason_code": "TOPIC_TITLE_HIT",
+            "reason_nonempty": true,
+            "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R1",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "include",
+              "exclusion_hit_count": 0,
+              "hits": [
+                {
+                  "criterion_id": "INCT",
+                  "description": "",
+                  "explain": "任一主题词命中：ner, large language model",
+                  "field_name": "title",
+                  "kind": "inclusion",
+                  "matched_terms": [
+                    "ner",
+                    "large language model"
+                  ],
+                  "operator": "contains_any",
+                  "priority": 10,
+                  "reason_code": "TOPIC_TITLE_HIT",
+                  "weight": 2
+                }
+              ],
+              "inclusion_hit_count": 1,
+              "reason_code": "TOPIC_TITLE_HIT",
+              "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+              "record_id": "R1",
+              "rule_id": "INCT",
+              "stage": "title",
+              "weighted_inclusion": 2
+            }
+          },
+          {
+            "abstract_stage": null,
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "exclude",
+            "hit_explain": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+            "machine_decision": "exclude",
+            "matched_criteria": [
+              "EXCT"
+            ],
+            "needs_adjudication": false,
+            "prisma_bucket": "exclude",
+            "reason_code": "WRONG_PUBLICATION_TYPE",
+            "reason_nonempty": true,
+            "reason_text": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+            "record_id": "R2",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "exclude",
+              "exclusion_hit_count": 1,
+              "hits": [
+                {
+                  "criterion_id": "EXCT",
+                  "description": "",
+                  "explain": "任一主题词命中：survey",
+                  "field_name": "any",
+                  "kind": "exclusion",
+                  "matched_terms": [
+                    "survey"
+                  ],
+                  "operator": "contains_any",
+                  "priority": 30,
+                  "reason_code": "WRONG_PUBLICATION_TYPE",
+                  "weight": 0
+                }
+              ],
+              "inclusion_hit_count": 0,
+              "reason_code": "WRONG_PUBLICATION_TYPE",
+              "reason_text": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+              "record_id": "R2",
+              "rule_id": "EXCT",
+              "stage": "title",
+              "weighted_inclusion": 0
+            }
+          },
+          {
+            "abstract_stage": {
+              "decision": "include",
+              "exclusion_hit_count": 0,
+              "hits": [
+                {
+                  "criterion_id": "INCA",
+                  "description": "",
+                  "explain": "任一主题词命中：named entity recognition",
+                  "field_name": "abstract",
+                  "kind": "inclusion",
+                  "matched_terms": [
+                    "named entity recognition"
+                  ],
+                  "operator": "contains_any",
+                  "priority": 9,
+                  "reason_code": "TOPIC_ABSTRACT_HIT",
+                  "weight": 2
+                }
+              ],
+              "inclusion_hit_count": 1,
+              "reason_code": "TOPIC_ABSTRACT_HIT",
+              "reason_text": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+              "record_id": "R3",
+              "rule_id": "INCA",
+              "stage": "abstract",
+              "weighted_inclusion": 2
+            },
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "include",
+            "hit_explain": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "machine_decision": "include",
+            "matched_criteria": [
+              "INCA"
+            ],
+            "needs_adjudication": false,
+            "prisma_bucket": "include",
+            "reason_code": "TOPIC_ABSTRACT_HIT",
+            "reason_nonempty": true,
+            "reason_text": "阶段[abstract]判定=include，决定性规则=INCA。 命中规则清单：INCA。   - INCA(inclusion/contains_any/abstract) 命中词=['named entity recognition'] 权重=2 说明=任一主题词命中：named entity recognition； 决定性规则 INCA 的 reason_code=TOPIC_ABSTRACT_HIT，依据：任一主题词命中：named entity recognition。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R3",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "maybe",
+              "exclusion_hit_count": 0,
+              "hits": [],
+              "inclusion_hit_count": 0,
+              "reason_code": "INSUFFICIENT_EVIDENCE",
+              "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+              "record_id": "R3",
+              "rule_id": "RULE_INSUFFICIENT",
+              "stage": "title",
+              "weighted_inclusion": 0
+            }
+          },
+          {
+            "abstract_stage": {
+              "decision": "maybe",
+              "exclusion_hit_count": 0,
+              "hits": [],
+              "inclusion_hit_count": 0,
+              "reason_code": "INSUFFICIENT_EVIDENCE",
+              "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+              "record_id": "R4",
+              "rule_id": "RULE_INSUFFICIENT",
+              "stage": "abstract",
+              "weighted_inclusion": 0
+            },
+            "adjudicated": false,
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "adjudication_state": "not_required",
+            "agreement": true,
+            "arbiter_id": "",
+            "final_decision": "exclude",
+            "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "machine_decision": "exclude",
+            "matched_criteria": [],
+            "needs_adjudication": false,
+            "prisma_bucket": "pending",
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_nonempty": true,
+            "reason_text": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+            "record_id": "R4",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "reviewer_independent": true,
+            "stage_binding_ok": true,
+            "title_stage": {
+              "decision": "maybe",
+              "exclusion_hit_count": 0,
+              "hits": [],
+              "inclusion_hit_count": 0,
+              "reason_code": "INSUFFICIENT_EVIDENCE",
+              "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+              "record_id": "R4",
+              "rule_id": "RULE_INSUFFICIENT",
+              "stage": "title",
+              "weighted_inclusion": 0
+            }
+          }
+        ],
+        "disagreements": [],
+        "independence_violations": [],
+        "min_inclusion_hits": 2,
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "prisma": {
+          "conserved": true,
+          "detail": "to_screen=4, s1=(1,1,2), s2=(1,0,1), included=2, excluded=1, pending=1",
+          "excluded": 1,
+          "global_ok": true,
+          "included": 2,
+          "pending": 1,
+          "stage1_exclude": 1,
+          "stage1_include": 1,
+          "stage1_maybe": 2,
+          "stage1_ok": true,
+          "stage2_exclude": 0,
+          "stage2_include": 1,
+          "stage2_maybe": 1,
+          "stage2_ok": true,
+          "to_screen": 4
+        },
+        "project_title": "自检",
+        "protocol": "",
+        "reason_categories": {
+          "exclude": {
+            "INSUFFICIENT_EVIDENCE": 1,
+            "WRONG_PUBLICATION_TYPE": 1
+          },
+          "include": {
+            "TOPIC_ABSTRACT_HIT": 1,
+            "TOPIC_TITLE_HIT": 1
+          },
+          "pending": {}
+        },
+        "reason_violations": [],
+        "records": [
+          {
+            "abstract": "named entity recognition",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R1",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "Large language model for NER",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          },
+          {
+            "abstract": "this survey covers",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R2",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "A survey of methods",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          },
+          {
+            "abstract": "we study named entity recognition here",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R3",
+            "reviewer_a": "include",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "include",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "Generic title",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          },
+          {
+            "abstract": "general discussion only",
+            "adjudicated_decision": "",
+            "adjudication_action": "",
+            "adjudication_note": "",
+            "arbiter_id": "",
+            "doi": "",
+            "fingerprint": "",
+            "record_id": "R4",
+            "reviewer_a": "exclude",
+            "reviewer_a_id": "RA",
+            "reviewer_b": "exclude",
+            "reviewer_b_id": "RB",
+            "source_db": "",
+            "title": "Another generic title",
+            "title_norm": "",
+            "venue": "",
+            "year": 0
+          }
+        ],
+        "reference_date": "",
+        "reviewer_roster": [
+          "RA",
+          "RB",
+          "RC"
+        ],
+        "schema_issues": [],
+        "source_file": "",
+        "source_label": "",
+        "title_outcomes": {
+          "R1": {
+            "decision": "include",
+            "exclusion_hit_count": 0,
+            "hits": [
+              {
+                "criterion_id": "INCT",
+                "description": "",
+                "explain": "任一主题词命中：ner, large language model",
+                "field_name": "title",
+                "kind": "inclusion",
+                "matched_terms": [
+                  "ner",
+                  "large language model"
+                ],
+                "operator": "contains_any",
+                "priority": 10,
+                "reason_code": "TOPIC_TITLE_HIT",
+                "weight": 2
+              }
+            ],
+            "inclusion_hit_count": 1,
+            "reason_code": "TOPIC_TITLE_HIT",
+            "reason_text": "阶段[title]判定=include，决定性规则=INCT。 命中规则清单：INCT。   - INCT(inclusion/contains_any/title) 命中词=['ner', 'large language model'] 权重=2 说明=任一主题词命中：ner, large language model； 决定性规则 INCT 的 reason_code=TOPIC_TITLE_HIT，依据：任一主题词命中：ner, large language model。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+            "record_id": "R1",
+            "rule_id": "INCT",
+            "stage": "title",
+            "weighted_inclusion": 2
+          },
+          "R2": {
+            "decision": "exclude",
+            "exclusion_hit_count": 1,
+            "hits": [
+              {
+                "criterion_id": "EXCT",
+                "description": "",
+                "explain": "任一主题词命中：survey",
+                "field_name": "any",
+                "kind": "exclusion",
+                "matched_terms": [
+                  "survey"
+                ],
+                "operator": "contains_any",
+                "priority": 30,
+                "reason_code": "WRONG_PUBLICATION_TYPE",
+                "weight": 0
+              }
+            ],
+            "inclusion_hit_count": 0,
+            "reason_code": "WRONG_PUBLICATION_TYPE",
+            "reason_text": "阶段[title]判定=exclude，决定性规则=EXCT。 命中规则清单：EXCT。   - EXCT(exclusion/contains_any/any) 命中词=['survey'] 权重=0 说明=任一主题词命中：survey； 决定性规则 EXCT 的 reason_code=WRONG_PUBLICATION_TYPE，依据：任一主题词命中：survey。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+            "record_id": "R2",
+            "rule_id": "EXCT",
+            "stage": "title",
+            "weighted_inclusion": 0
+          },
+          "R3": {
+            "decision": "maybe",
+            "exclusion_hit_count": 0,
+            "hits": [],
+            "inclusion_hit_count": 0,
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "record_id": "R3",
+            "rule_id": "RULE_INSUFFICIENT",
+            "stage": "title",
+            "weighted_inclusion": 0
+          },
+          "R4": {
+            "decision": "maybe",
+            "exclusion_hit_count": 0,
+            "hits": [],
+            "inclusion_hit_count": 0,
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "reason_text": "阶段[title]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：无。 纳入加权分=0，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+            "record_id": "R4",
+            "rule_id": "RULE_INSUFFICIENT",
+            "stage": "title",
+            "weighted_inclusion": 0
+          }
+        },
+        "unadjudicated": []
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_csv_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_decision_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_reason_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_columns",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_reasons_per_record",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_reasons_vocab",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_agreement_has_report",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_prisma_identities",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_verification_stage_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_verification_conserved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_disagreement_rows_shape",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_project",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_kappa",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_prisma",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_self_test_payload",
+      "passed": true
+    }
+  ],
+  "passed": 151,
+  "total": 151
+}

@@ -1,0 +1,128 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "合成自检课题：可复现研究流程的结构化开题演练",
+  "version": "v1",
+  "draft_date": "2026-01-15",
+  "problem": {
+    "statement": "在多源研究材料汇总场景下，如何以可机读、可复核的方式把研究空白与后续验证动作对齐，是本次演练关注的核心问题。",
+    "background": "前期材料整理过程暴露出条目口径不一、证据定位分散的情况，需要在开题阶段建立统一的字段与追踪约定。",
+    "scope": "本演练限定在流程与数据结构层面，不涉及任何实测样本、实验测量或统计推断。",
+    "keywords": ["结构化记录", "可追溯性", "流程演练"]
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "若为每个研究空白强制绑定唯一的贡献声明，则开题材料中的对应关系可被程序完整枚举与复核。",
+      "rationale": "对应关系显式化后，缺失与多重绑定都能在字段层被检测。",
+      "testable": true,
+      "linked_methods": ["M1", "M2"]
+    },
+    {
+      "id": "H2",
+      "statement": "若时间线以年月为单位逐月登记，则任务跨度与缺口可用确定性算术复算。",
+      "rationale": "年月可映射为整数序号，便于计算跨度与连续性。",
+      "testable": true,
+      "linked_methods": ["M3", "M4"]
+    }
+  ],
+  "methods": [
+    {
+      "id": "M1",
+      "name": "字段规范化与 schema 校验",
+      "procedure": "对五要素逐字段执行类型、非空与枚举校验，输出可定位的问题清单。",
+      "data_source": "开题输入材料",
+      "linked_hypotheses": ["H1"]
+    },
+    {
+      "id": "M2",
+      "name": "贡献与空白映射计算",
+      "procedure": "以空白编号为主键建立一对一映射，计算覆盖率并列出孤立项。",
+      "data_source": "开题输入材料",
+      "linked_hypotheses": ["H1"]
+    },
+    {
+      "id": "M3",
+      "name": "按月时间线复算",
+      "procedure": "把年月解析为绝对月序号，复算跨度、连续性与重复登记。",
+      "data_source": "开题输入材料",
+      "linked_hypotheses": ["H2"]
+    },
+    {
+      "id": "M4",
+      "name": "合法版式产物渲染",
+      "procedure": "用标准库构造正式版式对象与交叉引用表，附同名纯文本全文便于复核。",
+      "data_source": "开题输入材料",
+      "linked_hypotheses": ["H2"]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "description": "缺少把研究空白与贡献声明显式绑定的结构化约定。",
+      "source": "005-008 材料整理记录"
+    },
+    {
+      "id": "G2",
+      "description": "缺少按年月复算的任务跨度与缺口检查。",
+      "source": "005-008 材料整理记录"
+    },
+    {
+      "id": "G3",
+      "description": "缺少可被版式解析器识别的正式产物。",
+      "source": "005-008 材料整理记录"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "C1",
+      "statement": "提出贡献声明与研究空白的一对一绑定结构，并给出覆盖率复算方法。",
+      "gap_id": "G1",
+      "evidence": "字段映射表与覆盖率计算"
+    },
+    {
+      "id": "C2",
+      "statement": "给出把年月映射为整数序号并按月复算跨度的确定性算法。",
+      "gap_id": "G2",
+      "evidence": "时间线解析与跨度计算"
+    },
+    {
+      "id": "C3",
+      "statement": "给出纯标准库的正式版式写入器与字节级偏移校验。",
+      "gap_id": "G3",
+      "evidence": "版式对象结构与交叉引用校验"
+    }
+  ],
+  "timeline": [
+    {
+      "month": "2026-01",
+      "task": "确定字段口径与输入结构",
+      "milestone": "字段表定稿",
+      "deliverable": "字段定义文档"
+    },
+    {
+      "month": "2026-02",
+      "task": "实现五要素校验与映射计算",
+      "milestone": "校验器可运行",
+      "deliverable": "校验脚本与用例"
+    },
+    {
+      "month": "2026-03",
+      "task": "实现按月跨度复算",
+      "milestone": "跨度复算通过",
+      "deliverable": "时间线复算记录"
+    },
+    {
+      "month": "2026-04",
+      "task": "实现版式渲染与偏移校验",
+      "milestone": "正式产物通过解析",
+      "deliverable": "版式产物与校验报告"
+    },
+    {
+      "month": "2026-05",
+      "task": "汇总初稿并组织评审",
+      "milestone": "初稿提交",
+      "deliverable": "开题报告初稿"
+    }
+  ]
+}

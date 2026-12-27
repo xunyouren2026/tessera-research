@@ -1,0 +1,248 @@
+{
+  "comparability_records": 2,
+  "data_origin": "RESEARCHER_INPUT",
+  "methodology": {
+    "classification_priority": [
+      "conditional_dependence",
+      "sample_heterogeneity",
+      "direction_opposite",
+      "magnitude_inconsistent",
+      "consistent"
+    ],
+    "contradiction_types": [
+      "direction_opposite",
+      "magnitude_inconsistent",
+      "conditional_dependence",
+      "sample_heterogeneity",
+      "consistent",
+      "undecidable"
+    ],
+    "formula_evidence": "0.40*min(1,n/min_n)+0.20*has_source+0.20*has_ci+0.20*has_study_id",
+    "formula_gap_ratio": "|canon_a - canon_b| / max(|canon_a|,|canon_b|)",
+    "formula_strength": "sum(weight[k]*component[k]) / sum(weights) -> [0,1]",
+    "polarities": [
+      "increase",
+      "decrease",
+      "no_difference",
+      "conditional",
+      "unknown"
+    ],
+    "polarity_priority": [
+      "conditional",
+      "no_difference",
+      "increase",
+      "decrease",
+      "unknown"
+    ],
+    "stance_policy": "每对矛盾给出双方 stance 与可能根源，不断言谁对谁错",
+    "thresholds": {
+      "evidence_sufficiency_min": 0.6,
+      "insufficient_strength_discount": 0.5,
+      "magnitude_ratio_threshold": 0.25,
+      "metric_match_threshold": 0.75,
+      "min_sample_size": 30,
+      "population_hard_threshold": 0.3,
+      "population_same_threshold": 0.85
+    },
+    "unit_table": {
+      "cm": {
+        "canonical_unit": "m",
+        "dimension": "length",
+        "factor": 0.01
+      },
+      "coefficient": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      },
+      "corr": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      },
+      "count": {
+        "canonical_unit": "count",
+        "dimension": "count",
+        "factor": 1.0
+      },
+      "fold": {
+        "canonical_unit": "fold",
+        "dimension": "fold",
+        "factor": 1.0
+      },
+      "fraction": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 1.0
+      },
+      "g": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 1.0
+      },
+      "h": {
+        "canonical_unit": "s",
+        "dimension": "time",
+        "factor": 3600.0
+      },
+      "index": {
+        "canonical_unit": "index",
+        "dimension": "index",
+        "factor": 1.0
+      },
+      "kg": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 1000.0
+      },
+      "kg/m2": {
+        "canonical_unit": "kg/m2",
+        "dimension": "bmi",
+        "factor": 1.0
+      },
+      "kpa": {
+        "canonical_unit": "mmhg",
+        "dimension": "pressure",
+        "factor": 7.50061683
+      },
+      "m": {
+        "canonical_unit": "m",
+        "dimension": "length",
+        "factor": 1.0
+      },
+      "mg": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 0.001
+      },
+      "mg/dl": {
+        "canonical_unit": "mmol/l",
+        "dimension": "concentration_glucose",
+        "factor": 0.0554994394556615
+      },
+      "min": {
+        "canonical_unit": "s",
+        "dimension": "time",
+        "factor": 60.0
+      },
+      "mm": {
+        "canonical_unit": "m",
+        "dimension": "length",
+        "factor": 0.001
+      },
+      "mmhg": {
+        "canonical_unit": "mmhg",
+        "dimension": "pressure",
+        "factor": 1.0
+      },
+      "mmol/l": {
+        "canonical_unit": "mmol/l",
+        "dimension": "concentration_glucose",
+        "factor": 1.0
+      },
+      "n": {
+        "canonical_unit": "count",
+        "dimension": "count",
+        "factor": 1.0
+      },
+      "percent": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 0.01
+      },
+      "points": {
+        "canonical_unit": "points",
+        "dimension": "score",
+        "factor": 1.0
+      },
+      "proportion": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 1.0
+      },
+      "r": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      },
+      "ratio": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 1.0
+      },
+      "s": {
+        "canonical_unit": "s",
+        "dimension": "time",
+        "factor": 1.0
+      },
+      "score": {
+        "canonical_unit": "points",
+        "dimension": "score",
+        "factor": 1.0
+      },
+      "ug": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 1e-06
+      },
+      "unitless": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      }
+    },
+    "verdicts": [
+      "contradiction",
+      "consistent",
+      "undecidable"
+    ]
+  },
+  "removed_duplicate_pairs": [],
+  "schema_issues": [
+    {
+      "claim_id": "F01",
+      "code": "unknown_unit",
+      "message": "数值单位无法归一化",
+      "severity": "warning"
+    },
+    {
+      "claim_id": "F03",
+      "code": "unknown_unit",
+      "message": "数值单位无法归一化",
+      "severity": "warning"
+    }
+  ],
+  "stance_policy": "只给出双方 stance 与可能根源，不断言谁对谁错",
+  "step": 22,
+  "summary": {
+    "by_type": {
+      "conditional_dependence": 0,
+      "consistent": 0,
+      "direction_opposite": 0,
+      "magnitude_inconsistent": 0,
+      "sample_heterogeneity": 0,
+      "undecidable": 2
+    },
+    "by_verdict": {
+      "consistent": 0,
+      "contradiction": 0,
+      "undecidable": 2
+    },
+    "comparability_records": 2,
+    "consistent_pairs": 0,
+    "contradiction_pairs": 0,
+    "enumerated_combinations": 2,
+    "insufficient_evidence_pairs": 2,
+    "max_strength": 0.0,
+    "mean_strength": 0.0,
+    "removed_duplicate_pairs": 0,
+    "topics": [
+      "chirality_vs_adhesion_strength",
+      "orientation_vs_adhesion_anisotropy"
+    ],
+    "total_pairs": 2,
+    "undecidable_pairs": 2
+  },
+  "undecidable_policy": "可比性不足时标为不可判定，不强行判矛盾",
+  "upstream_019_used": true
+}

@@ -1,0 +1,515 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_label": "059 分歧复核合成自检材料",
+  "review_metadata": {
+    "reviewer": "自检复核员",
+    "review_date": "2026-11-15",
+    "batch_id": "SYNTH-059-01"
+  },
+  "systems": {
+    "baseline": {
+      "system_id": "baseline_system_v1",
+      "source_step": 57,
+      "results": [
+        {
+          "sample_id": "S001",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.92,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S002",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.88,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S003",
+          "output": "partial",
+          "label": "partial",
+          "confidence": 0.55,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S004",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.9,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S005",
+          "output": "irrelevant",
+          "label": "irrelevant",
+          "confidence": 0.85,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S006",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.7,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S007",
+          "output": "undecidable",
+          "label": "undecidable",
+          "confidence": 0.5,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S008",
+          "output": "partial",
+          "label": "partial",
+          "confidence": 0.54,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S009",
+          "output": "",
+          "label": "",
+          "confidence": 0.0,
+          "status": "failed",
+          "note": ""
+        },
+        {
+          "sample_id": "S010",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.95,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S011",
+          "output": "irrelevant",
+          "label": "irrelevant",
+          "confidence": 0.42,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S012",
+          "output": "partial",
+          "label": "partial",
+          "confidence": 0.56,
+          "status": "success",
+          "note": ""
+        }
+      ]
+    },
+    "improved": {
+      "system_id": "improved_system_v2",
+      "source_step": 58,
+      "results": [
+        {
+          "sample_id": "S001",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.93,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S002",
+          "output": "irrelevant",
+          "label": "irrelevant",
+          "confidence": 0.4,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S003",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.61,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S004",
+          "output": "",
+          "label": "",
+          "confidence": 0.0,
+          "status": "failed",
+          "note": ""
+        },
+        {
+          "sample_id": "S005",
+          "output": "irrelevant",
+          "label": "irrelevant",
+          "confidence": 0.83,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S006",
+          "output": "partial",
+          "label": "partial",
+          "confidence": 0.52,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S007",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.58,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S008",
+          "output": "irrelevant",
+          "label": "irrelevant",
+          "confidence": 0.47,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S009",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.9,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S010",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.94,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S011",
+          "output": "relevant",
+          "label": "relevant",
+          "confidence": 0.89,
+          "status": "success",
+          "note": ""
+        },
+        {
+          "sample_id": "S012",
+          "output": "undecidable",
+          "label": "undecidable",
+          "confidence": 0.51,
+          "status": "success",
+          "note": ""
+        }
+      ]
+    }
+  },
+  "gold_labels": {
+    "S002": "relevant",
+    "S006": "partial",
+    "S011": "relevant"
+  },
+  "allowed_labels": [
+    "relevant",
+    "partial",
+    "irrelevant",
+    "undecidable"
+  ],
+  "boundary_config": {
+    "confidence_margin_threshold": 0.15,
+    "boundary_labels": [
+      "partial",
+      "undecidable"
+    ]
+  },
+  "classification_rules": [
+    {
+      "rule_id": "R1",
+      "category": "system_defect",
+      "priority": 10,
+      "predicate": "invalid_output_on_either_side",
+      "description": "任一侧状态失败、输出为空或标签越界，判为系统缺陷",
+      "enabled": true
+    },
+    {
+      "rule_id": "R2",
+      "category": "annotation_error",
+      "priority": 20,
+      "predicate": "gold_label_conflict",
+      "description": "金标准已知且两方均有效时恰有一方命中，判为标注错",
+      "enabled": true
+    },
+    {
+      "rule_id": "R3",
+      "category": "boundary_case",
+      "priority": 30,
+      "predicate": "both_valid_and_differ",
+      "description": "两方均有效但不一致，含边界标签或小置信度间隔，判为边界案例",
+      "enabled": true
+    }
+  ],
+  "review_mode": {
+    "mode": "full",
+    "strategy": "full_census",
+    "sample_ratio": 1.0,
+    "seed": 20261115,
+    "note": "全量复核：覆盖全部检出分歧；抽样路径另由 sampling_validation 成文参数验证"
+  },
+  "sampling_validation": {
+    "mode": "sampling",
+    "sample_ratio": 0.5,
+    "seed": 20261115,
+    "strategy": "deterministic_fixed_seed"
+  },
+  "review_records": [
+    {
+      "discrepancy_id": "D001",
+      "sample_id": "S002",
+      "baseline_output": "relevant",
+      "improved_output": "irrelevant",
+      "category": "annotation_error",
+      "reason": "金标准标签为 relevant，仅基线一方命中，按规则 R2 判为标注错",
+      "evidence_ref": "E-059-S002",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D002",
+      "sample_id": "S003",
+      "baseline_output": "partial",
+      "improved_output": "relevant",
+      "category": "boundary_case",
+      "reason": "两方均有效但标签分别为 partial 与 relevant，置信度差低于阈值，按规则 R3 判为边界案例",
+      "evidence_ref": "E-059-S003",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D003",
+      "sample_id": "S004",
+      "baseline_output": "relevant",
+      "improved_output": "",
+      "category": "system_defect",
+      "reason": "改进侧状态失败且输出为空，按规则 R1 判为系统缺陷",
+      "evidence_ref": "E-059-S004",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D004",
+      "sample_id": "S006",
+      "baseline_output": "relevant",
+      "improved_output": "partial",
+      "category": "annotation_error",
+      "reason": "金标准标签为 partial，仅改进一方命中，按规则 R2 判为标注错",
+      "evidence_ref": "E-059-S006",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D005",
+      "sample_id": "S007",
+      "baseline_output": "undecidable",
+      "improved_output": "relevant",
+      "category": "boundary_case",
+      "reason": "两方均有效但含边界标签 undecidable，置信度差低于阈值，按规则 R3 判为边界案例",
+      "evidence_ref": "E-059-S007",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D006",
+      "sample_id": "S008",
+      "baseline_output": "partial",
+      "improved_output": "irrelevant",
+      "category": "boundary_case",
+      "reason": "两方均有效但标签分别为 partial 与 irrelevant，置信度差低于阈值，按规则 R3 判为边界案例",
+      "evidence_ref": "E-059-S008",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D007",
+      "sample_id": "S009",
+      "baseline_output": "",
+      "improved_output": "relevant",
+      "category": "system_defect",
+      "reason": "基线侧状态失败且输出为空，按规则 R1 判为系统缺陷",
+      "evidence_ref": "E-059-S009",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "resolved",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": "2026-11-15T10:30:00Z"
+    },
+    {
+      "discrepancy_id": "D008",
+      "sample_id": "S011",
+      "baseline_output": "irrelevant",
+      "improved_output": "relevant",
+      "category": "annotation_error",
+      "reason": "金标准标签为 relevant，仅改进一方命中，按规则 R2 判为标注错",
+      "evidence_ref": "E-059-S011",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "reviewed",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": ""
+    },
+    {
+      "discrepancy_id": "D009",
+      "sample_id": "S012",
+      "baseline_output": "partial",
+      "improved_output": "undecidable",
+      "category": "boundary_case",
+      "reason": "两方均有效但含边界标签 partial 与 undecidable，置信度差低于阈值，按规则 R3 判为边界案例",
+      "evidence_ref": "E-059-S012",
+      "reviewer": "自检复核员",
+      "review_date": "2026-11-15",
+      "status": "reviewed",
+      "reviewed_at": "2026-11-15T10:00:00Z",
+      "resolved_at": ""
+    }
+  ],
+  "transition_log": [
+    {
+      "discrepancy_id": "D001",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D001",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D002",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D002",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D003",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D003",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D004",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D004",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D005",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D005",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D006",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D006",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D007",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D007",
+      "from_status": "reviewed",
+      "to_status": "resolved",
+      "at": "2026-11-15T10:30:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D008",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    },
+    {
+      "discrepancy_id": "D009",
+      "from_status": "pending",
+      "to_status": "reviewed",
+      "at": "2026-11-15T10:00:00Z",
+      "actor": "自检复核员"
+    }
+  ]
+}

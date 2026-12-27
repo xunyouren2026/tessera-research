@@ -1,0 +1,120 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可验证流程研究（子问题分解自检材料）",
+  "reference_date": "2026-11-15",
+  "main_question": "在科研智能体长文本生成中，相较于无检索基线，检索增强是否会改变事实性错误率、引用可核验率与响应时延？",
+  "gap_id": "G01",
+  "upstream_question_binding": "006_research_question",
+  "family_alpha": 0.05,
+  "correction": "holm",
+  "subquestions": [
+    {
+      "subquestion_id": "SQ1",
+      "text": "检索增强相对无检索基线是否降低长文本生成中的事实性错误率？",
+      "role": "primary",
+      "rationale": "该子问题直接对应主问题中的事实性维度，且存在明确的对照条件与可量化结局。",
+      "independent_variables": [
+        {"name": "生成条件", "role": "independent", "scale": "categorical", "unit": "条件编码", "metric_id": "M-COND-01", "description": "检索增强开关与无检索基线二水平"},
+        {"name": "检索片段数", "role": "independent", "scale": "count", "unit": "段", "metric_id": "M-RETR-01", "description": "注入上下文的检索片段数量"}
+      ],
+      "dependent_variables": [
+        {"name": "事实性错误率", "role": "dependent", "scale": "continuous", "unit": "比例", "metric_id": "M-FACT-ERR", "description": "每百句中被判定为事实错误的句子占比"}
+      ],
+      "controlled_variables": [
+        {"name": "基座模型版本", "role": "controlled", "scale": "categorical", "unit": "版本号", "metric_id": "M-MODEL-01", "description": "固定同一基座模型与权重"},
+        {"name": "解码温度", "role": "controlled", "scale": "continuous", "unit": "无量纲", "metric_id": "M-DECODE-01", "description": "固定采样温度"},
+        {"name": "提示模板", "role": "controlled", "scale": "categorical", "unit": "模板编号", "metric_id": "M-PROMPT-01", "description": "统一提示模板"}
+      ],
+      "outcome": {
+        "name": "事实性错误率", "scale": "continuous", "unit": "比例", "metric_id": "M-FACT-ERR",
+        "direction_of_improvement": "decrease", "measurement": "人工标注每百句事实错误句数除以总句数",
+        "requires_human_annotation": false, "annotation_protocol_id": ""
+      },
+      "comparator": "无检索基线（关闭检索注入，其余条件一致）",
+      "data_source": "自建评测集：同题prompt与人工核验参考片段",
+      "collection_method": "成对生成（同一prompt分别走检索增强与基线），盲态标注",
+      "direction": "one_sided_less",
+      "effect": {"kind": "mean_difference", "baseline": 0.18, "expected": 0.12, "variance": 0.0144, "margin": 0.0},
+      "test_method": "配对 t 检验（差值均值）",
+      "design_steps": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38],
+      "pilot_binding": "034_pilot_experiment",
+      "method_chapter_binding": "037_method_chapter_draft",
+      "approval_gate": "038_design_approval",
+      "planned_n": 400,
+      "alpha": 0.05,
+      "power": 0.8,
+      "family": "F-EFFECT"
+    },
+    {
+      "subquestion_id": "SQ2",
+      "text": "检索增强相对无检索基线是否提升生成文本中可被文献佐证的引用比例？",
+      "role": "primary",
+      "rationale": "该子问题对应主问题的可核验性维度，结局为二分类比例且依赖人工判定，需要标注规范闭环。",
+      "independent_variables": [
+        {"name": "生成条件", "role": "independent", "scale": "categorical", "unit": "条件编码", "metric_id": "M-COND-01", "description": "检索增强与无检索基线"}
+      ],
+      "dependent_variables": [
+        {"name": "引用可核验比例", "role": "dependent", "scale": "binary", "unit": "比例", "metric_id": "M-CITE-VER", "description": "可回溯到真实文献的引用句占比"}
+      ],
+      "controlled_variables": [
+        {"name": "引用风格约束", "role": "controlled", "scale": "categorical", "unit": "风格编号", "metric_id": "M-STYLE-01", "description": "统一引用格式要求"},
+        {"name": "检索库快照", "role": "controlled", "scale": "categorical", "unit": "快照号", "metric_id": "M-INDEX-01", "description": "固定同一检索库版本"}
+      ],
+      "outcome": {
+        "name": "引用可核验比例", "scale": "binary", "unit": "比例", "metric_id": "M-CITE-VER",
+        "direction_of_improvement": "increase", "measurement": "逐条引用由标注员判定能否回溯到真实文献",
+        "requires_human_annotation": true, "annotation_protocol_id": "AP-V2-CITATION"
+      },
+      "comparator": "无检索基线（不提供可引用片段）",
+      "data_source": "自建评测集：带文献标注的引用核验样本",
+      "collection_method": "双标注员独立判定，第三人仲裁分歧",
+      "direction": "one_sided_greater",
+      "effect": {"kind": "proportion_difference", "baseline": 0.30, "expected": 0.42, "variance": 0.0, "margin": 0.0},
+      "test_method": "两比例 z 检验 / McNemar（成对）",
+      "design_steps": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38],
+      "pilot_binding": "034_pilot_experiment",
+      "method_chapter_binding": "037_method_chapter_draft",
+      "approval_gate": "038_design_approval",
+      "planned_n": 600,
+      "alpha": 0.05,
+      "power": 0.8,
+      "family": "F-EFFECT"
+    },
+    {
+      "subquestion_id": "SQ3",
+      "text": "引入检索增强后，端到端响应时延是否仍不劣于基线加预设裕度？",
+      "role": "secondary",
+      "rationale": "该子问题刻画可行性代价，采用非劣效方向并显式给出裕度，避免只检验均值相等。",
+      "independent_variables": [
+        {"name": "生成条件", "role": "independent", "scale": "categorical", "unit": "条件编码", "metric_id": "M-COND-01", "description": "检索增强与无检索基线"}
+      ],
+      "dependent_variables": [
+        {"name": "端到端响应时延", "role": "dependent", "scale": "continuous", "unit": "秒", "metric_id": "M-LATENCY", "description": "从请求到完整响应的墙钟时间"}
+      ],
+      "controlled_variables": [
+        {"name": "并发度", "role": "controlled", "scale": "count", "unit": "路", "metric_id": "M-CONC-01", "description": "固定并发请求数"},
+        {"name": "硬件型号", "role": "controlled", "scale": "categorical", "unit": "型号", "metric_id": "M-HW-01", "description": "固定推理硬件"}
+      ],
+      "outcome": {
+        "name": "端到端响应时延", "scale": "continuous", "unit": "秒", "metric_id": "M-LATENCY",
+        "direction_of_improvement": "decrease", "measurement": "服务端埋点记录墙钟时间并取中位数",
+        "requires_human_annotation": false, "annotation_protocol_id": ""
+      },
+      "comparator": "无检索基线时延加上非劣效裕度",
+      "data_source": "压测日志：同并发度下的成对请求记录",
+      "collection_method": "同一时段交替发送请求以抵消负载漂移",
+      "direction": "noninferiority",
+      "effect": {"kind": "mean_difference", "baseline": 2.4, "expected": 2.5, "variance": 0.36, "margin": 0.5},
+      "test_method": "非劣效单侧置信区间（TOST 变体）",
+      "design_steps": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38],
+      "pilot_binding": "034_pilot_experiment",
+      "method_chapter_binding": "037_method_chapter_draft",
+      "approval_gate": "038_design_approval",
+      "planned_n": 500,
+      "alpha": 0.05,
+      "power": 0.8,
+      "family": "F-SAFETY"
+    }
+  ]
+}

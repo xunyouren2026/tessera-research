@@ -1,0 +1,224 @@
+{
+  "acceptance_criteria": "导师书面确认；未确认项列待办；通过 038 才进入阶段四",
+  "artifacts": [
+    "038_approval.json",
+    "038_items.csv",
+    "038_opinions.csv",
+    "038_tasks.jsonl",
+    "038_gate.json",
+    "038_verification.json",
+    "038_self_test.json",
+    "038_approval.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "审批项 9 条，schema 字段齐备",
+      "evidence": "038_approval.json",
+      "name": "approval_items_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "证据引用数 [3, 3, 2, 2, 2, 2, 3, 2, 2]",
+      "evidence": "038_items.csv",
+      "name": "evidence_refs_present",
+      "passed": true
+    },
+    {
+      "detail": "四要素强校验结论与审批项 is_confirmed 一致",
+      "evidence": "038_verification.json",
+      "name": "written_confirmation_quad_enforced",
+      "passed": true
+    },
+    {
+      "detail": "未确认项 9 条均登记缺失要素",
+      "evidence": "038_verification.json",
+      "name": "unconfirmed_items_have_defects",
+      "passed": true
+    },
+    {
+      "detail": "门禁 BLOCKED，确认 0/8",
+      "evidence": "038_gate.json",
+      "name": "gate_state_recomputed_consistent",
+      "passed": true
+    },
+    {
+      "detail": "BLOCKED：阶段四动作被 GateBlockedError 拦截",
+      "evidence": "038_gate.json",
+      "name": "phase4_action_gate_intercept",
+      "passed": true
+    },
+    {
+      "detail": "反事实自检确认 OPEN 分支可达，真实门禁仍以录入材料为准",
+      "evidence": "038_gate.json",
+      "name": "branch_coverage_both_reachable",
+      "passed": true
+    },
+    {
+      "detail": "整改行动项 9 条，逐一对应未确认项",
+      "evidence": "038_tasks.jsonl",
+      "name": "action_tasks_match_unconfirmed",
+      "passed": true
+    },
+    {
+      "detail": "每条行动项含编号/责任/优先级/来源审批项/初始状态",
+      "evidence": "038_tasks.jsonl",
+      "name": "action_tasks_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "行动项终态拒绝任何后续状态转换（闭环状态机）",
+      "evidence": "038_verification.json",
+      "name": "task_terminal_state_rejects_action",
+      "passed": true
+    },
+    {
+      "detail": "意见 6 条，严重度分布可复算",
+      "evidence": "038_opinions.csv",
+      "name": "opinions_severity_classified",
+      "passed": true
+    },
+    {
+      "detail": "审批人身份校验问题 3 条",
+      "evidence": "038_verification.json",
+      "name": "reviewer_identity_valid",
+      "passed": false
+    },
+    {
+      "detail": "确认日期逐条校验，非法日期 9 条已登记",
+      "evidence": "038_verification.json",
+      "name": "confirmation_dates_format_checked",
+      "passed": true
+    },
+    {
+      "detail": "轮次 1 版本指纹可复算",
+      "evidence": "038_approval.json",
+      "name": "version_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "detail": "程序未把任何确认布尔从否提升为是（不代替导师批准）",
+      "evidence": "038_verification.json",
+      "name": "no_program_approval",
+      "passed": true
+    },
+    {
+      "detail": "审批记录与门禁判定 JSON 往返一致",
+      "evidence": "038_approval.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数等于审批项数 9",
+      "evidence": "038_items.csv",
+      "name": "items_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行数等于行动项数 9",
+      "evidence": "038_tasks.jsonl",
+      "name": "tasks_jsonl_line_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 143/143 通过",
+      "evidence": "038_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含全部审批项编号与门禁状态",
+      "evidence": "038_approval.md",
+      "name": "report_contains_all_items",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准，便于人工复核",
+      "evidence": "038_approval.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告明确声明程序不代替导师批准",
+      "evidence": "038_approval.md",
+      "name": "report_declares_no_program_approval",
+      "passed": true
+    },
+    {
+      "detail": "主产物 038_approval.md 存在",
+      "evidence": "038_design_approval/outputs/038_approval.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_037']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:41+00:00",
+  "metrics": {
+    "action_task_count": 9,
+    "approval_item_count": 9,
+    "approval_round": 1,
+    "branch_open_reachable": true,
+    "confirmed_mandatory_count": 0,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "038_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/038_input.json",
+        "rows": 1,
+        "sha256": "cbbdc946b2513cf34012540bef7c0998445eeefdeb321cc979ab5e2f76aa6340"
+      },
+      {
+        "name": "upstream_037",
+        "origin": "UPSTREAM_STEP_037",
+        "path": "037_method_chapter_draft/outputs/037_method_chapter.md",
+        "rows": 1,
+        "sha256": "7fcaec2a0e06896839a149e2072b58bd788f77822719a47da9de52cacd7efe34"
+      }
+    ],
+    "date_issue_count": 9,
+    "gate_state": "BLOCKED",
+    "identity_issue_count": 3,
+    "mandatory_item_count": 8,
+    "mode": "real",
+    "opinion_count": 6,
+    "phase4_blocked_actions": 3,
+    "self_test_passed": 143,
+    "self_test_total": 143,
+    "unconfirmed_mandatory_count": 8,
+    "upstream_037_available": true,
+    "version_fingerprint": "ad7c5639b3f6cc84b48bad3cf1901a6a9884a5f8e11614f54bf87f0bdcb7c6d5"
+  },
+  "mode": "real",
+  "note": "审批项、确认布尔、书面意见全部来自录入材料；程序只做四要素强校验、门禁状态机、整改行动项生成与多格式渲染，不代替导师批准",
+  "ok": false,
+  "passed": false,
+  "requires_human": true,
+  "slug": "design_approval",
+  "started_at": "2026-12-27T04:37:41+00:00",
+  "step": 38
+}

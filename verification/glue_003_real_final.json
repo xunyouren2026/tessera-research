@@ -1,0 +1,187 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 3,
+    "slug": "abstract_screening",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "摘要、主题词与双人标记均来自输入材料；程序只做规范化、判重、可解释规则判定、一致性与 PRISMA 复算，不代写研究结论",
+    "artifacts": [
+      "003_abstract_screening.csv",
+      "003_abstract_screening.json",
+      "003_decisions.json",
+      "003_duplicates.json",
+      "003_agreement.json",
+      "003_prisma.json",
+      "003_stats.json",
+      "003_verification.json",
+      "003_self_test.json",
+      "003_screening.md"
+    ],
+    "metrics": {
+      "identified_count": 41,
+      "screened_count": 40,
+      "duplicates_removed": 1,
+      "decision_count": 40,
+      "counts": {
+        "relevant": 5,
+        "possibly": 29,
+        "irrelevant": 6
+      },
+      "include_count": 34,
+      "cohens_kappa": 0.833795,
+      "disagreement_count": 3,
+      "prisma_identity_ok": true,
+      "prisma_balance_ok": true,
+      "self_test_passed": 94,
+      "self_test_total": 94,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "003_input",
+          "path": "inputs/003_input.json",
+          "rows": 1,
+          "sha256": "c3ba9265fe1539089fc52e93df939187ea724e6f6f75e5534ef1ce3f035df1a1",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "screened_count_within_30_50",
+        "passed": true,
+        "detail": "实际扫读并写入 CSV 的记录 40 篇，要求 [30,50]",
+        "evidence": "003_abstract_screening.csv"
+      },
+      {
+        "name": "every_row_has_valid_tier",
+        "passed": true,
+        "detail": "40/40 行终裁值属于三档",
+        "evidence": "003_abstract_screening.csv"
+      },
+      {
+        "name": "included_count_at_least_min",
+        "passed": true,
+        "detail": "相关+可能相关合计 34（要求 >= 10）",
+        "evidence": "003_abstract_screening.csv"
+      },
+      {
+        "name": "included_recomputable_from_csv",
+        "passed": true,
+        "detail": "从 CSV 复算纳入 34，统计结果 34",
+        "evidence": "003_abstract_screening.csv"
+      },
+      {
+        "name": "csv_row_count_matches_decisions",
+        "passed": true,
+        "detail": "CSV 行数 40 应等于判定数 40",
+        "evidence": "003_abstract_screening.csv"
+      },
+      {
+        "name": "every_decision_has_explainable_reason",
+        "passed": true,
+        "detail": "40/40 条判定含可解释理由与规则号",
+        "evidence": "003_decisions.json"
+      },
+      {
+        "name": "doi_normalization_clean",
+        "passed": true,
+        "detail": "规范化后不合规 DOI 0 条",
+        "evidence": "003_abstract_screening.csv"
+      },
+      {
+        "name": "duplicates_resolved_consistently",
+        "passed": true,
+        "detail": "判重移除 1 条、簇 1 个；identified=41, screened=40",
+        "evidence": "003_duplicates.json"
+      },
+      {
+        "name": "prisma_identities_hold",
+        "passed": true,
+        "detail": "identified=41, screened=40, removed=1, excluded=6, included=34",
+        "evidence": "003_prisma.json"
+      },
+      {
+        "name": "kappa_recomputable_from_csv",
+        "passed": true,
+        "detail": "从 CSV 双人标记复算 kappa=0.833795，产物记录 0.833795",
+        "evidence": "003_agreement.json"
+      },
+      {
+        "name": "disagreements_all_listed",
+        "passed": true,
+        "detail": "CSV 分歧 3 条，清单 3 条；分歧全部经仲裁 True",
+        "evidence": "003_agreement.json"
+      },
+      {
+        "name": "tally_and_ratios_recomputable",
+        "passed": true,
+        "detail": "计数 {'relevant': 5, 'possibly': 29, 'irrelevant': 6}；比例和 1.000000",
+        "evidence": "003_stats.json"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 反序列化后与写入内容逐字段一致",
+        "evidence": "003_abstract_screening.json"
+      },
+      {
+        "name": "no_blocking_schema_errors",
+        "passed": true,
+        "detail": "schema 错误 0 条",
+        "evidence": "003_verification.json"
+      },
+      {
+        "name": "markdown_declares_origin_and_criterion",
+        "passed": true,
+        "detail": "Markdown 报告声明数据来源并回写原始验收标准",
+        "evidence": "003_screening.md"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 94/94 通过",
+        "evidence": "003_self_test.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 003_abstract_screening.csv 存在",
+        "evidence": "003_abstract_screening/outputs/003_abstract_screening.csv"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 10 个，实际存在 10 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 16 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:02:58+00:00",
+    "finished_at": "2026-11-17T06:02:59+00:00",
+    "mode": "real"
+  }
+}

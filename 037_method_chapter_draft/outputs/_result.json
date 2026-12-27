@@ -1,0 +1,196 @@
+{
+  "acceptance_criteria": "写到他人可复现；标注哪些决策来自 pilot 失败点",
+  "artifacts": [
+    "037_method_chapter.json",
+    "037_self_test.json",
+    "037_verification.json",
+    "037_decision_provenance.csv",
+    "037_reproducibility.csv",
+    "037_number_units.csv",
+    "037_audit_trail.jsonl",
+    "037_method_chapter.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "缺漏 []，顺序 正确，重复 []，越界 []",
+      "evidence": "037_method_chapter.json",
+      "name": "section_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "前缀 [3]，二级编号 [1, 2, 3, 4, 5, 6, 7, 8]，期望 [1, 2, 3, 4, 5, 6, 7, 8]",
+      "evidence": "037_method_chapter.json",
+      "name": "numbering_continuity",
+      "passed": true
+    },
+    {
+      "detail": "不可复现章节 []（共 8 节）",
+      "evidence": "037_reproducibility.csv",
+      "name": "all_sections_reproducible",
+      "passed": true
+    },
+    {
+      "detail": "已引用 ['R01', 'R02', 'R03', 'R04']，悬空 []，未用 []",
+      "evidence": "037_method_chapter.json",
+      "name": "citation_keys_all_resolved",
+      "passed": true
+    },
+    {
+      "detail": "provenance 问题 0 项，绑定问题 0 项",
+      "evidence": "037_decision_provenance.csv",
+      "name": "provenance_no_dangling",
+      "passed": true
+    },
+    {
+      "detail": "复算 0.6，产物记录 0.6",
+      "evidence": "037_method_chapter.json",
+      "name": "failure_point_ratio_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "术语表问题 0 项",
+      "evidence": "037_method_chapter.json",
+      "name": "glossary_consistent",
+      "passed": true
+    },
+    {
+      "detail": "未知对 0，漏引 0，冲突 0",
+      "evidence": "037_number_units.csv",
+      "name": "number_unit_consistent",
+      "passed": true
+    },
+    {
+      "detail": "复算 66e85d22cab88dc3…，产物 66e85d22cab88dc3…",
+      "evidence": "037_method_chapter.json",
+      "name": "version_fingerprint_matches",
+      "passed": true
+    },
+    {
+      "detail": "主产物 11946 字符，覆盖 8/8 个章节标题",
+      "evidence": "037_method_chapter.md",
+      "name": "main_markdown_contains_all_sections",
+      "passed": true
+    },
+    {
+      "detail": "失败点决策 3 项，ID 全部出现在主产物",
+      "evidence": "037_method_chapter.md",
+      "name": "report_annotates_pilot_decisions",
+      "passed": true
+    },
+    {
+      "detail": "由结构化产物重建后与原文逐字段一致",
+      "evidence": "037_method_chapter.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "自测 81/81 通过",
+      "evidence": "037_self_test.json",
+      "name": "self_test_record_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "溯源表 5 行，决策 5 条",
+      "evidence": "037_decision_provenance.csv",
+      "name": "provenance_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "逐节表 8 行，章节 8 节",
+      "evidence": "037_reproducibility.csv",
+      "name": "reproducibility_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "035 可用 True，036 可用 True（缺失不伪造）",
+      "evidence": "037_verification.json",
+      "name": "upstream_availability_recorded",
+      "passed": true
+    },
+    {
+      "detail": "核验记录含 9/9 个必需字段",
+      "evidence": "037_verification.json",
+      "name": "verification_record_complete",
+      "passed": true
+    },
+    {
+      "detail": "主产物 037_method_chapter.md 存在",
+      "evidence": "037_method_chapter_draft/outputs/037_method_chapter.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_035', 'UPSTREAM_STEP_036']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:41+00:00",
+  "metrics": {
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "037_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/037_input.json",
+        "rows": 1,
+        "sha256": "d3c0cc333eeb3948276f03e6572d98ffb9e60ec90ce7535118c01203fff6dfa2"
+      },
+      {
+        "name": "upstream_035",
+        "origin": "UPSTREAM_STEP_035",
+        "path": "035_failure_point_log/outputs/035_failures.jsonl",
+        "rows": 1,
+        "sha256": "d8689db3e3b0fa67f4d665b5b49a5d85bbf4e05b7c37d787e435ee8551194ca3"
+      },
+      {
+        "name": "upstream_036",
+        "origin": "UPSTREAM_STEP_036",
+        "path": "036_design_revision/outputs/036_design_v2.md",
+        "rows": 1,
+        "sha256": "0ca72446685eb6ba00decc2cdcaa98499ab8feb1cfb1b5b298589893273bfb16"
+      }
+    ],
+    "decision_count": 5,
+    "failure_point_decision_count": 3,
+    "failure_point_decision_ratio": 0.6,
+    "mode": "real",
+    "non_reproducible_sections": 0,
+    "reproducibility_index": 1.0,
+    "section_count": 8,
+    "self_test_passed": 81,
+    "self_test_total": 81,
+    "upstream_035_available": true,
+    "upstream_036_available": true,
+    "version_fingerprint": "66e85d22cab88dc303e7b3d6923f306bbe1957e7deaa3ed17cd9408467382775"
+  },
+  "mode": "real",
+  "note": "章节、决策、文献键、术语与数字声明均来自输入材料；程序只做结构化、可复现性核查与验收，不代写研究内容",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "method_chapter_draft",
+  "started_at": "2026-12-27T04:37:41+00:00",
+  "step": 37
+}

@@ -1,0 +1,131 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "session": {
+    "session_id": "SESS-025-2026-01",
+    "reviewer": "审阅人甲",
+    "review_date": "2026-10-22",
+    "review_draft_ref": "024_review_draft.md"
+  },
+  "sections": ["问题", "共识", "矛盾", "空白", "方法"],
+  "citations": ["REF-001", "REF-002", "REF-003", "REF-004", "REF-005", "REF-006", "REF-007"],
+  "review_comments": [
+    {
+      "id": "RC-001",
+      "severity": "blocker",
+      "section": "矛盾",
+      "comment": "矛盾段对两根来源的口径差异描述不够清晰，需明确分歧来源",
+      "suggestion": "补充纳入标准对照表并逐条标注对应文献",
+      "status": "resolved",
+      "reviewer": "审阅人甲",
+      "date": "2026-10-20",
+      "citation_refs": ["REF-001", "REF-002"],
+      "transitions": ["acknowledge", "resolve"]
+    },
+    {
+      "id": "RC-002",
+      "severity": "major",
+      "section": "共识",
+      "comment": "共识段缺少近三年原始研究引用支撑",
+      "suggestion": "增补两条原始文献引用并核对原文",
+      "status": "acknowledged",
+      "reviewer": "审阅人甲",
+      "date": "2026-10-20",
+      "citation_refs": ["REF-003"],
+      "transitions": ["acknowledge"]
+    },
+    {
+      "id": "RC-003",
+      "severity": "minor",
+      "section": "问题",
+      "comment": "研究问题表述可更聚焦到可检验的子问题",
+      "suggestion": "收敛为两个可操作的研究子问题",
+      "status": "pending",
+      "reviewer": "审阅人乙",
+      "date": "2026-10-21",
+      "citation_refs": ["REF-001"],
+      "transitions": []
+    },
+    {
+      "id": "RC-004",
+      "severity": "suggestion",
+      "section": "空白",
+      "comment": "空白段结尾语气偏强，宜改为审慎表述",
+      "suggestion": "调整措辞并补充限定条件",
+      "status": "resolved",
+      "reviewer": "审阅人甲",
+      "date": "2026-10-21",
+      "citation_refs": ["REF-004"],
+      "transitions": ["acknowledge", "resolve"]
+    },
+    {
+      "id": "RC-005",
+      "severity": "major",
+      "section": "方法",
+      "comment": "方法段未说明矛盾根源的判定规则",
+      "suggestion": "补写判定规则与导师确认流程",
+      "status": "pending",
+      "reviewer": "审阅人乙",
+      "date": "2026-10-22",
+      "citation_refs": ["REF-005", "REF-006"],
+      "transitions": []
+    }
+  ],
+  "contradiction_roots": [
+    {
+      "root_id": "CR-001",
+      "contradiction_id": "CT-001",
+      "description": "不同纳入标准导致效应方向相反",
+      "understanding": "源于研究人群纳入口径不一致",
+      "confirmed": true,
+      "confirmed_by": "审阅人甲",
+      "confirmed_at": "2026-10-20",
+      "related_citations": ["REF-001", "REF-002"],
+      "source_section": "矛盾"
+    },
+    {
+      "root_id": "CR-002",
+      "contradiction_id": "CT-002",
+      "description": "测量工具版本差异导致数值不可比",
+      "understanding": "仪器校准与版本更迭造成系统偏差",
+      "confirmed": false,
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "related_citations": ["REF-001", "REF-002"],
+      "source_section": "矛盾"
+    },
+    {
+      "root_id": "CR-003",
+      "contradiction_id": "CT-003",
+      "description": "随访时长不同引起结论分歧",
+      "understanding": "删失处理策略不同",
+      "confirmed": true,
+      "confirmed_by": "审阅人甲",
+      "confirmed_at": "2026-10-22",
+      "related_citations": ["REF-004"],
+      "source_section": "方法"
+    },
+    {
+      "root_id": "CR-004",
+      "contradiction_id": "CT-004",
+      "description": "样本量差异导致统计效力不一致",
+      "understanding": "各研究检验效能设定不同",
+      "confirmed": false,
+      "confirmed_by": "审阅人乙",
+      "confirmed_at": "2026-10-22",
+      "related_citations": ["REF-003"],
+      "source_section": "共识"
+    },
+    {
+      "root_id": "CR-005",
+      "contradiction_id": "CT-005",
+      "description": "结局指标定义不同造成合并困难",
+      "understanding": "终点事件的判定口径不统一",
+      "confirmed": false,
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "related_citations": ["REF-007"],
+      "source_section": "方法"
+    }
+  ]
+}

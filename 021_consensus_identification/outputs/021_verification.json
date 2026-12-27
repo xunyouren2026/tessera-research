@@ -1,0 +1,59 @@
+{
+  "algorithm": "claim_fingerprint_polarity_support_ratio_entropy_tristate",
+  "claim_count": 5,
+  "claim_fingerprints": [
+    "ee294be86482520690b97997e8e1933f6e8ec18854e82bc2026356fbcb278805",
+    "c5d7673ccec448445140c171f90f4738ddf02270640bc781e867765df7e6da9d",
+    "264e17bd74ebc890b188b0f81e9a4b5900e937e74977dd1be2c37dcdf799dc3c",
+    "26eff1136c4d6ef67e0e349c54069db4857b30d17c1b5a4517648ceef68950ce",
+    "ee1e21660a228f69cd6a0c872d8d25eb5ec7db91327434d6f612a586b29256f7"
+  ],
+  "data_origin": "RESEARCHER_INPUT",
+  "duplicates_removed": [],
+  "formulas": {
+    "counterexample_ratio": "oppose/(support+oppose) when denominator=decisive",
+    "disagreement": "normalized_entropy([support,oppose,neutral])",
+    "shannon_entropy_bits": "-sum(p*log2(p)) over stance distribution",
+    "strength": "agreement>=0.80 / majority>=0.50 / else minority",
+    "support_ratio": "support/(support+oppose) when denominator=decisive"
+  },
+  "graph_stats": {
+    "claim_node_count": 5,
+    "cross_claim_studies": [
+      "P01",
+      "P02",
+      "P06",
+      "P08",
+      "P10"
+    ],
+    "cross_claim_study_count": 5,
+    "edge_count": 14,
+    "mean_claim_degree": 2.8,
+    "mean_study_degree": 1.555556,
+    "study_node_count": 9
+  },
+  "invariant": "insufficient_evidence is decided before support_ratio; high ratio never forces a consensus state",
+  "near_duplicate_clusters": [],
+  "state_definitions": {
+    "consensus": "共识",
+    "insufficient_evidence": "证据不足",
+    "non_consensus": "非共识"
+  },
+  "threshold_config": {
+    "agreement_threshold": 0.8,
+    "consensus_threshold": 0.6,
+    "denominator": "decisive",
+    "majority_threshold": 0.5,
+    "max_counterexample_ratio": 0.5,
+    "min_decisive": 1,
+    "min_support": 2,
+    "min_total_studies": 2,
+    "polarity_low_confidence_max": 0.5,
+    "similarity_threshold": 0.85
+  },
+  "tristate_summary": {
+    "consensus": 3,
+    "insufficient_evidence": 2,
+    "non_consensus": 0
+  }
+}

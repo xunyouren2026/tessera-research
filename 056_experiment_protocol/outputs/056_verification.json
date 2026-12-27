@@ -1,0 +1,49 @@
+{
+  "accepted_change_count": 2,
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "freeze_order": {
+    "checked_timestamps": 8,
+    "freeze_unix_seconds": 1794301200.0,
+    "freeze_utc": "2026-11-10T09:00:00+00:00",
+    "ok": true,
+    "record_count": 4,
+    "violations": []
+  },
+  "generated_at": "2026-12-27T04:27:25+00:00",
+  "integrity": {
+    "blocked_fields": [
+      "seed"
+    ],
+    "clean": false,
+    "documented_changes": [
+      "parameters.learning_rate.value",
+      "stopping_conditions.1.threshold_minutes"
+    ],
+    "frozen_sha256": "711c44341bfb42c281618ae373e1502ef1a69d8baab8e89b941e0e37ae970cc7",
+    "observed_sha256": "fc5de0e57bc2bfd72e4d7abce07b301e9dd5c66155d76ca6fc2b0bde0da117cb",
+    "reconstructed_sha256": "26fe3086e18bf313c3c64ba5c4f493dfef21903d9f613a86a5229ff8711022a8",
+    "tamper_detected": true,
+    "undocumented_changes": [
+      "seed"
+    ]
+  },
+  "intercepted_change_count": 1,
+  "retry_issues": [],
+  "schema_sections_present": [
+    "version",
+    "freeze_timestamp",
+    "dataset_and_split",
+    "parameters",
+    "seed",
+    "evaluation_metrics",
+    "system_inventory",
+    "run_order",
+    "stopping_conditions"
+  ],
+  "slug": "experiment_protocol",
+  "spec_acceptance": "协议先于执行冻结；重试/失败规则成文；协议变更需记录理由",
+  "spec_duty": "确认实验协议：轮次、条件、重试规则",
+  "step": 56,
+  "synthetic_notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "terminal_state_rejects_actions": true
+}

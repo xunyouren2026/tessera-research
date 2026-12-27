@@ -1,0 +1,33 @@
+graph consensus_bipartite {
+  rankdir=LR;
+  node [shape=box, style=rounded];
+  "claim:c01" [label="c01", color="#2b6cb0"];
+  "claim:c02" [label="c02", color="#2b6cb0"];
+  "claim:c03" [label="c03", color="#2b6cb0"];
+  "claim:c04" [label="c04", color="#2b6cb0"];
+  "claim:c05" [label="c05", color="#2b6cb0"];
+  "study:P01" [label="P01", color="#c05621", shape=ellipse];
+  "study:P02" [label="P02", color="#c05621", shape=ellipse];
+  "study:P03" [label="P03", color="#c05621", shape=ellipse];
+  "study:P04" [label="P04", color="#c05621", shape=ellipse];
+  "study:P05" [label="P05", color="#c05621", shape=ellipse];
+  "study:P06" [label="P06", color="#c05621", shape=ellipse];
+  "study:P07" [label="P07", color="#c05621", shape=ellipse];
+  "study:P08" [label="P08", color="#c05621", shape=ellipse];
+  "study:P10" [label="P10", color="#c05621", shape=ellipse];
+  node [shape=box, style=solid];
+  "claim:c01" -- "study:P01" [label="support w=0.5", color="#2f855a"];
+  "claim:c01" -- "study:P02" [label="support w=0.5", color="#2f855a"];
+  "claim:c01" -- "study:P04" [label="support w=0.5", color="#2f855a"];
+  "claim:c02" -- "study:P02" [label="support w=0.5", color="#2f855a"];
+  "claim:c02" -- "study:P10" [label="support w=0.5", color="#2f855a"];
+  "claim:c02" -- "study:P03" [label="support w=0.5", color="#2f855a"];
+  "claim:c02" -- "study:P08" [label="oppose w=0.4", color="#c53030"];
+  "claim:c03" -- "study:P07" [label="support w=0.5", color="#2f855a"];
+  "claim:c03" -- "study:P05" [label="support w=0.5", color="#2f855a"];
+  "claim:c04" -- "study:P10" [label="support w=0.5", color="#2f855a"];
+  "claim:c04" -- "study:P01" [label="oppose w=0.5", color="#c53030"];
+  "claim:c04" -- "study:P06" [label="oppose w=0.5", color="#c53030"];
+  "claim:c04" -- "study:P08" [label="oppose w=0.4", color="#c53030"];
+  "claim:c05" -- "study:P06" [label="support w=0.5", color="#2f855a"];
+}

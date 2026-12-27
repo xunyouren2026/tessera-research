@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "main_artifact_bytes_unchanged": true,
+    "main_artifact_sha256": "699c926547df2a115f086a0e8f49cea6e46635520867f8d800baac252c72778a",
+    "row_count_unchanged": true,
+    "second_appended_count_is_zero": true
+  },
+  "first_pass": {
+    "after_bytes": 5745,
+    "after_rows": 8,
+    "appended_count": 0,
+    "before_bytes": 5745,
+    "before_rows": 8,
+    "chain_valid": true,
+    "count_monotonic": true,
+    "duplicate_count": 9,
+    "head_hash_after": "0000000000000000000000000000000000000000000000000000000000000000",
+    "head_hash_before": "0000000000000000000000000000000000000000000000000000000000000000",
+    "history_bytes_unchanged": true,
+    "written_line_hashes": []
+  },
+  "idempotent": true,
+  "second_pass": {
+    "after_bytes": 5745,
+    "after_rows": 8,
+    "appended_count": 0,
+    "before_bytes": 5745,
+    "before_rows": 8,
+    "chain_valid": true,
+    "count_monotonic": true,
+    "duplicate_count": 9,
+    "head_hash_after": "0000000000000000000000000000000000000000000000000000000000000000",
+    "head_hash_before": "0000000000000000000000000000000000000000000000000000000000000000",
+    "history_bytes_unchanged": true,
+    "written_line_hashes": []
+  },
+  "statement": "同一批候选连续追加两次，第二次不得产生任何新行，主产物字节必须与第一次结束后完全一致"
+}

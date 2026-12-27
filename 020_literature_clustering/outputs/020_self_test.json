@@ -1,0 +1,987 @@
+{
+  "cases": [
+    {
+      "actual": 20,
+      "expected": 20,
+      "name": "spec_num",
+      "passed": true
+    },
+    {
+      "actual": "literature_clustering",
+      "expected": "literature_clustering",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "020_clusters.md",
+      "expected": "020_clusters.md",
+      "name": "artifact_rel_from_spec",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "default_k",
+      "passed": true
+    },
+    {
+      "actual": 20261115,
+      "expected": 20261115,
+      "name": "default_seed",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_cjk_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_cjk_false",
+      "passed": true
+    },
+    {
+      "actual": "cluster",
+      "expected": "cluster",
+      "name": "stem_clustering",
+      "passed": true
+    },
+    {
+      "actual": "runn",
+      "expected": "runn",
+      "name": "stem_running",
+      "passed": true
+    },
+    {
+      "actual": "study",
+      "expected": "study",
+      "name": "stem_studies",
+      "passed": true
+    },
+    {
+      "actual": "graph",
+      "expected": "graph",
+      "name": "stem_graphs",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "stem_short",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tokenize_en_stopwords_removed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_en_stem",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tokenize_digit_skipped",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_cn_unigram",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_cn_bigram",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_mixed_latin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_mixed_cjk",
+      "passed": true
+    },
+    {
+      "actual": "a-b-c",
+      "expected": "a-b-c",
+      "name": "slugify_term",
+      "passed": true
+    },
+    {
+      "actual": 1.916290731874155,
+      "expected": 1.916290731874155,
+      "name": "idf_smooth_ref",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "idf_all_docs",
+      "passed": true
+    },
+    {
+      "actual": 0.6931471805599453,
+      "expected": 0.6931471805599453,
+      "name": "idf_plain_ref",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "idf_zero_df",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "idf_smooth_gt_plain",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 2,
+        "b": 1
+      },
+      "expected": {
+        "a": 2,
+        "b": 1
+      },
+      "name": "term_frequency",
+      "passed": true
+    },
+    {
+      "actual": 2.23606797749979,
+      "expected": 2.23606797749979,
+      "name": "l2_raw_norm",
+      "passed": true
+    },
+    {
+      "actual": 0.8944271909999159,
+      "expected": 0.8944271909999159,
+      "name": "l2_unit_component",
+      "passed": true
+    },
+    {
+      "actual": 0.9999999999999999,
+      "expected": 1.0,
+      "name": "l2_unit_norm",
+      "passed": true
+    },
+    {
+      "actual": {},
+      "expected": {},
+      "name": "l2_empty_vector",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "l2_empty_norm",
+      "passed": true
+    },
+    {
+      "actual": 0.9999999999999998,
+      "expected": 1.0,
+      "name": "cos_dense_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cos_dense_orthogonal",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "cos_dense_scaled",
+      "passed": true
+    },
+    {
+      "actual": 0.7071067811865475,
+      "expected": 0.7071067811865475,
+      "name": "cos_dense_ref",
+      "passed": true
+    },
+    {
+      "actual": -1.0,
+      "expected": -1.0,
+      "name": "cos_dense_negative",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "cos_sparse_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cos_sparse_orthogonal",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cos_sparse_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "cos_distance_unit",
+      "passed": true
+    },
+    {
+      "actual": 23.0,
+      "expected": 23.0,
+      "name": "sparse_dot_ref",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "document_frequency_known",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "tfidf_vector_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tfidf_all_unit_norm",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tfidf_idf_present",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "sim_matrix_size",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "sim_matrix_row_width",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sim_matrix_symmetric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sim_matrix_diag_ones",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sim_within_gt_across",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sim_within_second_cluster",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "kmeans_labels_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kmeans_labels_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kmeans_converged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kmeans_iters_bounded",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "kmeans_all_clusters_used",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "kmeans_history_len",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "name": "kmeans_deterministic_labels",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "kmeans_deterministic_iters",
+      "passed": true
+    },
+    {
+      "actual": [
+        "bootstrap",
+        "calibr",
+        "confidence",
+        "hypothesi",
+        "statistic",
+        "test",
+        "信",
+        "假",
+        "假设",
+        "准",
+        "助",
+        "助法",
+        "校",
+        "校准",
+        "检",
+        "检验",
+        "法",
+        "法置",
+        "统",
+        "统计",
+        "置",
+        "置信",
+        "自",
+        "自助",
+        "计",
+        "计检",
+        "设",
+        "设校",
+        "验"
+      ],
+      "expected": [
+        "bootstrap",
+        "calibr",
+        "confidence",
+        "hypothesi",
+        "statistic",
+        "test",
+        "信",
+        "假",
+        "假设",
+        "准",
+        "助",
+        "助法",
+        "校",
+        "校准",
+        "检",
+        "检验",
+        "法",
+        "法置",
+        "统",
+        "统计",
+        "置",
+        "置信",
+        "自",
+        "自助",
+        "计",
+        "计检",
+        "设",
+        "设校",
+        "验"
+      ],
+      "name": "kmeans_deterministic_centroid_terms",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "repair_no_empty_clusters",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "repair_keeps_length",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "kmeans_k_clamped_to_n",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "sil_samples_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sil_samples_in_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sil_score_in_range",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "sil_single_cluster_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "sil_known_reference",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sil_samples_label_mismatch_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "keywords_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "keywords_sorted_desc",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "keywords_nonnegative",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "keywords_empty_members",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "label_contains_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "label_contains_keyword",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "label_contains_problem",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "label_no_pipe",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "reps_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reps_subset_of_members",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "reps_no_dup",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "outliers_all_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "outlier_singleton_flagged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "outlier_poor_fit_flagged",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "dist_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "name": "dist_sizes",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "dist_empty_none",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dist_empty_one",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "dist_balance",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "matrix_cell_count_sum",
+      "passed": true
+    },
+    {
+      "actual": [
+        "幻觉检测",
+        "文献判重"
+      ],
+      "expected": [
+        "幻觉检测",
+        "文献判重"
+      ],
+      "name": "matrix_problems",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "name": "matrix_clusters",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract": "a",
+        "doc_id": "D1",
+        "keywords": [
+          "x"
+        ],
+        "method_type": "m",
+        "note": "n",
+        "problem_type": "p",
+        "source": "s",
+        "title": "t",
+        "year": 2021
+      },
+      "expected": {
+        "abstract": "a",
+        "doc_id": "D1",
+        "keywords": [
+          "x"
+        ],
+        "method_type": "m",
+        "note": "n",
+        "problem_type": "p",
+        "source": "s",
+        "title": "t",
+        "year": 2021
+      },
+      "name": "roundtrip_document",
+      "passed": true
+    },
+    {
+      "actual": {
+        "doc_id": "D1",
+        "token_count": 2,
+        "tokens": [
+          "a",
+          "b"
+        ]
+      },
+      "expected": {
+        "doc_id": "D1",
+        "token_count": 2,
+        "tokens": [
+          "a",
+          "b"
+        ]
+      },
+      "name": "roundtrip_tokenized",
+      "passed": true
+    },
+    {
+      "actual": {
+        "doc_id": "D1",
+        "norm": 1.0,
+        "weights": {
+          "a": 0.6,
+          "b": 0.8
+        }
+      },
+      "expected": {
+        "doc_id": "D1",
+        "norm": 1.0,
+        "weights": {
+          "a": 0.6,
+          "b": 0.8
+        }
+      },
+      "name": "roundtrip_tfidf",
+      "passed": true
+    },
+    {
+      "actual": {
+        "score": 0.5,
+        "term": "graph"
+      },
+      "expected": {
+        "score": 0.5,
+        "term": "graph"
+      },
+      "name": "roundtrip_keyword",
+      "passed": true
+    },
+    {
+      "actual": {
+        "centroid": {
+          "a": 0.7
+        },
+        "cluster_id": 0,
+        "keywords": [
+          {
+            "score": 0.5,
+            "term": "graph"
+          }
+        ],
+        "label": "主题簇 C00：graph",
+        "mean_silhouette": 0.5,
+        "member_ids": [
+          "D1"
+        ],
+        "method_hint": "m",
+        "problem_hint": "p",
+        "representative_ids": [
+          "D1"
+        ],
+        "size": 1
+      },
+      "expected": {
+        "centroid": {
+          "a": 0.7
+        },
+        "cluster_id": 0,
+        "keywords": [
+          {
+            "score": 0.5,
+            "term": "graph"
+          }
+        ],
+        "label": "主题簇 C00：graph",
+        "mean_silhouette": 0.5,
+        "member_ids": [
+          "D1"
+        ],
+        "method_hint": "m",
+        "problem_hint": "p",
+        "representative_ids": [
+          "D1"
+        ],
+        "size": 1
+      },
+      "name": "roundtrip_cluster",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cluster_id": 0,
+        "doc_id": "D1",
+        "is_outlier": false,
+        "silhouette": 0.5,
+        "similarity_to_centroid": 0.9
+      },
+      "expected": {
+        "cluster_id": 0,
+        "doc_id": "D1",
+        "is_outlier": false,
+        "silhouette": 0.5,
+        "similarity_to_centroid": 0.9
+      },
+      "name": "roundtrip_assignment",
+      "passed": true
+    },
+    {
+      "actual": {
+        "empty_clusters": 0,
+        "iteration": 1,
+        "members": [
+          2,
+          2
+        ],
+        "shift": 0.001
+      },
+      "expected": {
+        "empty_clusters": 0,
+        "iteration": 1,
+        "members": [
+          2,
+          2
+        ],
+        "shift": 0.001
+      },
+      "name": "roundtrip_iteration",
+      "passed": true
+    },
+    {
+      "actual": {
+        "converged": true,
+        "final_shift": 0.0,
+        "history": [
+          {
+            "empty_clusters": 0,
+            "iteration": 1,
+            "members": [
+              2,
+              2
+            ],
+            "shift": 0.001
+          }
+        ],
+        "iterations": 3,
+        "k": 2,
+        "max_iter": 100,
+        "seed": 20261115,
+        "tol": 1e-06,
+        "total_empty_repairs": 0
+      },
+      "expected": {
+        "converged": true,
+        "final_shift": 0.0,
+        "history": [
+          {
+            "empty_clusters": 0,
+            "iteration": 1,
+            "members": [
+              2,
+              2
+            ],
+            "shift": 0.001
+          }
+        ],
+        "iterations": 3,
+        "k": 2,
+        "max_iter": 100,
+        "seed": 20261115,
+        "tol": 1e-06,
+        "total_empty_repairs": 0
+      },
+      "name": "roundtrip_convergence",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "k": 2
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "documents": [
+          {
+            "abstract": "a",
+            "doc_id": "D1",
+            "keywords": [
+              "x"
+            ],
+            "method_type": "m",
+            "note": "n",
+            "problem_type": "p",
+            "source": "s",
+            "title": "t",
+            "year": 2021
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "proj",
+        "reference_date": "2026-01-15",
+        "synthetic": true,
+        "upstream_sources": []
+      },
+      "expected": {
+        "config": {
+          "k": 2
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "documents": [
+          {
+            "abstract": "a",
+            "doc_id": "D1",
+            "keywords": [
+              "x"
+            ],
+            "method_type": "m",
+            "note": "n",
+            "problem_type": "p",
+            "source": "s",
+            "title": "t",
+            "year": 2021
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "proj",
+        "reference_date": "2026-01-15",
+        "synthetic": true,
+        "upstream_sources": []
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_document_empty_id_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_document_empty_text_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_documents_zero_tokens_raises",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "e2e_every_doc_assigned",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_labels_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_sims_bounded",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "e2e_sil_length",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "e2e_convergence_log_k",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 111,
+  "total": 111
+}

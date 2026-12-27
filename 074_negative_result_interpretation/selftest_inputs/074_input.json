@@ -1,0 +1,179 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 74,
+  "analysis_id": "selfcheck-074-negative-interpretation",
+  "analysis_timestamp": "2026-11-16T09:00:00+00:00",
+  "thresholds": {
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "sesoi_default": 0.5,
+    "small_effect_bound": 0.2,
+    "ci_exclusion_margin": 0.0,
+    "power_tolerance": 0.02,
+    "consistency_tolerance": 0.03,
+    "min_positive_control_rate": 0.8,
+    "min_reliability": 0.7,
+    "min_dynamic_range_coverage": 0.9,
+    "max_assay_resolution_ratio": 1.0,
+    "min_supported_causes": 1,
+    "direction_epsilon": 1e-9
+  },
+  "hypothesis_tests": [
+    {
+      "test_id": "T1",
+      "source_step": 70,
+      "metric": "standardized_mean_difference",
+      "test_type": "paired_t",
+      "p_value": 0.7,
+      "effect_size": 0.03,
+      "ci_low": -0.123,
+      "ci_high": 0.183,
+      "n_per_group": 200,
+      "alpha": 0.05,
+      "claim_direction": "positive"
+    },
+    {
+      "test_id": "T2",
+      "source_step": 70,
+      "metric": "standardized_mean_difference",
+      "test_type": "paired_t",
+      "p_value": 0.17,
+      "effect_size": 0.35,
+      "ci_low": -0.15,
+      "ci_high": 0.85,
+      "n_per_group": 20,
+      "alpha": 0.05,
+      "claim_direction": "positive"
+    },
+    {
+      "test_id": "T3",
+      "source_step": 70,
+      "metric": "standardized_mean_difference",
+      "test_type": "mcnemar_derived",
+      "p_value": 0.61,
+      "effect_size": 0.08,
+      "ci_low": -0.227,
+      "ci_high": 0.387,
+      "n_per_group": 180,
+      "alpha": 0.05,
+      "claim_direction": "positive"
+    },
+    {
+      "test_id": "T4",
+      "source_step": 70,
+      "metric": "standardized_mean_difference",
+      "test_type": "wilcoxon_derived",
+      "p_value": 0.28,
+      "effect_size": 0.3,
+      "ci_low": -0.244,
+      "ci_high": 0.844,
+      "n_per_group": 25,
+      "alpha": 0.05,
+      "claim_direction": "positive"
+    }
+  ],
+  "power_analyses": [
+    {
+      "test_id": "T1",
+      "source_step": 30,
+      "power": 0.998817,
+      "required_n_per_group": 63,
+      "observed_n_per_group": 200,
+      "sesoi": 0.5,
+      "alpha": 0.05,
+      "approximation": "two_sample_normal"
+    },
+    {
+      "test_id": "T2",
+      "source_step": 30,
+      "power": 0.352409,
+      "required_n_per_group": 63,
+      "observed_n_per_group": 20,
+      "sesoi": 0.5,
+      "alpha": 0.05,
+      "approximation": "two_sample_normal"
+    },
+    {
+      "test_id": "T3",
+      "source_step": 30,
+      "power": 0.997311,
+      "required_n_per_group": 63,
+      "observed_n_per_group": 180,
+      "sesoi": 0.5,
+      "alpha": 0.05,
+      "approximation": "two_sample_normal"
+    },
+    {
+      "test_id": "T4",
+      "source_step": 30,
+      "power": 0.423794,
+      "required_n_per_group": 63,
+      "observed_n_per_group": 25,
+      "sesoi": 0.5,
+      "alpha": 0.05,
+      "approximation": "two_sample_normal"
+    }
+  ],
+  "method_profiles": [
+    {
+      "test_id": "T1",
+      "method_name": "instrument-A",
+      "positive_control_detection_rate": 0.96,
+      "reliability": 0.91,
+      "dynamic_range_coverage": 0.98,
+      "assay_resolution_effect": 0.1,
+      "resolution_unit": "standardized_effect"
+    },
+    {
+      "test_id": "T2",
+      "method_name": "instrument-B",
+      "positive_control_detection_rate": 0.94,
+      "reliability": 0.89,
+      "dynamic_range_coverage": 0.96,
+      "assay_resolution_effect": 0.12,
+      "resolution_unit": "standardized_effect"
+    },
+    {
+      "test_id": "T3",
+      "method_name": "instrument-C",
+      "positive_control_detection_rate": 0.55,
+      "reliability": 0.62,
+      "dynamic_range_coverage": 0.7,
+      "assay_resolution_effect": 0.8,
+      "resolution_unit": "standardized_effect"
+    },
+    {
+      "test_id": "T4",
+      "method_name": "instrument-D",
+      "positive_control_detection_rate": 0.6,
+      "reliability": 0.65,
+      "dynamic_range_coverage": 0.88,
+      "assay_resolution_effect": 0.18,
+      "resolution_unit": "standardized_effect"
+    }
+  ],
+  "proposed_statements": [
+    {
+      "statement_id": "S1",
+      "test_id": "T1",
+      "text": "该干预完全无效，原假设被证伪。"
+    },
+    {
+      "statement_id": "S2",
+      "test_id": "T2",
+      "text": "结果提示存在改善趋势，接近显著。"
+    },
+    {
+      "statement_id": "S3",
+      "test_id": "T3",
+      "text": "未观察到组间差异，因此该假设不成立。"
+    },
+    {
+      "statement_id": "S4",
+      "test_id": "T4",
+      "text": "本研究证明该检测方法灵敏可靠。"
+    }
+  ],
+  "upstream_cross_references": [70, 30, 77]
+}

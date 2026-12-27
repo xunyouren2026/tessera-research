@@ -1,0 +1,85 @@
+{
+  "conservation": {
+    "baseline": {
+      "detail": "输入 12 条 / 输出 12 条，ID 顺序一致=True",
+      "input_count": 12,
+      "ok": true,
+      "output_count": 12
+    },
+    "improved": {
+      "detail": "输入 12 条 / 输出 12 条，ID 顺序一致=True",
+      "input_count": 12,
+      "ok": true,
+      "output_count": 12
+    }
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "determinism": {
+    "baseline": {
+      "first_sha256": "d04b1c9ca8202499855620989b112d97045bb888fb7e9a2135ae32d3cc326af7",
+      "identical": true,
+      "record_count": 12,
+      "second_sha256": "d04b1c9ca8202499855620989b112d97045bb888fb7e9a2135ae32d3cc326af7",
+      "system_id": "baseline"
+    },
+    "improved": {
+      "first_sha256": "de97cb25268e276efeeb85803b772693a3966e35a2dde378b9870b24a138a8dc",
+      "identical": true,
+      "record_count": 12,
+      "second_sha256": "de97cb25268e276efeeb85803b772693a3966e35a2dde378b9870b24a138a8dc",
+      "system_id": "improved"
+    }
+  },
+  "env_fingerprint": "d42382c9146cc2c9d17c11b6f4c65ed9196d0472610bdcf05f1af90172d7d056",
+  "eval_set_sha256": "1bf965a7b2bae79f9f810c8056cb27effe1707b98426d37a34b0e476e9a419b0",
+  "failure_counts": {
+    "baseline": 3,
+    "improved": 3
+  },
+  "near_duplicate_ids": 41,
+  "source_sha256": "8dd17f9c440e1fd9990edc75995f533807277edefa3449712fe950fe2fab9165",
+  "spec_acceptance": "同评估集同环境；原始输出不筛选不修饰；含运行元数据",
+  "status_counts": {
+    "baseline": {
+      "error": 1,
+      "failure": 1,
+      "low_score": 1,
+      "ok": 9
+    },
+    "improved": {
+      "error": 1,
+      "failure": 1,
+      "low_score": 1,
+      "ok": 9
+    }
+  },
+  "step": 52,
+  "tamper": {
+    "baseline": {
+      "checked": 12,
+      "detail": "逐条直接重算比对 12 条，全部一致",
+      "ok": true
+    },
+    "improved": {
+      "checked": 12,
+      "detail": "逐条直接重算比对 12 条，全部一致",
+      "ok": true
+    }
+  },
+  "upstream": {
+    "upstream_044_available": true,
+    "upstream_044_file_count": 11,
+    "upstream_046_available": true,
+    "upstream_046_file_count": 18,
+    "upstream_051_available": true,
+    "upstream_051_file_count": 1
+  },
+  "verdict": {
+    "blocked": false,
+    "env_match": true,
+    "eval_match": true,
+    "platform_match": true,
+    "python_match": true,
+    "reason": "同评估集同环境，校验通过"
+  }
+}

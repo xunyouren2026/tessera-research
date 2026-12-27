@@ -1,0 +1,167 @@
+{
+  "config": {
+    "crossref_timeout": 5.0,
+    "future_tolerance_months": 3,
+    "max_directions": 3,
+    "min_directions": 2,
+    "recent_window_months": 24,
+    "reference_date": "2026-11-15",
+    "verify_doi_online": false
+  },
+  "confirmation": {
+    "approver": "杭州博士（暂用名）",
+    "confirmed_at": "2026-11-15",
+    "covered_direction_ids": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "evidence_ref": "用户当面更正指令（2026-11-17）：『没让你研究所我的胶球那些，研究手性比例上下左右对胶水影响这么简单』——课题对象更正为胶黏剂本体，废弃 CPT/胶球方向；确认日对齐项目基准日 2026-11-15",
+    "method": "口头",
+    "statement": "研究者寻友人本人提交：经研究者 2026-11-17 明确更正，本课题对象为**胶黏剂（胶水）本体**，不是 QCD 的胶球（glueball）；此前把『胶球』误读为粒子物理对象、据此建立的 CPT-胶球方向已作废。现行课题为『手性比例与上下左右方向对胶黏剂粘接强度的影响』，结构为：D1 主攻（55%）手性比例（对映体比例 / 同手性-异手性构型配对）对粘接强度的决定作用；D2 辅线（25%）上下左右方向（法向 peel/拉伸 vs 面内 lap shear/平行-垂直）对胶层强度的调制；D3 辅线（20%）手性结构表征与强度判据（螺旋螺距 / 手性信号与强度的配对测量）。『上下左右』在本课题中落实为可测加载与取向方向，不作为 CPT 定理推论。本记录由 researcher 寻友人据用户当面提供信息录入，导师姓名为暂用名，非导师本人电子签名；如需正式归档请导师核对后签署。确认日期按项目全局基准日 config.json::reference_date=2026-11-15 记录。"
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "directions": [
+    {
+      "created_at": "2026-11-17",
+      "evidence": [
+        {
+          "date": "2026-07-02",
+          "direction_id": "D1",
+          "identifier": "10.1002/adma.73961",
+          "kind": "doi",
+          "metadata_verified": false,
+          "note": "同手性膜承重 3 kg/0.2 mg·cm-2，异手性/外消旋几乎无粘附；AFM 与宏观粘附实验双重验证；机制为联萘空间构型匹配的手性识别。",
+          "raw": "Chirality-Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films — Advanced Materials (Wiley)，2026-07-02 — 10.1002/adma.73961",
+          "title": "Chirality-Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.73961",
+          "venue": "Advanced Materials (Wiley)，2026-07-02",
+          "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+          "verification_level": "format_valid_local"
+        },
+        {
+          "date": "2026-04-02",
+          "direction_id": "D1",
+          "identifier": "10.1021/acs.langmuir.5c06186",
+          "kind": "doi",
+          "metadata_verified": false,
+          "note": "四种立体异构体对比：同手性 LL/DD 螺旋手性守恒，异手性 LD/DL 只形成非手性纤维；说明构型配对方式直接决定超分子手性是否成立。",
+          "raw": "Solvent-Driven Competition of Chirality Transfer in Cyanostilbene-Based Dipeptide Amphiphiles — Langmuir (ACS)，Crossref 记录 2026-04-02 — 10.1021/acs.langmuir.5c06186",
+          "title": "Solvent-Driven Competition of Chirality Transfer in Cyanostilbene-Based Dipeptide Amphiphiles",
+          "url": "https://pubs.acs.org/doi/full/10.1021/acs.langmuir.5c06186",
+          "venue": "Langmuir (ACS)，Crossref 记录 2026-04-02",
+          "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+          "verification_level": "format_valid_local"
+        }
+      ],
+      "id": "D1",
+      "keywords": [
+        "手性比例",
+        "对映体过量",
+        "同手性",
+        "异手性",
+        "外消旋",
+        "粘接强度",
+        "构型匹配"
+      ],
+      "motivation": "【主攻 55%】课题本体就是这一条：胶水中手性组分的比例怎么决定粘不粘、粘多牢。Adv. Mater. 2026 用轴手性氟代两亲分子做成膜，宏观粘附实验给出明确分界——同手性膜每 0.2 mg·cm-2 可承重 3 kg，而异手性或外消旋配对的粘附几乎为零；机制归到联萘结构的空间构型匹配识别。Langmuir 2026 在二肽两亲体系中给出对应的结构证据：同手性 LL/DD 保持螺旋手性，异手性 LD/DL 只得到非手性纤维。也就是说「比例」不是连续微调，而更像存在构型配对阈值。真正没被回答的是：中间比例（如 ee=20%、50%、80%）的强度曲线是台阶、线性还是非单调？这正是本方向要测的。",
+      "title": "手性比例（对映体比例 / 同手性-异手性构型配对）对胶黏剂粘接强度的决定作用"
+    },
+    {
+      "created_at": "2026-11-17",
+      "evidence": [
+        {
+          "date": "2026-06-17",
+          "direction_id": "D2",
+          "identifier": "10.1021/acsami.6c06193",
+          "kind": "doi",
+          "metadata_verified": false,
+          "note": "四种介晶取向（planar parallel / planar orthogonal / homeotropic / isotropic）分别测 peel 与 lap shear；homeotropic 取向激活面外非线性粘弹耗散，粗糙基底上仍保持或增强粘附；关键词含 homeotropic/peel test/lap shear。",
+          "raw": "Tuning Adhesion through 3D Mesogen Alignment in Liquid Crystalline Elastomers — ACS Applied Materials & Interfaces 18(25):35983-35992，2026-06-17 — 10.1021/acsami.6c06193",
+          "title": "Tuning Adhesion through 3D Mesogen Alignment in Liquid Crystalline Elastomers",
+          "url": "https://pubs.acs.org/doi/10.1021/acsami.6c06193",
+          "venue": "ACS Applied Materials & Interfaces 18(25):35983-35992，2026-06-17",
+          "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+          "verification_level": "format_valid_local"
+        },
+        {
+          "date": "2025-10-24",
+          "direction_id": "D2",
+          "identifier": "10.1002/adom.202502728",
+          "kind": "doi",
+          "metadata_verified": false,
+          "note": "胆甾纤维素膜沿剪切方向平行/垂直分别测力学：杨氏模量 11.18±0.80 vs 7.90±1.50 MPa，螺旋螺距约 322 nm 且光轴主要垂直膜面，给出方向各向异性的量级。",
+          "raw": "Hierarchical Twist: Chirality Across Scales in Cellulose Cholesterics — Advanced Optical Materials (Wiley)，Crossref 记录 2025-10-24 — 10.1002/adom.202502728",
+          "title": "Hierarchical Twist: Chirality Across Scales in Cellulose Cholesterics",
+          "url": "https://doi.org/10.1002/adom.202502728",
+          "venue": "Advanced Optical Materials (Wiley)，Crossref 记录 2025-10-24",
+          "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+          "verification_level": "format_valid_local"
+        }
+      ],
+      "id": "D2",
+      "keywords": [
+        "加载方向",
+        "法向剥离",
+        "面内剪切",
+        "介晶取向",
+        "各向异性",
+        "胆甾螺旋"
+      ],
+      "motivation": "【辅线 25%】「上下左右」在本课题里落成可测的加载方向：上下=法向（peel / 拉伸），左右=面内（lap shear / 平行与垂直取向）。ACS Appl. Mater. Interfaces 2026 把液晶弹性体做成 planar parallel、planar orthogonal、homeotropic、isotropic 四种取向，系统比较 peel 与 shear：平面取向表现经典方向各向异性，而 homeotropic（上下）取向打开了面外非线性粘弹耗散通道，低速率下能量耗散更强。纤维素胆甾膜那篇给出量级参考：平行方向杨氏模量 11.18±0.80 MPa，垂直方向 7.90±1.50 MPa。问题是：把 D1 的手性比例变量叠加到这个取向变量上，强度差是「比例决定」还是「方向决定」，两者会不会互相掩盖。",
+      "title": "上下左右方向（法向剥离/剪切 vs 面内平行/垂直）对胶层强度的调制"
+    },
+    {
+      "created_at": "2026-11-17",
+      "evidence": [
+        {
+          "date": "2026-06-21",
+          "direction_id": "D3",
+          "identifier": "10.1002/smll.74236",
+          "kind": "doi",
+          "metadata_verified": false,
+          "note": "单组分 CPT 自组装成同手性纳米纤维，螺距可由单体浓度连续可编程；螺距调控带来 3.21 倍细胞粘附效率变化；机制为立体选择性蛋白吸附→黏着斑。",
+          "raw": "Programmable Helical Periodicity in Single-Component Supramolecular Nanofibers — Small (Wiley)，2026-06-21 — 10.1002/smll.74236",
+          "title": "Programmable Helical Periodicity in Single-Component Supramolecular Nanofibers",
+          "url": "https://doi.org/10.1002/smll.74236",
+          "venue": "Small (Wiley)，2026-06-21",
+          "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+          "verification_level": "format_valid_local"
+        },
+        {
+          "date": "2026-02-13",
+          "direction_id": "D3",
+          "identifier": "10.3390/chemistry8020024",
+          "kind": "doi",
+          "metadata_verified": false,
+          "note": "手性添加剂使环氧形成右旋螺旋胆甾膜，交联度可区域化定制；提供「手性比例→螺旋结构→可加工胶层」的材料路径。",
+          "raw": "Encryption Using Cholesteric Liquid Crystal Epoxy Film with Regionally Tailored Cross-Linking — Chemistry (MDPI) 8(2):24，2026-02-13 — 10.3390/chemistry8020024",
+          "title": "Encryption Using Cholesteric Liquid Crystal Epoxy Film with Regionally Tailored Cross-Linking",
+          "url": "https://mdpi.com/2624-8549/8/2/24",
+          "venue": "Chemistry (MDPI) 8(2):24，2026-02-13",
+          "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+          "verification_level": "format_valid_local"
+        }
+      ],
+      "id": "D3",
+      "keywords": [
+        "螺旋螺距",
+        "圆二色",
+        "结构表征",
+        "配对测量",
+        "粘附强度判据",
+        "手性环氧"
+      ],
+      "motivation": "【辅线 20%】要回答「比例是否真的改变强度」，必须有一个不靠主观判断的中间量。Small 2026 给出可照搬的做法：单组分 CPT 纳米纤维的螺旋螺距可由浓度连续调控，螺距变化带来细胞粘附效率 3.21 倍的调节，机制指向上手性选择性的蛋白吸附→黏着斑形成。MDPI Chemistry 2026 则证明普通环氧加入手性添加剂即可变成右旋螺旋、且交联度可区域化调控——这是把「手性比例」做成可加工样品的材料路径。本方向任务是把螺距/CD 信号与强度做成同一样品上的配对测量，避免用不同批次比较强弱。",
+      "title": "手性结构表征与强度判据：螺旋螺距 / 手性信号与粘附强度的可复算对应"
+    }
+  ],
+  "generated_at": "2026-12-27T05:51:52+00:00",
+  "notice": "非合成材料：来源为 AI 侧 2026-11-17 真实 WebSearch 命中，经 G1 快照门落库；motivation 只陈述文献已报道事实与由此产生的待研究问题，不含未经实测的结论。",
+  "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响",
+  "reference_date": "2026-11-15",
+  "slug": "topic_scoping",
+  "spec_acceptance": "每个方向有可查证的近期文献或事件支撑；导师口头/书面确认进入预检索",
+  "spec_duty": "与导师/自己梳理 2-3 个宽泛方向，各附一句为什么现在值得做",
+  "step": 1
+}

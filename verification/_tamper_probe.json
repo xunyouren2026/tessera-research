@@ -1,0 +1,179 @@
+[
+  {
+    "step": "001",
+    "artifact": "001_directions.md",
+    "corrupt_mode": "text_append",
+    "base_checks": 22,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "dataset_loaded"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "005",
+    "artifact": "005_gap_list.json",
+    "corrupt_mode": "json_field",
+    "base_checks": 24,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "dataset_loaded"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "020",
+    "artifact": "020_clusters.md",
+    "corrupt_mode": "text_append",
+    "base_checks": 26,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "dataset_loaded"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "030",
+    "artifact": "030_power.md",
+    "corrupt_mode": "text_append",
+    "base_checks": 21,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "dataset_loaded"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "043",
+    "artifact": "043_index",
+    "corrupt_mode": "json_field",
+    "base_checks": 26,
+    "base_failed": 0,
+    "tampered_checks": 4,
+    "new_failures": [
+      "document_count_consistent",
+      "bm25_score_recomputable",
+      "query_log_complete",
+      "module_self_test_all_passed"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "060",
+    "artifact": "060_ablation.json",
+    "corrupt_mode": "json_field",
+    "base_checks": 29,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "dataset_loaded"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "070",
+    "artifact": "070_tests.json",
+    "corrupt_mode": "json_field",
+    "base_checks": 25,
+    "base_failed": 0,
+    "tampered_checks": 17,
+    "new_failures": [
+      "every_test_reports_p_value",
+      "every_test_reports_effect_size_with_ci",
+      "every_test_reports_all_cis",
+      "family_registered",
+      "correction_method_declared",
+      "raw_and_adjusted_p_side_by_side"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "073",
+    "artifact": "073_failure_figs",
+    "corrupt_mode": "json_field",
+    "base_checks": 18,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "module_self_test_all_passed"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "076",
+    "artifact": "076_discussion.md",
+    "corrupt_mode": "text_append",
+    "base_checks": 23,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "module_self_test_all_passed"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "085",
+    "artifact": "085_consistency.json",
+    "corrupt_mode": "json_field",
+    "base_checks": 25,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "report_built"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "089",
+    "artifact": "089_formatted",
+    "corrupt_mode": "json_field",
+    "base_checks": 27,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "bundle_built"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "097",
+    "artifact": "097_thesis_draft.pdf",
+    "corrupt_mode": "text_append",
+    "base_checks": 26,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "bundle_built"
+    ],
+    "tampered_err": "",
+    "detected": true
+  },
+  {
+    "step": "100",
+    "artifact": "100_final_thesis.pdf",
+    "corrupt_mode": "text_append",
+    "base_checks": 28,
+    "base_failed": 0,
+    "tampered_checks": 1,
+    "new_failures": [
+      "bundle_available"
+    ],
+    "tampered_err": "",
+    "detected": true
+  }
+]

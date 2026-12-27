@@ -1,0 +1,603 @@
+{
+  "algorithm": "tfidf_weighted_balanced_calibrated_nb",
+  "calibration": {
+    "decision_bias": 0.0,
+    "grid_max": 1.0,
+    "grid_min": -1.0,
+    "grid_step": 0.1,
+    "n_candidates": 21,
+    "per_candidate": [
+      {
+        "bias": -1.0,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.9,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.8,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.7,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.6,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.5,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.4,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.3,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.2,
+        "train_correct": 13
+      },
+      {
+        "bias": -0.1,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.0,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.1,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.2,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.3,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.4,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.5,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.6,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.7,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.8,
+        "train_correct": 13
+      },
+      {
+        "bias": 0.9,
+        "train_correct": 13
+      },
+      {
+        "bias": 1.0,
+        "train_correct": 13
+      }
+    ],
+    "train_correct_at_best": 13
+  },
+  "model_stat": {
+    "confidence_temperature": 0.8,
+    "decision_bias": 0.0,
+    "feature_weighting": "tfidf",
+    "prior_mode": "balanced",
+    "vocab_size": 74
+  },
+  "params": {
+    "binary_counts": false,
+    "calibration_mode": "grid_search",
+    "confidence_temperature": 0.8,
+    "feature_weighting": "tfidf",
+    "grid_max": 1.0,
+    "grid_min": -1.0,
+    "grid_step": 0.1,
+    "idf_smooth": true,
+    "labels": [
+      "chinese_claim",
+      "english_ref"
+    ],
+    "length_norm": false,
+    "lowercase": true,
+    "max_features": 0,
+    "min_token_len": 2,
+    "prior_mode": "balanced",
+    "remove_stopwords": true,
+    "seed": 4417,
+    "smoothing_alpha": 1.0,
+    "sublinear_tf": false,
+    "tie_break": "lexicographic",
+    "train_fraction": 0.7
+  },
+  "records": [
+    {
+      "confidence": 0.999992252,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C021-c01",
+      "log_scores": {
+        "chinese_claim": -22.700408674,
+        "english_ref": -32.114818319
+      },
+      "margin": 9.414409645,
+      "predicted": "chinese_claim",
+      "score": 0.999992252,
+      "split": "train",
+      "tokens": [
+        "同手性配对在界面粘附中显著强于异手性或外消旋配对",
+        "对映选择性粘附"
+      ]
+    },
+    {
+      "confidence": 0.999992252,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C021-c02",
+      "log_scores": {
+        "chinese_claim": -22.700408674,
+        "english_ref": -32.114818319
+      },
+      "margin": 9.414409645,
+      "predicted": "chinese_claim",
+      "score": 0.999992252,
+      "split": "train",
+      "tokens": [
+        "分子手性可向介观",
+        "超分子结构传递并调控细胞行为"
+      ]
+    },
+    {
+      "confidence": 0.5,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C021-c03",
+      "log_scores": {
+        "chinese_claim": -0.693147181,
+        "english_ref": -0.693147181
+      },
+      "margin": 0.0,
+      "predicted": "chinese_claim",
+      "score": 0.5,
+      "split": "test",
+      "tokens": [
+        "儿茶酚",
+        "多巴胺官能化与超分子交联可增强软材料的水下",
+        "组织粘附"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C021-c04",
+      "log_scores": {
+        "chinese_claim": -44.707670167,
+        "english_ref": -63.536489457
+      },
+      "margin": 18.828819291,
+      "predicted": "chinese_claim",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "分子手性的绝对左右方向",
+        "left",
+        "right",
+        "本身即可跨体系普适预测粘接强度大小"
+      ]
+    },
+    {
+      "confidence": 0.997224115,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C021-c05",
+      "log_scores": {
+        "chinese_claim": -11.696777927,
+        "english_ref": -16.40398275
+      },
+      "margin": 4.707204823,
+      "predicted": "chinese_claim",
+      "score": 0.997224115,
+      "split": "train",
+      "tokens": [
+        "上下左右方向对胶黏剂宏观粘接强度存在单调影响"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C024-Q1",
+      "log_scores": {
+        "chinese_claim": -55.711300913,
+        "english_ref": -79.247325026
+      },
+      "margin": 23.536024113,
+      "predicted": "chinese_claim",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "本问题聚焦手性比例",
+        "同手性",
+        "异手性配对",
+        "如何改变界面粘接强度",
+        "宏观测量的选择直接决定结论表达"
+      ]
+    },
+    {
+      "confidence": 0.999999978,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C024-C1",
+      "log_scores": {
+        "chinese_claim": -33.70403942,
+        "english_ref": -47.825653888
+      },
+      "margin": 14.121614468,
+      "predicted": "chinese_claim",
+      "score": 0.999999978,
+      "split": "train",
+      "tokens": [
+        "在同手性膜体系中",
+        "同手性配对的界面粘附显著强于异手性或外消旋配对",
+        "且经宏观实验与显微验证"
+      ]
+    },
+    {
+      "confidence": 0.999999978,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C024-C3",
+      "log_scores": {
+        "chinese_claim": -33.70403942,
+        "english_ref": -47.825653888
+      },
+      "margin": 14.121614468,
+      "predicted": "chinese_claim",
+      "score": 0.999999978,
+      "split": "train",
+      "tokens": [
+        "取向或对准状态能够显著调制粘附",
+        "平行构型通常给出更强粘附",
+        "垂直构型更弱"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C024-X1",
+      "log_scores": {
+        "chinese_claim": -44.707670167,
+        "english_ref": -63.536489457
+      },
+      "margin": 18.828819291,
+      "predicted": "chinese_claim",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "同手性被报告为强粘附",
+        "而外消旋被报告为结合能与模量增加",
+        "二者方向相反但测量对象不同",
+        "构成指标错配的伪矛盾而非真对立"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C037-3.1",
+      "log_scores": {
+        "chinese_claim": -77.718562406,
+        "english_ref": -110.668996165
+      },
+      "margin": 32.950433758,
+      "predicted": "chinese_claim",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "本研究对象为胶原基粘接材料搭接剪切试片",
+        "属自建实验的规划样本",
+        "非实测",
+        "核心自变量为手性配对类型与相对取向角",
+        "主因变量为搭接剪切粘接强度",
+        "kpa",
+        "次因变量为界面断裂能"
+      ]
+    },
+    {
+      "confidence": 0.5,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C037-3.3",
+      "log_scores": {
+        "chinese_claim": -0.693147181,
+        "english_ref": -0.693147181
+      },
+      "margin": 0.0,
+      "predicted": "chinese_claim",
+      "score": 0.5,
+      "split": "test",
+      "tokens": [
+        "变量与操作化承接",
+        "026",
+        "个变量",
+        "手性配对类型",
+        "三水平",
+        "homo",
+        "rac",
+        "hetero",
+        "相对取向角",
+        "三档",
+        "45",
+        "90",
+        "儿茶酚交联密度",
+        "摩尔百分比",
+        "为自变量",
+        "搭接剪切粘接强度",
+        "与界面断裂能为因变量"
+      ]
+    },
+    {
+      "confidence": 0.5,
+      "correct": true,
+      "expected": "chinese_claim",
+      "id": "S-C037-3.8",
+      "log_scores": {
+        "chinese_claim": -0.693147181,
+        "english_ref": -0.693147181
+      },
+      "margin": 0.0,
+      "predicted": "chinese_claim",
+      "score": 0.5,
+      "split": "test",
+      "tokens": [
+        "复现环境为",
+        "python",
+        "13",
+        "12",
+        "stdlib",
+        "only",
+        "无第三方科学计算依赖",
+        "固定随机种子",
+        "20261118",
+        "章节号"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "english_ref",
+      "id": "S-REF-P01",
+      "log_scores": {
+        "chinese_claim": -131.977789341,
+        "english_ref": -100.287584438
+      },
+      "margin": 31.690204902,
+      "predicted": "english_ref",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "chirality",
+        "driven",
+        "adhesion",
+        "enantioselectivity",
+        "surface",
+        "fluorous",
+        "binaphthyl",
+        "amphiphile",
+        "films"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "english_ref",
+      "id": "S-REF-P02",
+      "log_scores": {
+        "chinese_claim": -205.143821231,
+        "english_ref": -155.918325415
+      },
+      "margin": 49.225495816,
+      "predicted": "english_ref",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "solvent",
+        "driven",
+        "competition",
+        "chirality",
+        "transfer",
+        "cyanostilbene",
+        "based",
+        "dipeptide",
+        "amphiphiles",
+        "correlating",
+        "supramolecular",
+        "helicity",
+        "cell",
+        "proliferation"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "english_ref",
+      "id": "S-REF-P05",
+      "log_scores": {
+        "chinese_claim": -209.285973655,
+        "english_ref": -161.327290413
+      },
+      "margin": 47.958683241,
+      "predicted": "english_ref",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "colloidal",
+        "supramolecular",
+        "cross",
+        "linkers",
+        "versatile",
+        "platform",
+        "physical",
+        "condensation",
+        "oligopeptide",
+        "segments",
+        "into",
+        "all",
+        "underwater",
+        "adhesives"
+      ]
+    },
+    {
+      "confidence": 0.999786347,
+      "correct": true,
+      "expected": "english_ref",
+      "id": "S-REF-P06",
+      "log_scores": {
+        "chinese_claim": -30.787990422,
+        "english_ref": -24.027236571
+      },
+      "margin": 6.760753851,
+      "predicted": "english_ref",
+      "score": 0.999786347,
+      "split": "test",
+      "tokens": [
+        "strain",
+        "engineered",
+        "fabrication",
+        "high",
+        "density",
+        "aligned",
+        "graphene",
+        "based",
+        "nanoscrolls",
+        "via",
+        "uv",
+        "tunable",
+        "adhesive",
+        "tapes"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": true,
+      "expected": "english_ref",
+      "id": "S-REF-P07",
+      "log_scores": {
+        "chinese_claim": -136.119941765,
+        "english_ref": -105.696549437
+      },
+      "margin": 30.423392328,
+      "predicted": "english_ref",
+      "score": 1.0,
+      "split": "train",
+      "tokens": [
+        "single",
+        "helical",
+        "dopamine",
+        "curdlan",
+        "hydrogels",
+        "showing",
+        "high",
+        "adhesiveness",
+        "injectability"
+      ]
+    },
+    {
+      "confidence": 0.99342072,
+      "correct": true,
+      "expected": "english_ref",
+      "id": "S-REF-P08",
+      "log_scores": {
+        "chinese_claim": -13.669492589,
+        "english_ref": -9.655709377
+      },
+      "margin": 4.013783213,
+      "predicted": "english_ref",
+      "score": 0.99342072,
+      "split": "test",
+      "tokens": [
+        "transient",
+        "chirality",
+        "gelation",
+        "adhesive",
+        "spinner",
+        "monolayers"
+      ]
+    },
+    {
+      "confidence": 1.0,
+      "correct": false,
+      "expected": "chinese_claim",
+      "id": "S-CONTRA-E01",
+      "log_scores": {
+        "chinese_claim": -205.143821231,
+        "english_ref": -155.918325415
+      },
+      "margin": 49.225495816,
+      "predicted": "english_ref",
+      "score": 1.0,
+      "split": "test",
+      "tokens": [
+        "solvent",
+        "driven",
+        "competition",
+        "chirality",
+        "transfer",
+        "cyanostilbene",
+        "based",
+        "dipeptide",
+        "amphiphiles",
+        "correlating",
+        "supramolecular",
+        "helicity",
+        "cell",
+        "proliferation"
+      ]
+    },
+    {
+      "confidence": 0.999992252,
+      "correct": false,
+      "expected": "english_ref",
+      "id": "S-CONTRA-C01",
+      "log_scores": {
+        "chinese_claim": -22.700408674,
+        "english_ref": -32.114818319
+      },
+      "margin": 9.414409645,
+      "predicted": "chinese_claim",
+      "score": 0.999992252,
+      "split": "test",
+      "tokens": [
+        "同手性配对在界面粘附中显著强于异手性或外消旋配对",
+        "对映选择性粘附"
+      ]
+    }
+  ],
+  "seed": 4417,
+  "summary": {
+    "correct_rate": 0.9,
+    "n_correct": 18,
+    "n_samples": 20,
+    "n_test": 7,
+    "n_train": 13
+  },
+  "version": "2.0.0"
+}

@@ -1,0 +1,1425 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "c01",
+      "expected": "c01",
+      "name": "normalize_key_strips_punct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "expected": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_hex_pattern",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "split_sentences_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "find_term_positions_latin_whole_word",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "find_term_positions_latin_boundary_blocks_partial",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "find_term_positions_latin_single_letter_not_word",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "find_term_positions_cjk_substring",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_latin_term_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_latin_term_false",
+      "passed": true
+    },
+    {
+      "actual": 0.4902,
+      "expected": 0.4902,
+      "name": "wilson_interval_known_lower",
+      "passed": true
+    },
+    {
+      "actual": 0.9433,
+      "expected": 0.9433,
+      "name": "wilson_interval_known_upper",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "wilson_interval_zero_total",
+      "passed": true
+    },
+    {
+      "actual": 1.098612,
+      "expected": 1.098612,
+      "name": "entropy_uniform_three",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "entropy_single_class",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "entropy_zero_total",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "hhi_uniform_three",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "hhi_single_class",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "kappa_perfect_agreement",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "kappa_single_pair_undefined",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "safe_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": "must_fix",
+      "expected": "must_fix",
+      "name": "parse_category_must_fix",
+      "passed": true
+    },
+    {
+      "actual": "must_fix",
+      "expected": "must_fix",
+      "name": "parse_category_english",
+      "passed": true
+    },
+    {
+      "actual": "discuss",
+      "expected": "discuss",
+      "name": "parse_category_discuss",
+      "passed": true
+    },
+    {
+      "actual": "disagree",
+      "expected": "disagree",
+      "name": "parse_category_disagree",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_category_unknown",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_category_numeric_rejected",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_category_empty",
+      "passed": true
+    },
+    {
+      "actual": "critical",
+      "expected": "critical",
+      "name": "parse_severity_chinese",
+      "passed": true
+    },
+    {
+      "actual": "high",
+      "expected": "high",
+      "name": "parse_severity_english",
+      "passed": true
+    },
+    {
+      "actual": "unspecified",
+      "expected": "unspecified",
+      "name": "parse_severity_unknown",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "severity_weight_critical",
+      "passed": true
+    },
+    {
+      "actual": "courteous",
+      "expected": "courteous",
+      "name": "parse_tone_label_chinese",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "parse_tone_label_unknown",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "parse_signoff_chinese",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_signoff_unknown",
+      "passed": true
+    },
+    {
+      "actual": "未分类",
+      "expected": "未分类",
+      "name": "category_label_unknown",
+      "passed": true
+    },
+    {
+      "actual": "未标注",
+      "expected": "未标注",
+      "name": "tone_label_unknown",
+      "passed": true
+    },
+    {
+      "actual": "未登记",
+      "expected": "未登记",
+      "name": "signoff_label_unknown",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_comment_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_response_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_evidence_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_revision_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "must_fix",
+        "category_label": "必须改",
+        "category_valid": true,
+        "comment_id": "C-01",
+        "rationale": "",
+        "reviewer_id": "R-1",
+        "sections": [
+          "3.1"
+        ],
+        "severity": "critical",
+        "severity_label": "致命",
+        "severity_weight": 4,
+        "text": "合成意见一：请补充对照条件的设置与补做口径。",
+        "text_length": 22,
+        "text_sha256": "808c39121797297588d73a00df298efa8e80c5eb83b2c637c6a527ad8aa40a76"
+      },
+      "expected": {
+        "category": "must_fix",
+        "category_label": "必须改",
+        "category_valid": true,
+        "comment_id": "C-01",
+        "rationale": "",
+        "reviewer_id": "R-1",
+        "sections": [
+          "3.1"
+        ],
+        "severity": "critical",
+        "severity_label": "致命",
+        "severity_weight": 4,
+        "text": "合成意见一：请补充对照条件的设置与补做口径。",
+        "text_length": 22,
+        "text_sha256": "808c39121797297588d73a00df298efa8e80c5eb83b2c637c6a527ad8aa40a76"
+      },
+      "name": "comment_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "evidence_id": "EV-01",
+        "kind": "稿件数据",
+        "locator": "3.1 表 1",
+        "note": "合成证据：对照条件的读数登记。"
+      },
+      "expected": {
+        "evidence_id": "EV-01",
+        "kind": "稿件数据",
+        "locator": "3.1 表 1",
+        "note": "合成证据：对照条件的读数登记。"
+      },
+      "name": "evidence_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "change_location": "第 2 行",
+        "change_summary": "补充对照条件与补做口径",
+        "change_summary_length": 11,
+        "comment_id": "C-01",
+        "declared_tone": "courteous",
+        "declared_tone_label": "礼貌",
+        "declared_tone_valid": true,
+        "evidence_count": 1,
+        "evidence_ids": [
+          "EV-01"
+        ],
+        "modified": true,
+        "responded_at": "2026-02-01T10:00:00+00:00",
+        "responder": "synthetic-author",
+        "response_id": "RS-01",
+        "response_length": 67,
+        "response_sha256": "64cb9719826da9525498d9ae62d77875e6abee5355d19ecc8db109024a97f55c",
+        "response_text": "感谢审稿人指出对照条件缺失的问题。根据登记的 实验设置，本文已在合成修订稿第二行补充对照条件与补做口径，因此该缺口已在本轮修订中消除。"
+      },
+      "expected": {
+        "change_location": "第 2 行",
+        "change_summary": "补充对照条件与补做口径",
+        "change_summary_length": 11,
+        "comment_id": "C-01",
+        "declared_tone": "courteous",
+        "declared_tone_label": "礼貌",
+        "declared_tone_valid": true,
+        "evidence_count": 1,
+        "evidence_ids": [
+          "EV-01"
+        ],
+        "modified": true,
+        "responded_at": "2026-02-01T10:00:00+00:00",
+        "responder": "synthetic-author",
+        "response_id": "RS-01",
+        "response_length": 67,
+        "response_sha256": "64cb9719826da9525498d9ae62d77875e6abee5355d19ecc8db109024a97f55c",
+        "response_text": "感谢审稿人指出对照条件缺失的问题。根据登记的 实验设置，本文已在合成修订稿第二行补充对照条件与补做口径，因此该缺口已在本轮修订中消除。"
+      },
+      "name": "response_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "body": "本节登记对照条件的设置与补做口径。",
+        "body_length": 17,
+        "section_id": "3.1",
+        "title": "合成方法节"
+      },
+      "expected": {
+        "body": "本节登记对照条件的设置与补做口径。",
+        "body_length": 17,
+        "section_id": "3.1",
+        "title": "合成方法节"
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "line_total": 6,
+        "section_total": 6,
+        "sections": [
+          {
+            "body": "本节登记对照条件的设置与补做口径。",
+            "body_length": 17,
+            "section_id": "3.1",
+            "title": "合成方法节"
+          },
+          {
+            "body": "本节登记读数重算结果与逐点核对说明。",
+            "body_length": 18,
+            "section_id": "3.2",
+            "title": "合成结果节"
+          },
+          {
+            "body": "本节登记受限条件下的边界说明。",
+            "body_length": 15,
+            "section_id": "4.1",
+            "title": "合成讨论节"
+          },
+          {
+            "body": "本节登记结论的适用范围与未覆盖的条件组合。",
+            "body_length": 21,
+            "section_id": "4.2",
+            "title": "合成范围节"
+          },
+          {
+            "body": "本节登记校正方式的定义。",
+            "body_length": 12,
+            "section_id": "5.1",
+            "title": "合成统计节"
+          },
+          {
+            "body": "本节登记附录编号与正文引用的对齐结果。",
+            "body_length": 19,
+            "section_id": "5.2",
+            "title": "合成附录节"
+          }
+        ],
+        "source_label": "合成修订稿",
+        "text": "合成修订稿第一行：本次修订覆盖合成意见 C-01 与 C-02。\n合成修订稿第二行：对照条件的设置与补做口径已写入正文。\n合成修订稿第三行：读数重算与逐点核对说明已写入正文。\n合成修订稿第四行：受限条件下的边界说明已写入讨论部分。\n合成修订稿第五行：结论的适用范围与未覆盖条件已写明。\n合成修订稿第六行：附录编号与正文引用已逐条对齐。\n",
+        "text_length": 167,
+        "text_sha256": "1eeaf79eb99ad65bc8901f5d2cc2f1afa235d8b51a8b3fae49b1f3a01987d981",
+        "version": "SYN-REV-1"
+      },
+      "expected": {
+        "line_total": 6,
+        "section_total": 6,
+        "sections": [
+          {
+            "body": "本节登记对照条件的设置与补做口径。",
+            "body_length": 17,
+            "section_id": "3.1",
+            "title": "合成方法节"
+          },
+          {
+            "body": "本节登记读数重算结果与逐点核对说明。",
+            "body_length": 18,
+            "section_id": "3.2",
+            "title": "合成结果节"
+          },
+          {
+            "body": "本节登记受限条件下的边界说明。",
+            "body_length": 15,
+            "section_id": "4.1",
+            "title": "合成讨论节"
+          },
+          {
+            "body": "本节登记结论的适用范围与未覆盖的条件组合。",
+            "body_length": 21,
+            "section_id": "4.2",
+            "title": "合成范围节"
+          },
+          {
+            "body": "本节登记校正方式的定义。",
+            "body_length": 12,
+            "section_id": "5.1",
+            "title": "合成统计节"
+          },
+          {
+            "body": "本节登记附录编号与正文引用的对齐结果。",
+            "body_length": 19,
+            "section_id": "5.2",
+            "title": "合成附录节"
+          }
+        ],
+        "source_label": "合成修订稿",
+        "text": "合成修订稿第一行：本次修订覆盖合成意见 C-01 与 C-02。\n合成修订稿第二行：对照条件的设置与补做口径已写入正文。\n合成修订稿第三行：读数重算与逐点核对说明已写入正文。\n合成修订稿第四行：受限条件下的边界说明已写入讨论部分。\n合成修订稿第五行：结论的适用范围与未覆盖条件已写明。\n合成修订稿第六行：附录编号与正文引用已逐条对齐。\n",
+        "text_length": 167,
+        "text_sha256": "1eeaf79eb99ad65bc8901f5d2cc2f1afa235d8b51a8b3fae49b1f3a01987d981",
+        "version": "SYN-REV-1"
+      },
+      "name": "revision_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "note": "合成签核：确认本版回复信可以提交下一轮。",
+        "signed_at": "2026-02-02T09:00:00+00:00",
+        "signer": "synthetic-author",
+        "state": "confirmed",
+        "state_label": "作者已签核"
+      },
+      "expected": {
+        "note": "合成签核：确认本版回复信可以提交下一轮。",
+        "signed_at": "2026-02-02T09:00:00+00:00",
+        "signer": "synthetic-author",
+        "state": "confirmed",
+        "state_label": "作者已签核"
+      },
+      "name": "signoff_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "direct-accusation",
+        "comment_id": "C-01",
+        "excerpt": "片段",
+        "position": 3,
+        "severity": "high",
+        "severity_label": "严重",
+        "term": "obviously"
+      },
+      "expected": {
+        "category": "direct-accusation",
+        "comment_id": "C-01",
+        "excerpt": "片段",
+        "position": 3,
+        "severity": "high",
+        "severity_label": "严重",
+        "term": "obviously"
+      },
+      "name": "tone_finding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "must_fix",
+        "comment_id": "C-01",
+        "commitment_id": "CM-1",
+        "marker": "我们将",
+        "statement": "我们将补充说明。",
+        "statement_length": 8,
+        "status": "open"
+      },
+      "expected": {
+        "category": "must_fix",
+        "comment_id": "C-01",
+        "commitment_id": "CM-1",
+        "marker": "我们将",
+        "statement": "我们将补充说明。",
+        "statement_length": 8,
+        "status": "open"
+      },
+      "name": "commitment_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_verdict_count",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_coverage_ratio_one",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_missing_total",
+      "passed": true
+    },
+    {
+      "actual": {
+        "disagree": 1,
+        "discuss": 2,
+        "must_fix": 3
+      },
+      "expected": {
+        "disagree": 1,
+        "discuss": 2,
+        "must_fix": 3
+      },
+      "name": "bundle_category_counts",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_closed_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_closure_ratio_one",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bundle_must_fix_located_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_must_fix_compliance_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_disagree_argument_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_disagree_evidence_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_tone_compliance_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_tone_finding_total",
+      "passed": true
+    },
+    {
+      "actual": "signed_off_by_author",
+      "expected": "signed_off_by_author",
+      "name": "bundle_gate_signed_off",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_ledger_ok",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_ledger_length",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "line",
+      "expected": "line",
+      "name": "bundle_line_anchor_resolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_line_anchor_detail_mentions_line",
+      "passed": true
+    },
+    {
+      "actual": "section",
+      "expected": "section",
+      "name": "bundle_section_anchor_resolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_courtesy_element_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_fact_element_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_reason_element_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_limitation_element_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "EV-03"
+      ],
+      "expected": [
+        "EV-03"
+      ],
+      "name": "bundle_disagree_evidence_cited",
+      "passed": true
+    },
+    {
+      "actual": "courteous",
+      "expected": "courteous",
+      "name": "bundle_observed_tone_courteous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_recompute_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_coverage_interval_ordered",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_response_code",
+      "passed": true
+    },
+    {
+      "actual": "missing_response",
+      "expected": "missing_response",
+      "name": "missing_response_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_response_coverage_below_one",
+      "passed": true
+    },
+    {
+      "actual": 0.833333,
+      "expected": 0.833333,
+      "name": "missing_response_coverage_known",
+      "passed": true
+    },
+    {
+      "actual": "blocked_missing_response",
+      "expected": "blocked_missing_response",
+      "name": "missing_response_gate_blocked",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "missing_response_not_closed",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "duplicate_response_raises",
+      "passed": true
+    },
+    {
+      "actual": "dangling_response",
+      "expected": "dangling_response",
+      "name": "dangling_response_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_response_code",
+      "passed": true
+    },
+    {
+      "actual": "blocked_missing_response",
+      "expected": "blocked_missing_response",
+      "name": "dangling_response_gate_blocked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "must_fix_unmodified_code",
+      "passed": true
+    },
+    {
+      "actual": "must_fix_unmodified",
+      "expected": "must_fix_unmodified",
+      "name": "must_fix_unmodified_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "must_fix_unmodified_not_closed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "must_fix_no_summary_code",
+      "passed": true
+    },
+    {
+      "actual": "must_fix_incomplete",
+      "expected": "must_fix_incomplete",
+      "name": "must_fix_no_summary_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unlocated_code",
+      "passed": true
+    },
+    {
+      "actual": "location_unresolved",
+      "expected": "location_unresolved",
+      "name": "unlocated_status",
+      "passed": true
+    },
+    {
+      "actual": "line",
+      "expected": "line",
+      "name": "unlocated_kind",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "unlocated_not_resolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "location_missing_code",
+      "passed": true
+    },
+    {
+      "actual": "location_unresolved",
+      "expected": "location_unresolved",
+      "name": "location_missing_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "text_anchor_resolved",
+      "passed": true
+    },
+    {
+      "actual": "text",
+      "expected": "text",
+      "name": "text_anchor_kind",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "text_anchor_contains_fragment",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "unknown_anchor_unresolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "disagree_without_evidence_code",
+      "passed": true
+    },
+    {
+      "actual": "disagree_evidence_missing",
+      "expected": "disagree_evidence_missing",
+      "name": "disagree_without_evidence_status",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "disagree_without_evidence_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "disagree_unknown_evidence_code",
+      "passed": true
+    },
+    {
+      "actual": [
+        "EV-404"
+      ],
+      "expected": [
+        "EV-404"
+      ],
+      "name": "disagree_unknown_evidence_list",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "argument_incomplete_code",
+      "passed": true
+    },
+    {
+      "actual": "argument_incomplete",
+      "expected": "argument_incomplete",
+      "name": "argument_incomplete_status",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "argument_incomplete_ratio",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "argument_incomplete_reason_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_adversarial_code",
+      "passed": true
+    },
+    {
+      "actual": "tone_conflict",
+      "expected": "tone_conflict",
+      "name": "tone_adversarial_status",
+      "passed": true
+    },
+    {
+      "actual": "adversarial",
+      "expected": "adversarial",
+      "name": "tone_adversarial_observed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_adversarial_hit_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_adversarial_ratio_below_one",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_label_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_label_mismatch_is_warning",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "commitment_extracted_count",
+      "passed": true
+    },
+    {
+      "actual": "C-01",
+      "expected": "C-01",
+      "name": "commitment_linked",
+      "passed": true
+    },
+    {
+      "actual": "我们将",
+      "expected": "我们将",
+      "name": "commitment_marker",
+      "passed": true
+    },
+    {
+      "actual": "open",
+      "expected": "open",
+      "name": "commitment_status",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "commitment_none_in_plain_text",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "category_counts_recomputed",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "category_ratios_sum_to_one",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "element_coverage_fact",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "ledger_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "name": "ledger_seq_continuous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_chain_contiguous",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ledger_detects_tamper",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_tamper_reports_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_untampered_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_unavailable_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_unavailable_no_counts_compared",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_available_verifiable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_counts_match",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "cross_comment_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_human_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_upstream_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_comment_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_location_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_disagree_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_tone_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_commitment_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_gate_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_boundary_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_quotes_response_text",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "markdown_free_of_reserved_markers",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_has_response_rows",
+      "passed": true
+    },
+    {
+      "actual": [
+        "fact",
+        "reason",
+        "limitation"
+      ],
+      "expected": [
+        "fact",
+        "reason",
+        "limitation"
+      ],
+      "name": "json_has_required_elements",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_has_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "json_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "json_summary_coverage",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "response_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "response_csv_location_flag",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "response_csv_argument_flag",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "commitment_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "tone_audit_row_count",
+      "passed": true
+    },
+    {
+      "actual": "courteous",
+      "expected": "courteous",
+      "name": "tone_audit_observed_courteous",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "verification_artifact_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_requires_human",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "duplicate_comment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseIdentityError",
+      "expected": "ResponseIdentityError",
+      "name": "missing_comment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "missing_comment_text_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "empty_comments_raises",
+      "passed": true
+    },
+    {
+      "actual": "RevisionDocumentError",
+      "expected": "RevisionDocumentError",
+      "name": "missing_revision_raises",
+      "passed": true
+    },
+    {
+      "actual": "RevisionDocumentError",
+      "expected": "RevisionDocumentError",
+      "name": "empty_revision_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "duplicate_evidence_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "non_mapping_root_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "invalid_threshold_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReplySchemaError",
+      "expected": "ReplySchemaError",
+      "name": "invalid_alignment_threshold_raises",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 189,
+  "slug": "response_letter_v1",
+  "step": 93,
+  "total": 189
+}

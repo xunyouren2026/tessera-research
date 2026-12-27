@@ -1,0 +1,61 @@
+{
+  "cycle": [],
+  "edge_count": 5,
+  "edges": [
+    {
+      "dst": "c1",
+      "kind": "supports",
+      "src": "a01"
+    },
+    {
+      "dst": "c2",
+      "kind": "supports",
+      "src": "a02"
+    },
+    {
+      "dst": "c3",
+      "kind": "supports",
+      "src": "a03"
+    },
+    {
+      "dst": "c3",
+      "kind": "supports",
+      "src": "a04"
+    },
+    {
+      "dst": "a02",
+      "kind": "depends_on",
+      "src": "a01"
+    }
+  ],
+  "has_cycle": false,
+  "levels": {
+    "a01": 0,
+    "a02": 1,
+    "a03": 0,
+    "a04": 0,
+    "c1": 1,
+    "c2": 2,
+    "c3": 1
+  },
+  "node_count": 7,
+  "nodes": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "topological_order": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "traversal_note": "拓扑序由 Kahn 算法按节点名字典序稳定生成；环由 DFS 三色标记检测"
+}

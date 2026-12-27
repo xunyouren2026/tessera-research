@@ -1,0 +1,232 @@
+{
+  "acceptance_criteria": "修复前后错误率对比；变更可回溯到具体规则",
+  "artifacts": [
+    "042_structured_v2/rules_v1.json",
+    "042_structured_v2/rules_v2.json",
+    "042_structured_v2/v1_records.json",
+    "042_structured_v2/v2_records.json",
+    "042_structured_v2/rule_changes.json",
+    "042_structured_v2/rule_diff.txt",
+    "042_structured_v2/error_rate_comparison.json",
+    "042_structured_v2/error_rate_comparison.md",
+    "042_structured_v2/comparison_table.csv",
+    "042_structured_v2/regression_list.json",
+    "042_structured_v2/report_regression.md",
+    "042_structured_v2/binding_coverage.json",
+    "042_structured_v2/change_log.jsonl",
+    "042_structured_v2/report.md",
+    "042_structured_v2/_index.json",
+    "042_self_test.json",
+    "042_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "修复前/后评测样本数 6 / 6（应相等且非空）",
+      "evidence": "042_structured_v2/v1_records.json",
+      "name": "same_evaluation_sample_for_before_after",
+      "passed": true
+    },
+    {
+      "detail": "前后记录均含解析器重跑的错误集合与命中规则",
+      "evidence": "042_structured_v2/v2_records.json",
+      "name": "records_are_reruns_of_parser",
+      "passed": true
+    },
+    {
+      "detail": "分子/分母 1/6 与 0/6；分母应等于样本数 6",
+      "evidence": "042_structured_v2/error_rate_comparison.json",
+      "name": "error_rate_numerators_within_denominators",
+      "passed": true
+    },
+    {
+      "detail": "点估计 0.166667/0.000000 与分子/分母复算一致",
+      "evidence": "042_structured_v2/error_rate_comparison.json",
+      "name": "point_estimate_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "Wilson 区间均包含各自点估计",
+      "evidence": "042_structured_v2/error_rate_comparison.json",
+      "name": "wilson_ci_contains_point_estimate",
+      "passed": true
+    },
+    {
+      "detail": "按错误类型分组净改善 = 修复数 - 新增回归数（1 行）",
+      "evidence": "042_structured_v2/error_rate_comparison.json",
+      "name": "grouped_net_equals_fixed_minus_regression",
+      "passed": true
+    },
+    {
+      "detail": "分组前后差与净改善逐行一致",
+      "evidence": "042_structured_v2/error_rate_comparison.json",
+      "name": "grouped_before_minus_after_equals_net",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 1 应等于分组表行数 1",
+      "evidence": "042_structured_v2/comparison_table.csv",
+      "name": "csv_row_count_matches_grouped_table",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 对比表显式写出回归数",
+      "evidence": "042_structured_v2/error_rate_comparison.md",
+      "name": "comparison_md_reports_regression_count",
+      "passed": true
+    },
+    {
+      "detail": "修订绑定 2/2，案例覆盖 2/2，问题 0 条",
+      "evidence": "042_structured_v2/binding_coverage.json",
+      "name": "all_changes_bound_no_dangling",
+      "passed": true
+    },
+    {
+      "detail": "字段改动 2/2、差异块 2/2 全部绑定",
+      "evidence": "042_structured_v2/binding_coverage.json",
+      "name": "field_and_block_binding_full_coverage",
+      "passed": true
+    },
+    {
+      "detail": "差异块 2 个，均含规则 ID、案例 ID 与变更类型",
+      "evidence": "042_structured_v2/rule_changes.json",
+      "name": "every_diff_block_has_rule_and_case",
+      "passed": true
+    },
+    {
+      "detail": "重算回归 0 条，显式清单 0 条，逐条一致",
+      "evidence": "042_structured_v2/regression_list.json",
+      "name": "regressions_explicitly_listed_not_hidden",
+      "passed": true
+    },
+    {
+      "detail": "分组表回归数合计 0 与重算 0 一致",
+      "evidence": "042_structured_v2/error_rate_comparison.json",
+      "name": "regression_count_in_table_matches",
+      "passed": true
+    },
+    {
+      "detail": "v1/v2 规则指纹由产物规则集重新计算一致",
+      "evidence": "042_structured_v2/rules_v2.json",
+      "name": "version_fingerprints_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "unified diff 文本作用回 v1 规范行可重建 v2 规范行",
+      "evidence": "042_structured_v2/rule_diff.txt",
+      "name": "unified_diff_roundtrip_rebuilds_v2",
+      "passed": true
+    },
+    {
+      "detail": "变更日志 2 条哈希链重算通过",
+      "evidence": "042_structured_v2/change_log.jsonl",
+      "name": "change_log_hash_chain_verified",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 登记 14 个文件且 SHA-256 与磁盘一致",
+      "evidence": "042_structured_v2/_index.json",
+      "name": "index_sha256_matches_disk",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 90/90 通过",
+      "evidence": "042_self_test.json",
+      "name": "self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准并显式提及回归",
+      "evidence": "042_structured_v2/report.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "主产物 042_structured_v2 存在",
+      "evidence": "042_rule_correction/outputs/042_structured_v2",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 15",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 17 个，实际存在 17 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_041']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:45+00:00",
+  "metrics": {
+    "data_origins": [
+      {
+        "name": "042_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/042_input.json",
+        "rows": 1,
+        "sha256": "20199cfd219fa64fce1c31cb5d9bb2db088ca9bc8ba02b839ca34fd055ad0822"
+      },
+      {
+        "name": "upstream_041",
+        "origin": "UPSTREAM_STEP_041",
+        "path": "041_manual_spotcheck/outputs/041_spotcheck.md",
+        "rows": 1,
+        "sha256": "6d48afb27c6af4d972e0d8ad8128366e66dcd0587913cf71b4e18fee4c9b3fd6"
+      }
+    ],
+    "diff_block_coverage": 1.0,
+    "error_rate_after": 0.0,
+    "error_rate_before": 0.16666666666666666,
+    "error_record_after": 0,
+    "error_record_before": 1,
+    "field_change_coverage": 1.0,
+    "fixed_event_count": 1,
+    "hash_chain_length": 2,
+    "index_file_count": 14,
+    "mode": "real",
+    "point_estimate_drop": 0.16666666666666666,
+    "record_level_improvement": 1,
+    "regression_event_count": 0,
+    "regressions_listed": 0,
+    "revision_binding_coverage": 1.0,
+    "rule_count_v1": 3,
+    "rule_count_v2": 3,
+    "sample_count": 6,
+    "self_test_passed": 90,
+    "self_test_total": 90,
+    "upstream_041_available": true,
+    "version_fingerprint_v1": "b2349812ab0f2ce7816a21d1962a4ab4b0db524b3c36d47d3be1a731b4275a90",
+    "version_fingerprint_v2": "374b22b85bc97dc6caf6f02433a6c3b79e87f160c5e020357b56ff112c570be3"
+  },
+  "mode": "real",
+  "note": "修复前后错误率在同一评测样本上由相同检测器重算；变更绑定覆盖率与回归清单均经程序化校验。",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "rule_correction",
+  "started_at": "2026-12-27T04:37:44+00:00",
+  "step": 42
+}

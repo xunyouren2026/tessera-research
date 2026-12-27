@@ -1,0 +1,1776 @@
+{
+  "cases": [
+    {
+      "actual": "record_integrity_check",
+      "expected": "record_integrity_check",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "064_integrity_report.json",
+      "expected": "064_integrity_report.json",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "four_elements_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "input_ref",
+        "output_ref",
+        "run_param",
+        "env_ref"
+      ],
+      "expected": [
+        "input_ref",
+        "output_ref",
+        "run_param",
+        "env_ref"
+      ],
+      "name": "four_elements_order",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known_value",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_matches_io",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median_even",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_p25",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_div_zero",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "safe_div_normal",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "completeness_formula",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "completeness_zero_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_false",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_provided_none",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_provided_empty_str",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_provided_blank_str",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_provided_zero_int",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_provided_false_bool",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_provided_empty_list",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_provided_text",
+      "passed": true
+    },
+    {
+      "actual": "true",
+      "expected": "true",
+      "name": "coerce_text_bool",
+      "passed": true
+    },
+    {
+      "actual": "3.5",
+      "expected": "3.5",
+      "name": "coerce_text_number",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_deterministic",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":1,\"b\":2}",
+      "expected": "{\"a\":1,\"b\":2}",
+      "name": "canonical_json_compact",
+      "passed": true
+    },
+    {
+      "actual": [
+        false,
+        ""
+      ],
+      "expected": [
+        false,
+        ""
+      ],
+      "name": "read_element_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        "v"
+      ],
+      "expected": [
+        true,
+        "v"
+      ],
+      "name": "read_element_present",
+      "passed": true
+    },
+    {
+      "actual": [
+        "run_sead",
+        1
+      ],
+      "expected": [
+        "run_sead",
+        1
+      ],
+      "name": "nearby_key_typo",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "nearby_key_none",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "说明",
+        "field_name": "input_id",
+        "label": "输入标识",
+        "rule": "规则",
+        "standard_key": "input_ref"
+      },
+      "expected": {
+        "description": "说明",
+        "field_name": "input_id",
+        "label": "输入标识",
+        "rule": "规则",
+        "standard_key": "input_ref"
+      },
+      "name": "roundtrip_element_definition",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field_name": "env_id",
+        "ok": false,
+        "present": true,
+        "resolved": false,
+        "standard_key": "env_ref",
+        "value": "ENV-X"
+      },
+      "expected": {
+        "field_name": "env_id",
+        "ok": false,
+        "present": true,
+        "resolved": false,
+        "standard_key": "env_ref",
+        "value": "ENV-X"
+      },
+      "name": "roundtrip_element_verdict",
+      "passed": true
+    },
+    {
+      "actual": {
+        "applicable": true,
+        "declared_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "declared_prev": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "expected_prev": "GENESIS",
+        "hash_match": false,
+        "prev_continuous": false,
+        "recomputed_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "status": "broken"
+      },
+      "expected": {
+        "applicable": true,
+        "declared_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "declared_prev": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "expected_prev": "GENESIS",
+        "hash_match": false,
+        "prev_continuous": false,
+        "recomputed_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "status": "broken"
+      },
+      "name": "roundtrip_chain_check",
+      "passed": true
+    },
+    {
+      "actual": "not_applicable",
+      "expected": "not_applicable",
+      "name": "chain_not_applicable_status",
+      "passed": true
+    },
+    {
+      "actual": {
+        "chain": {
+          "applicable": true,
+          "declared_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "declared_prev": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "expected_prev": "GENESIS",
+          "hash_match": false,
+          "prev_continuous": false,
+          "recomputed_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "status": "broken"
+        },
+        "elements": {
+          "input_ref": {
+            "field_name": "env_id",
+            "ok": false,
+            "present": true,
+            "resolved": false,
+            "standard_key": "env_ref",
+            "value": "ENV-X"
+          }
+        },
+        "field_hints": [
+          {
+            "distance": 3,
+            "expected_field": "env_ref",
+            "found_field": "env_id",
+            "standard_key": "env_ref"
+          }
+        ],
+        "issues": [
+          "missing_env_ref",
+          "hash_chain_broken"
+        ],
+        "missing_elements": [
+          "env_ref"
+        ],
+        "record_id": "R-1",
+        "status": "irreproducible"
+      },
+      "expected": {
+        "chain": {
+          "applicable": true,
+          "declared_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "declared_prev": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "expected_prev": "GENESIS",
+          "hash_match": false,
+          "prev_continuous": false,
+          "recomputed_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "status": "broken"
+        },
+        "elements": {
+          "input_ref": {
+            "field_name": "env_id",
+            "ok": false,
+            "present": true,
+            "resolved": false,
+            "standard_key": "env_ref",
+            "value": "ENV-X"
+          }
+        },
+        "field_hints": [
+          {
+            "distance": 3,
+            "expected_field": "env_ref",
+            "found_field": "env_id",
+            "standard_key": "env_ref"
+          }
+        ],
+        "issues": [
+          "missing_env_ref",
+          "hash_chain_broken"
+        ],
+        "missing_elements": [
+          "env_ref"
+        ],
+        "record_id": "R-1",
+        "status": "irreproducible"
+      },
+      "name": "roundtrip_record_verdict",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "record_verdict_property",
+      "passed": true
+    },
+    {
+      "actual": {
+        "advice": "补录运行环境或镜像引用，并与环境登记条目对齐。",
+        "affected_count": 2,
+        "affected_ids": [
+          "R-1",
+          "R-2"
+        ],
+        "hint": "提示",
+        "issue_type": "missing_env_ref",
+        "label": "缺环境引用"
+      },
+      "expected": {
+        "advice": "补录运行环境或镜像引用，并与环境登记条目对齐。",
+        "affected_count": 2,
+        "affected_ids": [
+          "R-1",
+          "R-2"
+        ],
+        "hint": "提示",
+        "issue_type": "missing_env_ref",
+        "label": "缺环境引用"
+      },
+      "name": "roundtrip_repair_suggestion",
+      "passed": true
+    },
+    {
+      "actual": {
+        "env_ref": "env_ref",
+        "input_ref": "input_ref",
+        "output_ref": "output_ref",
+        "run_param": "run_param"
+      },
+      "expected": {
+        "env_ref": "env_ref",
+        "input_ref": "input_ref",
+        "output_ref": "output_ref",
+        "run_param": "run_param"
+      },
+      "name": "parse_field_map_default",
+      "passed": true
+    },
+    {
+      "actual": "input_id",
+      "expected": "input_id",
+      "name": "parse_field_map_alias",
+      "passed": true
+    },
+    {
+      "actual": "run_param",
+      "expected": "run_param",
+      "name": "parse_field_map_partial_keeps_other_defaults",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_field_map_rejects_duplicate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_field_map_rejects_unknown",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "registry_index_size",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "registry_ref_resolved",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "registry_ref_dangling",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "registry_rejects_duplicate_id",
+      "passed": true
+    },
+    {
+      "actual": {
+        "genesis": "GENESIS",
+        "hash_field": "record_hash",
+        "prev_field": "prev_hash"
+      },
+      "expected": {
+        "genesis": "GENESIS",
+        "hash_field": "record_hash",
+        "prev_field": "prev_hash"
+      },
+      "name": "parse_chain_config_defaults",
+      "passed": true
+    },
+    {
+      "actual": "reproducible",
+      "expected": "reproducible",
+      "name": "combo_00_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "combo_00_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_01_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "combo_01_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_02_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "combo_02_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_03_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "combo_03_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_04_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "combo_04_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_05_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "combo_05_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_06_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "combo_06_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_07_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "combo_07_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_08_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "combo_08_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_09_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "combo_09_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_10_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "combo_10_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_11_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "combo_11_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_12_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "combo_12_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_13_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "combo_13_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_14_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "combo_14_missing_count",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "combo_15_strict_status",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "combo_15_missing_count",
+      "passed": true
+    },
+    {
+      "actual": 32,
+      "expected": 32,
+      "name": "all_16_combinations_generated",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "dangling_env_irreproducible",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_env_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_env_counts_as_missing",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "dangling_input_xref_irreproducible",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_input_xref_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "chain_not_applicable_when_no_prev",
+      "passed": true
+    },
+    {
+      "actual": [
+        "not_applicable",
+        "not_applicable"
+      ],
+      "expected": [
+        "not_applicable",
+        "not_applicable"
+      ],
+      "name": "chain_na_status_all",
+      "passed": true
+    },
+    {
+      "actual": "reproducible",
+      "expected": "reproducible",
+      "name": "chain_na_does_not_block_reproducible",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "chain_na_flag_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_applicable_when_prev_present",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "expected": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "name": "chain_all_ok_when_legal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "reproducible",
+        "reproducible",
+        "reproducible"
+      ],
+      "expected": [
+        "reproducible",
+        "reproducible",
+        "reproducible"
+      ],
+      "name": "chained_records_reproducible",
+      "passed": true
+    },
+    {
+      "actual": "GENESIS",
+      "expected": "GENESIS",
+      "name": "chained_first_prev_is_genesis",
+      "passed": true
+    },
+    {
+      "actual": "e1e8335cb82986d80e818ed07f015a4f0ea9368b05b5fc1d49cbef4c533104c6",
+      "expected": "e1e8335cb82986d80e818ed07f015a4f0ea9368b05b5fc1d49cbef4c533104c6",
+      "name": "chained_prev_links_recomputed_hash",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chained_declared_equals_recomputed",
+      "passed": true
+    },
+    {
+      "actual": "broken",
+      "expected": "broken",
+      "name": "tampered_hash_breaks_own_link",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "tampered_hash_does_not_poison_next",
+      "passed": true
+    },
+    {
+      "actual": "irreproducible",
+      "expected": "irreproducible",
+      "name": "tampered_hash_irreproducible",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tampered_hash_issue_recorded",
+      "passed": true
+    },
+    {
+      "actual": "broken",
+      "expected": "broken",
+      "name": "broken_prev_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "broken_prev_continuity_flag",
+      "passed": true
+    },
+    {
+      "actual": "e1e8335cb82986d80e818ed07f015a4f0ea9368b05b5fc1d49cbef4c533104c6",
+      "expected": "e1e8335cb82986d80e818ed07f015a4f0ea9368b05b5fc1d49cbef4c533104c6",
+      "name": "chain_material_recompute_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_hash_is_64_hex",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missing_distribution_output_ref",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missing_distribution_run_param",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missing_distribution_env_ref",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missing_distribution_input_ref",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "issue_distribution_has_missing_output",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "issue_distribution_has_dangling_input",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repair_suggestions_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "repair_suggestions_aggregated_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "dangling_input_ref",
+        "missing_env_ref",
+        "missing_output_ref",
+        "missing_run_param"
+      ],
+      "expected": [
+        "dangling_input_ref",
+        "missing_env_ref",
+        "missing_output_ref",
+        "missing_run_param"
+      ],
+      "name": "repair_suggestions_sorted",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "report_total_records",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_conservation_true",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "report_checked_equals_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "report_four_definitions",
+      "passed": true
+    },
+    {
+      "actual": {
+        "chain_spec": {
+          "applicable": false,
+          "canonicalization": "canonical_json = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':')); 文本按 UTF-8 编码",
+          "chain_broken_count": 0,
+          "chain_not_applicable_count": 4,
+          "chain_ok_count": 0,
+          "formula": "H_i = SHA256( canonical_json(content_i) + '|' + prev_hash_i )",
+          "genesis": "GENESIS",
+          "hash_field": "record_hash",
+          "name": "CHAIN-SHA256-V1",
+          "note": "记录集未携带 prev_hash 字段，哈希链复核不适用；如实登记为不适用，不伪造链、不把不适用记为通过。",
+          "prev_field": "prev_hash",
+          "records_checked": 4,
+          "rule": "content_i 为第 i 条记录去掉 hash_field 与 prev_field 后的全部键值对；prev_hash_i 为记录自带的前驱哈希字符串；链连续要求 i>0 时 prev_hash_i 等于上一条的重算哈希 H_{i-1}，i=0 时等于 genesis；声明的 record_hash 必须等于 H_i。"
+        },
+        "data_origin": "SELFTEST_IN_MEMORY",
+        "field_map": {
+          "env_ref": "env_ref",
+          "input_ref": "input_ref",
+          "output_ref": "output_ref",
+          "run_param": "run_param"
+        },
+        "four_elements": [
+          {
+            "description": "该结果由哪个输入样本、输入快照或输入登记条目产生，用于把结果回溯到具体输入，缺失则无法定位数据来源。",
+            "field_name": "input_ref",
+            "label": "输入标识",
+            "rule": "字段值非空，且能在输入登记里解析到（交叉引用一致性）。",
+            "standard_key": "input_ref"
+          },
+          {
+            "description": "该次运行实际产生的输出值、结果引用或结果文件标识，缺失则无法说明运行结果是什么。",
+            "field_name": "output_ref",
+            "label": "输出或结果",
+            "rule": "字段值非空（输出或结果引用明确可定位）。",
+            "standard_key": "output_ref"
+          },
+          {
+            "description": "复现该次运行所需的参数集合、随机种子或配置摘要，缺失则他人无法用相同设置重跑。",
+            "field_name": "run_param",
+            "label": "运行参数或种子",
+            "rule": "字段值非空（参数或种子显式给出）。",
+            "standard_key": "run_param"
+          },
+          {
+            "description": "运行环境、依赖镜像或环境登记条目的引用，缺失则无法确认软件与硬件上下文。",
+            "field_name": "env_ref",
+            "label": "环境引用",
+            "rule": "字段值非空，且能在环境登记里解析到（悬空即标缺失）。",
+            "standard_key": "env_ref"
+          }
+        ],
+        "generated_at": "2026-12-27T04:27:26+00:00",
+        "mode": "selftest",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "records": [
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": "ENV-A"
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "input_ref",
+                "value": "IN-1"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": "OUT-1"
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": "seed=1"
+              }
+            },
+            "field_hints": [],
+            "issues": [],
+            "missing_elements": [],
+            "record_id": "M-1",
+            "status": "reproducible"
+          },
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": "ENV-A"
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "input_ref",
+                "value": "IN-1"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": false,
+                "present": false,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": ""
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": "seed=1"
+              }
+            },
+            "field_hints": [],
+            "issues": [
+              "missing_output_ref"
+            ],
+            "missing_elements": [
+              "output_ref"
+            ],
+            "record_id": "M-2",
+            "status": "irreproducible"
+          },
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": false,
+                "present": false,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": ""
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "input_ref",
+                "value": "IN-1"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": "OUT-1"
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": false,
+                "present": false,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": ""
+              }
+            },
+            "field_hints": [],
+            "issues": [
+              "missing_run_param",
+              "missing_env_ref"
+            ],
+            "missing_elements": [
+              "run_param",
+              "env_ref"
+            ],
+            "record_id": "M-3",
+            "status": "irreproducible"
+          },
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": "ENV-A"
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": false,
+                "present": true,
+                "resolved": false,
+                "standard_key": "input_ref",
+                "value": "IN-GHOST"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": "OUT-1"
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": "seed=1"
+              }
+            },
+            "field_hints": [],
+            "issues": [
+              "dangling_input_ref"
+            ],
+            "missing_elements": [
+              "input_ref"
+            ],
+            "record_id": "M-4",
+            "status": "irreproducible"
+          }
+        ],
+        "registry_keys": {
+          "env_ref": "env_registry",
+          "input_ref": "input_registry"
+        },
+        "repair_suggestions": [
+          {
+            "advice": "核对输入登记，修正引用到已登记的输入 ID，或把缺失的输入补登到输入登记。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-4"
+            ],
+            "hint": "",
+            "issue_type": "dangling_input_ref",
+            "label": "输入 ID 交叉引用悬空（不在输入登记）"
+          },
+          {
+            "advice": "补录运行环境或镜像引用，并与环境登记条目对齐。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-3"
+            ],
+            "hint": "",
+            "issue_type": "missing_env_ref",
+            "label": "缺环境引用"
+          },
+          {
+            "advice": "补录该次运行产生的输出值或结果引用，使结果可被定位。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-2"
+            ],
+            "hint": "",
+            "issue_type": "missing_output_ref",
+            "label": "缺输出或结果"
+          },
+          {
+            "advice": "补录运行参数、随机种子或配置摘要，使他人可用相同设置重跑。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-3"
+            ],
+            "hint": "",
+            "issue_type": "missing_run_param",
+            "label": "缺运行参数或种子"
+          }
+        ],
+        "slug": "record_integrity_check",
+        "spec_acceptance": "100% 结果记录四要素齐全；缺一项即标记不可复现",
+        "spec_duty": "检查每条结果是否有输入/输出/环境/时间",
+        "statement": "本步仅对结果记录做四要素齐备性、登记解析、交叉引用与 SHA-256 哈希链的如实复核与登记；不修改任何原始记录，不补齐缺失项，不代研究者声明结果已复核通过。完整率与逐条状态均由输入记录真实计算得出。",
+        "step": 64,
+        "summary": {
+          "chain_applicable": false,
+          "checked_records": 4,
+          "completeness_rate": 0.25,
+          "conservation_ok": true,
+          "coverage_rate": 1.0,
+          "criterion": "100% 结果记录四要素齐全；缺一项即标记不可复现；逐条 100% 校验，不以总体比例替代逐条判定",
+          "irreproducible_count": 3,
+          "issue_distribution": {
+            "dangling_input_ref": 1,
+            "missing_env_ref": 1,
+            "missing_output_ref": 1,
+            "missing_run_param": 1
+          },
+          "missing_count_percentiles": {
+            "max": 2,
+            "p25": 0.75,
+            "p50": 1.0,
+            "p75": 1.25
+          },
+          "missing_distribution": {
+            "env_ref": 1,
+            "input_ref": 1,
+            "output_ref": 1,
+            "run_param": 1
+          },
+          "reproducible_count": 1,
+          "total_records": 4
+        },
+        "synthetic": true
+      },
+      "expected": {
+        "chain_spec": {
+          "applicable": false,
+          "canonicalization": "canonical_json = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':')); 文本按 UTF-8 编码",
+          "chain_broken_count": 0,
+          "chain_not_applicable_count": 4,
+          "chain_ok_count": 0,
+          "formula": "H_i = SHA256( canonical_json(content_i) + '|' + prev_hash_i )",
+          "genesis": "GENESIS",
+          "hash_field": "record_hash",
+          "name": "CHAIN-SHA256-V1",
+          "note": "记录集未携带 prev_hash 字段，哈希链复核不适用；如实登记为不适用，不伪造链、不把不适用记为通过。",
+          "prev_field": "prev_hash",
+          "records_checked": 4,
+          "rule": "content_i 为第 i 条记录去掉 hash_field 与 prev_field 后的全部键值对；prev_hash_i 为记录自带的前驱哈希字符串；链连续要求 i>0 时 prev_hash_i 等于上一条的重算哈希 H_{i-1}，i=0 时等于 genesis；声明的 record_hash 必须等于 H_i。"
+        },
+        "data_origin": "SELFTEST_IN_MEMORY",
+        "field_map": {
+          "env_ref": "env_ref",
+          "input_ref": "input_ref",
+          "output_ref": "output_ref",
+          "run_param": "run_param"
+        },
+        "four_elements": [
+          {
+            "description": "该结果由哪个输入样本、输入快照或输入登记条目产生，用于把结果回溯到具体输入，缺失则无法定位数据来源。",
+            "field_name": "input_ref",
+            "label": "输入标识",
+            "rule": "字段值非空，且能在输入登记里解析到（交叉引用一致性）。",
+            "standard_key": "input_ref"
+          },
+          {
+            "description": "该次运行实际产生的输出值、结果引用或结果文件标识，缺失则无法说明运行结果是什么。",
+            "field_name": "output_ref",
+            "label": "输出或结果",
+            "rule": "字段值非空（输出或结果引用明确可定位）。",
+            "standard_key": "output_ref"
+          },
+          {
+            "description": "复现该次运行所需的参数集合、随机种子或配置摘要，缺失则他人无法用相同设置重跑。",
+            "field_name": "run_param",
+            "label": "运行参数或种子",
+            "rule": "字段值非空（参数或种子显式给出）。",
+            "standard_key": "run_param"
+          },
+          {
+            "description": "运行环境、依赖镜像或环境登记条目的引用，缺失则无法确认软件与硬件上下文。",
+            "field_name": "env_ref",
+            "label": "环境引用",
+            "rule": "字段值非空，且能在环境登记里解析到（悬空即标缺失）。",
+            "standard_key": "env_ref"
+          }
+        ],
+        "generated_at": "2026-12-27T04:27:26+00:00",
+        "mode": "selftest",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "records": [
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": "ENV-A"
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "input_ref",
+                "value": "IN-1"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": "OUT-1"
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": "seed=1"
+              }
+            },
+            "field_hints": [],
+            "issues": [],
+            "missing_elements": [],
+            "record_id": "M-1",
+            "status": "reproducible"
+          },
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": "ENV-A"
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "input_ref",
+                "value": "IN-1"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": false,
+                "present": false,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": ""
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": "seed=1"
+              }
+            },
+            "field_hints": [],
+            "issues": [
+              "missing_output_ref"
+            ],
+            "missing_elements": [
+              "output_ref"
+            ],
+            "record_id": "M-2",
+            "status": "irreproducible"
+          },
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": false,
+                "present": false,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": ""
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "input_ref",
+                "value": "IN-1"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": "OUT-1"
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": false,
+                "present": false,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": ""
+              }
+            },
+            "field_hints": [],
+            "issues": [
+              "missing_run_param",
+              "missing_env_ref"
+            ],
+            "missing_elements": [
+              "run_param",
+              "env_ref"
+            ],
+            "record_id": "M-3",
+            "status": "irreproducible"
+          },
+          {
+            "chain": {
+              "applicable": false,
+              "declared_hash": "",
+              "declared_prev": "",
+              "expected_prev": "",
+              "hash_match": true,
+              "prev_continuous": true,
+              "recomputed_hash": "",
+              "status": "not_applicable"
+            },
+            "elements": {
+              "env_ref": {
+                "field_name": "env_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "env_ref",
+                "value": "ENV-A"
+              },
+              "input_ref": {
+                "field_name": "input_ref",
+                "ok": false,
+                "present": true,
+                "resolved": false,
+                "standard_key": "input_ref",
+                "value": "IN-GHOST"
+              },
+              "output_ref": {
+                "field_name": "output_ref",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "output_ref",
+                "value": "OUT-1"
+              },
+              "run_param": {
+                "field_name": "run_param",
+                "ok": true,
+                "present": true,
+                "resolved": true,
+                "standard_key": "run_param",
+                "value": "seed=1"
+              }
+            },
+            "field_hints": [],
+            "issues": [
+              "dangling_input_ref"
+            ],
+            "missing_elements": [
+              "input_ref"
+            ],
+            "record_id": "M-4",
+            "status": "irreproducible"
+          }
+        ],
+        "registry_keys": {
+          "env_ref": "env_registry",
+          "input_ref": "input_registry"
+        },
+        "repair_suggestions": [
+          {
+            "advice": "核对输入登记，修正引用到已登记的输入 ID，或把缺失的输入补登到输入登记。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-4"
+            ],
+            "hint": "",
+            "issue_type": "dangling_input_ref",
+            "label": "输入 ID 交叉引用悬空（不在输入登记）"
+          },
+          {
+            "advice": "补录运行环境或镜像引用，并与环境登记条目对齐。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-3"
+            ],
+            "hint": "",
+            "issue_type": "missing_env_ref",
+            "label": "缺环境引用"
+          },
+          {
+            "advice": "补录该次运行产生的输出值或结果引用，使结果可被定位。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-2"
+            ],
+            "hint": "",
+            "issue_type": "missing_output_ref",
+            "label": "缺输出或结果"
+          },
+          {
+            "advice": "补录运行参数、随机种子或配置摘要，使他人可用相同设置重跑。",
+            "affected_count": 1,
+            "affected_ids": [
+              "M-3"
+            ],
+            "hint": "",
+            "issue_type": "missing_run_param",
+            "label": "缺运行参数或种子"
+          }
+        ],
+        "slug": "record_integrity_check",
+        "spec_acceptance": "100% 结果记录四要素齐全；缺一项即标记不可复现",
+        "spec_duty": "检查每条结果是否有输入/输出/环境/时间",
+        "statement": "本步仅对结果记录做四要素齐备性、登记解析、交叉引用与 SHA-256 哈希链的如实复核与登记；不修改任何原始记录，不补齐缺失项，不代研究者声明结果已复核通过。完整率与逐条状态均由输入记录真实计算得出。",
+        "step": 64,
+        "summary": {
+          "chain_applicable": false,
+          "checked_records": 4,
+          "completeness_rate": 0.25,
+          "conservation_ok": true,
+          "coverage_rate": 1.0,
+          "criterion": "100% 结果记录四要素齐全；缺一项即标记不可复现；逐条 100% 校验，不以总体比例替代逐条判定",
+          "irreproducible_count": 3,
+          "issue_distribution": {
+            "dangling_input_ref": 1,
+            "missing_env_ref": 1,
+            "missing_output_ref": 1,
+            "missing_run_param": 1
+          },
+          "missing_count_percentiles": {
+            "max": 2,
+            "p25": 0.75,
+            "p50": 1.0,
+            "p75": 1.25
+          },
+          "missing_distribution": {
+            "env_ref": 1,
+            "input_ref": 1,
+            "output_ref": 1,
+            "run_param": 1
+          },
+          "reproducible_count": 1,
+          "total_records": 4
+        },
+        "synthetic": true
+      },
+      "name": "report_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_sha256_is_64_hex",
+      "passed": true
+    },
+    {
+      "actual": "59358142e2c004245add02622142bcbbff2295110851aa669cb4764257399558",
+      "expected": "59358142e2c004245add02622142bcbbff2295110851aa669cb4764257399558",
+      "name": "report_sha256_recompute_stable",
+      "passed": true
+    },
+    {
+      "actual": "59358142e2c004245add02622142bcbbff2295110851aa669cb4764257399558",
+      "expected": "59358142e2c004245add02622142bcbbff2295110851aa669cb4764257399558",
+      "name": "checksum_matches_recompute",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "checksum_detects_mutation",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_has_status_column",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "jsonl_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "M-1",
+        "M-2",
+        "M-3",
+        "M-4"
+      ],
+      "expected": [
+        "M-1",
+        "M-2",
+        "M-3",
+        "M-4"
+      ],
+      "name": "jsonl_ids_match_csv",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "repair_rows_match_suggestions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_four_elements_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_conservation_note",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_record_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_lists_criterion",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "legal_chain_all_reproducible",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "legal_chain_completeness_one",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "legal_chain_broken_zero",
+      "passed": true
+    }
+  ],
+  "passed": 138,
+  "total": 138
+}

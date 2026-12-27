@@ -1,0 +1,254 @@
+{
+  "acceptance_criteria": "补充实验同协议（056）；环境与主实验一致或声明差异；失败同样报告",
+  "artifacts": [
+    "094_supplementary/executions/SE-01.json",
+    "094_supplementary/executions/SE-02.json",
+    "094_supplementary/executions/SE-03.json",
+    "094_supplementary/executions/SE-04.json",
+    "094_supplementary/commitment_closure.csv",
+    "094_ledger.jsonl",
+    "094_supplementary/experiment_summary.json",
+    "094_supplementary/protocol_environment_check.md",
+    "094_supplementary/_index.json",
+    "094_self_test.json",
+    "094_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "目录型产物 094_supplementary 内真实文件 7 个，_index.json 存在=True",
+      "evidence": "094_supplementary",
+      "name": "artifact_directory_with_index",
+      "passed": true
+    },
+    {
+      "detail": "索引登记 7 个文件，逐个重算 SHA-256 一致=True",
+      "evidence": "094_supplementary/_index.json",
+      "name": "index_sha256_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "目录内真实文件 7 个，索引登记 7 个，未登记 []",
+      "evidence": "094_supplementary/_index.json",
+      "name": "every_artifact_file_covered_by_index",
+      "passed": true
+    },
+    {
+      "detail": "承诺 4 条，闭环表登记 4 条，缺失 []",
+      "evidence": "094_supplementary/commitment_closure.csv",
+      "name": "every_commitment_appears_in_closure",
+      "passed": true
+    },
+    {
+      "detail": "闭环表 4 行，状态与复算不一致 []",
+      "evidence": "094_supplementary/commitment_closure.csv",
+      "name": "closure_state_matches_recomputation",
+      "passed": true
+    },
+    {
+      "detail": "执行记录 4 条，判定表登记 4 条；其中失败 1 条、未完成 1 条",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "every_execution_recorded_including_failures",
+      "passed": true
+    },
+    {
+      "detail": "录入失败 1 / 未完成 1；产物登记失败 1 / 未完成 1",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "failed_and_incomplete_counts_match_input",
+      "passed": true
+    },
+    {
+      "detail": "复算失败率 0.250000，产物记录 0.25",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "failure_ratio_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "执行记录 4 条，协议引用不一致或差异未声明 []；已声明差异项 1 个",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "protocol_consistency_verified",
+      "passed": true
+    },
+    {
+      "detail": "环境差异未声明的执行记录 []；已声明环境差异项 0 个",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "environment_consistency_or_declared_difference",
+      "passed": true
+    },
+    {
+      "detail": "指标统计量复算不一致的条目 []；数据点总数 10",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "metric_statistics_recomputed_from_data_points",
+      "passed": true
+    },
+    {
+      "detail": "与主实验基线差值复算不一致的条目 []",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "difference_from_main_baseline_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "录入数据点合计 10，产物汇总记 10",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "aggregated_data_point_total_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "逐实验执行记录文件 4 个，首个文件记录状态 success",
+      "evidence": "094_supplementary/executions",
+      "name": "per_execution_files_match_records",
+      "passed": true
+    },
+    {
+      "detail": "失败/未完成执行 2 条，逐实验文件保留状态与原因=True",
+      "evidence": "094_supplementary/executions",
+      "name": "failed_experiments_keep_status_and_reason",
+      "passed": true
+    },
+    {
+      "detail": "失败/未完成执行 2 条全部出现在报告中=True；失败率 0.2500",
+      "evidence": "094_supplementary/protocol_environment_check.md",
+      "name": "failed_experiments_present_in_report",
+      "passed": true
+    },
+    {
+      "detail": "台账 4 条 / 执行 4 条，链校验=True",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "execution_ledger_hash_chain_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "复算闭环率 1.000000，产物记录 1.000000",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "closure_ratio_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "upstream_093 可用=True；upstream_056 可用=True；不可用时均写明原因，且与磁盘事实一致",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "upstream_availability_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "数据来源标记 SYNTHETIC_SELFTEST，主产物同步声明=True",
+      "evidence": "094_supplementary/experiment_summary.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 201/201 通过",
+      "evidence": "094_self_test.json",
+      "name": "selftest_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "磁盘复算 6 项，一致=True",
+      "evidence": "094_verification.json",
+      "name": "artifacts_recomputed_from_disk_consistent",
+      "passed": true
+    },
+    {
+      "detail": "独立重算执行 4 条、承诺 4 条，一致=True；不一致项 []",
+      "evidence": "094_verification.json",
+      "name": "independent_recomputation_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物 094_supplementary 存在",
+      "evidence": "094_supplementary_experiments/outputs/094_supplementary",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 8",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_056', 'UPSTREAM_STEP_093']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:35+00:00",
+  "metrics": {
+    "blocking_issue_total": 0,
+    "closed_total": 4,
+    "closure_ratio": 1.0,
+    "commitment_total": 4,
+    "data_origins": [
+      {
+        "name": "094_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/094_input.json",
+        "rows": 1,
+        "sha256": "8a3ca23dfc60138ce108c141de09b1571241152189ff82cdb71d238295346710"
+      },
+      {
+        "name": "upstream_093",
+        "origin": "UPSTREAM_STEP_093",
+        "path": "093_response_letter_v1/outputs/093_response_v1.md",
+        "rows": 1,
+        "sha256": "2dddbcd76631d84f00476739cfb870fc0a28656365431a4f504981fab8154343"
+      },
+      {
+        "name": "upstream_056",
+        "origin": "UPSTREAM_STEP_056",
+        "path": "056_experiment_protocol/outputs/056_protocol.md",
+        "rows": 1,
+        "sha256": "aa6621acea54d2ca2b1bc77a6eba750960291c78df33d345cdea273e86dabb39"
+      }
+    ],
+    "data_point_total": 10,
+    "environment_consistency_ratio": 1.0,
+    "environment_consistent_total": 4,
+    "environment_declared_difference_total": 0,
+    "execution_total": 4,
+    "failed_total": 1,
+    "failure_ratio": 0.25,
+    "fingerprint": "1374c6da76a2c0b679adea0ed89d6decf80b5ec8d5619ef7766fbd3beff4eaac",
+    "incomplete_total": 1,
+    "index_file_count": 7,
+    "index_hash_ok": true,
+    "mode": "selftest",
+    "open_total": 0,
+    "protocol_consistency_ratio": 1.0,
+    "protocol_consistent_total": 4,
+    "protocol_declared_difference_total": 1,
+    "self_test_passed": 201,
+    "self_test_total": 201,
+    "success_total": 2,
+    "upstream_commitment_available": true,
+    "upstream_protocol_available": true,
+    "warning_issue_total": 2
+  },
+  "mode": "selftest",
+  "note": "补充实验只做承诺闭环核对、协议/环境一致性判定、指标复算与失败登记：没有代替研究者跑实验、没有伪造实验读数、没有隐藏失败；每条执行记录的状态、一致性判定与统计量均可由录入的数据点逐条复算。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "supplementary_experiments",
+  "started_at": "2026-12-27T04:27:33+00:00",
+  "step": 94
+}

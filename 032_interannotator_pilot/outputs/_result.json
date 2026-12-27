@@ -1,0 +1,250 @@
+{
+  "acceptance_criteria": "kappa 达标（领域惯例，如 >=0.7）或不达标有修订计划",
+  "artifacts": [
+    "032_kappa.json",
+    "032_kappa_report.md",
+    "032_summary.txt",
+    "032_confusion.csv",
+    "032_weights.csv",
+    "032_disagreements.jsonl",
+    "032_self_test.json",
+    "032_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物可解析且步骤编号/标识正确",
+      "evidence": "032_kappa.json",
+      "name": "main_artifact_readable",
+      "passed": true
+    },
+    {
+      "detail": "产物内保留 37 条原始标注供独立复算",
+      "evidence": "032_kappa.json",
+      "name": "raw_items_present_for_recompute",
+      "passed": true
+    },
+    {
+      "detail": "独立复算 kappa=0.622642，产物记录 0.622642",
+      "evidence": "032_kappa.json",
+      "name": "cohen_recomputed_matches_artifact",
+      "passed": true
+    },
+    {
+      "detail": "po=0.722222, pe=0.263889 与 (po-pe)/(1-pe) 自洽",
+      "evidence": "032_kappa.json",
+      "name": "cohen_po_pe_consistent",
+      "passed": true
+    },
+    {
+      "detail": "kappa 处于 [-1,1]：0.622642",
+      "evidence": "032_kappa.json",
+      "name": "cohen_in_valid_range",
+      "passed": true
+    },
+    {
+      "detail": "行和 [11, 10, 9, 6] 列和 [12, 9, 10, 5] 总数 36",
+      "evidence": "032_confusion.csv",
+      "name": "marginals_consistent",
+      "passed": true
+    },
+    {
+      "detail": "线性 0.623529 / 二次 0.632153 复算一致",
+      "evidence": "032_weights.csv",
+      "name": "weighted_kappas_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "分歧权重形式与相似权重形式互相校验通过",
+      "evidence": "032_kappa.json",
+      "name": "weighted_two_forms_agree",
+      "passed": true
+    },
+    {
+      "detail": "标注者不足 3 人，按设计不计算 Fleiss kappa",
+      "evidence": "032_kappa.json",
+      "name": "fleiss_components_consistent",
+      "passed": true
+    },
+    {
+      "detail": "alpha 由 Do=0.277778 / De=0.745696 复算一致",
+      "evidence": "032_kappa.json",
+      "name": "krippendorff_recomputed_from_do_de",
+      "passed": true
+    },
+    {
+      "detail": "百分比一致率 0.722222 等于对角线比例",
+      "evidence": "032_confusion.csv",
+      "name": "percent_agreement_matches_diagonal",
+      "passed": true
+    },
+    {
+      "detail": "逐标签 kappa 共 4 项，均与类别数一致",
+      "evidence": "032_confusion.csv",
+      "name": "per_label_complete_and_valid",
+      "passed": true
+    },
+    {
+      "detail": "SE=0.102953，Wald CI [0.420858, 0.824425]",
+      "evidence": "032_kappa.json",
+      "name": "se_and_wald_ci_valid",
+      "passed": true
+    },
+    {
+      "detail": "delta-method 标准误独立复算一致",
+      "evidence": "032_kappa.json",
+      "name": "se_recomputed_matches_artifact",
+      "passed": true
+    },
+    {
+      "detail": "固定种子 20293403 重抽 2000 次，百分位 CI 复算一致",
+      "evidence": "032_kappa.json",
+      "name": "bootstrap_ci_deterministic",
+      "passed": true
+    },
+    {
+      "detail": "bootstrap CI [0.397485, 0.812500] 覆盖点估计",
+      "evidence": "032_kappa.json",
+      "name": "bootstrap_ci_contains_point",
+      "passed": true
+    },
+    {
+      "detail": "阈值 0.7000，来源 input:target_kappa",
+      "evidence": "032_kappa.json",
+      "name": "threshold_recorded_and_valid",
+      "passed": true
+    },
+    {
+      "detail": "判定 met_target=False，比较 0.622642 vs 0.700000",
+      "evidence": "032_kappa.json",
+      "name": "decision_consistent_with_threshold",
+      "passed": true
+    },
+    {
+      "detail": "未达标：3 条动作绑定 3 个低一致标签，校验问题 0 条",
+      "evidence": "032_kappa.json",
+      "name": "revision_plan_binding_valid",
+      "passed": true
+    },
+    {
+      "detail": "每条修订证据均指向真实存在的分歧单元",
+      "evidence": "032_disagreements.jsonl",
+      "name": "revision_evidence_closed_loop",
+      "passed": true
+    },
+    {
+      "detail": "显式缺失 1 个，逐条清点 1 个",
+      "evidence": "032_kappa.json",
+      "name": "missing_values_explicitly_accounted",
+      "passed": true
+    },
+    {
+      "detail": "不完整配对 1 条已如实记录",
+      "evidence": "032_kappa.json",
+      "name": "dropped_pairs_recorded",
+      "passed": true
+    },
+    {
+      "detail": "7 个辅助产物齐全且 CSV/JSONL 可解析：混淆 28 行 / 权重 16 行",
+      "evidence": "032_confusion.csv",
+      "name": "multiformat_artifacts_parseable",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 128/128 通过",
+      "evidence": "032_self_test.json",
+      "name": "self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "独立复算记录全部通过",
+      "evidence": "032_verification.json",
+      "name": "verification_recompute_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含 kappa 数值与原始验收标准",
+      "evidence": "032_kappa_report.md",
+      "name": "report_contains_all_key_values",
+      "passed": true
+    },
+    {
+      "detail": "主产物 032_kappa.json 存在",
+      "evidence": "032_interannotator_pilot/outputs/032_kappa.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 26 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_031']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:22+00:00",
+  "metrics": {
+    "cohen_kappa": 0.6226415094339622,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "032_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/032_input.json",
+        "rows": 1,
+        "sha256": "1acf5a821e61df6ddc5c6271596c0de654f96ef755a1ea7130af077fa5ef53eb"
+      },
+      {
+        "name": "upstream_031",
+        "origin": "UPSTREAM_STEP_031",
+        "path": "031_annotation_protocol_v1/outputs/031_annotation_v1.md",
+        "rows": 1,
+        "sha256": "216f80304b92705884b4229b63344c2c45775eebd10015d00ea9c9257c642e3e"
+      }
+    ],
+    "fleiss_kappa": null,
+    "krippendorff_alpha": 0.6274921301154249,
+    "low_agreement_labels": [
+      "cohesive_failure",
+      "interfacial_failure",
+      "mixed_failure"
+    ],
+    "met_target": false,
+    "mode": "real",
+    "n_items": 37,
+    "n_missing": 1,
+    "percent_agreement": 0.7222222222222222,
+    "self_test_passed": 128,
+    "self_test_total": 128,
+    "target_kappa": 0.7,
+    "upstream_031_available": true,
+    "weighted_linear_kappa": 0.6235294117647059,
+    "weighted_quadratic_kappa": 0.6321525885558583
+  },
+  "mode": "real",
+  "note": "一致性统计由纯标准库真实计算；达标判定基于输入/配置阈值，未达标时校验修订计划与低一致标签绑定；结论待人工复核",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "interannotator_pilot",
+  "started_at": "2026-12-27T04:37:21+00:00",
+  "step": 32
+}

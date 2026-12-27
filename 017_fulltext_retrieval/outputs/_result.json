@@ -1,0 +1,225 @@
+{
+  "acceptance_criteria": "未获取每篇记录原因（付费/无电子版/语言）；获取率透明报告",
+  "artifacts": [
+    "017_fulltexts/_index.json",
+    "017_fulltext_manifest.json",
+    "017_fulltext_records.csv",
+    "017_fulltext_records.jsonl",
+    "017_fulltext_report.md",
+    "017_self_test.json",
+    "017_verification.json",
+    "017_fulltexts/P03.md",
+    "017_fulltexts/P06.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "目录内真实全文文件 2 个，要求 >= 2",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "artifact_dir_has_min_files",
+      "passed": true
+    },
+    {
+      "detail": "清单文件 2 / 磁盘文件 2",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "index_lists_every_disk_file",
+      "passed": true
+    },
+    {
+      "detail": "清单每项 SHA-256 与磁盘字节重算一致",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "index_sha256_matches_disk",
+      "passed": true
+    },
+    {
+      "detail": "清单每项字节大小与磁盘 st_size 一致",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "index_size_matches_disk",
+      "passed": true
+    },
+    {
+      "detail": "清单内每个文件 verified 均为真",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "index_all_entries_verified",
+      "passed": true
+    },
+    {
+      "detail": "digest_of_digests 与清单单项哈希聚合重算一致",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "index_digest_of_digests_consistent",
+      "passed": true
+    },
+    {
+      "detail": "台账记录 12 / 输入 12",
+      "evidence": "017_fulltext_manifest.json",
+      "name": "manifest_record_count_conserved",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行 12 / 记录 12",
+      "evidence": "017_fulltext_records.csv",
+      "name": "csv_row_count_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行 12 / 记录 12",
+      "evidence": "017_fulltext_records.jsonl",
+      "name": "jsonl_row_count_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "2/2 已获取篇目具备校验通过的全文文件",
+      "evidence": "017_fulltexts/_index.json",
+      "name": "acquired_records_have_verified_file",
+      "passed": true
+    },
+    {
+      "detail": "10/10 非已获取篇目登记了合法原因",
+      "evidence": "017_fulltext_records.csv",
+      "name": "missing_reason_required_for_non_acquired",
+      "passed": true
+    },
+    {
+      "detail": "全部篇目状态属于四态枚举",
+      "evidence": "017_fulltext_manifest.json",
+      "name": "status_enum_all_valid",
+      "passed": true
+    },
+    {
+      "detail": "状态机禁止无依据跳转，且不可获取篇目未附全文",
+      "evidence": "017_verification.json",
+      "name": "no_unjustified_unobtainable_to_acquired",
+      "passed": true
+    },
+    {
+      "detail": "全部篇目状态路径通过合法性复算",
+      "evidence": "017_fulltext_manifest.json",
+      "name": "status_paths_all_legal",
+      "passed": true
+    },
+    {
+      "detail": "产物重复组 0 / 重算 0",
+      "evidence": "017_fulltext_manifest.json",
+      "name": "duplicate_detection_consistent",
+      "passed": true
+    },
+    {
+      "detail": "记录数、引用文件、磁盘文件、校验通过数守恒",
+      "evidence": "017_verification.json",
+      "name": "manifest_conservation_holds",
+      "passed": true
+    },
+    {
+      "detail": "产物获取率与逐篇重算一致",
+      "evidence": "017_verification.json",
+      "name": "acquisition_rate_matches_recompute",
+      "passed": true
+    },
+    {
+      "detail": "产物应获取覆盖率与逐篇重算一致",
+      "evidence": "017_verification.json",
+      "name": "coverage_matches_recompute",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 93/93 通过",
+      "evidence": "017_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部篇目编号",
+      "evidence": "017_fulltext_report.md",
+      "name": "report_contains_all_record_ids",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "017_fulltext_report.md",
+      "name": "report_restates_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "逐篇记录 to_dict/from_dict 往返一致",
+      "evidence": "017_fulltext_manifest.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "阻塞级问题 0 条",
+      "evidence": "017_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "主产物 017_fulltexts 存在",
+      "evidence": "017_fulltext_retrieval/outputs/017_fulltexts",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 3",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:00:53+00:00",
+  "metrics": {
+    "acquired_count": 2,
+    "acquisition_rate": 0.166667,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "017_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/017_input.json",
+        "rows": 1,
+        "sha256": "9092f11e4710bdd0cccaad74313b287632adafb5a53be46e5e018ee9311fa6f1"
+      }
+    ],
+    "duplicate_group_count": 0,
+    "eligible_coverage": 0.166667,
+    "index_file_count": 2,
+    "manifest_conserved": true,
+    "mode": "real",
+    "record_count": 12,
+    "schema_issue_count": 0,
+    "self_test_passed": 93,
+    "self_test_total": 93,
+    "verified_file_count": 2
+  },
+  "mode": "real",
+  "note": "全文正文、获取状态与缺失原因均来自输入材料；程序只做写出、字节级登记、状态机与守恒校验，不代写研究内容或替人判定不可获取",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "fulltext_retrieval",
+  "started_at": "2026-12-27T05:00:53+00:00",
+  "step": 17
+}

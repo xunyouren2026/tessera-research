@@ -1,0 +1,1084 @@
+{
+  "cases": [
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_text_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_sorted",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.6667,
+      "expected": 0.6667,
+      "name": "normalized_similarity_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_prefix_reward",
+      "passed": true
+    },
+    {
+      "actual": 0.3333,
+      "expected": 0.3333,
+      "name": "token_jaccard_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta"
+      ],
+      "expected": [
+        "alpha",
+        "beta"
+      ],
+      "name": "token_set_latin",
+      "passed": true
+    },
+    {
+      "actual": [
+        "乙",
+        "甲"
+      ],
+      "expected": [
+        "乙",
+        "甲"
+      ],
+      "name": "token_set_cjk_single_chars",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "q1a",
+      "expected": "q1a",
+      "name": "compact_text_removes_spaces",
+      "passed": true
+    },
+    {
+      "actual": "1 2 method control",
+      "expected": "1 2 method control",
+      "name": "normalize_title_strips_punctuation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_true_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_default",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "as_int_from_text",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "as_int_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "as_text_list_from_string",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "name": "as_text_list_dedup",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 0.3333,
+      "expected": 0.3333,
+      "name": "round_thirds",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "timestamp_hour",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_has_timezone",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "timestamp_utc_conversion",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "timestamp_date_only",
+      "passed": true
+    },
+    {
+      "actual": "ValueError",
+      "expected": "ValueError",
+      "name": "timestamp_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": "2",
+      "expected": "2",
+      "name": "version_parses_trailing_zero",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        0,
+        1
+      ],
+      "expected": [
+        2,
+        0,
+        1
+      ],
+      "name": "version_parses_patch",
+      "passed": true
+    },
+    {
+      "actual": [
+        3
+      ],
+      "expected": [
+        3
+      ],
+      "name": "version_parses_plain",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "version_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "version_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": {
+        "addresses_question_ids": [
+          "Q1"
+        ],
+        "body": "本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。",
+        "body_chars": 44,
+        "body_sha256": "f9636bfa50aa5ef3d61a4d1934b8ad1ba61f6d62321f7c9e656d54030b61beb8",
+        "number": "1",
+        "order": 1,
+        "section_id": "C1",
+        "title": "合成第一章 登记口径"
+      },
+      "expected": {
+        "addresses_question_ids": [
+          "Q1"
+        ],
+        "body": "本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。",
+        "body_chars": 44,
+        "body_sha256": "f9636bfa50aa5ef3d61a4d1934b8ad1ba61f6d62321f7c9e656d54030b61beb8",
+        "number": "1",
+        "order": 1,
+        "section_id": "C1",
+        "title": "合成第一章 登记口径"
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "name": "thesis_version_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answer": "合成答复一：登记口径已按冻结协议固化",
+        "answer_chars": 18,
+        "asked_at": "2026-11-16T14:10:00+08:00",
+        "decision": "revise",
+        "judge_id": "J1",
+        "not_revise_reason": "",
+        "opinion_type": "methodology",
+        "opinion_type_label": "方法",
+        "question_id": "Q-01",
+        "related_chapters": [
+          "C1"
+        ],
+        "requirement": "在第一章补充登记口径的可复算说明",
+        "text": "合成提问一：登记口径如何复算？",
+        "text_chars": 15,
+        "text_sha256": "ffaf97aa11a4e1af297add043873b9728245a2fd374e46b843e4a8828894c4f0"
+      },
+      "expected": {
+        "answer": "合成答复一：登记口径已按冻结协议固化",
+        "answer_chars": 18,
+        "asked_at": "2026-11-16T14:10:00+08:00",
+        "decision": "revise",
+        "judge_id": "J1",
+        "not_revise_reason": "",
+        "opinion_type": "methodology",
+        "opinion_type_label": "方法",
+        "question_id": "Q-01",
+        "related_chapters": [
+          "C1"
+        ],
+        "requirement": "在第一章补充登记口径的可复算说明",
+        "text": "合成提问一：登记口径如何复算？",
+        "text_chars": 15,
+        "text_sha256": "ffaf97aa11a4e1af297add043873b9728245a2fd374e46b843e4a8828894c4f0"
+      },
+      "name": "question_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor": "登记口径已按冻结协议固化",
+        "anchor_sha256": "96bb667bf86da6e7305fdc259c13b55546e3f622e5994c1576151788f83d62ff",
+        "change_summary": "合成修改一：在第一章补入登记口径说明",
+        "question_id": "Q-01",
+        "requirement": "在第一章补充登记口径的可复算说明",
+        "revised_at": "2026-11-16T16:00:00+08:00",
+        "revision_id": "R-01",
+        "section_id": "C1"
+      },
+      "expected": {
+        "anchor": "登记口径已按冻结协议固化",
+        "anchor_sha256": "96bb667bf86da6e7305fdc259c13b55546e3f622e5994c1576151788f83d62ff",
+        "change_summary": "合成修改一：在第一章补入登记口径说明",
+        "question_id": "Q-01",
+        "requirement": "在第一章补充登记口径的可复算说明",
+        "revised_at": "2026-11-16T16:00:00+08:00",
+        "revision_id": "R-01",
+        "section_id": "C1"
+      },
+      "name": "revision_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor": "登记口径已按冻结协议固化",
+        "anchor_sha256": "96bb667bf86da6e7305fdc259c13b55546e3f622e5994c1576151788f83d62ff",
+        "disposition": "absorbed",
+        "disposition_label": "已在终稿消化",
+        "leftover_id": "L-01",
+        "note": "合成处置一：并入第一章登记口径说明",
+        "section_id": "C1",
+        "source": "099_mock_defense",
+        "source_question_id": "Q-01",
+        "summary": "合成遗留一：登记口径的复算示例需补齐"
+      },
+      "expected": {
+        "anchor": "登记口径已按冻结协议固化",
+        "anchor_sha256": "96bb667bf86da6e7305fdc259c13b55546e3f622e5994c1576151788f83d62ff",
+        "disposition": "absorbed",
+        "disposition_label": "已在终稿消化",
+        "leftover_id": "L-01",
+        "note": "合成处置一：并入第一章登记口径说明",
+        "section_id": "C1",
+        "source": "099_mock_defense",
+        "source_question_id": "Q-01",
+        "summary": "合成遗留一：登记口径的复算示例需补齐"
+      },
+      "name": "leftover_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "manuscript_number": "SYNTH-THESIS-0001",
+        "operator": "合成提交人",
+        "receipt_note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+        "status": "submitted",
+        "submitted_at": "2026-11-16T21:00:00+08:00",
+        "system": "合成学位系统",
+        "system_ref": "SYNTH-SYS-0001",
+        "version": "2",
+        "version_raw": "v2.0"
+      },
+      "expected": {
+        "manuscript_number": "SYNTH-THESIS-0001",
+        "operator": "合成提交人",
+        "receipt_note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+        "status": "submitted",
+        "submitted_at": "2026-11-16T21:00:00+08:00",
+        "system": "合成学位系统",
+        "system_ref": "SYNTH-SYS-0001",
+        "version": "2",
+        "version_raw": "v2.0"
+      },
+      "name": "submission_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "manuscript_number": "SYNTH-THESIS-0000",
+        "note": "合成历史提交一：初稿",
+        "submitted_at": "2026-06-15T10:00:00+08:00",
+        "version": "1",
+        "version_raw": "v1.0"
+      },
+      "expected": {
+        "manuscript_number": "SYNTH-THESIS-0000",
+        "note": "合成历史提交一：初稿",
+        "submitted_at": "2026-06-15T10:00:00+08:00",
+        "version": "1",
+        "version_raw": "v1.0"
+      },
+      "name": "prior_submission_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "content": "1 合成第一章 登记口径\n本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。\n\n2 合成第二章 对照设置\n本章说明合成研究的对照设置与偏差控制。受限因素已在第二章说明，替代证据一并登记。\n\n3 合成第三章 适用范围\n本章说明合成研究的适用范围与局限。方向相反读数已逐条登记方向性读数及其处理方式。",
+        "content_chars": 167,
+        "content_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+        "name": "100_final_thesis_body.md",
+        "role": "final_thesis_body",
+        "sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+        "size_bytes": 469
+      },
+      "expected": {
+        "content": "1 合成第一章 登记口径\n本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。\n\n2 合成第二章 对照设置\n本章说明合成研究的对照设置与偏差控制。受限因素已在第二章说明，替代证据一并登记。\n\n3 合成第三章 适用范围\n本章说明合成研究的适用范围与局限。方向相反读数已逐条登记方向性读数及其处理方式。",
+        "content_chars": 167,
+        "content_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+        "name": "100_final_thesis_body.md",
+        "role": "final_thesis_body",
+        "sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+        "size_bytes": 469
+      },
+      "name": "file_entry_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "judge_id": "J1",
+        "name": "合成评委甲",
+        "role": "主席"
+      },
+      "expected": {
+        "judge_id": "J1",
+        "name": "合成评委甲",
+        "role": "主席"
+      },
+      "name": "panel_member_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "FinalDefenseSchemaError",
+      "expected": "FinalDefenseSchemaError",
+      "name": "parse_input_rejects_non_mapping",
+      "passed": true
+    },
+    {
+      "actual": "CommitteeRecordError",
+      "expected": "CommitteeRecordError",
+      "name": "parse_input_rejects_duplicate_question_id",
+      "passed": true
+    },
+    {
+      "actual": "CommitteeRecordError",
+      "expected": "CommitteeRecordError",
+      "name": "parse_input_rejects_empty_questions",
+      "passed": true
+    },
+    {
+      "actual": "CommitteeRecordError",
+      "expected": "CommitteeRecordError",
+      "name": "parse_input_requires_minutes_total",
+      "passed": true
+    },
+    {
+      "actual": "RevisionClosureError",
+      "expected": "RevisionClosureError",
+      "name": "parse_input_requires_revision_anchor",
+      "passed": true
+    },
+    {
+      "actual": "ThesisStructureError",
+      "expected": "ThesisStructureError",
+      "name": "parse_input_rejects_duplicate_section",
+      "passed": true
+    },
+    {
+      "actual": "ManifestConsistencyError",
+      "expected": "ManifestConsistencyError",
+      "name": "parse_input_requires_manifest_content",
+      "passed": true
+    },
+    {
+      "actual": "ManifestConsistencyError",
+      "expected": "ManifestConsistencyError",
+      "name": "parse_input_requires_manifest_role",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "parse_input_rejects_bad_version",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "ledger_row_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "ledger_closed_total",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "ledger_no_issue",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R-01"
+      ],
+      "expected": [
+        "R-01"
+      ],
+      "name": "ledger_revision_link",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "coverage_difference_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_consistent",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "coverage_detects_missing",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_missing_not_consistent",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "coverage_detects_extra",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "ledger_not_revise_without_reason_pending",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "ledger_not_revise_without_reason_issue",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "ledger_revise_without_revision_invalid",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "ledger_missing_answer_downgraded",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "ledger_unknown_judge_issue",
+      "passed": true
+    },
+    {
+      "actual": "matched_section_id",
+      "expected": "matched_section_id",
+      "name": "locate_by_section_id",
+      "passed": true
+    },
+    {
+      "actual": "matched_section_number",
+      "expected": "matched_section_number",
+      "name": "locate_by_section_number",
+      "passed": true
+    },
+    {
+      "actual": "matched_section_title",
+      "expected": "matched_section_title",
+      "name": "locate_by_section_title",
+      "passed": true
+    },
+    {
+      "actual": "matched_anchor_text",
+      "expected": "matched_anchor_text",
+      "name": "locate_by_anchor_text",
+      "passed": true
+    },
+    {
+      "actual": "unmatched",
+      "expected": "unmatched",
+      "name": "locate_unmatched",
+      "passed": true
+    },
+    {
+      "actual": "empty_anchor",
+      "expected": "empty_anchor",
+      "name": "locate_empty_anchor",
+      "passed": true
+    },
+    {
+      "actual": "C2",
+      "expected": "C2",
+      "name": "locate_returns_section_id",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "revision_closure_all_closed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "revision_closure_count",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "revision_dangling_question_invalid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "revision_dangling_question_flag",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "leftover_all_closed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "leftover_closed_count",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "leftover_deferred_pending",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "leftover_unplaced_invalid",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "leftover_unplaced_issue",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "leftover_without_disposition_invalid",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-05"
+      ],
+      "expected": [
+        "Q-05"
+      ],
+      "name": "upstream_cross_detects_unregistered",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_cross_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "archive_status_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_version_monotonic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_not_before_defense",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_not_before_finalization",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_number_unique",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_detects_version_rollback",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "archive_rollback_status_invalid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_detects_time_inversion",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_detects_duplicate_number",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "archive_missing_fields_pending",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_missing_fields_listed",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "chain_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_consistent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "chain_detects_tampering",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "name": "chain_detects_tampering_seq",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_all_match",
+      "passed": true
+    },
+    {
+      "actual": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "expected": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "name": "manifest_recomputed_equals_declared",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "manifest_detects_bad_digest",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_cross_consistent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "manifest_cross_detects_missing_anchor",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_header_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_eof_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_offsets_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_offsets_match_scan",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_startxref_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_matches",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pdf_page_count_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_xref_equals_offsets",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_scan_equals_offsets",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_extract_text_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_stream_length_consistent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_detects_broken_offset",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_detects_broken_offset_scan",
+      "passed": true
+    },
+    {
+      "actual": "合成 text",
+      "expected": "合成 text",
+      "name": "ascii_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)c\\\\d",
+      "expected": "a\\(b\\)c\\\\d",
+      "name": "pdf_escape_parentheses",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wrap_respects_width",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wrap_keeps_marker_intact",
+      "passed": true
+    },
+    {
+      "actual": "archived",
+      "expected": "archived",
+      "name": "bundle_archived",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bundle_no_issue",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bundle_question_closed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_revision_closed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_leftover_closed",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "bundle_detects_question_difference",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_difference_total",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "bundle_detects_unlocated_revision",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "bundle_detects_time_inversion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_question_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_offline_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_chapter_body",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "receipt_contains_archive_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "receipt_contains_pending_statement",
+      "passed": true
+    },
+    {
+      "actual": "[U+6807][U+9898]",
+      "expected": "[U+6807][U+9898]",
+      "name": "pdf_line_needle_strips_marker",
+      "passed": true
+    },
+    {
+      "actual": "[U+6B63][U+6587][U+4E00][U+884C]",
+      "expected": "[U+6B63][U+6587][U+4E00][U+884C]",
+      "name": "pdf_line_needle_keeps_body",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "json_contains_all_ledger_rows",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "archive_json_chain_length",
+      "passed": true
+    }
+  ],
+  "failed": [],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "passed": 144,
+  "slug": "final_defense",
+  "step": 100,
+  "total": 144
+}

@@ -1,0 +1,919 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "sensitivity_study",
+      "expected": "sensitivity_study",
+      "name": "spec_slug",
+      "passed": true
+    },
+    {
+      "actual": "061_sensitivity.json",
+      "expected": "061_sensitivity.json",
+      "name": "spec_artifact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_duty_contains_keyword",
+      "passed": true
+    },
+    {
+      "actual": 61,
+      "expected": 61,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "A_b_c.d",
+      "expected": "A_b_c.d",
+      "name": "safe_slug",
+      "passed": true
+    },
+    {
+      "actual": "unnamed",
+      "expected": "unnamed",
+      "name": "safe_slug_empty",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-14T12:00:00+00:00",
+      "expected": "2026-11-14T12:00:00+00:00",
+      "name": "parse_iso_utc",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-14T12:00:00+00:00",
+      "expected": "2026-11-14T12:00:00+00:00",
+      "name": "parse_iso_z",
+      "passed": true
+    },
+    {
+      "actual": 273600.0,
+      "expected": 273600.0,
+      "name": "timestamp_gap",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_iso_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.024997826108223875,
+      "expected": 0.0249979,
+      "name": "normal_cdf_neg_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.04999565221644775,
+      "expected": 0.0499958,
+      "name": "two_sided_p_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.049999826755250165,
+      "expected": 0.05,
+      "name": "chi2_sf_df1",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "sigmoid_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.8807970779778823,
+      "expected": 0.8807971,
+      "name": "sigmoid_two",
+      "passed": true
+    },
+    {
+      "actual": 9.999999717180685e-10,
+      "expected": 0.0,
+      "name": "erf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.8427006897475899,
+      "expected": 0.8427008,
+      "name": "erf_one",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clamp_high",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "clamp_low",
+      "passed": true
+    },
+    {
+      "actual": 0.7,
+      "expected": 0.7,
+      "name": "coerce_finite_str",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_finite_nan_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_finite_bool_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "levenshtein_flaw",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "arithmetic_mean",
+      "passed": true
+    },
+    {
+      "actual": 2.138089935299395,
+      "expected": 2.1380899,
+      "name": "sample_stdev",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "sample_stdev_single",
+      "passed": true
+    },
+    {
+      "actual": 0.42761798000000006,
+      "expected": 0.427618,
+      "name": "cv_value",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cv_zero_mean",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "relative_change_pos",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "relative_change_zero_base",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        0,
+        1.0,
+        0.31731052766472745
+      ],
+      "expected": [
+        1,
+        0,
+        1.0,
+        0.31731052766472745
+      ],
+      "name": "mcnemar_case",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "expected": [
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "name": "mcnemar_no_discordance",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5.0,
+      "name": "binomial_z",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "binomial_p_small",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "null_reference_majority",
+      "passed": true
+    },
+    {
+      "actual": 0.6,
+      "expected": 0.6,
+      "name": "null_reference_numeric",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "confusion_counts",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "metric_accuracy",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "metric_f1",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "metric_balanced_accuracy",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_unknown_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "expected": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "name": "auxiliary_prf",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_sorted",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "036b898f9248c0e83d645e262473d1d93b3085400b881ff658928b81ca06de91",
+      "expected": "036b898f9248c0e83d645e262473d1d93b3085400b881ff658928b81ca06de91",
+      "name": "sha256_obj_stable",
+      "passed": true
+    },
+    {
+      "actual": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "expected": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "name": "sha256_obj_order_independent",
+      "passed": true
+    },
+    {
+      "actual": 1815075702,
+      "expected": 1815075702,
+      "name": "derive_seed_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "derive_seed_varies",
+      "passed": true
+    },
+    {
+      "actual": "baseline",
+      "expected": "baseline",
+      "name": "classify_status_baseline",
+      "passed": true
+    },
+    {
+      "actual": "improved",
+      "expected": "improved",
+      "name": "classify_status_improved",
+      "passed": true
+    },
+    {
+      "actual": "degraded",
+      "expected": "degraded",
+      "name": "classify_status_degraded",
+      "passed": true
+    },
+    {
+      "actual": "stable",
+      "expected": "stable",
+      "name": "classify_status_stable",
+      "passed": true
+    },
+    {
+      "actual": "flat",
+      "expected": "flat",
+      "name": "classify_direction_flat",
+      "passed": true
+    },
+    {
+      "actual": "increase",
+      "expected": "increase",
+      "name": "classify_direction_increase",
+      "passed": true
+    },
+    {
+      "actual": "decrease",
+      "expected": "decrease",
+      "name": "classify_direction_decrease",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_DimensionDecl",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_VariantConfig",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_VariantSpec",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_EvalCore",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_MetricReport",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_ConclusionFlip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_RunRecord",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_RobustnessSummary",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_SensitivityDataset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_out_of_bounds_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_duplicate_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_bad_kind_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_bad_baseline_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grid_bad_id_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predecl_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predecl_gap_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predecl_late_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "D1"
+      ],
+      "expected": [
+        "D1"
+      ],
+      "name": "guard_declared_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "guard_undeclared_raises",
+      "passed": true
+    },
+    {
+      "actual": "807f154a065e017d7db999862d6213cd88ce32c78f5798cfbc14b218e01a5627",
+      "expected": "807f154a065e017d7db999862d6213cd88ce32c78f5798cfbc14b218e01a5627",
+      "name": "freeze_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "freeze_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "freeze_changes_with_grid",
+      "passed": true
+    },
+    {
+      "actual": "807f154a065e017d7db999862d6213cd88ce32c78f5798cfbc14b218e01a5627",
+      "expected": "807f154a065e017d7db999862d6213cd88ce32c78f5798cfbc14b218e01a5627",
+      "name": "freeze_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "cartesian_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "feature_weight",
+        "threshold"
+      ],
+      "expected": [
+        "feature_weight",
+        "threshold"
+      ],
+      "name": "cartesian_first_keys",
+      "passed": true
+    },
+    {
+      "actual": "28c83319269c45a1b58d12624e42fb3b0a95b3d1ba42b59b5a2e769a66177fbc",
+      "expected": "28c83319269c45a1b58d12624e42fb3b0a95b3d1ba42b59b5a2e769a66177fbc",
+      "name": "variant_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "variant_fingerprint_varies",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedupe_variants",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.85,
+        0.7,
+        0.55,
+        0.45,
+        0.15,
+        0.3,
+        0.42,
+        0.58
+      ],
+      "expected": [
+        0.85,
+        0.7,
+        0.55,
+        0.45,
+        0.15,
+        0.3,
+        0.42,
+        0.58
+      ],
+      "name": "noised_scores_zero_sigma",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.8389955460451879,
+        0.7075823665395696,
+        0.556538545731901,
+        0.4636279699459019,
+        0.15094341523698143,
+        0.284818290248514,
+        0.3974639796889398,
+        0.6003597638933175
+      ],
+      "expected": [
+        0.8389955460451879,
+        0.7075823665395696,
+        0.556538545731901,
+        0.4636279699459019,
+        0.15094341523698143,
+        0.284818290248514,
+        0.3974639796889398,
+        0.6003597638933175
+      ],
+      "name": "noised_scores_deterministic",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "eval_sample_size",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_metric_in_unit_interval",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_config_changes_metric",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.5,
+        1.0
+      ],
+      "expected": [
+        0.5,
+        1.0
+      ],
+      "name": "bootstrap_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bootstrap_ordered",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "chain_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_verify",
+      "passed": true
+    },
+    {
+      "actual": "34c287bec149a51d94390784825639c5296f096db9be2923516cfc5e154215a3",
+      "expected": "34c287bec149a51d94390784825639c5296f096db9be2923516cfc5e154215a3",
+      "name": "chain_head",
+      "passed": true
+    },
+    {
+      "actual": "GEN",
+      "expected": "GEN",
+      "name": "chain_genesis",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "chain_tamper_detected",
+      "passed": true
+    },
+    {
+      "actual": "34c287bec149a51d94390784825639c5296f096db9be2923516cfc5e154215a3",
+      "expected": "34c287bec149a51d94390784825639c5296f096db9be2923516cfc5e154215a3",
+      "name": "chain_rebuild_head_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_conserved",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "mini_expected_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "mini_unique_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "mini_n_reports",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_all_values_in_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_predecl_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_chain_verified",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_recomputation_verified",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_flips_have_thresholds",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_robustness_range_nonnegative",
+      "passed": true
+    },
+    {
+      "actual": "baseline",
+      "expected": "baseline",
+      "name": "mini_baseline_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_baseline_delta_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_outcome_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_payload_recompute_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_payload_freeze_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_payload_chain_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_flip_ids_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_flip_count_consistent",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_fields",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_jsonl_records",
+      "passed": true
+    },
+    {
+      "actual": 17,
+      "expected": 17,
+      "name": "render_summary_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_contains_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_contains_freeze_fp",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_contains_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_contains_chain_head",
+      "passed": true
+    },
+    {
+      "actual": 133,
+      "expected": 133,
+      "name": "selftest_payload_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_recompute_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_flip_thresholds",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_fieldnames_constant",
+      "passed": true
+    }
+  ],
+  "passed": 137,
+  "total": 137
+}

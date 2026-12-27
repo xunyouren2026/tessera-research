@@ -1,0 +1,57 @@
+{
+  "blocked_leaks": 2,
+  "canonical_sha256": "f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885",
+  "category_counts": {
+    "adversarial": 3,
+    "boundary": 5,
+    "typical": 8
+  },
+  "duplicates_removed": 2,
+  "final_intersection_size": 0,
+  "quota_plan": {
+    "apportioned": {
+      "adversarial": 3,
+      "boundary": 5,
+      "typical": 8
+    },
+    "conserved": true,
+    "declared": {
+      "adversarial": 3,
+      "boundary": 5,
+      "typical": 8
+    },
+    "total_size": 16,
+    "weights": {
+      "adversarial": 2,
+      "boundary": 3,
+      "typical": 5
+    }
+  },
+  "rebuild_identical": true,
+  "spec_acceptance": "三类样本齐全；构建过程与来源可复现；与训练数据无泄漏",
+  "step": 48,
+  "training_sources": [
+    {
+      "available": true,
+      "count": 6,
+      "file": "selftest_inputs/048_input.json",
+      "origin": "inline_048_input",
+      "sha256": "09a839d2224f2ab4a62de5a026e284d9ddabe73b68d13a9b23a3f78b03fd9d06"
+    },
+    {
+      "available": true,
+      "count": 24,
+      "file": "samples.json",
+      "note": "可选上游训练语料；缺失或读取失败时 available=false",
+      "origin": "upstream_044_samples",
+      "sha256": "7e9b5cac6d8a2164c10c00bf875418821f2e36e36596c89e06b6eac67c75e951"
+    },
+    {
+      "available": true,
+      "count": 0,
+      "note": "指标准则上游；仅记录可用性与内容哈希，不并入训练文本",
+      "origin": "upstream_027_metrics",
+      "sha256": "8314936bb06687e506e34dbc21b94d34565310697ecb0f4793e7344ee0db1db2"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+STEP 048 EVAL SET CONSTRUCTION - BUILD RECORD (UNLABELED)
+SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE
+================================================================
+total_target      : 16
+final_eval_size   : 16
+canonical_sha256  : f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885
+rebuild_identical : True
+seed              : 48048
+----------------------------------------------------------------
+category typical      quota=8   picked=8  
+category boundary     quota=5   picked=5  
+category adversarial  quota=3   picked=3  
+----------------------------------------------------------------
+training_index_size     : 25
+leakage_blocked         : 2
+duplicates_removed      : 2
+final_intersection_size : 0
+----------------------------------------------------------------
+sample_id | category | rule | source_id | difficulty
+c001 | typical | R_TYPICAL_DEFAULT | SRC-A | 0.180
+c002 | typical | R_TYPICAL_DEFAULT | SRC-A | 0.220
+c004 | typical | R_TYPICAL_DEFAULT | SRC-B | 0.310
+c005 | typical | R_TYPICAL_DEFAULT | SRC-B | 0.200
+c006 | typical | R_TYPICAL_DEFAULT | SRC-B | 0.350
+c007 | typical | R_TYPICAL_DEFAULT | SRC-C | 0.290
+c008 | typical | R_TYPICAL_DEFAULT | SRC-C | 0.240
+c011 | typical | R_TYPICAL_DEFAULT | SRC-D | 0.300
+c014 | boundary | R_BOUNDARY_DIFFICULTY_BAND | SRC-E | 0.610
+c016 | boundary | R_BOUNDARY_OOD | SRC-F | 0.300
+c018 | boundary | R_BOUNDARY_DIFFICULTY_BAND | SRC-F | 0.550
+c019 | boundary | R_BOUNDARY_DIFFICULTY_BAND | SRC-G | 0.740
+c020 | boundary | R_BOUNDARY_DIFFICULTY_BAND | SRC-G | 0.460
+c023 | adversarial | R_ADV_MARKER | SRC-H | 0.780
+c024 | adversarial | R_ADV_MARKER | SRC-I | 0.820
+c025 | adversarial | R_ADV_MARKER | SRC-I | 0.880
+================================================================

@@ -1,0 +1,104 @@
+{
+  "synthetic": false,
+  "notice": "synthetic=false（研究者录入的规划性修订材料，非 selftest 合成语料）。本设计修订由研究者（research_agent 代执行，非真人设计团队、非导师本人）依据真实上游做分析性处置：承接 035 唯一真实失败点 FP-0001（源自 034 dry-run 的 FAIL-002-validate：演练样本 C05-01 record_id 重复且 value 非数值，cause=protocol_deviation、impact=data_integrity，属演练输入数据规范偏离，非真实仪器或环境事故）；承接 030 功效分析的真实识别问题（Cohen's d=0.5、alpha=0.05 双侧、target power=0.80 下 028 每条件 24 例功效不足，二分反解需 64/组、n_total=128、achieved_power=0.80145956）；承接 032 演练 Cohen's kappa=0.6226<0.7 未达标与 033 标注手册 v2 修订。所有 decision_by 一律写『研究者自审（research_agent 代执行，非导师本人）』；所有 state 处置与设计变更均为规划性演练结论，不构成真实工程修复、真人设计团队共识或真人审批，无真人签字与日期。evidence_ref 一律指向本课题真实产物路径（035_failures.jsonl、034_failures.json、030_power.json、032_kappa.json、033_protocol_v2.json），未编造不存在的证据编号。诚信披露：007 产物主题实为检索增强/RAG 事实性错误率，与本课题无关，不冒充 007 血缘；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false），如实披露血缘瑕疵；032 kappa 为 dry-run 演练值、不构成真实评分者间信度；每条件样本量由 24 调至 64 为 v2 规划，尚未修改已验收的 028 输入或产物，须真人复标／确认后方可执行。",
+  "project_title": "手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响",
+  "from_version": "v1",
+  "to_version": "v2",
+  "reference_date": "2026-01-01",
+  "failure_points": [
+    {
+      "id": "FP-0001",
+      "title": "演练样本 C05-01 输入校验失败（record_id 重复且 value 非数值）",
+      "component": "proc.data_validation",
+      "source": "pilot_run",
+      "severity": "medium",
+      "observed_at": "2026-01-01",
+      "description": "承接 035 修复后主产物中唯一真实失败点 FP-0001，来源为 034 dry-run 显式登记的 FAIL-002-validate：validate 阶段发现演练样本 C05-01 的 record_id 重复且 value 为非数值字样『未量化』，抛 StageValidationError/input_validation；035 登记 cause=protocol_deviation、impact=data_integrity、severity=medium，validate 降级后下游 structure/annotate/review/aggregate 继续执行（blocks_downstream=false）。此为演练输入数据规范偏离，非真实仪器或环境事故。"
+    },
+    {
+      "id": "DES-0002",
+      "title": "028 每条件 24 例在 Cohen's d=0.5 规划下统计功效不足",
+      "component": "var.sample_size",
+      "source": "power_analysis",
+      "severity": "high",
+      "observed_at": "2026-01-01",
+      "description": "本课题真实识别的设计问题（规划分析发现，非真实事故）：030 功效分析在 alpha=0.05 双侧、Cohen's d=0.5（domain_convention 规划假设，source_ref=PLAN030-COHEN-D-MEDIUM）、target power=0.80、1:1 分配下，exact_series 二分反解最小样本量为 64/组、n_total=128、achieved_power=0.80145956（n-1=63 时 0.79516834<0.8，最小性成立）；而 028 已验收设计为 5 条件各 24 例（total_sample_size=120，seed=20261118），主对比 C01(rac) vs C02(homo) 每组仅 24 例，对该中等效应功效不足。此为 v2 规划修订，尚未修改已验收的 028 输入或产物。"
+    },
+    {
+      "id": "DES-0003",
+      "title": "032 预标注 Cohen's kappa=0.6226 未达 target 0.7",
+      "component": "proc.annotation",
+      "source": "annotation_dry_run",
+      "severity": "medium",
+      "observed_at": "2026-01-01",
+      "description": "规划演练发现（非真实评分者间信度）：032 双人预标注 dry-run 得 Cohen's kappa=0.622642 < target 0.7，cohesive/interfacial/mixed 三标签低一致（各<0.7），标注者 ID 为 role_a/role_b 角色标签、非真人独立标注员；033 已据此修订标注手册 v2（4 标签、11 条规则），但修订效果尚未经真人复标验证。故规划性接受该风险，待真人在 DS01 真实断口试片独立复标后重测 kappa 再判定是否达标。"
+    }
+  ],
+  "dispositions": [
+    {
+      "failure_id": "FP-0001",
+      "state": "resolved",
+      "decision_by": "研究者自审（research_agent 代执行，非导师本人）",
+      "decided_at": "2026-01-01",
+      "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl;034_pilot_experiment/outputs/034_pilot_logs/034_failures.json",
+      "rationale": "对演练输入校验失败做分析性处置：明确 record_id 唯一性与 value 数值性的输入校验规则，作为规划性修订写入标注手册 v2 并在 034 dry-run 重跑留痕；validate 降级使校验失败不静默吞掉、也不阻断下游。此为规划性演练结论，不构成真实工程修复或真人审批。",
+      "resolution_note": "修订输入校验口径（record_id 唯一、value 必为数值），在 034 演练日志与 035 失败点登记中留痕；处置为研究者自审，待真人在真实 pilot 复跑时验证。"
+    },
+    {
+      "failure_id": "DES-0002",
+      "state": "design_change",
+      "decision_by": "研究者自审（research_agent 代执行，非导师本人）",
+      "decided_at": "2026-01-01",
+      "evidence_ref": "030_power_analysis/outputs/030_power.json",
+      "rationale": "依据 030 功效反解，为在 Cohen's d=0.5 规划下达到 0.80 目标功效，v2 规划将每条件样本量由 24 提升至 64（主对比 C01/C02 各 64、n_total=128；若按 028 五条件阶梯矩阵全扩则 total=320）。此变更仅为规划，不修改已验收的 028，须真人确认后方可执行。",
+      "changes": [
+        {
+          "item_id": "CH-SIZE-01",
+          "kind": "variable",
+          "target": "var.sample_size",
+          "before": "每条件 24 例（028 已验收：total_sample_size=120，5 条件 C01-C05 各 24 例，seed=20261118；主对比 C01(rac) vs C02(homo) 每组 24）",
+          "after": "每条件 64 例（v2 规划：Cohen's d=0.5、alpha=0.05 双侧、target power=0.80 二分反解 n=64/组，achieved_power=0.80145956；主对比 n_total=128，若 5 条件全扩 total=320）",
+          "before_version": "v1",
+          "after_version": "v2",
+          "rationale": "修正 d=0.5 规划下每组仅 24 例导致的功效不足（030 反解最小 64/组）；由研究者自审做规划性变更，尚未真人审批、未改 028。"
+        }
+      ]
+    },
+    {
+      "failure_id": "DES-0003",
+      "state": "accepted_risk",
+      "decision_by": "研究者自审（research_agent 代执行，非导师本人）",
+      "decided_at": "2026-01-01",
+      "evidence_ref": "032_interannotator_pilot/outputs/032_kappa.json;033_annotation_protocol_v2/outputs/033_protocol_v2.json",
+      "rationale": "032 dry-run 的 kappa=0.622642<0.7 属演练量值，不构成真实评分者间信度证据；033 已做 v2 手册分析性修订。规划性接受该风险：不伪造虚高 kappa，待真人标注员在 DS01 真实断口试片独立复标后重测 kappa 再判定是否达标。此为规划性接受风险、非真人团队共识。",
+      "risk_level": "medium"
+    }
+  ],
+  "dependency_graph": {
+    "nodes": [
+      "var.sample_size",
+      "var.chirality_ratio",
+      "cond.chirality",
+      "cond.orientation",
+      "metric.primary_endpoint",
+      "proc.annotation",
+      "proc.data_validation",
+      "stage.data_collection",
+      "stage.stat_analysis",
+      "stage.final_design"
+    ],
+    "edges": [
+      ["var.chirality_ratio", "cond.chirality"],
+      ["var.sample_size", "stage.data_collection"],
+      ["var.sample_size", "stage.stat_analysis"],
+      ["cond.chirality", "metric.primary_endpoint"],
+      ["cond.orientation", "metric.primary_endpoint"],
+      ["metric.primary_endpoint", "stage.stat_analysis"],
+      ["metric.primary_endpoint", "stage.final_design"],
+      ["proc.annotation", "stage.data_collection"],
+      ["proc.data_validation", "stage.data_collection"],
+      ["stage.data_collection", "stage.stat_analysis"],
+      ["stage.stat_analysis", "stage.final_design"]
+    ]
+  }
+}

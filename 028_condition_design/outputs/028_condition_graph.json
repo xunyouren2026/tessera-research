@@ -1,0 +1,74 @@
+{
+  "edge_count": 5,
+  "edge_kinds": [
+    "control_anchor",
+    "single_factor"
+  ],
+  "edges": [
+    {
+      "factor": "chirality",
+      "from": "C01",
+      "kind": "control_anchor",
+      "to": "C02"
+    },
+    {
+      "factor": "catechol",
+      "from": "C02",
+      "kind": "control_anchor",
+      "to": "C03"
+    },
+    {
+      "factor": "orientation",
+      "from": "C03",
+      "kind": "single_factor",
+      "to": "C04"
+    },
+    {
+      "factor": "orientation",
+      "from": "C03",
+      "kind": "single_factor",
+      "to": "C05"
+    },
+    {
+      "factor": "orientation",
+      "from": "C04",
+      "kind": "single_factor",
+      "to": "C05"
+    }
+  ],
+  "legend": {
+    "ablation": "#8e44ad",
+    "baseline": "#2c3e50",
+    "negative_control": "#c0392b",
+    "positive_control": "#27ae60",
+    "treatment": "#2980b9"
+  },
+  "node_count": 5,
+  "nodes": [
+    {
+      "condition_id": "C01",
+      "is_control_anchor": true,
+      "type": "negative_control"
+    },
+    {
+      "condition_id": "C02",
+      "is_control_anchor": true,
+      "type": "baseline"
+    },
+    {
+      "condition_id": "C03",
+      "is_control_anchor": false,
+      "type": "treatment"
+    },
+    {
+      "condition_id": "C04",
+      "is_control_anchor": false,
+      "type": "ablation"
+    },
+    {
+      "condition_id": "C05",
+      "is_control_anchor": false,
+      "type": "positive_control"
+    }
+  ]
+}

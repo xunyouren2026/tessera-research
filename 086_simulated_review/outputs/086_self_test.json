@@ -1,0 +1,4463 @@
+{
+  "cases": [
+    {
+      "actual": "simulated_review",
+      "expected": "simulated_review",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "086_sim_review.md",
+      "expected": "086_sim_review.md",
+      "name": "artifact_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "dimension_count",
+      "passed": true
+    },
+    {
+      "actual": 17,
+      "expected": 17,
+      "name": "rule_codes_unique",
+      "passed": true
+    },
+    {
+      "actual": [
+        "abstract_overclaim",
+        "long_sentence",
+        "missing_core_section",
+        "no_ablation",
+        "no_baseline",
+        "no_code_link",
+        "no_data_availability",
+        "no_figure_reference",
+        "no_limitation",
+        "no_reference_section",
+        "no_seed_or_repeat",
+        "no_statistical_test",
+        "percentage_without_uncertainty",
+        "thin_section",
+        "uncited_claim",
+        "undefined_abbreviation",
+        "vague_quantity"
+      ],
+      "expected": [
+        "abstract_overclaim",
+        "long_sentence",
+        "missing_core_section",
+        "no_ablation",
+        "no_baseline",
+        "no_code_link",
+        "no_data_availability",
+        "no_figure_reference",
+        "no_limitation",
+        "no_reference_section",
+        "no_seed_or_repeat",
+        "no_statistical_test",
+        "percentage_without_uncertainty",
+        "thin_section",
+        "uncited_claim",
+        "undefined_abbreviation",
+        "vague_quantity"
+      ],
+      "name": "rule_library_covers_codes",
+      "passed": true
+    },
+    {
+      "actual": [
+        "major",
+        "minor",
+        "info"
+      ],
+      "expected": [
+        "major",
+        "minor",
+        "info"
+      ],
+      "name": "severity_rank_major_first",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_rule_library_ok",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "paragraphs_blank_line_split",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "paragraphs_single_newline_split",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "sentences_cjk_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "sentences_latin_protected_abbr",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "token_stats_cjk_chars",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "token_stats_sentence_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "token_stats_latin_words",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "sentence_token_count_mixed",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "long_sentence_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": "这一句明显更长一些。",
+      "expected": "这一句明显更长一些。",
+      "name": "longest_sentence_picks_longest",
+      "passed": true
+    },
+    {
+      "actual": [
+        "DSC"
+      ],
+      "expected": [
+        "DSC"
+      ],
+      "name": "acronyms_undefined_list",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "acronyms_undefined_total",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "acronyms_defined_excluded",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "citation_count_mixed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "numeric_counts_percent",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "numeric_counts_p_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "signal_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "signal_baseline_absent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "signal_baseline_present_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "signal_stat_test_absent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "signal_stat_test_present_good",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "signal_keys_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "signal_code_available_good",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "policy_default_valid",
+      "passed": true
+    },
+    {
+      "actual": {
+        "accept_min": 4.0,
+        "accept_min_dimension": 3.5,
+        "coverage_floor": 0.4,
+        "dimension_floor": 2.0,
+        "long_sentence_ratio": 0.2,
+        "long_sentence_tokens": 40,
+        "major_deduction": 0.8,
+        "major_min": 2.2,
+        "max_major_for_minor": 2,
+        "max_undefined_abbreviations": 2,
+        "max_vague_major": 0,
+        "min_action_chars": 30,
+        "min_issue_total": 3,
+        "min_major_issues": 1,
+        "min_reason_chars": 24,
+        "min_section_words": 45,
+        "minor_deduction": 0.3,
+        "minor_min": 3.2,
+        "required_sections": [
+          "introduction",
+          "methods",
+          "results",
+          "discussion"
+        ],
+        "scale_max": 5.0,
+        "weight_tolerance": 1e-06
+      },
+      "expected": {
+        "accept_min": 4.0,
+        "accept_min_dimension": 3.5,
+        "coverage_floor": 0.4,
+        "dimension_floor": 2.0,
+        "long_sentence_ratio": 0.2,
+        "long_sentence_tokens": 40,
+        "major_deduction": 0.8,
+        "major_min": 2.2,
+        "max_major_for_minor": 2,
+        "max_undefined_abbreviations": 2,
+        "max_vague_major": 0,
+        "min_action_chars": 30,
+        "min_issue_total": 3,
+        "min_major_issues": 1,
+        "min_reason_chars": 24,
+        "min_section_words": 45,
+        "minor_deduction": 0.3,
+        "minor_min": 3.2,
+        "required_sections": [
+          "introduction",
+          "methods",
+          "results",
+          "discussion"
+        ],
+        "scale_max": 5.0,
+        "weight_tolerance": 1e-06
+      },
+      "name": "policy_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_all_three_elements",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "gate_missing_action_blocked",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "gate_missing_action_not_actionable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "vague_opinion_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "vague_word_with_anchor_not_vague",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "vague_plain_sentence_not_vague",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "major_all_actionable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "major_reason_has_measured_digits",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "major_action_has_acceptance_marker",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "no_finding_without_location",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "every_issue_has_location_field",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5.0,
+      "name": "score_dimension_full_coverage",
+      "passed": true
+    },
+    {
+      "actual": 4.2,
+      "expected": 4.2,
+      "name": "score_dimension_one_major",
+      "passed": true
+    },
+    {
+      "actual": 1.3,
+      "expected": 1.3,
+      "name": "score_dimension_half_two_major_two_minor",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "score_dimension_no_coverage",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_no_required_defaults_one",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "weighted_total_known",
+      "passed": true
+    },
+    {
+      "actual": "accept",
+      "expected": "accept",
+      "name": "decide_accept",
+      "passed": true
+    },
+    {
+      "actual": "minor_revision",
+      "expected": "minor_revision",
+      "name": "decide_minor",
+      "passed": true
+    },
+    {
+      "actual": "major_revision",
+      "expected": "major_revision",
+      "name": "decide_major_by_weight",
+      "passed": true
+    },
+    {
+      "actual": "reject",
+      "expected": "reject",
+      "name": "decide_reject_by_weight",
+      "passed": true
+    },
+    {
+      "actual": "major_revision",
+      "expected": "major_revision",
+      "name": "decide_escalates_low_dimension",
+      "passed": true
+    },
+    {
+      "actual": "minor_revision",
+      "expected": "minor_revision",
+      "name": "decide_accept_capped_by_major",
+      "passed": true
+    },
+    {
+      "actual": "major_revision",
+      "expected": "major_revision",
+      "name": "decide_escalates_upstream_blocker",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "decide_trace_rows",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "raises_ReviewSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "SectionError",
+      "expected": "SectionError",
+      "name": "raises_SectionError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "RubricSchemaError",
+      "expected": "RubricSchemaError",
+      "name": "raises_RubricSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "RubricSchemaError",
+      "expected": "RubricSchemaError",
+      "name": "raises_RubricSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "RubricSchemaError",
+      "expected": "RubricSchemaError",
+      "name": "raises_RubricSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "raises_ReviewSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "raises_ReviewSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "raises_ReviewSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "raises_ReviewSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bundle_section_count",
+      "passed": true
+    },
+    {
+      "actual": 20,
+      "expected": 20,
+      "name": "bundle_issue_total_matches_stats",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "bundle_major_total_matches",
+      "passed": true
+    },
+    {
+      "actual": 20,
+      "expected": 20,
+      "name": "bundle_ids_unique",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_no_baseline",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_no_statistical_test",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_abstract_overclaim",
+      "passed": true
+    },
+    {
+      "actual": "abstract · 第 1 段 第 2 句",
+      "expected": "abstract · 第 1 段 第 2 句",
+      "name": "bundle_overclaim_location_is_second_sentence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_overclaim_quote_is_claim_sentence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_undefined_abbreviation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_no_ablation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_no_seed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_percentage_without_ci",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_detects_missing_references",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_all_sections_known",
+      "passed": true
+    },
+    {
+      "actual": "reject",
+      "expected": "reject",
+      "name": "bundle_decision_matches_recompute",
+      "passed": true
+    },
+    {
+      "actual": 1.64,
+      "expected": 1.64,
+      "name": "bundle_weighted_matches_scores",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "bundle_min_dimension_matches",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bundle_score_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_signal_coverage_in_range",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_vague_major_zero",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_upstream_issue_merged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_upstream_resolved_skipped",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_upstream_blocker_counted",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bundle_decision_not_accept",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_drops_repeated_upstream_issue",
+      "passed": true
+    },
+    {
+      "actual": 20,
+      "expected": 20,
+      "name": "dedup_keeps_issue_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "no_upstream_sources_available",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "no_upstream_snapshot_reason",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "good_major_zero",
+      "passed": true
+    },
+    {
+      "actual": "accept",
+      "expected": "accept",
+      "name": "good_decision_accept",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5.0,
+      "name": "good_weighted_full",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "good_no_baseline_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "good_no_stat_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "good_no_overclaim_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "good_no_thin_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "good_signal_all_required_satisfied",
+      "passed": true
+    },
+    {
+      "actual": {
+        "acceptance": "摘要每个比较级断言都带适用范围，且与结果节一致",
+        "action": "改写摘要断言：限定数据集、任务与比较范围，并补 1 句边界说明；完成判据：摘要中每个比较级断言都带适用范围，且与结果节数值一致",
+        "actionable": true,
+        "code": "abstract_overclaim",
+        "dimension": "novelty",
+        "dimension_label": "新颖性与定位",
+        "evidence": "摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词",
+        "has_action": true,
+        "has_location": true,
+        "has_reason": true,
+        "issue_id": "M01",
+        "location": "abstract · 第 1 段 第 2 句",
+        "quote": "该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+        "section": "abstract",
+        "severity": "major",
+        "severity_label": "major（必须处理）",
+        "source": "rule_library",
+        "source_ref": "abstract_overclaim",
+        "title": "摘要断言过强",
+        "vague_flags": [],
+        "why": "摘要把有限条件下的结果写成普遍结论，容易误导读者；实测：摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词"
+      },
+      "expected": {
+        "acceptance": "摘要每个比较级断言都带适用范围，且与结果节一致",
+        "action": "改写摘要断言：限定数据集、任务与比较范围，并补 1 句边界说明；完成判据：摘要中每个比较级断言都带适用范围，且与结果节数值一致",
+        "actionable": true,
+        "code": "abstract_overclaim",
+        "dimension": "novelty",
+        "dimension_label": "新颖性与定位",
+        "evidence": "摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词",
+        "has_action": true,
+        "has_location": true,
+        "has_reason": true,
+        "issue_id": "M01",
+        "location": "abstract · 第 1 段 第 2 句",
+        "quote": "该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+        "section": "abstract",
+        "severity": "major",
+        "severity_label": "major（必须处理）",
+        "source": "rule_library",
+        "source_ref": "abstract_overclaim",
+        "title": "摘要断言过强",
+        "vague_flags": [],
+        "why": "摘要把有限条件下的结果写成普遍结论，容易误导读者；实测：摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词"
+      },
+      "name": "issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "base_score": 5.0,
+        "coverage": 1.0,
+        "deduction": 2.4,
+        "dimension": "novelty",
+        "dimension_label": "新颖性与定位",
+        "major_count": 3,
+        "minor_count": 0,
+        "required_signals": [
+          "gap_statement",
+          "contribution_statement"
+        ],
+        "satisfied_signals": [
+          "gap_statement",
+          "contribution_statement"
+        ],
+        "score": 2.6,
+        "weight": 0.2,
+        "weighted_contribution": 0.52
+      },
+      "expected": {
+        "base_score": 5.0,
+        "coverage": 1.0,
+        "deduction": 2.4,
+        "dimension": "novelty",
+        "dimension_label": "新颖性与定位",
+        "major_count": 3,
+        "minor_count": 0,
+        "required_signals": [
+          "gap_statement",
+          "contribution_statement"
+        ],
+        "satisfied_signals": [
+          "gap_statement",
+          "contribution_statement"
+        ],
+        "score": 2.6,
+        "weight": 0.2,
+        "weighted_contribution": 0.52
+      },
+      "name": "score_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dimension": "novelty",
+        "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+        "label": "新颖性与定位",
+        "required_signals": [
+          "gap_statement",
+          "contribution_statement"
+        ],
+        "venue_ref": "",
+        "weight": 0.2
+      },
+      "expected": {
+        "dimension": "novelty",
+        "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+        "label": "新颖性与定位",
+        "required_signals": [
+          "gap_statement",
+          "contribution_statement"
+        ],
+        "venue_ref": "",
+        "weight": 0.2
+      },
+      "name": "criterion_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "label": "摘要",
+        "order": 1,
+        "section_id": "abstract",
+        "stats": {
+          "cjk_chars": 57,
+          "latin_words": 0,
+          "max_sentence_tokens": 30,
+          "mean_sentence_tokens": 28.5,
+          "numbers": 1,
+          "paragraphs": 1,
+          "sentences": 2,
+          "words": 57
+        },
+        "synthetic": false,
+        "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+        "title": "摘要"
+      },
+      "expected": {
+        "label": "摘要",
+        "order": 1,
+        "section_id": "abstract",
+        "stats": {
+          "cjk_chars": 57,
+          "latin_words": 0,
+          "max_sentence_tokens": 30,
+          "mean_sentence_tokens": 28.5,
+          "numbers": 1,
+          "paragraphs": 1,
+          "sentences": 2,
+          "words": 57
+        },
+        "synthetic": false,
+        "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+        "title": "摘要"
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "artifact": "082_synthetic/outputs/artifact",
+        "available": true,
+        "detail": "自测合成上游快照",
+        "label": "full_draft_v1",
+        "parsed": 2,
+        "path": "082_synthetic/outputs/artifact",
+        "reason": "",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step": 82
+      },
+      "expected": {
+        "artifact": "082_synthetic/outputs/artifact",
+        "available": true,
+        "detail": "自测合成上游快照",
+        "label": "full_draft_v1",
+        "parsed": 2,
+        "path": "082_synthetic/outputs/artifact",
+        "reason": "",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step": 82
+      },
+      "name": "snapshot_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "criteria": [
+          {
+            "dimension": "novelty",
+            "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+            "label": "新颖性与定位",
+            "required_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "venue_ref": "",
+            "weight": 0.2
+          },
+          {
+            "dimension": "method_rigor",
+            "expectation": "材料、流程、参数可核对，关键组件有消融",
+            "label": "方法严谨性",
+            "required_signals": [
+              "dataset_description",
+              "reproducibility_details",
+              "ablation"
+            ],
+            "venue_ref": "",
+            "weight": 0.25
+          },
+          {
+            "dimension": "evidence",
+            "expectation": "有基线对照、统计检验与定量结果",
+            "label": "证据充分性",
+            "required_signals": [
+              "baseline_comparison",
+              "statistical_test",
+              "quantitative_result"
+            ],
+            "venue_ref": "",
+            "weight": 0.3
+          },
+          {
+            "dimension": "clarity",
+            "expectation": "术语有定义、句子可读、图表被正文引用",
+            "label": "写作清晰度",
+            "required_signals": [],
+            "venue_ref": "",
+            "weight": 0.1
+          },
+          {
+            "dimension": "reproducibility",
+            "expectation": "代码与数据获取途径明确",
+            "label": "可复现性",
+            "required_signals": [
+              "code_availability",
+              "data_availability"
+            ],
+            "venue_ref": "",
+            "weight": 0.15
+          }
+        ],
+        "known_issues": [
+          {
+            "action": "按表格原始数据改写该处数值",
+            "code": "value_deviation",
+            "detail": "结果段数值与表格相差 0.13",
+            "issue_id": "K-01",
+            "location": "results · 第 4 段",
+            "resolved": false,
+            "severity": "critical",
+            "source_step": 85
+          },
+          {
+            "action": "统一作者书写格式",
+            "code": "author_style",
+            "detail": "作者书写缺全名",
+            "issue_id": "K-02",
+            "location": "references · 条目 syn2023",
+            "resolved": false,
+            "severity": "warning",
+            "source_step": 84
+          },
+          {
+            "action": "补 DOI",
+            "code": "doi_missing",
+            "detail": "参考文献缺 DOI",
+            "issue_id": "K-03",
+            "location": "references · 条目 syn2024",
+            "resolved": true,
+            "severity": "warning",
+            "source_step": 84
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "policy": {
+          "accept_min": 4.0,
+          "accept_min_dimension": 3.5,
+          "coverage_floor": 0.4,
+          "dimension_floor": 2.0,
+          "long_sentence_ratio": 0.2,
+          "long_sentence_tokens": 40,
+          "major_deduction": 0.8,
+          "major_min": 2.2,
+          "max_major_for_minor": 2,
+          "max_undefined_abbreviations": 2,
+          "max_vague_major": 0,
+          "min_action_chars": 30,
+          "min_issue_total": 3,
+          "min_major_issues": 1,
+          "min_reason_chars": 24,
+          "min_section_words": 45,
+          "minor_deduction": 0.3,
+          "minor_min": 3.2,
+          "required_sections": [
+            "introduction",
+            "methods",
+            "results",
+            "discussion"
+          ],
+          "scale_max": 5.0,
+          "weight_tolerance": 1e-06
+        },
+        "rubric_id": "selftest-rubric-v1",
+        "sections": [
+          {
+            "label": "摘要",
+            "order": 1,
+            "section_id": "abstract",
+            "stats": {
+              "cjk_chars": 57,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 28.5,
+              "numbers": 1,
+              "paragraphs": 1,
+              "sentences": 2,
+              "words": 57
+            },
+            "synthetic": false,
+            "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "title": "摘要"
+          },
+          {
+            "label": "引言",
+            "order": 2,
+            "section_id": "introduction",
+            "stats": {
+              "cjk_chars": 75,
+              "latin_words": 0,
+              "max_sentence_tokens": 21,
+              "mean_sentence_tokens": 15.0,
+              "numbers": 0,
+              "paragraphs": 2,
+              "sentences": 5,
+              "words": 75
+            },
+            "synthetic": false,
+            "text": "影像分割在临床工作流中承担关键作用。已有研究多集中在单一中心，跨中心泛化仍是空白。\n本文的贡献如下：提出一种轻量编码结构；给出两阶段训练流程；在两个数据集上完成评估。",
+            "title": "引言"
+          },
+          {
+            "label": "方法",
+            "order": 3,
+            "section_id": "methods",
+            "stats": {
+              "cjk_chars": 71,
+              "latin_words": 5,
+              "max_sentence_tokens": 25,
+              "mean_sentence_tokens": 19.0,
+              "numbers": 6,
+              "paragraphs": 2,
+              "sentences": 4,
+              "words": 76
+            },
+            "synthetic": false,
+            "text": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练 80 轮。\n编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。",
+            "title": "方法"
+          },
+          {
+            "label": "结果",
+            "order": 4,
+            "section_id": "results",
+            "stats": {
+              "cjk_chars": 133,
+              "latin_words": 2,
+              "max_sentence_tokens": 88,
+              "mean_sentence_tokens": 33.75,
+              "numbers": 4,
+              "paragraphs": 3,
+              "sentences": 4,
+              "words": 135
+            },
+            "synthetic": false,
+            "text": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。\n该流程在两个数据集上的表现说明编码结构与训练流程可以共同支持分割任务并且在输入分辨率变化时仍然保持稳定同时不需要额外的后处理步骤因此可以直接用于同类任务的实际部署与批量处理流程。\n多数样本的分割边界与人工标注接近。",
+            "title": "结果"
+          },
+          {
+            "label": "讨论",
+            "order": 5,
+            "section_id": "discussion",
+            "stats": {
+              "cjk_chars": 30,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 30.0,
+              "numbers": 0,
+              "paragraphs": 1,
+              "sentences": 1,
+              "words": 30
+            },
+            "synthetic": false,
+            "text": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "title": "讨论"
+          }
+        ],
+        "submission": {
+          "article_type": "research",
+          "authors_declared": false,
+          "language": "zh",
+          "title": "合成自检：模拟审稿输入",
+          "track": "regular",
+          "venue": "自检用虚拟 venue",
+          "version": "v1"
+        },
+        "synthetic": true
+      },
+      "expected": {
+        "criteria": [
+          {
+            "dimension": "novelty",
+            "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+            "label": "新颖性与定位",
+            "required_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "venue_ref": "",
+            "weight": 0.2
+          },
+          {
+            "dimension": "method_rigor",
+            "expectation": "材料、流程、参数可核对，关键组件有消融",
+            "label": "方法严谨性",
+            "required_signals": [
+              "dataset_description",
+              "reproducibility_details",
+              "ablation"
+            ],
+            "venue_ref": "",
+            "weight": 0.25
+          },
+          {
+            "dimension": "evidence",
+            "expectation": "有基线对照、统计检验与定量结果",
+            "label": "证据充分性",
+            "required_signals": [
+              "baseline_comparison",
+              "statistical_test",
+              "quantitative_result"
+            ],
+            "venue_ref": "",
+            "weight": 0.3
+          },
+          {
+            "dimension": "clarity",
+            "expectation": "术语有定义、句子可读、图表被正文引用",
+            "label": "写作清晰度",
+            "required_signals": [],
+            "venue_ref": "",
+            "weight": 0.1
+          },
+          {
+            "dimension": "reproducibility",
+            "expectation": "代码与数据获取途径明确",
+            "label": "可复现性",
+            "required_signals": [
+              "code_availability",
+              "data_availability"
+            ],
+            "venue_ref": "",
+            "weight": 0.15
+          }
+        ],
+        "known_issues": [
+          {
+            "action": "按表格原始数据改写该处数值",
+            "code": "value_deviation",
+            "detail": "结果段数值与表格相差 0.13",
+            "issue_id": "K-01",
+            "location": "results · 第 4 段",
+            "resolved": false,
+            "severity": "critical",
+            "source_step": 85
+          },
+          {
+            "action": "统一作者书写格式",
+            "code": "author_style",
+            "detail": "作者书写缺全名",
+            "issue_id": "K-02",
+            "location": "references · 条目 syn2023",
+            "resolved": false,
+            "severity": "warning",
+            "source_step": 84
+          },
+          {
+            "action": "补 DOI",
+            "code": "doi_missing",
+            "detail": "参考文献缺 DOI",
+            "issue_id": "K-03",
+            "location": "references · 条目 syn2024",
+            "resolved": true,
+            "severity": "warning",
+            "source_step": 84
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "policy": {
+          "accept_min": 4.0,
+          "accept_min_dimension": 3.5,
+          "coverage_floor": 0.4,
+          "dimension_floor": 2.0,
+          "long_sentence_ratio": 0.2,
+          "long_sentence_tokens": 40,
+          "major_deduction": 0.8,
+          "major_min": 2.2,
+          "max_major_for_minor": 2,
+          "max_undefined_abbreviations": 2,
+          "max_vague_major": 0,
+          "min_action_chars": 30,
+          "min_issue_total": 3,
+          "min_major_issues": 1,
+          "min_reason_chars": 24,
+          "min_section_words": 45,
+          "minor_deduction": 0.3,
+          "minor_min": 3.2,
+          "required_sections": [
+            "introduction",
+            "methods",
+            "results",
+            "discussion"
+          ],
+          "scale_max": 5.0,
+          "weight_tolerance": 1e-06
+        },
+        "rubric_id": "selftest-rubric-v1",
+        "sections": [
+          {
+            "label": "摘要",
+            "order": 1,
+            "section_id": "abstract",
+            "stats": {
+              "cjk_chars": 57,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 28.5,
+              "numbers": 1,
+              "paragraphs": 1,
+              "sentences": 2,
+              "words": 57
+            },
+            "synthetic": false,
+            "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "title": "摘要"
+          },
+          {
+            "label": "引言",
+            "order": 2,
+            "section_id": "introduction",
+            "stats": {
+              "cjk_chars": 75,
+              "latin_words": 0,
+              "max_sentence_tokens": 21,
+              "mean_sentence_tokens": 15.0,
+              "numbers": 0,
+              "paragraphs": 2,
+              "sentences": 5,
+              "words": 75
+            },
+            "synthetic": false,
+            "text": "影像分割在临床工作流中承担关键作用。已有研究多集中在单一中心，跨中心泛化仍是空白。\n本文的贡献如下：提出一种轻量编码结构；给出两阶段训练流程；在两个数据集上完成评估。",
+            "title": "引言"
+          },
+          {
+            "label": "方法",
+            "order": 3,
+            "section_id": "methods",
+            "stats": {
+              "cjk_chars": 71,
+              "latin_words": 5,
+              "max_sentence_tokens": 25,
+              "mean_sentence_tokens": 19.0,
+              "numbers": 6,
+              "paragraphs": 2,
+              "sentences": 4,
+              "words": 76
+            },
+            "synthetic": false,
+            "text": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练 80 轮。\n编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。",
+            "title": "方法"
+          },
+          {
+            "label": "结果",
+            "order": 4,
+            "section_id": "results",
+            "stats": {
+              "cjk_chars": 133,
+              "latin_words": 2,
+              "max_sentence_tokens": 88,
+              "mean_sentence_tokens": 33.75,
+              "numbers": 4,
+              "paragraphs": 3,
+              "sentences": 4,
+              "words": 135
+            },
+            "synthetic": false,
+            "text": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。\n该流程在两个数据集上的表现说明编码结构与训练流程可以共同支持分割任务并且在输入分辨率变化时仍然保持稳定同时不需要额外的后处理步骤因此可以直接用于同类任务的实际部署与批量处理流程。\n多数样本的分割边界与人工标注接近。",
+            "title": "结果"
+          },
+          {
+            "label": "讨论",
+            "order": 5,
+            "section_id": "discussion",
+            "stats": {
+              "cjk_chars": 30,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 30.0,
+              "numbers": 0,
+              "paragraphs": 1,
+              "sentences": 1,
+              "words": 30
+            },
+            "synthetic": false,
+            "text": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "title": "讨论"
+          }
+        ],
+        "submission": {
+          "article_type": "research",
+          "authors_declared": false,
+          "language": "zh",
+          "title": "合成自检：模拟审稿输入",
+          "track": "regular",
+          "venue": "自检用虚拟 venue",
+          "version": "v1"
+        },
+        "synthetic": true
+      },
+      "name": "parsed_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "constraint_rows": [
+          {
+            "constraint": "major_all_actionable",
+            "lower": null,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "vague_major_zero",
+            "lower": null,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "rubric_weight_sum",
+            "lower": 0.999999,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "rubric",
+            "status": "ok",
+            "upper": 1.000001
+          },
+          {
+            "constraint": "dimensions_scored",
+            "lower": 5.0,
+            "measured": 5.0,
+            "ok": true,
+            "scope": "rubric",
+            "status": "ok",
+            "upper": 5.0
+          },
+          {
+            "constraint": "required_signals_evaluated",
+            "lower": 10.0,
+            "measured": 16.0,
+            "ok": true,
+            "scope": "signal",
+            "status": "ok",
+            "upper": 16.0
+          },
+          {
+            "constraint": "issue_total_min",
+            "lower": 3.0,
+            "measured": 20.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "major_total_min",
+            "lower": 1.0,
+            "measured": 13.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "upstream_sources_recorded",
+            "lower": 4.0,
+            "measured": 4.0,
+            "ok": true,
+            "scope": "upstream",
+            "status": "ok",
+            "upper": 4.0
+          },
+          {
+            "constraint": "duplicates_dropped_nonnegative",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "upstream",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "sections_nonempty",
+            "lower": 1.0,
+            "measured": 5.0,
+            "ok": true,
+            "scope": "manuscript",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "words_nonempty",
+            "lower": 1.0,
+            "measured": 373.0,
+            "ok": true,
+            "scope": "manuscript",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "weighted_score_in_range",
+            "lower": 0.0,
+            "measured": 1.64,
+            "ok": true,
+            "scope": "score",
+            "status": "ok",
+            "upper": 5.0
+          },
+          {
+            "constraint": "issue_severity_sum",
+            "lower": 20.0,
+            "measured": 20.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": 20.0
+          }
+        ],
+        "criteria": [
+          {
+            "dimension": "novelty",
+            "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+            "label": "新颖性与定位",
+            "required_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "venue_ref": "",
+            "weight": 0.2
+          },
+          {
+            "dimension": "method_rigor",
+            "expectation": "材料、流程、参数可核对，关键组件有消融",
+            "label": "方法严谨性",
+            "required_signals": [
+              "dataset_description",
+              "reproducibility_details",
+              "ablation"
+            ],
+            "venue_ref": "",
+            "weight": 0.25
+          },
+          {
+            "dimension": "evidence",
+            "expectation": "有基线对照、统计检验与定量结果",
+            "label": "证据充分性",
+            "required_signals": [
+              "baseline_comparison",
+              "statistical_test",
+              "quantitative_result"
+            ],
+            "venue_ref": "",
+            "weight": 0.3
+          },
+          {
+            "dimension": "clarity",
+            "expectation": "术语有定义、句子可读、图表被正文引用",
+            "label": "写作清晰度",
+            "required_signals": [],
+            "venue_ref": "",
+            "weight": 0.1
+          },
+          {
+            "dimension": "reproducibility",
+            "expectation": "代码与数据获取途径明确",
+            "label": "可复现性",
+            "required_signals": [
+              "code_availability",
+              "data_availability"
+            ],
+            "venue_ref": "",
+            "weight": 0.15
+          }
+        ],
+        "decision": {
+          "base_decision": "reject",
+          "decision": "reject",
+          "decision_label": "拒稿（reject）",
+          "escalations": [
+            "min_dimension 0.0 < floor 2.0",
+            "major_count 13 > 2",
+            "upstream_blockers 2 > 0"
+          ],
+          "trace": [
+            {
+              "expected": ">=4.0",
+              "measured": 1.64,
+              "passed": false,
+              "rule": "weighted>=accept_min"
+            },
+            {
+              "expected": "==0",
+              "measured": 13,
+              "passed": false,
+              "rule": "major_count==0"
+            },
+            {
+              "expected": ">=3.5",
+              "measured": 0.0,
+              "passed": false,
+              "rule": "min_dimension>=accept_min_dimension"
+            },
+            {
+              "expected": ">=3.2",
+              "measured": 1.64,
+              "passed": false,
+              "rule": "weighted>=minor_min"
+            },
+            {
+              "expected": "<=2",
+              "measured": 13,
+              "passed": false,
+              "rule": "major_count<=max_major_for_minor"
+            },
+            {
+              "expected": ">=2.2",
+              "measured": 1.64,
+              "passed": false,
+              "rule": "weighted>=major_min"
+            },
+            {
+              "expected": "按档位阈值取首个满足档",
+              "measured": "拒稿（reject）",
+              "passed": true,
+              "rule": "base_level"
+            },
+            {
+              "expected": "只升不降",
+              "measured": "min_dimension 0.0 < floor 2.0；major_count 13 > 2；upstream_blockers 2 > 0",
+              "passed": true,
+              "rule": "escalation"
+            }
+          ]
+        },
+        "diagnostics": {
+          "findings_total": 16,
+          "findings_without_location": 0,
+          "hit_codes": [
+            "thin_section",
+            "no_baseline",
+            "no_ablation",
+            "no_statistical_test",
+            "no_seed_or_repeat",
+            "undefined_abbreviation",
+            "uncited_claim",
+            "no_data_availability",
+            "no_code_link",
+            "no_limitation",
+            "no_figure_reference",
+            "percentage_without_uncertainty",
+            "vague_quantity",
+            "abstract_overclaim",
+            "no_reference_section"
+          ],
+          "rules_hit": 15,
+          "rules_run": 17
+        },
+        "fingerprint": "c879718b3289f5025ea9aaee13efbda441bdbe2f0d06b89dfdbc0bd99fd4c436",
+        "fingerprint_payload": {
+          "decision": "reject",
+          "issues": [
+            {
+              "code": "abstract_overclaim",
+              "issue_id": "M01",
+              "location": "abstract · 第 1 段 第 2 句",
+              "severity": "major"
+            },
+            {
+              "code": "uncited_claim",
+              "issue_id": "M02",
+              "location": "abstract · 第 1 段 第 2 句",
+              "severity": "major"
+            },
+            {
+              "code": "uncited_claim",
+              "issue_id": "M03",
+              "location": "introduction · 第 1 段 第 2 句",
+              "severity": "major"
+            },
+            {
+              "code": "no_ablation",
+              "issue_id": "M04",
+              "location": "methods · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_reference_section",
+              "issue_id": "M05",
+              "location": "references · 全节缺失",
+              "severity": "major"
+            },
+            {
+              "code": "no_baseline",
+              "issue_id": "M06",
+              "location": "results · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_statistical_test",
+              "issue_id": "M07",
+              "location": "results · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "percentage_without_uncertainty",
+              "issue_id": "M08",
+              "location": "results · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "upstream_numeric_issue",
+              "issue_id": "M09",
+              "location": "results · 第 4 段",
+              "severity": "major"
+            },
+            {
+              "code": "upstream_numeric_issue",
+              "issue_id": "M10",
+              "location": "results · 第 4 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_data_availability",
+              "issue_id": "M11",
+              "location": "discussion · 文末声明缺失",
+              "severity": "major"
+            },
+            {
+              "code": "no_code_link",
+              "issue_id": "M12",
+              "location": "methods · 文末声明缺失",
+              "severity": "major"
+            },
+            {
+              "code": "no_seed_or_repeat",
+              "issue_id": "M13",
+              "location": "methods · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_limitation",
+              "issue_id": "n01",
+              "location": "discussion · 第 1 段",
+              "severity": "minor"
+            },
+            {
+              "code": "thin_section",
+              "issue_id": "n02",
+              "location": "discussion · 第 1 段",
+              "severity": "minor"
+            },
+            {
+              "code": "undefined_abbreviation",
+              "issue_id": "n03",
+              "location": "methods · 第 2 段",
+              "severity": "minor"
+            },
+            {
+              "code": "upstream_citation_issue",
+              "issue_id": "n04",
+              "location": "references · 条目 syn2023",
+              "severity": "minor"
+            },
+            {
+              "code": "upstream_citation_issue",
+              "issue_id": "n05",
+              "location": "references · 条目 syn2023",
+              "severity": "minor"
+            },
+            {
+              "code": "no_figure_reference",
+              "issue_id": "n06",
+              "location": "results · 第 1 段",
+              "severity": "minor"
+            },
+            {
+              "code": "vague_quantity",
+              "issue_id": "n07",
+              "location": "results · 第 3 段 第 1 句",
+              "severity": "minor"
+            }
+          ],
+          "rubric_id": "selftest-rubric-v1",
+          "scores": [
+            {
+              "coverage": 1.0,
+              "dimension": "novelty",
+              "score": 2.6
+            },
+            {
+              "coverage": 0.666667,
+              "dimension": "method_rigor",
+              "score": 3.2
+            },
+            {
+              "coverage": 0.333333,
+              "dimension": "evidence",
+              "score": 0.0
+            },
+            {
+              "coverage": 1.0,
+              "dimension": "clarity",
+              "score": 3.2
+            },
+            {
+              "coverage": 0.0,
+              "dimension": "reproducibility",
+              "score": 0.0
+            }
+          ],
+          "sections": [
+            {
+              "section_id": "abstract",
+              "words": 57
+            },
+            {
+              "section_id": "introduction",
+              "words": 75
+            },
+            {
+              "section_id": "methods",
+              "words": 76
+            },
+            {
+              "section_id": "results",
+              "words": 135
+            },
+            {
+              "section_id": "discussion",
+              "words": 30
+            }
+          ],
+          "step": 86,
+          "submission": {
+            "article_type": "research",
+            "authors_declared": false,
+            "language": "zh",
+            "title": "合成自检：模拟审稿输入",
+            "track": "regular",
+            "venue": "自检用虚拟 venue",
+            "version": "v1"
+          },
+          "upstream": [
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 82
+            },
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 83
+            },
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 84
+            },
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 85
+            }
+          ],
+          "weights": {
+            "clarity": 0.1,
+            "evidence": 0.3,
+            "method_rigor": 0.25,
+            "novelty": 0.2,
+            "reproducibility": 0.15
+          }
+        },
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "issues": [
+          {
+            "acceptance": "摘要每个比较级断言都带适用范围，且与结果节一致",
+            "action": "改写摘要断言：限定数据集、任务与比较范围，并补 1 句边界说明；完成判据：摘要中每个比较级断言都带适用范围，且与结果节数值一致",
+            "actionable": true,
+            "code": "abstract_overclaim",
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "evidence": "摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M01",
+            "location": "abstract · 第 1 段 第 2 句",
+            "quote": "该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "section": "abstract",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "abstract_overclaim",
+            "title": "摘要断言过强",
+            "vague_flags": [],
+            "why": "摘要把有限条件下的结果写成普遍结论，容易误导读者；实测：摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词"
+          },
+          {
+            "acceptance": "该句含≥1 个引用标记，且文献可在参考文献表查到",
+            "action": "为该断言补充 1–3 条可核对的文献引用（作者-年份或编号），或把措辞降级为「据我们所知」并说明检索范围；完成判据：该句含≥1 个引用标记，且所引文献在参考文献表中可查到",
+            "actionable": true,
+            "code": "uncited_claim",
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "evidence": "该句含定位性断言且引用标记 0 个；全节引用标记 0 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M02",
+            "location": "abstract · 第 1 段 第 2 句",
+            "quote": "该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "section": "abstract",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "uncited_claim",
+            "title": "定位性断言缺少引用",
+            "vague_flags": [],
+            "why": "声称首创/最优/空白却未给出文献支撑，新颖性无法核验；实测：该句含定位性断言且引用标记 0 个；全节引用标记 0 个"
+          },
+          {
+            "acceptance": "该句含≥1 个引用标记，且文献可在参考文献表查到",
+            "action": "为该断言补充 1–3 条可核对的文献引用（作者-年份或编号），或把措辞降级为「据我们所知」并说明检索范围；完成判据：该句含≥1 个引用标记，且所引文献在参考文献表中可查到",
+            "actionable": true,
+            "code": "uncited_claim",
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "evidence": "该句含定位性断言且引用标记 0 个；全节引用标记 0 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M03",
+            "location": "introduction · 第 1 段 第 2 句",
+            "quote": "已有研究多集中在单一中心，跨中心泛化仍是空白。",
+            "section": "introduction",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "uncited_claim",
+            "title": "定位性断言缺少引用",
+            "vague_flags": [],
+            "why": "声称首创/最优/空白却未给出文献支撑，新颖性无法核验；实测：该句含定位性断言且引用标记 0 个；全节引用标记 0 个"
+          },
+          {
+            "acceptance": "每个关键组件都有移除/替换结果，且与完整模型同测试集",
+            "action": "补充消融实验（至少 2 组：逐个移除与逐个替换）：保持其余设置不变，逐项报告指标变化；完成判据：每个关键组件都有对应的移除/替换结果，且与完整模型在同一测试集上比较",
+            "actionable": true,
+            "code": "no_ablation",
+            "dimension": "method_rigor",
+            "dimension_label": "方法严谨性",
+            "evidence": "0 处消融/组件分析表述（下限 1 处），方法节 76 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M04",
+            "location": "methods · 第 1 段",
+            "quote": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练…",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_ablation",
+            "title": "缺少消融或组件分析",
+            "vague_flags": [],
+            "why": "无法判断性能来自哪个组件，方法贡献不可归因；实测：0 处消融/组件分析表述（下限 1 处），方法节 76 词"
+          },
+          {
+            "acceptance": "正文引用标记与文献条目一一对应，无悬空引用",
+            "action": "补充参考文献节与条目：为正文每个引用标记补至少 1 条文献，含作者、年份、题名、出处与 DOI/URL；完成判据：正文引用标记与文献条目一一对应，无悬空引用",
+            "actionable": true,
+            "code": "no_reference_section",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "参考文献节 0 段，全文引用标记 0 个（低于 3 个视为未建立文献基础）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M05",
+            "location": "references · 全节缺失",
+            "quote": "",
+            "section": "references",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_reference_section",
+            "title": "参考文献缺失",
+            "vague_flags": [],
+            "why": "没有参考文献表，任何定位性断言都无法核验；实测：参考文献节 0 段，全文引用标记 0 个（低于 3 个视为未建立文献基础）"
+          },
+          {
+            "acceptance": "该节出现≥2 个具名基线，且与主方法同划分同指标",
+            "action": "补充≥2 个具名基线：与主方法使用同一数据划分与同一评价指标，在同一张表中逐指标列出；完成判据：表中每个基线都有完整数值，并在表注写明数据划分与评价口径",
+            "actionable": true,
+            "code": "no_baseline",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "0 处基线/对照表述（下限 1 处），该节 3 段",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M06",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_baseline",
+            "title": "缺少基线对照",
+            "vague_flags": [],
+            "why": "没有基线就无法判断所报数值是否具有比较意义；实测：0 处基线/对照表述（下限 1 处），该节 3 段"
+          },
+          {
+            "acceptance": "每项主要比较都报告检验名、样本量与 p 值",
+            "action": "对主要比较补充至少 1 组统计检验：说明检验名、配对方式、样本量与多重比较校正，并报告检验统计量与 p 值；完成判据：每项主要比较都有检验名、样本量与 p 值三要素",
+            "actionable": true,
+            "code": "no_statistical_test",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "0 处检验统计量/检验名（下限 1 处），同节百分比数值 4 处",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M07",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_statistical_test",
+            "title": "缺少统计检验",
+            "vague_flags": [],
+            "why": "只报点估计无法区分真实差异与抽样波动；实测：0 处检验统计量/检验名（下限 1 处），同节百分比数值 4 处"
+          },
+          {
+            "acceptance": "结果表每个百分比都带区间或离散度，样本量单独成列",
+            "action": "为每个百分比补充至少 1 个置信区间或标准差，并说明样本量；完成判据：结果表中每个百分比都带区间或离散度，且样本量单独成列",
+            "actionable": true,
+            "code": "percentage_without_uncertainty",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "百分比数值 4 处，置信区间 0 处，p 值 0 处",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M08",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "percentage_without_uncertainty",
+            "title": "百分比未给不确定性",
+            "vague_flags": [],
+            "why": "只有点估计无法判断差异是否稳定；实测：百分比数值 4 处，置信区间 0 处，p 值 0 处"
+          },
+          {
+            "acceptance": "重跑 085 后该条不再出现在其问题清单",
+            "action": "按 085 修订清单复核 K-01：按表格原始数据改写该处数值；完成判据：重跑 085 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_numeric_issue",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "结果段数值与表格相差 0.13；原始严重度 critical",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M09",
+            "location": "results · 第 4 段",
+            "quote": "结果段数值与表格相差 0.13",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "upstream_085",
+            "source_ref": "K-01",
+            "title": "上游 085 已确认：value_deviation",
+            "vague_flags": [],
+            "why": "上游 085 已确认该问题（K-01）：结果段数值与表格相差 0.13；实测：原始严重度 critical，问题代码 value_deviation"
+          },
+          {
+            "acceptance": "重跑 085 后该条不再出现在其问题清单",
+            "action": "按 085 修订清单复核 M04-01：按参考值改正该处数值；完成判据：重跑 085 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_numeric_issue",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "与参考值相差 0.130000；原始严重度 critical",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M10",
+            "location": "results · 第 4 段",
+            "quote": "与参考值相差 0.130000",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "upstream_085",
+            "source_ref": "M04-01",
+            "title": "上游 085 已确认：value_deviation",
+            "vague_flags": [],
+            "why": "上游 085 已确认该问题（M04-01）：与参考值相差 0.130000；实测：原始严重度 critical，问题代码 value_deviation"
+          },
+          {
+            "acceptance": "声明含数据标识与获取途径，且与伦理表述一致",
+            "action": "在文末补充数据可用性声明（2 项要素：数据标识与获取途径）：写清数据名称、获取途径（公开库/申请流程/受限制原因）与联系人角色；完成判据：声明含数据标识与获取途径两项，且与伦理审批表述一致",
+            "actionable": true,
+            "code": "no_data_availability",
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "evidence": "数据可用性声明 0 处（下限 1 处）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M11",
+            "location": "discussion · 文末声明缺失",
+            "quote": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "section": "discussion",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_data_availability",
+            "title": "缺少数据可用性声明",
+            "vague_flags": [],
+            "why": "读者无法判断数据能否获取，复现路径中断；实测：数据可用性声明 0 处（下限 1 处）"
+          },
+          {
+            "acceptance": "链接可访问，仓库内含运行说明与版本标识",
+            "action": "补充代码仓库或材料清单：给出至少 1 个可访问链接与版本号（或提交哈希），并说明运行入口与依赖；完成判据：链接可访问且仓库内含运行说明",
+            "actionable": true,
+            "code": "no_code_link",
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "evidence": "代码/材料链接 0 个，代码可用性表述 0 处（下限 1 处）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M12",
+            "location": "methods · 文末声明缺失",
+            "quote": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练…",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_code_link",
+            "title": "缺少代码或材料链接",
+            "vague_flags": [],
+            "why": "方法无法被独立重建，复现成本转移到读者；实测：代码/材料链接 0 个，代码可用性表述 0 处（下限 1 处）"
+          },
+          {
+            "acceptance": "种子与重复次数均有数值，结果表标注汇总方式",
+            "action": "在方法节写明至少 1 个随机种子值、重复次数与结果汇总方式（均值或中位数及离散度），并说明每次重复的划分是否固定；完成判据：种子与重复次数均有明确数值，且结果表标注汇总方式",
+            "actionable": true,
+            "code": "no_seed_or_repeat",
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "evidence": "随机过程相关表述 6 处，种子/重复次数 0 处；该节 76 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M13",
+            "location": "methods · 第 1 段",
+            "quote": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练…",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_seed_or_repeat",
+            "title": "随机性未交代",
+            "vague_flags": [],
+            "why": "含随机过程的实验未给种子或重复次数，结果无法复现；实测：随机过程相关表述 6 处，种子/重复次数 0 处；该节 76 词"
+          },
+          {
+            "acceptance": "≥2 条局限，每条都有可执行的验证方向",
+            "action": "在讨论节补充局限性段落（至少 2 条）：逐条写清数据范围、评价口径与外推边界，每条给出对应的后续验证方式；完成判据：≥2 条局限且每条都有可执行的验证方向",
+            "actionable": true,
+            "code": "no_limitation",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "局限性表述 0 处（下限 1 处），该节 30 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n01",
+            "location": "discussion · 第 1 段",
+            "quote": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "section": "discussion",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "no_limitation",
+            "title": "缺少局限性讨论",
+            "vague_flags": [],
+            "why": "未交代适用边界，读者容易把结论外推过远；实测：局限性表述 0 处（下限 1 处），该节 30 词"
+          },
+          {
+            "acceptance": "该节词数达到策略下限，且每段含具体数字或具名对象",
+            "action": "扩写该章节至下限以上（实测 30 词 / 1 段（下限 45 词））：补入具体设置、判定规则与例外情形，删除无信息量的过渡句；完成判据：该节词数≥策略下限，且每段含≥1 个具体数字或具名对象",
+            "actionable": true,
+            "code": "thin_section",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "30 词 / 1 段（下限 45 词）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n02",
+            "location": "discussion · 第 1 段",
+            "quote": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "section": "discussion",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "thin_section",
+            "title": "章节内容过短",
+            "vague_flags": [
+              "不足"
+            ],
+            "why": "该章节篇幅不足以承载应交代的信息，读者无法据此复核；实测：30 词 / 1 段（下限 45 词）"
+          },
+          {
+            "acceptance": "全文每个缩写首次出现处都有括号定义",
+            "action": "在缩写首次出现处补 1 次全称，格式为「全称（缩写）」，此后统一使用缩写，并在方法节列出全部自定义缩写；完成判据：全文每个缩写首次出现处都有括号定义，且不再出现同义异写",
+            "actionable": true,
+            "code": "undefined_abbreviation",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "缩写 DSC 出现 2 次，全文已定义缩写 0 个，未定义缩写共 1 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n03",
+            "location": "methods · 第 2 段",
+            "quote": "编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。",
+            "section": "methods",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "undefined_abbreviation",
+            "title": "缩写未定义",
+            "vague_flags": [],
+            "why": "缩写首次出现未给全称，读者需自行猜测；实测：缩写 DSC 出现 2 次，全文已定义缩写 0 个，未定义缩写共 1 个"
+          },
+          {
+            "acceptance": "重跑 084 后该条不再出现在其问题清单",
+            "action": "按 084 修订清单复核 K-02：统一作者书写格式；完成判据：重跑 084 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_citation_issue",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "作者书写缺全名；原始严重度 warning",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n04",
+            "location": "references · 条目 syn2023",
+            "quote": "作者书写缺全名",
+            "section": "references",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "upstream_084",
+            "source_ref": "K-02",
+            "title": "上游 084 已确认：author_style",
+            "vague_flags": [],
+            "why": "上游 084 已确认该问题（K-02）：作者书写缺全名；实测：原始严重度 warning，问题代码 author_style"
+          },
+          {
+            "acceptance": "重跑 084 后该条不再出现在其问题清单",
+            "action": "按 084 修订清单复核 R04-01：统一作者书写格式；完成判据：重跑 084 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_citation_issue",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "作者书写需规范；原始严重度 warning",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n05",
+            "location": "references · 条目 syn2023",
+            "quote": "作者书写需规范",
+            "section": "references",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "upstream_084",
+            "source_ref": "R04-01",
+            "title": "上游 084 已确认：author_style",
+            "vague_flags": [],
+            "why": "上游 084 已确认该问题（R04-01）：作者书写需规范；实测：原始严重度 warning，问题代码 author_style"
+          },
+          {
+            "acceptance": "每个图表编号在正文出现≥1 次",
+            "action": "在结果段逐处标注图表编号（图 1 / 表 2），并让每个图表至少被正文引用 1 次；完成判据：每个图表编号在正文出现≥1 次，且引用位置紧邻对应结论",
+            "actionable": true,
+            "code": "no_figure_reference",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "图表引用 0 处（下限 1 处），该节 3 段",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n06",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "no_figure_reference",
+            "title": "结果未引用图表",
+            "vague_flags": [],
+            "why": "结果段与图表脱节，读者无法把文字与证据对应；实测：图表引用 0 处（下限 1 处），该节 3 段"
+          },
+          {
+            "acceptance": "该句含具体数字与分母，或说明无法给出的原因",
+            "action": "把模糊数量替换为具体数字与统计口径（如「多数」改为「12/15 例」）；完成判据：该句含具体数字与分母，或明确说明为何无法给出数量",
+            "actionable": true,
+            "code": "vague_quantity",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "该句含模糊数量词且数字个数 0；全节数字 token 4 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n07",
+            "location": "results · 第 3 段 第 1 句",
+            "quote": "多数样本的分割边界与人工标注接近。",
+            "section": "results",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "vague_quantity",
+            "title": "模糊数量表述",
+            "vague_flags": [],
+            "why": "模糊数量使读者无法复核规模；实测：该句含模糊数量词且数字个数 0；全节数字 token 4 个"
+          }
+        ],
+        "merge": {
+          "duplicate_keys": [],
+          "duplicates_dropped": 0,
+          "merged_total": 20
+        },
+        "mode": "selftest",
+        "policy": {
+          "accept_min": 4.0,
+          "accept_min_dimension": 3.5,
+          "coverage_floor": 0.4,
+          "dimension_floor": 2.0,
+          "long_sentence_ratio": 0.2,
+          "long_sentence_tokens": 40,
+          "major_deduction": 0.8,
+          "major_min": 2.2,
+          "max_major_for_minor": 2,
+          "max_undefined_abbreviations": 2,
+          "max_vague_major": 0,
+          "min_action_chars": 30,
+          "min_issue_total": 3,
+          "min_major_issues": 1,
+          "min_reason_chars": 24,
+          "min_section_words": 45,
+          "minor_deduction": 0.3,
+          "minor_min": 3.2,
+          "required_sections": [
+            "introduction",
+            "methods",
+            "results",
+            "discussion"
+          ],
+          "scale_max": 5.0,
+          "weight_tolerance": 1e-06
+        },
+        "rubric_id": "selftest-rubric-v1",
+        "scope": {
+          "action_statement": "每条 major 意见都带位置、理由与可执行动作三要素；动作描述的是作者需要补做或改写的内容，程序不代做实验、不代写结果",
+          "dimension_labels": {
+            "clarity": "写作清晰度",
+            "evidence": "证据充分性",
+            "method_rigor": "方法严谨性",
+            "novelty": "新颖性与定位",
+            "reproducibility": "可复现性"
+          },
+          "dimensions": [
+            "novelty",
+            "method_rigor",
+            "evidence",
+            "clarity",
+            "reproducibility"
+          ],
+          "human_reviewer_required": true,
+          "network_checked": false,
+          "review_scope": "venue_rubric_based_simulated_review",
+          "scope_statement": "本报告按录入的目标 venue 评审标准清单逐维度核查稿件中**是否存在可核对的证据**，并据此生成作者自检用审稿意见；不判断思路是否真正新颖、不替代真人评审、不代表任何期刊的决定",
+          "upstream_statement": "084/085 已确认的问题按代码与位置去重后并入本报告，并保留原始 issue_id；上游不可用时如实记不可用，不用推测补齐"
+        },
+        "scores": [
+          {
+            "base_score": 5.0,
+            "coverage": 1.0,
+            "deduction": 2.4,
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "major_count": 3,
+            "minor_count": 0,
+            "required_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "satisfied_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "score": 2.6,
+            "weight": 0.2,
+            "weighted_contribution": 0.52
+          },
+          {
+            "base_score": 4.0,
+            "coverage": 0.666667,
+            "deduction": 0.8,
+            "dimension": "method_rigor",
+            "dimension_label": "方法严谨性",
+            "major_count": 1,
+            "minor_count": 0,
+            "required_signals": [
+              "dataset_description",
+              "reproducibility_details",
+              "ablation"
+            ],
+            "satisfied_signals": [
+              "dataset_description",
+              "reproducibility_details"
+            ],
+            "score": 3.2,
+            "weight": 0.25,
+            "weighted_contribution": 0.8
+          },
+          {
+            "base_score": 3.0,
+            "coverage": 0.333333,
+            "deduction": 5.1,
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "major_count": 6,
+            "minor_count": 1,
+            "required_signals": [
+              "baseline_comparison",
+              "statistical_test",
+              "quantitative_result"
+            ],
+            "satisfied_signals": [
+              "quantitative_result"
+            ],
+            "score": 0.0,
+            "weight": 0.3,
+            "weighted_contribution": 0.0
+          },
+          {
+            "base_score": 5.0,
+            "coverage": 1.0,
+            "deduction": 1.8,
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "major_count": 0,
+            "minor_count": 6,
+            "required_signals": [],
+            "satisfied_signals": [],
+            "score": 3.2,
+            "weight": 0.1,
+            "weighted_contribution": 0.32
+          },
+          {
+            "base_score": 2.0,
+            "coverage": 0.0,
+            "deduction": 2.4,
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "major_count": 3,
+            "minor_count": 0,
+            "required_signals": [
+              "code_availability",
+              "data_availability"
+            ],
+            "satisfied_signals": [],
+            "score": 0.0,
+            "weight": 0.15,
+            "weighted_contribution": 0.0
+          }
+        ],
+        "sections": [
+          {
+            "label": "摘要",
+            "order": 1,
+            "section_id": "abstract",
+            "stats": {
+              "cjk_chars": 57,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 28.5,
+              "numbers": 1,
+              "paragraphs": 1,
+              "sentences": 2,
+              "words": 57
+            },
+            "synthetic": false,
+            "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "title": "摘要"
+          },
+          {
+            "label": "引言",
+            "order": 2,
+            "section_id": "introduction",
+            "stats": {
+              "cjk_chars": 75,
+              "latin_words": 0,
+              "max_sentence_tokens": 21,
+              "mean_sentence_tokens": 15.0,
+              "numbers": 0,
+              "paragraphs": 2,
+              "sentences": 5,
+              "words": 75
+            },
+            "synthetic": false,
+            "text": "影像分割在临床工作流中承担关键作用。已有研究多集中在单一中心，跨中心泛化仍是空白。\n本文的贡献如下：提出一种轻量编码结构；给出两阶段训练流程；在两个数据集上完成评估。",
+            "title": "引言"
+          },
+          {
+            "label": "方法",
+            "order": 3,
+            "section_id": "methods",
+            "stats": {
+              "cjk_chars": 71,
+              "latin_words": 5,
+              "max_sentence_tokens": 25,
+              "mean_sentence_tokens": 19.0,
+              "numbers": 6,
+              "paragraphs": 2,
+              "sentences": 4,
+              "words": 76
+            },
+            "synthetic": false,
+            "text": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练 80 轮。\n编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。",
+            "title": "方法"
+          },
+          {
+            "label": "结果",
+            "order": 4,
+            "section_id": "results",
+            "stats": {
+              "cjk_chars": 133,
+              "latin_words": 2,
+              "max_sentence_tokens": 88,
+              "mean_sentence_tokens": 33.75,
+              "numbers": 4,
+              "paragraphs": 3,
+              "sentences": 4,
+              "words": 135
+            },
+            "synthetic": false,
+            "text": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。\n该流程在两个数据集上的表现说明编码结构与训练流程可以共同支持分割任务并且在输入分辨率变化时仍然保持稳定同时不需要额外的后处理步骤因此可以直接用于同类任务的实际部署与批量处理流程。\n多数样本的分割边界与人工标注接近。",
+            "title": "结果"
+          },
+          {
+            "label": "讨论",
+            "order": 5,
+            "section_id": "discussion",
+            "stats": {
+              "cjk_chars": 30,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 30.0,
+              "numbers": 0,
+              "paragraphs": 1,
+              "sentences": 1,
+              "words": 30
+            },
+            "synthetic": false,
+            "text": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "title": "讨论"
+          }
+        ],
+        "signals": {
+          "__all_percent__": {
+            "count": 5,
+            "label": "全文百分比数值",
+            "min_count": 0,
+            "satisfied": true,
+            "scope": [],
+            "signal": "__all_percent__"
+          },
+          "ablation": {
+            "count": 0,
+            "label": "消融/组件分析",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "methods",
+              "results"
+            ],
+            "signal": "ablation"
+          },
+          "baseline_comparison": {
+            "count": 0,
+            "label": "基线对照",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "methods",
+              "results"
+            ],
+            "signal": "baseline_comparison"
+          },
+          "code_availability": {
+            "count": 0,
+            "label": "代码可用性",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [],
+            "signal": "code_availability"
+          },
+          "contribution_statement": {
+            "count": 2,
+            "label": "贡献陈述",
+            "min_count": 1,
+            "satisfied": true,
+            "scope": [
+              "abstract",
+              "introduction"
+            ],
+            "signal": "contribution_statement"
+          },
+          "data_availability": {
+            "count": 0,
+            "label": "数据可用性",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [],
+            "signal": "data_availability"
+          },
+          "dataset_description": {
+            "count": 2,
+            "label": "数据/样本描述",
+            "min_count": 2,
+            "satisfied": true,
+            "scope": [
+              "methods"
+            ],
+            "signal": "dataset_description"
+          },
+          "effect_size": {
+            "count": 0,
+            "label": "效应量/区间估计",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "effect_size"
+          },
+          "error_analysis": {
+            "count": 0,
+            "label": "错误分析",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results",
+              "discussion"
+            ],
+            "signal": "error_analysis"
+          },
+          "figure_table_reference": {
+            "count": 0,
+            "label": "图表引用",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "figure_table_reference"
+          },
+          "gap_statement": {
+            "count": 1,
+            "label": "研究空白陈述",
+            "min_count": 1,
+            "satisfied": true,
+            "scope": [
+              "introduction",
+              "related_work"
+            ],
+            "signal": "gap_statement"
+          },
+          "limitation_statement": {
+            "count": 0,
+            "label": "局限性陈述",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "discussion",
+              "conclusion",
+              "limitations"
+            ],
+            "signal": "limitation_statement"
+          },
+          "quantitative_result": {
+            "count": 5,
+            "label": "定量结果",
+            "min_count": 2,
+            "satisfied": true,
+            "scope": [
+              "results",
+              "abstract"
+            ],
+            "signal": "quantitative_result"
+          },
+          "related_work": {
+            "count": 1,
+            "label": "相关工作对照",
+            "min_count": 1,
+            "satisfied": true,
+            "scope": [
+              "introduction",
+              "related_work"
+            ],
+            "signal": "related_work"
+          },
+          "reproducibility_details": {
+            "count": 2,
+            "label": "复现细节",
+            "min_count": 2,
+            "satisfied": true,
+            "scope": [
+              "methods"
+            ],
+            "signal": "reproducibility_details"
+          },
+          "statistical_test": {
+            "count": 0,
+            "label": "统计检验",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "statistical_test"
+          },
+          "uncertainty_report": {
+            "count": 0,
+            "label": "不确定性报告",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "uncertainty_report"
+          }
+        },
+        "slug": "simulated_review",
+        "stats": {
+          "constraint_failed": 0,
+          "constraint_total": 13,
+          "decision": "reject",
+          "decision_label": "拒稿（reject）",
+          "dimension_total": 5,
+          "duplicates_dropped": 0,
+          "info_total": 0,
+          "issue_total": 20,
+          "major_actionable": 13,
+          "major_not_actionable": 0,
+          "major_total": 13,
+          "max_dimension_score": 3.2,
+          "mean_dimension_score": 1.8,
+          "min_dimension_score": 0.0,
+          "minor_total": 7,
+          "paragraph_total": 9,
+          "required_signal_distinct": 10,
+          "required_signal_total": 10,
+          "satisfied_signal_total": 5,
+          "section_ids": [
+            "abstract",
+            "introduction",
+            "methods",
+            "results",
+            "discussion"
+          ],
+          "section_total": 5,
+          "sentence_total": 16,
+          "signal_coverage": 0.5,
+          "signal_evaluated_total": 16,
+          "upstream_available": 4,
+          "upstream_blockers": 2,
+          "upstream_issues": 4,
+          "upstream_skipped_resolved": 2,
+          "upstream_sources": 4,
+          "vague_major": 0,
+          "vague_total": 0,
+          "weighted_score": 1.64,
+          "weights": [
+            0.2,
+            0.25,
+            0.3,
+            0.1,
+            0.15
+          ],
+          "words_total": 373
+        },
+        "step": 86,
+        "submission": {
+          "article_type": "research",
+          "authors_declared": false,
+          "language": "zh",
+          "title": "合成自检：模拟审稿输入",
+          "track": "regular",
+          "venue": "自检用虚拟 venue",
+          "version": "v1"
+        },
+        "upstream": [
+          {
+            "artifact": "082_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "full_draft_v1",
+            "parsed": 2,
+            "path": "082_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 82
+          },
+          {
+            "artifact": "083_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "abstract_intro",
+            "parsed": 2,
+            "path": "083_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 83
+          },
+          {
+            "artifact": "084_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "citation_verification",
+            "parsed": 2,
+            "path": "084_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 84
+          },
+          {
+            "artifact": "085_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "internal_consistency",
+            "parsed": 2,
+            "path": "085_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 85
+          }
+        ]
+      },
+      "expected": {
+        "constraint_rows": [
+          {
+            "constraint": "major_all_actionable",
+            "lower": null,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "vague_major_zero",
+            "lower": null,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "rubric_weight_sum",
+            "lower": 0.999999,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "rubric",
+            "status": "ok",
+            "upper": 1.000001
+          },
+          {
+            "constraint": "dimensions_scored",
+            "lower": 5.0,
+            "measured": 5.0,
+            "ok": true,
+            "scope": "rubric",
+            "status": "ok",
+            "upper": 5.0
+          },
+          {
+            "constraint": "required_signals_evaluated",
+            "lower": 10.0,
+            "measured": 16.0,
+            "ok": true,
+            "scope": "signal",
+            "status": "ok",
+            "upper": 16.0
+          },
+          {
+            "constraint": "issue_total_min",
+            "lower": 3.0,
+            "measured": 20.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "major_total_min",
+            "lower": 1.0,
+            "measured": 13.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "upstream_sources_recorded",
+            "lower": 4.0,
+            "measured": 4.0,
+            "ok": true,
+            "scope": "upstream",
+            "status": "ok",
+            "upper": 4.0
+          },
+          {
+            "constraint": "duplicates_dropped_nonnegative",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "upstream",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "sections_nonempty",
+            "lower": 1.0,
+            "measured": 5.0,
+            "ok": true,
+            "scope": "manuscript",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "words_nonempty",
+            "lower": 1.0,
+            "measured": 373.0,
+            "ok": true,
+            "scope": "manuscript",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "weighted_score_in_range",
+            "lower": 0.0,
+            "measured": 1.64,
+            "ok": true,
+            "scope": "score",
+            "status": "ok",
+            "upper": 5.0
+          },
+          {
+            "constraint": "issue_severity_sum",
+            "lower": 20.0,
+            "measured": 20.0,
+            "ok": true,
+            "scope": "issue",
+            "status": "ok",
+            "upper": 20.0
+          }
+        ],
+        "criteria": [
+          {
+            "dimension": "novelty",
+            "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+            "label": "新颖性与定位",
+            "required_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "venue_ref": "",
+            "weight": 0.2
+          },
+          {
+            "dimension": "method_rigor",
+            "expectation": "材料、流程、参数可核对，关键组件有消融",
+            "label": "方法严谨性",
+            "required_signals": [
+              "dataset_description",
+              "reproducibility_details",
+              "ablation"
+            ],
+            "venue_ref": "",
+            "weight": 0.25
+          },
+          {
+            "dimension": "evidence",
+            "expectation": "有基线对照、统计检验与定量结果",
+            "label": "证据充分性",
+            "required_signals": [
+              "baseline_comparison",
+              "statistical_test",
+              "quantitative_result"
+            ],
+            "venue_ref": "",
+            "weight": 0.3
+          },
+          {
+            "dimension": "clarity",
+            "expectation": "术语有定义、句子可读、图表被正文引用",
+            "label": "写作清晰度",
+            "required_signals": [],
+            "venue_ref": "",
+            "weight": 0.1
+          },
+          {
+            "dimension": "reproducibility",
+            "expectation": "代码与数据获取途径明确",
+            "label": "可复现性",
+            "required_signals": [
+              "code_availability",
+              "data_availability"
+            ],
+            "venue_ref": "",
+            "weight": 0.15
+          }
+        ],
+        "decision": {
+          "base_decision": "reject",
+          "decision": "reject",
+          "decision_label": "拒稿（reject）",
+          "escalations": [
+            "min_dimension 0.0 < floor 2.0",
+            "major_count 13 > 2",
+            "upstream_blockers 2 > 0"
+          ],
+          "trace": [
+            {
+              "expected": ">=4.0",
+              "measured": 1.64,
+              "passed": false,
+              "rule": "weighted>=accept_min"
+            },
+            {
+              "expected": "==0",
+              "measured": 13,
+              "passed": false,
+              "rule": "major_count==0"
+            },
+            {
+              "expected": ">=3.5",
+              "measured": 0.0,
+              "passed": false,
+              "rule": "min_dimension>=accept_min_dimension"
+            },
+            {
+              "expected": ">=3.2",
+              "measured": 1.64,
+              "passed": false,
+              "rule": "weighted>=minor_min"
+            },
+            {
+              "expected": "<=2",
+              "measured": 13,
+              "passed": false,
+              "rule": "major_count<=max_major_for_minor"
+            },
+            {
+              "expected": ">=2.2",
+              "measured": 1.64,
+              "passed": false,
+              "rule": "weighted>=major_min"
+            },
+            {
+              "expected": "按档位阈值取首个满足档",
+              "measured": "拒稿（reject）",
+              "passed": true,
+              "rule": "base_level"
+            },
+            {
+              "expected": "只升不降",
+              "measured": "min_dimension 0.0 < floor 2.0；major_count 13 > 2；upstream_blockers 2 > 0",
+              "passed": true,
+              "rule": "escalation"
+            }
+          ]
+        },
+        "diagnostics": {
+          "findings_total": 16,
+          "findings_without_location": 0,
+          "hit_codes": [
+            "thin_section",
+            "no_baseline",
+            "no_ablation",
+            "no_statistical_test",
+            "no_seed_or_repeat",
+            "undefined_abbreviation",
+            "uncited_claim",
+            "no_data_availability",
+            "no_code_link",
+            "no_limitation",
+            "no_figure_reference",
+            "percentage_without_uncertainty",
+            "vague_quantity",
+            "abstract_overclaim",
+            "no_reference_section"
+          ],
+          "rules_hit": 15,
+          "rules_run": 17
+        },
+        "fingerprint": "c879718b3289f5025ea9aaee13efbda441bdbe2f0d06b89dfdbc0bd99fd4c436",
+        "fingerprint_payload": {
+          "decision": "reject",
+          "issues": [
+            {
+              "code": "abstract_overclaim",
+              "issue_id": "M01",
+              "location": "abstract · 第 1 段 第 2 句",
+              "severity": "major"
+            },
+            {
+              "code": "uncited_claim",
+              "issue_id": "M02",
+              "location": "abstract · 第 1 段 第 2 句",
+              "severity": "major"
+            },
+            {
+              "code": "uncited_claim",
+              "issue_id": "M03",
+              "location": "introduction · 第 1 段 第 2 句",
+              "severity": "major"
+            },
+            {
+              "code": "no_ablation",
+              "issue_id": "M04",
+              "location": "methods · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_reference_section",
+              "issue_id": "M05",
+              "location": "references · 全节缺失",
+              "severity": "major"
+            },
+            {
+              "code": "no_baseline",
+              "issue_id": "M06",
+              "location": "results · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_statistical_test",
+              "issue_id": "M07",
+              "location": "results · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "percentage_without_uncertainty",
+              "issue_id": "M08",
+              "location": "results · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "upstream_numeric_issue",
+              "issue_id": "M09",
+              "location": "results · 第 4 段",
+              "severity": "major"
+            },
+            {
+              "code": "upstream_numeric_issue",
+              "issue_id": "M10",
+              "location": "results · 第 4 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_data_availability",
+              "issue_id": "M11",
+              "location": "discussion · 文末声明缺失",
+              "severity": "major"
+            },
+            {
+              "code": "no_code_link",
+              "issue_id": "M12",
+              "location": "methods · 文末声明缺失",
+              "severity": "major"
+            },
+            {
+              "code": "no_seed_or_repeat",
+              "issue_id": "M13",
+              "location": "methods · 第 1 段",
+              "severity": "major"
+            },
+            {
+              "code": "no_limitation",
+              "issue_id": "n01",
+              "location": "discussion · 第 1 段",
+              "severity": "minor"
+            },
+            {
+              "code": "thin_section",
+              "issue_id": "n02",
+              "location": "discussion · 第 1 段",
+              "severity": "minor"
+            },
+            {
+              "code": "undefined_abbreviation",
+              "issue_id": "n03",
+              "location": "methods · 第 2 段",
+              "severity": "minor"
+            },
+            {
+              "code": "upstream_citation_issue",
+              "issue_id": "n04",
+              "location": "references · 条目 syn2023",
+              "severity": "minor"
+            },
+            {
+              "code": "upstream_citation_issue",
+              "issue_id": "n05",
+              "location": "references · 条目 syn2023",
+              "severity": "minor"
+            },
+            {
+              "code": "no_figure_reference",
+              "issue_id": "n06",
+              "location": "results · 第 1 段",
+              "severity": "minor"
+            },
+            {
+              "code": "vague_quantity",
+              "issue_id": "n07",
+              "location": "results · 第 3 段 第 1 句",
+              "severity": "minor"
+            }
+          ],
+          "rubric_id": "selftest-rubric-v1",
+          "scores": [
+            {
+              "coverage": 1.0,
+              "dimension": "novelty",
+              "score": 2.6
+            },
+            {
+              "coverage": 0.666667,
+              "dimension": "method_rigor",
+              "score": 3.2
+            },
+            {
+              "coverage": 0.333333,
+              "dimension": "evidence",
+              "score": 0.0
+            },
+            {
+              "coverage": 1.0,
+              "dimension": "clarity",
+              "score": 3.2
+            },
+            {
+              "coverage": 0.0,
+              "dimension": "reproducibility",
+              "score": 0.0
+            }
+          ],
+          "sections": [
+            {
+              "section_id": "abstract",
+              "words": 57
+            },
+            {
+              "section_id": "introduction",
+              "words": 75
+            },
+            {
+              "section_id": "methods",
+              "words": 76
+            },
+            {
+              "section_id": "results",
+              "words": 135
+            },
+            {
+              "section_id": "discussion",
+              "words": 30
+            }
+          ],
+          "step": 86,
+          "submission": {
+            "article_type": "research",
+            "authors_declared": false,
+            "language": "zh",
+            "title": "合成自检：模拟审稿输入",
+            "track": "regular",
+            "venue": "自检用虚拟 venue",
+            "version": "v1"
+          },
+          "upstream": [
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 82
+            },
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 83
+            },
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 84
+            },
+            {
+              "available": true,
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "step": 85
+            }
+          ],
+          "weights": {
+            "clarity": 0.1,
+            "evidence": 0.3,
+            "method_rigor": 0.25,
+            "novelty": 0.2,
+            "reproducibility": 0.15
+          }
+        },
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "issues": [
+          {
+            "acceptance": "摘要每个比较级断言都带适用范围，且与结果节一致",
+            "action": "改写摘要断言：限定数据集、任务与比较范围，并补 1 句边界说明；完成判据：摘要中每个比较级断言都带适用范围，且与结果节数值一致",
+            "actionable": true,
+            "code": "abstract_overclaim",
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "evidence": "摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M01",
+            "location": "abstract · 第 1 段 第 2 句",
+            "quote": "该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "section": "abstract",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "abstract_overclaim",
+            "title": "摘要断言过强",
+            "vague_flags": [],
+            "why": "摘要把有限条件下的结果写成普遍结论，容易误导读者；实测：摘要含比较级/首创类断言 1 句，限定词 0 处；摘要 57 词"
+          },
+          {
+            "acceptance": "该句含≥1 个引用标记，且文献可在参考文献表查到",
+            "action": "为该断言补充 1–3 条可核对的文献引用（作者-年份或编号），或把措辞降级为「据我们所知」并说明检索范围；完成判据：该句含≥1 个引用标记，且所引文献在参考文献表中可查到",
+            "actionable": true,
+            "code": "uncited_claim",
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "evidence": "该句含定位性断言且引用标记 0 个；全节引用标记 0 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M02",
+            "location": "abstract · 第 1 段 第 2 句",
+            "quote": "该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "section": "abstract",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "uncited_claim",
+            "title": "定位性断言缺少引用",
+            "vague_flags": [],
+            "why": "声称首创/最优/空白却未给出文献支撑，新颖性无法核验；实测：该句含定位性断言且引用标记 0 个；全节引用标记 0 个"
+          },
+          {
+            "acceptance": "该句含≥1 个引用标记，且文献可在参考文献表查到",
+            "action": "为该断言补充 1–3 条可核对的文献引用（作者-年份或编号），或把措辞降级为「据我们所知」并说明检索范围；完成判据：该句含≥1 个引用标记，且所引文献在参考文献表中可查到",
+            "actionable": true,
+            "code": "uncited_claim",
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "evidence": "该句含定位性断言且引用标记 0 个；全节引用标记 0 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M03",
+            "location": "introduction · 第 1 段 第 2 句",
+            "quote": "已有研究多集中在单一中心，跨中心泛化仍是空白。",
+            "section": "introduction",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "uncited_claim",
+            "title": "定位性断言缺少引用",
+            "vague_flags": [],
+            "why": "声称首创/最优/空白却未给出文献支撑，新颖性无法核验；实测：该句含定位性断言且引用标记 0 个；全节引用标记 0 个"
+          },
+          {
+            "acceptance": "每个关键组件都有移除/替换结果，且与完整模型同测试集",
+            "action": "补充消融实验（至少 2 组：逐个移除与逐个替换）：保持其余设置不变，逐项报告指标变化；完成判据：每个关键组件都有对应的移除/替换结果，且与完整模型在同一测试集上比较",
+            "actionable": true,
+            "code": "no_ablation",
+            "dimension": "method_rigor",
+            "dimension_label": "方法严谨性",
+            "evidence": "0 处消融/组件分析表述（下限 1 处），方法节 76 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M04",
+            "location": "methods · 第 1 段",
+            "quote": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练…",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_ablation",
+            "title": "缺少消融或组件分析",
+            "vague_flags": [],
+            "why": "无法判断性能来自哪个组件，方法贡献不可归因；实测：0 处消融/组件分析表述（下限 1 处），方法节 76 词"
+          },
+          {
+            "acceptance": "正文引用标记与文献条目一一对应，无悬空引用",
+            "action": "补充参考文献节与条目：为正文每个引用标记补至少 1 条文献，含作者、年份、题名、出处与 DOI/URL；完成判据：正文引用标记与文献条目一一对应，无悬空引用",
+            "actionable": true,
+            "code": "no_reference_section",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "参考文献节 0 段，全文引用标记 0 个（低于 3 个视为未建立文献基础）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M05",
+            "location": "references · 全节缺失",
+            "quote": "",
+            "section": "references",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_reference_section",
+            "title": "参考文献缺失",
+            "vague_flags": [],
+            "why": "没有参考文献表，任何定位性断言都无法核验；实测：参考文献节 0 段，全文引用标记 0 个（低于 3 个视为未建立文献基础）"
+          },
+          {
+            "acceptance": "该节出现≥2 个具名基线，且与主方法同划分同指标",
+            "action": "补充≥2 个具名基线：与主方法使用同一数据划分与同一评价指标，在同一张表中逐指标列出；完成判据：表中每个基线都有完整数值，并在表注写明数据划分与评价口径",
+            "actionable": true,
+            "code": "no_baseline",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "0 处基线/对照表述（下限 1 处），该节 3 段",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M06",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_baseline",
+            "title": "缺少基线对照",
+            "vague_flags": [],
+            "why": "没有基线就无法判断所报数值是否具有比较意义；实测：0 处基线/对照表述（下限 1 处），该节 3 段"
+          },
+          {
+            "acceptance": "每项主要比较都报告检验名、样本量与 p 值",
+            "action": "对主要比较补充至少 1 组统计检验：说明检验名、配对方式、样本量与多重比较校正，并报告检验统计量与 p 值；完成判据：每项主要比较都有检验名、样本量与 p 值三要素",
+            "actionable": true,
+            "code": "no_statistical_test",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "0 处检验统计量/检验名（下限 1 处），同节百分比数值 4 处",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M07",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_statistical_test",
+            "title": "缺少统计检验",
+            "vague_flags": [],
+            "why": "只报点估计无法区分真实差异与抽样波动；实测：0 处检验统计量/检验名（下限 1 处），同节百分比数值 4 处"
+          },
+          {
+            "acceptance": "结果表每个百分比都带区间或离散度，样本量单独成列",
+            "action": "为每个百分比补充至少 1 个置信区间或标准差，并说明样本量；完成判据：结果表中每个百分比都带区间或离散度，且样本量单独成列",
+            "actionable": true,
+            "code": "percentage_without_uncertainty",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "百分比数值 4 处，置信区间 0 处，p 值 0 处",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M08",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "percentage_without_uncertainty",
+            "title": "百分比未给不确定性",
+            "vague_flags": [],
+            "why": "只有点估计无法判断差异是否稳定；实测：百分比数值 4 处，置信区间 0 处，p 值 0 处"
+          },
+          {
+            "acceptance": "重跑 085 后该条不再出现在其问题清单",
+            "action": "按 085 修订清单复核 K-01：按表格原始数据改写该处数值；完成判据：重跑 085 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_numeric_issue",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "结果段数值与表格相差 0.13；原始严重度 critical",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M09",
+            "location": "results · 第 4 段",
+            "quote": "结果段数值与表格相差 0.13",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "upstream_085",
+            "source_ref": "K-01",
+            "title": "上游 085 已确认：value_deviation",
+            "vague_flags": [],
+            "why": "上游 085 已确认该问题（K-01）：结果段数值与表格相差 0.13；实测：原始严重度 critical，问题代码 value_deviation"
+          },
+          {
+            "acceptance": "重跑 085 后该条不再出现在其问题清单",
+            "action": "按 085 修订清单复核 M04-01：按参考值改正该处数值；完成判据：重跑 085 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_numeric_issue",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "与参考值相差 0.130000；原始严重度 critical",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M10",
+            "location": "results · 第 4 段",
+            "quote": "与参考值相差 0.130000",
+            "section": "results",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "upstream_085",
+            "source_ref": "M04-01",
+            "title": "上游 085 已确认：value_deviation",
+            "vague_flags": [],
+            "why": "上游 085 已确认该问题（M04-01）：与参考值相差 0.130000；实测：原始严重度 critical，问题代码 value_deviation"
+          },
+          {
+            "acceptance": "声明含数据标识与获取途径，且与伦理表述一致",
+            "action": "在文末补充数据可用性声明（2 项要素：数据标识与获取途径）：写清数据名称、获取途径（公开库/申请流程/受限制原因）与联系人角色；完成判据：声明含数据标识与获取途径两项，且与伦理审批表述一致",
+            "actionable": true,
+            "code": "no_data_availability",
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "evidence": "数据可用性声明 0 处（下限 1 处）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M11",
+            "location": "discussion · 文末声明缺失",
+            "quote": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "section": "discussion",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_data_availability",
+            "title": "缺少数据可用性声明",
+            "vague_flags": [],
+            "why": "读者无法判断数据能否获取，复现路径中断；实测：数据可用性声明 0 处（下限 1 处）"
+          },
+          {
+            "acceptance": "链接可访问，仓库内含运行说明与版本标识",
+            "action": "补充代码仓库或材料清单：给出至少 1 个可访问链接与版本号（或提交哈希），并说明运行入口与依赖；完成判据：链接可访问且仓库内含运行说明",
+            "actionable": true,
+            "code": "no_code_link",
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "evidence": "代码/材料链接 0 个，代码可用性表述 0 处（下限 1 处）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M12",
+            "location": "methods · 文末声明缺失",
+            "quote": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练…",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_code_link",
+            "title": "缺少代码或材料链接",
+            "vague_flags": [],
+            "why": "方法无法被独立重建，复现成本转移到读者；实测：代码/材料链接 0 个，代码可用性表述 0 处（下限 1 处）"
+          },
+          {
+            "acceptance": "种子与重复次数均有数值，结果表标注汇总方式",
+            "action": "在方法节写明至少 1 个随机种子值、重复次数与结果汇总方式（均值或中位数及离散度），并说明每次重复的划分是否固定；完成判据：种子与重复次数均有明确数值，且结果表标注汇总方式",
+            "actionable": true,
+            "code": "no_seed_or_repeat",
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "evidence": "随机过程相关表述 6 处，种子/重复次数 0 处；该节 76 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "M13",
+            "location": "methods · 第 1 段",
+            "quote": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练…",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须处理）",
+            "source": "rule_library",
+            "source_ref": "no_seed_or_repeat",
+            "title": "随机性未交代",
+            "vague_flags": [],
+            "why": "含随机过程的实验未给种子或重复次数，结果无法复现；实测：随机过程相关表述 6 处，种子/重复次数 0 处；该节 76 词"
+          },
+          {
+            "acceptance": "≥2 条局限，每条都有可执行的验证方向",
+            "action": "在讨论节补充局限性段落（至少 2 条）：逐条写清数据范围、评价口径与外推边界，每条给出对应的后续验证方式；完成判据：≥2 条局限且每条都有可执行的验证方向",
+            "actionable": true,
+            "code": "no_limitation",
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "evidence": "局限性表述 0 处（下限 1 处），该节 30 词",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n01",
+            "location": "discussion · 第 1 段",
+            "quote": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "section": "discussion",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "no_limitation",
+            "title": "缺少局限性讨论",
+            "vague_flags": [],
+            "why": "未交代适用边界，读者容易把结论外推过远；实测：局限性表述 0 处（下限 1 处），该节 30 词"
+          },
+          {
+            "acceptance": "该节词数达到策略下限，且每段含具体数字或具名对象",
+            "action": "扩写该章节至下限以上（实测 30 词 / 1 段（下限 45 词））：补入具体设置、判定规则与例外情形，删除无信息量的过渡句；完成判据：该节词数≥策略下限，且每段含≥1 个具体数字或具名对象",
+            "actionable": true,
+            "code": "thin_section",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "30 词 / 1 段（下限 45 词）",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n02",
+            "location": "discussion · 第 1 段",
+            "quote": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "section": "discussion",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "thin_section",
+            "title": "章节内容过短",
+            "vague_flags": [
+              "不足"
+            ],
+            "why": "该章节篇幅不足以承载应交代的信息，读者无法据此复核；实测：30 词 / 1 段（下限 45 词）"
+          },
+          {
+            "acceptance": "全文每个缩写首次出现处都有括号定义",
+            "action": "在缩写首次出现处补 1 次全称，格式为「全称（缩写）」，此后统一使用缩写，并在方法节列出全部自定义缩写；完成判据：全文每个缩写首次出现处都有括号定义，且不再出现同义异写",
+            "actionable": true,
+            "code": "undefined_abbreviation",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "缩写 DSC 出现 2 次，全文已定义缩写 0 个，未定义缩写共 1 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n03",
+            "location": "methods · 第 2 段",
+            "quote": "编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。",
+            "section": "methods",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "undefined_abbreviation",
+            "title": "缩写未定义",
+            "vague_flags": [],
+            "why": "缩写首次出现未给全称，读者需自行猜测；实测：缩写 DSC 出现 2 次，全文已定义缩写 0 个，未定义缩写共 1 个"
+          },
+          {
+            "acceptance": "重跑 084 后该条不再出现在其问题清单",
+            "action": "按 084 修订清单复核 K-02：统一作者书写格式；完成判据：重跑 084 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_citation_issue",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "作者书写缺全名；原始严重度 warning",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n04",
+            "location": "references · 条目 syn2023",
+            "quote": "作者书写缺全名",
+            "section": "references",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "upstream_084",
+            "source_ref": "K-02",
+            "title": "上游 084 已确认：author_style",
+            "vague_flags": [],
+            "why": "上游 084 已确认该问题（K-02）：作者书写缺全名；实测：原始严重度 warning，问题代码 author_style"
+          },
+          {
+            "acceptance": "重跑 084 后该条不再出现在其问题清单",
+            "action": "按 084 修订清单复核 R04-01：统一作者书写格式；完成判据：重跑 084 后该条不再出现在其问题清单",
+            "actionable": true,
+            "code": "upstream_citation_issue",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "作者书写需规范；原始严重度 warning",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n05",
+            "location": "references · 条目 syn2023",
+            "quote": "作者书写需规范",
+            "section": "references",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "upstream_084",
+            "source_ref": "R04-01",
+            "title": "上游 084 已确认：author_style",
+            "vague_flags": [],
+            "why": "上游 084 已确认该问题（R04-01）：作者书写需规范；实测：原始严重度 warning，问题代码 author_style"
+          },
+          {
+            "acceptance": "每个图表编号在正文出现≥1 次",
+            "action": "在结果段逐处标注图表编号（图 1 / 表 2），并让每个图表至少被正文引用 1 次；完成判据：每个图表编号在正文出现≥1 次，且引用位置紧邻对应结论",
+            "actionable": true,
+            "code": "no_figure_reference",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "图表引用 0 处（下限 1 处），该节 3 段",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n06",
+            "location": "results · 第 1 段",
+            "quote": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。",
+            "section": "results",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "no_figure_reference",
+            "title": "结果未引用图表",
+            "vague_flags": [],
+            "why": "结果段与图表脱节，读者无法把文字与证据对应；实测：图表引用 0 处（下限 1 处），该节 3 段"
+          },
+          {
+            "acceptance": "该句含具体数字与分母，或说明无法给出的原因",
+            "action": "把模糊数量替换为具体数字与统计口径（如「多数」改为「12/15 例」）；完成判据：该句含具体数字与分母，或明确说明为何无法给出数量",
+            "actionable": true,
+            "code": "vague_quantity",
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "evidence": "该句含模糊数量词且数字个数 0；全节数字 token 4 个",
+            "has_action": true,
+            "has_location": true,
+            "has_reason": true,
+            "issue_id": "n07",
+            "location": "results · 第 3 段 第 1 句",
+            "quote": "多数样本的分割边界与人工标注接近。",
+            "section": "results",
+            "severity": "minor",
+            "severity_label": "minor（建议处理）",
+            "source": "rule_library",
+            "source_ref": "vague_quantity",
+            "title": "模糊数量表述",
+            "vague_flags": [],
+            "why": "模糊数量使读者无法复核规模；实测：该句含模糊数量词且数字个数 0；全节数字 token 4 个"
+          }
+        ],
+        "merge": {
+          "duplicate_keys": [],
+          "duplicates_dropped": 0,
+          "merged_total": 20
+        },
+        "mode": "selftest",
+        "policy": {
+          "accept_min": 4.0,
+          "accept_min_dimension": 3.5,
+          "coverage_floor": 0.4,
+          "dimension_floor": 2.0,
+          "long_sentence_ratio": 0.2,
+          "long_sentence_tokens": 40,
+          "major_deduction": 0.8,
+          "major_min": 2.2,
+          "max_major_for_minor": 2,
+          "max_undefined_abbreviations": 2,
+          "max_vague_major": 0,
+          "min_action_chars": 30,
+          "min_issue_total": 3,
+          "min_major_issues": 1,
+          "min_reason_chars": 24,
+          "min_section_words": 45,
+          "minor_deduction": 0.3,
+          "minor_min": 3.2,
+          "required_sections": [
+            "introduction",
+            "methods",
+            "results",
+            "discussion"
+          ],
+          "scale_max": 5.0,
+          "weight_tolerance": 1e-06
+        },
+        "rubric_id": "selftest-rubric-v1",
+        "scope": {
+          "action_statement": "每条 major 意见都带位置、理由与可执行动作三要素；动作描述的是作者需要补做或改写的内容，程序不代做实验、不代写结果",
+          "dimension_labels": {
+            "clarity": "写作清晰度",
+            "evidence": "证据充分性",
+            "method_rigor": "方法严谨性",
+            "novelty": "新颖性与定位",
+            "reproducibility": "可复现性"
+          },
+          "dimensions": [
+            "novelty",
+            "method_rigor",
+            "evidence",
+            "clarity",
+            "reproducibility"
+          ],
+          "human_reviewer_required": true,
+          "network_checked": false,
+          "review_scope": "venue_rubric_based_simulated_review",
+          "scope_statement": "本报告按录入的目标 venue 评审标准清单逐维度核查稿件中**是否存在可核对的证据**，并据此生成作者自检用审稿意见；不判断思路是否真正新颖、不替代真人评审、不代表任何期刊的决定",
+          "upstream_statement": "084/085 已确认的问题按代码与位置去重后并入本报告，并保留原始 issue_id；上游不可用时如实记不可用，不用推测补齐"
+        },
+        "scores": [
+          {
+            "base_score": 5.0,
+            "coverage": 1.0,
+            "deduction": 2.4,
+            "dimension": "novelty",
+            "dimension_label": "新颖性与定位",
+            "major_count": 3,
+            "minor_count": 0,
+            "required_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "satisfied_signals": [
+              "gap_statement",
+              "contribution_statement"
+            ],
+            "score": 2.6,
+            "weight": 0.2,
+            "weighted_contribution": 0.52
+          },
+          {
+            "base_score": 4.0,
+            "coverage": 0.666667,
+            "deduction": 0.8,
+            "dimension": "method_rigor",
+            "dimension_label": "方法严谨性",
+            "major_count": 1,
+            "minor_count": 0,
+            "required_signals": [
+              "dataset_description",
+              "reproducibility_details",
+              "ablation"
+            ],
+            "satisfied_signals": [
+              "dataset_description",
+              "reproducibility_details"
+            ],
+            "score": 3.2,
+            "weight": 0.25,
+            "weighted_contribution": 0.8
+          },
+          {
+            "base_score": 3.0,
+            "coverage": 0.333333,
+            "deduction": 5.1,
+            "dimension": "evidence",
+            "dimension_label": "证据充分性",
+            "major_count": 6,
+            "minor_count": 1,
+            "required_signals": [
+              "baseline_comparison",
+              "statistical_test",
+              "quantitative_result"
+            ],
+            "satisfied_signals": [
+              "quantitative_result"
+            ],
+            "score": 0.0,
+            "weight": 0.3,
+            "weighted_contribution": 0.0
+          },
+          {
+            "base_score": 5.0,
+            "coverage": 1.0,
+            "deduction": 1.8,
+            "dimension": "clarity",
+            "dimension_label": "写作清晰度",
+            "major_count": 0,
+            "minor_count": 6,
+            "required_signals": [],
+            "satisfied_signals": [],
+            "score": 3.2,
+            "weight": 0.1,
+            "weighted_contribution": 0.32
+          },
+          {
+            "base_score": 2.0,
+            "coverage": 0.0,
+            "deduction": 2.4,
+            "dimension": "reproducibility",
+            "dimension_label": "可复现性",
+            "major_count": 3,
+            "minor_count": 0,
+            "required_signals": [
+              "code_availability",
+              "data_availability"
+            ],
+            "satisfied_signals": [],
+            "score": 0.0,
+            "weight": 0.15,
+            "weighted_contribution": 0.0
+          }
+        ],
+        "sections": [
+          {
+            "label": "摘要",
+            "order": 1,
+            "section_id": "abstract",
+            "stats": {
+              "cjk_chars": 57,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 28.5,
+              "numbers": 1,
+              "paragraphs": 1,
+              "sentences": 2,
+              "words": 57
+            },
+            "synthetic": false,
+            "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。",
+            "title": "摘要"
+          },
+          {
+            "label": "引言",
+            "order": 2,
+            "section_id": "introduction",
+            "stats": {
+              "cjk_chars": 75,
+              "latin_words": 0,
+              "max_sentence_tokens": 21,
+              "mean_sentence_tokens": 15.0,
+              "numbers": 0,
+              "paragraphs": 2,
+              "sentences": 5,
+              "words": 75
+            },
+            "synthetic": false,
+            "text": "影像分割在临床工作流中承担关键作用。已有研究多集中在单一中心，跨中心泛化仍是空白。\n本文的贡献如下：提出一种轻量编码结构；给出两阶段训练流程；在两个数据集上完成评估。",
+            "title": "引言"
+          },
+          {
+            "label": "方法",
+            "order": 3,
+            "section_id": "methods",
+            "stats": {
+              "cjk_chars": 71,
+              "latin_words": 5,
+              "max_sentence_tokens": 25,
+              "mean_sentence_tokens": 19.0,
+              "numbers": 6,
+              "paragraphs": 2,
+              "sentences": 4,
+              "words": 76
+            },
+            "synthetic": false,
+            "text": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练 80 轮。\n编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。",
+            "title": "方法"
+          },
+          {
+            "label": "结果",
+            "order": 4,
+            "section_id": "results",
+            "stats": {
+              "cjk_chars": 133,
+              "latin_words": 2,
+              "max_sentence_tokens": 88,
+              "mean_sentence_tokens": 33.75,
+              "numbers": 4,
+              "paragraphs": 3,
+              "sentences": 4,
+              "words": 135
+            },
+            "synthetic": false,
+            "text": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。\n该流程在两个数据集上的表现说明编码结构与训练流程可以共同支持分割任务并且在输入分辨率变化时仍然保持稳定同时不需要额外的后处理步骤因此可以直接用于同类任务的实际部署与批量处理流程。\n多数样本的分割边界与人工标注接近。",
+            "title": "结果"
+          },
+          {
+            "label": "讨论",
+            "order": 5,
+            "section_id": "discussion",
+            "stats": {
+              "cjk_chars": 30,
+              "latin_words": 0,
+              "max_sentence_tokens": 30,
+              "mean_sentence_tokens": 30.0,
+              "numbers": 0,
+              "paragraphs": 1,
+              "sentences": 1,
+              "words": 30
+            },
+            "synthetic": false,
+            "text": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。",
+            "title": "讨论"
+          }
+        ],
+        "signals": {
+          "__all_percent__": {
+            "count": 5,
+            "label": "全文百分比数值",
+            "min_count": 0,
+            "satisfied": true,
+            "scope": [],
+            "signal": "__all_percent__"
+          },
+          "ablation": {
+            "count": 0,
+            "label": "消融/组件分析",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "methods",
+              "results"
+            ],
+            "signal": "ablation"
+          },
+          "baseline_comparison": {
+            "count": 0,
+            "label": "基线对照",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "methods",
+              "results"
+            ],
+            "signal": "baseline_comparison"
+          },
+          "code_availability": {
+            "count": 0,
+            "label": "代码可用性",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [],
+            "signal": "code_availability"
+          },
+          "contribution_statement": {
+            "count": 2,
+            "label": "贡献陈述",
+            "min_count": 1,
+            "satisfied": true,
+            "scope": [
+              "abstract",
+              "introduction"
+            ],
+            "signal": "contribution_statement"
+          },
+          "data_availability": {
+            "count": 0,
+            "label": "数据可用性",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [],
+            "signal": "data_availability"
+          },
+          "dataset_description": {
+            "count": 2,
+            "label": "数据/样本描述",
+            "min_count": 2,
+            "satisfied": true,
+            "scope": [
+              "methods"
+            ],
+            "signal": "dataset_description"
+          },
+          "effect_size": {
+            "count": 0,
+            "label": "效应量/区间估计",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "effect_size"
+          },
+          "error_analysis": {
+            "count": 0,
+            "label": "错误分析",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results",
+              "discussion"
+            ],
+            "signal": "error_analysis"
+          },
+          "figure_table_reference": {
+            "count": 0,
+            "label": "图表引用",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "figure_table_reference"
+          },
+          "gap_statement": {
+            "count": 1,
+            "label": "研究空白陈述",
+            "min_count": 1,
+            "satisfied": true,
+            "scope": [
+              "introduction",
+              "related_work"
+            ],
+            "signal": "gap_statement"
+          },
+          "limitation_statement": {
+            "count": 0,
+            "label": "局限性陈述",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "discussion",
+              "conclusion",
+              "limitations"
+            ],
+            "signal": "limitation_statement"
+          },
+          "quantitative_result": {
+            "count": 5,
+            "label": "定量结果",
+            "min_count": 2,
+            "satisfied": true,
+            "scope": [
+              "results",
+              "abstract"
+            ],
+            "signal": "quantitative_result"
+          },
+          "related_work": {
+            "count": 1,
+            "label": "相关工作对照",
+            "min_count": 1,
+            "satisfied": true,
+            "scope": [
+              "introduction",
+              "related_work"
+            ],
+            "signal": "related_work"
+          },
+          "reproducibility_details": {
+            "count": 2,
+            "label": "复现细节",
+            "min_count": 2,
+            "satisfied": true,
+            "scope": [
+              "methods"
+            ],
+            "signal": "reproducibility_details"
+          },
+          "statistical_test": {
+            "count": 0,
+            "label": "统计检验",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "statistical_test"
+          },
+          "uncertainty_report": {
+            "count": 0,
+            "label": "不确定性报告",
+            "min_count": 1,
+            "satisfied": false,
+            "scope": [
+              "results"
+            ],
+            "signal": "uncertainty_report"
+          }
+        },
+        "slug": "simulated_review",
+        "stats": {
+          "constraint_failed": 0,
+          "constraint_total": 13,
+          "decision": "reject",
+          "decision_label": "拒稿（reject）",
+          "dimension_total": 5,
+          "duplicates_dropped": 0,
+          "info_total": 0,
+          "issue_total": 20,
+          "major_actionable": 13,
+          "major_not_actionable": 0,
+          "major_total": 13,
+          "max_dimension_score": 3.2,
+          "mean_dimension_score": 1.8,
+          "min_dimension_score": 0.0,
+          "minor_total": 7,
+          "paragraph_total": 9,
+          "required_signal_distinct": 10,
+          "required_signal_total": 10,
+          "satisfied_signal_total": 5,
+          "section_ids": [
+            "abstract",
+            "introduction",
+            "methods",
+            "results",
+            "discussion"
+          ],
+          "section_total": 5,
+          "sentence_total": 16,
+          "signal_coverage": 0.5,
+          "signal_evaluated_total": 16,
+          "upstream_available": 4,
+          "upstream_blockers": 2,
+          "upstream_issues": 4,
+          "upstream_skipped_resolved": 2,
+          "upstream_sources": 4,
+          "vague_major": 0,
+          "vague_total": 0,
+          "weighted_score": 1.64,
+          "weights": [
+            0.2,
+            0.25,
+            0.3,
+            0.1,
+            0.15
+          ],
+          "words_total": 373
+        },
+        "step": 86,
+        "submission": {
+          "article_type": "research",
+          "authors_declared": false,
+          "language": "zh",
+          "title": "合成自检：模拟审稿输入",
+          "track": "regular",
+          "venue": "自检用虚拟 venue",
+          "version": "v1"
+        },
+        "upstream": [
+          {
+            "artifact": "082_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "full_draft_v1",
+            "parsed": 2,
+            "path": "082_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 82
+          },
+          {
+            "artifact": "083_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "abstract_intro",
+            "parsed": 2,
+            "path": "083_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 83
+          },
+          {
+            "artifact": "084_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "citation_verification",
+            "parsed": 2,
+            "path": "084_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 84
+          },
+          {
+            "artifact": "085_synthetic/outputs/artifact",
+            "available": true,
+            "detail": "自测合成上游快照",
+            "label": "internal_consistency",
+            "parsed": 2,
+            "path": "085_synthetic/outputs/artifact",
+            "reason": "",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 85
+          }
+        ]
+      },
+      "name": "bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_json_serializable",
+      "passed": true
+    },
+    {
+      "actual": "c879718b3289f5025ea9aaee13efbda441bdbe2f0d06b89dfdbc0bd99fd4c436",
+      "expected": "c879718b3289f5025ea9aaee13efbda441bdbe2f0d06b89dfdbc0bd99fd4c436",
+      "name": "fingerprint_reproducible",
+      "passed": true
+    },
+    {
+      "actual": "c879718b3289f5025ea9aaee13efbda441bdbe2f0d06b89dfdbc0bd99fd4c436",
+      "expected": "c879718b3289f5025ea9aaee13efbda441bdbe2f0d06b89dfdbc0bd99fd4c436",
+      "name": "fingerprint_matches_payload",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_scores_block",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_decision_block",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_major_block",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_minor_block",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_major_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_major_actions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_scope",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_quality_section",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "score_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 20,
+      "expected": 20,
+      "name": "issue_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "issue_rows_match_jsonl_fields",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "constraint_rows_ge_ten",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "constraints_all_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        "ok"
+      ],
+      "expected": [
+        true,
+        "ok"
+      ],
+      "name": "recompute_constraint_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        false,
+        "above_upper"
+      ],
+      "expected": [
+        false,
+        "above_upper"
+      ],
+      "name": "recompute_constraint_above",
+      "passed": true
+    },
+    {
+      "actual": [
+        false,
+        "below_lower"
+      ],
+      "expected": [
+        false,
+        "below_lower"
+      ],
+      "name": "recompute_constraint_below",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        1,
+        1
+      ],
+      "expected": [
+        2,
+        1,
+        1
+      ],
+      "name": "self_test_payload_counts",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 134,
+  "slug": "simulated_review",
+  "step": 86,
+  "total": 134
+}

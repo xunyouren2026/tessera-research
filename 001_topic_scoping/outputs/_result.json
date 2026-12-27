@@ -1,0 +1,184 @@
+{
+  "acceptance_criteria": "每个方向有可查证的近期文献或事件支撑；导师口头/书面确认进入预检索",
+  "artifacts": [
+    "001_directions.json",
+    "001_evidence.csv",
+    "001_scores.json",
+    "001_verification.json",
+    "001_self_test.json",
+    "001_directions.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "实际方向数 3",
+      "evidence": "001_directions.json",
+      "name": "direction_count_in_2_3",
+      "passed": true
+    },
+    {
+      "detail": "每个方向均有说明为什么现在值得做的动机文字",
+      "evidence": "001_directions.json",
+      "name": "every_direction_has_motivation",
+      "passed": true
+    },
+    {
+      "detail": "证据数 [2, 2, 2]",
+      "evidence": "001_evidence.csv",
+      "name": "every_direction_has_evidence",
+      "passed": true
+    },
+    {
+      "detail": "6/6 条证据具备可机读标识",
+      "evidence": "001_evidence.csv",
+      "name": "every_evidence_has_machine_readable_identifier",
+      "passed": true
+    },
+    {
+      "detail": "6/6 条证据在 24 个月窗口内（参考日 2026-11-15）",
+      "evidence": "001_evidence.csv",
+      "name": "every_evidence_within_recent_window",
+      "passed": true
+    },
+    {
+      "detail": "全部标识符通过本地格式规则（不等于元数据已核实）",
+      "evidence": "001_verification.json",
+      "name": "all_identifiers_format_valid",
+      "passed": true
+    },
+    {
+      "detail": "metadata_verified 仅在 Crossref 真实返回时置真",
+      "evidence": "001_verification.json",
+      "name": "no_false_metadata_verification_claim",
+      "passed": true
+    },
+    {
+      "detail": "导师确认校验问题 0 条",
+      "evidence": "001_directions.json",
+      "name": "supervisor_confirmation_complete",
+      "passed": true
+    },
+    {
+      "detail": "覆盖 ['D1', 'D2', 'D3'] / 需要 ['D1', 'D2', 'D3']",
+      "evidence": "001_directions.json",
+      "name": "confirmation_covers_all_directions",
+      "passed": true
+    },
+    {
+      "detail": "schema 错误 0 条",
+      "evidence": "001_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "冲突 0 组，判重移除 0 条",
+      "evidence": "001_verification.json",
+      "name": "no_duplicate_or_conflicting_evidence",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 79/79 通过",
+      "evidence": "001_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "方向记录 JSON 往返一致",
+      "evidence": "001_directions.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部方向标题与 id",
+      "evidence": "001_directions.md",
+      "name": "report_contains_all_directions",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "001_directions.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准，便于人工复核",
+      "evidence": "001_directions.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数应等于证据数 6",
+      "evidence": "001_evidence.csv",
+      "name": "evidence_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "主产物 001_directions.md 存在",
+      "evidence": "001_topic_scoping/outputs/001_directions.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:51:52+00:00",
+  "metrics": {
+    "coverage_mean": 0.736521,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "001_directions",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/001_directions.json",
+        "rows": 1,
+        "sha256": "738102c149b8e3c43ca6997a4ca3fedea5be8893d21c55ae5dc0a37bec28b27e"
+      },
+      {
+        "name": "001_supervisor_confirmation",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/001_supervisor_confirmation.json",
+        "rows": 1,
+        "sha256": "8a57c0556479aa30313c9d5f54d49728a9ccd39bdd3029528ff9eeafbf41a56e"
+      }
+    ],
+    "direction_count": 3,
+    "duplicates_removed": 0,
+    "evidence_count": 6,
+    "mode": "real",
+    "online_verifications": 0,
+    "schema_warnings": 0,
+    "self_test_passed": 79,
+    "self_test_total": 79
+  },
+  "mode": "real",
+  "note": "方向、动机、证据、导师确认均来自输入材料；程序只做结构化、核验与验收，不代写研究内容",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "topic_scoping",
+  "started_at": "2026-12-27T05:51:52+00:00",
+  "step": 1
+}

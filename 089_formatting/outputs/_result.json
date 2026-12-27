@@ -1,0 +1,247 @@
+{
+  "acceptance_criteria": "venue 格式清单 100% 通过；补充材料可独立打开；数据可用性声明齐全",
+  "artifacts": [
+    "089_formatted/manuscript.md",
+    "089_formatted/references.md",
+    "089_formatted/figures_tables.md",
+    "089_formatted/data_availability.md",
+    "089_formatted/contributions.md",
+    "089_formatted/supplements/SUP-B.md",
+    "089_formatted/format_check.json",
+    "089_formatted/rule_outcomes.csv",
+    "089_formatted/_index.json",
+    "089_self_test.json",
+    "089_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "材料包目录内真实文件 10 个（补充材料 2 份），索引存在=True",
+      "evidence": "089_formatted",
+      "name": "package_directory_populated",
+      "passed": true
+    },
+    {
+      "detail": "索引登记 8 个文件，独立重算一致 True",
+      "evidence": "089_formatted/_index.json",
+      "name": "index_sha256_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "规则 15 条，失败 6 条（VR-02, VR-03, VR-04, VR-12, VR-14）",
+      "evidence": "089_formatted/format_check.json",
+      "name": "venue_checklist_fully_passed",
+      "passed": false
+    },
+    {
+      "detail": "规则定义 15 条与结果 15 行逐条对齐（编号/类型/目标一致）",
+      "evidence": "089_formatted/rule_outcomes.csv",
+      "name": "rule_outcomes_match_rule_definitions",
+      "passed": true
+    },
+    {
+      "detail": "判据 4 行，不满足/不可复算 ['0.6 == 1.0 -> 不满足', '0.0 == 1.0 -> 不满足', '0.0 == 1.0 -> 不满足']",
+      "evidence": "089_formatted/format_check.json",
+      "name": "acceptance_criteria_recomputable",
+      "passed": false
+    },
+    {
+      "detail": "排序口径 citation_key，产物顺序 2 条，与指纹载荷一致=True",
+      "evidence": "089_formatted/references.md",
+      "name": "reference_sort_matches_venue_rule",
+      "passed": true
+    },
+    {
+      "detail": "文献 2 条，缺字段合计 0 处；不完整条目 0 条",
+      "evidence": "089_formatted/references.md",
+      "name": "reference_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "补充材料 1 份，磁盘文件 2 份，问题 ['SUP-B:核验未通过']",
+      "evidence": "089_formatted/supplements",
+      "name": "supplementary_materials_standalone",
+      "passed": false
+    },
+    {
+      "detail": "必备字段 3 个，缺失 无；声明正文 60 字符",
+      "evidence": "089_formatted/data_availability.md",
+      "name": "data_availability_statement_complete",
+      "passed": false
+    },
+    {
+      "detail": "贡献 2 条，条目问题 2 处，缺必备类型 无",
+      "evidence": "089_formatted/contributions.md",
+      "name": "contribution_statement_complete",
+      "passed": false
+    },
+    {
+      "detail": "图 1 张（问题 0），表 1 张（问题 0），图编号连续=True",
+      "evidence": "089_formatted/figures_tables.md",
+      "name": "figures_tables_numbered_and_captioned",
+      "passed": true
+    },
+    {
+      "detail": "正文引用标记 1 处，无法解析 1 处：ref_a",
+      "evidence": "089_formatted/manuscript.md",
+      "name": "in_text_citations_resolvable",
+      "passed": false
+    },
+    {
+      "detail": "主稿 7102 字符；必需小节 6/6；机器可复读块 6/6",
+      "evidence": "089_formatted/manuscript.md",
+      "name": "manuscript_blocks_and_headers_complete",
+      "passed": true
+    },
+    {
+      "detail": "正文 189 字符 / 摘要 43 字符 / 关键词 2 个 / 分节 2 节；结构问题 ['正文总长 189 字符 < 策略下限 607', '摘要长度 43 字符 < 策略下限 97', '关键词数 2 < 策略下限 16']",
+      "evidence": "089_formatted/manuscript.md",
+      "name": "manuscript_structure_meets_thresholds",
+      "passed": false
+    },
+    {
+      "detail": "重算 6767577f85413d5f… vs 记录 6767577f85413d5f…",
+      "evidence": "089_formatted/format_check.json",
+      "name": "fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "CSV 15 行 / JSON 15 行，编号顺序一致=True",
+      "evidence": "089_formatted/rule_outcomes.csv",
+      "name": "rule_outcome_csv_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 173/173 通过，要求 >= 40 且全过",
+      "evidence": "089_self_test.json",
+      "name": "module_self_test_sufficient",
+      "passed": true
+    },
+    {
+      "detail": "模式 selftest，合成声明=不存在",
+      "evidence": "089_formatted/manuscript.md",
+      "name": "mode_notice_consistent",
+      "passed": false
+    },
+    {
+      "detail": "requires_human=True 且主稿含两条人工职责声明",
+      "evidence": "089_formatted/manuscript.md",
+      "name": "human_review_disclaimer",
+      "passed": true
+    },
+    {
+      "detail": "上游 1 个，异常 无，可用 1 个",
+      "evidence": "089_formatted/format_check.json",
+      "name": "upstream_snapshots_truthful",
+      "passed": true
+    },
+    {
+      "detail": "核验记录 10 个产物，一致性=True",
+      "evidence": "089_verification.json",
+      "name": "artifact_verification_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物 089_formatted 存在",
+      "evidence": "089_formatting/outputs/089_formatted",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 10",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 21 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_088']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:44:02+00:00",
+  "metrics": {
+    "citation_marker_total": 1,
+    "citation_unresolved_total": 1,
+    "compliant": false,
+    "contribution_problem_total": 2,
+    "contribution_total": 2,
+    "criteria_failed": 4,
+    "data_missing_count": 1,
+    "data_origins": [
+      {
+        "name": "089_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/089_input.json",
+        "rows": 1,
+        "sha256": "ddb766d4d8ab6f5026564072256d0c8e0d2700773b46155a301c7651e8284aad"
+      },
+      {
+        "name": "upstream_088",
+        "origin": "UPSTREAM_STEP_088",
+        "path": "088_final_supervisor_review/outputs/088_final_review.md",
+        "rows": 1,
+        "sha256": "838486c7eb2396c7a1a8d2d360c3a06dbfa680ee42f8689aaeb1676220aa3bd8"
+      }
+    ],
+    "failed_rule_ids": [
+      "VR-02",
+      "VR-03",
+      "VR-04",
+      "VR-12",
+      "VR-14",
+      "VR-15"
+    ],
+    "figure_total": 1,
+    "fingerprint": "6767577f85413d5f1f887a986a66b80f4f814849bdf88b771dae6d890ab48599",
+    "index_file_count": 8,
+    "index_hash_ok": true,
+    "mode": "selftest",
+    "reference_missing_field_total": 0,
+    "reference_total": 2,
+    "requires_human_confirmation": true,
+    "rule_applicable": 15,
+    "rule_failed": 6,
+    "rule_pass_ratio": 0.6,
+    "rule_passed": 9,
+    "rule_skipped": 0,
+    "rule_total": 15,
+    "self_test_passed": 173,
+    "self_test_total": 173,
+    "supplement_standalone_ok": false,
+    "supplement_total": 1,
+    "table_total": 1,
+    "upstream_available": [
+      88
+    ],
+    "upstream_unavailable": []
+  },
+  "mode": "selftest",
+  "note": "venue 规则、参考文献排序口径与引用样式全部取自录入材料；格式合规与否由逐条规则求值决定。本步只做格式核对与排版，不代表已通过 venue 审稿，最终投稿仍须作者本人在投稿系统中核对并提交。",
+  "ok": false,
+  "passed": false,
+  "requires_human": true,
+  "slug": "formatting",
+  "started_at": "2026-12-27T05:44:02+00:00",
+  "step": 89
+}

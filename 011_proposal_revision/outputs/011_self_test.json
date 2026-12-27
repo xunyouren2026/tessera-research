@@ -1,0 +1,1446 @@
+{
+  "cases": [
+    {
+      "actual": "proposal_revision",
+      "expected": "proposal_revision",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "011_proposal_v2.pdf",
+      "expected": "011_proposal_v2.pdf",
+      "name": "artifact_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "??,A",
+      "expected": "??,A",
+      "name": "ascii_transcribe_cjk_punct",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "ascii_transcribe_latin_accent",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "ascii_transcribe_e_acute",
+      "passed": true
+    },
+    {
+      "actual": [
+        "abc",
+        "def"
+      ],
+      "expected": [
+        "abc",
+        "def"
+      ],
+      "name": "wrap_hard_cut",
+      "passed": true
+    },
+    {
+      "actual": [
+        "hello",
+        "world"
+      ],
+      "expected": [
+        "hello",
+        "world"
+      ],
+      "name": "wrap_on_space",
+      "passed": true
+    },
+    {
+      "actual": [
+        " "
+      ],
+      "expected": [
+        " "
+      ],
+      "name": "wrap_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "中",
+        "文",
+        "NER"
+      ],
+      "expected": [
+        "中",
+        "文",
+        "NER"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "中",
+        "文",
+        "ner"
+      ],
+      "expected": [
+        "中",
+        "文",
+        "ner"
+      ],
+      "name": "normalize_tokens_lower",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "sha256_len",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "lcs_classic_reference",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "lcs_matrix_diagonal",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "lcs_empty",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "section_diff_added",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "section_diff_removed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "section_diff_unchanged",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "section_diff_ratio",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "c",
+        "d"
+      ],
+      "expected": [
+        "a",
+        "c",
+        "d"
+      ],
+      "name": "section_diff_replay",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "section_diff_verify_replay",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "diff_text_has_delete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "diff_text_has_insert",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "diff_replay_detects_mismatch",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "diff_all_sections_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "diff_all_changed",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "diff_stats_changed_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "diff_stats_mean_bounded",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "compute_diff_statistics_empty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "change_index_size",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "decision_index_size",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "detect_unresponded_none",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S1",
+        "S2"
+      ],
+      "expected": [
+        "S1",
+        "S2"
+      ],
+      "name": "detect_unresponded_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_change_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "orphan_decision_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bindings_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bindings_all_closed",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "closure_required_rate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_all_required_closed",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "closure_unresponded_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_suggested_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "partial_binding_unresponded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structure_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structure_order_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "structure_detects_bad_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "five_elements_all_present",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "five_elements_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "meta_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "meta_detects_bad_order",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "parse_date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "parse_date_cn",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprints_distinct",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "fingerprint_section_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "fingerprint_text_chars",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "fingerprint_text_tokens",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "method_argument_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "method_argument_overlap",
+      "passed": true
+    },
+    {
+      "actual": "\\(x\\)\\\\y",
+      "expected": "\\(x\\)\\\\y",
+      "name": "pdf_escape",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F2",
+        "Head"
+      ],
+      "expected": [
+        "F2",
+        "Head"
+      ],
+      "name": "pdf_line_style_bold",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F1",
+        "plain"
+      ],
+      "expected": [
+        "F1",
+        "plain"
+      ],
+      "name": "pdf_line_style_body",
+      "passed": true
+    },
+    {
+      "actual": "D:20260120000000Z",
+      "expected": "D:20260120000000Z",
+      "name": "pdf_date_string",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_stream_has_bt_et",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_starts_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ends_eof",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_catalog",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_startxref_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_object_offsets",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_length_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_stream_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_multi_page",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_endobj_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_deterministic",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_rejects_garbage",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_lines_nonempty",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "must",
+        "change_id": "R1",
+        "description": "补充方法学论证",
+        "raised_at": "2026-01-08",
+        "reviewer": "评审甲",
+        "section": "methods",
+        "severity": "high"
+      },
+      "expected": {
+        "category": "must",
+        "change_id": "R1",
+        "description": "补充方法学论证",
+        "raised_at": "2026-01-08",
+        "reviewer": "评审甲",
+        "section": "methods",
+        "severity": "high"
+      },
+      "name": "roundtrip_change",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action": "adopt",
+        "bound_section": "methods",
+        "change_id": "R1",
+        "decided_at": "2026-01-18",
+        "decided_by": "研究生",
+        "evidence_ref": "v2:methods#arg",
+        "rationale": "已在方法章节补充参数效率与收敛判据的可复算论证"
+      },
+      "expected": {
+        "action": "adopt",
+        "bound_section": "methods",
+        "change_id": "R1",
+        "decided_at": "2026-01-18",
+        "decided_by": "研究生",
+        "evidence_ref": "v2:methods#arg",
+        "rationale": "已在方法章节补充参数效率与收敛判据的可复算论证"
+      },
+      "name": "roundtrip_decision",
+      "passed": true
+    },
+    {
+      "actual": {
+        "key": "background",
+        "order": 0,
+        "title": "研究背景与意义",
+        "v1_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。",
+        "v2_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。本次修订补充了可核验的论证与对照安排。"
+      },
+      "expected": {
+        "key": "background",
+        "order": 0,
+        "title": "研究背景与意义",
+        "v1_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。",
+        "v2_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。本次修订补充了可核验的论证与对照安排。"
+      },
+      "name": "roundtrip_section",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action": "adopt",
+        "bound_section": "methods",
+        "category": "must",
+        "change_id": "R1",
+        "closure_status": "closed",
+        "is_responded": true,
+        "issues": [],
+        "rationale_ok": true,
+        "section_changed": true
+      },
+      "expected": {
+        "action": "adopt",
+        "bound_section": "methods",
+        "category": "must",
+        "change_id": "R1",
+        "closure_status": "closed",
+        "is_responded": true,
+        "issues": [],
+        "rationale_ok": true,
+        "section_changed": true
+      },
+      "name": "roundtrip_binding",
+      "passed": true
+    },
+    {
+      "actual": {
+        "added": 18,
+        "change_ratio": 0.2,
+        "ops": [
+          [
+            "equal",
+            "研"
+          ],
+          [
+            "equal",
+            "究"
+          ],
+          [
+            "equal",
+            "内"
+          ],
+          [
+            "equal",
+            "容"
+          ],
+          [
+            "equal",
+            "与"
+          ],
+          [
+            "equal",
+            "方"
+          ],
+          [
+            "equal",
+            "法"
+          ],
+          [
+            "equal",
+            "拟"
+          ],
+          [
+            "equal",
+            "采"
+          ],
+          [
+            "equal",
+            "用"
+          ],
+          [
+            "equal",
+            "指"
+          ],
+          [
+            "equal",
+            "令"
+          ],
+          [
+            "equal",
+            "微"
+          ],
+          [
+            "equal",
+            "调"
+          ],
+          [
+            "equal",
+            "与"
+          ],
+          [
+            "equal",
+            "检"
+          ],
+          [
+            "equal",
+            "索"
+          ],
+          [
+            "equal",
+            "增"
+          ],
+          [
+            "equal",
+            "强"
+          ],
+          [
+            "equal",
+            "两"
+          ],
+          [
+            "equal",
+            "条"
+          ],
+          [
+            "equal",
+            "技"
+          ],
+          [
+            "equal",
+            "术"
+          ],
+          [
+            "equal",
+            "路"
+          ],
+          [
+            "equal",
+            "线"
+          ],
+          [
+            "equal",
+            "固"
+          ],
+          [
+            "equal",
+            "定"
+          ],
+          [
+            "equal",
+            "评"
+          ],
+          [
+            "equal",
+            "测"
+          ],
+          [
+            "equal",
+            "指"
+          ],
+          [
+            "equal",
+            "标"
+          ],
+          [
+            "equal",
+            "与"
+          ],
+          [
+            "equal",
+            "公"
+          ],
+          [
+            "equal",
+            "开"
+          ],
+          [
+            "equal",
+            "基"
+          ],
+          [
+            "equal",
+            "线"
+          ],
+          [
+            "insert",
+            "本"
+          ],
+          [
+            "insert",
+            "次"
+          ],
+          [
+            "insert",
+            "修"
+          ],
+          [
+            "insert",
+            "订"
+          ],
+          [
+            "insert",
+            "补"
+          ],
+          [
+            "insert",
+            "充"
+          ],
+          [
+            "insert",
+            "了"
+          ],
+          [
+            "insert",
+            "可"
+          ],
+          [
+            "insert",
+            "核"
+          ],
+          [
+            "insert",
+            "验"
+          ],
+          [
+            "insert",
+            "的"
+          ],
+          [
+            "insert",
+            "论"
+          ],
+          [
+            "insert",
+            "证"
+          ],
+          [
+            "insert",
+            "与"
+          ],
+          [
+            "insert",
+            "对"
+          ],
+          [
+            "insert",
+            "照"
+          ],
+          [
+            "insert",
+            "安"
+          ],
+          [
+            "insert",
+            "排"
+          ]
+        ],
+        "removed": 0,
+        "section_key": "methods",
+        "unchanged": 36,
+        "v1_tokens": 36,
+        "v2_tokens": 54
+      },
+      "expected": {
+        "added": 18,
+        "change_ratio": 0.2,
+        "ops": [
+          [
+            "equal",
+            "研"
+          ],
+          [
+            "equal",
+            "究"
+          ],
+          [
+            "equal",
+            "内"
+          ],
+          [
+            "equal",
+            "容"
+          ],
+          [
+            "equal",
+            "与"
+          ],
+          [
+            "equal",
+            "方"
+          ],
+          [
+            "equal",
+            "法"
+          ],
+          [
+            "equal",
+            "拟"
+          ],
+          [
+            "equal",
+            "采"
+          ],
+          [
+            "equal",
+            "用"
+          ],
+          [
+            "equal",
+            "指"
+          ],
+          [
+            "equal",
+            "令"
+          ],
+          [
+            "equal",
+            "微"
+          ],
+          [
+            "equal",
+            "调"
+          ],
+          [
+            "equal",
+            "与"
+          ],
+          [
+            "equal",
+            "检"
+          ],
+          [
+            "equal",
+            "索"
+          ],
+          [
+            "equal",
+            "增"
+          ],
+          [
+            "equal",
+            "强"
+          ],
+          [
+            "equal",
+            "两"
+          ],
+          [
+            "equal",
+            "条"
+          ],
+          [
+            "equal",
+            "技"
+          ],
+          [
+            "equal",
+            "术"
+          ],
+          [
+            "equal",
+            "路"
+          ],
+          [
+            "equal",
+            "线"
+          ],
+          [
+            "equal",
+            "固"
+          ],
+          [
+            "equal",
+            "定"
+          ],
+          [
+            "equal",
+            "评"
+          ],
+          [
+            "equal",
+            "测"
+          ],
+          [
+            "equal",
+            "指"
+          ],
+          [
+            "equal",
+            "标"
+          ],
+          [
+            "equal",
+            "与"
+          ],
+          [
+            "equal",
+            "公"
+          ],
+          [
+            "equal",
+            "开"
+          ],
+          [
+            "equal",
+            "基"
+          ],
+          [
+            "equal",
+            "线"
+          ],
+          [
+            "insert",
+            "本"
+          ],
+          [
+            "insert",
+            "次"
+          ],
+          [
+            "insert",
+            "修"
+          ],
+          [
+            "insert",
+            "订"
+          ],
+          [
+            "insert",
+            "补"
+          ],
+          [
+            "insert",
+            "充"
+          ],
+          [
+            "insert",
+            "了"
+          ],
+          [
+            "insert",
+            "可"
+          ],
+          [
+            "insert",
+            "核"
+          ],
+          [
+            "insert",
+            "验"
+          ],
+          [
+            "insert",
+            "的"
+          ],
+          [
+            "insert",
+            "论"
+          ],
+          [
+            "insert",
+            "证"
+          ],
+          [
+            "insert",
+            "与"
+          ],
+          [
+            "insert",
+            "对"
+          ],
+          [
+            "insert",
+            "照"
+          ],
+          [
+            "insert",
+            "安"
+          ],
+          [
+            "insert",
+            "排"
+          ]
+        ],
+        "removed": 0,
+        "section_key": "methods",
+        "unchanged": 36,
+        "v1_tokens": 36,
+        "v2_tokens": 54
+      },
+      "name": "roundtrip_diff",
+      "passed": true
+    },
+    {
+      "actual": {
+        "char_count": 421,
+        "label": "v2",
+        "per_section": {
+          "background": "a8cfba1ce4ed430d364a242a0f4221f70a3fb48dc2077b53525bdebea792cb76",
+          "expected_results": "493ead7ded2f20fd17ce8865e2a040dd1c6ae5933916028af86e725e25346289",
+          "methods": "4dd55ee3d0858e3cef470645376b39395020130449eaabd5f4ecbda032068f87",
+          "objectives": "67141f86139428d2d5d77b0bd3153cf70b478f8394f972eddfa313b7fc32a04e",
+          "risks": "e6bed39fc4d6d21282290eef0763c7582e3639cfe52e2c1ca84c4e1cf8049d76",
+          "timeline": "cb9f00d05ab4782fad22f9b0441c56e4def78551b0f7e928b61aeff96fb756d3"
+        },
+        "section_count": 6,
+        "sha256": "0add69e4250df89e08b52c5d3c1094c49884d50d97bbfaef6eab5ebf201d73ea",
+        "token_count": 328,
+        "token_sha256": "b9dd1e57558afe2b0985d69ab5e00e376f95bc3e373ae60bf1496995717440c8"
+      },
+      "expected": {
+        "char_count": 421,
+        "label": "v2",
+        "per_section": {
+          "background": "a8cfba1ce4ed430d364a242a0f4221f70a3fb48dc2077b53525bdebea792cb76",
+          "expected_results": "493ead7ded2f20fd17ce8865e2a040dd1c6ae5933916028af86e725e25346289",
+          "methods": "4dd55ee3d0858e3cef470645376b39395020130449eaabd5f4ecbda032068f87",
+          "objectives": "67141f86139428d2d5d77b0bd3153cf70b478f8394f972eddfa313b7fc32a04e",
+          "risks": "e6bed39fc4d6d21282290eef0763c7582e3639cfe52e2c1ca84c4e1cf8049d76",
+          "timeline": "cb9f00d05ab4782fad22f9b0441c56e4def78551b0f7e928b61aeff96fb756d3"
+        },
+        "section_count": 6,
+        "sha256": "0add69e4250df89e08b52c5d3c1094c49884d50d97bbfaef6eab5ebf201d73ea",
+        "token_count": 328,
+        "token_sha256": "b9dd1e57558afe2b0985d69ab5e00e376f95bc3e373ae60bf1496995717440c8"
+      },
+      "name": "roundtrip_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "pdf_font_size": 11
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "decisions": [
+          {
+            "action": "adopt",
+            "bound_section": "methods",
+            "change_id": "R1",
+            "decided_at": "2026-01-18",
+            "decided_by": "研究生",
+            "evidence_ref": "v2:methods#arg",
+            "rationale": "已在方法章节补充参数效率与收敛判据的可复算论证"
+          },
+          {
+            "action": "reject",
+            "bound_section": "methods",
+            "change_id": "S1",
+            "decided_at": "2026-01-19",
+            "decided_by": "研究生",
+            "evidence_ref": "minutes#s1",
+            "rationale": "规则方法召回偏低，纳入会稀释核心贡献，故明确不采纳"
+          },
+          {
+            "action": "adopt",
+            "bound_section": "risks",
+            "change_id": "S2",
+            "decided_at": "2026-01-19",
+            "decided_by": "研究生",
+            "evidence_ref": "v2:risk#loocv",
+            "rationale": "已在风险章节加入跨领域稳健性检验的具体安排"
+          }
+        ],
+        "method_argument": "指令微调与检索增强两条技术路线的方法论证与可复算收敛判据说明",
+        "notice": "SYNTHETIC SELFTEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检项目",
+        "required_changes": [
+          {
+            "category": "must",
+            "change_id": "R1",
+            "description": "补充方法学论证",
+            "raised_at": "2026-01-08",
+            "reviewer": "评审甲",
+            "section": "methods",
+            "severity": "high"
+          }
+        ],
+        "research_question": "自检问题",
+        "revision_meta": {
+          "meeting_ref": "m1",
+          "review_date": "2026-01-08",
+          "reviewer": "评审",
+          "revision_date": "2026-01-20",
+          "supervisor": "导师",
+          "version_from": "v1",
+          "version_to": "v2"
+        },
+        "section_order": [
+          "background",
+          "objectives",
+          "methods",
+          "expected_results",
+          "timeline",
+          "risks"
+        ],
+        "sections": [
+          {
+            "key": "background",
+            "order": 0,
+            "title": "研究背景与意义",
+            "v1_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。",
+            "v2_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "objectives",
+            "order": 1,
+            "title": "研究目标",
+            "v1_text": "研究目标：本课题拟比较低资源条件下的适配路线，给出可复现的选型依据与适用条件。",
+            "v2_text": "研究目标：本课题拟比较低资源条件下的适配路线，给出可复现的选型依据与适用条件。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "methods",
+            "order": 2,
+            "title": "研究内容与方法",
+            "v1_text": "研究内容与方法：拟采用指令微调与检索增强两条技术路线，固定评测指标与公开基线。",
+            "v2_text": "研究内容与方法：拟采用指令微调与检索增强两条技术路线，固定评测指标与公开基线。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "expected_results",
+            "order": 3,
+            "title": "预期成果与创新点",
+            "v1_text": "预期成果与创新：提出领域适配框架，形成可复用的评测流程并给出选型建议。",
+            "v2_text": "预期成果与创新：提出领域适配框架，形成可复用的评测流程并给出选型建议。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "timeline",
+            "order": 4,
+            "title": "研究计划与进度",
+            "v1_text": "研究计划与进度：里程碑按第 1-2 月至第 9-10 月组织，每阶段以脚本与数据版本验收。",
+            "v2_text": "研究计划与进度：里程碑按第 1-2 月至第 9-10 月组织，每阶段以脚本与数据版本验收。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "risks",
+            "order": 5,
+            "title": "风险与可行性",
+            "v1_text": "风险与可行性：关注低资源标注稀缺、领域偏移与数据许可合规，安排跨领域稳健性检验。",
+            "v2_text": "风险与可行性：关注低资源标注稀缺、领域偏移与数据许可合规，安排跨领域稳健性检验。本次修订补充了可核验的论证与对照安排。"
+          }
+        ],
+        "suggested_changes": [
+          {
+            "category": "should",
+            "change_id": "S1",
+            "description": "增加对照实验",
+            "raised_at": "2026-01-08",
+            "reviewer": "评审丙",
+            "section": "methods",
+            "severity": "low"
+          },
+          {
+            "category": "discuss",
+            "change_id": "S2",
+            "description": "补充稳健性讨论",
+            "raised_at": "2026-01-08",
+            "reviewer": "评审乙",
+            "section": "risks",
+            "severity": "medium"
+          }
+        ]
+      },
+      "expected": {
+        "config": {
+          "pdf_font_size": 11
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "decisions": [
+          {
+            "action": "adopt",
+            "bound_section": "methods",
+            "change_id": "R1",
+            "decided_at": "2026-01-18",
+            "decided_by": "研究生",
+            "evidence_ref": "v2:methods#arg",
+            "rationale": "已在方法章节补充参数效率与收敛判据的可复算论证"
+          },
+          {
+            "action": "reject",
+            "bound_section": "methods",
+            "change_id": "S1",
+            "decided_at": "2026-01-19",
+            "decided_by": "研究生",
+            "evidence_ref": "minutes#s1",
+            "rationale": "规则方法召回偏低，纳入会稀释核心贡献，故明确不采纳"
+          },
+          {
+            "action": "adopt",
+            "bound_section": "risks",
+            "change_id": "S2",
+            "decided_at": "2026-01-19",
+            "decided_by": "研究生",
+            "evidence_ref": "v2:risk#loocv",
+            "rationale": "已在风险章节加入跨领域稳健性检验的具体安排"
+          }
+        ],
+        "method_argument": "指令微调与检索增强两条技术路线的方法论证与可复算收敛判据说明",
+        "notice": "SYNTHETIC SELFTEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检项目",
+        "required_changes": [
+          {
+            "category": "must",
+            "change_id": "R1",
+            "description": "补充方法学论证",
+            "raised_at": "2026-01-08",
+            "reviewer": "评审甲",
+            "section": "methods",
+            "severity": "high"
+          }
+        ],
+        "research_question": "自检问题",
+        "revision_meta": {
+          "meeting_ref": "m1",
+          "review_date": "2026-01-08",
+          "reviewer": "评审",
+          "revision_date": "2026-01-20",
+          "supervisor": "导师",
+          "version_from": "v1",
+          "version_to": "v2"
+        },
+        "section_order": [
+          "background",
+          "objectives",
+          "methods",
+          "expected_results",
+          "timeline",
+          "risks"
+        ],
+        "sections": [
+          {
+            "key": "background",
+            "order": 0,
+            "title": "研究背景与意义",
+            "v1_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。",
+            "v2_text": "研究背景与意义：现状梳理显示中文信息抽取的基础任务存在术语稀疏的困难，需要系统对照。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "objectives",
+            "order": 1,
+            "title": "研究目标",
+            "v1_text": "研究目标：本课题拟比较低资源条件下的适配路线，给出可复现的选型依据与适用条件。",
+            "v2_text": "研究目标：本课题拟比较低资源条件下的适配路线，给出可复现的选型依据与适用条件。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "methods",
+            "order": 2,
+            "title": "研究内容与方法",
+            "v1_text": "研究内容与方法：拟采用指令微调与检索增强两条技术路线，固定评测指标与公开基线。",
+            "v2_text": "研究内容与方法：拟采用指令微调与检索增强两条技术路线，固定评测指标与公开基线。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "expected_results",
+            "order": 3,
+            "title": "预期成果与创新点",
+            "v1_text": "预期成果与创新：提出领域适配框架，形成可复用的评测流程并给出选型建议。",
+            "v2_text": "预期成果与创新：提出领域适配框架，形成可复用的评测流程并给出选型建议。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "timeline",
+            "order": 4,
+            "title": "研究计划与进度",
+            "v1_text": "研究计划与进度：里程碑按第 1-2 月至第 9-10 月组织，每阶段以脚本与数据版本验收。",
+            "v2_text": "研究计划与进度：里程碑按第 1-2 月至第 9-10 月组织，每阶段以脚本与数据版本验收。本次修订补充了可核验的论证与对照安排。"
+          },
+          {
+            "key": "risks",
+            "order": 5,
+            "title": "风险与可行性",
+            "v1_text": "风险与可行性：关注低资源标注稀缺、领域偏移与数据许可合规，安排跨领域稳健性检验。",
+            "v2_text": "风险与可行性：关注低资源标注稀缺、领域偏移与数据许可合规，安排跨领域稳健性检验。本次修订补充了可核验的论证与对照安排。"
+          }
+        ],
+        "suggested_changes": [
+          {
+            "category": "should",
+            "change_id": "S1",
+            "description": "增加对照实验",
+            "raised_at": "2026-01-08",
+            "reviewer": "评审丙",
+            "section": "methods",
+            "severity": "low"
+          },
+          {
+            "category": "discuss",
+            "change_id": "S2",
+            "description": "补充稳健性讨论",
+            "raised_at": "2026-01-08",
+            "reviewer": "评审乙",
+            "section": "risks",
+            "severity": "medium"
+          }
+        ]
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "binding_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 322,
+      "expected": 322,
+      "name": "diff_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "closure_csv_rows",
+      "passed": true
+    }
+  ],
+  "passed": 96,
+  "total": 96
+}

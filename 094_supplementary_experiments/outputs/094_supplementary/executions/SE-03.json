@@ -1,0 +1,97 @@
+{
+  "commitment_ids": [
+    "CM-03"
+  ],
+  "data_point_total": 1,
+  "declared_environment_diffs": [],
+  "declared_protocol_diffs": [],
+  "environment_components": {},
+  "environment_consistent": true,
+  "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "environment_fingerprint_matches_main": true,
+  "environment_id": "SYN-ENV-SUPP",
+  "execution_id": "SE-03",
+  "experiment_name": "合成消融实验丙",
+  "failure_reason": "合成失败原因：第二轮在受限条件下超出显存配额，进程被终止。",
+  "finished_at": "2026-02-12T09:20:00+00:00",
+  "issue_codes": [
+    "METRIC_SAMPLE_TOO_SMALL"
+  ],
+  "metric_names": [
+    "合成主指标"
+  ],
+  "metrics": {
+    "合成主指标": [
+      0.55
+    ]
+  },
+  "note": "合成执行记录：失败实验同样登记，保留已获得的读数。",
+  "operator": "synthetic-operator",
+  "outcome": {
+    "commitment_ids": [
+      "CM-03"
+    ],
+    "data_point_total": 1,
+    "environment_consistent": true,
+    "environment_differences": [],
+    "environment_differences_declared": [],
+    "environment_fingerprint_matches": true,
+    "environment_undeclared_differences": [],
+    "execution_id": "SE-03",
+    "experiment_name": "合成消融实验丙",
+    "failure_reason": "合成失败原因：第二轮在受限条件下超出显存配额，进程被终止。",
+    "issue_codes": [
+      "METRIC_SAMPLE_TOO_SMALL"
+    ],
+    "protocol_consistent": true,
+    "protocol_differences": [],
+    "protocol_differences_declared": [],
+    "protocol_ref_matches": true,
+    "protocol_undeclared_differences": [],
+    "statistics": [
+      {
+        "baseline_available": true,
+        "baseline_mean": 0.72,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "cohens_d": 0.0,
+        "comparison_available": false,
+        "degrees_freedom": 0.0,
+        "difference_from_baseline": -0.17,
+        "hedges_g": 0.0,
+        "maximum": 0.55,
+        "mean": 0.55,
+        "median": 0.55,
+        "metric_name": "合成主指标",
+        "minimum": 0.55,
+        "p_value_two_sided": 0.0,
+        "point_count": 1,
+        "relative_difference": -0.236111,
+        "standard_error": 0.0,
+        "stdev": 0.0,
+        "t_interval_lower": 0.0,
+        "t_interval_upper": 0.0,
+        "t_statistic": 0.0
+      }
+    ],
+    "status": "failed",
+    "status_label": "执行失败"
+  },
+  "protocol_consistent": true,
+  "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+  "protocol_params": {
+    "batch_size": 32,
+    "conditions": [
+      "合成条件一",
+      "合成条件二"
+    ],
+    "rounds": 3,
+    "seed": 20261115
+  },
+  "protocol_ref": "056",
+  "protocol_reference_matches_main": true,
+  "record_sha256": "3788fac5dcad64c9121a0a04c4d4d6b378b6f362b5a9fa2ef87c1f280b3f0744",
+  "started_at": "2026-02-12T09:00:00+00:00",
+  "status": "failed",
+  "status_label": "执行失败"
+}

@@ -1,0 +1,197 @@
+{
+  "acceptance_criteria": "每对矛盾给出 stance 与可能根源（样本/方法/定义）；不断言谁对",
+  "artifacts": [
+    "022_contradictions.json",
+    "022_claims.json",
+    "022_comparability.json",
+    "022_claims.csv",
+    "022_pairs.csv",
+    "022_contradictions.md",
+    "022_self_test.json",
+    "022_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 pairs 字段存在，共 2 对",
+      "evidence": "022_contradictions.json",
+      "name": "main_artifact_valid_json",
+      "passed": true
+    },
+    {
+      "detail": "实际判定对 2 + 去重移除 0 应等于组合数 2",
+      "evidence": "022_contradictions.json",
+      "name": "pairs_enumerated_from_combinations",
+      "passed": true
+    },
+    {
+      "detail": "2/2 对具备双方证据绑定",
+      "evidence": "022_contradictions.json",
+      "name": "every_pair_binds_both_sides",
+      "passed": true
+    },
+    {
+      "detail": "2/2 对具备来源定位",
+      "evidence": "022_contradictions.json",
+      "name": "every_pair_has_source_locators",
+      "passed": true
+    },
+    {
+      "detail": "2/2 对具备判定依据（>= 24 字）",
+      "evidence": "022_contradictions.json",
+      "name": "every_pair_has_rationale",
+      "passed": true
+    },
+    {
+      "detail": "2 个唯一 pair_id / 2 对",
+      "evidence": "022_contradictions.json",
+      "name": "pair_ids_unique",
+      "passed": true
+    },
+    {
+      "detail": "verdict 合法 2/2，类型合法 2/2",
+      "evidence": "022_contradictions.json",
+      "name": "verdicts_and_types_within_enum",
+      "passed": true
+    },
+    {
+      "detail": "2/2 个不可比对正确标为不可判定且强度为 0",
+      "evidence": "022_comparability.json",
+      "name": "incomparable_marked_undecidable",
+      "passed": true
+    },
+    {
+      "detail": "逐对重算加权强度与证据折扣，与产物一致",
+      "evidence": "022_verification.json",
+      "name": "strength_bounded_and_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "门槛 min_n=30, score>=0.6; 证据不足对强度不超过原始值",
+      "evidence": "022_verification.json",
+      "name": "evidence_sufficiency_consistent",
+      "passed": true
+    },
+    {
+      "detail": "0/0 个矛盾对给出根源初判",
+      "evidence": "022_contradictions.json",
+      "name": "every_contradiction_has_root_cause",
+      "passed": true
+    },
+    {
+      "detail": "可比性明细 2 条 / 判定对 2",
+      "evidence": "022_comparability.json",
+      "name": "comparability_records_match_pairs",
+      "passed": true
+    },
+    {
+      "detail": "CSV 2 行 / 判定对 2，含 evidence/来源列",
+      "evidence": "022_pairs.csv",
+      "name": "pairs_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "声明 CSV 4 行 / 声明 4 条",
+      "evidence": "022_claims.csv",
+      "name": "claims_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "报告含 2 个 topic、验收标准与不判定谁对声明",
+      "evidence": "022_contradictions.md",
+      "name": "markdown_declares_topics_acceptance_policy",
+      "passed": true
+    },
+    {
+      "detail": "2/2 对 JSON 往返一致",
+      "evidence": "022_contradictions.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 118/118 通过",
+      "evidence": "022_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 data_origin=RESEARCHER_INPUT",
+      "evidence": "022_contradictions.json",
+      "name": "main_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物 022_contradictions.json 存在",
+      "evidence": "022_contradiction_identification/outputs/022_contradictions.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_019']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:01+00:00",
+  "metrics": {
+    "claim_count": 4,
+    "consistent_pairs": 0,
+    "contradiction_pairs": 0,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "upstream_019",
+        "origin": "UPSTREAM_STEP_019",
+        "path": "019_structured_extraction/outputs/019_extractions.json",
+        "rows": 1,
+        "sha256": "f11be6107ef75c87a60a5fdad2cbf13b84da2c3f6f57d198724f927fe18a92c8"
+      },
+      {
+        "name": "022_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/022_input.json",
+        "rows": 1,
+        "sha256": "dbce1c1757ad007ffb502da299ab91531762cb2d75c3412ce8cb88abb91399c0"
+      }
+    ],
+    "insufficient_evidence_pairs": 2,
+    "mean_strength": 0.0,
+    "mode": "real",
+    "pair_count": 2,
+    "removed_duplicate_pairs": 0,
+    "schema_warnings": 2,
+    "self_test_passed": 118,
+    "self_test_total": 118,
+    "topic_count": 2,
+    "undecidable_pairs": 2,
+    "upstream_019_used": true
+  },
+  "mode": "real",
+  "note": "结论声明、数值与来源均来自输入材料；程序只做极性抽取、量纲归一化、可比性判定与矛盾分类，可比性不足即标不可判定，不断言谁对谁错",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "contradiction_identification",
+  "started_at": "2026-12-27T05:01:01+00:00",
+  "step": 22
+}

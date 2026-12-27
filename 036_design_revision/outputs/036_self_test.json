@@ -1,0 +1,1350 @@
+{
+  "cases": [
+    {
+      "actual": "design_revision",
+      "expected": "design_revision",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "036_design_v2.md",
+      "expected": "036_design_v2.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "resolved",
+        "accepted_risk",
+        "design_change"
+      ],
+      "expected": [
+        "resolved",
+        "accepted_risk",
+        "design_change"
+      ],
+      "name": "states_tuple",
+      "passed": true
+    },
+    {
+      "actual": "已解决",
+      "expected": "已解决",
+      "name": "state_label_resolved",
+      "passed": true
+    },
+    {
+      "actual": "接受风险",
+      "expected": "接受风险",
+      "name": "state_label_risk",
+      "passed": true
+    },
+    {
+      "actual": "变更设计",
+      "expected": "变更设计",
+      "name": "state_label_change",
+      "passed": true
+    },
+    {
+      "actual": [
+        "variable",
+        "metric",
+        "condition",
+        "process"
+      ],
+      "expected": [
+        "variable",
+        "metric",
+        "condition",
+        "process"
+      ],
+      "name": "change_kinds_tuple",
+      "passed": true
+    },
+    {
+      "actual": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "expected": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "name": "risk_levels_tuple",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "var.sample.size",
+      "expected": "var.sample.size",
+      "name": "normalize_token",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_similarity_both_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.024997895148220373,
+      "expected": 0.024997895148220373,
+      "name": "normal_cdf_symmetry",
+      "passed": true
+    },
+    {
+      "actual": 0.841345,
+      "expected": 0.841345,
+      "name": "priority_score_medium_d0",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "priority_score_decays",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "risk_weight_critical",
+      "passed": true
+    },
+    {
+      "actual": "d8497d9d82770a70729261095aa98f7ef5154d7af499f8037b6ca250296785a6",
+      "expected": "d8497d9d82770a70729261095aa98f7ef5154d7af499f8037b6ca250296785a6",
+      "name": "canonical_fingerprint_key_order",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-25",
+      "expected": "2026-01-25",
+      "name": "date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-05",
+      "expected": "2026-01-05",
+      "name": "date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-05",
+      "expected": "2026-01-05",
+      "name": "date_cn",
+      "passed": true
+    },
+    {
+      "actual": "2026-03-01",
+      "expected": "2026-03-01",
+      "name": "date_year_month",
+      "passed": true
+    },
+    {
+      "actual": "2025-01-01",
+      "expected": "2025-01-01",
+      "name": "date_year",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-25",
+      "expected": "2026-01-25",
+      "name": "date_datetime",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "  a\n- b\n+ x\n  c",
+      "expected": "  a\n- b\n+ x\n  c",
+      "name": "unified_diff_simple",
+      "passed": true
+    },
+    {
+      "actual": "  a\n  b",
+      "expected": "  a\n  b",
+      "name": "unified_diff_no_change",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "diff_stats_added",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "diff_stats_removed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "diff_stats_unchanged",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "build_adjacency_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "B"
+      ],
+      "expected": [
+        "B"
+      ],
+      "name": "build_adjacency_sorted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_adjacency_bad_edge",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "expected": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "name": "bfs_depths_chain",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "expected": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "name": "bfs_depths_multi_start",
+      "passed": true
+    },
+    {
+      "actual": {},
+      "expected": {},
+      "name": "bfs_depths_unknown_start",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C"
+      ],
+      "expected": [
+        "C"
+      ],
+      "name": "reverse_adjacency",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "detect_cycles_acyclic",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "detect_cycles_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "name": "detect_cycles_nodes",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "topological_order_acyclic",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "topological_order_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "topological_order_cyclic",
+      "passed": true
+    },
+    {
+      "actual": {
+        "component": "var.sample_size",
+        "description": "预实验规模不足",
+        "id": "F1",
+        "observed_at": "2026-01-12",
+        "severity": "high",
+        "source": "pilot",
+        "title": "样本量不足"
+      },
+      "expected": {
+        "component": "var.sample_size",
+        "description": "预实验规模不足",
+        "id": "F1",
+        "observed_at": "2026-01-12",
+        "severity": "high",
+        "source": "pilot",
+        "title": "样本量不足"
+      },
+      "name": "failure_point_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "after": "x=2",
+        "after_version": "v2",
+        "before": "x=1",
+        "before_version": "v1",
+        "item_id": "C1",
+        "kind": "variable",
+        "rationale": "调整取值",
+        "target": "var.x"
+      },
+      "expected": {
+        "after": "x=2",
+        "after_version": "v2",
+        "before": "x=1",
+        "before_version": "v1",
+        "item_id": "C1",
+        "kind": "variable",
+        "rationale": "调整取值",
+        "target": "var.x"
+      },
+      "name": "change_item_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "change_item_is_real",
+      "passed": true
+    },
+    {
+      "actual": {
+        "changes": [
+          {
+            "after": "x=2",
+            "after_version": "v2",
+            "before": "x=1",
+            "before_version": "v1",
+            "item_id": "C1",
+            "kind": "variable",
+            "rationale": "调整取值",
+            "target": "var.x"
+          },
+          {
+            "after": "y=12w",
+            "after_version": "v2",
+            "before": "y=8w",
+            "before_version": "v1",
+            "item_id": "C2",
+            "kind": "metric",
+            "rationale": "对齐时点",
+            "target": "metric.y"
+          }
+        ],
+        "decided_at": "2026-01-26",
+        "decision_by": "负责人",
+        "evidence_ref": "EV-3",
+        "failure_id": "F3",
+        "notes": "",
+        "rationale": "变更设计条目",
+        "resolution_note": "",
+        "risk_level": "",
+        "state": "design_change"
+      },
+      "expected": {
+        "changes": [
+          {
+            "after": "x=2",
+            "after_version": "v2",
+            "before": "x=1",
+            "before_version": "v1",
+            "item_id": "C1",
+            "kind": "variable",
+            "rationale": "调整取值",
+            "target": "var.x"
+          },
+          {
+            "after": "y=12w",
+            "after_version": "v2",
+            "before": "y=8w",
+            "before_version": "v1",
+            "item_id": "C2",
+            "kind": "metric",
+            "rationale": "对齐时点",
+            "target": "metric.y"
+          }
+        ],
+        "decided_at": "2026-01-26",
+        "decision_by": "负责人",
+        "evidence_ref": "EV-3",
+        "failure_id": "F3",
+        "notes": "",
+        "rationale": "变更设计条目",
+        "resolution_note": "",
+        "risk_level": "",
+        "state": "design_change"
+      },
+      "name": "disposition_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "接受风险",
+      "expected": "接受风险",
+      "name": "disposition_state_label",
+      "passed": true
+    },
+    {
+      "actual": {
+        "F1": [
+          "resolved"
+        ],
+        "F2": [
+          "accepted_risk"
+        ]
+      },
+      "expected": {
+        "F1": [
+          "resolved"
+        ],
+        "F2": [
+          "accepted_risk"
+        ]
+      },
+      "name": "classify_states",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "state_machine_exactly_one",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "state_machine_no_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F3"
+      ],
+      "expected": [
+        "F3"
+      ],
+      "name": "state_machine_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F1"
+      ],
+      "expected": [
+        "F1"
+      ],
+      "name": "state_machine_multiple_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "unknown_state"
+      ],
+      "expected": [
+        "unknown_state"
+      ],
+      "name": "state_machine_unknown_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_state_machine_raises",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_full_ratio",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "coverage_full_uncovered",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F9"
+      ],
+      "expected": [
+        "F9"
+      ],
+      "name": "coverage_gap_uncovered_explicit",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "coverage_gap_ratio",
+      "passed": true
+    },
+    {
+      "actual": [
+        "FX"
+      ],
+      "expected": [
+        "FX"
+      ],
+      "name": "coverage_orphan_explicit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "coverage_ratio": 0.5,
+        "covered": [
+          "F1"
+        ],
+        "covered_count": 1,
+        "disposition_ids": [
+          "F1"
+        ],
+        "failure_ids": [
+          "F1",
+          "F9"
+        ],
+        "orphan": [],
+        "total": 2,
+        "uncovered": [
+          "F9"
+        ]
+      },
+      "expected": {
+        "coverage_ratio": 0.5,
+        "covered": [
+          "F1"
+        ],
+        "covered_count": 1,
+        "disposition_ids": [
+          "F1"
+        ],
+        "failure_ids": [
+          "F1",
+          "F9"
+        ],
+        "orphan": [],
+        "total": 2,
+        "uncovered": [
+          "F9"
+        ]
+      },
+      "name": "coverage_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_coverage_raises",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_resolved_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_risk_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_change_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "accepted_risk_missing_risk_level",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_accepted_risk_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "design_change_missing_change_items"
+      ],
+      "expected": [
+        "design_change_missing_change_items"
+      ],
+      "name": "design_change_no_items",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "design_change_no_real_diff",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_design_change_raises",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "metadata_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metadata_missing_decision_by",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_metadata_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "consistency_resolved_carries_risk",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "impact_unmapped_empty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "impact_max_depth",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "impact_no_cycle",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "impact_cycle_detection_performed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "impact_affected_nonempty",
+      "passed": true
+    },
+    {
+      "actual": {
+        "stage.a": 1,
+        "stage.b": 2,
+        "stage.c": 3,
+        "var.x": 0
+      },
+      "expected": {
+        "stage.a": 1,
+        "stage.b": 2,
+        "stage.c": 3,
+        "var.x": 0
+      },
+      "name": "impact_depths_match_bfs",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "impact_per_change_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "affected_nodes": [
+          "stage.a",
+          "stage.b",
+          "stage.c"
+        ],
+        "changed_target_count": 1,
+        "cycle_detection_performed": true,
+        "cycles": [],
+        "depths": {
+          "stage.a": 1,
+          "stage.b": 2,
+          "stage.c": 3,
+          "var.x": 0
+        },
+        "has_cycle": false,
+        "impact_scores": {
+          "stage.a": 0.874928,
+          "stage.b": 0.788145,
+          "stage.c": 0.673645,
+          "var.x": 0.933193
+        },
+        "max_depth": 3,
+        "per_change": [
+          {
+            "affected": [
+              "stage.a",
+              "stage.b",
+              "stage.c"
+            ],
+            "failure_id": "F3",
+            "item_id": "C1",
+            "kind": "variable",
+            "kind_label": "变量",
+            "mapped": true,
+            "max_depth": 3,
+            "reachable": [
+              "stage.a",
+              "stage.b",
+              "stage.c",
+              "var.x"
+            ],
+            "target": "var.x"
+          }
+        ],
+        "reachable_count": 4,
+        "start_nodes": [
+          "var.x"
+        ],
+        "topological_order": [
+          "metric.y",
+          "var.x",
+          "stage.a",
+          "stage.b",
+          "stage.c"
+        ],
+        "unmapped_targets": []
+      },
+      "expected": {
+        "affected_nodes": [
+          "stage.a",
+          "stage.b",
+          "stage.c"
+        ],
+        "changed_target_count": 1,
+        "cycle_detection_performed": true,
+        "cycles": [],
+        "depths": {
+          "stage.a": 1,
+          "stage.b": 2,
+          "stage.c": 3,
+          "var.x": 0
+        },
+        "has_cycle": false,
+        "impact_scores": {
+          "stage.a": 0.874928,
+          "stage.b": 0.788145,
+          "stage.c": 0.673645,
+          "var.x": 0.933193
+        },
+        "max_depth": 3,
+        "per_change": [
+          {
+            "affected": [
+              "stage.a",
+              "stage.b",
+              "stage.c"
+            ],
+            "failure_id": "F3",
+            "item_id": "C1",
+            "kind": "variable",
+            "kind_label": "变量",
+            "mapped": true,
+            "max_depth": 3,
+            "reachable": [
+              "stage.a",
+              "stage.b",
+              "stage.c",
+              "var.x"
+            ],
+            "target": "var.x"
+          }
+        ],
+        "reachable_count": 4,
+        "start_nodes": [
+          "var.x"
+        ],
+        "topological_order": [
+          "metric.y",
+          "var.x",
+          "stage.a",
+          "stage.b",
+          "stage.c"
+        ],
+        "unmapped_targets": []
+      },
+      "name": "impact_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": [
+        "proc.unknown"
+      ],
+      "expected": [
+        "proc.unknown"
+      ],
+      "name": "impact_unmapped_listed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "impact_cycle_detected_on_cyclic_graph",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "impact_cycles_listed_on_cyclic_graph",
+      "passed": true
+    },
+    {
+      "actual": "b8a322e5ad2a5a3eb63571af530d899457cd346e4febb5a8a6c8c57a9b929200",
+      "expected": "b8a322e5ad2a5a3eb63571af530d899457cd346e4febb5a8a6c8c57a9b929200",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes_on_payload_change",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "change_log_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "change_log_diff_present",
+      "passed": true
+    },
+    {
+      "actual": "ae26ceb3086953d7767c0a85ac32660afdce6486f6a9d5685816e87ab6dd226d",
+      "expected": "ae26ceb3086953d7767c0a85ac32660afdce6486f6a9d5685816e87ab6dd226d",
+      "name": "change_log_hash_chain_link",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "change_log_chain_verify",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "change_log_chain_broken_detected",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "version_change_count",
+      "passed": true
+    },
+    {
+      "actual": "53407e1c24169d3b72f6b39c3747e1448ed0af05091010d606045ceec7605680",
+      "expected": "53407e1c24169d3b72f6b39c3747e1448ed0af05091010d606045ceec7605680",
+      "name": "version_final_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": {
+        "base_fingerprint": "b8a322e5ad2a5a3eb63571af530d899457cd346e4febb5a8a6c8c57a9b929200",
+        "change_count": 2,
+        "change_log_sha256": "de3963779311ab1de1f9c7a2fab92485f7bf7f33f81f03a373c4d0d1ffd06c40",
+        "final_fingerprint": "53407e1c24169d3b72f6b39c3747e1448ed0af05091010d606045ceec7605680",
+        "from_version": "v1",
+        "generated_at": "2026-12-27T04:37:40+00:00",
+        "to_version": "v2"
+      },
+      "expected": {
+        "base_fingerprint": "b8a322e5ad2a5a3eb63571af530d899457cd346e4febb5a8a6c8c57a9b929200",
+        "change_count": 2,
+        "change_log_sha256": "de3963779311ab1de1f9c7a2fab92485f7bf7f33f81f03a373c4d0d1ffd06c40",
+        "final_fingerprint": "53407e1c24169d3b72f6b39c3747e1448ed0af05091010d606045ceec7605680",
+        "from_version": "v1",
+        "generated_at": "2026-12-27T04:37:40+00:00",
+        "to_version": "v2"
+      },
+      "name": "version_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "dispositions": [
+          {
+            "changes": [],
+            "decided_at": "2026-01-25",
+            "decision_by": "负责人",
+            "evidence_ref": "EV-1",
+            "failure_id": "F1",
+            "notes": "",
+            "rationale": "已完成重算并更新草稿",
+            "resolution_note": "更新样本量参数",
+            "risk_level": "",
+            "state": "resolved"
+          },
+          {
+            "changes": [],
+            "decided_at": "2026-01-25",
+            "decision_by": "负责人",
+            "evidence_ref": "EV-2",
+            "failure_id": "F2",
+            "notes": "",
+            "rationale": "漂移在可容忍范围内，保留口径",
+            "resolution_note": "",
+            "risk_level": "medium",
+            "state": "accepted_risk"
+          },
+          {
+            "changes": [
+              {
+                "after": "x=2",
+                "after_version": "v2",
+                "before": "x=1",
+                "before_version": "v1",
+                "item_id": "C1",
+                "kind": "variable",
+                "rationale": "调整取值",
+                "target": "var.x"
+              },
+              {
+                "after": "y=12w",
+                "after_version": "v2",
+                "before": "y=8w",
+                "before_version": "v1",
+                "item_id": "C2",
+                "kind": "metric",
+                "rationale": "对齐时点",
+                "target": "metric.y"
+              }
+            ],
+            "decided_at": "2026-01-26",
+            "decision_by": "负责人",
+            "evidence_ref": "EV-3",
+            "failure_id": "F3",
+            "notes": "",
+            "rationale": "变更设计条目",
+            "resolution_note": "",
+            "risk_level": "",
+            "state": "design_change"
+          }
+        ],
+        "edges": [
+          [
+            "var.x",
+            "stage.a"
+          ],
+          [
+            "stage.a",
+            "stage.b"
+          ],
+          [
+            "stage.b",
+            "stage.c"
+          ],
+          [
+            "metric.y",
+            "stage.b"
+          ]
+        ],
+        "failure_points": [
+          {
+            "component": "var.sample_size",
+            "description": "预实验规模不足",
+            "id": "F1",
+            "observed_at": "2026-01-12",
+            "severity": "high",
+            "source": "pilot",
+            "title": "样本量不足"
+          },
+          {
+            "component": "metric.primary_endpoint",
+            "description": "终点读数出现漂移",
+            "id": "F2",
+            "observed_at": "2026-01-14",
+            "severity": "medium",
+            "source": "pilot",
+            "title": "读数漂移"
+          }
+        ],
+        "from_version": "v1",
+        "nodes": [
+          "var.x",
+          "metric.y",
+          "stage.a",
+          "stage.b",
+          "stage.c"
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检",
+        "reference_date": "2026-02-01",
+        "synthetic": true,
+        "to_version": "v2",
+        "upstream_available": false,
+        "upstream_record_count": 0
+      },
+      "expected": {
+        "config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "dispositions": [
+          {
+            "changes": [],
+            "decided_at": "2026-01-25",
+            "decision_by": "负责人",
+            "evidence_ref": "EV-1",
+            "failure_id": "F1",
+            "notes": "",
+            "rationale": "已完成重算并更新草稿",
+            "resolution_note": "更新样本量参数",
+            "risk_level": "",
+            "state": "resolved"
+          },
+          {
+            "changes": [],
+            "decided_at": "2026-01-25",
+            "decision_by": "负责人",
+            "evidence_ref": "EV-2",
+            "failure_id": "F2",
+            "notes": "",
+            "rationale": "漂移在可容忍范围内，保留口径",
+            "resolution_note": "",
+            "risk_level": "medium",
+            "state": "accepted_risk"
+          },
+          {
+            "changes": [
+              {
+                "after": "x=2",
+                "after_version": "v2",
+                "before": "x=1",
+                "before_version": "v1",
+                "item_id": "C1",
+                "kind": "variable",
+                "rationale": "调整取值",
+                "target": "var.x"
+              },
+              {
+                "after": "y=12w",
+                "after_version": "v2",
+                "before": "y=8w",
+                "before_version": "v1",
+                "item_id": "C2",
+                "kind": "metric",
+                "rationale": "对齐时点",
+                "target": "metric.y"
+              }
+            ],
+            "decided_at": "2026-01-26",
+            "decision_by": "负责人",
+            "evidence_ref": "EV-3",
+            "failure_id": "F3",
+            "notes": "",
+            "rationale": "变更设计条目",
+            "resolution_note": "",
+            "risk_level": "",
+            "state": "design_change"
+          }
+        ],
+        "edges": [
+          [
+            "var.x",
+            "stage.a"
+          ],
+          [
+            "stage.a",
+            "stage.b"
+          ],
+          [
+            "stage.b",
+            "stage.c"
+          ],
+          [
+            "metric.y",
+            "stage.b"
+          ]
+        ],
+        "failure_points": [
+          {
+            "component": "var.sample_size",
+            "description": "预实验规模不足",
+            "id": "F1",
+            "observed_at": "2026-01-12",
+            "severity": "high",
+            "source": "pilot",
+            "title": "样本量不足"
+          },
+          {
+            "component": "metric.primary_endpoint",
+            "description": "终点读数出现漂移",
+            "id": "F2",
+            "observed_at": "2026-01-14",
+            "severity": "medium",
+            "source": "pilot",
+            "title": "读数漂移"
+          }
+        ],
+        "from_version": "v1",
+        "nodes": [
+          "var.x",
+          "metric.y",
+          "stage.a",
+          "stage.b",
+          "stage.c"
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检",
+        "reference_date": "2026-02-01",
+        "synthetic": true,
+        "to_version": "v2",
+        "upstream_available": false,
+        "upstream_record_count": 0
+      },
+      "name": "dataset_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_missing_available",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "upstream_missing_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_present_available",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F1"
+      ],
+      "expected": [
+        "F1"
+      ],
+      "name": "upstream_matched_ids",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F2"
+      ],
+      "expected": [
+        "F2"
+      ],
+      "name": "upstream_unmatched_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analysis_valid",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "analysis_exactly_one",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "analysis_no_consistency_issues",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "analysis_no_metadata_issues",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "matrix_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structured_payload_has_dataset",
+      "passed": true
+    },
+    {
+      "actual": 36,
+      "expected": 36,
+      "name": "structured_payload_step",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_project",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_uncovered_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_acceptance",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "self_test_payload_total",
+      "passed": true
+    }
+  ],
+  "passed": 121,
+  "total": 121
+}

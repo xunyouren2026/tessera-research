@@ -1,0 +1,10 @@
+variable_id,metric_key,role,unit,dimension,level,range_min,range_max,method,source,timepoint,aggregation,interpretation_direction,formula_ref,formula_status,primary_metric_candidate,is_primary,downstream_step
+V01,metric_metric,IV,category,1,nominal,0.0,2.0,按配料手性比例编码为 0/1/2 并核对投料单,配投料记录与手性试剂批号单,T0 配胶投料时,mode,neutral,REF-CHIRALITY-PAIRING,deferred_to_step_027,0,0,027
+V02,metric_metric,IV,category,1,ordinal,0.0,2.0,取向夹具刻度设定 0/45/90 度并编码 0/1/2,装配夹具角度记录表,T0 试片装配时,median,neutral,REF-REL-ORIENT,deferred_to_step_027,0,0,027
+V03,metric_metric,IV,percent,1,ratio,0.0,100.0,按交联单体摩尔百分比计算 catechol mol%,配投料记录与交联剂批号单,T0 配胶投料时,mean,higher_is_better,REF-CATECHOL-MOLPCT,deferred_to_step_027,0,0,027
+V04,metric_metric,DV,kPa,L^-1*M^1*T^-2,ratio,0.0,500.0,搭接剪切峰值载荷除以粘接面积 F/A,万能材料试验机原始载荷-位移曲线,T1 固化 24h 后测试,mean,higher_is_better,REF-LAP-SHEAR,deferred_to_step_027,1,1,027
+V05,metric_metric,DV,J/m2,M^1*T^-2,ratio,0.0,100.0,180° 剥离平台力除以胶层宽度 G=F/w,剥离试验机原始力-位移曲线,T1 固化 24h 后测试,mean,higher_is_better,REF-PEEL-G,deferred_to_step_027,1,0,027
+V06,metric_ra,CONTROL,um,L^1,ratio,0.0,10.0,白光干涉轮廓仪测算术平均粗糙度 Ra,台阶仪抽检报告,T0 基底预处理后,mean,neutral,REF-RA,deferred_to_step_027,0,0,027
+V07,metric_metric,CONTROL,degC,K^1,interval,20.0,80.0,恒温箱温度传感器连续记录固化温度,恒温箱温度日志,T0 固化全程,mean,neutral,REF-CURE-TEMP,deferred_to_step_027,0,0,027
+V08,metric_metric,CONFOUNDER,percent,1,ratio,0.0,100.0,温湿度记录仪读取测试舱相对湿度,测试舱温湿度日志,T1 力学测试全程,mean,neutral,REF-RH,deferred_to_step_027,0,0,027
+V09,metric_metric,CONFOUNDER,um,L^1,ratio,0.0,200.0,膜厚仪台阶法测干膜厚度,椭偏仪测量报告,T1 固化后测试前,mean,neutral,REF-FILM-THICKNESS,deferred_to_step_027,0,0,027

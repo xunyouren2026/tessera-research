@@ -1,0 +1,27 @@
+{
+  "api_version": "1.0.0",
+  "action": "describe",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": "003",
+    "slug": "abstract_screening",
+    "phase": 1,
+    "phase_name": "阶段一：选题与开题（001-012）",
+    "duty": "扫读 30-50 篇摘要，标记相关/可能相关/不相关",
+    "inputs": "002 检索结果",
+    "outputs": "带相关性标记的摘要清单",
+    "acceptance": "每篇有三档标记之一；相关+可能相关合计 >= 10 篇",
+    "artifact": "outputs/003_abstract_screening.csv",
+    "artifact_is_dir": false,
+    "module_file": "003_abstract_screening/s003_abstract_screening.py",
+    "implemented": true,
+    "requires_human": true,
+    "commands": {
+      "spec": "python -m research_agent spec 3",
+      "selftest": "python -m research_agent run 3 --selftest",
+      "real": "python -m research_agent run 3",
+      "verify": "python scripts/check_step.py 3"
+    }
+  }
+}

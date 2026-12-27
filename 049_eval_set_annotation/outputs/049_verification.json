@@ -1,0 +1,158 @@
+{
+  "ambiguity_reasons": [
+    "low_confidence",
+    "multi_rule_hit",
+    "rule_label_conflict",
+    "annotator_flag"
+  ],
+  "ambiguity_verdicts": [
+    {
+      "annotation_id": "AN-0001",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S001"
+    },
+    {
+      "annotation_id": "AN-0002",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S002"
+    },
+    {
+      "annotation_id": "AN-0003",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S003"
+    },
+    {
+      "annotation_id": "AN-0004",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S004"
+    },
+    {
+      "annotation_id": "AN-0005",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S005"
+    },
+    {
+      "annotation_id": "AN-0006",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S006"
+    },
+    {
+      "annotation_id": "AN-0007",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S007"
+    },
+    {
+      "annotation_id": "AN-0008",
+      "evidence": {},
+      "is_ambiguous": false,
+      "reasons": [],
+      "sample_id": "S008"
+    },
+    {
+      "annotation_id": "AN-0009",
+      "evidence": {
+        "confidence": 0.4,
+        "confidence_threshold": 0.65
+      },
+      "is_ambiguous": true,
+      "reasons": [
+        "low_confidence"
+      ],
+      "sample_id": "S009"
+    },
+    {
+      "annotation_id": "AN-0010",
+      "evidence": {
+        "multi_rule_threshold": 2,
+        "rule_count": 2,
+        "rule_refs": [
+          "R01",
+          "R02"
+        ]
+      },
+      "is_ambiguous": true,
+      "reasons": [
+        "multi_rule_hit"
+      ],
+      "sample_id": "S010"
+    },
+    {
+      "annotation_id": "AN-0011",
+      "evidence": {
+        "annotated_label": "entailment",
+        "expected_labels": [
+          "contradiction",
+          "entailment"
+        ],
+        "multi_rule_threshold": 2,
+        "rule_count": 2,
+        "rule_refs": [
+          "R01",
+          "R03"
+        ]
+      },
+      "is_ambiguous": true,
+      "reasons": [
+        "multi_rule_hit",
+        "rule_label_conflict"
+      ],
+      "sample_id": "S011"
+    },
+    {
+      "annotation_id": "AN-0012",
+      "evidence": {
+        "ambiguity_flag": true,
+        "annotated_label": "contradiction",
+        "expected_labels": [
+          "neutral"
+        ],
+        "submitted_status": "flagged"
+      },
+      "is_ambiguous": true,
+      "reasons": [
+        "rule_label_conflict",
+        "annotator_flag"
+      ],
+      "sample_id": "S012"
+    }
+  ],
+  "dangling_rule_refs": [],
+  "label_enum": [
+    "entailment",
+    "contradiction",
+    "neutral",
+    "abstain"
+  ],
+  "manual_fingerprint": "23ef979469cd69d375812e639468c070aeee788f71273ddfd09fb01d3b449b42",
+  "manual_version": "1.2.0",
+  "rule_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
+  ],
+  "schema_issues": [],
+  "statement": "规则引用可解析且版本一致不等于标注正确；歧义样本仅被隔离，未被程序裁决",
+  "step": 49,
+  "submission_statuses": [
+    "flagged",
+    "revised",
+    "submitted"
+  ]
+}

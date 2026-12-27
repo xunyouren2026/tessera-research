@@ -1,0 +1,1246 @@
+{
+  "cases": [
+    {
+      "actual": "environment_snapshot",
+      "expected": "environment_snapshot",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "esnap-febc65ba5f0af5964de516fe",
+      "expected": "esnap-febc65ba5f0af5964de516fe",
+      "name": "snapshot_id_known_value",
+      "passed": true
+    },
+    {
+      "actual": "esnap-4f2787e9d12d3888ff8a4398",
+      "expected": "esnap-4f2787e9d12d3888ff8a4398",
+      "name": "snapshot_id_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "snapshot_id_changes_with_seed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "snapshot_id_changes_with_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "snapshot_id_prefix",
+      "passed": true
+    },
+    {
+      "actual": 24,
+      "expected": 24,
+      "name": "snapshot_id_hex_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "version_tag_good",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "version_tag_patch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "version_tag_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "version_tag_bad_suffix",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "normalize_nfkc_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "research_agent/core.py",
+      "expected": "research_agent/core.py",
+      "name": "normalize_rel_backslash",
+      "passed": true
+    },
+    {
+      "actual": "b/c.py",
+      "expected": "b/c.py",
+      "name": "normalize_rel_dot",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_sorted_keys",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "canonical_json_compact",
+      "passed": true
+    },
+    {
+      "actual": "{\"k\":\"中\"}",
+      "expected": "{\"k\":\"中\"}",
+      "name": "canonical_json_unicode",
+      "passed": true
+    },
+    {
+      "actual": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+      "expected": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+      "name": "content_fingerprint_known",
+      "passed": true
+    },
+    {
+      "actual": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "expected": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "name": "content_fingerprint_key_order_free",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "content_fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty_known",
+      "passed": true
+    },
+    {
+      "actual": "2287d207f24a941ff3b56c04c8a25ad56b63e3023207b3bb5b4ac0c9869d74be",
+      "expected": "2287d207f24a941ff3b56c04c8a25ad56b63e3023207b3bb5b4ac0c9869d74be",
+      "name": "sha256_stream_chunked",
+      "passed": true
+    },
+    {
+      "actual": "2287d207f24a941ff3b56c04c8a25ad56b63e3023207b3bb5b4ac0c9869d74be",
+      "expected": "2287d207f24a941ff3b56c04c8a25ad56b63e3023207b3bb5b4ac0c9869d74be",
+      "name": "sha256_stream_matches_hashlib",
+      "passed": true
+    },
+    {
+      "actual": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9",
+      "expected": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9",
+      "name": "sha256_bytes_vs_hashlib",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "coerce_seed_int",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "coerce_seed_str",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_seed_bool_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_seed_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "register_seeds_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "dataloader",
+        "global",
+        "numpy"
+      ],
+      "expected": [
+        "dataloader",
+        "global",
+        "numpy"
+      ],
+      "name": "register_seeds_sorted",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        7,
+        42
+      ],
+      "expected": [
+        1,
+        7,
+        42
+      ],
+      "name": "register_seeds_values",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "register_seeds_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "PyYAML",
+      "expected": "PyYAML",
+      "name": "distribution_alias_yaml",
+      "passed": true
+    },
+    {
+      "actual": "opencv-python",
+      "expected": "opencv-python",
+      "name": "distribution_alias_cv2",
+      "passed": true
+    },
+    {
+      "actual": "numpy",
+      "expected": "numpy",
+      "name": "distribution_passthrough",
+      "passed": true
+    },
+    {
+      "actual": "yaml",
+      "expected": "yaml",
+      "name": "import_alias_yaml",
+      "passed": true
+    },
+    {
+      "actual": "research_whitelisted",
+      "expected": "research_whitelisted",
+      "name": "env_classify_whitelisted",
+      "passed": true
+    },
+    {
+      "actual": "secret",
+      "expected": "secret",
+      "name": "env_classify_secret",
+      "passed": true
+    },
+    {
+      "actual": "unlisted",
+      "expected": "unlisted",
+      "name": "env_classify_unlisted",
+      "passed": true
+    },
+    {
+      "actual": "secret",
+      "expected": "secret",
+      "name": "env_classify_secret_wins",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "sanitize_control_chars",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "sanitize_newlines",
+      "passed": true
+    },
+    {
+      "actual": "short",
+      "expected": "short",
+      "name": "sanitize_no_truncation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sanitize_truncated_flag",
+      "passed": true
+    },
+    {
+      "actual": 22,
+      "expected": 22,
+      "name": "sanitize_truncated_length",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": "0",
+      "name": "env_whitelist_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_whitelist_present",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "env_whitelist_absent",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "env_whitelist_absent_value",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "env_secret_value_hidden",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_secret_present",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "env_secret_absent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "env_secret_no_disclosure",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "env_disclosed_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "env_secret_present_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "env_total_keys",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "env_auto_sensitive_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_no_secret_leak_in_values",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_categories_only_whitelisted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stdlib_sys_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stdlib_json_present",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "stdlib_unknown_absent",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "disk_used_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "disk_available",
+      "passed": true
+    },
+    {
+      "actual": 100,
+      "expected": 100,
+      "name": "disk_conservation",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "disk_zero_total_ratio",
+      "passed": true
+    },
+    {
+      "actual": 600,
+      "expected": 600,
+      "name": "memory_used_bytes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "memory_available",
+      "passed": true
+    },
+    {
+      "actual": "t",
+      "expected": "t",
+      "name": "memory_method",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "probe_field_normal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "probe_field_error_available",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_field_error_type",
+      "passed": true
+    },
+    {
+      "actual": {
+        "distribution": "",
+        "installed": true,
+        "name": "numpy",
+        "note": "",
+        "source": "importlib.metadata",
+        "status": "installed",
+        "version": "1.0"
+      },
+      "expected": {
+        "distribution": "",
+        "installed": true,
+        "name": "numpy",
+        "note": "",
+        "source": "importlib.metadata",
+        "status": "installed",
+        "version": "1.0"
+      },
+      "name": "roundtrip_module_version",
+      "passed": true
+    },
+    {
+      "actual": {
+        "error": "",
+        "exists": true,
+        "path": "a.py",
+        "role": "code",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 12
+      },
+      "expected": {
+        "error": "",
+        "exists": true,
+        "path": "a.py",
+        "role": "code",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 12
+      },
+      "name": "roundtrip_file_digest",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "file_digest_is_verified",
+      "passed": true
+    },
+    {
+      "actual": {
+        "name": "global",
+        "source": "declared",
+        "value": 7
+      },
+      "expected": {
+        "name": "global",
+        "source": "declared",
+        "value": 7
+      },
+      "name": "roundtrip_seed_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "artifact_role": "result",
+        "consistent": true,
+        "declares_snapshot_id": "esnap-1",
+        "declares_version_tag": "v1.0",
+        "extracted_snapshot_id": null,
+        "extracted_version_tag": "v1.0",
+        "file_present": true,
+        "file_sha256": "",
+        "path": "r.json",
+        "snapshot_id_field": "environment_snapshot_id",
+        "version_tag_field": "version_tag"
+      },
+      "expected": {
+        "artifact_role": "result",
+        "consistent": true,
+        "declares_snapshot_id": "esnap-1",
+        "declares_version_tag": "v1.0",
+        "extracted_snapshot_id": null,
+        "extracted_version_tag": "v1.0",
+        "file_present": true,
+        "file_sha256": "",
+        "path": "r.json",
+        "snapshot_id_field": "environment_snapshot_id",
+        "version_tag_field": "version_tag"
+      },
+      "name": "roundtrip_result_reference",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bidirectional_consistent": true,
+        "consistent_count": 1,
+        "direction_result_to_snapshot": "",
+        "direction_snapshot_to_result": "",
+        "primary_seed": 7,
+        "reference_count": 1,
+        "result_references": [
+          {
+            "artifact_role": "result",
+            "consistent": true,
+            "declares_snapshot_id": "esnap-1",
+            "declares_version_tag": "v1.0",
+            "extracted_snapshot_id": null,
+            "extracted_version_tag": "v1.0",
+            "file_present": true,
+            "file_sha256": "",
+            "path": "r.json",
+            "snapshot_id_field": "environment_snapshot_id",
+            "version_tag_field": "version_tag"
+          }
+        ],
+        "snapshot_id": "esnap-1",
+        "version_tag": "v1.0"
+      },
+      "expected": {
+        "bidirectional_consistent": true,
+        "consistent_count": 1,
+        "direction_result_to_snapshot": "",
+        "direction_snapshot_to_result": "",
+        "primary_seed": 7,
+        "reference_count": 1,
+        "result_references": [
+          {
+            "artifact_role": "result",
+            "consistent": true,
+            "declares_snapshot_id": "esnap-1",
+            "declares_version_tag": "v1.0",
+            "extracted_snapshot_id": null,
+            "extracted_version_tag": "v1.0",
+            "file_present": true,
+            "file_sha256": "",
+            "path": "r.json",
+            "snapshot_id_field": "environment_snapshot_id",
+            "version_tag_field": "version_tag"
+          }
+        ],
+        "snapshot_id": "esnap-1",
+        "version_tag": "v1.0"
+      },
+      "name": "roundtrip_version_binding",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "version_binding_reference_count",
+      "passed": true
+    },
+    {
+      "actual": "514ea3a740eafd2a2006a53aac69a69ff9b7357d27848f1cfe222419c0ddf73c",
+      "expected": "514ea3a740eafd2a2006a53aac69a69ff9b7357d27848f1cfe222419c0ddf73c",
+      "name": "manifest_fingerprint_order_free",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_fingerprint_hex",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bidirectional_all_consistent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_extracted_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_declared_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_missing_declares",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_missing_extracted",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_file_absent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_empty_refs",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bidirectional_tag_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_binding_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_binding_sets_ref_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_binding_directions_declared",
+      "passed": true
+    },
+    {
+      "actual": "v0.1-experiment",
+      "expected": "v0.1-experiment",
+      "name": "validate_input_accepts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_rejects_missing_refs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_rejects_bad_notice",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_rejects_bad_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_rejects_missing_field",
+      "passed": true
+    },
+    {
+      "actual": "a/b.json",
+      "expected": "a/b.json",
+      "name": "build_result_reference_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_result_reference_no_path_raises",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "chunk_size_bytes": 131072
+        },
+        "content_sha256": "6fb356962a669586128fc89e917bde2647eaa2ea6e5408537b97f28b2ee5b91a",
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "dependencies": {
+          "installed_count": 1,
+          "key_modules": [
+            {
+              "distribution": "",
+              "installed": true,
+              "name": "numpy",
+              "note": "",
+              "source": "importlib.metadata",
+              "status": "installed",
+              "version": "1.0"
+            }
+          ]
+        },
+        "environment_variables": {
+          "auto_sensitive_key_count": 1,
+          "disclosed_value_count": 2,
+          "policy": "仅采集白名单研究相关项的值；密钥类只记存在与否，绝不写入值",
+          "records": [
+            {
+              "category": "research_whitelisted",
+              "key": "PYTHONHASHSEED",
+              "present": true,
+              "value": "0"
+            },
+            {
+              "category": "research_whitelisted",
+              "key": "OMP_NUM_THREADS",
+              "present": true,
+              "value": "4"
+            },
+            {
+              "category": "research_whitelisted",
+              "key": "TZ",
+              "present": false,
+              "value": null
+            },
+            {
+              "category": "secret",
+              "disclosure": "existence_only",
+              "key": "OPENAI_API_KEY",
+              "present": true,
+              "value": null
+            },
+            {
+              "category": "secret",
+              "disclosure": "existence_only",
+              "key": "HF_TOKEN",
+              "present": false,
+              "value": null
+            }
+          ],
+          "secret_present_count": 1,
+          "secret_size": 2,
+          "secret_value_disclosed": false,
+          "total_environ_keys": 4,
+          "value_max_chars": 32,
+          "whitelist_size": 3
+        },
+        "file_digests": [
+          {
+            "error": "",
+            "exists": true,
+            "path": "a.py",
+            "role": "unspecified",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "size_bytes": 0
+          },
+          {
+            "error": "",
+            "exists": true,
+            "path": "b.py",
+            "role": "unspecified",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "size_bytes": 0
+          }
+        ],
+        "file_manifest_sha256": "514ea3a740eafd2a2006a53aac69a69ff9b7357d27848f1cfe222419c0ddf73c",
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "hardware": {
+          "cpu_count": 4,
+          "memory": {
+            "available": false
+          }
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "os_runtime": {
+          "machine": "AMD64",
+          "platform": "TestOS"
+        },
+        "python_runtime": {
+          "byteorder": "little",
+          "version": "3.13.0"
+        },
+        "schema_version": "1.0",
+        "seeds": {
+          "framework_seed": 7,
+          "primary_seed": 7,
+          "registered": [
+            {
+              "name": "global",
+              "source": "declared",
+              "value": 7
+            }
+          ],
+          "seed_source": "declared"
+        },
+        "slug": "environment_snapshot",
+        "snapshot_id": "esnap-z",
+        "sources_available": {
+          "available": false,
+          "step": 52
+        },
+        "spec_acceptance": "快照含 Python/OS/关键依赖/种子/硬件；与结果文件同版本提交",
+        "spec_duty": "记录依赖、版本、随机种子、硬件",
+        "step": 53,
+        "version_binding": {
+          "bidirectional_consistent": true,
+          "consistent_count": 1,
+          "direction_result_to_snapshot": "每个结果文件内引用的快照 ID / 版本标签必须等于本快照",
+          "direction_snapshot_to_result": "每条结果引用契约声明的快照 ID / 版本标签必须等于本快照",
+          "primary_seed": 7,
+          "reference_count": 1,
+          "result_references": [
+            {
+              "artifact_role": "result",
+              "consistent": true,
+              "declares_snapshot_id": "esnap-z",
+              "declares_version_tag": "v1.0",
+              "extracted_snapshot_id": "esnap-z",
+              "extracted_version_tag": "v1.0",
+              "file_present": true,
+              "file_sha256": "",
+              "path": "r.json",
+              "snapshot_id_field": "environment_snapshot_id",
+              "version_tag_field": "version_tag"
+            }
+          ],
+          "snapshot_id": "esnap-z",
+          "version_tag": "v1.0"
+        },
+        "version_tag": "v1.0"
+      },
+      "expected": {
+        "config": {
+          "chunk_size_bytes": 131072
+        },
+        "content_sha256": "6fb356962a669586128fc89e917bde2647eaa2ea6e5408537b97f28b2ee5b91a",
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "dependencies": {
+          "installed_count": 1,
+          "key_modules": [
+            {
+              "distribution": "",
+              "installed": true,
+              "name": "numpy",
+              "note": "",
+              "source": "importlib.metadata",
+              "status": "installed",
+              "version": "1.0"
+            }
+          ]
+        },
+        "environment_variables": {
+          "auto_sensitive_key_count": 1,
+          "disclosed_value_count": 2,
+          "policy": "仅采集白名单研究相关项的值；密钥类只记存在与否，绝不写入值",
+          "records": [
+            {
+              "category": "research_whitelisted",
+              "key": "PYTHONHASHSEED",
+              "present": true,
+              "value": "0"
+            },
+            {
+              "category": "research_whitelisted",
+              "key": "OMP_NUM_THREADS",
+              "present": true,
+              "value": "4"
+            },
+            {
+              "category": "research_whitelisted",
+              "key": "TZ",
+              "present": false,
+              "value": null
+            },
+            {
+              "category": "secret",
+              "disclosure": "existence_only",
+              "key": "OPENAI_API_KEY",
+              "present": true,
+              "value": null
+            },
+            {
+              "category": "secret",
+              "disclosure": "existence_only",
+              "key": "HF_TOKEN",
+              "present": false,
+              "value": null
+            }
+          ],
+          "secret_present_count": 1,
+          "secret_size": 2,
+          "secret_value_disclosed": false,
+          "total_environ_keys": 4,
+          "value_max_chars": 32,
+          "whitelist_size": 3
+        },
+        "file_digests": [
+          {
+            "error": "",
+            "exists": true,
+            "path": "a.py",
+            "role": "unspecified",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "size_bytes": 0
+          },
+          {
+            "error": "",
+            "exists": true,
+            "path": "b.py",
+            "role": "unspecified",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "size_bytes": 0
+          }
+        ],
+        "file_manifest_sha256": "514ea3a740eafd2a2006a53aac69a69ff9b7357d27848f1cfe222419c0ddf73c",
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "hardware": {
+          "cpu_count": 4,
+          "memory": {
+            "available": false
+          }
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "os_runtime": {
+          "machine": "AMD64",
+          "platform": "TestOS"
+        },
+        "python_runtime": {
+          "byteorder": "little",
+          "version": "3.13.0"
+        },
+        "schema_version": "1.0",
+        "seeds": {
+          "framework_seed": 7,
+          "primary_seed": 7,
+          "registered": [
+            {
+              "name": "global",
+              "source": "declared",
+              "value": 7
+            }
+          ],
+          "seed_source": "declared"
+        },
+        "slug": "environment_snapshot",
+        "snapshot_id": "esnap-z",
+        "sources_available": {
+          "available": false,
+          "step": 52
+        },
+        "spec_acceptance": "快照含 Python/OS/关键依赖/种子/硬件；与结果文件同版本提交",
+        "spec_duty": "记录依赖、版本、随机种子、硬件",
+        "step": 53,
+        "version_binding": {
+          "bidirectional_consistent": true,
+          "consistent_count": 1,
+          "direction_result_to_snapshot": "每个结果文件内引用的快照 ID / 版本标签必须等于本快照",
+          "direction_snapshot_to_result": "每条结果引用契约声明的快照 ID / 版本标签必须等于本快照",
+          "primary_seed": 7,
+          "reference_count": 1,
+          "result_references": [
+            {
+              "artifact_role": "result",
+              "consistent": true,
+              "declares_snapshot_id": "esnap-z",
+              "declares_version_tag": "v1.0",
+              "extracted_snapshot_id": "esnap-z",
+              "extracted_version_tag": "v1.0",
+              "file_present": true,
+              "file_sha256": "",
+              "path": "r.json",
+              "snapshot_id_field": "environment_snapshot_id",
+              "version_tag_field": "version_tag"
+            }
+          ],
+          "snapshot_id": "esnap-z",
+          "version_tag": "v1.0"
+        },
+        "version_tag": "v1.0"
+      },
+      "name": "roundtrip_environment_snapshot",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "canonical_excludes_generated_at",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "canonical_excludes_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": "6fb356962a669586128fc89e917bde2647eaa2ea6e5408537b97f28b2ee5b91a",
+      "expected": "6fb356962a669586128fc89e917bde2647eaa2ea6e5408537b97f28b2ee5b91a",
+      "name": "fingerprint_recompute_from_to_dict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_hex_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_python_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_os_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_dependency_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_seed_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_hardware_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_snapshot_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_rows_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_rows_fields",
+      "passed": true
+    },
+    {
+      "actual": 23,
+      "expected": 23,
+      "name": "csv_rows_match_recompute",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_text_starts_with_hash",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_text_has_artifact",
+      "passed": true
+    },
+    {
+      "actual": "sha256",
+      "expected": "sha256",
+      "name": "fingerprint_obj_algorithm",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_obj_scope",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dependency_rows_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dependency_rows_have_type",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_passed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_rule_recorded",
+      "passed": true
+    },
+    {
+      "actual": 52,
+      "expected": 52,
+      "name": "verification_upstream_recorded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_binding_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "file_role_known",
+      "passed": true
+    },
+    {
+      "actual": [
+        "installed",
+        "importable_no_version",
+        "not_installed"
+      ],
+      "expected": [
+        "installed",
+        "importable_no_version",
+        "not_installed"
+      ],
+      "name": "status_enum_values",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hex64_pattern_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "hex64_pattern_bad",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":1}",
+      "expected": "{\"a\":1}",
+      "name": "md_value_dict",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":1}",
+      "expected": "{\"a\":1}",
+      "name": "csv_value_dict",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "csv_value_none",
+      "passed": true
+    }
+  ],
+  "passed": 135,
+  "total": 135
+}

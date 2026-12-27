@@ -1,0 +1,612 @@
+{
+  "cases": [
+    {
+      "actual": "failure_distribution",
+      "expected": "failure_distribution",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "073_failure_figs",
+      "expected": "073_failure_figs",
+      "name": "spec_artifact_rel_is_dir",
+      "passed": true
+    },
+    {
+      "actual": 73,
+      "expected": 73,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "dimensions_five",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "figure_dimensions_three",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "valid_severities_has_critical",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":1,\"b\":2}",
+      "expected": "{\"a\":1,\"b\":2}",
+      "name": "canonical_key_order",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":1}",
+      "expected": "{\"a\":1}",
+      "name": "canonical_compact",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_hex_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "sha256_hex_reject",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_same",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "whitespace_fold",
+      "passed": true
+    },
+    {
+      "actual": "a&amp;b&lt;c",
+      "expected": "a&amp;b&lt;c",
+      "name": "xml_escape_amp",
+      "passed": true
+    },
+    {
+      "actual": "x&quot;y",
+      "expected": "x&quot;y",
+      "name": "xml_escape_quote",
+      "passed": true
+    },
+    {
+      "actual": 1.235,
+      "expected": 1.235,
+      "name": "round_finite_ok",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "entropy_uniform4",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "entropy_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "entropy_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "norm_entropy_uniform",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "norm_entropy_single",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "hhi_uniform4",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "hhi_concentrated",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "gini_equal",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "gini_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gini_skew_positive",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "top1_uniform",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "top1_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "proportion_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "proportion_zero_total",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "chi2_uniform_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chi2_skew_positive",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_id": "FC-X1",
+        "category": "reasoning",
+        "cause": "model_limit",
+        "detected_by": "assertion",
+        "evidence_ref": "selftest://FC-X1",
+        "severity": "high",
+        "stage": "inference"
+      },
+      "expected": {
+        "case_id": "FC-X1",
+        "category": "reasoning",
+        "cause": "model_limit",
+        "detected_by": "assertion",
+        "evidence_ref": "selftest://FC-X1",
+        "severity": "high",
+        "stage": "inference"
+      },
+      "name": "failure_case_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_ids": [
+          "FC-X1",
+          "FC-X2",
+          "FC-X3"
+        ],
+        "count": 3,
+        "label": "reasoning",
+        "proportion": 0.5,
+        "rank": 1
+      },
+      "expected": {
+        "case_ids": [
+          "FC-X1",
+          "FC-X2",
+          "FC-X3"
+        ],
+        "count": 3,
+        "label": "reasoning",
+        "proportion": 0.5,
+        "rank": 1
+      },
+      "name": "bin_stat_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bins": [
+          {
+            "case_ids": [
+              "FC-X1",
+              "FC-X2",
+              "FC-X3"
+            ],
+            "count": 3,
+            "label": "reasoning",
+            "proportion": 0.5,
+            "rank": 1
+          }
+        ],
+        "dimension": "category",
+        "gini": 0.2,
+        "hhi": 0.5,
+        "normalized_entropy": 1.0,
+        "shannon_entropy": 1.0,
+        "top1_share": 0.5,
+        "total": 6
+      },
+      "expected": {
+        "bins": [
+          {
+            "case_ids": [
+              "FC-X1",
+              "FC-X2",
+              "FC-X3"
+            ],
+            "count": 3,
+            "label": "reasoning",
+            "proportion": 0.5,
+            "rank": 1
+          }
+        ],
+        "dimension": "category",
+        "gini": 0.2,
+        "hhi": 0.5,
+        "normalized_entropy": 1.0,
+        "shannon_entropy": 1.0,
+        "top1_share": 0.5,
+        "total": 6
+      },
+      "name": "distribution_table_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dimension": "category",
+        "line_id": "INT-01",
+        "rank_value": 1,
+        "referenced_counts": [
+          3,
+          6
+        ],
+        "text": "计数 3 次"
+      },
+      "expected": {
+        "dimension": "category",
+        "line_id": "INT-01",
+        "rank_value": 1,
+        "referenced_counts": [
+          3,
+          6
+        ],
+        "text": "计数 3 次"
+      },
+      "name": "interpretation_line_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "line_id": "INT-01",
+        "reason": "causal_language",
+        "term": "因为"
+      },
+      "expected": {
+        "line_id": "INT-01",
+        "reason": "causal_language",
+        "term": "因为"
+      },
+      "name": "attribution_finding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "svg",
+        "name": "fig.svg",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 123
+      },
+      "expected": {
+        "kind": "svg",
+        "name": "fig.svg",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 123
+      },
+      "name": "figure_file_record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "artifact": "062_failure_cases.jsonl",
+        "available": true,
+        "note": "note",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "step": 62
+      },
+      "expected": {
+        "artifact": "062_failure_cases.jsonl",
+        "available": true,
+        "note": "note",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "step": 62
+      },
+      "name": "upstream_ref_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bad_case_id_raises",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "valid_case_no_raise",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_dimension_raises",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "dist_total_four",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "dist_bin_count_three",
+      "passed": true
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "name": "dist_top_label",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dist_top_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C1",
+        "C2"
+      ],
+      "expected": [
+        "C1",
+        "C2"
+      ],
+      "name": "dist_top_ids",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "dist_proportions_sum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dist_entropy_pos",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "expected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "name": "conservation_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "svg_xml_decl",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "svg_root_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "svg_well_formed",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "svg_rect_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "svg_bars_parsed",
+      "passed": true
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "name": "svg_bar_label",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "svg_bar_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C1",
+        "C2"
+      ],
+      "expected": [
+        "C1",
+        "C2"
+      ],
+      "name": "svg_bar_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "figure_trace_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "figure_trace_per_bin",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "figure_trace_detects_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "empty_table_render_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "interpretation_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "interpretation_within_data",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "interpretation_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "attribution_detects_cause",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "interpretation_rejects_fabricated_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "attribution_detects_overclaim",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "analysis_tables_five",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analysis_conservation",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "analysis_no_attribution",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analysis_interp_within_data",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 76,
+  "step": 73,
+  "total": 76
+}

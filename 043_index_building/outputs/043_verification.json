@@ -1,0 +1,168 @@
+{
+  "at_least_one_expected_hit": true,
+  "idf_smoothing": "lucene",
+  "per_query": [
+    {
+      "candidate_count": 7,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "TERM"
+      ],
+      "query_id": "q1",
+      "query_text": "手 AND 粘",
+      "top_doc_ids": [
+        "C021-c01",
+        "C024-C1",
+        "C024-Q1",
+        "C021-c04",
+        "C037-3.1"
+      ]
+    },
+    {
+      "candidate_count": 10,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "OR",
+        "TERM"
+      ],
+      "query_id": "q2",
+      "query_text": "粘 OR 附",
+      "top_doc_ids": [
+        "C021-c01",
+        "C024-C3",
+        "C021-c03",
+        "C024-C1",
+        "C024-X1"
+      ]
+    },
+    {
+      "candidate_count": 7,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "NOT",
+        "TERM"
+      ],
+      "query_id": "q3",
+      "query_text": "手 AND NOT 左",
+      "top_doc_ids": [
+        "C024-C1",
+        "C024-Q1",
+        "C021-c01",
+        "C021-c02",
+        "C024-X1"
+      ]
+    },
+    {
+      "candidate_count": 6,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "TERM"
+      ],
+      "query_id": "q4",
+      "query_text": "向 AND 强",
+      "top_doc_ids": [
+        "C021-c05",
+        "C021-c04",
+        "C024-C3",
+        "C024-X1",
+        "C037-3.3"
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "TERM"
+      ],
+      "query_id": "q5",
+      "query_text": "chirality AND adhesion",
+      "top_doc_ids": [
+        "REF-P01"
+      ]
+    },
+    {
+      "candidate_count": 2,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "OR",
+        "TERM"
+      ],
+      "query_id": "q6",
+      "query_text": "adhesion OR adhesiveness",
+      "top_doc_ids": [
+        "REF-P01",
+        "REF-P07"
+      ]
+    },
+    {
+      "candidate_count": 2,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "NOT",
+        "TERM"
+      ],
+      "query_id": "q7",
+      "query_text": "chirality AND NOT adhesion",
+      "top_doc_ids": [
+        "REF-P08",
+        "REF-P02"
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "TERM"
+      ],
+      "query_id": "q8",
+      "query_text": "gelation AND spinner",
+      "top_doc_ids": [
+        "REF-P08"
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "coverage": 1.0,
+      "expected_hit": true,
+      "ops": [
+        "AND",
+        "TERM"
+      ],
+      "query_id": "q9",
+      "query_text": "supramolecular AND helicity",
+      "top_doc_ids": [
+        "REF-P02"
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "coverage": 0.0,
+      "expected_hit": true,
+      "ops": [
+        "TERM"
+      ],
+      "query_id": "q10",
+      "query_text": "nonexistenttermxyz",
+      "top_doc_ids": []
+    }
+  ],
+  "queries_hitting_expected": 9,
+  "sampled_query_count": 10,
+  "slug": "index_building",
+  "statement": "抽样查询由布尔解析 + BM25 打分真实执行；命中判定基于 top-k 文档 id",
+  "step": 43
+}

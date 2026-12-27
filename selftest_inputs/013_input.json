@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "research_question": "大语言模型在中文低资源命名实体识别上的领域适配效果如何？",
+  "strategy_version": "1.2.0",
+  "criteria_frozen": true,
+  "frozen_at": "2026-01-08T09:30:00Z",
+  "frozen_by": "protocol_registration_record",
+  "boolean_operator": "AND",
+  "concepts": [
+    {"name": "NER", "synonyms": ["named entity recognition", "NER", "实体识别"], "field": "title_abstract"},
+    {"name": "LLM", "synonyms": ["large language model", "LLM", "大语言模型"], "field": "title_abstract"},
+    {"name": "low_resource", "synonyms": ["low resource", "low-resource", "低资源"], "field": "all"},
+    {"name": "chinese", "synonyms": ["Chinese", "Mandarin", "中文"], "field": "all"}
+  ],
+  "databases": ["PubMed", "IEEE Xplore", "ACM DL", "CNKI", "Web of Science"],
+  "time_window": {"range": "2015-2024"},
+  "languages": ["English", "Chinese"],
+  "inclusion": [
+    "研究大语言模型用于命名实体识别的同行评议文献",
+    "报告可复现的实验设置（数据、指标、基线）",
+    "涉及低资源或中文场景",
+    "发表时间为2015年至2024年"
+  ],
+  "exclusion": [
+    "非同行评议的预印本且未经同行验证",
+    "仅做通用文本分类而非实体识别",
+    "无法获取全文且无摘要可用",
+    "综述、评论或社论类文章"
+  ],
+  "prisma_plan": {
+    "identification": {"databases": 5, "records_total": 480, "registers": 0, "duplicates_removed": 65},
+    "screening": {"records_screened": 415, "records_excluded": 300},
+    "eligibility": {"full_text_assessed": 115, "full_text_excluded": 85},
+    "included": {"studies_included": 30}
+  }
+}

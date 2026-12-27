@@ -1,0 +1,243 @@
+{
+  "acceptance_criteria": "变更维度预先声明；每个变体报告主指标；稳健性可量化",
+  "artifacts": [
+    "061_sensitivity.json",
+    "061_variants.csv",
+    "061_variants.jsonl",
+    "061_robustness_summary.csv",
+    "061_robustness.md",
+    "061_self_test.json",
+    "061_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物含 26 个顶层键，必需键齐全",
+      "evidence": "061_sensitivity.json",
+      "name": "main_artifact_structure_complete",
+      "passed": true
+    },
+    {
+      "detail": "声明-运行时间差 100800.0 秒，冻结指纹 341b8336f2b5",
+      "evidence": "061_sensitivity.json",
+      "name": "dimensions_predeclared_before_run",
+      "passed": true
+    },
+    {
+      "detail": "3 条声明均含维度ID/参数路径/网格/边界/声明时间",
+      "evidence": "061_sensitivity.json",
+      "name": "declaration_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "从产物时间戳独立重算声明-运行差为正",
+      "evidence": "061_sensitivity.json",
+      "name": "declared_at_strictly_before_run",
+      "passed": true
+    },
+    {
+      "detail": "由产物声明重算冻结指纹与主产物记录一致",
+      "evidence": "061_verification.json",
+      "name": "freeze_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "运行期观察 2 条均在预声明集合内，变体参数路径均为已声明路径",
+      "evidence": "061_verification.json",
+      "name": "no_undeclared_runtime_dimensions",
+      "passed": true
+    },
+    {
+      "detail": "期望 27 / 生成 27 / 唯一 27",
+      "evidence": "061_sensitivity.json",
+      "name": "variant_enumeration_conserved",
+      "passed": true
+    },
+    {
+      "detail": "各维度网格长度乘积 27 等于期望变体数",
+      "evidence": "061_sensitivity.json",
+      "name": "cartesian_product_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "27/27 个变体指纹唯一",
+      "evidence": "061_sensitivity.json",
+      "name": "variant_fingerprints_unique",
+      "passed": true
+    },
+    {
+      "detail": "27 个变体均报告主指标值/差/相对变化/样本量/状态",
+      "evidence": "061_sensitivity.json",
+      "name": "every_variant_reports_metric",
+      "passed": true
+    },
+    {
+      "detail": "仅依赖主产物重算全部变体指标，最大误差 0.00e+00",
+      "evidence": "061_verification.json",
+      "name": "metrics_recomputable_from_product",
+      "passed": true
+    },
+    {
+      "detail": "极差 0.4545454545454546 / 标准差 0.14014757759226476 / 变异系数 0.17562797698271151，最好 V016，最坏 V003",
+      "evidence": "061_sensitivity.json",
+      "name": "robustness_quantified",
+      "passed": true
+    },
+    {
+      "detail": "最好/最坏变体与逐变体主指标极值一致",
+      "evidence": "061_sensitivity.json",
+      "name": "best_worst_consistent",
+      "passed": true
+    },
+    {
+      "detail": "27 条翻转记录均附 pass_threshold/alpha/min_effect 阈值",
+      "evidence": "061_sensitivity.json",
+      "name": "flip_records_include_thresholds",
+      "passed": true
+    },
+    {
+      "detail": "翻转变体 22 个，翻转率 0.8148148148148148",
+      "evidence": "061_sensitivity.json",
+      "name": "flip_detection_consistent",
+      "passed": true
+    },
+    {
+      "detail": "每条翻转记录含方向/显著性/达标性三类判定",
+      "evidence": "061_sensitivity.json",
+      "name": "flip_uses_direction_or_significance",
+      "passed": true
+    },
+    {
+      "detail": "阈值 pass_threshold=0.82, alpha=0.05, min_effect=0.02",
+      "evidence": "061_sensitivity.json",
+      "name": "thresholds_nontrivial",
+      "passed": true
+    },
+    {
+      "detail": "哈希链自校验与产物重算均通过，记录 27 条",
+      "evidence": "061_verification.json",
+      "name": "hash_chain_verified",
+      "passed": true
+    },
+    {
+      "detail": "独立第二遍重算的指标与链头与主产物一致",
+      "evidence": "061_verification.json",
+      "name": "recomputation_verified",
+      "passed": true
+    },
+    {
+      "detail": "逐变体 CSV 行数 27 等于变体数 27",
+      "evidence": "061_variants.csv",
+      "name": "variant_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "运行记录 JSONL 条数 27 等于哈希链记录数",
+      "evidence": "061_variants.jsonl",
+      "name": "run_record_jsonl_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "稳健性报告含验收标准、冻结指纹、链头与翻转清单",
+      "evidence": "061_robustness.md",
+      "name": "robustness_report_complete",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 137/137 通过（要求 ≥40 且全过）",
+      "evidence": "061_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物如实声明数据来源与合成标注",
+      "evidence": "061_sensitivity.json",
+      "name": "data_provenance_declared",
+      "passed": true
+    },
+    {
+      "detail": "上游 058 可用/不可用如实记录：True",
+      "evidence": "061_sensitivity.json",
+      "name": "upstream_recorded_honestly",
+      "passed": true
+    },
+    {
+      "detail": "主产物 061_sensitivity.json 存在",
+      "evidence": "061_sensitivity_study/outputs/061_sensitivity.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 25 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_058']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "baseline_metric": 0.9318181818181818,
+    "best_variant_id": "V016",
+    "chain_verified": true,
+    "data_origins": [
+      {
+        "name": "061_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/061_input.json",
+        "rows": 1,
+        "sha256": "83f392731dfe00c182b3a7a8f7a7d665a3eef82ef65ab5e80e65a504d86811b2"
+      },
+      {
+        "name": "upstream_058",
+        "origin": "UPSTREAM_STEP_058",
+        "path": "058_improved_full_run/outputs/058_improved_results.json",
+        "rows": 1,
+        "sha256": "a5275ad89af728fc9da5bbbc2866a50c4f947097e5814eb38a19626009317618"
+      }
+    ],
+    "expected_variants": 27,
+    "flip_count": 22,
+    "flip_rate": 0.8148148148148148,
+    "freeze_fingerprint": "341b8336f2b53e09e7c7e832c63e9e3ef72ddf0717a2fc133b2539054eac80c2",
+    "metric_cv": 0.17562797698271151,
+    "metric_name": "accuracy",
+    "metric_range": 0.4545454545454546,
+    "metric_stdev": 0.14014757759226476,
+    "mode": "selftest",
+    "n_variants": 27,
+    "predeclaration_gap_seconds": 100800.0,
+    "recomputation_verified": true,
+    "self_test_passed": 137,
+    "self_test_total": 137,
+    "upstream_058_available": true,
+    "variant_conservation": true,
+    "worst_variant_id": "V003"
+  },
+  "mode": "selftest",
+  "note": "敏感性研究完成：声明维度 3 个，变体 27 个（守恒=True），主指标极差 0.454545，翻转变体 22 个；逐变体指标、稳健性量化、翻转清单与可复核重算均来自真实计算。",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "sensitivity_study",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 61
+}

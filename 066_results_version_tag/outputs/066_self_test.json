@@ -1,0 +1,934 @@
+{
+  "cases": [
+    {
+      "actual": "results_version_tag",
+      "expected": "results_version_tag",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "066_tag.txt",
+      "expected": "066_tag.txt",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "acceptance_mentions_repro",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "dir/sub/f.txt",
+      "expected": "dir/sub/f.txt",
+      "name": "normalize_relpath_backslash",
+      "passed": true
+    },
+    {
+      "actual": "dir/f.txt",
+      "expected": "dir/f.txt",
+      "name": "normalize_relpath_dot_prefix",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_safe_relpath_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_safe_relpath_parent_reject",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_safe_relpath_absolute_reject",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_safe_relpath_drive_reject",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty_known",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_bytes_text_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_sha256_hex_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_sha256_hex_bad",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_of_file_real_read",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_file_ref_ok",
+      "passed": true
+    },
+    {
+      "actual": "hash_mismatch",
+      "expected": "hash_mismatch",
+      "name": "verify_file_ref_hash_mismatch",
+      "passed": true
+    },
+    {
+      "actual": "missing_file",
+      "expected": "missing_file",
+      "name": "verify_file_ref_missing",
+      "passed": true
+    },
+    {
+      "actual": "unsafe_path",
+      "expected": "unsafe_path",
+      "name": "verify_file_ref_unsafe",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "name": "verify_category_counts",
+      "passed": true
+    },
+    {
+      "actual": {
+        "build": "",
+        "major": 1,
+        "minor": 2,
+        "patch": 3,
+        "prerelease": ""
+      },
+      "expected": {
+        "build": "",
+        "major": 1,
+        "minor": 2,
+        "patch": 3,
+        "prerelease": ""
+      },
+      "name": "parse_semver_basic",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        0,
+        0
+      ],
+      "expected": [
+        2,
+        0,
+        0
+      ],
+      "name": "parse_semver_vprefix",
+      "passed": true
+    },
+    {
+      "actual": [
+        "rc.1",
+        "build.5"
+      ],
+      "expected": [
+        "rc.1",
+        "build.5"
+      ],
+      "name": "parse_semver_prerelease_build",
+      "passed": true
+    },
+    {
+      "actual": "1.2.3-rc.1+meta",
+      "expected": "1.2.3-rc.1+meta",
+      "name": "format_semver_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "1.2.4",
+      "expected": "1.2.4",
+      "name": "bump_patch_known",
+      "passed": true
+    },
+    {
+      "actual": "1.3.0",
+      "expected": "1.3.0",
+      "name": "bump_minor_known",
+      "passed": true
+    },
+    {
+      "actual": "2.0.0",
+      "expected": "2.0.0",
+      "name": "bump_major_known",
+      "passed": true
+    },
+    {
+      "actual": "1.3.0",
+      "expected": "1.3.0",
+      "name": "bump_minor_resets_patch",
+      "passed": true
+    },
+    {
+      "actual": "3.0.0",
+      "expected": "3.0.0",
+      "name": "bump_major_resets_all",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "compare_semver_less",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "compare_semver_greater",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "compare_semver_equal",
+      "passed": true
+    },
+    {
+      "actual": "1.0.0-results",
+      "expected": "1.0.0-results",
+      "name": "version_from_tag_name",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_semver_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bump_invalid_level_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        0
+      ],
+      "expected": [
+        2,
+        0
+      ],
+      "name": "dedupe_no_duplicates",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "name": "dedupe_with_duplicate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "conservation_total",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_empty_category",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_duplicate_path",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_cross_category",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_length_64",
+      "passed": true
+    },
+    {
+      "actual": "98b751aabbb0f8dab8cc324bcde8091f7b646b6bbc00c8af4dafc680d80d0e42",
+      "expected": "98b751aabbb0f8dab8cc324bcde8091f7b646b6bbc00c8af4dafc680d80d0e42",
+      "name": "fingerprint_roundtrip_stable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "fingerprint_changes_on_tamper",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_key_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unique_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "unique_false_duplicate",
+      "passed": true
+    },
+    {
+      "actual": [
+        "v1.0-results"
+      ],
+      "expected": [
+        "v1.0-results"
+      ],
+      "name": "unique_case_insensitive",
+      "passed": true
+    },
+    {
+      "actual": "clean",
+      "expected": "clean",
+      "name": "change_clean",
+      "passed": true
+    },
+    {
+      "actual": "dirty",
+      "expected": "dirty",
+      "name": "change_dirty_modified",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a.txt"
+      ],
+      "expected": [
+        "a.txt"
+      ],
+      "name": "change_dirty_modified_list",
+      "passed": true
+    },
+    {
+      "actual": [
+        "c.txt"
+      ],
+      "expected": [
+        "c.txt"
+      ],
+      "name": "change_dirty_added",
+      "passed": true
+    },
+    {
+      "actual": [
+        "b.txt"
+      ],
+      "expected": [
+        "b.txt"
+      ],
+      "name": "change_dirty_removed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repro_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repro_empty_command",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repro_no_entrypoint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repro_no_artifact_ref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repro_consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ghost.txt"
+      ],
+      "expected": [
+        "ghost.txt"
+      ],
+      "name": "repro_consistency_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_allows_clean",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "gate_blocks_integrity_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "gate_blocks_dirty",
+      "passed": true
+    },
+    {
+      "actual": {
+        "note": "",
+        "path": "a.txt",
+        "role": "result",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "expected": {
+        "note": "",
+        "path": "a.txt",
+        "role": "result",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "name": "roundtrip_fileref",
+      "passed": true
+    },
+    {
+      "actual": {
+        "build": "b",
+        "major": 1,
+        "minor": 2,
+        "patch": 3,
+        "prerelease": "rc.1"
+      },
+      "expected": {
+        "build": "b",
+        "major": 1,
+        "minor": 2,
+        "patch": 3,
+        "prerelease": "rc.1"
+      },
+      "name": "roundtrip_semver",
+      "passed": true
+    },
+    {
+      "actual": {
+        "command": "python -m research_agent run 66 --selftest && cat 066_tag.txt",
+        "expected_artifacts": [
+          "066_tag.txt",
+          "066_tag.json"
+        ],
+        "note": "",
+        "parameters": {
+          "mode": "selftest"
+        },
+        "working_dir": "/e/research_project"
+      },
+      "expected": {
+        "command": "python -m research_agent run 66 --selftest && cat 066_tag.txt",
+        "expected_artifacts": [
+          "066_tag.txt",
+          "066_tag.json"
+        ],
+        "note": "",
+        "parameters": {
+          "mode": "selftest"
+        },
+        "working_dir": "/e/research_project"
+      },
+      "name": "roundtrip_repro",
+      "passed": true
+    },
+    {
+      "actual": {
+        "captured_at": "",
+        "note": "",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "snapshot_ref": "env.txt",
+        "toolchain": {
+          "python": "3"
+        }
+      },
+      "expected": {
+        "captured_at": "",
+        "note": "",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "snapshot_ref": "env.txt",
+        "toolchain": {
+          "python": "3"
+        }
+      },
+      "name": "roundtrip_environment",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code_files": [
+          {
+            "note": "c1",
+            "path": "code/pipeline.py",
+            "role": "code",
+            "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+          },
+          {
+            "note": "c2",
+            "path": "code/config.py",
+            "role": "code",
+            "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+          }
+        ],
+        "created_at": "2026-11-15T00:00:00Z",
+        "description": "sample tag for deterministic self test",
+        "environment": {
+          "captured_at": "2026-11-15T00:00:00Z",
+          "note": "env",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "snapshot_ref": "env/snapshot.txt",
+          "toolchain": {
+            "os": "win32",
+            "python": "3.13.12"
+          }
+        },
+        "fingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "previous_tags": [
+          "v0.9-results",
+          "v0.8-baseline"
+        ],
+        "repro": {
+          "command": "python -m research_agent run 66 --selftest && cat 066_tag.txt",
+          "expected_artifacts": [
+            "066_tag.txt",
+            "066_tag.json"
+          ],
+          "note": "repro note",
+          "parameters": {
+            "mode": "selftest",
+            "step": 66
+          },
+          "working_dir": "/e/research_project"
+        },
+        "result_files": [
+          {
+            "note": "r1",
+            "path": "results/metrics.txt",
+            "role": "result",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "note": "r2",
+            "path": "results/summary.txt",
+            "role": "result",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ],
+        "tag_name": "v1.0-results",
+        "version": {
+          "build": "",
+          "major": 1,
+          "minor": 0,
+          "patch": 0,
+          "prerelease": ""
+        }
+      },
+      "expected": {
+        "code_files": [
+          {
+            "note": "c1",
+            "path": "code/pipeline.py",
+            "role": "code",
+            "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+          },
+          {
+            "note": "c2",
+            "path": "code/config.py",
+            "role": "code",
+            "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+          }
+        ],
+        "created_at": "2026-11-15T00:00:00Z",
+        "description": "sample tag for deterministic self test",
+        "environment": {
+          "captured_at": "2026-11-15T00:00:00Z",
+          "note": "env",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "snapshot_ref": "env/snapshot.txt",
+          "toolchain": {
+            "os": "win32",
+            "python": "3.13.12"
+          }
+        },
+        "fingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "previous_tags": [
+          "v0.9-results",
+          "v0.8-baseline"
+        ],
+        "repro": {
+          "command": "python -m research_agent run 66 --selftest && cat 066_tag.txt",
+          "expected_artifacts": [
+            "066_tag.txt",
+            "066_tag.json"
+          ],
+          "note": "repro note",
+          "parameters": {
+            "mode": "selftest",
+            "step": 66
+          },
+          "working_dir": "/e/research_project"
+        },
+        "result_files": [
+          {
+            "note": "r1",
+            "path": "results/metrics.txt",
+            "role": "result",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "note": "r2",
+            "path": "results/summary.txt",
+            "role": "result",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ],
+        "tag_name": "v1.0-results",
+        "version": {
+          "build": "",
+          "major": 1,
+          "minor": 0,
+          "patch": 0,
+          "prerelease": ""
+        }
+      },
+      "name": "roundtrip_tagrecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actual": "",
+        "category": "code",
+        "detail": "gone",
+        "expected": "",
+        "path": "x.py",
+        "reason": "missing_file"
+      },
+      "expected": {
+        "actual": "",
+        "category": "code",
+        "detail": "gone",
+        "expected": "",
+        "path": "x.py",
+        "reason": "missing_file"
+      },
+      "name": "roundtrip_integrityissue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "allow_prerelease": true,
+          "min_code_files": 1,
+          "min_result_files": 1,
+          "require_artifact_ref": true,
+          "require_entrypoint": true
+        },
+        "probes": [
+          {
+            "expected_block_reason": "hash_mismatch",
+            "path": "a"
+          }
+        ],
+        "tag": {
+          "code_files": [
+            {
+              "note": "c1",
+              "path": "code/pipeline.py",
+              "role": "code",
+              "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+            },
+            {
+              "note": "c2",
+              "path": "code/config.py",
+              "role": "code",
+              "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            }
+          ],
+          "created_at": "2026-11-15T00:00:00Z",
+          "description": "sample tag for deterministic self test",
+          "environment": {
+            "captured_at": "2026-11-15T00:00:00Z",
+            "note": "env",
+            "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "snapshot_ref": "env/snapshot.txt",
+            "toolchain": {
+              "os": "win32",
+              "python": "3.13.12"
+            }
+          },
+          "fingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "previous_tags": [
+            "v0.9-results",
+            "v0.8-baseline"
+          ],
+          "repro": {
+            "command": "python -m research_agent run 66 --selftest && cat 066_tag.txt",
+            "expected_artifacts": [
+              "066_tag.txt",
+              "066_tag.json"
+            ],
+            "note": "repro note",
+            "parameters": {
+              "mode": "selftest",
+              "step": 66
+            },
+            "working_dir": "/e/research_project"
+          },
+          "result_files": [
+            {
+              "note": "r1",
+              "path": "results/metrics.txt",
+              "role": "result",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            {
+              "note": "r2",
+              "path": "results/summary.txt",
+              "role": "result",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            }
+          ],
+          "tag_name": "v1.0-results",
+          "version": {
+            "build": "",
+            "major": 1,
+            "minor": 0,
+            "patch": 0,
+            "prerelease": ""
+          }
+        }
+      },
+      "expected": {
+        "config": {
+          "allow_prerelease": true,
+          "min_code_files": 1,
+          "min_result_files": 1,
+          "require_artifact_ref": true,
+          "require_entrypoint": true
+        },
+        "probes": [
+          {
+            "expected_block_reason": "hash_mismatch",
+            "path": "a"
+          }
+        ],
+        "tag": {
+          "code_files": [
+            {
+              "note": "c1",
+              "path": "code/pipeline.py",
+              "role": "code",
+              "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+            },
+            {
+              "note": "c2",
+              "path": "code/config.py",
+              "role": "code",
+              "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            }
+          ],
+          "created_at": "2026-11-15T00:00:00Z",
+          "description": "sample tag for deterministic self test",
+          "environment": {
+            "captured_at": "2026-11-15T00:00:00Z",
+            "note": "env",
+            "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "snapshot_ref": "env/snapshot.txt",
+            "toolchain": {
+              "os": "win32",
+              "python": "3.13.12"
+            }
+          },
+          "fingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "previous_tags": [
+            "v0.9-results",
+            "v0.8-baseline"
+          ],
+          "repro": {
+            "command": "python -m research_agent run 66 --selftest && cat 066_tag.txt",
+            "expected_artifacts": [
+              "066_tag.txt",
+              "066_tag.json"
+            ],
+            "note": "repro note",
+            "parameters": {
+              "mode": "selftest",
+              "step": 66
+            },
+            "working_dir": "/e/research_project"
+          },
+          "result_files": [
+            {
+              "note": "r1",
+              "path": "results/metrics.txt",
+              "role": "result",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            {
+              "note": "r2",
+              "path": "results/summary.txt",
+              "role": "result",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            }
+          ],
+          "tag_name": "v1.0-results",
+          "version": {
+            "build": "",
+            "major": 1,
+            "minor": 0,
+            "patch": 0,
+            "prerelease": ""
+          }
+        }
+      },
+      "name": "roundtrip_loadedinput",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_txt_has_tag_and_repro",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_txt_three_categories",
+      "passed": true
+    },
+    {
+      "actual": 66,
+      "expected": 66,
+      "name": "render_json_payload_parseable",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "render_manifest_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_table",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_header",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "render_manifest_jsonl_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_jsonl_rows_parseable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_reason_hash_mismatch_supported",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_reason_missing_supported",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_reason_unsafe_supported",
+      "passed": true
+    }
+  ],
+  "passed": 82,
+  "total": 82
+}

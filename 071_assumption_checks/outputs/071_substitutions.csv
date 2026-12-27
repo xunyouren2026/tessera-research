@@ -1,0 +1,6 @@
+test_id,trigger_assumption,original_method,alternative,reason,closed,applied,result_method,detail
+T070_01,variance_homogeneity,independent_t,welch_t,方差齐性被违反时合并方差 t 检验的 I 类错误率失控，Welch 用分离方差与 Satterthwaite 自由度校正,1,1,welch_t,070 结果已改用 welch_t（adopted_method 与建议一致），前提 variance_homogeneity 被违反后的替代方法闭环已生效。
+T070_01,independence,independent_t,mixed_model_or_cluster_robust,独立性被违反时改用混合效应模型或聚类稳健标准误,1,0,independent_t,给出替代建议 mixed_model_or_cluster_robust 与理由；070 结果当前方法 welch_t 尚未改用，仅记录建议，待研究者确认。
+T070_01,sample_size,independent_t,exact_test_or_collect_more,样本量不足以达到目标功效时改用精确检验或补充样本，并如实报告功效不足,1,0,independent_t,给出替代建议 exact_test_or_collect_more 与理由；070 结果当前方法 welch_t 尚未改用，仅记录建议，待研究者确认。
+T070_02,normality,paired_t,wilcoxon_signed_rank,配对差非正态时配对 t 的分布假设不成立，改用 Wilcoxon 符号秩检验,1,1,wilcoxon_signed_rank,070 结果已改用 wilcoxon_signed_rank（adopted_method 与建议一致），前提 normality 被违反后的替代方法闭环已生效。
+T070_02,sample_size,paired_t,exact_test_or_collect_more,样本量不足以达到目标功效时改用精确检验或补充样本，并如实报告功效不足,1,0,paired_t,给出替代建议 exact_test_or_collect_more 与理由；070 结果当前方法 wilcoxon_signed_rank 尚未改用，仅记录建议，待研究者确认。

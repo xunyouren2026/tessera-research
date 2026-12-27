@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "alpha": 0.05,
+  "confidence_level": 0.95,
+  "bootstrap_replications": 800,
+  "seed": 20261115,
+  "declaration": {
+    "family_id": "FAM-070-A",
+    "correction_method": "holm",
+    "fwer_alpha": 0.05,
+    "also_report": ["benjamini_hochberg"],
+    "statement": "本检验族系预先登记；以 Holm 逐步校正控制 FWER 作为主口径，并列报告 Benjamini-Hochberg FDR 校正供参考；统计推断一律以校正后 p 值判定，不以未校正 p 值下结论。"
+  },
+  "datasets": {
+    "paired_continuous": {
+      "structure": {"paired": true, "scale": "continuous", "normality_hint": "normal"},
+      "a": [12.1, 13.4, 11.8, 14.2, 12.9, 13.7, 12.5, 14.8, 13.1, 12.3, 13.9, 14.1],
+      "b": [10.2, 11.5, 10.9, 12.1, 10.8, 11.9, 10.4, 12.6, 11.2, 10.7, 11.8, 12.0]
+    },
+    "binary_paired": {
+      "structure": {"paired": true, "scale": "binary", "normality_hint": "not_applicable"},
+      "table": {"both_positive": 25, "a_pos_b_neg": 12, "a_neg_b_pos": 3, "both_negative": 40}
+    },
+    "independent_continuous": {
+      "structure": {"paired": false, "scale": "continuous", "normality_hint": "unknown"},
+      "group1": [5.1, 4.8, 5.6, 5.0, 5.3, 4.9, 5.4, 5.2, 5.5, 4.7],
+      "group2": [5.3, 5.0, 5.7, 5.2, 5.4, 5.1, 5.6, 5.3, 5.8, 4.9]
+    },
+    "wilcoxon_paired": {
+      "structure": {"paired": true, "scale": "continuous", "normality_hint": "nonnormal"},
+      "a": [3.0, 5.0, 2.0, 8.0, 4.0, 9.0, 6.0, 1.0, 7.0, 10.0],
+      "b": [2.0, 3.0, 4.0, 5.0, 4.0, 6.0, 5.0, 2.0, 5.0, 7.0]
+    },
+    "sign_paired": {
+      "structure": {"paired": true, "scale": "continuous", "normality_hint": "nonnormal"},
+      "a": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0],
+      "b": [2.0, 1.0, 4.0, 3.0, 6.0, 5.0, 7.0, 9.0]
+    }
+  },
+  "hypotheses": [
+    {"id": "H1", "family_id": "FAM-070-A", "data_ref": "paired_continuous",
+     "requested_method": "paired_t", "alternative": "two-sided",
+     "premise": "同一受试单元在两种条件下各测一次，差值近似正态"},
+    {"id": "H2", "family_id": "FAM-070-A", "data_ref": "binary_paired",
+     "requested_method": "mcnemar_exact", "alternative": "two-sided",
+     "premise": "同一受试单元的二分类结果构成配对四格表"},
+    {"id": "H3", "family_id": "FAM-070-A", "data_ref": "independent_continuous",
+     "requested_method": "welch_t", "alternative": "two-sided",
+     "premise": "两组相互独立，方差齐性未知，采用 Welch 校正"},
+    {"id": "H4", "family_id": "FAM-070-A", "data_ref": "wilcoxon_paired",
+     "requested_method": "wilcoxon", "alternative": "two-sided",
+     "premise": "配对差值不服从正态，采用符号秩并做结值校正"},
+    {"id": "H5", "family_id": "FAM-070-A", "data_ref": "sign_paired",
+     "requested_method": "sign_test", "alternative": "two-sided",
+     "premise": "仅依据差值符号做精确二项推断"},
+    {"id": "H6", "family_id": "FAM-070-A", "data_ref": "binary_paired",
+     "requested_method": "paired_t", "alternative": "two-sided",
+     "premise": "故意登记一个与数据结构不匹配的请求方法以验证拦截"},
+    {"id": "H7", "family_id": "FAM-070-A", "data_ref": "paired_continuous",
+     "requested_method": "welch_t", "alternative": "two-sided",
+     "premise": "故意把独立样本方法用于配对数据以验证拦截"}
+  ]
+}

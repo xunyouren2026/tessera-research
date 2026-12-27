@@ -1,0 +1,212 @@
+{
+  "acceptance_criteria": "工作树干净；标签含环境快照引用；DVC 数据同步（如用）",
+  "artifacts": [
+    "054_tag.txt",
+    "054_tag.json",
+    "054_tag.md",
+    "054_changelog.csv",
+    "054_file_manifest.jsonl",
+    "054_changelog.json",
+    "054_self_test.json",
+    "054_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "工作树判定 clean，异常 0 项 (modified=[] missing=[] extra=[])",
+      "evidence": "054_verification.json",
+      "name": "working_tree_clean",
+      "passed": true
+    },
+    {
+      "detail": "5/5 个文件实测 SHA-256 与登记基线一致",
+      "evidence": "054_file_manifest.jsonl",
+      "name": "every_file_hash_matches_baseline",
+      "passed": true
+    },
+    {
+      "detail": "引用 ENV-2026-11-15-001 状态 resolved，登记条数 2",
+      "evidence": "054_tag.json",
+      "name": "environment_snapshot_ref_resolved",
+      "passed": true
+    },
+    {
+      "detail": "标签 schema 含 environment_snapshot_ref 且主产物回写该引用",
+      "evidence": "054_tag.txt",
+      "name": "tag_declares_snapshot_reference",
+      "passed": true
+    },
+    {
+      "detail": "指纹重算 dd9fc0125fabd8a2… 与写入值一致",
+      "evidence": "054_tag.json",
+      "name": "content_fingerprint_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "与前序 1 个标签比对，重复原因 []",
+      "evidence": "054_tag.json",
+      "name": "tag_unique_no_duplicate",
+      "passed": true
+    },
+    {
+      "detail": "semantic_version=0.1.0, derive_next_version=0.1.0",
+      "evidence": "054_tag.json",
+      "name": "semantic_version_valid_and_derived",
+      "passed": true
+    },
+    {
+      "detail": "tag_name=v0.1-experiment 与 semantic_version=0.1.0 major.minor 一致",
+      "evidence": "054_tag.txt",
+      "name": "tag_name_version_prefix_consistent",
+      "passed": true
+    },
+    {
+      "detail": "提交指纹为 40 位小写十六进制",
+      "evidence": "054_tag.txt",
+      "name": "commit_fingerprint_valid",
+      "passed": true
+    },
+    {
+      "detail": "必填字段 11 项，缺失 []，格式问题 []",
+      "evidence": "054_tag.json",
+      "name": "tag_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 5 行，纳入文件 5 个",
+      "evidence": "054_file_manifest.jsonl",
+      "name": "manifest_jsonl_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "CSV 7 行，变更日志条目 7 条",
+      "evidence": "054_changelog.csv",
+      "name": "changelog_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "变更日志 7 条，类别 ['added', 'modified', 'snapshot_ref', 'unchanged', 'version_bump']",
+      "evidence": "054_changelog.json",
+      "name": "changelog_has_required_categories",
+      "passed": true
+    },
+    {
+      "detail": "applicable=True status=synced checked=2",
+      "evidence": "054_verification.json",
+      "name": "dvc_sync_status_recorded",
+      "passed": true
+    },
+    {
+      "detail": "主产物回写 steps_data.py 的验收标准，便于人工复核",
+      "evidence": "054_tag.txt",
+      "name": "report_restates_acceptance_criteria",
+      "passed": true
+    },
+    {
+      "detail": "多格式产物 8/8 存在（txt/json/md/csv/jsonl/…）",
+      "evidence": "054_tag.json",
+      "name": "all_rendered_formats_present",
+      "passed": true
+    },
+    {
+      "detail": "主标签 JSON 往返一致",
+      "evidence": "054_tag.json",
+      "name": "tag_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "clean=True, dirty 三类异常 (modified/missing/extra)=3，拦截=True",
+      "evidence": "054_verification.json",
+      "name": "clean_dirty_branches_verified",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 81/81 通过",
+      "evidence": "054_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 054_tag.txt 存在",
+      "evidence": "054_version_tag/outputs/054_tag.txt",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_053']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "changelog_count": 7,
+    "content_fingerprint": "dd9fc0125fabd8a24471e230e6ddaba4c528685c6cde719d4465b8cb8f5a897c",
+    "data_origins": [
+      {
+        "name": "054_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/054_input.json",
+        "rows": 1,
+        "sha256": "fd17a35fbcdb47f0cd60f1d61e816729a03ca4a71385a160698c2b6e9d640789"
+      },
+      {
+        "name": "upstream_053",
+        "origin": "UPSTREAM_STEP_053",
+        "path": "053_environment_snapshot/outputs/053_env_snapshot.json",
+        "rows": 1,
+        "sha256": "8f2d595726459780cab86bd3e310ca8431123dc3593faa1ee8623c9d76e4b012"
+      }
+    ],
+    "derived_next_version": "0.1.0",
+    "dirty_issue_classes": {
+      "extra": 1,
+      "missing": 1,
+      "modified": 1
+    },
+    "dirty_sample_blocked": true,
+    "duplicate": false,
+    "dvc_status": "synced",
+    "file_count": 5,
+    "file_manifest_digest": "ae03605bc772856a4f8c2941b505bfb0935580133147e72a926fbd2519c2de12",
+    "mode": "selftest",
+    "schema_valid": true,
+    "self_test_passed": 81,
+    "self_test_total": 81,
+    "semantic_version": "0.1.0",
+    "snapshot_ref_resolved": true,
+    "tag_name": "v0.1-experiment",
+    "tree_clean": true,
+    "tree_issue_count": 0,
+    "upstream_053_crosscheck": "引用未出现在上游快照登记（如实记录）",
+    "upstream_053_status": "available"
+  },
+  "mode": "selftest",
+  "note": "标签字段、纳入文件、快照登记、前序标签与 DVC 声明均来自输入材料；程序只做逐文件 SHA-256 复算、快照引用解析、DVC 同步核验与多格式登记",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "version_tag",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 54
+}

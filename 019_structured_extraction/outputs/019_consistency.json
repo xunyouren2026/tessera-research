@@ -1,0 +1,168 @@
+{
+  "base_units": {
+    "count": "count",
+    "mass": "mg",
+    "proportion": "fraction",
+    "time": "day"
+  },
+  "cv_threshold": 0.75,
+  "fields": [
+    {
+      "base_unit": "",
+      "coefficient_of_variation": null,
+      "dimension": "",
+      "dimension_consistent": true,
+      "enum_distribution": {
+        "controlled": 4
+      },
+      "field_name": "study_design",
+      "mode_value": "controlled",
+      "normalized_max": null,
+      "normalized_mean": null,
+      "normalized_min": null,
+      "normalized_sd": null,
+      "outliers": [],
+      "unit_variants": [],
+      "value_count": 4,
+      "within_cv_threshold": true
+    },
+    {
+      "base_unit": "count",
+      "coefficient_of_variation": null,
+      "dimension": "count",
+      "dimension_consistent": true,
+      "enum_distribution": {},
+      "field_name": "sample_size",
+      "mode_value": "",
+      "normalized_max": null,
+      "normalized_mean": null,
+      "normalized_min": null,
+      "normalized_sd": null,
+      "outliers": [],
+      "unit_variants": [],
+      "value_count": 0,
+      "within_cv_threshold": true
+    },
+    {
+      "base_unit": "fraction",
+      "coefficient_of_variation": null,
+      "dimension": "proportion",
+      "dimension_consistent": true,
+      "enum_distribution": {},
+      "field_name": "percent_female",
+      "mode_value": "",
+      "normalized_max": null,
+      "normalized_mean": null,
+      "normalized_min": null,
+      "normalized_sd": null,
+      "outliers": [],
+      "unit_variants": [],
+      "value_count": 0,
+      "within_cv_threshold": true
+    },
+    {
+      "base_unit": "fraction",
+      "coefficient_of_variation": null,
+      "dimension": "proportion",
+      "dimension_consistent": true,
+      "enum_distribution": {},
+      "field_name": "effect_estimate",
+      "mode_value": "",
+      "normalized_max": null,
+      "normalized_mean": null,
+      "normalized_min": null,
+      "normalized_sd": null,
+      "outliers": [],
+      "unit_variants": [],
+      "value_count": 0,
+      "within_cv_threshold": true
+    },
+    {
+      "base_unit": "fraction",
+      "coefficient_of_variation": 0.0,
+      "dimension": "proportion",
+      "dimension_consistent": true,
+      "enum_distribution": {},
+      "field_name": "adherence_rate",
+      "mode_value": "",
+      "normalized_max": 0.5,
+      "normalized_mean": 0.5,
+      "normalized_min": 0.5,
+      "normalized_sd": 0.0,
+      "outliers": [],
+      "unit_variants": [
+        "%"
+      ],
+      "value_count": 1,
+      "within_cv_threshold": true
+    },
+    {
+      "base_unit": "day",
+      "coefficient_of_variation": null,
+      "dimension": "time",
+      "dimension_consistent": true,
+      "enum_distribution": {},
+      "field_name": "follow_up",
+      "mode_value": "",
+      "normalized_max": null,
+      "normalized_mean": null,
+      "normalized_min": null,
+      "normalized_sd": null,
+      "outliers": [],
+      "unit_variants": [],
+      "value_count": 0,
+      "within_cv_threshold": true
+    },
+    {
+      "base_unit": "mg",
+      "coefficient_of_variation": null,
+      "dimension": "mass",
+      "dimension_consistent": true,
+      "enum_distribution": {},
+      "field_name": "dose",
+      "mode_value": "",
+      "normalized_max": null,
+      "normalized_mean": null,
+      "normalized_min": null,
+      "normalized_sd": null,
+      "outliers": [],
+      "unit_variants": [],
+      "value_count": 0,
+      "within_cv_threshold": true
+    }
+  ],
+  "formula": "normalized_value = raw_value * unit_factor(dimension, unit); sd = sqrt(sum((x-mean)^2)/n); cv = sd/|mean|; outliers via 1.5*IQR",
+  "iqr_multiplier": 1.5,
+  "unit_factors": {
+    "count": {},
+    "mass": {
+      "g": 1000.0,
+      "kg": 1000000.0,
+      "mcg": 0.001,
+      "mg": 1.0,
+      "ug": 0.001
+    },
+    "proportion": {
+      "%": 0.01,
+      "fraction": 1.0,
+      "pct": 0.01,
+      "per_mille": 0.001,
+      "percent": 0.01,
+      "ratio": 1.0
+    },
+    "time": {
+      "d": 1.0,
+      "day": 1.0,
+      "days": 1.0,
+      "mo": 30.4375,
+      "month": 30.4375,
+      "months": 30.4375,
+      "week": 7.0,
+      "weeks": 7.0,
+      "wk": 7.0,
+      "year": 365.25,
+      "years": 365.25,
+      "yr": 365.25
+    }
+  }
+}

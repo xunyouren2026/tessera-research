@@ -1,0 +1,102 @@
+{
+  "allowed_transitions": {
+    "acknowledged": [
+      "resolved"
+    ],
+    "open": [
+      "acknowledged"
+    ],
+    "resolved": []
+  },
+  "append_audit": {
+    "append_mode": "a",
+    "appended_count": 0,
+    "chain_length": 7,
+    "chain_tail_hash": "dae1dab48eb5e03e6eb1aba0a53dcbc9f411a2ec116969bc33b60354758a4489",
+    "chain_valid": true,
+    "duplicate_count": 1,
+    "final_lines": 7,
+    "history_content_hash_unchanged": true,
+    "history_count_monotonic": true,
+    "initial_lines": 7,
+    "prefix_line_matches": true,
+    "prefix_sha256_after": "904c3de3977f4d8ea6f2a29ea35399f322c8339b0b29300d8f45a4e5b44e5be4",
+    "prefix_sha256_before": "904c3de3977f4d8ea6f2a29ea35399f322c8339b0b29300d8f45a4e5b44e5be4",
+    "record_hash_algorithm": "sha256(prev_hash + canonical_json(record_without_record_hash))"
+  },
+  "append_policy": "open('a') 逐行 flush；禁止整体重写与删除历史行",
+  "cause_category_enum": [
+    "calibration",
+    "data_loss",
+    "encoding",
+    "environment",
+    "human_error",
+    "instrument",
+    "protocol_deviation",
+    "sampling",
+    "software",
+    "unknown"
+  ],
+  "chain_report": {
+    "broken_at": null,
+    "length": 7,
+    "ok": true,
+    "tail_hash": "dae1dab48eb5e03e6eb1aba0a53dcbc9f411a2ec116969bc33b60354758a4489"
+  },
+  "duplicate_policy": "同指纹标记 duplicate_of，保留历史、不删不改、不新增数据行",
+  "fingerprint_algorithm": "sha256(normalized{step,phase,cause_category,description,impact})",
+  "genesis_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "impact_enum": [
+    "data_integrity",
+    "operational",
+    "resource",
+    "safety",
+    "schedule",
+    "scientific_validity"
+  ],
+  "phase_enum": [
+    "pilot_analysis",
+    "pilot_report",
+    "pilot_review",
+    "pilot_run",
+    "pilot_setup"
+  ],
+  "record_hash_algorithm": "sha256(prev_hash + canonical_json(record_without_record_hash))",
+  "schema_fields": [
+    "id",
+    "timestamp_utc",
+    "source_step",
+    "phase",
+    "cause_category",
+    "description",
+    "impact",
+    "severity",
+    "evidence_ref",
+    "status",
+    "sequence",
+    "fingerprint",
+    "prev_hash",
+    "record_hash",
+    "duplicate",
+    "duplicate_of"
+  ],
+  "severity_enum": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "state_machine": "open -> acknowledged -> resolved；resolved 为终态拒动作",
+  "status_enum": [
+    "open",
+    "acknowledged",
+    "resolved"
+  ],
+  "step": 35,
+  "triplet_fields": [
+    "timestamp_utc",
+    "cause_category",
+    "description",
+    "impact"
+  ]
+}

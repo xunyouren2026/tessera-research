@@ -1,0 +1,251 @@
+{
+  "acceptance_criteria": "每条意见有回应；不同意项有证据与礼貌论证；修改位置可定位",
+  "artifacts": [
+    "093_response_v1.md",
+    "093_response_v1.json",
+    "093_responses.csv",
+    "093_commitments.csv",
+    "093_tone_audit.jsonl",
+    "093_self_test.json",
+    "093_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 093_response_v1.md 字符 6415，意见 6 条，缺失编号 []",
+      "evidence": "093_response_v1.md",
+      "name": "response_letter_contains_every_comment",
+      "passed": true
+    },
+    {
+      "detail": "意见 6 条，有回应 6 条，缺回应 []，复算覆盖率 1.0",
+      "evidence": "093_responses.csv",
+      "name": "every_comment_has_a_response",
+      "passed": true
+    },
+    {
+      "detail": "指向清单外意见的回应：[]",
+      "evidence": "093_response_v1.json",
+      "name": "no_dangling_response",
+      "passed": true
+    },
+    {
+      "detail": "必须改项 3 条，未标记已修改 []",
+      "evidence": "093_responses.csv",
+      "name": "must_fix_items_marked_modified",
+      "passed": true
+    },
+    {
+      "detail": "必须改项 3 条，不可定位 []，产物记录定位 3 条",
+      "evidence": "093_responses.csv",
+      "name": "must_fix_change_location_resolvable",
+      "passed": true
+    },
+    {
+      "detail": "定位类型不在 章节/行号/正文 三选一内的条目：[]",
+      "evidence": "093_responses.csv",
+      "name": "change_location_anchor_kind_valid",
+      "passed": true
+    },
+    {
+      "detail": "不同意项 1 条，证据未齐备或含未登记编号：[]",
+      "evidence": "093_response_v1.json",
+      "name": "disagree_items_cite_registered_evidence",
+      "passed": true
+    },
+    {
+      "detail": "不同意项 1 条，论证要素不齐备 []，复算达成率 1.0",
+      "evidence": "093_response_v1.json",
+      "name": "disagree_items_have_polite_argument",
+      "passed": true
+    },
+    {
+      "detail": "命中对抗性措辞的条目：[]，复算合规率 1.0",
+      "evidence": "093_tone_audit.jsonl",
+      "name": "tone_compliance_no_adversarial_term",
+      "passed": true
+    },
+    {
+      "detail": "语气审计 JSONL 6 行 / 意见 6 条，逐行复算一致=True",
+      "evidence": "093_tone_audit.jsonl",
+      "name": "tone_audit_jsonl_matches_recomputation",
+      "passed": true
+    },
+    {
+      "detail": "逐条回应 CSV 6 行 / 意见 6 条，逐行复算一致=True",
+      "evidence": "093_responses.csv",
+      "name": "response_csv_matches_recomputation",
+      "passed": true
+    },
+    {
+      "detail": "回应正文未逐字出现在主产物中的条目：[]",
+      "evidence": "093_response_v1.md",
+      "name": "response_text_quoted_verbatim",
+      "passed": true
+    },
+    {
+      "detail": "结构化回复信 6 行，逐行摘要与状态复算一致=True",
+      "evidence": "093_response_v1.json",
+      "name": "response_digest_recorded_consistently",
+      "passed": true
+    },
+    {
+      "detail": "承诺 0 条，总账记 0 条，未关联意见 []",
+      "evidence": "093_commitments.csv",
+      "name": "commitment_ledger_consistent",
+      "passed": true
+    },
+    {
+      "detail": "台账 6 条 / 回应 6 条，链校验=True",
+      "evidence": "093_response_v1.json",
+      "name": "response_ledger_hash_chain_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "复算门禁 signed_off_by_author，产物记录 signed_off_by_author",
+      "evidence": "093_response_v1.json",
+      "name": "gate_state_matches_recomputation",
+      "passed": true
+    },
+    {
+      "detail": "签核状态：作者已签核（签核人 synthetic-author）",
+      "evidence": "093_response_v1.json",
+      "name": "signoff_state_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "upstream_092 可用=True；upstream_087 可用=True；不可用时均写明原因，且与磁盘事实一致",
+      "evidence": "093_response_v1.json",
+      "name": "upstream_availability_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "问题清单 0 条（阻断 0，提示 0），总账阻断 0 / 提示 0",
+      "evidence": "093_response_v1.json",
+      "name": "issue_report_recorded",
+      "passed": true
+    },
+    {
+      "detail": "主产物与结构化载荷均声明「回应由作者撰写、签核由作者作出，程序不代写也不代为签字」",
+      "evidence": "093_response_v1.md",
+      "name": "human_review_boundary_declared",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 189/189 通过",
+      "evidence": "093_self_test.json",
+      "name": "selftest_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "磁盘复算 6 项，一致=True",
+      "evidence": "093_verification.json",
+      "name": "artifacts_recomputed_from_disk_consistent",
+      "passed": true
+    },
+    {
+      "detail": "数据来源标记 SYNTHETIC_SELFTEST，主产物同步声明=True",
+      "evidence": "093_response_v1.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "独立重算意见 6 条、台账 6 条，一致=True；不一致项 []",
+      "evidence": "093_verification.json",
+      "name": "independent_recomputation_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物 093_response_v1.md 存在",
+      "evidence": "093_response_letter_v1/outputs/093_response_v1.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 24 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_087', 'UPSTREAM_STEP_092']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:32+00:00",
+  "metrics": {
+    "blocking_issue_total": 0,
+    "closed_total": 6,
+    "closure_ratio": 1.0,
+    "comment_total": 6,
+    "commitment_total": 0,
+    "coverage_ratio": 1.0,
+    "data_origins": [
+      {
+        "name": "093_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/093_input.json",
+        "rows": 1,
+        "sha256": "3a426d3cc3e9802339bfe874edce8753d428f9b69572be758b25f8fca44919c8"
+      },
+      {
+        "name": "upstream_092",
+        "origin": "UPSTREAM_STEP_092",
+        "path": "092_review_classification/outputs/092_review_classification.md",
+        "rows": 1,
+        "sha256": "c2cec7f315afa84bb89bbc1b649e1b1f735e3cb8e553038710b765999736231e"
+      },
+      {
+        "name": "upstream_087",
+        "origin": "UPSTREAM_STEP_087",
+        "path": "087_revision_by_review/outputs/087_revision_log.md",
+        "rows": 1,
+        "sha256": "fe4084fcd8a66ad0fe9340c0804c7d393f0140495eef07b689fee9d487229dcd"
+      }
+    ],
+    "disagree_argument_ok_total": 1,
+    "disagree_argument_ratio": 1.0,
+    "disagree_evidence_ok_total": 1,
+    "disagree_total": 1,
+    "fingerprint": "2211dd3fd0f29ea6e3a421226c970a4093172d754ba7c2d504d1a8de4210540b",
+    "gate_state": "signed_off_by_author",
+    "missing_total": 0,
+    "mode": "selftest",
+    "must_fix_compliance_ratio": 1.0,
+    "must_fix_located_total": 3,
+    "must_fix_total": 3,
+    "responded_total": 6,
+    "response_total": 6,
+    "self_test_passed": 189,
+    "self_test_total": 189,
+    "signoff_state": "confirmed",
+    "tone_compliance_ratio": 1.0,
+    "tone_finding_total": 0,
+    "upstream_classification_available": true,
+    "upstream_revision_log_available": true,
+    "warning_issue_total": 0
+  },
+  "mode": "selftest",
+  "note": "回复信只做逐条覆盖判定、修改位置定位、证据引用核对、礼貌论证要素检测与语气合规审计：没有代替作者撰写回应、没有代替作者签核、没有伪造上游；每条回应的覆盖、定位、论证与语气判定均可由产物逐条复算。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "response_letter_v1",
+  "started_at": "2026-12-27T04:27:32+00:00",
+  "step": 93
+}

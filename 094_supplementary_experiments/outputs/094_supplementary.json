@@ -1,0 +1,31 @@
+{
+  "data_origin": "RESEARCHER_INPUT",
+  "experiments": [
+    {
+      "description": "补充基线对照",
+      "env": "a1b2c3d4",
+      "env_diff_declared": false,
+      "id": "S1",
+      "protocol_ref": "056",
+      "raw_value": "0.87",
+      "result_hash": "4d448b8cb71a406567ed09042df077aeaf2294e7b2aed155b05c57c1fed38d9f",
+      "status": "passed"
+    },
+    {
+      "description": "复算中介效应",
+      "env": "a1b2c3d4",
+      "env_diff_declared": false,
+      "id": "S2",
+      "protocol_ref": "056",
+      "raw_value": "0.42",
+      "result_hash": "7b78b1ccfbec420999130bc1eaaa4352822196ce268ab95defc3cc176a5feae1",
+      "status": "failed"
+    }
+  ],
+  "generated_at": "2026-11-15T10:05:32+00:00",
+  "main_env_hash": "a1b2c3d4",
+  "slug": "supplementary_experiments",
+  "spec_acceptance": "补充实验同协议（056）；环境与主实验一致或声明差异；失败同样报告",
+  "spec_duty": "补做审稿人要求的额外实验/分析",
+  "step": 94
+}

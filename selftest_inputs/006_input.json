@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可验证流程（合成自检材料）",
+  "target_gap_id": "G01",
+  "question_text": "在 2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务中，相较于无检索基线，检索增强是否会改变事实性错误率？",
+  "pico": {
+    "population": "2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务",
+    "intervention": "检索增强",
+    "comparator": "无检索基线",
+    "outcome": "事实性错误率"
+  },
+  "variables": [
+    {"name": "检索条件", "role": "independent", "levels": ["检索增强", "无检索基线"]},
+    {"name": "事实性错误率", "role": "dependent", "unit": "百分比", "measure": "错误论断数 / 论断总数"}
+  ],
+  "gap_catalog": [
+    {"gap_id": "G01", "type": "unexplored", "statement": "针对科研智能体长文本生成的跨领域幻觉分布，尚缺统一评测基准"},
+    {"gap_id": "G02", "type": "flawed", "statement": "现有事实性度量依赖人工原子事实拆分，其主观性未被量化"},
+    {"gap_id": "G03", "type": "new_scenario", "statement": "多智能体协作产出的论断溯源协议尚未在新场景验证"}
+  ],
+  "boundaries": {
+    "time_scope": "2020 至 2025 年",
+    "domain_scope": "英文生物医学摘要",
+    "task_scope": "科研智能体长文本生成任务",
+    "exclusion": "不推广到非英文文献、全文正文与多智能体协作场景"
+  },
+  "versions": [
+    {"version_id": "v1", "text": "检索增强能否提升科研智能体的可信度？", "change_note": "初始宽泛问题", "created_at": "2026-01-05T09:00:00Z"},
+    {"version_id": "v2", "text": "在英文摘要的科研智能体生成中，检索增强是否改变事实性错误率？", "change_note": "加入对象、比较条件与可测量结局", "created_at": "2026-01-08T09:00:00Z"}
+  ]
+}

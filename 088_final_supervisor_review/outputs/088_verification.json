@@ -1,0 +1,104 @@
+{
+  "all_artifacts_consistent": true,
+  "artifact_total": 5,
+  "artifacts": [
+    {
+      "path": "088_correspondence.csv",
+      "sha256": "6df11d24fbfcd7981d68e4bd7fa2900a32685923efcc8528c978375f0fcd940e",
+      "size_bytes": 3831
+    },
+    {
+      "path": "088_followups.csv",
+      "sha256": "e9265d7cdf3e4f433d600abb0d719f7ef7a087fe2e4f1c60cf1cd843e4a84173",
+      "size_bytes": 88
+    },
+    {
+      "path": "088_review.json",
+      "sha256": "ac764ce3552c1d88647c3aeb1fa6fd262c92e529671f5d76cd556948dd81c791",
+      "size_bytes": 55709
+    },
+    {
+      "path": "088_final_review.md",
+      "sha256": "2beab35a89e1d47deab0486445d1d1c6d6ec808fc4e1d6fee5ad8efad59afae9",
+      "size_bytes": 12109
+    },
+    {
+      "path": "088_self_test.json",
+      "sha256": "bfd3d92f8581164466c6ddeb83bc7d128e152f481009b72757eb3a50996e7231",
+      "size_bytes": 21460
+    }
+  ],
+  "fingerprint": "d12156b502cb3967e85bfe999a3affef310e80f0af32a0a00f7eaaf796044e30",
+  "generated_at": "2026-12-27T04:27:30+00:00",
+  "ledger_head": "cc33721be2c934096e63e7fff21b900091c7658a7957103803cc52f295ce29ae",
+  "mode": "selftest",
+  "note": "核验只从磁盘产物重算，不复用内存对象中的判断结果",
+  "recomputed": {
+    "artifacts": {
+      "contribution_rows": 4,
+      "coverage_rows": 5,
+      "followup_rows": 0,
+      "matrix_rows": 38,
+      "report_chars": 7950
+    },
+    "checks": [
+      {
+        "detail": "088_review.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "contributions=4/4 coverage=5/5",
+        "name": "json_rows_match_bundle",
+        "ok": true
+      },
+      {
+        "detail": "contribution_total=4 red_team_total=5",
+        "name": "json_summary_present",
+        "ok": true
+      },
+      {
+        "detail": "7950 字符",
+        "name": "report_headers_complete",
+        "ok": true
+      },
+      {
+        "detail": "六段机器可复读块齐备",
+        "name": "report_blocks_present",
+        "ok": true
+      },
+      {
+        "detail": "csv=38 recomputed=38",
+        "name": "matrix_csv_matches_bundle",
+        "ok": true
+      },
+      {
+        "detail": "csv=0 bundle=0",
+        "name": "followup_csv_matches_bundle",
+        "ok": true
+      }
+    ],
+    "consistent": true
+  },
+  "slug": "final_supervisor_review",
+  "step": 88,
+  "upstream_match": {
+    "available": true,
+    "extra": [],
+    "extra_total": 0,
+    "local_total": 5,
+    "matched": [
+      "RT-01",
+      "RT-02",
+      "RT-03",
+      "RT-04",
+      "RT-05"
+    ],
+    "matched_total": 5,
+    "missing": [],
+    "missing_total": 0,
+    "note": "核对仅按编号对齐；同一编号背后的表述是否同义须人工确认",
+    "revision_rows": 13,
+    "upstream_total": 5
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "cases": [
+    {
+      "actual": "raw_data_collection",
+      "expected": "raw_data_collection",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": 39,
+      "expected": 39,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "artifact_rel_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "039_raw_data",
+      "expected": "039_raw_data",
+      "name": "raw_dir_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_ws",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "fold_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "record_id",
+      "expected": "record_id",
+      "name": "field_norm_basic",
+      "passed": true
+    },
+    {
+      "actual": "depth_m",
+      "expected": "depth_m",
+      "name": "field_norm_parens",
+      "passed": true
+    },
+    {
+      "actual": "a_b",
+      "expected": "a_b",
+      "name": "field_norm_spaces",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "norm_similarity_case",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_known_abc",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "sha256_len",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_matches",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "byte_len_cjk",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "csv_header",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "csv_header_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "name": "csv_header_skips_blank",
+      "passed": true
+    },
+    {
+      "actual": [
+        {
+          "a": "1",
+          "b": "2"
+        },
+        {
+          "a": "3",
+          "b": "4"
+        }
+      ],
+      "expected": [
+        {
+          "a": "1",
+          "b": "2"
+        },
+        {
+          "a": "3",
+          "b": "4"
+        }
+      ],
+      "name": "csv_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mode_444_readonly",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mode_400_readonly",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "mode_644_writable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "mode_666_writable",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median_even",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "percentile_q1",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.049999964833747405,
+      "expected": 0.05,
+      "name": "chi2_sf_1df",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "iqr_bounds_ordered",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "numeric",
+        "max": 25.0,
+        "min": 10.0
+      },
+      "expected": {
+        "kind": "numeric",
+        "max": 25.0,
+        "min": 10.0
+      },
+      "name": "range_numeric_parse",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "regex",
+        "pattern": "^[A-Z]"
+      },
+      "expected": {
+        "kind": "regex",
+        "pattern": "^[A-Z]"
+      },
+      "name": "range_regex_parse",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "enum",
+        "values": [
+          "OK",
+          "WARN"
+        ]
+      },
+      "expected": {
+        "kind": "enum",
+        "values": [
+          "OK",
+          "WARN"
+        ]
+      },
+      "name": "range_enum_parse",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "range_garbage",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "range_numeric_bad",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "range_numeric_reversed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "value_in_numeric_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "value_in_numeric_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "value_in_regex_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "value_in_regex_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "value_in_enum_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "value_in_enum_bad",
+      "passed": true
+    },
+    {
+      "actual": "a_b_.csv",
+      "expected": "a_b_.csv",
+      "name": "safe_filename",
+      "passed": true
+    },
+    {
+      "actual": "station_alpha.csv",
+      "expected": "station_alpha.csv",
+      "name": "safe_filename_plain",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unsafe_traversal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unsafe_absolute",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "safe_plain_name",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "script_like_py",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "script_like_csv",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "script_like_cn",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "script_like_r",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "scan_clean_tree",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "scan_detects_py",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "scan_detects_two",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "separated_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "separated_same",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "separated_nested",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "dup_none",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dup_by_source_id",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dup_by_content_sha",
+      "passed": true
+    },
+    {
+      "actual": "e8c616f671c4993e6b005e99f3a3f96893c4dd0d6693c7de27663d81d7de46d6",
+      "expected": "e8c616f671c4993e6b005e99f3a3f96893c4dd0d6693c7de27663d81d7de46d6",
+      "name": "fingerprint_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_is_hex64",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_equal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_missing",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_extra",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_dup_name",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "dict_field_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dict_field_bad_dtype",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dict_field_bad_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dict_field_bad_name",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dict_field_bad_source",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dict_duplicate_field",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "header_consistent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "header_missing_in_dict",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "header_extra_in_dict",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "value_ranges_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "value_ranges_violation",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "license_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "license_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "integrity_sealed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "integrity_hash_match",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "integrity_hash_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "integrity_size_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "integrity_writable_not_sealed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "index_file_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_every_entry_has_sha",
+      "passed": true
+    },
+    {
+      "actual": "directory",
+      "expected": "directory",
+      "name": "index_artifact_type",
+      "passed": true
+    },
+    {
+      "actual": "039_raw_data",
+      "expected": "039_raw_data",
+      "name": "index_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_source_file",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_dict_field",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_integrity",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_license",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_violation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_duplicate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_batch",
+      "passed": true
+    }
+  ],
+  "generated_at": "2026-12-27T04:37:42+00:00",
+  "passed": 99,
+  "step": 39,
+  "total": 99
+}

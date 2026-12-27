@@ -1,0 +1,182 @@
+[
+  {
+    "step": "001",
+    "baseline_checks": 22,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "ConfirmationError: 输入明确标注 confirmed=false，不得进入预检索",
+    "detects_perturbation": true
+  },
+  {
+    "step": "005",
+    "baseline_checks": 24,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 24,
+    "perturbed_failed": 0,
+    "perturbed_err": "",
+    "detects_perturbation": false
+  },
+  {
+    "step": "015",
+    "baseline_checks": 23,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "DedupSchemaError: selftest 输入必须标注 synthetic=true",
+    "detects_perturbation": true
+  },
+  {
+    "step": "020",
+    "baseline_checks": 26,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "ClusterSchemaError: 输入材料不满足 020 前置校验，停止产出：\n  - 文档数 11 少于要求 25",
+    "detects_perturbation": true
+  },
+  {
+    "step": "030",
+    "baseline_checks": 21,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "PowerInputError: 自检模式要求输入标记 synthetic=true",
+    "detects_perturbation": true
+  },
+  {
+    "step": "032",
+    "baseline_checks": 31,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "AnnotationSchemaError: category_values 含未知类别 'neg'",
+    "detects_perturbation": true
+  },
+  {
+    "step": "043",
+    "baseline_checks": 26,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 26,
+    "perturbed_failed": 0,
+    "perturbed_err": "",
+    "detects_perturbation": false
+  },
+  {
+    "step": "047",
+    "baseline_checks": 30,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "UnitTestInputError: 047_input.json 必须显式标注 synthetic=true",
+    "detects_perturbation": true
+  },
+  {
+    "step": "060",
+    "baseline_checks": 29,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "AlgorithmConfigError: weights[irrelevant] 维度不合规",
+    "detects_perturbation": true
+  },
+  {
+    "step": "070",
+    "baseline_checks": 25,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "TestSpecificationError: 自检材料必须显式标注 synthetic=true",
+    "detects_perturbation": true
+  },
+  {
+    "step": "073",
+    "baseline_checks": 18,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "DistributionInputError: selftest 模式输入必须显式标注 synthetic=true",
+    "detects_perturbation": true
+  },
+  {
+    "step": "076",
+    "baseline_checks": 23,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "DiscussionInputError: selftest 模式输入必须显式标注 synthetic=true",
+    "detects_perturbation": true
+  },
+  {
+    "step": "079",
+    "baseline_checks": 28,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "DowngradeInputError: duplicate_comment_jaccard 必须位于 (0,1]",
+    "detects_perturbation": true
+  },
+  {
+    "step": "085",
+    "baseline_checks": 25,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "PolicyError: tol_abs 必须是 >= 0 的有限数",
+    "detects_perturbation": true
+  },
+  {
+    "step": "089",
+    "baseline_checks": 27,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 27,
+    "perturbed_failed": 8,
+    "perturbed_err": "",
+    "detects_perturbation": true
+  },
+  {
+    "step": "092",
+    "baseline_checks": 27,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "ReviewSchemaError: near_duplicate_threshold 必须落在 (0, 1] 区间",
+    "detects_perturbation": true
+  },
+  {
+    "step": "097",
+    "baseline_checks": 26,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "CoreQuestionError: 核心问题 Q2 依赖的 Q1 不在核心问题清单中",
+    "detects_perturbation": true
+  },
+  {
+    "step": "100",
+    "baseline_checks": 28,
+    "baseline_failed": 0,
+    "baseline_err": "",
+    "perturbed_checks": 0,
+    "perturbed_failed": 0,
+    "perturbed_err": "ManifestConsistencyError: 文件清单缺少必需角色：final_thesis_body",
+    "detects_perturbation": true
+  }
+]

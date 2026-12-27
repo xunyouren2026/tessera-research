@@ -1,0 +1,229 @@
+{
+  "acceptance_criteria": "三类样本齐全；构建过程与来源可复现；与训练数据无泄漏",
+  "artifacts": [
+    "048_eval_raw/README.md",
+    "048_eval_raw/build_record.json",
+    "048_eval_raw/eval_set.json",
+    "048_eval_raw/leakage_report.json",
+    "048_eval_raw/report.txt",
+    "048_eval_raw/samples.csv",
+    "048_eval_raw/samples.jsonl",
+    "048_eval_raw/schema.json",
+    "048_eval_raw/_index.json",
+    "048_self_test.json",
+    "048_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "三类计数 {'typical': 8, 'boundary': 5, 'adversarial': 3}",
+      "evidence": "048_eval_raw/eval_set.json",
+      "name": "three_categories_present",
+      "passed": true
+    },
+    {
+      "detail": "实际 [8, 5, 3] vs 配额 [8, 5, 3]",
+      "evidence": "048_eval_raw/eval_set.json",
+      "name": "category_counts_match_apportioned_quota",
+      "passed": true
+    },
+    {
+      "detail": "配额和 16、样本数 16、目标 16",
+      "evidence": "048_eval_raw/build_record.json",
+      "name": "quota_conservation",
+      "passed": true
+    },
+    {
+      "detail": "16/16 条 schema 齐全",
+      "evidence": "samples.jsonl",
+      "name": "every_sample_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "16/16 条绑定来源 ID 与定位",
+      "evidence": "samples.jsonl",
+      "name": "every_sample_source_traceable",
+      "passed": true
+    },
+    {
+      "detail": "逐条标注类别、命中规则、理由与信号",
+      "evidence": "samples.jsonl",
+      "name": "every_sample_category_annotated",
+      "passed": true
+    },
+    {
+      "detail": "规范化指纹唯一数 16/16",
+      "evidence": "048_eval_raw/leakage_report.json",
+      "name": "no_intra_set_duplicates",
+      "passed": true
+    },
+    {
+      "detail": "评估集与训练语料交集 0",
+      "evidence": "048_eval_raw/leakage_report.json",
+      "name": "zero_leakage_intersection",
+      "passed": true
+    },
+    {
+      "detail": "构建期显式拦截 2 条泄漏候选",
+      "evidence": "048_eval_raw/leakage_report.json",
+      "name": "leaks_explicitly_blocked",
+      "passed": true
+    },
+    {
+      "detail": "重建哈希 f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885 == 首次 f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885",
+      "evidence": "048_eval_raw/build_record.json",
+      "name": "rebuild_byte_hash_identical",
+      "passed": true
+    },
+    {
+      "detail": "从 eval_set.json 读回样本重算哈希与登记值一致",
+      "evidence": "048_eval_raw/eval_set.json",
+      "name": "eval_set_json_readback_hash_matches",
+      "passed": true
+    },
+    {
+      "detail": "构建记录含参数、源码 SHA-256 与来源 SHA-256",
+      "evidence": "048_eval_raw/build_record.json",
+      "name": "build_record_registers_params_source_and_inputs",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 16 行 / 评估集 16 条",
+      "evidence": "048_eval_raw/samples.jsonl",
+      "name": "jsonl_row_count_matches_eval_size",
+      "passed": true
+    },
+    {
+      "detail": "CSV 16 行 / 评估集 16 条",
+      "evidence": "048_eval_raw/samples.csv",
+      "name": "csv_row_count_matches_eval_size",
+      "passed": true
+    },
+    {
+      "detail": "schema.json 覆盖七个必需字段",
+      "evidence": "048_eval_raw/schema.json",
+      "name": "schema_defines_all_required_fields",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 校验 8 个文件 SHA-256",
+      "evidence": "048_eval_raw/_index.json",
+      "name": "dir_index_sha256_valid",
+      "passed": true
+    },
+    {
+      "detail": "可选上游训练/指标来源的可用性如实登记",
+      "evidence": "048_eval_raw/leakage_report.json",
+      "name": "upstream_availability_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 98/98 通过",
+      "evidence": "048_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告回写规范哈希与三类配额",
+      "evidence": "048_eval_raw/README.md",
+      "name": "report_rendered_from_real_data",
+      "passed": true
+    },
+    {
+      "detail": "主产物 048_eval_raw 存在",
+      "evidence": "048_eval_set_construction/outputs/048_eval_raw",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 9",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_027', 'UPSTREAM_STEP_044']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:23+00:00",
+  "metrics": {
+    "blocked_leaks": 2,
+    "canonical_sha256": "f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885",
+    "category_counts": {
+      "adversarial": 3,
+      "boundary": 5,
+      "typical": 8
+    },
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "048_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/048_input.json",
+        "rows": 1,
+        "sha256": "7f268e857f9126af8bdbbc3d983ff32e83fe66dec992287d6b79f999b846653c"
+      },
+      {
+        "name": "upstream_044",
+        "origin": "UPSTREAM_STEP_044",
+        "path": "044_baseline_implementation/outputs/044_baseline",
+        "rows": 11,
+        "sha256": "fd7177d7219dce44cd427691ff0ef4aef6243b006f0cc37e70dae326f5aa8116"
+      },
+      {
+        "name": "upstream_027",
+        "origin": "UPSTREAM_STEP_027",
+        "path": "027_metric_definition/outputs/027_metrics.md",
+        "rows": 1,
+        "sha256": "b70dc9cb9838fbc5bcfdfee1bdf0d0e6aba9ad4eba972838755ca7bcb8b12760"
+      }
+    ],
+    "duplicates_removed": 2,
+    "final_eval_size": 16,
+    "final_intersection_size": 0,
+    "mode": "selftest",
+    "quota_apportioned": {
+      "adversarial": 3,
+      "boundary": 5,
+      "typical": 8
+    },
+    "quota_conserved": true,
+    "rebuild_identical": true,
+    "self_test_passed": 98,
+    "self_test_total": 98,
+    "source_sha256": "313370a00212e0cd6c46775d6001d6fab96d82d93f3662b8dc3f9bf80d3ff2f8",
+    "training_corpus_size": 25,
+    "upstream_metrics_available": true,
+    "upstream_training_available": true
+  },
+  "mode": "selftest",
+  "note": "候选、训练样本、配额与阈值均来自输入材料与可选上游；程序只做 schema 校验、可解释类别标注、分层抽样、泄漏拦截与可复现登记，不代写题面、不伪造上游",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "eval_set_construction",
+  "started_at": "2026-12-27T04:27:23+00:00",
+  "step": 48
+}

@@ -1,0 +1,1280 @@
+{
+  "cases": [
+    {
+      "actual": "implicit_assumptions",
+      "expected": "implicit_assumptions",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "023_assumptions.md",
+      "expected": "023_assumptions.md",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "categories_unique",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_rules_well_formed",
+      "passed": true
+    },
+    {
+      "actual": "a b c d",
+      "expected": "a b c d",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": [
+        "分",
+        "布",
+        "一",
+        "致"
+      ],
+      "expected": [
+        "分",
+        "布",
+        "一",
+        "致"
+      ],
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": [
+        "distribution",
+        "shift"
+      ],
+      "expected": [
+        "distribution",
+        "shift"
+      ],
+      "name": "tokenize_latin",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clamp_upper",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "clamp_lower",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "safe_ratio_normal",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_ratio_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.123457,
+      "expected": 0.123457,
+      "name": "round6_value",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "linear_percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 17.5,
+      "expected": 17.5,
+      "name": "linear_percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "linear_percentile_single",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "linear_percentile_bad_q_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_default_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_assume_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_explicit_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_negation_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_span_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trigger_sorted_by_span",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "trigger_empty_text",
+      "passed": true
+    },
+    {
+      "actual": "implicit",
+      "expected": "implicit",
+      "name": "explicitness_implicit",
+      "passed": true
+    },
+    {
+      "actual": "explicit",
+      "expected": "explicit",
+      "name": "explicitness_explicit",
+      "passed": true
+    },
+    {
+      "actual": "mixed",
+      "expected": "mixed",
+      "name": "explicitness_mixed",
+      "passed": true
+    },
+    {
+      "actual": "unspecified",
+      "expected": "unspecified",
+      "name": "explicitness_unspecified",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "explicitness_confidence_bounded",
+      "passed": true
+    },
+    {
+      "actual": "temporal",
+      "expected": "temporal",
+      "name": "category_declared_kept",
+      "passed": true
+    },
+    {
+      "actual": "independence",
+      "expected": "independence",
+      "name": "category_voted_from_hits",
+      "passed": true
+    },
+    {
+      "actual": "unclassified",
+      "expected": "unclassified",
+      "name": "category_fallback_unclassified",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "untested_signal_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "untested_signal_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "antonym_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "antonym_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verbatim_hit",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "verbatim_hit_offset",
+      "passed": true
+    },
+    {
+      "actual": "D1",
+      "expected": "D1",
+      "name": "verbatim_hit_doc",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verbatim_whitespace_fold",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verbatim_miss",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verbatim_empty_quote",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_source_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_source_page_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_source_missing_doc",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_corpus_count",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cycle_dag_none",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "name": "topo_known_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "topo_known_ok",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "topo_known_len",
+      "passed": true
+    },
+    {
+      "actual": [
+        "B",
+        "C",
+        "D"
+      ],
+      "expected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "name": "transitive_successors_known",
+      "passed": true
+    },
+    {
+      "actual": [
+        "D"
+      ],
+      "expected": [
+        "D"
+      ],
+      "name": "downstream_claims_known",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "D": 2
+      },
+      "expected": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "D": 2
+      },
+      "name": "graph_levels_known",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "name": "cycle_ring_detected",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "cycle_ring_length",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "topo_cycle_ok_false",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "compute_graph_node_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "compute_graph_edge_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "compute_graph_no_cycle",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "compute_graph_order_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "graph_bad_edge_raises",
+      "passed": true
+    },
+    {
+      "actual": "directly_testable",
+      "expected": "directly_testable",
+      "name": "testability_direct",
+      "passed": true
+    },
+    {
+      "actual": "conditional",
+      "expected": "conditional",
+      "name": "testability_conditional",
+      "passed": true
+    },
+    {
+      "actual": "untestable_current",
+      "expected": "untestable_current",
+      "name": "testability_untestable",
+      "passed": true
+    },
+    {
+      "actual": "broad",
+      "expected": "broad",
+      "name": "assess_impact_broad",
+      "passed": true
+    },
+    {
+      "actual": "local",
+      "expected": "local",
+      "name": "assess_impact_local",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "contradictions_detected",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "contradictions_no_false_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contradiction_antonym_hit",
+      "passed": true
+    },
+    {
+      "actual": "样本关系",
+      "expected": "样本关系",
+      "name": "contradiction_subject",
+      "passed": true
+    },
+    {
+      "actual": "registered",
+      "expected": "registered",
+      "name": "status_registered",
+      "passed": true
+    },
+    {
+      "actual": "pending_review",
+      "expected": "pending_review",
+      "name": "status_pending",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "status_pending_reason_nonempty",
+      "passed": true
+    },
+    {
+      "actual": "contradicted",
+      "expected": "contradicted",
+      "name": "status_contradicted",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_assumption_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_assumption_missing",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "validate_set_empty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "category_distribution_sum",
+      "passed": true
+    },
+    {
+      "actual": {
+        "page": 2,
+        "paragraph": 3,
+        "text": "t"
+      },
+      "expected": {
+        "page": 2,
+        "paragraph": 3,
+        "text": "t"
+      },
+      "name": "roundtrip_passage",
+      "passed": true
+    },
+    {
+      "actual": {
+        "doc_id": "D1",
+        "passages": [
+          {
+            "page": 3,
+            "paragraph": 2,
+            "text": "我们默认假设训练分布与部署分布一致"
+          }
+        ],
+        "title": "t"
+      },
+      "expected": {
+        "doc_id": "D1",
+        "passages": [
+          {
+            "page": 3,
+            "paragraph": 2,
+            "text": "我们默认假设训练分布与部署分布一致"
+          }
+        ],
+        "title": "t"
+      },
+      "name": "roundtrip_document",
+      "passed": true
+    },
+    {
+      "actual": {
+        "doc_id": "D1",
+        "located_offset": -1,
+        "matched_text": "",
+        "page": 3,
+        "paragraph": 2,
+        "quote": "我们默认假设",
+        "quote_verified": false,
+        "source_kind": "document"
+      },
+      "expected": {
+        "doc_id": "D1",
+        "located_offset": -1,
+        "matched_text": "",
+        "page": 3,
+        "paragraph": 2,
+        "quote": "我们默认假设",
+        "quote_verified": false,
+        "source_kind": "document"
+      },
+      "name": "roundtrip_source_ref",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aid": "",
+        "category_hint": "",
+        "direction": "implicit",
+        "explanation": "",
+        "matched": "",
+        "rule_id": "R1",
+        "span_end": -1,
+        "span_start": -1,
+        "trigger": "",
+        "weight": 1.0
+      },
+      "expected": {
+        "aid": "",
+        "category_hint": "",
+        "direction": "implicit",
+        "explanation": "",
+        "matched": "",
+        "rule_id": "R1",
+        "span_end": -1,
+        "span_start": -1,
+        "trigger": "",
+        "weight": 1.0
+      },
+      "name": "roundtrip_rule_hit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "accepted_by": "领域惯例",
+        "aid": "ok",
+        "attribute": "",
+        "category": "distributional",
+        "depends_on": [],
+        "downstream_count": 0,
+        "evidence_never_tested": "未做检验",
+        "explanation": "",
+        "explicitness": "unspecified",
+        "impact": "local",
+        "impact_score": 0.0,
+        "on_critical_path": false,
+        "pending_reason": "",
+        "polarity": "unknown",
+        "related_to_main": true,
+        "rule_hits": [
+          {
+            "aid": "",
+            "category_hint": "",
+            "direction": "implicit",
+            "explanation": "",
+            "matched": "",
+            "rule_id": "R1",
+            "span_end": -1,
+            "span_start": -1,
+            "trigger": "",
+            "weight": 1.0
+          }
+        ],
+        "source": {
+          "doc_id": "",
+          "located_offset": -1,
+          "matched_text": "",
+          "page": 0,
+          "paragraph": 0,
+          "quote": "",
+          "quote_verified": true,
+          "source_kind": "document"
+        },
+        "statement": "分布一致",
+        "status": "registered",
+        "subject": "",
+        "supports": [],
+        "test_proposal": "",
+        "testability": "untestable_current",
+        "testability_score": 0.0
+      },
+      "expected": {
+        "accepted_by": "领域惯例",
+        "aid": "ok",
+        "attribute": "",
+        "category": "distributional",
+        "depends_on": [],
+        "downstream_count": 0,
+        "evidence_never_tested": "未做检验",
+        "explanation": "",
+        "explicitness": "unspecified",
+        "impact": "local",
+        "impact_score": 0.0,
+        "on_critical_path": false,
+        "pending_reason": "",
+        "polarity": "unknown",
+        "related_to_main": true,
+        "rule_hits": [
+          {
+            "aid": "",
+            "category_hint": "",
+            "direction": "implicit",
+            "explanation": "",
+            "matched": "",
+            "rule_id": "R1",
+            "span_end": -1,
+            "span_start": -1,
+            "trigger": "",
+            "weight": 1.0
+          }
+        ],
+        "source": {
+          "doc_id": "",
+          "located_offset": -1,
+          "matched_text": "",
+          "page": 0,
+          "paragraph": 0,
+          "quote": "",
+          "quote_verified": true,
+          "source_kind": "document"
+        },
+        "statement": "分布一致",
+        "status": "registered",
+        "subject": "",
+        "supports": [],
+        "test_proposal": "",
+        "testability": "untestable_current",
+        "testability_score": 0.0
+      },
+      "name": "roundtrip_assumption",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dst": "B",
+        "kind": "supports",
+        "src": "A"
+      },
+      "expected": {
+        "dst": "B",
+        "kind": "supports",
+        "src": "A"
+      },
+      "name": "roundtrip_edge",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cid": "c1",
+        "text": "t"
+      },
+      "expected": {
+        "cid": "c1",
+        "text": "t"
+      },
+      "name": "roundtrip_claim",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a_aid": "a04",
+        "antonym_hit": true,
+        "antonym_pair": [
+          "独立",
+          "相关"
+        ],
+        "b_aid": "a05",
+        "category": "independence",
+        "polarity_conflict": true,
+        "reason": "同一主体且极性相反；同类假设；反义词命中 独立/相关；需人工裁决，程序不断言谁对",
+        "similarity": 0.5,
+        "subject": "样本关系"
+      },
+      "expected": {
+        "a_aid": "a04",
+        "antonym_hit": true,
+        "antonym_pair": [
+          "独立",
+          "相关"
+        ],
+        "b_aid": "a05",
+        "category": "independence",
+        "polarity_conflict": true,
+        "reason": "同一主体且极性相反；同类假设；反义词命中 独立/相关；需人工裁决，程序不断言谁对",
+        "similarity": 0.5,
+        "subject": "样本关系"
+      },
+      "name": "roundtrip_contradiction",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "m",
+        "path": "p",
+        "severity": "warning"
+      },
+      "expected": {
+        "message": "m",
+        "path": "p",
+        "severity": "warning"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cycle": [],
+        "edge_count": 4,
+        "edges": [
+          {
+            "dst": "B",
+            "kind": "supports",
+            "src": "A"
+          },
+          {
+            "dst": "C",
+            "kind": "supports",
+            "src": "A"
+          },
+          {
+            "dst": "D",
+            "kind": "supports",
+            "src": "B"
+          },
+          {
+            "dst": "D",
+            "kind": "supports",
+            "src": "C"
+          }
+        ],
+        "has_cycle": false,
+        "levels": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 2
+        },
+        "node_count": 4,
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "topological_order": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "expected": {
+        "cycle": [],
+        "edge_count": 4,
+        "edges": [
+          {
+            "dst": "B",
+            "kind": "supports",
+            "src": "A"
+          },
+          {
+            "dst": "C",
+            "kind": "supports",
+            "src": "A"
+          },
+          {
+            "dst": "D",
+            "kind": "supports",
+            "src": "B"
+          },
+          {
+            "dst": "D",
+            "kind": "supports",
+            "src": "C"
+          }
+        ],
+        "has_cycle": false,
+        "levels": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 2
+        },
+        "node_count": 4,
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "topological_order": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "name": "roundtrip_graph",
+      "passed": true
+    },
+    {
+      "actual": {
+        "assumptions": [
+          {
+            "accepted_by": "领域惯例",
+            "aid": "ok",
+            "attribute": "",
+            "category": "distributional",
+            "depends_on": [],
+            "downstream_count": 0,
+            "evidence_never_tested": "未做检验",
+            "explanation": "",
+            "explicitness": "unspecified",
+            "impact": "local",
+            "impact_score": 0.0,
+            "on_critical_path": false,
+            "pending_reason": "",
+            "polarity": "unknown",
+            "related_to_main": true,
+            "rule_hits": [
+              {
+                "aid": "",
+                "category_hint": "",
+                "direction": "implicit",
+                "explanation": "",
+                "matched": "",
+                "rule_id": "R1",
+                "span_end": -1,
+                "span_start": -1,
+                "trigger": "",
+                "weight": 1.0
+              }
+            ],
+            "source": {
+              "doc_id": "",
+              "located_offset": -1,
+              "matched_text": "",
+              "page": 0,
+              "paragraph": 0,
+              "quote": "",
+              "quote_verified": true,
+              "source_kind": "document"
+            },
+            "statement": "分布一致",
+            "status": "registered",
+            "subject": "",
+            "supports": [],
+            "test_proposal": "",
+            "testability": "untestable_current",
+            "testability_score": 0.0
+          }
+        ],
+        "claims": [
+          {
+            "cid": "c1",
+            "text": "t"
+          }
+        ],
+        "config": {
+          "min_rule_hits": 1
+        },
+        "contradictions": [
+          {
+            "a_aid": "a04",
+            "antonym_hit": true,
+            "antonym_pair": [
+              "独立",
+              "相关"
+            ],
+            "b_aid": "a05",
+            "category": "independence",
+            "polarity_conflict": true,
+            "reason": "同一主体且极性相反；同类假设；反义词命中 独立/相关；需人工裁决，程序不断言谁对",
+            "similarity": 0.5,
+            "subject": "样本关系"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "documents": [
+          {
+            "doc_id": "D1",
+            "passages": [
+              {
+                "page": 3,
+                "paragraph": 2,
+                "text": "我们默认假设训练分布与部署分布一致"
+              }
+            ],
+            "title": "t"
+          }
+        ],
+        "edges": [
+          {
+            "dst": "c1",
+            "kind": "supports",
+            "src": "ok"
+          }
+        ],
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "graph": {
+          "cycle": [],
+          "edge_count": 4,
+          "edges": [
+            {
+              "dst": "B",
+              "kind": "supports",
+              "src": "A"
+            },
+            {
+              "dst": "C",
+              "kind": "supports",
+              "src": "A"
+            },
+            {
+              "dst": "D",
+              "kind": "supports",
+              "src": "B"
+            },
+            {
+              "dst": "D",
+              "kind": "supports",
+              "src": "C"
+            }
+          ],
+          "has_cycle": false,
+          "levels": {
+            "A": 0,
+            "B": 1,
+            "C": 1,
+            "D": 2
+          },
+          "node_count": 4,
+          "nodes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "topological_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "issues": [
+          {
+            "message": "m",
+            "path": "p",
+            "severity": "error"
+          }
+        ],
+        "main_question": "q",
+        "metrics": {
+          "assumption_count": 1
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE"
+      },
+      "expected": {
+        "assumptions": [
+          {
+            "accepted_by": "领域惯例",
+            "aid": "ok",
+            "attribute": "",
+            "category": "distributional",
+            "depends_on": [],
+            "downstream_count": 0,
+            "evidence_never_tested": "未做检验",
+            "explanation": "",
+            "explicitness": "unspecified",
+            "impact": "local",
+            "impact_score": 0.0,
+            "on_critical_path": false,
+            "pending_reason": "",
+            "polarity": "unknown",
+            "related_to_main": true,
+            "rule_hits": [
+              {
+                "aid": "",
+                "category_hint": "",
+                "direction": "implicit",
+                "explanation": "",
+                "matched": "",
+                "rule_id": "R1",
+                "span_end": -1,
+                "span_start": -1,
+                "trigger": "",
+                "weight": 1.0
+              }
+            ],
+            "source": {
+              "doc_id": "",
+              "located_offset": -1,
+              "matched_text": "",
+              "page": 0,
+              "paragraph": 0,
+              "quote": "",
+              "quote_verified": true,
+              "source_kind": "document"
+            },
+            "statement": "分布一致",
+            "status": "registered",
+            "subject": "",
+            "supports": [],
+            "test_proposal": "",
+            "testability": "untestable_current",
+            "testability_score": 0.0
+          }
+        ],
+        "claims": [
+          {
+            "cid": "c1",
+            "text": "t"
+          }
+        ],
+        "config": {
+          "min_rule_hits": 1
+        },
+        "contradictions": [
+          {
+            "a_aid": "a04",
+            "antonym_hit": true,
+            "antonym_pair": [
+              "独立",
+              "相关"
+            ],
+            "b_aid": "a05",
+            "category": "independence",
+            "polarity_conflict": true,
+            "reason": "同一主体且极性相反；同类假设；反义词命中 独立/相关；需人工裁决，程序不断言谁对",
+            "similarity": 0.5,
+            "subject": "样本关系"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "documents": [
+          {
+            "doc_id": "D1",
+            "passages": [
+              {
+                "page": 3,
+                "paragraph": 2,
+                "text": "我们默认假设训练分布与部署分布一致"
+              }
+            ],
+            "title": "t"
+          }
+        ],
+        "edges": [
+          {
+            "dst": "c1",
+            "kind": "supports",
+            "src": "ok"
+          }
+        ],
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "graph": {
+          "cycle": [],
+          "edge_count": 4,
+          "edges": [
+            {
+              "dst": "B",
+              "kind": "supports",
+              "src": "A"
+            },
+            {
+              "dst": "C",
+              "kind": "supports",
+              "src": "A"
+            },
+            {
+              "dst": "D",
+              "kind": "supports",
+              "src": "B"
+            },
+            {
+              "dst": "D",
+              "kind": "supports",
+              "src": "C"
+            }
+          ],
+          "has_cycle": false,
+          "levels": {
+            "A": 0,
+            "B": 1,
+            "C": 1,
+            "D": 2
+          },
+          "node_count": 4,
+          "nodes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "topological_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "issues": [
+          {
+            "message": "m",
+            "path": "p",
+            "severity": "error"
+          }
+        ],
+        "main_question": "q",
+        "metrics": {
+          "assumption_count": 1
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE"
+      },
+      "name": "roundtrip_report",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_rule_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_contains_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_declares_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_graph_node_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "impact_percentile_rows_len",
+      "passed": true
+    }
+  ],
+  "passed": 101,
+  "total": 101
+}

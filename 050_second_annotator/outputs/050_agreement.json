@@ -1,0 +1,354 @@
+{
+  "adjudication_records": [
+    {
+      "adjudicated_at": "2026-11-05T10:00:00Z",
+      "adjudicated_label": "relevant",
+      "adjudicator": "arbiter_01",
+      "reason": "依据手册 3.2 条，主体相关但证据不完整的样本仍判为 relevant，记录裁决理由",
+      "record_id": "ADJ-001",
+      "sample_id": "S013"
+    }
+  ],
+  "agreement": {
+    "bootstrap": {
+      "ci_high": 0.723534,
+      "ci_low": 0.090805,
+      "confidence_level": 0.95,
+      "kept": 2000,
+      "max": 0.836735,
+      "mean": 0.412452,
+      "min": -0.282051,
+      "replications": 2000,
+      "seed": 20261115
+    },
+    "cohens_kappa": 0.42623,
+    "confusion": [
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ]
+    ],
+    "expected_agreement": 0.39,
+    "labels": [
+      "relevant",
+      "irrelevant",
+      "partial"
+    ],
+    "n": 20,
+    "per_label": [
+      {
+        "col_total": 10,
+        "hits": 8,
+        "label": "relevant",
+        "one_vs_rest_kappa": 0.5,
+        "one_vs_rest_percent": 0.75,
+        "psa": 0.761905,
+        "row_total": 11,
+        "support": 21
+      },
+      {
+        "col_total": 6,
+        "hits": 4,
+        "label": "irrelevant",
+        "one_vs_rest_kappa": 0.625,
+        "one_vs_rest_percent": 0.85,
+        "psa": 0.727273,
+        "row_total": 5,
+        "support": 11
+      },
+      {
+        "col_total": 4,
+        "hits": 1,
+        "label": "partial",
+        "one_vs_rest_kappa": 0.0625,
+        "one_vs_rest_percent": 0.7,
+        "psa": 0.25,
+        "row_total": 4,
+        "support": 8
+      }
+    ],
+    "percent_agreement": 0.65,
+    "weighted_linear": 0.329268,
+    "weighted_quadratic": 0.233871
+  },
+  "annotators": {
+    "first": {
+      "annotator_id": "ANNOT-A1",
+      "blind_attestation": {
+        "attested_at": "",
+        "did_not_view_first_labels": false,
+        "form_id": "",
+        "method": "",
+        "witness": ""
+      },
+      "finished_at": "2026-11-02T17:00:00Z",
+      "name": "第一标注者",
+      "role": "primary",
+      "started_at": "2026-11-02T09:00:00Z"
+    },
+    "second": {
+      "annotator_id": "ANNOT-B2",
+      "blind_attestation": {
+        "attested_at": "2026-11-03T17:10:00Z",
+        "did_not_view_first_labels": true,
+        "form_id": "BF-050-02",
+        "method": "sealed_form",
+        "witness": "coordination_office"
+      },
+      "finished_at": "2026-11-03T17:00:00Z",
+      "name": "第二标注者（独立盲标）",
+      "role": "independent_secondary",
+      "started_at": "2026-11-03T09:00:00Z"
+    }
+  },
+  "blinding": {
+    "checks": {
+      "annotator_ids_distinct": true,
+      "blind_attestation_valid": true,
+      "no_field_or_value_leakage": true,
+      "protocol_version_consistent": true,
+      "record_schema_valid": true,
+      "temporal_order_valid": true
+    },
+    "distinct_ids": [
+      "ANNOT-A1",
+      "ANNOT-B2"
+    ],
+    "evidence_refs": [
+      "050_input.json:annotators.first",
+      "050_input.json:annotators.second",
+      "050_input.json:second_annotations",
+      "050_input.json:protocol",
+      "050_agreement.json:blinding"
+    ],
+    "is_blind": true,
+    "leak_findings": [],
+    "violations": []
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "disagreements": [
+    {
+      "adjudication_ref": "ADJ-001",
+      "category": "systematic_confusion",
+      "confusion_count": 2,
+      "label_first": "partial",
+      "label_second": "relevant",
+      "needs_adjudication": false,
+      "sample_id": "S013"
+    },
+    {
+      "adjudication_ref": "",
+      "category": "systematic_confusion",
+      "confusion_count": 2,
+      "label_first": "partial",
+      "label_second": "relevant",
+      "needs_adjudication": true,
+      "sample_id": "S014"
+    },
+    {
+      "adjudication_ref": "",
+      "category": "sporadic_confusion",
+      "confusion_count": 1,
+      "label_first": "partial",
+      "label_second": "irrelevant",
+      "needs_adjudication": true,
+      "sample_id": "S015"
+    },
+    {
+      "adjudication_ref": "",
+      "category": "systematic_confusion",
+      "confusion_count": 2,
+      "label_first": "relevant",
+      "label_second": "partial",
+      "needs_adjudication": true,
+      "sample_id": "S016"
+    },
+    {
+      "adjudication_ref": "",
+      "category": "systematic_confusion",
+      "confusion_count": 2,
+      "label_first": "relevant",
+      "label_second": "partial",
+      "needs_adjudication": true,
+      "sample_id": "S017"
+    },
+    {
+      "adjudication_ref": "",
+      "category": "sporadic_confusion",
+      "confusion_count": 1,
+      "label_first": "irrelevant",
+      "label_second": "partial",
+      "needs_adjudication": true,
+      "sample_id": "S018"
+    },
+    {
+      "adjudication_ref": "",
+      "category": "sporadic_confusion",
+      "confusion_count": 1,
+      "label_first": "relevant",
+      "label_second": "irrelevant",
+      "needs_adjudication": true,
+      "sample_id": "S020"
+    }
+  ],
+  "failing_reasons": [
+    "cohens_kappa 低于阈值",
+    "percent_agreement 低于阈值",
+    "存在逐标签一致率低于阈值的标签"
+  ],
+  "generated_at": "2026-12-27T04:27:24+00:00",
+  "low_agreement_labels": [
+    "partial"
+  ],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "overall_agreement_pass": false,
+  "pairing": {
+    "duplicate_first_ids": [],
+    "duplicate_second_ids": [],
+    "extra_in_second": [],
+    "invalid_labels": [],
+    "missing_in_second": [],
+    "paired_count": 20,
+    "valid": true
+  },
+  "protocol": {
+    "blinding_instructions": "第二标注者在密封表单上独立标注，不得查看第一标注者标签、记录或任何汇总结果。",
+    "frozen_at": "2026-11-01T12:00:00Z",
+    "guideline": "依据评估集标注手册对每条样本判定相关性；三类互斥，partial 用于主体相关但证据不完整的样本。",
+    "kappa_convention": "landis_koch_substantial",
+    "label_set": [
+      "relevant",
+      "irrelevant",
+      "partial"
+    ],
+    "protocol_id": "ANNOT-PROTO-050",
+    "version": "1.3.0"
+  },
+  "protocol_fingerprint": "91f9a32e56fb4a1af606cc5ca571aed328e0e6fc6b81c0d92b3f908d9241c89a",
+  "revision": {
+    "actions": [
+      {
+        "action": "澄清 partial 与 relevant/irrelevant 的判定边界，更新手册 3.2 条后对全部涉及 partial 的样本重标",
+        "action_id": "R1",
+        "due": "2026-12-01",
+        "label": "partial",
+        "owner": "annotation_lead",
+        "sample_ids": [
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019"
+        ],
+        "target_type": "label"
+      },
+      {
+        "action": "对 S20 的 relevant/irrelevant 分歧组织第三方裁决并回写裁决理由",
+        "action_id": "R2",
+        "due": "2026-12-02",
+        "label": "",
+        "owner": "adjudication_board",
+        "sample_ids": [
+          "S020"
+        ],
+        "target_type": "sample"
+      }
+    ],
+    "issues": [],
+    "present": true,
+    "reason": "Cohen kappa 与 partial 标签逐标签一致率低于惯例阈值，触发手册重训与分歧重标",
+    "required": true,
+    "triggered": true,
+    "valid": true
+  },
+  "slug": "second_annotator",
+  "spec_acceptance": "独立盲标；一致性指标达惯例阈值或触发修订",
+  "spec_duty": "第二标注者独立标注，算一致性",
+  "state_machine": {
+    "final_state": "CLOSED",
+    "transitions": [
+      {
+        "evidence_ref": "050_input.json:annotators",
+        "from_state": "PROTOCOL_FROZEN",
+        "note": "",
+        "seq": 1,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "ANNOTATORS_REGISTERED"
+      },
+      {
+        "evidence_ref": "050_input.json:second_annotations",
+        "from_state": "ANNOTATORS_REGISTERED",
+        "note": "",
+        "seq": 2,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "SECOND_COLLECTED"
+      },
+      {
+        "evidence_ref": "050_agreement.json:blinding",
+        "from_state": "SECOND_COLLECTED",
+        "note": "",
+        "seq": 3,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "BLIND_AUDITED"
+      },
+      {
+        "evidence_ref": "050_pairs.csv",
+        "from_state": "BLIND_AUDITED",
+        "note": "",
+        "seq": 4,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "PAIRED"
+      },
+      {
+        "evidence_ref": "050_agreement.json:agreement",
+        "from_state": "PAIRED",
+        "note": "",
+        "seq": 5,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "AGREEMENT_COMPUTED"
+      },
+      {
+        "evidence_ref": "050_agreement.json:revision",
+        "from_state": "AGREEMENT_COMPUTED",
+        "note": "",
+        "seq": 6,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "REVISION_ROUTED"
+      },
+      {
+        "evidence_ref": "050_verification.json",
+        "from_state": "REVISION_ROUTED",
+        "note": "",
+        "seq": 7,
+        "timestamp": "2026-12-27T04:27:24+00:00",
+        "to_state": "CLOSED"
+      }
+    ]
+  },
+  "step": 50,
+  "threshold_checks": {
+    "kappa_pass": false,
+    "per_label_pass": false,
+    "percent_pass": false
+  },
+  "thresholds": {
+    "kappa_min": 0.6,
+    "per_label_agreement_min": 0.6,
+    "percent_agreement_min": 0.75
+  },
+  "upstream_049_available": true,
+  "verdict": "REVISE"
+}

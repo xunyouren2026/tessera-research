@@ -1,0 +1,72 @@
+{
+  "artifact_count": 5,
+  "artifacts": [
+    {
+      "path": "091_qa_bank.md",
+      "sha256": "ada715b7738d5b4ed656faac23f0aff5e3ddeb284b90f8bc94f92abc6b4ce963",
+      "size_bytes": 10272
+    },
+    {
+      "path": "091_qa_bank.json",
+      "sha256": "d7c42e2ef0ea919cf72d7d602570e923f91e631f359c2c1a995f8e93185802be",
+      "size_bytes": 20887
+    },
+    {
+      "path": "091_weakness_coverage.csv",
+      "sha256": "7df8a82f46f9f1911261dc5b7dd2bc054027ff5e4f07ec1748d33a72c0df23db",
+      "size_bytes": 912
+    },
+    {
+      "path": "091_fallback_plans.csv",
+      "sha256": "5c4e30215014dd3ba91027e222a546ad8dc805ff498884bb7362d184b33fcdb5",
+      "size_bytes": 737
+    },
+    {
+      "path": "091_self_test.json",
+      "sha256": "ad76180507c4a060a635c27518401fa2b802c385bbe96211aa9aaaa44ecb7bba",
+      "size_bytes": 25614
+    }
+  ],
+  "gap_total": 0,
+  "human_review_tag": "HUMAN-REVIEW-REQUIRED: ANSWER QUALITY IS ASSESSED BY THE CANDIDATE",
+  "note": "本步只做弱点覆盖计算与缺口检出：没有代写结论、没有代替答辩、没有伪造上游；覆盖结论可由本文件与产物复算得到。",
+  "plan_complete_ratio": 1.0,
+  "recomputed": {
+    "checks": [
+      {
+        "detail": "从产物读回的覆盖矩阵行序与重新计算一致",
+        "name": "coverage_matrix_matches",
+        "ok": true
+      },
+      {
+        "detail": "类型分母与已覆盖数与重新计算一致",
+        "name": "type_denominators_match",
+        "ok": true
+      },
+      {
+        "detail": "预案清单与重新计算一致",
+        "name": "fallback_plans_match",
+        "ok": true
+      },
+      {
+        "detail": "主产物含人工复核标记",
+        "name": "markdown_carries_human_review_tag",
+        "ok": true
+      },
+      {
+        "detail": "覆盖矩阵 CSV 6 行 / 弱点 6 条",
+        "name": "coverage_csv_row_count",
+        "ok": true
+      }
+    ],
+    "consistent": true,
+    "gap_total": 0,
+    "uncovered_weaknesses": [],
+    "weighted_coverage_index": 1.0
+  },
+  "requires_human": true,
+  "slug": "defense_prep_v1",
+  "step": 91,
+  "upstream_tag": "UPSTREAM-AVAILABILITY-RECORDED: MISSING UPSTREAM IS REPORTED AS UNAVAILABLE, NEVER SUBSTITUTED",
+  "weighted_coverage_index": 1.0
+}

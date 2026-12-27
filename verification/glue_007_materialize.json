@@ -1,0 +1,189 @@
+{
+  "ok": true,
+  "subquestions": 3,
+  "hypotheses": [
+    {
+      "id": "H1",
+      "family": "FAM-01",
+      "h1": "H1: θ = μ_T − μ_C  (结局: 搭接剪切强度; 指标: MET-STR-SHEAR-01) ≠ 0",
+      "h0": "H0: θ = μ_T − μ_C  (结局: 搭接剪切强度; 指标: MET-STR-SHEAR-01) = 0",
+      "testable": true,
+      "score": 1.0,
+      "coverage": 1.0
+    },
+    {
+      "id": "H2",
+      "family": "FAM-01",
+      "h1": "H1: θ = μ_T − μ_C  (结局: 剥离/剪切强度比; 指标: MET-RATIO-01) ≠ 0",
+      "h0": "H0: θ = μ_T − μ_C  (结局: 剥离/剪切强度比; 指标: MET-RATIO-01) = 0",
+      "testable": true,
+      "score": 1.0,
+      "coverage": 1.0
+    },
+    {
+      "id": "H3",
+      "family": "FAM-02",
+      "h1": "H1: θ = μ_T − μ_C  (结局: 搭接剪切强度; 指标: MET-STR-SHEAR-01) > 0",
+      "h0": "H0: θ = μ_T − μ_C  (结局: 搭接剪切强度; 指标: MET-STR-SHEAR-01) ≤ 0",
+      "testable": true,
+      "score": 1.0,
+      "coverage": 1.0
+    }
+  ],
+  "samples": [
+    {
+      "subquestion_id": "SQ1",
+      "direction": "two_sided",
+      "need_per_group": 15.017,
+      "planned_n": 16,
+      "satisfied": true
+    },
+    {
+      "subquestion_id": "SQ2",
+      "direction": "two_sided",
+      "need_per_group": 8.009,
+      "planned_n": 12,
+      "satisfied": true
+    },
+    {
+      "subquestion_id": "SQ3",
+      "direction": "one_sided_greater",
+      "need_per_group": 17.883,
+      "planned_n": 18,
+      "satisfied": true
+    }
+  ],
+  "directionality": [
+    {
+      "subquestion_id": "SQ1",
+      "direction": "two_sided",
+      "sidedness": "two_sided",
+      "h1_operator": "≠",
+      "h0_operator": "=",
+      "complementarity_ok": true,
+      "symbolic_h1_has_operator": true,
+      "symbolic_h0_has_operator": true,
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "subquestion_id": "SQ2",
+      "direction": "two_sided",
+      "sidedness": "two_sided",
+      "h1_operator": "≠",
+      "h0_operator": "=",
+      "complementarity_ok": true,
+      "symbolic_h1_has_operator": true,
+      "symbolic_h0_has_operator": true,
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "subquestion_id": "SQ3",
+      "direction": "one_sided_greater",
+      "sidedness": "one_sided",
+      "h1_operator": ">",
+      "h0_operator": "≤",
+      "complementarity_ok": true,
+      "symbolic_h1_has_operator": true,
+      "symbolic_h0_has_operator": true,
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": []
+    }
+  ],
+  "families": [
+    {
+      "family_id": "FAM-01",
+      "source_family": "F-STRENGTH",
+      "member_ids": [
+        "H1",
+        "H2"
+      ],
+      "member_count": 2,
+      "family_alpha": 0.05,
+      "correction": "holm",
+      "per_hypothesis_alpha": 0.025,
+      "bonferroni_alpha": 0.025,
+      "sidak_alpha": 0.025320565519103666,
+      "holm_thresholds": [
+        0.025,
+        0.05
+      ]
+    },
+    {
+      "family_id": "FAM-02",
+      "source_family": "F-CHIRALITY",
+      "member_ids": [
+        "H3"
+      ],
+      "member_count": 1,
+      "family_alpha": 0.05,
+      "correction": "holm",
+      "per_hypothesis_alpha": 0.05,
+      "bonferroni_alpha": 0.05,
+      "sidak_alpha": 0.050000000000000044,
+      "holm_thresholds": [
+        0.05
+      ]
+    }
+  ],
+  "multiple_correction": {
+    "family_count": 2,
+    "total_hypotheses": 3,
+    "per_family_alpha": [
+      0.025,
+      0.05
+    ],
+    "bonferroni_alphas": [
+      0.025,
+      0.05
+    ],
+    "sidak_alphas": [
+      0.02532057,
+      0.05
+    ],
+    "holm_threshold_lengths": [
+      2,
+      1
+    ],
+    "reference_holm_adjusted": [
+      0.04,
+      0.06,
+      0.06,
+      0.06
+    ],
+    "reference_bh_adjusted": [
+      0.04,
+      0.04,
+      0.04,
+      0.04
+    ]
+  },
+  "near_duplicates": [],
+  "bijection": {
+    "is_bijective": true,
+    "subquestion_ids": [
+      "SQ1",
+      "SQ2",
+      "SQ3"
+    ],
+    "hypothesis_links": [
+      "SQ1",
+      "SQ2",
+      "SQ3"
+    ],
+    "duplicate_subquestion_ids": [],
+    "duplicate_links": [],
+    "missing_hypothesis_for": [],
+    "orphan_hypothesis_links": [],
+    "subquestion_count": 3,
+    "hypothesis_count": 3
+  },
+  "failures": []
+}

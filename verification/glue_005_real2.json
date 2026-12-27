@@ -1,0 +1,208 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 5,
+    "slug": "gap_identification",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "gap 陈述、类型、支撑文献、空白论证均来自输入材料；程序只做分类、绑定、充分性/覆盖度/多对多关系计算与渲染，不代写研究内容",
+    "artifacts": [
+      "005_gap_list.json",
+      "005_gap_rows.csv",
+      "005_evidence_links.jsonl",
+      "005_metrics.json",
+      "005_verification.json",
+      "005_self_test.json",
+      "005_gap_report.md"
+    ],
+    "metrics": {
+      "gap_count": 6,
+      "reference_count": 12,
+      "coverage_count": 3,
+      "coverage_ratio": 1.0,
+      "coverage_entropy": 1.584963,
+      "min_coverage_met": true,
+      "valid_link_count": 11,
+      "dangling_count": 0,
+      "duplicate_count": 0,
+      "contradiction_count": 0,
+      "blank_assessment_count": 6,
+      "schema_warning_count": 0,
+      "upstream_used": true,
+      "self_test_passed": 109,
+      "self_test_total": 109,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "005_input",
+          "path": "inputs/005_input.json",
+          "rows": 1,
+          "sha256": "b5104b4dccef07be55075f9cbcefad6a233e741cba8e823ef78a53573f6a1a46",
+          "origin": "RESEARCHER_INPUT"
+        },
+        {
+          "name": "upstream_004",
+          "path": "004_deep_read_matrix/outputs/004_read_matrix.csv",
+          "rows": 1,
+          "sha256": "935dac51e641eeffdd1ba09da02573054a6174b09671611daa7a0d038d9d7973",
+          "origin": "UPSTREAM_STEP_004"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "gap_count_positive",
+        "passed": true,
+        "detail": "gap 候选数 6",
+        "evidence": "005_gap_list.json"
+      },
+      {
+        "name": "all_gaps_have_valid_type",
+        "passed": true,
+        "detail": "合法类型 6/6",
+        "evidence": "005_gap_list.json"
+      },
+      {
+        "name": "every_gap_has_evidence_or_blank",
+        "passed": true,
+        "detail": "每条 gap 至少有一条有效支撑文献或一条充分的空白论证",
+        "evidence": "005_gap_list.json"
+      },
+      {
+        "name": "blank_arguments_sufficient",
+        "passed": true,
+        "detail": "空白论证充分 6/6",
+        "evidence": "005_verification.json"
+      },
+      {
+        "name": "coverage_at_least_two_types",
+        "passed": true,
+        "detail": "覆盖类数 3，要求 >= 2",
+        "evidence": "005_metrics.json"
+      },
+      {
+        "name": "coverage_metrics_recomputable",
+        "passed": true,
+        "detail": "从 gap 清单重算覆盖度与写入值一致",
+        "evidence": "005_metrics.json"
+      },
+      {
+        "name": "evidence_links_bound_to_pool",
+        "passed": true,
+        "detail": "全部有效关系边指向文献池内条目",
+        "evidence": "005_evidence_links.jsonl"
+      },
+      {
+        "name": "no_dangling_references",
+        "passed": true,
+        "detail": "悬空引用 0 条",
+        "evidence": "005_verification.json"
+      },
+      {
+        "name": "no_unresolved_duplicates",
+        "passed": true,
+        "detail": "重复记录 0 条",
+        "evidence": "005_verification.json"
+      },
+      {
+        "name": "no_unresolved_contradictions",
+        "passed": true,
+        "detail": "矛盾记录 0 条",
+        "evidence": "005_verification.json"
+      },
+      {
+        "name": "multi_to_multi_relation_present",
+        "passed": true,
+        "detail": "多支撑 gap 5，多 gap 文献 1",
+        "evidence": "005_gap_list.json"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 反序列化后与写入内容一致",
+        "evidence": "005_gap_list.json"
+      },
+      {
+        "name": "csv_row_count_matches",
+        "passed": true,
+        "detail": "CSV 行数 6 应等于 gap 数 6",
+        "evidence": "005_gap_rows.csv"
+      },
+      {
+        "name": "link_jsonl_row_count_matches",
+        "passed": true,
+        "detail": "关系 JSONL 行数应等于关系边数 11",
+        "evidence": "005_evidence_links.jsonl"
+      },
+      {
+        "name": "markdown_contains_all_gap_ids",
+        "passed": true,
+        "detail": "Markdown 报告包含全部 gap_id",
+        "evidence": "005_gap_report.md"
+      },
+      {
+        "name": "report_states_acceptance_criterion",
+        "passed": true,
+        "detail": "报告回写原始验收标准便于人工复核",
+        "evidence": "005_gap_report.md"
+      },
+      {
+        "name": "report_declares_data_origin",
+        "passed": true,
+        "detail": "报告声明数据来源 RESEARCHER_INPUT",
+        "evidence": "005_gap_report.md"
+      },
+      {
+        "name": "coverage_entropy_bounded",
+        "passed": true,
+        "detail": "归一熵 1.0000",
+        "evidence": "005_metrics.json"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 109/109 通过",
+        "evidence": "005_self_test.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 005_gap_list.json 存在",
+        "evidence": "005_gap_identification/outputs/005_gap_list.json"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 7 个，实际存在 7 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_004']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:30:21+00:00",
+    "finished_at": "2026-11-17T06:30:21+00:00",
+    "mode": "real"
+  }
+}

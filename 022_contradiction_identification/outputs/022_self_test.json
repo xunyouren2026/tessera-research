@@ -1,0 +1,1130 @@
+{
+  "cases": [
+    {
+      "actual": "contradiction_identification",
+      "expected": "contradiction_identification",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "022_contradictions.json",
+      "expected": "022_contradictions.json",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "token_jaccard_partial",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_text_punct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 0.62,
+      "expected": 0.62,
+      "name": "parse_number_plain",
+      "passed": true
+    },
+    {
+      "actual": -1.5,
+      "expected": -1.5,
+      "name": "parse_number_negative",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_number_none",
+      "passed": true
+    },
+    {
+      "actual": 8.5,
+      "expected": 8.5,
+      "name": "parse_number_percent",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clamp_high",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "clamp_low",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_div_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.404762,
+      "expected": 0.404762,
+      "name": "gap_ratio_value",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "gap_ratio_none",
+      "passed": true
+    },
+    {
+      "actual": "increase",
+      "expected": "increase",
+      "name": "polarity_increase_en",
+      "passed": true
+    },
+    {
+      "actual": "decrease",
+      "expected": "decrease",
+      "name": "polarity_decrease_en",
+      "passed": true
+    },
+    {
+      "actual": "no_difference",
+      "expected": "no_difference",
+      "name": "polarity_no_difference",
+      "passed": true
+    },
+    {
+      "actual": "conditional",
+      "expected": "conditional",
+      "name": "polarity_conditional",
+      "passed": true
+    },
+    {
+      "actual": "decrease",
+      "expected": "decrease",
+      "name": "polarity_cjk_decrease",
+      "passed": true
+    },
+    {
+      "actual": "increase",
+      "expected": "increase",
+      "name": "polarity_cjk_increase",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "polarity_unknown",
+      "passed": true
+    },
+    {
+      "actual": "no_difference",
+      "expected": "no_difference",
+      "name": "polarity_negated",
+      "passed": true
+    },
+    {
+      "actual": "conditional",
+      "expected": "conditional",
+      "name": "polarity_conditional_beats_nodiff",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "polarity_confidence_bounded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "polarity_bad_input_raises",
+      "passed": true
+    },
+    {
+      "actual": "percent",
+      "expected": "percent",
+      "name": "canonical_unit_percent",
+      "passed": true
+    },
+    {
+      "actual": "mg/dl",
+      "expected": "mg/dl",
+      "name": "canonical_unit_mgdl",
+      "passed": true
+    },
+    {
+      "actual": "h",
+      "expected": "h",
+      "name": "canonical_unit_alias_hr",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "normalize_mass_value",
+      "passed": true
+    },
+    {
+      "actual": "g",
+      "expected": "g",
+      "name": "normalize_mass_unit",
+      "passed": true
+    },
+    {
+      "actual": "mass",
+      "expected": "mass",
+      "name": "normalize_mass_dim",
+      "passed": true
+    },
+    {
+      "actual": 0.085,
+      "expected": 0.085,
+      "name": "normalize_percent_value",
+      "passed": true
+    },
+    {
+      "actual": "proportion",
+      "expected": "proportion",
+      "name": "normalize_percent_dim",
+      "passed": true
+    },
+    {
+      "actual": 6.992929,
+      "expected": 6.992929371413348,
+      "name": "normalize_glucose_value",
+      "passed": true
+    },
+    {
+      "actual": "mmol/l",
+      "expected": "mmol/l",
+      "name": "normalize_glucose_unit",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "normalize_unknown_unit",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "normalize_none_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unit_convertible_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "unit_convertible_false",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "unit_convertible_unknown",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unit_convertible_percent_fraction",
+      "passed": true
+    },
+    {
+      "actual": "concentration_glucose",
+      "expected": "concentration_glucose",
+      "name": "dimension_of_mgdl",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "dimension_of_unknown",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "metric_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_similarity_low",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "population_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.4167,
+      "expected": 0.4167,
+      "name": "population_similarity_heterogeneous",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "population_similarity_unrelated",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "condition_overlap_both_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "condition_not_disjoint_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "condition_overlap_disjoint_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "condition_overlap_disjoint_flag",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "source_locator_segments",
+      "passed": true
+    },
+    {
+      "actual": "7",
+      "expected": "7",
+      "name": "source_locator_row",
+      "passed": true
+    },
+    {
+      "actual": "3",
+      "expected": "3",
+      "name": "source_locator_table",
+      "passed": true
+    },
+    {
+      "actual": "8",
+      "expected": "8",
+      "name": "source_locator_page",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "evidence_score_full",
+      "passed": true
+    },
+    {
+      "actual": 0.36,
+      "expected": 0.36,
+      "name": "evidence_score_partial",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "evidence_sufficient_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "evidence_sufficient_false",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "enumerate_pairs_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "enumerate_pairs_cross_topic",
+      "passed": true
+    },
+    {
+      "actual": "t::A::B::m|m",
+      "expected": "t::A::B::m|m",
+      "name": "pair_dedup_key_symmetric",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "deduplicate_kept",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "deduplicate_removed",
+      "passed": true
+    },
+    {
+      "actual": "duplicate_combination_key",
+      "expected": "duplicate_combination_key",
+      "name": "deduplicate_reason",
+      "passed": true
+    },
+    {
+      "actual": 0.84,
+      "expected": 0.84,
+      "name": "score_strength_value",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "score_strength_zero_weights",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "score_strength_bounded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "comparability_good",
+      "passed": true
+    },
+    {
+      "actual": 0.833333,
+      "expected": 0.833333,
+      "name": "comparability_gap",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "comparability_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "comparability_bad_reasons",
+      "passed": true
+    },
+    {
+      "actual": "direction_opposite",
+      "expected": "direction_opposite",
+      "name": "classify_direction_opposite",
+      "passed": true
+    },
+    {
+      "actual": "magnitude_inconsistent",
+      "expected": "magnitude_inconsistent",
+      "name": "classify_magnitude",
+      "passed": true
+    },
+    {
+      "actual": "conditional_dependence",
+      "expected": "conditional_dependence",
+      "name": "classify_conditional",
+      "passed": true
+    },
+    {
+      "actual": "sample_heterogeneity",
+      "expected": "sample_heterogeneity",
+      "name": "classify_sample_heterogeneity",
+      "passed": true
+    },
+    {
+      "actual": "consistent",
+      "expected": "consistent",
+      "name": "classify_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_same_gap_small",
+      "passed": true
+    },
+    {
+      "actual": "undecidable",
+      "expected": "undecidable",
+      "name": "undecidable_verdict",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "undecidable_strength_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "undecidable_has_rationale",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "undecidable_has_both_sides",
+      "passed": true
+    },
+    {
+      "actual": "contradiction",
+      "expected": "contradiction",
+      "name": "direction_pair_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "direction_pair_root_causes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "direction_pair_locators",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "summary_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "summary_undecidable",
+      "passed": true
+    },
+    {
+      "actual": "increase",
+      "expected": "increase",
+      "name": "build_claim_polarity",
+      "passed": true
+    },
+    {
+      "actual": "proportion",
+      "expected": "proportion",
+      "name": "build_claim_dimension",
+      "passed": true
+    },
+    {
+      "actual": 0.6,
+      "expected": 0.6,
+      "name": "build_claim_canonical",
+      "passed": true
+    },
+    {
+      "actual": "support",
+      "expected": "support",
+      "name": "build_claim_stance",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_no_errors",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_detects_missing",
+      "passed": true
+    },
+    {
+      "actual": {
+        "canonical_unit": "fraction",
+        "canonical_value": 0.6,
+        "ci_high": 0.65,
+        "ci_low": 0.55,
+        "claim_id": "X1",
+        "conditions": [],
+        "definition": "应答=终点",
+        "dimension": "proportion",
+        "evidence_refs": [
+          "019#row=1"
+        ],
+        "matched_terms": [
+          "increase",
+          "increased",
+          "提高"
+        ],
+        "method": "rct",
+        "metric": "response_rate",
+        "polarity": "increase",
+        "polarity_confidence": 1.0,
+        "population": "adults",
+        "sample_desc": "成人 40 例",
+        "sample_size": 40,
+        "source": "019#row=1;Table1,p2",
+        "stance_raw": "support",
+        "statement": "干预提高了应答率",
+        "study_id": "S",
+        "topic": "t",
+        "unit": "fraction",
+        "value": 0.6
+      },
+      "expected": {
+        "canonical_unit": "fraction",
+        "canonical_value": 0.6,
+        "ci_high": 0.65,
+        "ci_low": 0.55,
+        "claim_id": "X1",
+        "conditions": [],
+        "definition": "应答=终点",
+        "dimension": "proportion",
+        "evidence_refs": [
+          "019#row=1"
+        ],
+        "matched_terms": [
+          "increase",
+          "increased",
+          "提高"
+        ],
+        "method": "rct",
+        "metric": "response_rate",
+        "polarity": "increase",
+        "polarity_confidence": 1.0,
+        "population": "adults",
+        "sample_desc": "成人 40 例",
+        "sample_size": 40,
+        "source": "019#row=1;Table1,p2",
+        "stance_raw": "support",
+        "statement": "干预提高了应答率",
+        "study_id": "S",
+        "topic": "t",
+        "unit": "fraction",
+        "value": 0.6
+      },
+      "name": "roundtrip_claim",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claim_a_id": "A",
+        "claim_b_id": "D",
+        "comparable": false,
+        "condition_disjoint": false,
+        "condition_overlap": 1.0,
+        "dimension_match": false,
+        "gap_ratio": 0.995,
+        "has_both_values": true,
+        "metric_match": false,
+        "metric_similarity": 0.0,
+        "population_heterogeneous": false,
+        "population_match": true,
+        "population_similarity": 1.0,
+        "reasons": [
+          "量纲不一致或无法识别，数值没有共同的比较基准",
+          "双侧单位无法换算到同一量纲",
+          "指标名称差异过大，不能视为同一测量对象"
+        ],
+        "unit_convertible": false
+      },
+      "expected": {
+        "claim_a_id": "A",
+        "claim_b_id": "D",
+        "comparable": false,
+        "condition_disjoint": false,
+        "condition_overlap": 1.0,
+        "dimension_match": false,
+        "gap_ratio": 0.995,
+        "has_both_values": true,
+        "metric_match": false,
+        "metric_similarity": 0.0,
+        "population_heterogeneous": false,
+        "population_match": true,
+        "population_similarity": 1.0,
+        "reasons": [
+          "量纲不一致或无法识别，数值没有共同的比较基准",
+          "双侧单位无法换算到同一量纲",
+          "指标名称差异过大，不能视为同一测量对象"
+        ],
+        "unit_convertible": false
+      },
+      "name": "roundtrip_comparability",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claim_a_id": "A",
+        "claim_b_id": "B",
+        "comparability": {
+          "claim_a_id": "A",
+          "claim_b_id": "B",
+          "comparable": true,
+          "condition_disjoint": false,
+          "condition_overlap": 1.0,
+          "dimension_match": true,
+          "gap_ratio": 0.833333,
+          "has_both_values": true,
+          "metric_match": true,
+          "metric_similarity": 1.0,
+          "population_heterogeneous": false,
+          "population_match": true,
+          "population_similarity": 1.0,
+          "reasons": [],
+          "unit_convertible": true
+        },
+        "comparable": true,
+        "contradiction_type": "direction_opposite",
+        "evidence_binding": {
+          "a": {
+            "canonical_unit": "fraction",
+            "canonical_value": 0.6,
+            "ci_high": null,
+            "ci_low": null,
+            "claim_id": "A",
+            "conditions": [],
+            "dimension": "proportion",
+            "evidence_refs": [],
+            "metric": "m",
+            "polarity": "increase",
+            "population": "p",
+            "sample_desc": "",
+            "sample_size": 0,
+            "source": "",
+            "stance_raw": "unknown",
+            "statement": "",
+            "study_id": "",
+            "unit": "ratio",
+            "value": 0.6
+          },
+          "b": {
+            "canonical_unit": "fraction",
+            "canonical_value": 0.1,
+            "ci_high": null,
+            "ci_low": null,
+            "claim_id": "B",
+            "conditions": [],
+            "dimension": "proportion",
+            "evidence_refs": [],
+            "metric": "m",
+            "polarity": "decrease",
+            "population": "p",
+            "sample_desc": "",
+            "sample_size": 0,
+            "source": "",
+            "stance_raw": "unknown",
+            "statement": "",
+            "study_id": "",
+            "unit": "ratio",
+            "value": 0.1
+          }
+        },
+        "evidence_score_a": 0.0,
+        "evidence_score_b": 0.0,
+        "evidence_sufficiency": false,
+        "pair_id": "t::A::B::m|m",
+        "polarity_a": "increase",
+        "polarity_b": "decrease",
+        "rationale": "可比性成立（指标相似度 1.0000，人群相似度 1.0000，同量纲 proportion）。归一化数值 0.6 fraction 对 0.1 fraction，量级差 0.8333。两侧极性 increase/decrease，条件重叠 1.0000。判定类型 direction_opposite，方向/量级/可比/证据分量为 1.00/1.00/1.00/0.00，加权强度原始 0.8000。证据充分性 未达标，按门槛打折后强度 0.4000。",
+        "root_causes": [
+          "未检测到样本/方法/定义差异，差异可能来自抽样波动或测量尺度"
+        ],
+        "source_locators": [],
+        "strength": 0.4,
+        "strength_components": {
+          "comparability": 1.0,
+          "direction": 1.0,
+          "evidence": 0.0,
+          "magnitude": 1.0
+        },
+        "strength_raw": 0.8,
+        "topic": "T",
+        "verdict": "contradiction"
+      },
+      "expected": {
+        "claim_a_id": "A",
+        "claim_b_id": "B",
+        "comparability": {
+          "claim_a_id": "A",
+          "claim_b_id": "B",
+          "comparable": true,
+          "condition_disjoint": false,
+          "condition_overlap": 1.0,
+          "dimension_match": true,
+          "gap_ratio": 0.833333,
+          "has_both_values": true,
+          "metric_match": true,
+          "metric_similarity": 1.0,
+          "population_heterogeneous": false,
+          "population_match": true,
+          "population_similarity": 1.0,
+          "reasons": [],
+          "unit_convertible": true
+        },
+        "comparable": true,
+        "contradiction_type": "direction_opposite",
+        "evidence_binding": {
+          "a": {
+            "canonical_unit": "fraction",
+            "canonical_value": 0.6,
+            "ci_high": null,
+            "ci_low": null,
+            "claim_id": "A",
+            "conditions": [],
+            "dimension": "proportion",
+            "evidence_refs": [],
+            "metric": "m",
+            "polarity": "increase",
+            "population": "p",
+            "sample_desc": "",
+            "sample_size": 0,
+            "source": "",
+            "stance_raw": "unknown",
+            "statement": "",
+            "study_id": "",
+            "unit": "ratio",
+            "value": 0.6
+          },
+          "b": {
+            "canonical_unit": "fraction",
+            "canonical_value": 0.1,
+            "ci_high": null,
+            "ci_low": null,
+            "claim_id": "B",
+            "conditions": [],
+            "dimension": "proportion",
+            "evidence_refs": [],
+            "metric": "m",
+            "polarity": "decrease",
+            "population": "p",
+            "sample_desc": "",
+            "sample_size": 0,
+            "source": "",
+            "stance_raw": "unknown",
+            "statement": "",
+            "study_id": "",
+            "unit": "ratio",
+            "value": 0.1
+          }
+        },
+        "evidence_score_a": 0.0,
+        "evidence_score_b": 0.0,
+        "evidence_sufficiency": false,
+        "pair_id": "t::A::B::m|m",
+        "polarity_a": "increase",
+        "polarity_b": "decrease",
+        "rationale": "可比性成立（指标相似度 1.0000，人群相似度 1.0000，同量纲 proportion）。归一化数值 0.6 fraction 对 0.1 fraction，量级差 0.8333。两侧极性 increase/decrease，条件重叠 1.0000。判定类型 direction_opposite，方向/量级/可比/证据分量为 1.00/1.00/1.00/0.00，加权强度原始 0.8000。证据充分性 未达标，按门槛打折后强度 0.4000。",
+        "root_causes": [
+          "未检测到样本/方法/定义差异，差异可能来自抽样波动或测量尺度"
+        ],
+        "source_locators": [],
+        "strength": 0.4,
+        "strength_components": {
+          "comparability": 1.0,
+          "direction": 1.0,
+          "evidence": 0.0,
+          "magnitude": 1.0
+        },
+        "strength_raw": 0.8,
+        "topic": "T",
+        "verdict": "contradiction"
+      },
+      "name": "roundtrip_pair",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claims": [
+          {
+            "canonical_unit": "fraction",
+            "canonical_value": 0.6,
+            "ci_high": 0.65,
+            "ci_low": 0.55,
+            "claim_id": "X1",
+            "conditions": [],
+            "definition": "应答=终点",
+            "dimension": "proportion",
+            "evidence_refs": [
+              "019#row=1"
+            ],
+            "matched_terms": [
+              "increase",
+              "increased",
+              "提高"
+            ],
+            "method": "rct",
+            "metric": "response_rate",
+            "polarity": "increase",
+            "polarity_confidence": 1.0,
+            "population": "adults",
+            "sample_desc": "成人 40 例",
+            "sample_size": 40,
+            "source": "019#row=1;Table1,p2",
+            "stance_raw": "support",
+            "statement": "干预提高了应答率",
+            "study_id": "S",
+            "topic": "t",
+            "unit": "fraction",
+            "value": 0.6
+          }
+        ],
+        "config": {
+          "conditional_overlap_threshold": 0.999,
+          "evidence_sufficiency_min": 0.6,
+          "evidence_weights": {
+            "ci": 0.2,
+            "sample": 0.4,
+            "source": 0.2,
+            "study": 0.2
+          },
+          "insufficient_strength_discount": 0.5,
+          "magnitude_ratio_threshold": 0.25,
+          "max_claims": 400,
+          "metric_match_threshold": 0.75,
+          "min_rationale_chars": 24,
+          "min_sample_size": 25,
+          "polarity_confidence_min": 0.5,
+          "population_hard_threshold": 0.3,
+          "population_same_threshold": 0.85,
+          "strength_weights": {
+            "comparability": 0.2,
+            "direction": 0.4,
+            "evidence": 0.2,
+            "magnitude": 0.2
+          }
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "unit",
+        "source_note": "",
+        "synthetic": true
+      },
+      "expected": {
+        "claims": [
+          {
+            "canonical_unit": "fraction",
+            "canonical_value": 0.6,
+            "ci_high": 0.65,
+            "ci_low": 0.55,
+            "claim_id": "X1",
+            "conditions": [],
+            "definition": "应答=终点",
+            "dimension": "proportion",
+            "evidence_refs": [
+              "019#row=1"
+            ],
+            "matched_terms": [
+              "increase",
+              "increased",
+              "提高"
+            ],
+            "method": "rct",
+            "metric": "response_rate",
+            "polarity": "increase",
+            "polarity_confidence": 1.0,
+            "population": "adults",
+            "sample_desc": "成人 40 例",
+            "sample_size": 40,
+            "source": "019#row=1;Table1,p2",
+            "stance_raw": "support",
+            "statement": "干预提高了应答率",
+            "study_id": "S",
+            "topic": "t",
+            "unit": "fraction",
+            "value": 0.6
+          }
+        ],
+        "config": {
+          "conditional_overlap_threshold": 0.999,
+          "evidence_sufficiency_min": 0.6,
+          "evidence_weights": {
+            "ci": 0.2,
+            "sample": 0.4,
+            "source": 0.2,
+            "study": 0.2
+          },
+          "insufficient_strength_discount": 0.5,
+          "magnitude_ratio_threshold": 0.25,
+          "max_claims": 400,
+          "metric_match_threshold": 0.75,
+          "min_rationale_chars": 24,
+          "min_sample_size": 25,
+          "polarity_confidence_min": 0.5,
+          "population_hard_threshold": 0.3,
+          "population_same_threshold": 0.85,
+          "strength_weights": {
+            "comparability": 0.2,
+            "direction": 0.4,
+            "evidence": 0.2,
+            "magnitude": 0.2
+          }
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "unit",
+        "source_note": "",
+        "synthetic": true
+      },
+      "name": "roundtrip_extraction",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claim_id": "X1",
+        "code": "code_x",
+        "message": "msg",
+        "severity": "warning"
+      },
+      "expected": {
+        "claim_id": "X1",
+        "code": "code_x",
+        "message": "msg",
+        "severity": "warning"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_pairs_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_pairs_csv_columns",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_claims_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_main_has_pairs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_main_has_methodology",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_metric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_states_no_winner_claim",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_pair_id",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "pipeline_pair_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_sorted_desc",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "pipeline_stats_total",
+      "passed": true
+    }
+  ],
+  "passed": 118,
+  "total": 118
+}

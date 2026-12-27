@@ -1,0 +1,394 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "指标定义与预注册自检演练",
+  "variables": [
+    {
+      "name": "tp",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "真阳性计数，自检变量"
+    },
+    {
+      "name": "tn",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "真阴性计数，自检变量"
+    },
+    {
+      "name": "fp",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "假阳性计数，自检变量"
+    },
+    {
+      "name": "fn",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "假阴性计数，自检变量"
+    },
+    {
+      "name": "n",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "处理条目总数，自检变量"
+    },
+    {
+      "name": "elapsed",
+      "unit": "second",
+      "dimension": {
+        "time": 1
+      },
+      "role": "IV",
+      "description": "耗时秒数，自检变量"
+    },
+    {
+      "name": "errors",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "错误计数，自检变量"
+    },
+    {
+      "name": "total",
+      "unit": "count",
+      "dimension": {
+        "count": 1
+      },
+      "role": "DV",
+      "description": "总样本计数，自检变量"
+    }
+  ],
+  "declaration": {
+    "declared_at": "2026-01-05T09:00:00+00:00",
+    "protocol_id": "PREREG-027-SELFTEST-01",
+    "primary_metric_id": "M01",
+    "recorded_fingerprint": "82bdf70744cbf3fd97d19416f6a72cc3a0e23946659d080720121e9e90141eaf",
+    "frozen_metrics": [
+      {
+        "metric_id": "M01",
+        "name": "综合判对率",
+        "formula": "(tp+tn)/(tp+tn+fp+fn)",
+        "variables": [
+          "tp",
+          "tn",
+          "fp",
+          "fn"
+        ],
+        "unit": "ratio",
+        "expected_dimension": {},
+        "direction": "higher_is_better",
+        "metric_type": "primary",
+        "version": "1.0",
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "range_min": 0.0,
+        "range_max": 1.0,
+        "samples": [],
+        "notes": "预注册冻结快照：主指标"
+      },
+      {
+        "metric_id": "M02",
+        "name": "误报占比",
+        "formula": "fp/(fp+tn)",
+        "variables": [
+          "fp",
+          "tn"
+        ],
+        "unit": "ratio",
+        "expected_dimension": {},
+        "direction": "lower_is_better",
+        "metric_type": "secondary",
+        "version": "1.0",
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "range_min": 0.0,
+        "range_max": 1.0,
+        "samples": [],
+        "notes": "预注册冻结快照：次指标"
+      },
+      {
+        "metric_id": "M03",
+        "name": "错误百分比",
+        "formula": "errors/total*100",
+        "variables": [
+          "errors",
+          "total"
+        ],
+        "unit": "percent",
+        "expected_dimension": {},
+        "direction": "lower_is_better",
+        "metric_type": "secondary",
+        "version": "1.0",
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "samples": [],
+        "notes": "预注册冻结快照：次指标"
+      },
+      {
+        "metric_id": "M04",
+        "name": "单位时间处理量",
+        "formula": "n/elapsed",
+        "variables": [
+          "n",
+          "elapsed"
+        ],
+        "unit": "per_second",
+        "expected_dimension": {
+          "count": 1,
+          "time": -1
+        },
+        "direction": "higher_is_better",
+        "metric_type": "secondary",
+        "version": "1.0",
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "range_min": 0.0,
+        "range_max": 1000.0,
+        "samples": [],
+        "notes": "预注册冻结快照：次指标"
+      }
+    ],
+    "notes": "自检演练：预注册时冻结的逐指标定义快照，用于事后变更检测"
+  },
+  "approval": {
+    "approver": "自检演练研究者角色",
+    "method": "书面",
+    "approved_at": "2026-01-06T10:00:00+00:00",
+    "evidence_ref": "prereg/027/frozen_v1.json",
+    "statement": "确认主指标与逐指标定义在采集结果之前已冻结",
+    "covered_metric_ids": [
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ]
+  },
+  "metrics": [
+    {
+      "metric_id": "M01",
+      "name": "综合判对率",
+      "formula": "(tp+tn)/(tp+tn+fp+fn)",
+      "variables": [
+        "tp",
+        "tn",
+        "fp",
+        "fn"
+      ],
+      "unit": "ratio",
+      "expected_dimension": {},
+      "direction": "higher_is_better",
+      "metric_type": "primary",
+      "version": "1.0",
+      "declared_at": "2026-01-05T09:00:00+00:00",
+      "range_min": 0.0,
+      "range_max": 1.0,
+      "samples": [
+        {
+          "label": "M01-S1",
+          "values": {
+            "tp": 40,
+            "tn": 35,
+            "fp": 10,
+            "fn": 15
+          },
+          "expected": 0.75,
+          "note": "第一组已知代入值"
+        },
+        {
+          "label": "M01-S2",
+          "values": {
+            "tp": 50,
+            "tn": 30,
+            "fp": 5,
+            "fn": 15
+          },
+          "expected": 0.8,
+          "note": "第二组已知代入值"
+        }
+      ],
+      "notes": "主指标：预先声明后冻结，越大越好"
+    },
+    {
+      "metric_id": "M02",
+      "name": "误报占比",
+      "formula": "fp/(fp+tn)",
+      "variables": [
+        "fp",
+        "tn"
+      ],
+      "unit": "ratio",
+      "expected_dimension": {},
+      "direction": "lower_is_better",
+      "metric_type": "secondary",
+      "version": "1.0",
+      "declared_at": "2026-01-05T09:00:00+00:00",
+      "range_min": 0.0,
+      "range_max": 1.0,
+      "samples": [
+        {
+          "label": "M02-S1",
+          "values": {
+            "fp": 10,
+            "tn": 30
+          },
+          "expected": 0.25,
+          "note": "第一组已知代入值"
+        },
+        {
+          "label": "M02-S2",
+          "values": {
+            "fp": 6,
+            "tn": 34
+          },
+          "expected": 0.15,
+          "note": "第二组已知代入值"
+        }
+      ],
+      "notes": "次指标：越小越好"
+    },
+    {
+      "metric_id": "M03",
+      "name": "错误百分比",
+      "formula": "errors/total*100",
+      "variables": [
+        "errors",
+        "total"
+      ],
+      "unit": "percent",
+      "expected_dimension": {},
+      "direction": "lower_is_better",
+      "metric_type": "secondary",
+      "version": "1.0",
+      "declared_at": "2026-01-05T09:00:00+00:00",
+      "range_min": 0.0,
+      "range_max": 100.0,
+      "samples": [
+        {
+          "label": "M03-S1",
+          "values": {
+            "errors": 5,
+            "total": 200
+          },
+          "expected": 2.5,
+          "note": "第一组已知代入值"
+        },
+        {
+          "label": "M03-S2",
+          "values": {
+            "errors": 12,
+            "total": 300
+          },
+          "expected": 4.0,
+          "note": "第二组已知代入值"
+        }
+      ],
+      "notes": "次指标：百分比口径，量纲无量纲"
+    },
+    {
+      "metric_id": "M04",
+      "name": "单位时间处理量",
+      "formula": "n/elapsed",
+      "variables": [
+        "n",
+        "elapsed"
+      ],
+      "unit": "per_second",
+      "expected_dimension": {
+        "count": 1,
+        "time": -1
+      },
+      "direction": "higher_is_better",
+      "metric_type": "secondary",
+      "version": "1.0",
+      "declared_at": "2026-01-05T09:00:00+00:00",
+      "range_min": 0.0,
+      "range_max": 1000.0,
+      "samples": [
+        {
+          "label": "M04-S1",
+          "values": {
+            "n": 120,
+            "elapsed": 10
+          },
+          "expected": 12.0,
+          "note": "第一组已知代入值"
+        },
+        {
+          "label": "M04-S2",
+          "values": {
+            "n": 200,
+            "elapsed": 20
+          },
+          "expected": 10.0,
+          "note": "第二组已知代入值"
+        }
+      ],
+      "notes": "次指标：量纲为每单位时间计数"
+    }
+  ],
+  "formula_probes": [
+    {
+      "probe_id": "P01",
+      "formula": "(a+b)/(c-c)",
+      "values": {
+        "a": 2,
+        "b": 4,
+        "c": 3
+      },
+      "expect_exception": "division_by_zero",
+      "note": "分母恒为零，应被拦截"
+    },
+    {
+      "probe_id": "P02",
+      "formula": "a.__class__",
+      "values": {
+        "a": 1
+      },
+      "expect_exception": "security",
+      "note": "属性访问字符不在公式白名单"
+    },
+    {
+      "probe_id": "P03",
+      "formula": "a+b;c",
+      "values": {
+        "a": 1,
+        "b": 2,
+        "c": 3
+      },
+      "expect_exception": "security",
+      "note": "分号不在公式白名单"
+    },
+    {
+      "probe_id": "P04",
+      "formula": "(a+b",
+      "values": {
+        "a": 1,
+        "b": 2
+      },
+      "expect_exception": "syntax",
+      "note": "括号不匹配应判语法错误"
+    }
+  ],
+  "result_timestamps": [
+    "2026-02-01T12:00:00+00:00",
+    "2026-02-03T09:30:00+00:00",
+    "2026-02-05T18:00:00+00:00",
+    "2026-02-10T08:15:00+00:00"
+  ]
+}

@@ -1,0 +1,95 @@
+===== load_execution_input
+def load_execution_input(ctx: Any) -> BatchRegistry:
+    """用 ctx.require_input('014_input', kind='json') 装载输入并构造登记表。
+
+    real 模式来自 inputs/，selftest 模式来自 selftest_inputs/ 并在血缘里标记
+    SYNTHETIC。缺输入由框架抛 EvidenceError 阻塞，绝不兜底造数。
+    """
+    raw = ctx.require_input(INPUT_NAME, kind="json")
+    if not isinstance(raw, Mapping):
+        raise ExportSchemaError("014_input.json 顶层必须是对象")
+    config = effective_config(ctx)
+    if ctx.is_selftest and config["require_synthetic_notice"]:
+        if raw.get("synthetic") is not True:
+            raise ExportSchemaError("自检材料必须标注 synthetic=true")
+        if str(raw.get("notice", "")).strip() != SELFTEST_NOTICE:
+            raise ExportSchemaError("自检材料的 notice 与本步约定不一致")
+
+    execution_date = parse_iso_date(raw.get("execution_date"),
+                                    where="014_input")
+    expected_raw = raw.get("protocol_expected_databases", [])
+    if not isinstance(expected_raw, (list, tuple)):
+        raise ExportSchemaError("protocol_expected_databases 必须是数组")
+    expected = [normalize_database(str(x)) for x in expected_raw]
+
+    entries = raw.get("databases", [])
+    if not isinstance(entries, (list, tuple)) or not entries:
+        raise ExportSchemaError("014_input 缺少任何数据库导出批次")
+    seen_ids: set[str] = set()
+    batches: list[ExportBatch] = []
+    for index, entry in enumerate(entries):
+        validate_batch_schema(entry, index)
+        batch = build_batch(entry, execution_date)
+        if batch.batch_id in seen_ids:
+            raise ExportSchemaError(f"批次 id 重复：{batch.batch_id}")
+        seen_ids.add(batch.batch_id)
+        batches.append(batch)
+
+    registry = BatchRegistry(
+        protocol_id=str(raw.get("protocol_id", "")).strip(),
+        protocol_ref=str(raw.get("protocol_ref", "")).strip(),
+        execution_date=execution_date,
+        spec_duty=spec_of(STEP_NUM).duty,
+        spec_acceptance=spec_of(STEP_NUM).acceptance,
+        data_origin=DATA_ORIGIN_SELFTEST if ctx.is_selftest else DATA_ORIGIN_REAL,
+        notice=str(raw.get("notice", "")).strip(),
+        expected_databases=expected,
+        batches=batches,
+        config=dict(config),
+    )
+    return registry
+
+===== build_batch
+def build_batch(entry: Mapping[str, Any], execution_date: str) -> ExportBatch:
+    """由输入条目构造 ExportBatch（此时不解析，records 为空）。"""
+    database_raw = str(entry["database"]).strip()
+    database = normalize_database(database_raw)
+    batch_id = str(entry["batch_id"]).strip()
+    query = str(entry["query"]).strip()
+    canonical_query = canonicalize_query(query)
+    fmt = str(entry["export_format"]).lower()
+    declared_hits = int(entry["declared_hits"])
+    raw_export = str(entry["raw_export"])
+    digest = content_digest(raw_export)
+    file_name = (f"{slugify(batch_id)}_{slugify(database_raw)}"
+                 f".{FORMAT_EXTENSION[fmt]}")
+    fingerprint = batch_fingerprint(database, canonical_query,
+                                    execution_date, digest)
+    return ExportBatch(
+        batch_id=batch_id, database=database, database_raw=database_raw,
+        query=query, canonical_query=canonical_query,
+        execution_date=execution_date, export_format=fmt,
+        declared_hits=declared_hits, raw_export=raw_export,
+        file_name=file_name, content_sha256=digest,
+        fingerprint=fingerprint, state="registered",
+        history=[{"from": "", "to": "registered", "event": "register",
+                  "at": io.utc_now_iso()}],
+    )
+
+===== materialize_batch
+def materialize_batch(batch: ExportBatch,
+                      max_records: int) -> list[RawRecord]:
+    """真实解析原始导出文本并收敛记录；解析失败抛 RecordParseError。"""
+    rows = parse_export(batch.raw_export, batch.export_format)
+    if len(rows) > max_records:
+        raise ExportSchemaError(
+            f"批次 {batch.batch_id} 解析出 {len(rows)} 条，超过上限 "
+            f"{max_records}")
+    return [coerce_record(row, database=batch.database,
+                          batch_id=batch.batch_id, ordinal=index + 1)
+            for index, row in enumerate(rows)]
+
+===== verify_count_conservation
+def verify_count_conservation(batch: ExportBatch) -> bool:
+    """批内守恒校验：声明命中数必须等于实际解析记录数。"""
+    return int(batch.declared_hits) == int(batch.parsed_count)

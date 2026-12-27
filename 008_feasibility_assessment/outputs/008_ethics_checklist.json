@@ -1,0 +1,455 @@
+{
+  "checklist": [
+    {
+      "evidence_expected": "irb_approval_ref",
+      "evidence_ref": "irb/approval-2026-0417",
+      "item_id": "C01-IRB",
+      "mandatory": true,
+      "requirement": "伦理审查委员会审批编号",
+      "status": "evidence_recorded",
+      "trigger_id": "E01"
+    },
+    {
+      "evidence_expected": "consent_form_ref",
+      "evidence_ref": "docs/consent-form-v3",
+      "item_id": "C01-CONSENT",
+      "mandatory": true,
+      "requirement": "知情同意书模板与签署记录",
+      "status": "evidence_recorded",
+      "trigger_id": "E01"
+    },
+    {
+      "evidence_expected": "withdrawal_sop_ref",
+      "evidence_ref": "sop/withdrawal-v1",
+      "item_id": "C01-WITHDRAW",
+      "mandatory": true,
+      "requirement": "受试退出与数据删除流程",
+      "status": "evidence_recorded",
+      "trigger_id": "E01"
+    },
+    {
+      "evidence_expected": "deid_note_ref",
+      "evidence_ref": "notes/deidentification-v2",
+      "item_id": "C01-DEID",
+      "mandatory": false,
+      "requirement": "去标识化处理说明",
+      "status": "evidence_recorded",
+      "trigger_id": "E01"
+    },
+    {
+      "evidence_expected": "minimization_ref",
+      "evidence_ref": "docs/data-minimization-v1",
+      "item_id": "C03-MINIMIZE",
+      "mandatory": true,
+      "requirement": "数据最小化与目的限定说明",
+      "status": "evidence_recorded",
+      "trigger_id": "E03"
+    },
+    {
+      "evidence_expected": "encryption_ref",
+      "evidence_ref": "infra/encryption-at-rest",
+      "item_id": "C03-ENCRYPT",
+      "mandatory": true,
+      "requirement": "静态与传输加密配置",
+      "status": "evidence_recorded",
+      "trigger_id": "E03"
+    },
+    {
+      "evidence_expected": "access_ref",
+      "evidence_ref": "iam/access-control-matrix",
+      "item_id": "C03-ACCESS",
+      "mandatory": true,
+      "requirement": "访问控制矩阵与权限审计",
+      "status": "evidence_recorded",
+      "trigger_id": "E03"
+    },
+    {
+      "evidence_expected": "retention_ref",
+      "evidence_ref": "policy/retention-v1",
+      "item_id": "C03-RETENTION",
+      "mandatory": false,
+      "requirement": "数据留存与销毁策略",
+      "status": "evidence_recorded",
+      "trigger_id": "E03"
+    },
+    {
+      "evidence_expected": "tia_ref",
+      "evidence_ref": "legal/transfer-impact-v1",
+      "item_id": "C07-TIA",
+      "mandatory": true,
+      "requirement": "传输影响评估（TIA）",
+      "status": "evidence_recorded",
+      "trigger_id": "E07"
+    },
+    {
+      "evidence_expected": "localization_ref",
+      "evidence_ref": "infra/data-localization-v1",
+      "item_id": "C07-LOCAL",
+      "mandatory": true,
+      "requirement": "数据本地化或等效保护方案",
+      "status": "evidence_recorded",
+      "trigger_id": "E07"
+    },
+    {
+      "evidence_expected": "contract_ref",
+      "evidence_ref": "legal/scc-v2",
+      "item_id": "C07-CONTRACT",
+      "mandatory": false,
+      "requirement": "标准合同条款或约束性公司规则",
+      "status": "evidence_recorded",
+      "trigger_id": "E07"
+    },
+    {
+      "evidence_expected": "privacy_notice_ref",
+      "evidence_ref": "docs/privacy-notice-v2",
+      "item_id": "C09-NOTICE",
+      "mandatory": true,
+      "requirement": "隐私告知与主体权利响应渠道",
+      "status": "evidence_recorded",
+      "trigger_id": "E09"
+    },
+    {
+      "evidence_expected": "dpia_ref",
+      "evidence_ref": "legal/dpia-2026-02",
+      "item_id": "C09-DPIA",
+      "mandatory": true,
+      "requirement": "数据保护影响评估（DPIA）",
+      "status": "evidence_recorded",
+      "trigger_id": "E09"
+    },
+    {
+      "evidence_expected": "audit_ref",
+      "evidence_ref": "audit/log-review-v1",
+      "item_id": "C09-AUDIT",
+      "mandatory": false,
+      "requirement": "处理活动记录与定期审计",
+      "status": "evidence_recorded",
+      "trigger_id": "E09"
+    }
+  ],
+  "ethics_flags": {
+    "animal_model": false,
+    "biometric_data": false,
+    "consent_waiver": false,
+    "cross_border_transfer": true,
+    "genetic_data": false,
+    "health_data": false,
+    "human_participants": true,
+    "involves_animals": false,
+    "involves_human_subjects": true,
+    "medical_records": false,
+    "minors": false,
+    "patient_data": false,
+    "phi": false,
+    "pii": true,
+    "privacy_sensitive": true,
+    "public_release": false,
+    "secondary_use": false,
+    "sensitive_personal_data": true,
+    "third_country_transfer": false,
+    "vulnerable_group": false
+  },
+  "statement": "合规清单只记录证据与待补状态，不代表伦理审批已通过。",
+  "summary": {
+    "checklist_count": 14,
+    "coverage": 1.0,
+    "fired_count": 4,
+    "fired_triggers": [
+      "E01",
+      "E03",
+      "E07",
+      "E09"
+    ],
+    "mandatory_count": 10,
+    "mandatory_recorded": 10,
+    "recorded_count": 14,
+    "trigger_count": 9
+  },
+  "triggers": [
+    {
+      "all_flags": [],
+      "any_flags": [
+        "involves_human_subjects",
+        "human_participants",
+        "patient_data"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "irb_approval_ref",
+          "item_id": "C01-IRB",
+          "mandatory": true,
+          "requirement": "伦理审查委员会审批编号"
+        },
+        {
+          "evidence_expected": "consent_form_ref",
+          "item_id": "C01-CONSENT",
+          "mandatory": true,
+          "requirement": "知情同意书模板与签署记录"
+        },
+        {
+          "evidence_expected": "withdrawal_sop_ref",
+          "item_id": "C01-WITHDRAW",
+          "mandatory": true,
+          "requirement": "受试退出与数据删除流程"
+        },
+        {
+          "evidence_expected": "deid_note_ref",
+          "item_id": "C01-DEID",
+          "mandatory": false,
+          "requirement": "去标识化处理说明"
+        }
+      ],
+      "fired": true,
+      "label": "人类受试者",
+      "matched_flags": [
+        "involves_human_subjects",
+        "human_participants"
+      ],
+      "trigger_id": "E01"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "involves_animals",
+        "animal_model"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "iacuc_ref",
+          "item_id": "C02-IACUC",
+          "mandatory": true,
+          "requirement": "实验动物伦理委员会审批"
+        },
+        {
+          "evidence_expected": "three_r_ref",
+          "item_id": "C02-3R",
+          "mandatory": true,
+          "requirement": "3R 原则落实说明"
+        },
+        {
+          "evidence_expected": "welfare_ref",
+          "item_id": "C02-WELFARE",
+          "mandatory": false,
+          "requirement": "动物福利与终点 humane 说明"
+        }
+      ],
+      "fired": false,
+      "label": "动物实验",
+      "matched_flags": [],
+      "trigger_id": "E02"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "sensitive_personal_data",
+        "pii",
+        "phi"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "minimization_ref",
+          "item_id": "C03-MINIMIZE",
+          "mandatory": true,
+          "requirement": "数据最小化与目的限定说明"
+        },
+        {
+          "evidence_expected": "encryption_ref",
+          "item_id": "C03-ENCRYPT",
+          "mandatory": true,
+          "requirement": "静态与传输加密配置"
+        },
+        {
+          "evidence_expected": "access_ref",
+          "item_id": "C03-ACCESS",
+          "mandatory": true,
+          "requirement": "访问控制矩阵与权限审计"
+        },
+        {
+          "evidence_expected": "retention_ref",
+          "item_id": "C03-RETENTION",
+          "mandatory": false,
+          "requirement": "数据留存与销毁策略"
+        }
+      ],
+      "fired": true,
+      "label": "敏感个人数据",
+      "matched_flags": [
+        "sensitive_personal_data",
+        "pii"
+      ],
+      "trigger_id": "E03"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "health_data",
+        "medical_records"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "legal_basis_ref",
+          "item_id": "C04-LEGALBASIS",
+          "mandatory": true,
+          "requirement": "敏感健康数据处理的法律依据"
+        },
+        {
+          "evidence_expected": "segregation_ref",
+          "item_id": "C04-SEGREGATE",
+          "mandatory": true,
+          "requirement": "健康数据隔离存储方案"
+        },
+        {
+          "evidence_expected": "breach_ref",
+          "item_id": "C04-BREACH",
+          "mandatory": false,
+          "requirement": "数据泄露应急响应预案"
+        }
+      ],
+      "fired": false,
+      "label": "健康医疗数据",
+      "matched_flags": [],
+      "trigger_id": "E04"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "minors",
+        "vulnerable_group"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "guardian_ref",
+          "item_id": "C05-GUARDIAN",
+          "mandatory": true,
+          "requirement": "监护人同意与本人 assent 记录"
+        },
+        {
+          "evidence_expected": "protection_ref",
+          "item_id": "C05-PROTECT",
+          "mandatory": true,
+          "requirement": "额外保护措施说明"
+        }
+      ],
+      "fired": false,
+      "label": "未成年人或弱势群体",
+      "matched_flags": [],
+      "trigger_id": "E05"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "genetic_data",
+        "biometric_data"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "special_category_ref",
+          "item_id": "C06-SPECIAL",
+          "mandatory": true,
+          "requirement": "特殊类别数据专项评估"
+        },
+        {
+          "evidence_expected": "no_reid_ref",
+          "item_id": "C06-NOREID",
+          "mandatory": true,
+          "requirement": "禁止再识别承诺与控制"
+        }
+      ],
+      "fired": false,
+      "label": "遗传或生物识别数据",
+      "matched_flags": [],
+      "trigger_id": "E06"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "cross_border_transfer",
+        "third_country_transfer"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "tia_ref",
+          "item_id": "C07-TIA",
+          "mandatory": true,
+          "requirement": "传输影响评估（TIA）"
+        },
+        {
+          "evidence_expected": "localization_ref",
+          "item_id": "C07-LOCAL",
+          "mandatory": true,
+          "requirement": "数据本地化或等效保护方案"
+        },
+        {
+          "evidence_expected": "contract_ref",
+          "item_id": "C07-CONTRACT",
+          "mandatory": false,
+          "requirement": "标准合同条款或约束性公司规则"
+        }
+      ],
+      "fired": true,
+      "label": "跨境数据传输",
+      "matched_flags": [
+        "cross_border_transfer"
+      ],
+      "trigger_id": "E07"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "secondary_use",
+        "consent_waiver"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "scope_ref",
+          "item_id": "C08-SCOPE",
+          "mandatory": true,
+          "requirement": "原始同意范围与再利用相容性核验"
+        },
+        {
+          "evidence_expected": "waiver_ref",
+          "item_id": "C08-WAIVER",
+          "mandatory": true,
+          "requirement": "同意豁免审批与记录"
+        }
+      ],
+      "fired": false,
+      "label": "二次利用或同意豁免",
+      "matched_flags": [],
+      "trigger_id": "E08"
+    },
+    {
+      "all_flags": [],
+      "any_flags": [
+        "privacy_sensitive",
+        "public_release"
+      ],
+      "checklist_spec": [
+        {
+          "evidence_expected": "privacy_notice_ref",
+          "item_id": "C09-NOTICE",
+          "mandatory": true,
+          "requirement": "隐私告知与主体权利响应渠道"
+        },
+        {
+          "evidence_expected": "dpia_ref",
+          "item_id": "C09-DPIA",
+          "mandatory": true,
+          "requirement": "数据保护影响评估（DPIA）"
+        },
+        {
+          "evidence_expected": "audit_ref",
+          "item_id": "C09-AUDIT",
+          "mandatory": false,
+          "requirement": "处理活动记录与定期审计"
+        }
+      ],
+      "fired": true,
+      "label": "隐私影响",
+      "matched_flags": [
+        "privacy_sensitive"
+      ],
+      "trigger_id": "E09"
+    }
+  ]
+}

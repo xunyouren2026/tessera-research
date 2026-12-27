@@ -1,0 +1,2215 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.6667,
+      "expected": 0.6667,
+      "name": "normalized_similarity_known",
+      "passed": true
+    },
+    {
+      "actual": 0.3333,
+      "expected": 0.3333,
+      "name": "jaccard_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_empty_union",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "containment_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "containment_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_coverage_known",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "token_coverage_half",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_coverage_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shingle_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shingle_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "cosine_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cosine_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "1 2 method control",
+      "expected": "1 2 method control",
+      "name": "normalize_title_strips_punctuation",
+      "passed": true
+    },
+    {
+      "actual": "q1a",
+      "expected": "q1a",
+      "name": "compact_text_removes_spaces",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta"
+      ],
+      "expected": [
+        "alpha",
+        "beta"
+      ],
+      "name": "token_set_latin",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "content_tokens_drops_stopwords",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "content_tokens_drops_short_latin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "content_tokens_keeps_long_latin",
+      "passed": true
+    },
+    {
+      "actual": [
+        "文本",
+        "测试",
+        "测试文本",
+        "试文"
+      ],
+      "expected": [
+        "文本",
+        "测试",
+        "测试文本",
+        "试文"
+      ],
+      "name": "content_tokens_cjk_bigrams",
+      "passed": true
+    },
+    {
+      "actual": [
+        "测"
+      ],
+      "expected": [
+        "测"
+      ],
+      "name": "content_tokens_cjk_single_char",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "term_frequencies_counts",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "split_paragraphs_two",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "split_paragraphs_single",
+      "passed": true
+    },
+    {
+      "actual": "alpha item",
+      "expected": "alpha item",
+      "name": "strip_bullet_marker_removes_dash",
+      "passed": true
+    },
+    {
+      "actual": "alpha item",
+      "expected": "alpha item",
+      "name": "strip_bullet_marker_removes_number",
+      "passed": true
+    },
+    {
+      "actual": "alpha item",
+      "expected": "alpha item",
+      "name": "strip_bullet_marker_keeps_plain",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "mean_known",
+      "passed": true
+    },
+    {
+      "actual": 2.1381,
+      "expected": 2.1381,
+      "name": "sample_std_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "sample_std_single",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "speech_units_latin",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "speech_units_cjk",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "speech_units_mixed",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "speech_units_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "estimate_minutes_known",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "estimate_minutes_half",
+      "passed": true
+    },
+    {
+      "actual": "question",
+      "expected": "question",
+      "name": "normalize_section_alias_cn",
+      "passed": true
+    },
+    {
+      "actual": "limitation",
+      "expected": "limitation",
+      "name": "normalize_section_alias_en",
+      "passed": true
+    },
+    {
+      "actual": "appendix",
+      "expected": "appendix",
+      "name": "normalize_section_unknown",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "timestamp_hour",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_has_timezone",
+      "passed": true
+    },
+    {
+      "actual": "ValueError",
+      "expected": "ValueError",
+      "name": "timestamp_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "未发表"
+      ],
+      "expected": [
+        "未发表"
+      ],
+      "name": "contains_any_marker_hit",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "contains_any_marker_miss",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_true_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_default",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "as_int_from_text",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "as_int_bad_text",
+      "passed": true
+    },
+    {
+      "actual": 1.5,
+      "expected": 1.5,
+      "name": "as_float_from_text",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "as_float_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "as_text_list_from_string",
+      "passed": true
+    },
+    {
+      "actual": "问题",
+      "expected": "问题",
+      "name": "section_label_question",
+      "passed": true
+    },
+    {
+      "actual": "appendix",
+      "expected": "appendix",
+      "name": "section_label_unknown_fallback",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bullet_total": 2,
+        "bullets": [
+          "alpha drift inflates the synthetic cohort totals",
+          "alpha accounting leaves the synthetic tail untracked"
+        ],
+        "order": 1,
+        "point_id": "Q1",
+        "point_sha256": "afe6c7c79e12f7ed6b4b7f18e3b34e35d86fc2cb14891f584dce3e7a5d5e1d24",
+        "section": "question",
+        "section_label": "问题",
+        "source": "chapter-1",
+        "title": "Alpha gap in the synthetic ledger",
+        "topic": "alpha gap"
+      },
+      "expected": {
+        "bullet_total": 2,
+        "bullets": [
+          "alpha drift inflates the synthetic cohort totals",
+          "alpha accounting leaves the synthetic tail untracked"
+        ],
+        "order": 1,
+        "point_id": "Q1",
+        "point_sha256": "afe6c7c79e12f7ed6b4b7f18e3b34e35d86fc2cb14891f584dce3e7a5d5e1d24",
+        "section": "question",
+        "section_label": "问题",
+        "source": "chapter-1",
+        "title": "Alpha gap in the synthetic ledger",
+        "topic": "alpha gap"
+      },
+      "name": "point_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "max_bullets_per_slide": 4,
+        "max_slides": 12,
+        "minutes_per_slide": 2.0,
+        "order_mode": "as_listed",
+        "total_minutes": 15.0,
+        "words_per_minute": 120
+      },
+      "expected": {
+        "max_bullets_per_slide": 4,
+        "max_slides": 12,
+        "minutes_per_slide": 2.0,
+        "order_mode": "as_listed",
+        "total_minutes": 15.0,
+        "words_per_minute": 120
+      },
+      "name": "constraints_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "entries": {
+          "C1": [
+            "Synthetic line about the gamma checklist.",
+            "Synthetic line about the gamma handover."
+          ],
+          "L1": [
+            "Synthetic line about the delta boundary.",
+            "Synthetic line about the delta scope limit."
+          ],
+          "M1": [
+            "Synthetic line about the beta calibration.",
+            "Synthetic line about the beta protocol replay."
+          ],
+          "Q1": [
+            "Synthetic opening line about the alpha gap.",
+            "Synthetic second line about the alpha accounting."
+          ]
+        },
+        "notes": [
+          "Synthetic note: talk points are synthetic."
+        ],
+        "point_total": 4
+      },
+      "expected": {
+        "entries": {
+          "C1": [
+            "Synthetic line about the gamma checklist.",
+            "Synthetic line about the gamma handover."
+          ],
+          "L1": [
+            "Synthetic line about the delta boundary.",
+            "Synthetic line about the delta scope limit."
+          ],
+          "M1": [
+            "Synthetic line about the beta calibration.",
+            "Synthetic line about the beta protocol replay."
+          ],
+          "Q1": [
+            "Synthetic opening line about the alpha gap.",
+            "Synthetic second line about the alpha accounting."
+          ]
+        },
+        "notes": [
+          "Synthetic note: talk points are synthetic."
+        ],
+        "point_total": 4
+      },
+      "name": "script_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bullet_total": 1,
+        "bullets": [
+          "beta calibration"
+        ],
+        "index": 1,
+        "script": [
+          "Synthetic line"
+        ],
+        "script_lines": 1,
+        "section": "method",
+        "section_label": "方法",
+        "slide_id": "S01",
+        "slide_sha256": "335ae0289a27d645960227d88fef9fb44cd6910389f85b9125697c4cca2de811",
+        "source": "",
+        "source_point_id": "M1",
+        "title": "Beta probe",
+        "topic": "beta procedure"
+      },
+      "expected": {
+        "bullet_total": 1,
+        "bullets": [
+          "beta calibration"
+        ],
+        "index": 1,
+        "script": [
+          "Synthetic line"
+        ],
+        "script_lines": 1,
+        "section": "method",
+        "section_label": "方法",
+        "slide_id": "S01",
+        "slide_sha256": "335ae0289a27d645960227d88fef9fb44cd6910389f85b9125697c4cca2de811",
+        "source": "",
+        "source_point_id": "M1",
+        "title": "Beta probe",
+        "topic": "beta procedure"
+      },
+      "name": "slide_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "MISSING_SECTION",
+        "detail": "",
+        "evidence": "",
+        "severity": "error",
+        "subject": "method"
+      },
+      "expected": {
+        "code": "MISSING_SECTION",
+        "detail": "",
+        "evidence": "",
+        "severity": "error",
+        "subject": "method"
+      },
+      "name": "finding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cumulative_minutes": 1.0,
+        "minutes": 1.0,
+        "page_budget_minutes": 2.0,
+        "script_units": 120,
+        "section": "method",
+        "section_label": "方法",
+        "slide_id": "S01",
+        "title": "Beta probe",
+        "within_page_budget": true,
+        "within_total_budget": true,
+        "words_per_minute": 130
+      },
+      "expected": {
+        "cumulative_minutes": 1.0,
+        "minutes": 1.0,
+        "page_budget_minutes": 2.0,
+        "script_units": 120,
+        "section": "method",
+        "section_label": "方法",
+        "slide_id": "S01",
+        "title": "Beta probe",
+        "within_page_budget": true,
+        "within_total_budget": true,
+        "words_per_minute": 130
+      },
+      "name": "timing_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "pdfdocument_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_point_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": "Synthetic Defense Deck",
+      "expected": "Synthetic Defense Deck",
+      "name": "parse_defense_title",
+      "passed": true
+    },
+    {
+      "actual": 15.0,
+      "expected": 15.0,
+      "name": "parse_constraints_total_minutes",
+      "passed": true
+    },
+    {
+      "actual": 120,
+      "expected": 120,
+      "name": "parse_constraints_wpm",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "parse_script_entry_count",
+      "passed": true
+    },
+    {
+      "actual": "PointStructureError",
+      "expected": "PointStructureError",
+      "name": "duplicate_point_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "PointStructureError",
+      "expected": "PointStructureError",
+      "name": "missing_topic_raises",
+      "passed": true
+    },
+    {
+      "actual": "PointStructureError",
+      "expected": "PointStructureError",
+      "name": "missing_point_title_raises",
+      "passed": true
+    },
+    {
+      "actual": "PointStructureError",
+      "expected": "PointStructureError",
+      "name": "empty_point_bullets_raises",
+      "passed": true
+    },
+    {
+      "actual": "PointStructureError",
+      "expected": "PointStructureError",
+      "name": "missing_point_section_raises",
+      "passed": true
+    },
+    {
+      "actual": "PointStructureError",
+      "expected": "PointStructureError",
+      "name": "empty_points_raises",
+      "passed": true
+    },
+    {
+      "actual": "TalkScriptError",
+      "expected": "TalkScriptError",
+      "name": "bad_script_type_raises",
+      "passed": true
+    },
+    {
+      "actual": "ConstraintError",
+      "expected": "ConstraintError",
+      "name": "bad_total_minutes_raises",
+      "passed": true
+    },
+    {
+      "actual": "ConstraintError",
+      "expected": "ConstraintError",
+      "name": "bad_words_per_minute_raises",
+      "passed": true
+    },
+    {
+      "actual": "ConstraintError",
+      "expected": "ConstraintError",
+      "name": "bad_order_mode_raises",
+      "passed": true
+    },
+    {
+      "actual": "SlidesSchemaError",
+      "expected": "SlidesSchemaError",
+      "name": "non_object_input_raises",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_slide_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        "question",
+        "method",
+        "contribution",
+        "limitation"
+      ],
+      "expected": [
+        "question",
+        "method",
+        "contribution",
+        "limitation"
+      ],
+      "name": "bundle_section_order",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bundle_missing_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_order_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_contiguous",
+      "passed": true
+    },
+    {
+      "actual": {
+        "contribution": 1,
+        "limitation": 1,
+        "method": 1,
+        "question": 1
+      },
+      "expected": {
+        "contribution": 1,
+        "limitation": 1,
+        "method": 1,
+        "question": 1
+      },
+      "name": "bundle_section_page_counts",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_mixed_topic_pages",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_overloaded_pages",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_limitation_pages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_limitation_contiguous",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_limitation_mixed",
+      "passed": true
+    },
+    {
+      "actual": 0.4333,
+      "expected": 0.4333,
+      "name": "bundle_estimated_minutes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_within_budget",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_compression_empty",
+      "passed": true
+    },
+    {
+      "actual": "ready_for_defense",
+      "expected": "ready_for_defense",
+      "name": "bundle_overall_ready",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_no_error_finding",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_warning_present",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "bundle_human_gate_confirmed",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_timing_row_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "compression_plan": [],
+        "constraints": {
+          "max_bullets_per_slide": 4,
+          "max_slides": 12,
+          "minutes_per_slide": 2.0,
+          "order_mode": "as_listed",
+          "total_minutes": 15.0,
+          "words_per_minute": 120
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "defense_title": "Synthetic Defense Deck",
+        "findings": [
+          {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "detail": "上游 097 学位论文整合稿不可用：selftest: upstream intentionally absent；本次未据此推断任何论文内容",
+            "evidence": "098_defense_slides.json",
+            "severity": "warning",
+            "subject": "upstream_097"
+          }
+        ],
+        "fingerprint": "c3418c3f5ad4f553e69ab81a0f980d84145a1c8dbfcf835c1978ec3146df3126",
+        "generated_at": "2026-11-16T10:00:00+00:00",
+        "human_confirmed_at": "2026-11-16T09:30:00+00:00",
+        "human_confirmed_by": "Synthetic Candidate B",
+        "human_gate_state": "confirmed",
+        "limitation_metrics": {
+          "limitation_contiguous": true,
+          "limitation_page_indexes": [
+            4
+          ],
+          "limitation_page_total": 1,
+          "limitation_pages": [
+            "S04"
+          ],
+          "mixed_total": 0
+        },
+        "mode": "selftest",
+        "occasion": "Synthetic Review Committee",
+        "overall_state": "ready_for_defense",
+        "points": [
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "alpha drift inflates the synthetic cohort totals",
+              "alpha accounting leaves the synthetic tail untracked"
+            ],
+            "order": 1,
+            "point_id": "Q1",
+            "point_sha256": "afe6c7c79e12f7ed6b4b7f18e3b34e35d86fc2cb14891f584dce3e7a5d5e1d24",
+            "section": "question",
+            "section_label": "问题",
+            "source": "chapter-1",
+            "title": "Alpha gap in the synthetic ledger",
+            "topic": "alpha gap"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "beta calibration fixes the synthetic instrument scale",
+              "beta calibration replays the synthetic frozen protocol"
+            ],
+            "order": 2,
+            "point_id": "M1",
+            "point_sha256": "fffadd6cbb9149fb8a93d7a241d53d1ca6504150e5d6b72649fa953c806387b1",
+            "section": "method",
+            "section_label": "方法",
+            "source": "chapter-2",
+            "title": "Beta calibration procedure",
+            "topic": "beta procedure"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "gamma checklist packages the synthetic audit trail",
+              "gamma checklist travels with the synthetic handover note"
+            ],
+            "order": 3,
+            "point_id": "C1",
+            "point_sha256": "a8c15d685e6b93ccd143cf3fd4d505bcb6758974c4795f3fd3386983a8a757d9",
+            "section": "contribution",
+            "section_label": "贡献",
+            "source": "chapter-3",
+            "title": "Gamma reusable checklist",
+            "topic": "gamma release"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "delta boundary limits the synthetic single-site cohort",
+              "delta boundary forbids the synthetic cross-site claim"
+            ],
+            "order": 4,
+            "point_id": "L1",
+            "point_sha256": "bd2eb29bce5f461a9a421c8f624e0bd9404db28b04d4466c07de47257ff52434",
+            "section": "limitation",
+            "section_label": "局限",
+            "source": "chapter-4",
+            "title": "Delta boundary of the synthetic scope",
+            "topic": "delta boundary"
+          }
+        ],
+        "presenter": "Synthetic Candidate B",
+        "slides": [
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "alpha drift inflates the synthetic cohort totals",
+              "alpha accounting leaves the synthetic tail untracked"
+            ],
+            "index": 1,
+            "script": [
+              "Synthetic opening line about the alpha gap.",
+              "Synthetic second line about the alpha accounting."
+            ],
+            "script_lines": 2,
+            "section": "question",
+            "section_label": "问题",
+            "slide_id": "S01",
+            "slide_sha256": "1f612a00e30c58187abc5029e4e46b5ea690825cd7b950a68a0732a6e66310e8",
+            "source": "chapter-1",
+            "source_point_id": "Q1",
+            "title": "Alpha gap in the synthetic ledger",
+            "topic": "alpha gap"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "beta calibration fixes the synthetic instrument scale",
+              "beta calibration replays the synthetic frozen protocol"
+            ],
+            "index": 2,
+            "script": [
+              "Synthetic line about the beta calibration.",
+              "Synthetic line about the beta protocol replay."
+            ],
+            "script_lines": 2,
+            "section": "method",
+            "section_label": "方法",
+            "slide_id": "S02",
+            "slide_sha256": "41f7a2e1b1d3a282d8956d0395e503287f9e48601bf828bbf4aa874483ca67c3",
+            "source": "chapter-2",
+            "source_point_id": "M1",
+            "title": "Beta calibration procedure",
+            "topic": "beta procedure"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "gamma checklist packages the synthetic audit trail",
+              "gamma checklist travels with the synthetic handover note"
+            ],
+            "index": 3,
+            "script": [
+              "Synthetic line about the gamma checklist.",
+              "Synthetic line about the gamma handover."
+            ],
+            "script_lines": 2,
+            "section": "contribution",
+            "section_label": "贡献",
+            "slide_id": "S03",
+            "slide_sha256": "9eff501484fb517be4571ae4260db718448fc4261867eb43bea3acd898ed3923",
+            "source": "chapter-3",
+            "source_point_id": "C1",
+            "title": "Gamma reusable checklist",
+            "topic": "gamma release"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "delta boundary limits the synthetic single-site cohort",
+              "delta boundary forbids the synthetic cross-site claim"
+            ],
+            "index": 4,
+            "script": [
+              "Synthetic line about the delta boundary.",
+              "Synthetic line about the delta scope limit."
+            ],
+            "script_lines": 2,
+            "section": "limitation",
+            "section_label": "局限",
+            "slide_id": "S04",
+            "slide_sha256": "ae07c0fb387c19969be9ecd9d610fbdd2a7add4441e84cd7cab43d12d5aac235",
+            "source": "chapter-4",
+            "source_point_id": "L1",
+            "title": "Delta boundary of the synthetic scope",
+            "topic": "delta boundary"
+          }
+        ],
+        "structure_metrics": {
+          "contiguous": true,
+          "expected_order": [
+            "question",
+            "method",
+            "contribution",
+            "limitation"
+          ],
+          "missing_sections": [],
+          "order_valid": true,
+          "point_total": 4,
+          "section_order": [
+            "question",
+            "method",
+            "contribution",
+            "limitation"
+          ],
+          "section_page_counts": {
+            "contribution": 1,
+            "limitation": 1,
+            "method": 1,
+            "question": 1
+          },
+          "section_present_total": 4,
+          "slide_total": 4,
+          "unknown_sections": []
+        },
+        "timing_metrics": {
+          "buffer_minutes": 14.5667,
+          "compression_page_total": 0,
+          "compression_pages": [],
+          "deficit_minutes": 0.0,
+          "estimated_total_minutes": 0.4333,
+          "max_page_minutes": 0.1167,
+          "max_slides": 12,
+          "mean_page_minutes": 0.1083,
+          "median_page_minutes": 0.1083,
+          "min_page_minutes": 0.1,
+          "over_page_total": 0,
+          "over_total": false,
+          "page_budget_minutes": 2.0,
+          "page_minutes_std": 0.0068,
+          "slide_total": 4,
+          "total_budget_minutes": 15.0,
+          "total_script_units": 52,
+          "within_budget": true,
+          "words_per_minute": 120
+        },
+        "timings": [
+          {
+            "cumulative_minutes": 0.1167,
+            "minutes": 0.1167,
+            "page_budget_minutes": 2.0,
+            "script_units": 14,
+            "section": "question",
+            "section_label": "问题",
+            "slide_id": "S01",
+            "title": "Alpha gap in the synthetic ledger",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_minutes": 0.225,
+            "minutes": 0.1083,
+            "page_budget_minutes": 2.0,
+            "script_units": 13,
+            "section": "method",
+            "section_label": "方法",
+            "slide_id": "S02",
+            "title": "Beta calibration procedure",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_minutes": 0.325,
+            "minutes": 0.1,
+            "page_budget_minutes": 2.0,
+            "script_units": 12,
+            "section": "contribution",
+            "section_label": "贡献",
+            "slide_id": "S03",
+            "title": "Gamma reusable checklist",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_minutes": 0.4333,
+            "minutes": 0.1083,
+            "page_budget_minutes": 2.0,
+            "script_units": 13,
+            "section": "limitation",
+            "section_label": "局限",
+            "slide_id": "S04",
+            "title": "Delta boundary of the synthetic scope",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          }
+        ],
+        "topic_metrics": {
+          "attribution_margin": 0.2,
+          "attribution_min_coverage": 0.3,
+          "attribution_reliable": 0.34,
+          "foreign_containment_min": 0.85,
+          "max_bullet_observed": 2,
+          "max_bullets_per_slide": 4,
+          "mixed_topic_page_total": 0,
+          "mixed_topic_pages": [],
+          "overloaded_page_total": 0,
+          "page_topic_map": {
+            "S01": [
+              {
+                "bullet": "alpha drift inflates the synthetic cohort totals",
+                "coverage": 0.6667,
+                "foreign_coverage": 0.3333,
+                "foreign_point_id": "L1",
+                "own_coverage": 0.6667,
+                "section": "question"
+              },
+              {
+                "bullet": "alpha accounting leaves the synthetic tail untracked",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "M1",
+                "own_coverage": 0.8333,
+                "section": "question"
+              }
+            ],
+            "S02": [
+              {
+                "bullet": "beta calibration fixes the synthetic instrument scale",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "method"
+              },
+              {
+                "bullet": "beta calibration replays the synthetic frozen protocol",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "method"
+              }
+            ],
+            "S03": [
+              {
+                "bullet": "gamma checklist packages the synthetic audit trail",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "contribution"
+              },
+              {
+                "bullet": "gamma checklist travels with the synthetic handover note",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "contribution"
+              }
+            ],
+            "S04": [
+              {
+                "bullet": "delta boundary limits the synthetic single-site cohort",
+                "coverage": 0.6667,
+                "foreign_coverage": 0.3333,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.6667,
+                "section": "limitation"
+              },
+              {
+                "bullet": "delta boundary forbids the synthetic cross-site claim",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "limitation"
+              }
+            ]
+          },
+          "slide_total": 4
+        },
+        "upstream": {
+          "available": false,
+          "path": "",
+          "reason": "selftest: upstream intentionally absent",
+          "step": 97
+        }
+      },
+      "expected": {
+        "compression_plan": [],
+        "constraints": {
+          "max_bullets_per_slide": 4,
+          "max_slides": 12,
+          "minutes_per_slide": 2.0,
+          "order_mode": "as_listed",
+          "total_minutes": 15.0,
+          "words_per_minute": 120
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "defense_title": "Synthetic Defense Deck",
+        "findings": [
+          {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "detail": "上游 097 学位论文整合稿不可用：selftest: upstream intentionally absent；本次未据此推断任何论文内容",
+            "evidence": "098_defense_slides.json",
+            "severity": "warning",
+            "subject": "upstream_097"
+          }
+        ],
+        "fingerprint": "c3418c3f5ad4f553e69ab81a0f980d84145a1c8dbfcf835c1978ec3146df3126",
+        "generated_at": "2026-11-16T10:00:00+00:00",
+        "human_confirmed_at": "2026-11-16T09:30:00+00:00",
+        "human_confirmed_by": "Synthetic Candidate B",
+        "human_gate_state": "confirmed",
+        "limitation_metrics": {
+          "limitation_contiguous": true,
+          "limitation_page_indexes": [
+            4
+          ],
+          "limitation_page_total": 1,
+          "limitation_pages": [
+            "S04"
+          ],
+          "mixed_total": 0
+        },
+        "mode": "selftest",
+        "occasion": "Synthetic Review Committee",
+        "overall_state": "ready_for_defense",
+        "points": [
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "alpha drift inflates the synthetic cohort totals",
+              "alpha accounting leaves the synthetic tail untracked"
+            ],
+            "order": 1,
+            "point_id": "Q1",
+            "point_sha256": "afe6c7c79e12f7ed6b4b7f18e3b34e35d86fc2cb14891f584dce3e7a5d5e1d24",
+            "section": "question",
+            "section_label": "问题",
+            "source": "chapter-1",
+            "title": "Alpha gap in the synthetic ledger",
+            "topic": "alpha gap"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "beta calibration fixes the synthetic instrument scale",
+              "beta calibration replays the synthetic frozen protocol"
+            ],
+            "order": 2,
+            "point_id": "M1",
+            "point_sha256": "fffadd6cbb9149fb8a93d7a241d53d1ca6504150e5d6b72649fa953c806387b1",
+            "section": "method",
+            "section_label": "方法",
+            "source": "chapter-2",
+            "title": "Beta calibration procedure",
+            "topic": "beta procedure"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "gamma checklist packages the synthetic audit trail",
+              "gamma checklist travels with the synthetic handover note"
+            ],
+            "order": 3,
+            "point_id": "C1",
+            "point_sha256": "a8c15d685e6b93ccd143cf3fd4d505bcb6758974c4795f3fd3386983a8a757d9",
+            "section": "contribution",
+            "section_label": "贡献",
+            "source": "chapter-3",
+            "title": "Gamma reusable checklist",
+            "topic": "gamma release"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "delta boundary limits the synthetic single-site cohort",
+              "delta boundary forbids the synthetic cross-site claim"
+            ],
+            "order": 4,
+            "point_id": "L1",
+            "point_sha256": "bd2eb29bce5f461a9a421c8f624e0bd9404db28b04d4466c07de47257ff52434",
+            "section": "limitation",
+            "section_label": "局限",
+            "source": "chapter-4",
+            "title": "Delta boundary of the synthetic scope",
+            "topic": "delta boundary"
+          }
+        ],
+        "presenter": "Synthetic Candidate B",
+        "slides": [
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "alpha drift inflates the synthetic cohort totals",
+              "alpha accounting leaves the synthetic tail untracked"
+            ],
+            "index": 1,
+            "script": [
+              "Synthetic opening line about the alpha gap.",
+              "Synthetic second line about the alpha accounting."
+            ],
+            "script_lines": 2,
+            "section": "question",
+            "section_label": "问题",
+            "slide_id": "S01",
+            "slide_sha256": "1f612a00e30c58187abc5029e4e46b5ea690825cd7b950a68a0732a6e66310e8",
+            "source": "chapter-1",
+            "source_point_id": "Q1",
+            "title": "Alpha gap in the synthetic ledger",
+            "topic": "alpha gap"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "beta calibration fixes the synthetic instrument scale",
+              "beta calibration replays the synthetic frozen protocol"
+            ],
+            "index": 2,
+            "script": [
+              "Synthetic line about the beta calibration.",
+              "Synthetic line about the beta protocol replay."
+            ],
+            "script_lines": 2,
+            "section": "method",
+            "section_label": "方法",
+            "slide_id": "S02",
+            "slide_sha256": "41f7a2e1b1d3a282d8956d0395e503287f9e48601bf828bbf4aa874483ca67c3",
+            "source": "chapter-2",
+            "source_point_id": "M1",
+            "title": "Beta calibration procedure",
+            "topic": "beta procedure"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "gamma checklist packages the synthetic audit trail",
+              "gamma checklist travels with the synthetic handover note"
+            ],
+            "index": 3,
+            "script": [
+              "Synthetic line about the gamma checklist.",
+              "Synthetic line about the gamma handover."
+            ],
+            "script_lines": 2,
+            "section": "contribution",
+            "section_label": "贡献",
+            "slide_id": "S03",
+            "slide_sha256": "9eff501484fb517be4571ae4260db718448fc4261867eb43bea3acd898ed3923",
+            "source": "chapter-3",
+            "source_point_id": "C1",
+            "title": "Gamma reusable checklist",
+            "topic": "gamma release"
+          },
+          {
+            "bullet_total": 2,
+            "bullets": [
+              "delta boundary limits the synthetic single-site cohort",
+              "delta boundary forbids the synthetic cross-site claim"
+            ],
+            "index": 4,
+            "script": [
+              "Synthetic line about the delta boundary.",
+              "Synthetic line about the delta scope limit."
+            ],
+            "script_lines": 2,
+            "section": "limitation",
+            "section_label": "局限",
+            "slide_id": "S04",
+            "slide_sha256": "ae07c0fb387c19969be9ecd9d610fbdd2a7add4441e84cd7cab43d12d5aac235",
+            "source": "chapter-4",
+            "source_point_id": "L1",
+            "title": "Delta boundary of the synthetic scope",
+            "topic": "delta boundary"
+          }
+        ],
+        "structure_metrics": {
+          "contiguous": true,
+          "expected_order": [
+            "question",
+            "method",
+            "contribution",
+            "limitation"
+          ],
+          "missing_sections": [],
+          "order_valid": true,
+          "point_total": 4,
+          "section_order": [
+            "question",
+            "method",
+            "contribution",
+            "limitation"
+          ],
+          "section_page_counts": {
+            "contribution": 1,
+            "limitation": 1,
+            "method": 1,
+            "question": 1
+          },
+          "section_present_total": 4,
+          "slide_total": 4,
+          "unknown_sections": []
+        },
+        "timing_metrics": {
+          "buffer_minutes": 14.5667,
+          "compression_page_total": 0,
+          "compression_pages": [],
+          "deficit_minutes": 0.0,
+          "estimated_total_minutes": 0.4333,
+          "max_page_minutes": 0.1167,
+          "max_slides": 12,
+          "mean_page_minutes": 0.1083,
+          "median_page_minutes": 0.1083,
+          "min_page_minutes": 0.1,
+          "over_page_total": 0,
+          "over_total": false,
+          "page_budget_minutes": 2.0,
+          "page_minutes_std": 0.0068,
+          "slide_total": 4,
+          "total_budget_minutes": 15.0,
+          "total_script_units": 52,
+          "within_budget": true,
+          "words_per_minute": 120
+        },
+        "timings": [
+          {
+            "cumulative_minutes": 0.1167,
+            "minutes": 0.1167,
+            "page_budget_minutes": 2.0,
+            "script_units": 14,
+            "section": "question",
+            "section_label": "问题",
+            "slide_id": "S01",
+            "title": "Alpha gap in the synthetic ledger",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_minutes": 0.225,
+            "minutes": 0.1083,
+            "page_budget_minutes": 2.0,
+            "script_units": 13,
+            "section": "method",
+            "section_label": "方法",
+            "slide_id": "S02",
+            "title": "Beta calibration procedure",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_minutes": 0.325,
+            "minutes": 0.1,
+            "page_budget_minutes": 2.0,
+            "script_units": 12,
+            "section": "contribution",
+            "section_label": "贡献",
+            "slide_id": "S03",
+            "title": "Gamma reusable checklist",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_minutes": 0.4333,
+            "minutes": 0.1083,
+            "page_budget_minutes": 2.0,
+            "script_units": 13,
+            "section": "limitation",
+            "section_label": "局限",
+            "slide_id": "S04",
+            "title": "Delta boundary of the synthetic scope",
+            "within_page_budget": true,
+            "within_total_budget": true,
+            "words_per_minute": 120
+          }
+        ],
+        "topic_metrics": {
+          "attribution_margin": 0.2,
+          "attribution_min_coverage": 0.3,
+          "attribution_reliable": 0.34,
+          "foreign_containment_min": 0.85,
+          "max_bullet_observed": 2,
+          "max_bullets_per_slide": 4,
+          "mixed_topic_page_total": 0,
+          "mixed_topic_pages": [],
+          "overloaded_page_total": 0,
+          "page_topic_map": {
+            "S01": [
+              {
+                "bullet": "alpha drift inflates the synthetic cohort totals",
+                "coverage": 0.6667,
+                "foreign_coverage": 0.3333,
+                "foreign_point_id": "L1",
+                "own_coverage": 0.6667,
+                "section": "question"
+              },
+              {
+                "bullet": "alpha accounting leaves the synthetic tail untracked",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "M1",
+                "own_coverage": 0.8333,
+                "section": "question"
+              }
+            ],
+            "S02": [
+              {
+                "bullet": "beta calibration fixes the synthetic instrument scale",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "method"
+              },
+              {
+                "bullet": "beta calibration replays the synthetic frozen protocol",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "method"
+              }
+            ],
+            "S03": [
+              {
+                "bullet": "gamma checklist packages the synthetic audit trail",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "contribution"
+              },
+              {
+                "bullet": "gamma checklist travels with the synthetic handover note",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "contribution"
+              }
+            ],
+            "S04": [
+              {
+                "bullet": "delta boundary limits the synthetic single-site cohort",
+                "coverage": 0.6667,
+                "foreign_coverage": 0.3333,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.6667,
+                "section": "limitation"
+              },
+              {
+                "bullet": "delta boundary forbids the synthetic cross-site claim",
+                "coverage": 0.8333,
+                "foreign_coverage": 0.1667,
+                "foreign_point_id": "Q1",
+                "own_coverage": 0.8333,
+                "section": "limitation"
+              }
+            ]
+          },
+          "slide_total": 4
+        },
+        "upstream": {
+          "available": false,
+          "path": "",
+          "reason": "selftest: upstream intentionally absent",
+          "step": 97
+        }
+      },
+      "name": "bundle_bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_missing_section_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_missing_section_subject",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_missing_section_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_missing_section_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_order_invalid_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_order_invalid_flag",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_order_invalid_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_order_by_section_fixes",
+      "passed": true
+    },
+    {
+      "actual": "ready_for_defense",
+      "expected": "ready_for_defense",
+      "name": "branch_order_by_section_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_interleaved_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_interleaved_metric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_mixed_topic_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_mixed_topic_pages",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_mixed_topic_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_overloaded_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_overloaded_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_title_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_empty_page_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_limitation_mixed_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_limitation_mixed_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_limitation_missing_code",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "branch_limitation_missing_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_limitation_split_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_limitation_split_contiguous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_over_time_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_over_time_not_within_budget",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_over_time_compression_nonempty",
+      "passed": true
+    },
+    {
+      "actual": "S02",
+      "expected": "S02",
+      "name": "branch_over_time_compression_target",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_over_time_deficit_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_over_page_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_over_page_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_slide_count_exceeded_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_missing_script_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_available_no_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_unavailable_code",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pdf_pages_equal_slides",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_header_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_eof_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_catalog",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_pages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_page_object",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_font",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_stream",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_text_operator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ascii_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_object_offsets_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_startxref_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_size_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_length_consistent",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pdf_page_count_matches_slides",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pdf_declared_page_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_matches_streams",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pdf_stream_count_equals_slides",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 110,
+        "10": 1200,
+        "11": 1830,
+        "12": 2459,
+        "13": 3083,
+        "2": 159,
+        "3": 234,
+        "4": 331,
+        "5": 433,
+        "6": 652,
+        "7": 789,
+        "8": 926,
+        "9": 1063
+      },
+      "expected": {
+        "1": 110,
+        "10": 1200,
+        "11": 1830,
+        "12": 2459,
+        "13": 3083,
+        "2": 159,
+        "3": 234,
+        "4": 331,
+        "5": 433,
+        "6": 652,
+        "7": 789,
+        "8": 926,
+        "9": 1063
+      },
+      "name": "pdf_offsets_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_offsets_point_at_objects",
+      "passed": true
+    },
+    {
+      "actual": 3722,
+      "expected": 3722,
+      "name": "pdf_xref_offset_equals_startxref",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "pdf_object_count_formula",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "pdf_size_formula",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_endobj_count_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_extractable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_carries_slide_marker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_carries_section_label",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_startxref",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_wrap_rejects_small_width",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_build_rejects_empty_pages",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)c\\\\d",
+      "expected": "a\\(b\\)c\\\\d",
+      "name": "pdf_escape_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "[U+4E2D]",
+      "expected": "[U+4E2D]",
+      "name": "ascii_transliterate_cjk",
+      "passed": true
+    },
+    {
+      "actual": "答辩 slides",
+      "expected": "答辩 slides",
+      "name": "ascii_restore_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "D:20261116100000Z",
+      "expected": "D:20261116100000Z",
+      "name": "pdf_date_string_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "split_oversized_keeps_marker_intact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_structure_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_one_topic_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_limitation_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_timing_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_scope_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_free_of_unfilled_markers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_page_headings",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_point_titles",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "structure_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structure_rows_single_topic",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "structure_rows_limitation_flag",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "timing_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timing_rows_within_budget",
+      "passed": true
+    },
+    {
+      "actual": "ready_for_defense",
+      "expected": "ready_for_defense",
+      "name": "json_payload_state",
+      "passed": true
+    },
+    {
+      "actual": 98,
+      "expected": 98,
+      "name": "json_payload_has_spec",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "json_payload_slide_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_has_pdf_validation",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_pages_have_slide_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_lines_nonempty",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 200,
+  "slug": "defense_slides",
+  "step": 98,
+  "total": 200
+}

@@ -1,0 +1,256 @@
+{
+  "synthetic": false,
+  "notice": "诚信声明：本方法章节由研究者（research_agent 代执行）依据本课题 026 变量操作化、027 指标预注册冻结、028 条件设计、029 数据源、030 功效分析、031/032/033 断口标注手册与演练、034 六阶段 dry-run pilot、035 修复后失败点 FP-0001、036 设计 v2 的真实上游与 dry-run 演练结论撰写，性质为规划性方法设计稿（pilot-derived draft），不是已完成实验的方法报告。所有样本量与参数（每条件 64、主对比 128、alpha 0.05、power 0.80、d 0.5）均为设计规划值，非实测数据。断口标注一致性 kappa=0.6226 来自 032 演练矩阵（role_a/role_b 为角色标签，非真人独立标注），不构成真实评分者间信度。本课题尚未开展真实试片采集与真人试验，不得当作已完成实验的方法报告；真实实施须按 029 数据源方案用真实试片、真人标注重跑并重测 kappa。披露一：007 产物实为 RAG 主题（检索增强对事实性错误率的影响），与本课题无关，本稿血缘一律引用 021-036 真实上游，不冒充 007。披露二：027 指标定义的变量交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false），如实记录该血缘瑕疵。披露三：所有确认或审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批。文献来源：R01-R04 为 verification/021_source_verification.md 中经 Crossref 核验真实存在的论文，identifier 为真实 DOI；如需补充一律以内部技术报告或 to-be-added 标注，不编造作者、题名或 DOI。",
+  "project_title": "手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响",
+  "version": "0.37.0-pilot-derived",
+  "method_chapter": {
+    "title": "研究设计与方法章节（规划性设计稿）",
+    "sections": [
+      {
+        "id": "S1",
+        "key": "research_subjects",
+        "title": "研究对象",
+        "number": "3.1",
+        "body": "本研究对象为胶原基粘接材料搭接剪切试片，属自建实验的规划样本（非实测）。核心自变量为手性配对类型与相对取向角，主因变量为搭接剪切粘接强度（kPa），次因变量为界面断裂能。变量共 9 个，涵盖自变量、因变量、控制变量与混杂变量四类角色。参考同手性配对强粘附的已核验报道 [R01]。本稿为规划性设计稿，所有样本量均为规划值，尚未开展真实试片采集与力学测试。",
+        "operational_parameters": {
+          "subject": "胶原基粘接材料搭接剪切试片",
+          "status": "planned_not_collected",
+          "primary_dv": "搭接剪切粘接强度(kPa)",
+          "secondary_dv": "界面断裂能(J/m2)"
+        },
+        "source_refs": ["R01"],
+        "reproduction_steps": [
+          "读取 026_variables.json 核对 9 变量的角色与单位",
+          "核对主因变量 V04 单位为 kPa、次因变量 V05 单位为 J/m2",
+          "在本产物数字单位表核对样本量均为规划值"
+        ]
+      },
+      {
+        "id": "S2",
+        "key": "data_sources",
+        "title": "数据来源",
+        "number": "3.2",
+        "body": "数据源为 DS01 自建实验测量数据集（材料试片制备、力学测试与环境记录），字段与 026 变量一一对应，不含人类受试、动物数据或敏感信息，许可标识 internal-approved（内部受控，非外部法务授权）。本研究以此检验手性与序列规整对粘接强度的文献报道 [R04]。许可仅为内部受控标识，正式采集前须真人研究者完成法务与伦理确认；本稿不构成已完成的法律或伦理审查。",
+        "operational_parameters": {
+          "source_id": "DS01",
+          "type": "self_collected",
+          "license": "internal-approved",
+          "human_subjects": false,
+          "sensitive_data": false
+        },
+        "source_refs": ["R04"],
+        "reproduction_steps": [
+          "读取 029_data_plan.json 核对 DS01 的 9 字段到 9 变量映射",
+          "核对 contains_human_subjects 与 contains_sensitive_data 均为 false",
+          "核对 license_id 为 internal-approved 且不构成外部授权"
+        ]
+      },
+      {
+        "id": "S3",
+        "key": "variables_operationalization",
+        "title": "变量与操作化",
+        "number": "3.3",
+        "body": "变量与操作化承接 026 的 9 个变量：手性配对类型（三水平 homo/rac/hetero）、相对取向角（三档 0/45/90 度）、儿茶酚交联密度（摩尔百分比）为自变量；搭接剪切粘接强度（主）与界面断裂能为因变量；基底表面粗糙度、固化温度为控制变量；环境湿度、涂层厚度为混杂变量，纳入协变量并分层随机化。同手性配对效应见 [R01]，儿茶酚增强粘附见 [R03]。各变量的 probe 读数为结构自检示例，非实验观测值。",
+        "operational_parameters": {
+          "iv": ["手性配对类型", "相对取向角", "儿茶酚交联密度"],
+          "dv": ["搭接剪切粘接强度", "界面断裂能"],
+          "control": ["基底表面粗糙度", "固化温度"],
+          "confounder": ["环境湿度", "涂层厚度"],
+          "variable_count": 9
+        },
+        "source_refs": ["R01", "R03"],
+        "reproduction_steps": [
+          "读取 026_variables.json 核对 V01-V09 的 role 与 measurement",
+          "核对 V04 主指标 unit=kPa、dimension=M L^-1 T^-2",
+          "核对 control/confounder 的策略与 028 的 CF01-CF03 绑定"
+        ]
+      },
+      {
+        "id": "S4",
+        "key": "metrics_formulas",
+        "title": "指标与公式",
+        "number": "3.4",
+        "body": "指标承接 027 预注册冻结的 4 个比值指标：主指标 M01=tau_homo/tau_rac（手性粘附增益比），次指标 M02=tau_0/tau_90（取向各向异性比）、M03=G_homo/G_rac（界面断裂能增益比）、M04=tau_rac/tau_homo（外消旋相对同手性强度比）。各比值无量纲，tau 来自搭接剪切粘接强度、G 来自界面断裂能，均在结果采集前预注册冻结以防事后换指标 [R01][R04]。样本代入值仅用于验证公式可求值，非实验结果。",
+        "operational_parameters": {
+          "primary_metric": "M01=tau_homo/tau_rac",
+          "secondary_metrics": ["M02=tau_0/tau_90", "M03=G_homo/G_rac", "M04=tau_rac/tau_homo"],
+          "protocol_id": "PREREG-027-CHIRAL-ADHESION-01",
+          "declared_at": "2026-11-18"
+        },
+        "source_refs": ["R01", "R04"],
+        "reproduction_steps": [
+          "读取 027_freeze.json 核对冻结指纹与 current_fingerprint 一致",
+          "核对 canonical_forms 中 M01-M04 的 ASCII 公式",
+          "核对 declared_at 早于任何结果时间戳"
+        ]
+      },
+      {
+        "id": "S5",
+        "key": "conditions_randomization",
+        "title": "条件与随机化",
+        "number": "3.5",
+        "body": "条件矩阵承接 028 的 5 个单因子阶梯条件：C01 阴性对照、C02 基线、C03 主处理、C04 取向消融、C05 阳性对照，按 chirality×orientation×catechol 阶梯排列；C01→C02 测手性主效应，C03→C04/C05 测取向效应 [R02]。采用分层区组随机化，固定种子 20261118，按湿度区间分层，分配序列是方案而非已入组事实。原设计每条件 24 个、总 120 个；设计 v2 依 030 功效反解上调为每条件 64 个（规划值），主对比总样本 128 个。",
+        "operational_parameters": {
+          "conditions": ["C01", "C02", "C03", "C04", "C05"],
+          "randomization": "stratified_permuted_block",
+          "seed": 20261118,
+          "strata": ["batch=B1", "batch=B2"],
+          "per_condition_v2": 64,
+          "n_total_primary": 128
+        },
+        "source_refs": ["R02"],
+        "reproduction_steps": [
+          "读取 028_conditions.json 核对 C01-C05 的单因子可比边",
+          "以 seed=20261118 重建分层区组分配序列",
+          "读取 036_decisions.json 核对 DES-0002 的 24→64 变更"
+        ]
+      },
+      {
+        "id": "S6",
+        "key": "collection_cleaning",
+        "title": "采集与清洗流程",
+        "number": "3.6",
+        "body": "采集按 029 的 9 个字段一一映射，缺失显式标记，清洗执行去重与格式规范化，脚本与原始数据分离。断口失效模式标注手册为 4 个标签的单标签显微判读，032 演练矩阵 Cohen's kappa=0.6226 来自 role_a/role_b 两角色（非真人），低于 0.7 目标；这是演练量值，不构成真实评分者间信度 [R03]。034 的 11 条演练样本中有一条不合规，pilot 失败点 FP-0001（承接 034 的 FAIL-002-validate，演练样本 C05-01 record_id 重复且 value 非数值）导致输入校验规则改为 record_id 唯一且 value 必为数值，失败显式登记不静默。033 已将面积临界带歧义修订为网格估读口径。",
+        "operational_parameters": {
+          "missing_policy": "explicit",
+          "dedup": true,
+          "normalization": "nfkc",
+          "failure_labels": ["cohesive_failure", "interfacial_failure", "mixed_failure", "substrate_failure"],
+          "input_validation": "record_id_unique_and_value_numeric"
+        },
+        "source_refs": ["R03"],
+        "reproduction_steps": [
+          "读取 029_data_plan.json 核对 F01-F09 到 V01-V09 映射与 nullable 策略",
+          "读取 032_kappa.json 核对 cohen.value=0.6226 与 met_target=false",
+          "读取 035_failures.jsonl 核对 FP-0001 的 cause 与 status"
+        ]
+      },
+      {
+        "id": "S7",
+        "key": "analysis_methods",
+        "title": "分析方法",
+        "number": "3.7",
+        "body": "主分析为双样本 t 检验，alpha=0.05（双侧）、目标 power=0.80、Cohen's d=0.5（规划假设非实测）。按 030 精确级数反解，n=64（每组样本量）、主对比 n_total=128、achieved_power=0.80145956；原设计 24 个每条件在 d=0.5 下功效不足，如实记录。断口一致性采用 Cohen's kappa 与 Krippendorff's alpha，演练值不作为真实信度结论；低一致标签的修订见 033。取向与应变工程的证据见 [R02]，序列规整与强度关系见 [R04]。所有结论均为规划，不构成已完成实验的方法报告。",
+        "operational_parameters": {
+          "test": "two_sample_t",
+          "alpha": 0.05,
+          "target_power": 0.8,
+          "effect_size_d": 0.5,
+          "method": "exact_series",
+          "agreement": ["cohen_kappa", "krippendorff_alpha"]
+        },
+        "source_refs": ["R02", "R04"],
+        "reproduction_steps": [
+          "读取 030_power.json 核对 power_result 的 n_per_group=64 与 achieved_power=0.80145956",
+          "核对 method=exact_series 与 sensitivity 缩放口径",
+          "核对 028 每条件 24 例在 d=0.5 下功效不足的记录"
+        ]
+      },
+      {
+        "id": "S8",
+        "key": "reproduction_environment",
+        "title": "复现命令与环境",
+        "number": "3.8",
+        "body": "复现环境为 python 3.13.12、stdlib-only（无第三方科学计算依赖），固定随机种子 20261118，章节号 3。复现命令逐条给出可执行入口：先以真实模式生成方法章节，再运行 check_step 机器验收，最后运行本模块确定性自测。环境指纹与版本指纹写入核验记录；所有结构化字段来自输入，程序只做可复现性核查与验收，不代写研究定论 [R02]。 selftest 模式使用明确标注 SYNTHETIC 的材料，其产物不是科研证据。",
+        "operational_parameters": {
+          "python_version": "3.13.12",
+          "dependencies": "stdlib-only",
+          "random_seed": 20261118,
+          "chapter_number": 3
+        },
+        "source_refs": ["R02"],
+        "reproduction_steps": [
+          "运行 python -m research_agent run 037 生成真实方法章节",
+          "运行 python scripts/check_step.py 37 完成机器验收",
+          "运行 python 037_method_chapter_draft/s037_method_chapter_draft.py --self-test 完成确定性自测"
+        ]
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "id": "D01",
+      "statement": "将每条件规划样本量由 24 上调为 64（主对比总样本 128）",
+      "rationale": "pilot 失败点 DES-0002（030 功效反解：Cohen's d=0.5 规划下每条件 24 例功效不足）导致此变更设计；依 030 n=64/组上调，为规划值非实测。",
+      "provenance": {"kind": "failure_point", "ref_id": "DES-0002", "origin_step": 36},
+      "bound_section": "S5"
+    },
+    {
+      "id": "D02",
+      "statement": "断口标注一致性 kappa 未达标按接受风险处理，待真人复标重测",
+      "rationale": "pilot 失败点 DES-0003（032 演练 kappa=0.6226 未达 0.7，且 role_a/role_b 非真人）导致此接受风险决策；不伪造虚高信度。",
+      "provenance": {"kind": "failure_point", "ref_id": "DES-0003", "origin_step": 36},
+      "bound_section": "S6"
+    },
+    {
+      "id": "D03",
+      "statement": "输入校验强制 record_id 唯一且 value 必为数值，失败显式登记不静默",
+      "rationale": "pilot 失败点 FP-0001（承接 034 FAIL-002-validate，演练样本 record_id 重复、value 非数值）导致此输入校验规则变更。",
+      "provenance": {"kind": "failure_point", "ref_id": "FP-0001", "origin_step": 35},
+      "bound_section": "S6"
+    },
+    {
+      "id": "D04",
+      "statement": "采用手性×取向×儿茶酚单因子阶梯五条件对照矩阵并控制混杂",
+      "rationale": "原始设计（028）即确定单因子阶梯以隔离各机制效应；各条件绑定湿度、膜厚、基底粗糙度的混杂控制，属研究者规划的原始设计。",
+      "provenance": {"kind": "original_design", "ref_id": "OD-01", "origin_step": 0},
+      "bound_section": "S5"
+    },
+    {
+      "id": "D05",
+      "statement": "主指标 M01=tau_homo/tau_rac 在结果采集前预注册冻结",
+      "rationale": "原始设计（027）即确定主次指标预注册冻结以防事后换指标；declared_at 2026-11-18，指纹由程序复算校验。",
+      "provenance": {"kind": "original_design", "ref_id": "OD-02", "origin_step": 0},
+      "bound_section": "S4"
+    }
+  ],
+  "provenance_registry": {
+    "failure_points": [
+      {"id": "FP-0001", "origin_step": 35, "kind": "failure_point", "summary": "承接 034 FAIL-002-validate：演练样本 C05-01 record_id 重复且 value 非数值；cause=protocol_deviation, impact=data_integrity"},
+      {"id": "DES-0002", "origin_step": 36, "kind": "failure_point", "summary": "030 功效反解显示 028 每条件 24 例在 d=0.5 规划下功效不足，设计 v2 上调为 64/组"},
+      {"id": "DES-0003", "origin_step": 36, "kind": "failure_point", "summary": "032 演练 kappa=0.6226 未达 0.7，role_a/role_b 非真人，接受风险待真人复标"}
+    ],
+    "original_designs": [
+      {"id": "OD-01", "origin_step": 0, "kind": "original_design", "summary": "028 原始设计：手性×取向×儿茶酚单因子阶梯五条件对照矩阵与混杂控制"},
+      {"id": "OD-02", "origin_step": 0, "kind": "original_design", "summary": "027 原始设计：M01-M04 主次指标预注册冻结防事后换指标"}
+    ]
+  },
+  "bibliography": [
+    {"key": "R01", "title": "Chirality-Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films", "year": 2026, "identifier": "doi:10.1002/adma.73961"},
+    {"key": "R02", "title": "Strain-engineered fabrication of high-density aligned graphene-based nanoscrolls via UV-tunable adhesive tapes", "year": 2026, "identifier": "doi:10.1038/s41467-026-78264-8"},
+    {"key": "R03", "title": "Single-Helical Dopamine-g-Curdlan Hydrogels Showing High Adhesiveness and Injectability", "year": 2026, "identifier": "doi:10.1021/acsabm.6c00819"},
+    {"key": "R04", "title": "Sequence-Regulated Adhesion of Poly(diethyl glycolide-alt-beta-butyrolactone) Synthesized via Enantiomorphic Site-Assisted Stereospecific Alternating Copolymerization", "year": 2026, "identifier": "doi:10.1021/jacs.6c18274"}
+  ],
+  "glossary": [
+    {"term": "搭接剪切粘接强度", "definition": "标准搭接剪切试验的峰值剪切应力，主因变量 V04，单位 kPa", "aliases": []},
+    {"term": "手性配对类型", "definition": "胶黏剂两亲分子的手性配对，含同手性、外消旋、异手性三水平", "aliases": []},
+    {"term": "相对取向角", "definition": "两粘接面沟槽或介晶取向的相对角，含 0/45/90 度三档", "aliases": []},
+    {"term": "儿茶酚交联密度", "definition": "儿茶酚或超分子交联单体的摩尔百分比", "aliases": []},
+    {"term": "界面断裂能", "definition": "180 度剥离平台力除以胶层宽度，次因变量 V05，单位 J/m2", "aliases": []},
+    {"term": "Cohen's kappa", "definition": "两评分者分类一致系数；本稿数值来自演练矩阵，非真人信度", "aliases": []},
+    {"term": "断口失效模式", "definition": "搭接剪切断口的单标签显微判读类别，含内聚、界面、混合、基材四类", "aliases": []},
+    {"term": "pilot 失败点", "definition": "预实验演练中暴露并登记的缺陷编号，本稿来自 034-036 真实上游", "aliases": []},
+    {"term": "规划值", "definition": "设计阶段设定的规划参数，非实测数据", "aliases": []}
+  ],
+  "quantities": [
+    {"name": "变量总数", "value": 9, "unit": "个"},
+    {"name": "预注册指标与标注标签数", "value": 4, "unit": "个"},
+    {"name": "条件总数", "value": 5, "unit": "个"},
+    {"name": "原设计每条件样本数", "value": 24, "unit": "个"},
+    {"name": "原设计总样本数", "value": 120, "unit": "个"},
+    {"name": "每条件规划样本数v2", "value": 64, "unit": "个"},
+    {"name": "主对比规划总样本数", "value": 128, "unit": "个"},
+    {"name": "034演练样本数", "value": 11, "unit": "条"}
+  ],
+  "environment": {
+    "python_version": "3.13.12",
+    "random_seed": 20261118,
+    "chapter_number": 3,
+    "dependencies": ["stdlib-only"],
+    "reproduction_commands": [
+      "python -m research_agent run 037",
+      "python scripts/check_step.py 37",
+      "python 037_method_chapter_draft/s037_method_chapter_draft.py --self-test"
+    ]
+  }
+}

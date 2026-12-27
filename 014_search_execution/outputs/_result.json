@@ -1,0 +1,190 @@
+{
+  "acceptance_criteria": "按协议逐库执行并记录执行日期与命中量；原始导出保留不修改",
+  "artifacts": [
+    "014_raw_exports/b01_pubmed.csv",
+    "014_raw_exports/b02_ieee_xplore.json",
+    "014_raw_exports/b03_acm_dl.ris",
+    "014_raw_exports/b04_cnki.bib",
+    "014_raw_exports/b05_scopus.csv",
+    "014_raw_exports/b06_scopus.csv",
+    "014_raw_exports/_index.json",
+    "014_integrity.json",
+    "014_batch_registry.json",
+    "014_batch_registry.csv",
+    "014_records.jsonl",
+    "014_verification.json",
+    "014_self_test.json",
+    "014_raw_exports/014_export_report.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "原样落盘导出文件 6 个，目录内可见 10 个",
+      "evidence": "014_raw_exports/_index.json",
+      "name": "at_least_two_export_files",
+      "passed": true
+    },
+    {
+      "detail": "清单登记 6 个文件，落盘 6 个",
+      "evidence": "014_raw_exports/_index.json",
+      "name": "index_lists_every_export_file",
+      "passed": true
+    },
+    {
+      "detail": "6/6 个导出文件哈希复核一致",
+      "evidence": "014_raw_exports/_index.json",
+      "name": "index_hashes_recompute",
+      "passed": true
+    },
+    {
+      "detail": "6/6 个导出文件与输入文本字节一致",
+      "evidence": "014_integrity.json",
+      "name": "raw_export_preserved_unmodified",
+      "passed": true
+    },
+    {
+      "detail": "6/6 个批次命中数守恒",
+      "evidence": "014_verification.json",
+      "name": "declared_hits_equals_parsed_count",
+      "passed": true
+    },
+    {
+      "detail": "守恒记录 6 条，应等于实际批次 6",
+      "evidence": "014_verification.json",
+      "name": "count_conservation_recorded",
+      "passed": true
+    },
+    {
+      "detail": "7 个批次均记录检索式与执行日期 2026-01-10",
+      "evidence": "014_batch_registry.json",
+      "name": "query_and_date_recorded",
+      "passed": true
+    },
+    {
+      "detail": "指纹 6 个，重复组 1 组",
+      "evidence": "014_verification.json",
+      "name": "duplicate_export_detection_recorded",
+      "passed": true
+    },
+    {
+      "detail": "缺失库 ['Web of Science']，显式标记批次 1 个",
+      "evidence": "014_verification.json",
+      "name": "missing_batches_explicitly_flagged",
+      "passed": true
+    },
+    {
+      "detail": "7/7 个批次处于合法终态",
+      "evidence": "014_batch_registry.json",
+      "name": "batch_state_machine_terminal",
+      "passed": true
+    },
+    {
+      "detail": "25 条记录均带规范化跨库标识键",
+      "evidence": "014_records.jsonl",
+      "name": "cross_db_identity_normalized",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行数 25 == 解析记录总数 25",
+      "evidence": "014_records.jsonl",
+      "name": "records_jsonl_row_count_conserved",
+      "passed": true
+    },
+    {
+      "detail": "跨库簇 2 组，重算 2 组",
+      "evidence": "014_verification.json",
+      "name": "cross_database_duplicates_detected",
+      "passed": true
+    },
+    {
+      "detail": "Markdown / JSON / CSV / JSONL 四类产物均存在且非空",
+      "evidence": "014_raw_exports/014_export_report.md",
+      "name": "multi_format_rendering_present",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 107/107 通过",
+      "evidence": "014_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告回写协议编号/执行日期/验收标准，且无占位标记",
+      "evidence": "014_raw_exports/014_export_report.md",
+      "name": "report_declares_protocol_and_acceptance",
+      "passed": true
+    },
+    {
+      "detail": "主产物 014_raw_exports 存在",
+      "evidence": "014_search_execution/outputs/014_raw_exports",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 12",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 14 个，实际存在 14 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 16 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['SYNTHETIC_SELFTEST']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:56:29+00:00",
+  "metrics": {
+    "all_conserved": true,
+    "batch_count": 7,
+    "cross_database_cluster_count": 2,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "014_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/014_input.json",
+        "rows": 1,
+        "sha256": "f98e456e52bc1301e657a329792cd2c40298ac2e8b7c7fe578514fe4b14ebe80"
+      }
+    ],
+    "duplicate_export_group_count": 1,
+    "execution_date": "2026-01-10",
+    "export_file_count": 6,
+    "grand_total_effective": 22,
+    "grand_total_raw": 25,
+    "manifest_all_ok": true,
+    "missing_database_count": 1,
+    "mode": "selftest",
+    "protocol_id": "PROT-013-SELFTEST",
+    "self_test_passed": 107,
+    "self_test_total": 107
+  },
+  "mode": "selftest",
+  "note": "原始导出文本来自输入材料并按字节原样落盘；程序真实执行了多格式解析、计数守恒、重复导出检测、缺失标记、状态机与 SHA-256 清单复核，不联网、不代真文献、不改写检索式",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "search_execution",
+  "started_at": "2026-12-27T04:56:28+00:00",
+  "step": 14
+}

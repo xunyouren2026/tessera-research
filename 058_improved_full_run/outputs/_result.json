@@ -1,0 +1,227 @@
+{
+  "acceptance_criteria": "同 057；两系统运行条件一致（同种子/同环境）",
+  "artifacts": [
+    "058_improved_results.json",
+    "058_sample_results.jsonl",
+    "058_sample_results.csv",
+    "058_aggregate_recompute.json",
+    "058_verification.json",
+    "058_self_test.json",
+    "058_improved_results.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物关键字段齐备",
+      "evidence": "058_improved_results.json",
+      "name": "main_artifact_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "逐条结果 15 条，评估集 15 条，全量无抽样",
+      "evidence": "058_improved_results.json",
+      "name": "full_coverage_no_sampling",
+      "passed": true
+    },
+    {
+      "detail": "结果 ID 集合与评估集一致，唯一数 15",
+      "evidence": "058_sample_results.jsonl",
+      "name": "per_id_coverage_exact",
+      "passed": true
+    },
+    {
+      "detail": "total=15 = success=12 + failed=3",
+      "evidence": "058_improved_results.json",
+      "name": "status_conservation_total_eq_success_plus_failed",
+      "passed": true
+    },
+    {
+      "detail": "失败样本 3 条，声明 3 条，均保留且带失败原因",
+      "evidence": "058_sample_results.jsonl",
+      "name": "failed_samples_preserved_and_counted",
+      "passed": true
+    },
+    {
+      "detail": "每条结果均含 8 项必需字段",
+      "evidence": "058_sample_results.jsonl",
+      "name": "per_result_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "逐条输入 SHA-256 均可由原始样本重算一致",
+      "evidence": "058_sample_results.jsonl",
+      "name": "input_hashes_reproducible",
+      "passed": true
+    },
+    {
+      "detail": "两系统种子/环境快照/评估集 SHA-256/协议版本四字段全部一致",
+      "evidence": "058_verification.json",
+      "name": "condition_parity_all_four_fields_match",
+      "passed": true
+    },
+    {
+      "detail": "一致性校验覆盖且仅覆盖四个规定字段",
+      "evidence": "058_verification.json",
+      "name": "condition_parity_field_set_exact",
+      "passed": true
+    },
+    {
+      "detail": "基线来源=input_declared_baseline，上游057可用=True",
+      "evidence": "058_verification.json",
+      "name": "baseline_source_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "与 057 交叉核对覆盖 4 项，不一致字段 []",
+      "evidence": "058_verification.json",
+      "name": "upstream_cross_check_recorded_completely",
+      "passed": true
+    },
+    {
+      "detail": "环境快照 ID 可在登记表解析到真实条目（非悬空）",
+      "evidence": "058_verification.json",
+      "name": "environment_reference_not_dangling",
+      "passed": true
+    },
+    {
+      "detail": "协议版本可在登记表解析到真实条目（非悬空）",
+      "evidence": "058_verification.json",
+      "name": "protocol_reference_not_dangling",
+      "passed": true
+    },
+    {
+      "detail": "主产物与每条结果均为合法 UTC 时间戳",
+      "evidence": "058_improved_results.json",
+      "name": "utc_timestamps_valid",
+      "passed": true
+    },
+    {
+      "detail": "固定种子两次全量重跑核心结果字节级一致",
+      "evidence": "058_verification.json",
+      "name": "determinism_rerun_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "从落盘 JSONL 逐条读回独立复算聚合指标与主产物一致",
+      "evidence": "058_aggregate_recompute.json",
+      "name": "aggregate_recomputed_from_per_sample_rows",
+      "passed": true
+    },
+    {
+      "detail": "结果 SHA-256 可由逐条核心投影复核重算一致",
+      "evidence": "058_aggregate_recompute.json",
+      "name": "results_sha256_reproducible",
+      "passed": true
+    },
+    {
+      "detail": "逐条结果哈希链可由落盘 JSONL 完整复算",
+      "evidence": "058_verification.json",
+      "name": "hash_chain_reproducible",
+      "passed": true
+    },
+    {
+      "detail": "两系统评估集 SHA-256 均等于真实计算值",
+      "evidence": "058_verification.json",
+      "name": "evaluation_set_sha256_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "JSONL / CSV 明细行数均等于聚合 total",
+      "evidence": "058_sample_results.csv",
+      "name": "jsonl_and_csv_row_count_match_total",
+      "passed": true
+    },
+    {
+      "detail": "主产物/明细/复算/核验/自测/Markdown 多格式产物齐备",
+      "evidence": "058_improved_results.md",
+      "name": "multi_format_artifacts_present",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 107/107 通过",
+      "evidence": "058_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告回写验收标准并覆盖全部样本 ID",
+      "evidence": "058_improved_results.md",
+      "name": "markdown_report_states_acceptance_and_ids",
+      "passed": true
+    },
+    {
+      "detail": "主产物 058_improved_results.json 存在",
+      "evidence": "058_improved_full_run/outputs/058_improved_results.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_057']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "accuracy_recomputed": 1.0,
+    "baseline_condition_source": "input_declared_baseline",
+    "condition_parity_mismatch_fields": [],
+    "condition_parity_ok": true,
+    "data_origins": [
+      {
+        "name": "058_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/058_input.json",
+        "rows": 1,
+        "sha256": "4118b622fe9c099f87f0101bc589af0ca0575c1f5b2d74bb1d14d566a5ac9bed"
+      },
+      {
+        "name": "upstream_057",
+        "origin": "UPSTREAM_STEP_057",
+        "path": "057_baseline_full_run/outputs/057_baseline_results.json",
+        "rows": 1,
+        "sha256": "39da0cf1c556dae4f55efa3d7400a073b52e086a00e9454645400be8606bfb5f"
+      }
+    ],
+    "determinism_byte_identical": true,
+    "evaluation_set_id": "EVAL-SET-051-FROZEN-v1",
+    "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "evaluation_set_size": 15,
+    "failed": 3,
+    "mode": "selftest",
+    "results_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+    "self_test_passed": 107,
+    "self_test_total": 107,
+    "success": 12,
+    "total": 15,
+    "upstream_057_available": true
+  },
+  "mode": "selftest",
+  "note": "改进算法对同一评估集全量逐条真实执行；两系统运行条件四字段逐字段一致后方放行；失败样本保留并计数；聚合与哈希均由逐条结果复算，不代写结论",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "improved_full_run",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 58
+}

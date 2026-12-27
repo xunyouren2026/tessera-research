@@ -1,0 +1,563 @@
+{
+  "archive": {
+    "decision_window_ok": true,
+    "duplicate_numbers": [],
+    "highest_prior_version": 1,
+    "issues": [],
+    "not_before_letter": true,
+    "not_before_manuscript": true,
+    "number_present": true,
+    "number_status": "ok",
+    "number_unique": true,
+    "pending_fields": [],
+    "status": "ok",
+    "submitted_at_present": true,
+    "version": 2,
+    "version_monotonic": true
+  },
+  "archive_ledger": [
+    {
+      "kind": "prior_submission",
+      "manuscript_number": "SJR-2026-0031",
+      "note": "Synthetic first-round submission.",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_sha256": "83fe61d7db7603d1d46e0544946dc8fb7efc638484b12761cad8fa702bc84836",
+      "seq": 1,
+      "submitted_at": "2026-05-01T09:00:00+08:00",
+      "version": 1
+    },
+    {
+      "kind": "resubmission",
+      "manuscript_number": "SJR-2026-0042",
+      "note": "Synthetic resubmission record: no online venue system was contacted by this program.",
+      "prev_hash": "83fe61d7db7603d1d46e0544946dc8fb7efc638484b12761cad8fa702bc84836",
+      "record_sha256": "52b7568aabd71120773722d4c7b3ab0d07d306d11292cacbd8f3e9f187cdca05",
+      "seq": 2,
+      "submitted_at": "2026-11-16T10:30:00+08:00",
+      "version": 2
+    }
+  ],
+  "archive_ledger_check": {
+    "consistent": true,
+    "head_sha256": "52b7568aabd71120773722d4c7b3ab0d07d306d11292cacbd8f3e9f187cdca05",
+    "length": 2,
+    "mismatched_seqs": []
+  },
+  "change_entries": [
+    {
+      "anchor": "control condition",
+      "anchor_sha256": "76d06058a8bf0bec1140033d5dc72c580243a33c0f22da6239fa77e99eaaa1d7",
+      "change_id": "CH-01",
+      "section_id": "3.1",
+      "substantive": true,
+      "summary": "Added the control condition description and the make-up protocol."
+    },
+    {
+      "anchor": "reading consistency",
+      "anchor_sha256": "5f5e15ee7a7f2b7d0e62370f583e65c8484fda296ed16673cf9f25f057a3e097",
+      "change_id": "CH-02",
+      "section_id": "3.2",
+      "substantive": true,
+      "summary": "Re-checked each reading point by point and stated the discrepancy source."
+    },
+    {
+      "anchor": "boundary statement",
+      "anchor_sha256": "e360e044f14fd161176ac1cb096376b752fd84f96a02ae824e93409db45ae562",
+      "change_id": "CH-03",
+      "section_id": "4.1",
+      "substantive": true,
+      "summary": "Added the boundary statement for the restricted condition range."
+    },
+    {
+      "anchor": "scope limitation",
+      "anchor_sha256": "e816537005986626d6a695a3f367fe6fbb0bc0437c19f93caf182e7fd408990f",
+      "change_id": "CH-04",
+      "section_id": "4.2",
+      "substantive": true,
+      "summary": "Added the scope limitation note next to the unchanged conclusion wording."
+    }
+  ],
+  "commitment_check": {
+    "covered_pairs": 4,
+    "dangling_ids": [],
+    "dangling_total": 0,
+    "fulfilled_ids": [
+      "CM-C-01-001",
+      "CM-C-02-001",
+      "CM-C-04-001"
+    ],
+    "fulfilled_total": 3,
+    "open_ids": [],
+    "open_total": 0,
+    "total": 3,
+    "unbacked_ids": [],
+    "unbacked_total": 0
+  },
+  "commitments": [
+    {
+      "comment_id": "C-01",
+      "commitment_id": "CM-C-01-001",
+      "statement": "Synthetic commitment one: state the control condition and the make-up protocol in the method section.",
+      "statement_chars": 101,
+      "status": "fulfilled",
+      "status_label": "已兑现（可在返修稿中定位）"
+    },
+    {
+      "comment_id": "C-02",
+      "commitment_id": "CM-C-02-001",
+      "statement": "Synthetic commitment two: write the point-by-point reading verification note.",
+      "statement_chars": 77,
+      "status": "fulfilled",
+      "status_label": "已兑现（可在返修稿中定位）"
+    },
+    {
+      "comment_id": "C-04",
+      "commitment_id": "CM-C-04-001",
+      "statement": "Synthetic commitment three: state the applicable scope of the conclusion in the discussion section.",
+      "statement_chars": 99,
+      "status": "fulfilled",
+      "status_label": "已兑现（可在返修稿中定位）"
+    }
+  ],
+  "coverage": {
+    "change_ids": [
+      "CH-01",
+      "CH-02",
+      "CH-03",
+      "CH-04"
+    ],
+    "change_total": 4,
+    "forward_ok": true,
+    "issues": [],
+    "matched_change_ids": [
+      "CH-01",
+      "CH-02",
+      "CH-03",
+      "CH-04"
+    ],
+    "matching_pairs": [
+      [
+        "RL-01",
+        "CH-01"
+      ],
+      [
+        "RL-02",
+        "CH-02"
+      ],
+      [
+        "RL-03",
+        "CH-03"
+      ],
+      [
+        "RL-04",
+        "CH-04"
+      ]
+    ],
+    "matching_size": 4,
+    "one_to_one": true,
+    "response_total": 4,
+    "reverse_ok": true,
+    "rows": [
+      {
+        "change_location": "3.1",
+        "comment_id": "C-01",
+        "covered_change_ids": [
+          "CH-01"
+        ],
+        "covered_total": 1,
+        "detail": "章节编号 3.1 在返修稿中存在",
+        "entry_id": "RL-01",
+        "locate_label": "命中章节编号",
+        "locate_status": "matched_section_id",
+        "located_section_id": "3.1",
+        "matched_similarity": 1.0,
+        "revision_ref": "CH-01"
+      },
+      {
+        "change_location": "3.2",
+        "comment_id": "C-02",
+        "covered_change_ids": [
+          "CH-02"
+        ],
+        "covered_total": 1,
+        "detail": "章节编号 3.2 在返修稿中存在",
+        "entry_id": "RL-02",
+        "locate_label": "命中章节编号",
+        "locate_status": "matched_section_id",
+        "located_section_id": "3.2",
+        "matched_similarity": 1.0,
+        "revision_ref": "CH-02"
+      },
+      {
+        "change_location": "4.1",
+        "comment_id": "C-03",
+        "covered_change_ids": [
+          "CH-03"
+        ],
+        "covered_total": 1,
+        "detail": "章节编号 4.1 在返修稿中存在",
+        "entry_id": "RL-03",
+        "locate_label": "命中章节编号",
+        "locate_status": "matched_section_id",
+        "located_section_id": "4.1",
+        "matched_similarity": 1.0,
+        "revision_ref": "CH-03"
+      },
+      {
+        "change_location": "4.2",
+        "comment_id": "C-04",
+        "covered_change_ids": [
+          "CH-04"
+        ],
+        "covered_total": 1,
+        "detail": "章节编号 4.2 在返修稿中存在",
+        "entry_id": "RL-04",
+        "locate_label": "命中章节编号",
+        "locate_status": "matched_section_id",
+        "located_section_id": "4.2",
+        "matched_similarity": 1.0,
+        "revision_ref": "CH-04"
+      }
+    ],
+    "uncovered_change_ids": [],
+    "unmatched_entry_ids": []
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "disclaimers": [
+    "本程序未联网提交返修稿：仅在本地核对修订稿与回复信的对应关系、登记并归档提交记录，没有访问任何期刊投稿系统，也没有代替作者完成任何提交动作。",
+    "本回执由步骤 096 在本地生成，用于归档返修提交记录；它证明录入材料内部自洽，不等于期刊已受理返修稿，也不代表编辑或审稿人已作出最终决定。",
+    "没有真实提交记录时，相关字段一律记为 pending：程序不代填提交时间、稿件编号、版本号或决定日期。",
+    "一一对应核对只证明录入材料内部自洽，不代表期刊已受理返修稿。",
+    "最终决定由期刊与审稿人作出，程序只等待、只登记，不代为决定。",
+    "稿件编号、提交时间与版本号由研究者录入，程序不代填、不推断。"
+  ],
+  "file_manifest": [
+    {
+      "content": "Synthetic revised manuscript (3.1 control condition, 3.2 reading consistency, 4.1 boundary statement, 4.2 scope limitation).\n",
+      "content_chars": 125,
+      "content_sha256": "80e854bddcf7bf6557017fc623450c2ce91622e2edea647e2f3c849a36c92c27",
+      "name": "manuscript_revised.md",
+      "role": "revised_manuscript",
+      "sha256": "80e854bddcf7bf6557017fc623450c2ce91622e2edea647e2f3c849a36c92c27",
+      "size_bytes": 125
+    },
+    {
+      "content": "Synthetic final response letter: C-01 at section 3.1, C-02 at section 3.2, C-03 at section 4.1, C-04 at section 4.2.\n",
+      "content_chars": 117,
+      "content_sha256": "5f24e1c38447c671185b24924d4f6d701a9fc1deff382f105dc3bf547743c8e9",
+      "name": "response_letter_final.md",
+      "role": "response_letter",
+      "sha256": "5f24e1c38447c671185b24924d4f6d701a9fc1deff382f105dc3bf547743c8e9",
+      "size_bytes": 117
+    },
+    {
+      "content": "Synthetic supplementary record for the control condition make-up run and the point-by-point reading recomputation.\n",
+      "content_chars": 115,
+      "content_sha256": "a027647f35329007a78ba99d9e0202ecaf1f3645e066d30f8e5b12c122a130d1",
+      "name": "supplements/SUP-A.md",
+      "role": "supplementary",
+      "sha256": "a027647f35329007a78ba99d9e0202ecaf1f3645e066d30f8e5b12c122a130d1",
+      "size_bytes": 115
+    }
+  ],
+  "fingerprint": "231750fe722dd4165bc869ba4d1798bbb1aae106e4e6d2cced7db2d8a2e17b7c",
+  "generated_at": "2026-12-27T04:27:37+00:00",
+  "human_confirmed_at": "2026-11-16T10:40:00+08:00",
+  "human_confirmed_by": "Synth Author A",
+  "human_gate_state": "confirmed",
+  "human_note": "Synthetic confirmation: the submitter verified the upload screen of the venue system.",
+  "manifest_check": [
+    {
+      "declared_sha256": "80e854bddcf7bf6557017fc623450c2ce91622e2edea647e2f3c849a36c92c27",
+      "declared_size": 125,
+      "issues": [],
+      "name": "manuscript_revised.md",
+      "recomputed_sha256": "80e854bddcf7bf6557017fc623450c2ce91622e2edea647e2f3c849a36c92c27",
+      "recomputed_size": 125,
+      "required_document": true,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "declared_sha256": "5f24e1c38447c671185b24924d4f6d701a9fc1deff382f105dc3bf547743c8e9",
+      "declared_size": 117,
+      "issues": [],
+      "name": "response_letter_final.md",
+      "recomputed_sha256": "5f24e1c38447c671185b24924d4f6d701a9fc1deff382f105dc3bf547743c8e9",
+      "recomputed_size": 117,
+      "required_document": true,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "declared_sha256": "a027647f35329007a78ba99d9e0202ecaf1f3645e066d30f8e5b12c122a130d1",
+      "declared_size": 115,
+      "issues": [],
+      "name": "supplements/SUP-A.md",
+      "recomputed_sha256": "a027647f35329007a78ba99d9e0202ecaf1f3645e066d30f8e5b12c122a130d1",
+      "recomputed_size": 115,
+      "required_document": false,
+      "sha256_match": true,
+      "size_match": true
+    }
+  ],
+  "manifest_content_check": {
+    "consistent": true,
+    "detail": "已用登记正文的独立复算结果与清单摘要互相印证",
+    "letter_file_present": true,
+    "manuscript_file_present": true,
+    "missing_anchor_ids": [],
+    "missing_location_entry_ids": [],
+    "verifiable": true
+  },
+  "mode": "selftest",
+  "offline_tag": "OFFLINE-RESUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM",
+  "overall_state": "complete",
+  "pdf_validation": {
+    "all_ok": true,
+    "ascii_decodable": true,
+    "catalog_ok": true,
+    "comment_ok": true,
+    "content_operators_ok": true,
+    "declared_size": 12,
+    "endobj_count": 11,
+    "endobj_count_matches": true,
+    "eof_ok": true,
+    "font_bold_ok": true,
+    "font_ok": true,
+    "header_ok": true,
+    "length_fields_consistent": true,
+    "nonempty": true,
+    "object_count": 11,
+    "object_offsets_valid": true,
+    "page_count_declared": 3,
+    "page_count_matches_streams": true,
+    "page_objects": 3,
+    "page_ok": true,
+    "pages_ok": true,
+    "size_matches": true,
+    "startxref_keyword_ok": true,
+    "startxref_offset_valid": true,
+    "startxref_value": 8384,
+    "stream_count": 3,
+    "stream_ok": true,
+    "text_operator_ok": true,
+    "trailer_ok": true,
+    "xref_entries_valid": true,
+    "xref_keyword_ok": true
+  },
+  "prior_submissions": [
+    {
+      "manuscript_number": "SJR-2026-0031",
+      "note": "Synthetic first-round submission.",
+      "submitted_at": "2026-05-01T09:00:00+08:00",
+      "version": 1,
+      "version_raw": "v1"
+    }
+  ],
+  "response_entries": [
+    {
+      "change_location": "3.1",
+      "comment_id": "C-01",
+      "entry_id": "RL-01",
+      "response_chars": 272,
+      "response_sha256": "e6117590528036b4c52d1302546a05c82b760d6a1aefa0b5a9e3594d91f6ea3d",
+      "response_text": "We thank the reviewer for pointing out the missing control condition. Based on the registered experiment setup, the revised manuscript now states the control condition and the make-up protocol in section 3.1, so we accept this comment and the gap is removed in this round.",
+      "reviewer_id": "R-1",
+      "revision_ref": "CH-01"
+    },
+    {
+      "change_location": "3.2",
+      "comment_id": "C-02",
+      "entry_id": "RL-02",
+      "response_chars": 252,
+      "response_sha256": "77ae6f8394a5fa3948c42eba7a7b1f2980dd89eb5ec44e638df78cbb311eeca0",
+      "response_text": "We thank the reviewer for asking about the consistency of the readings. Based on the registered calculation script, every reading was recomputed point by point and the source of each discrepancy is stated in section 3.2, and we agree with this comment.",
+      "reviewer_id": "R-1",
+      "revision_ref": "CH-02"
+    },
+    {
+      "change_location": "4.1",
+      "comment_id": "C-03",
+      "entry_id": "RL-03",
+      "response_chars": 206,
+      "response_sha256": "af096a62f78d0fdb7bbbb2bc6548c6ed3ebc83481201c70137341dbbf2460ca6",
+      "response_text": "We thank the reviewer for the suggestion. We accept the suggestion to add a boundary statement and have revised section 4.1 accordingly, so the applicable scope is stated for the restricted condition range.",
+      "reviewer_id": "R-2",
+      "revision_ref": "CH-03"
+    },
+    {
+      "change_location": "4.2",
+      "comment_id": "C-04",
+      "entry_id": "RL-04",
+      "response_chars": 292,
+      "response_sha256": "399858a22cde6f3c82f2c979a44408572bd44236c549010a8c9ab6a112d273fa",
+      "response_text": "We thank the reviewer for raising the scope of the conclusion. We understand the basis of this comment, but the condition combinations already covered and the ones not yet covered are not identical, so we do not accept the extrapolation and instead add a scope limitation note in section 4.2.",
+      "reviewer_id": "R-2",
+      "revision_ref": "CH-04"
+    }
+  ],
+  "revised_sections": [
+    {
+      "body": "We added the control condition description and the make-up protocol, together with the frozen protocol reference used for the make-up run.",
+      "body_chars": 138,
+      "body_sha256": "73ede258da88bf5047e5da2854d14cc4378b989281677776ceda7e4211fa2a6e",
+      "order": 1,
+      "revised": true,
+      "section_id": "3.1",
+      "title": "Method and control condition"
+    },
+    {
+      "body": "We re-checked each reading point by point and stated the source of every remaining discrepancy.",
+      "body_chars": 95,
+      "body_sha256": "1f8205962d4845b03310d6c20c36cd3413ddaad684728e0cdbb8889896af02a6",
+      "order": 2,
+      "revised": true,
+      "section_id": "3.2",
+      "title": "Results and reading consistency"
+    },
+    {
+      "body": "We added the boundary statement for the restricted condition range and stated the applicable scope of each conclusion.",
+      "body_chars": 118,
+      "body_sha256": "12304f80a47d2a4b5f63fed6ed5ca95dd4dd948b68d8599076a1af424010b903",
+      "order": 3,
+      "revised": true,
+      "section_id": "4.1",
+      "title": "Discussion and boundary statement"
+    },
+    {
+      "body": "We added the scope limitation note and kept the wording of the existing conclusion unchanged.",
+      "body_chars": 93,
+      "body_sha256": "4f6a7ad25053311d37f6058cb90cdafeba47d163763cef173b3dad8ec0d2aa55",
+      "order": 4,
+      "revised": true,
+      "section_id": "4.2",
+      "title": "Discussion and scope limitation"
+    }
+  ],
+  "slug": "resubmission",
+  "step": 96,
+  "submission": {
+    "decision_expected_at": "2026-12-15T23:59:00+08:00",
+    "letter_finalized_at": "2026-11-16T09:00:00+08:00",
+    "manuscript_finalized_at": "2026-11-15T20:00:00+08:00",
+    "manuscript_id": "SYN-MID-0096",
+    "manuscript_number": "SJR-2026-0042",
+    "notes": "Synthetic resubmission record: no online venue system was contacted by this program.",
+    "status": "submitted",
+    "submitted_at": "2026-11-16T10:30:00+08:00",
+    "submitter": "Synth Author A",
+    "venue": "Synthetic Journal of Review Replies",
+    "version": 2,
+    "version_raw": "v2"
+  },
+  "upstream": {
+    "artifact": "095_response_final.md",
+    "available": true,
+    "comment_id_cross_check": {
+      "all_local_answered": true,
+      "detail": "已按上游 095 终稿中出现的同族意见编号逐条对照",
+      "local_comment_ids": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-04"
+      ],
+      "local_only_comment_ids": [],
+      "matched_comment_ids": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-04"
+      ],
+      "upstream_comment_ids": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-04",
+        "C-05",
+        "C-06"
+      ],
+      "upstream_only_comment_ids": [
+        "C-05",
+        "C-06"
+      ],
+      "upstream_prefix_family": [
+        "C"
+      ],
+      "verifiable": true
+    },
+    "comment_ids": [
+      "SHA-256",
+      "SUB-0095",
+      "RS-01",
+      "C-01",
+      "EV-01",
+      "RS-02",
+      "C-02",
+      "EV-02",
+      "RS-03",
+      "C-03",
+      "RS-04",
+      "C-04",
+      "EV-03",
+      "RS-05",
+      "C-05",
+      "EV-04",
+      "RS-06",
+      "C-06",
+      "SE-01",
+      "SE-02",
+      "SE-03",
+      "SR-01",
+      "SR-02",
+      "SR-03",
+      "SR-04",
+      "SR-05",
+      "SR-06"
+    ],
+    "detail": "单文件上游，12701 字节",
+    "file_count": 1,
+    "file_names": [
+      "095_response_final.md"
+    ],
+    "label": "response_letter_final",
+    "path": "095_response_letter_final/outputs/095_response_final.md",
+    "reason": "",
+    "sha256": "2709ca2e60b19a14b1b2180dbaab982b4be830f40e6263459ef647b3283acf50",
+    "step": 95
+  },
+  "upstream_comment_id_cross_check": {
+    "all_local_answered": true,
+    "detail": "已按上游 095 终稿中出现的同族意见编号逐条对照",
+    "local_comment_ids": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04"
+    ],
+    "local_only_comment_ids": [],
+    "matched_comment_ids": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04"
+    ],
+    "upstream_comment_ids": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06"
+    ],
+    "upstream_only_comment_ids": [
+      "C-05",
+      "C-06"
+    ],
+    "upstream_prefix_family": [
+      "C"
+    ],
+    "verifiable": true
+  }
+}

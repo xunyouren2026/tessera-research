@@ -1,0 +1,279 @@
+{
+  "acceptance_criteria": "每个失败点有「已解决/接受风险/变更设计」之一；变更影响面评估",
+  "artifacts": [
+    "036_decisions.json",
+    "036_decision_matrix.csv",
+    "036_change_log.jsonl",
+    "036_impact.json",
+    "036_version.json",
+    "036_verification.json",
+    "036_self_test.json",
+    "036_design_v2.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "恰好一个合法处置 3/3；缺失 0，多重 0，未知状态 0",
+      "evidence": "036_verification.json",
+      "name": "all_failure_points_have_exactly_one_state",
+      "passed": true
+    },
+    {
+      "detail": "未覆盖失败点 []",
+      "evidence": "036_verification.json",
+      "name": "no_uncovered_failure_points",
+      "passed": true
+    },
+    {
+      "detail": "处置覆盖率 1.000000",
+      "evidence": "036_decisions.json",
+      "name": "coverage_ratio_is_complete",
+      "passed": true
+    },
+    {
+      "detail": "孤立处置 []",
+      "evidence": "036_verification.json",
+      "name": "no_orphan_dispositions",
+      "passed": true
+    },
+    {
+      "detail": "状态枚举核对 3 项",
+      "evidence": "036_verification.json",
+      "name": "all_disposition_states_in_enum",
+      "passed": true
+    },
+    {
+      "detail": "接受风险处置 1 条均含理由/证据引用/风险等级",
+      "evidence": "036_verification.json",
+      "name": "accepted_risk_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "变更设计处置 1 条均绑定合法变更条目",
+      "evidence": "036_verification.json",
+      "name": "design_change_items_bound",
+      "passed": true
+    },
+    {
+      "detail": "1 条变更均有前后差异与逐行 diff",
+      "evidence": "036_change_log.jsonl",
+      "name": "design_change_before_after_diff",
+      "passed": true
+    },
+    {
+      "detail": "变更类别集合 ['variable']",
+      "evidence": "036_change_log.jsonl",
+      "name": "change_kinds_are_valid",
+      "passed": true
+    },
+    {
+      "detail": "3 条处置的决策人/日期/证据引用校验",
+      "evidence": "036_verification.json",
+      "name": "decision_metadata_complete",
+      "passed": true
+    },
+    {
+      "detail": "全部决策日期可由本地解析器还原为合法日历日期",
+      "evidence": "036_decisions.json",
+      "name": "all_decision_dates_parseable",
+      "passed": true
+    },
+    {
+      "detail": "一致性问题 0 条",
+      "evidence": "036_verification.json",
+      "name": "decision_consistency_no_issues",
+      "passed": true
+    },
+    {
+      "detail": "元数据问题 0 条",
+      "evidence": "036_verification.json",
+      "name": "decision_metadata_no_issues",
+      "passed": true
+    },
+    {
+      "detail": "影响面 BFS 深度可复算一致",
+      "evidence": "036_impact.json",
+      "name": "impact_bfs_depths_recompute",
+      "passed": true
+    },
+    {
+      "detail": "受影响节点 3 个",
+      "evidence": "036_impact.json",
+      "name": "impact_affected_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "最大传播深度 2 ≤ 配置上限 12",
+      "evidence": "036_impact.json",
+      "name": "impact_max_depth_bounded",
+      "passed": true
+    },
+    {
+      "detail": "环检测已执行；has_cycle=False，环路径数=0",
+      "evidence": "036_impact.json",
+      "name": "cycle_detection_performed_and_consistent",
+      "passed": true
+    },
+    {
+      "detail": "拓扑序覆盖 10/10 节点",
+      "evidence": "036_impact.json",
+      "name": "topological_order_covers_acyclic_graph",
+      "passed": true
+    },
+    {
+      "detail": "未映射变更目标 []",
+      "evidence": "036_impact.json",
+      "name": "change_targets_all_mapped",
+      "passed": true
+    },
+    {
+      "detail": "v1 基线指纹可由当前设计状态重算一致",
+      "evidence": "036_version.json",
+      "name": "version_fingerprint_recompute",
+      "passed": true
+    },
+    {
+      "detail": "变更日志 1 条哈希链逐条复核",
+      "evidence": "036_change_log.jsonl",
+      "name": "change_log_hash_chain_valid",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 读回 1 条，应等于 1",
+      "evidence": "036_change_log.jsonl",
+      "name": "change_log_jsonl_readback",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 3 应等于失败点数 3",
+      "evidence": "036_decision_matrix.csv",
+      "name": "decision_matrix_csv_row_count",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 中的数据集可完整往返还原",
+      "evidence": "036_decisions.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "主产物回写原始验收标准，便于人工复核",
+      "evidence": "036_design_v2.md",
+      "name": "markdown_contains_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "主产物声明数据来源 RESEARCHER_INPUT",
+      "evidence": "036_design_v2.md",
+      "name": "markdown_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物显式列出未覆盖失败点栏目",
+      "evidence": "036_design_v2.md",
+      "name": "markdown_lists_uncovered_failure_points",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 121/121 通过",
+      "evidence": "036_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "上游 035 可用性与交叉核对记录一致：True",
+      "evidence": "036_verification.json",
+      "name": "upstream_availability_recorded_honestly",
+      "passed": true
+    },
+    {
+      "detail": "主产物 036_design_v2.md 存在",
+      "evidence": "036_design_revision/outputs/036_design_v2.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 29 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_035']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:40+00:00",
+  "metrics": {
+    "base_fingerprint": "dc26e84468705daa8cca750bf0f42d94f18d07f4986e9087bb7e03c3d6e7f92e",
+    "change_item_count": 1,
+    "consistency_issue_count": 0,
+    "coverage_ratio": 1.0,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "036_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/036_input.json",
+        "rows": 1,
+        "sha256": "6cafa39e84057793f56535680235d1386e5d78efd708790017ac95d055eaab7a"
+      },
+      {
+        "name": "upstream_035",
+        "origin": "UPSTREAM_STEP_035",
+        "path": "035_failure_point_log/outputs/035_failures.jsonl",
+        "rows": 1,
+        "sha256": "d8689db3e3b0fa67f4d665b5b49a5d85bbf4e05b7c37d787e435ee8551194ca3"
+      }
+    ],
+    "decision_valid": true,
+    "disposition_count": 3,
+    "exactly_one_count": 3,
+    "failure_point_count": 3,
+    "final_fingerprint": "863544809404e0ffab57d48a507a2c1eadc9ad00a142c7828249393a292ff7e1",
+    "impact_affected_count": 3,
+    "impact_cycle_count": 0,
+    "impact_has_cycle": false,
+    "impact_max_depth": 2,
+    "impact_reachable_count": 4,
+    "metadata_issue_count": 0,
+    "mode": "real",
+    "orphan_count": 0,
+    "self_test_passed": 121,
+    "self_test_total": 121,
+    "state_counts": {
+      "accepted_risk": 1,
+      "design_change": 1,
+      "resolved": 1
+    },
+    "uncovered_count": 0,
+    "unmapped_target_count": 0,
+    "upstream_035_available": true,
+    "upstream_035_record_count": 7,
+    "version_from": "v1",
+    "version_to": "v2"
+  },
+  "mode": "real",
+  "note": "三态处置状态机、覆盖率、影响面传播与版本指纹均基于输入真实复算；程序不代写设计决策，不伪造上游产物",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "design_revision",
+  "started_at": "2026-12-27T04:37:40+00:00",
+  "step": 36
+}

@@ -1,0 +1,23 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料（synthetic=false），但不是新采集的实验数据：本输入由研究者（research_agent 代执行）为本课题第 030 步 power_analysis 录入，alpha/power/效应量/检验设计全部为 planning assumption（规划假设），不是实测数据、不是预实验结果、也不是从已验收上游反推的统计估计。血缘承接本课题真实上游：026（主指标 V04=搭接剪切粘接强度 kPa，9 变量 V01-V09）、027（预注册冻结 M01 主指标 tau_homo/tau_rac 及 M02/M03/M04，freeze_clean）、028（手性×取向×儿茶酚 5 条件单因子阶梯矩阵 C01-C05，total_sample_size=120，seed=20261118，C01(rac)→C02(homo) 单因子差 chirality 即 M01 主对比，各条件 24 例等分配）、029（自建实验数据源 DS01，9 变量↔9 字段一一对应）。分配比 1.0 取自 028 的等权重设计；每条件 24 例为 028 已验收设计参数。诚信披露一：026/027/028/029 的 SKILL.md 标注上游为『007 假设』，但 007 产物实际主题为『检索增强/RAG 事实性错误率』，与本课题无关；本步一律引用本课题 021-029 真实结论编号，不冒充 007。诚信披露二：027 产物自述其变量表交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false），未能与 026 变量表真实交叉核验；本步如实披露该血缘瑕疵，不代为美化。诚信披露三：本步 requires_human=true，任何确认/审批均为『研究者自审（research_agent 代执行，非导师本人）』，不构成真实导师确认或伦理委员会审批。结果解读：结论为由二分法反解的最小样本量；若所需每组样本量大于 028 的 24 例/条件，则说明以 d=0.5 规划时现有设计对该效应的功效不足，如实记录，不修改已验收的 028 输入或产物。",
+  "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响（030 功效分析：承接 027 主指标 M01 与 028 五条件 120 例设计）",
+  "alpha": 0.05,
+  "power": 0.8,
+  "sides": 2,
+  "allocation_ratio": 1.0,
+  "test_type": "two_sample_t",
+  "method": "exact_series",
+  "continuity_correction": false,
+  "effect": {
+    "kind": "d",
+    "source_kind": "domain_convention",
+    "source_ref": "PLAN030-COHEN-D-MEDIUM",
+    "source_detail": "规划假设（planning assumption，非实测数据）：采用 Cohen 中等效应约定 Cohen's d=0.5，用于 028 的 C01(rac) 与 C02(homo) 两独立条件在 026 主指标 V04 搭接剪切粘接强度(kPa) 上的双样本比较，对应 027 预注册冻结主指标 M01=tau_homo/tau_rac 的手性主效应方向。本课题尚无预实验或实测样本，故不采用 literature/pilot 来源，也不从 027 的示例代入值反推效应量；敏感性矩阵以 0.75/1.0/1.25 缩放覆盖 d=0.375~0.625 的不确定性。",
+    "value": 0.5
+  },
+  "sensitivity_alphas": [0.01, 0.05, 0.10],
+  "sensitivity_effect_scales": [0.75, 1.0, 1.25],
+  "curve_points": 12,
+  "note": "规划假设参数：alpha=0.05（双侧）、目标功效=0.80、Cohen's d=0.5、1:1 等分配、精确级数法。所有数值均为研究者录入的设计假设，程序仅据其真实反解最小样本量并逐条标注近似方法，不代写研究结论。"
+}

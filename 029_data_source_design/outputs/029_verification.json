@@ -1,0 +1,38 @@
+{
+  "data_origin": "RESEARCHER_INPUT",
+  "deduplication": {
+    "kept_count": 1,
+    "note": "疑似重复仅标记不删除，交人工核实",
+    "removed": []
+  },
+  "desensitization_issues": [],
+  "mapping_one_to_one": true,
+  "reliability_formula": "score = source_type_base + license_score + update_score + ethics_governance + verifiable_reference；上限合计 1.0",
+  "reliability_tiers": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "sampling_issues": [],
+  "synthetic_notice": "非合成材料，但不是已采集的真实实验数据：本数据源清单与采集协议由研究者（research_agent 代执行）依据 026 变量操作化、027 预注册指标、028 单因子阶梯条件矩阵，规划本课题『手性比例与方向对胶黏剂粘接强度的影响』所需数据的来源与采集方式。DS01 为自建实验测量来源（材料试片制备+力学测试+环境记录），不含人类受试与敏感数据；许可 internal-approved 为本研究组自建数据的内部受控标识，不冒充任何外部法务授权；本记录不构成已完成的法律或伦理审查。variables_026 的 9 个变量逐条对应 026 的 V01-V09，采集字段与变量在类型/单位/取值范围上一一对应。血缘承接 026/027/028（RESEARCHER_INPUT），不引用与本课题无关的 007 RAG 假设产物。",
+  "upstream_status": {
+    "step_026_variables": {
+      "available": true,
+      "file_count": 1,
+      "label": "026 变量表",
+      "note": "可选上游产物已定位并只读解析，用于交叉核对记录",
+      "step": 26,
+      "variable_count": 13
+    },
+    "step_028_conditions": {
+      "available": true,
+      "file_count": 1,
+      "label": "028 条件矩阵",
+      "note": "可选上游产物已定位并只读解析，用于交叉核对记录",
+      "step": 28,
+      "variable_count": 8
+    }
+  },
+  "verification_level": "本地规则与标识符级校验；许可证枚举与审批号格式合法不等于已完成法务/伦理委员会审批，最终确认保留给人工"
+}

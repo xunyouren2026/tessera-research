@@ -1,0 +1,506 @@
+{
+  "boundaries": {
+    "domain_scope": "英文生物医学摘要",
+    "exclusion": "不推广到非英文文献、全文正文与多智能体协作场景",
+    "task_scope": "科研智能体长文本生成任务",
+    "time_scope": "2020 至 2025 年"
+  },
+  "boundary": {
+    "boundary_hits": [
+      "在",
+      "中",
+      "年",
+      "至",
+      "任务",
+      "英文",
+      "场景",
+      "year_literal"
+    ],
+    "declared_scopes": {
+      "domain_scope": "英文生物医学摘要",
+      "exclusion": "不推广到非英文文献、全文正文与多智能体协作场景",
+      "task_scope": "科研智能体长文本生成任务",
+      "time_scope": "2020 至 2025 年"
+    },
+    "has_boundary": true,
+    "overreach_free": true,
+    "overreach_hits": [],
+    "score": 1.0
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "dataset_roundtrip": {
+    "boundaries": {
+      "domain_scope": "英文生物医学摘要",
+      "exclusion": "不推广到非英文文献、全文正文与多智能体协作场景",
+      "task_scope": "科研智能体长文本生成任务",
+      "time_scope": "2020 至 2025 年"
+    },
+    "boundary": {
+      "boundary_hits": [
+        "在",
+        "中",
+        "年",
+        "至",
+        "任务",
+        "英文",
+        "场景",
+        "year_literal"
+      ],
+      "declared_scopes": {
+        "domain_scope": "英文生物医学摘要",
+        "exclusion": "不推广到非英文文献、全文正文与多智能体协作场景",
+        "task_scope": "科研智能体长文本生成任务",
+        "time_scope": "2020 至 2025 年"
+      },
+      "has_boundary": true,
+      "overreach_free": true,
+      "overreach_hits": [],
+      "score": 1.0
+    },
+    "config": {
+      "falsifiability_threshold": 0.5,
+      "min_boundary_hits": 2,
+      "min_gap_overlap": 0.0,
+      "min_question_chars": 10,
+      "min_versions": 2
+    },
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "falsifiability": {
+      "blockers": [],
+      "comparable_condition": true,
+      "comparison_signals": [
+        "相较于",
+        "是否",
+        "改变"
+      ],
+      "falsifiable": true,
+      "interrogative": true,
+      "measurable_outcome": true,
+      "outcome_signals": [
+        "率",
+        "错误率"
+      ],
+      "overreach_free": true,
+      "score": 1.0,
+      "three_elements": true
+    },
+    "gap_alignment": {
+      "aligned": true,
+      "catalog_size": 5,
+      "exists": true,
+      "gap_id": "G01",
+      "gap_type": "unexplored",
+      "overlap": 0.189655,
+      "source": "upstream_005",
+      "statement": "针对科研智能体长文本生成的跨领域幻觉分布，尚缺统一评测基准"
+    },
+    "gap_catalog": [
+      {
+        "gap_id": "G01",
+        "gap_type": "unexplored",
+        "source": "upstream_005",
+        "statement": "针对科研智能体长文本生成的跨领域幻觉分布，尚缺统一评测基准"
+      },
+      {
+        "gap_id": "G02",
+        "gap_type": "flawed",
+        "source": "upstream_005",
+        "statement": "现有事实性度量依赖人工原子事实拆分，其主观性未被量化"
+      },
+      {
+        "gap_id": "G03",
+        "gap_type": "new_scenario",
+        "source": "upstream_005",
+        "statement": "多智能体协作产出的论断溯源协议尚未在新场景验证"
+      },
+      {
+        "gap_id": "G04",
+        "gap_type": "unexplored",
+        "source": "upstream_005",
+        "statement": "非英文文献的引文去重方法研究不足"
+      },
+      {
+        "gap_id": "G05",
+        "gap_type": "unexplored",
+        "source": "upstream_005",
+        "statement": "跨库检索结果的语义级去重缺乏公开可复现基线"
+      }
+    ],
+    "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+    "pico": {
+      "comparator": "无检索基线",
+      "intervention": "检索增强",
+      "outcome": "事实性错误率",
+      "population": "2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务",
+      "source": "structured",
+      "spans": [
+        {
+          "element": "population",
+          "end": 36,
+          "label": "人群/对象",
+          "matched": true,
+          "start": 2,
+          "value": "2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务"
+        },
+        {
+          "element": "intervention",
+          "end": 51,
+          "label": "干预或现象",
+          "matched": true,
+          "start": 47,
+          "value": "检索增强"
+        },
+        {
+          "element": "comparator",
+          "end": 46,
+          "label": "对照/比较条件",
+          "matched": true,
+          "start": 41,
+          "value": "无检索基线"
+        },
+        {
+          "element": "outcome",
+          "end": 62,
+          "label": "结局",
+          "matched": true,
+          "start": 56,
+          "value": "事实性错误率"
+        }
+      ],
+      "variables": [
+        {
+          "levels": [
+            "检索增强",
+            "无检索基线"
+          ],
+          "measure": "",
+          "name": "检索条件",
+          "role": "independent",
+          "unit": ""
+        },
+        {
+          "levels": [],
+          "measure": "错误论断数 / 论断总数",
+          "name": "事实性错误率",
+          "role": "dependent",
+          "unit": "百分比"
+        }
+      ]
+    },
+    "project_title": "科研智能体可验证流程（合成自检材料）",
+    "question_text": "在 2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务中，相较于无检索基线，检索增强是否会改变事实性错误率？",
+    "synthetic": true,
+    "target_gap_id": "G01",
+    "versions": [
+      {
+        "change_note": "初始宽泛问题",
+        "content_hash": "b7c89cf56ea87d40e0497088c2b4ff3310b4902d1bfb05e4a968e1112a8a6bce",
+        "created_at": "2026-01-05T09:00:00Z",
+        "parent_id": "",
+        "position": 1,
+        "text": "检索增强能否提升科研智能体的可信度？",
+        "token_diff": [],
+        "version_id": "v1"
+      },
+      {
+        "change_note": "加入对象、比较条件与可测量结局",
+        "content_hash": "419face4775c51505ae34682683b02c3fe0c0541ceed0afde49fc90e9e8a7c72",
+        "created_at": "2026-01-08T09:00:00Z",
+        "parent_id": "v1",
+        "position": 2,
+        "text": "在英文摘要的科研智能体生成中，检索增强是否改变事实性错误率？",
+        "token_diff": [
+          "+事",
+          "+变",
+          "+实",
+          "+性",
+          "+成",
+          "+摘",
+          "+改",
+          "+文",
+          "+是",
+          "+率",
+          "+生",
+          "+英",
+          "+要",
+          "+误",
+          "+错",
+          "-信",
+          "-升",
+          "-可",
+          "-度",
+          "-提",
+          "-能"
+        ],
+        "version_id": "v2"
+      },
+      {
+        "change_note": "收窄为可证伪、有边界的唯一主问题",
+        "content_hash": "83aa37b746bc3c54fc8d9919ba61e54c9f00861b41bb73bb457b19ef76cc4ebd",
+        "created_at": "2026-12-27T04:56:22+00:00",
+        "parent_id": "v2",
+        "position": 3,
+        "text": "在 2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务中，相较于无检索基线，检索增强是否会改变事实性错误率？",
+        "token_diff": [
+          "+2020",
+          "+2025",
+          "+于",
+          "+任",
+          "+会",
+          "+务",
+          "+医",
+          "+基",
+          "+学",
+          "+年",
+          "+文",
+          "+无",
+          "+本",
+          "+检",
+          "+物",
+          "+生",
+          "+相",
+          "+索",
+          "+线",
+          "+至",
+          "+较",
+          "+长"
+        ],
+        "version_id": "v_current"
+      }
+    ]
+  },
+  "falsifiability": {
+    "blockers": [],
+    "comparable_condition": true,
+    "comparison_signals": [
+      "相较于",
+      "是否",
+      "改变"
+    ],
+    "falsifiable": true,
+    "interrogative": true,
+    "measurable_outcome": true,
+    "outcome_signals": [
+      "率",
+      "错误率"
+    ],
+    "overreach_free": true,
+    "score": 1.0,
+    "three_elements": true
+  },
+  "gap_alignment": {
+    "aligned": true,
+    "catalog_size": 5,
+    "exists": true,
+    "gap_id": "G01",
+    "gap_type": "unexplored",
+    "overlap": 0.189655,
+    "source": "upstream_005",
+    "statement": "针对科研智能体长文本生成的跨领域幻觉分布，尚缺统一评测基准"
+  },
+  "gap_catalog": [
+    {
+      "gap_id": "G01",
+      "gap_type": "unexplored",
+      "source": "upstream_005",
+      "statement": "针对科研智能体长文本生成的跨领域幻觉分布，尚缺统一评测基准"
+    },
+    {
+      "gap_id": "G02",
+      "gap_type": "flawed",
+      "source": "upstream_005",
+      "statement": "现有事实性度量依赖人工原子事实拆分，其主观性未被量化"
+    },
+    {
+      "gap_id": "G03",
+      "gap_type": "new_scenario",
+      "source": "upstream_005",
+      "statement": "多智能体协作产出的论断溯源协议尚未在新场景验证"
+    },
+    {
+      "gap_id": "G04",
+      "gap_type": "unexplored",
+      "source": "upstream_005",
+      "statement": "非英文文献的引文去重方法研究不足"
+    },
+    {
+      "gap_id": "G05",
+      "gap_type": "unexplored",
+      "source": "upstream_005",
+      "statement": "跨库检索结果的语义级去重缺乏公开可复现基线"
+    }
+  ],
+  "generated_at": "2026-12-27T04:56:22+00:00",
+  "metrics": {
+    "boundary_hit_count": 8,
+    "boundary_score": 1.0,
+    "falsifiability_score": 1.0,
+    "gap_overlap": 0.189655,
+    "overreach_hit_count": 0,
+    "pico_present_count": 4,
+    "pico_required_present": true,
+    "question_char_length": 63,
+    "question_token_count": 47,
+    "variable_count": 2,
+    "version_count": 3
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "pico": {
+    "comparator": "无检索基线",
+    "intervention": "检索增强",
+    "outcome": "事实性错误率",
+    "population": "2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务",
+    "source": "structured",
+    "spans": [
+      {
+        "element": "population",
+        "end": 36,
+        "label": "人群/对象",
+        "matched": true,
+        "start": 2,
+        "value": "2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务"
+      },
+      {
+        "element": "intervention",
+        "end": 51,
+        "label": "干预或现象",
+        "matched": true,
+        "start": 47,
+        "value": "检索增强"
+      },
+      {
+        "element": "comparator",
+        "end": 46,
+        "label": "对照/比较条件",
+        "matched": true,
+        "start": 41,
+        "value": "无检索基线"
+      },
+      {
+        "element": "outcome",
+        "end": 62,
+        "label": "结局",
+        "matched": true,
+        "start": 56,
+        "value": "事实性错误率"
+      }
+    ],
+    "variables": [
+      {
+        "levels": [
+          "检索增强",
+          "无检索基线"
+        ],
+        "measure": "",
+        "name": "检索条件",
+        "role": "independent",
+        "unit": ""
+      },
+      {
+        "levels": [],
+        "measure": "错误论断数 / 论断总数",
+        "name": "事实性错误率",
+        "role": "dependent",
+        "unit": "百分比"
+      }
+    ]
+  },
+  "pico_completeness": {
+    "missing_required": [],
+    "present_count": 4,
+    "present_roles": [
+      "population",
+      "intervention",
+      "comparator",
+      "outcome"
+    ],
+    "required_present": true
+  },
+  "project_title": "科研智能体可验证流程（合成自检材料）",
+  "question_text": "在 2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务中，相较于无检索基线，检索增强是否会改变事实性错误率？",
+  "schema_issues": [],
+  "slug": "research_question",
+  "spec_acceptance": "问题含人群/对象、干预或现象、结局三要素；可证伪；边界明确不含无限外推",
+  "spec_duty": "收窄成一句可证伪、有边界的研究问题",
+  "step": 6,
+  "synthetic": true,
+  "target_gap_id": "G01",
+  "version_problems": [],
+  "versions": [
+    {
+      "change_note": "初始宽泛问题",
+      "content_hash": "b7c89cf56ea87d40e0497088c2b4ff3310b4902d1bfb05e4a968e1112a8a6bce",
+      "created_at": "2026-01-05T09:00:00Z",
+      "parent_id": "",
+      "position": 1,
+      "text": "检索增强能否提升科研智能体的可信度？",
+      "token_diff": [],
+      "version_id": "v1"
+    },
+    {
+      "change_note": "加入对象、比较条件与可测量结局",
+      "content_hash": "419face4775c51505ae34682683b02c3fe0c0541ceed0afde49fc90e9e8a7c72",
+      "created_at": "2026-01-08T09:00:00Z",
+      "parent_id": "v1",
+      "position": 2,
+      "text": "在英文摘要的科研智能体生成中，检索增强是否改变事实性错误率？",
+      "token_diff": [
+        "+事",
+        "+变",
+        "+实",
+        "+性",
+        "+成",
+        "+摘",
+        "+改",
+        "+文",
+        "+是",
+        "+率",
+        "+生",
+        "+英",
+        "+要",
+        "+误",
+        "+错",
+        "-信",
+        "-升",
+        "-可",
+        "-度",
+        "-提",
+        "-能"
+      ],
+      "version_id": "v2"
+    },
+    {
+      "change_note": "收窄为可证伪、有边界的唯一主问题",
+      "content_hash": "83aa37b746bc3c54fc8d9919ba61e54c9f00861b41bb73bb457b19ef76cc4ebd",
+      "created_at": "2026-12-27T04:56:22+00:00",
+      "parent_id": "v2",
+      "position": 3,
+      "text": "在 2020 至 2025 年英文生物医学摘要的科研智能体长文本生成任务中，相较于无检索基线，检索增强是否会改变事实性错误率？",
+      "token_diff": [
+        "+2020",
+        "+2025",
+        "+于",
+        "+任",
+        "+会",
+        "+务",
+        "+医",
+        "+基",
+        "+学",
+        "+年",
+        "+文",
+        "+无",
+        "+本",
+        "+检",
+        "+物",
+        "+生",
+        "+相",
+        "+索",
+        "+线",
+        "+至",
+        "+较",
+        "+长"
+      ],
+      "version_id": "v_current"
+    }
+  ]
+}

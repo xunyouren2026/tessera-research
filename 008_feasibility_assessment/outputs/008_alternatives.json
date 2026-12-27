@@ -1,0 +1,110 @@
+{
+  "all_high_risk_closed": true,
+  "alternatives": [
+    {
+      "alternative_id": "AL1",
+      "closes": true,
+      "description": "改用分层抽样并引入主动学习优先标注高信息样本",
+      "impact_reduction": 0.5,
+      "likelihood_reduction": 0.6,
+      "note": "降低招募规模需求与影响",
+      "residual_impact": 2,
+      "residual_likelihood": 2,
+      "residual_score": 4,
+      "risk_id": "RK1"
+    },
+    {
+      "alternative_id": "AL2",
+      "closes": true,
+      "description": "与协作方共享去标识化后的公开评测子集",
+      "impact_reduction": 0.3,
+      "likelihood_reduction": 0.4,
+      "note": "作为二级补充路径",
+      "residual_impact": 3,
+      "residual_likelihood": 2,
+      "residual_score": 6,
+      "risk_id": "RK1"
+    },
+    {
+      "alternative_id": "AL3",
+      "closes": true,
+      "description": "提前提交伦理审查并采用数据最小化与本地化处理",
+      "impact_reduction": 0.6,
+      "likelihood_reduction": 0.5,
+      "note": "缩短审查周期",
+      "residual_impact": 2,
+      "residual_likelihood": 2,
+      "residual_score": 4,
+      "risk_id": "RK2"
+    },
+    {
+      "alternative_id": "AL4",
+      "closes": true,
+      "description": "冻结检索库快照并记录内容哈希",
+      "impact_reduction": 0.5,
+      "likelihood_reduction": 0.5,
+      "note": "消除版本漂移",
+      "residual_impact": 2,
+      "residual_likelihood": 2,
+      "residual_score": 4,
+      "risk_id": "RK3"
+    },
+    {
+      "alternative_id": "AL5",
+      "closes": true,
+      "description": "切换为小批量梯度累积并预约低峰算力窗口",
+      "impact_reduction": 0.5,
+      "likelihood_reduction": 0.5,
+      "note": "降低算力峰值需求",
+      "residual_impact": 2,
+      "residual_likelihood": 1,
+      "residual_score": 2,
+      "risk_id": "RK4"
+    },
+    {
+      "alternative_id": "AL6",
+      "closes": true,
+      "description": "增加第三标注员仲裁并修订标注手册",
+      "impact_reduction": 0.4,
+      "likelihood_reduction": 0.4,
+      "note": "提升一致性",
+      "residual_impact": 1,
+      "residual_likelihood": 2,
+      "residual_score": 2,
+      "risk_id": "RK6"
+    }
+  ],
+  "closures": [
+    {
+      "alternative_ids": [
+        "AL1",
+        "AL2"
+      ],
+      "best_residual_score": 4,
+      "closed": true,
+      "level": "critical",
+      "original_score": 16,
+      "risk_id": "RK1"
+    },
+    {
+      "alternative_ids": [
+        "AL3"
+      ],
+      "best_residual_score": 4,
+      "closed": true,
+      "level": "critical",
+      "original_score": 15,
+      "risk_id": "RK2"
+    },
+    {
+      "alternative_ids": [
+        "AL5"
+      ],
+      "best_residual_score": 2,
+      "closed": true,
+      "level": "high",
+      "original_score": 10,
+      "risk_id": "RK4"
+    }
+  ]
+}

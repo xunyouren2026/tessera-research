@@ -1,0 +1,152 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "文献聚类与主题归纳自检语料",
+  "reference_date": "2026-01-15",
+  "config": {
+    "k": 3,
+    "seed": 20261115,
+    "max_iter": 100,
+    "tol": 1e-06,
+    "top_keywords": 6,
+    "top_representatives": 2,
+    "outlier_silhouette_threshold": 0.0,
+    "idf_smooth": true,
+    "min_docs": 6,
+    "min_token_len": 2
+  },
+  "documents": [
+    {
+      "doc_id": "P01",
+      "title": "Citation graph clustering for duplicate detection",
+      "abstract": "We study citation graph clustering to detect duplicate scholarly records. A graph partitioning method groups bibliographic coupling networks and merges near-identical references.",
+      "keywords": ["citation graph", "duplicate detection", "graph clustering"],
+      "problem_type": "文献判重",
+      "method_type": "图算法",
+      "year": 2021,
+      "source": "synthetic-corpus-A",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P02",
+      "title": "Graph-based deduplication of scholarly records",
+      "abstract": "A graph based deduplication pipeline links citation edges and applies spectral clustering on bibliographic coupling networks to collapse duplicate records.",
+      "keywords": ["deduplication", "graph", "citation network"],
+      "problem_type": "文献判重",
+      "method_type": "图算法",
+      "year": 2022,
+      "source": "synthetic-corpus-A",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P03",
+      "title": "重复文献的引文网络识别方法",
+      "abstract": "本文提出基于引文网络的重复文献识别方法，利用图聚类对书目耦合网络进行划分，合并近似相同的参考文献记录。",
+      "keywords": ["引文网络", "图聚类", "文献去重"],
+      "problem_type": "文献判重",
+      "method_type": "图算法",
+      "year": 2020,
+      "source": "synthetic-corpus-A",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P04",
+      "title": "Spectral clustering on bibliographic coupling networks",
+      "abstract": "Spectral clustering is applied to bibliographic coupling graphs for record linkage and duplicate detection across large citation databases.",
+      "keywords": ["spectral clustering", "bibliographic coupling", "record linkage"],
+      "problem_type": "文献判重",
+      "method_type": "图算法",
+      "year": 2023,
+      "source": "synthetic-corpus-A",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P05",
+      "title": "Statistical calibration of language model factuality",
+      "abstract": "We calibrate language model factuality using hypothesis testing and bootstrap confidence intervals, measuring hallucination rates with statistical significance tests.",
+      "keywords": ["statistical test", "calibration", "hypothesis testing"],
+      "problem_type": "幻觉检测",
+      "method_type": "统计检验",
+      "year": 2022,
+      "source": "synthetic-corpus-B",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P06",
+      "title": "Hypothesis testing for hallucination detection in generated text",
+      "abstract": "A hypothesis testing framework detects hallucination in generated text, using bootstrap resampling and confidence intervals to quantify claim verification error.",
+      "keywords": ["hallucination detection", "hypothesis test", "bootstrap"],
+      "problem_type": "幻觉检测",
+      "method_type": "统计检验",
+      "year": 2021,
+      "source": "synthetic-corpus-B",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P07",
+      "title": "大模型事实性幻觉的显著性检验",
+      "abstract": "针对大模型生成文本的事实性幻觉，采用显著性检验与自助法置信区间评估声明核验的错误率，给出统计校准流程。",
+      "keywords": ["显著性检验", "统计校准", "置信区间"],
+      "problem_type": "幻觉检测",
+      "method_type": "统计检验",
+      "year": 2023,
+      "source": "synthetic-corpus-B",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P08",
+      "title": "Bootstrap confidence intervals for claim verification accuracy",
+      "abstract": "Bootstrap confidence intervals are constructed for claim verification accuracy, applying statistical calibration to reduce hallucination in generated summaries.",
+      "keywords": ["bootstrap confidence", "statistical calibration", "claim verification"],
+      "problem_type": "幻觉检测",
+      "method_type": "统计检验",
+      "year": 2020,
+      "source": "synthetic-corpus-B",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P09",
+      "title": "Systematic review and meta-analysis of automated screening",
+      "abstract": "A systematic review and meta-analysis of automated screening tools synthesizes evidence across studies following PRISMA guided study selection and evidence synthesis.",
+      "keywords": ["systematic review", "meta-analysis", "evidence synthesis"],
+      "problem_type": "证据综合",
+      "method_type": "系统综述",
+      "year": 2021,
+      "source": "synthetic-corpus-C",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P10",
+      "title": "Evidence synthesis with PRISMA guided study selection",
+      "abstract": "Evidence synthesis is performed with PRISMA guided study selection, combining meta-analysis and systematic review of automated literature screening tools.",
+      "keywords": ["evidence synthesis", "PRISMA", "study selection"],
+      "problem_type": "证据综合",
+      "method_type": "系统综述",
+      "year": 2022,
+      "source": "synthetic-corpus-C",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P11",
+      "title": "自动化筛查的系统综述与证据合并",
+      "abstract": "对自动化文献筛查工具开展系统综述，采用 PRISMA 研究选择流程进行证据合并与荟萃分析，汇总多项研究的证据综合结论。",
+      "keywords": ["系统综述", "证据合并", "荟萃分析"],
+      "problem_type": "证据综合",
+      "method_type": "系统综述",
+      "year": 2023,
+      "source": "synthetic-corpus-C",
+      "note": "合成语料，仅用于验证代码路径"
+    },
+    {
+      "doc_id": "P12",
+      "title": "Meta-analysis of literature screening tools",
+      "abstract": "A meta-analysis of literature screening tools pools effect estimates across a systematic review, providing evidence synthesis for automated study selection.",
+      "keywords": ["meta-analysis", "systematic review", "literature screening"],
+      "problem_type": "证据综合",
+      "method_type": "系统综述",
+      "year": 2020,
+      "source": "synthetic-corpus-C",
+      "note": "合成语料，仅用于验证代码路径"
+    }
+  ]
+}

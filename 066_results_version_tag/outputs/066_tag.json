@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "result",
+    "environment",
+    "code"
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "evaluation": {
+    "allowed": true,
+    "expected_count": 5,
+    "fingerprint_ok": true,
+    "integrity_issue_count": 0,
+    "repro_ok": true,
+    "semver_ok": true,
+    "tag_unique": true,
+    "verified_count": 5,
+    "worktree_state": "clean"
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "semantic_version_string": "1.0.0",
+  "slug": "results_version_tag",
+  "spec_acceptance": "结果+环境+代码同标签；标签说明写清复现命令",
+  "spec_duty": "提交结果，打标签 v1.0-results",
+  "step": 66,
+  "tag": {
+    "code_files": [
+      {
+        "note": "分析流水线代码登记项",
+        "path": "selftest_inputs/066_registered/code_pipeline.py",
+        "role": "code",
+        "sha256": "dd23fad0d1e5ebfccb2b7bbfa35d7a6a099dd4207f9f6bd75fa208db4fcf7a9f"
+      },
+      {
+        "note": "配置代码登记项",
+        "path": "selftest_inputs/066_registered/code_config.py",
+        "role": "code",
+        "sha256": "a5c3121093cd37e13ffe3105d1f0906a3b51099b47185b9c0833b502111e3c76"
+      }
+    ],
+    "created_at": "2026-11-15T00:00:00Z",
+    "description": "把结果集、运行环境快照与分析代码统一登记在同一标签下，并写明复现命令",
+    "environment": {
+      "captured_at": "2026-11-15T00:00:00Z",
+      "note": "运行环境快照引用",
+      "sha256": "eb6f7b14da0117aa4973d64ef0e385755440142d0c7ab645bc85b8e13fd66334",
+      "snapshot_ref": "selftest_inputs/066_registered/environment_snapshot.txt",
+      "toolchain": {
+        "os": "Windows 10 Education",
+        "platform": "win32",
+        "python": "3.13.12"
+      }
+    },
+    "fingerprint": "130755da867074c80960fb05f1e631211bc81dfb4245f7741f5bd54545f9b836",
+    "previous_tags": [
+      "v0.9-results",
+      "v0.8-baseline",
+      "v0.7-draft"
+    ],
+    "repro": {
+      "command": "python -m research_agent run 66 --selftest && cat 066_results_version_tag/outputs/066_tag.txt",
+      "expected_artifacts": [
+        "066_tag.txt",
+        "066_tag.json",
+        "066_manifest.jsonl"
+      ],
+      "note": "运行本步后复核主产物与三类清单登记",
+      "parameters": {
+        "mode": "selftest",
+        "seed": 20261115,
+        "step": 66
+      },
+      "working_dir": "/e/research_project"
+    },
+    "result_files": [
+      {
+        "note": "结果指标登记项",
+        "path": "selftest_inputs/066_registered/result_metrics.txt",
+        "role": "result",
+        "sha256": "71392abff8bddfa93bf94778faa6233f5df4ab434229ad01f66f9afd0488afda"
+      },
+      {
+        "note": "结果摘要登记项",
+        "path": "selftest_inputs/066_registered/result_summary.txt",
+        "role": "result",
+        "sha256": "876506c9f094b90d2f5e7b34bb700c32a2b17f829bb160c35733f5b92f990640"
+      }
+    ],
+    "tag_name": "v1.0-results",
+    "version": {
+      "build": "",
+      "major": 1,
+      "minor": 0,
+      "patch": 0,
+      "prerelease": ""
+    }
+  }
+}

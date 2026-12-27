@@ -1,0 +1,3449 @@
+{
+  "cases": [
+    {
+      "actual": "structured_extraction",
+      "expected": "structured_extraction",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "019_extractions.json",
+      "expected": "019_extractions.json",
+      "name": "artifact_rel_from_spec",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "artifact_rel_is_json",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": "未报告",
+      "expected": "未报告",
+      "name": "missing_token",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "six_core_columns_count",
+      "passed": true
+    },
+    {
+      "actual": "1.2.0",
+      "expected": "1.2.0",
+      "name": "schema_version",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "name": "semver_parse",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "semver_parse_invalid",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "semver_compare_less",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "semver_compare_equal",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "semver_compare_greater",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "semver_compare_raises",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_whitespace_tab",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": [
+        "随",
+        "机",
+        "rct",
+        "64"
+      ],
+      "expected": [
+        "随",
+        "机",
+        "rct",
+        "64"
+      ],
+      "name": "tokenize_cjk_mix",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_cjk_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_cjk_false",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "e71fa2190541574b",
+      "expected": "e71fa2190541574b",
+      "name": "fnv1a_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fnv1a_differs",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bigram_dice_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "bigram_dice_disjoint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contains_cjk_yes",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "contains_cjk_no",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 1200.0,
+      "expected": 1200.0,
+      "name": "clean_number_thousands",
+      "passed": true
+    },
+    {
+      "actual": 150.0,
+      "expected": 150.0,
+      "name": "clean_number_scientific",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "clean_number_invalid",
+      "passed": true
+    },
+    {
+      "actual": [
+        12.5,
+        "mg"
+      ],
+      "expected": [
+        12.5,
+        "mg"
+      ],
+      "name": "parse_number_with_unit_mass",
+      "passed": true
+    },
+    {
+      "actual": [
+        36.0,
+        "%"
+      ],
+      "expected": [
+        36.0,
+        "%"
+      ],
+      "name": "parse_number_with_unit_percent",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.35,
+        ""
+      ],
+      "expected": [
+        0.35,
+        ""
+      ],
+      "name": "parse_number_with_unit_bare",
+      "passed": true
+    },
+    {
+      "actual": [
+        6.0,
+        "weeks"
+      ],
+      "expected": [
+        6.0,
+        "weeks"
+      ],
+      "name": "parse_number_with_unit_weeks",
+      "passed": true
+    },
+    {
+      "actual": "ug",
+      "expected": "ug",
+      "name": "canonical_unit_alias",
+      "passed": true
+    },
+    {
+      "actual": "time",
+      "expected": "time",
+      "name": "dimension_of_weeks",
+      "passed": true
+    },
+    {
+      "actual": "mass",
+      "expected": "mass",
+      "name": "dimension_of_mg",
+      "passed": true
+    },
+    {
+      "actual": "proportion",
+      "expected": "proportion",
+      "name": "dimension_of_percent",
+      "passed": true
+    },
+    {
+      "actual": [
+        42.0,
+        "day"
+      ],
+      "expected": [
+        42.0,
+        "day"
+      ],
+      "name": "normalize_weeks_to_days",
+      "passed": true
+    },
+    {
+      "actual": [
+        1500.0,
+        "mg"
+      ],
+      "expected": [
+        1500.0,
+        "mg"
+      ],
+      "name": "normalize_gram_to_mg",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.36,
+        "fraction"
+      ],
+      "expected": [
+        0.36,
+        "fraction"
+      ],
+      "name": "normalize_percent_to_fraction",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.5,
+        "fraction"
+      ],
+      "expected": [
+        0.5,
+        "fraction"
+      ],
+      "name": "normalize_permille_to_fraction",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "normalize_unknown_unit",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "safe_mean",
+      "passed": true
+    },
+    {
+      "actual": 1.118033988749895,
+      "expected": 1.118033988749895,
+      "name": "safe_sd",
+      "passed": true
+    },
+    {
+      "actual": 0.447213595499958,
+      "expected": 0.447213595499958,
+      "name": "coefficient_of_variation",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "quantile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "quantile_q1",
+      "passed": true
+    },
+    {
+      "actual": 3.25,
+      "expected": 3.25,
+      "name": "quantile_q3",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "iqr_outlier_last",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "iqr_outlier_first",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_locator_page",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_locator_paragraph",
+      "passed": true
+    },
+    {
+      "actual": "Table 2",
+      "expected": "Table 2",
+      "name": "parse_locator_table",
+      "passed": true
+    },
+    {
+      "actual": "methods",
+      "expected": "methods",
+      "name": "parse_locator_section",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_locator_cn",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "parse_locator_empty_position",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "build_source_index_count",
+      "passed": true
+    },
+    {
+      "actual": 53,
+      "expected": 53,
+      "name": "build_source_index_start",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "segment_for_offset_first",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "segment_for_offset_second",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "find_quote_verbatim",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "find_quote_verbatim_absent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "find_quote_normalized_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "verbatim",
+      "expected": "verbatim",
+      "name": "locate_quote_verbatim",
+      "passed": true
+    },
+    {
+      "actual": "normalized",
+      "expected": "normalized",
+      "name": "locate_quote_normalized",
+      "passed": true
+    },
+    {
+      "actual": [
+        "not_found",
+        -1
+      ],
+      "expected": [
+        "not_found",
+        -1
+      ],
+      "name": "locate_quote_forged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_quote_real_pass",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_quote_real_offset_positive",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_quote_forged_fail",
+      "passed": true
+    },
+    {
+      "actual": "not_found",
+      "expected": "not_found",
+      "name": "verify_quote_forged_level",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "locator_consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "locator_consistency_notes_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "locator_consistency_mismatch",
+      "passed": true
+    },
+    {
+      "actual": 120,
+      "expected": 120,
+      "name": "parse_field_count",
+      "passed": true
+    },
+    {
+      "actual": 120.0,
+      "expected": 120.0,
+      "name": "parse_field_count_normalized",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "parse_field_enum_good_issues",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_field_enum_bad_issues",
+      "passed": true
+    },
+    {
+      "actual": 0.36,
+      "expected": 0.36,
+      "name": "parse_field_proportion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_field_proportion_out_of_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_field_missing_marker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_field_missing_unit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_field_wrong_dimension",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "build_form_field_count",
+      "passed": true
+    },
+    {
+      "actual": "1.2.0",
+      "expected": "1.2.0",
+      "name": "build_form_version",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "build_form_columns",
+      "passed": true
+    },
+    {
+      "actual": "b6dab3ad611705b69fcda4c2cb6a3d0f7a046bd759771a63d066575630f7586a",
+      "expected": "b6dab3ad611705b69fcda4c2cb6a3d0f7a046bd759771a63d066575630f7586a",
+      "name": "form_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "form_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_form_bad_version_raises",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "reviewer_independence_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "reviewer_independence_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "form_version_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "form_version_future_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_state_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "review_state_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_allowed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_blocked",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "selftest_dataset_no_errors",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "selftest_dataset_field_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "selftest_dataset_columns",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "missing_total_cells",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missing_cells",
+      "passed": true
+    },
+    {
+      "actual": 0.0625,
+      "expected": 0.0625,
+      "name": "missing_rate",
+      "passed": true
+    },
+    {
+      "actual": "未报告",
+      "expected": "未报告",
+      "name": "missing_token_applied",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": "sample_size",
+      "expected": "sample_size",
+      "name": "conflict_field",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conflict_keeps_both",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conflict_not_equal",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "consistency_value_count",
+      "passed": true
+    },
+    {
+      "actual": 120.0,
+      "expected": 120.0,
+      "name": "consistency_mean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "consistency_dimension",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "matrix_row_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "six_column_row_count",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "six_column_keys",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "locator_row_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "record_summary_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "self_test_payload_passed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_quote_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_verbatim_level",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_record_id",
+      "passed": true
+    },
+    {
+      "actual": {
+        "locator_raw": "",
+        "page": 3,
+        "paragraph": 1,
+        "quote": "randomly allocated",
+        "section": "methods",
+        "section_index": 0,
+        "table": "Table 2"
+      },
+      "expected": {
+        "locator_raw": "",
+        "page": 3,
+        "paragraph": 1,
+        "quote": "randomly allocated",
+        "section": "methods",
+        "section_index": 0,
+        "table": "Table 2"
+      },
+      "name": "roundtrip_sourcelocator",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allowed_values": [],
+        "column": "数据/样本",
+        "core": true,
+        "dtype": "count",
+        "label": "样本量",
+        "max_value": null,
+        "min_value": 1.0,
+        "name": "sample_size",
+        "required": true,
+        "unit_required": false
+      },
+      "expected": {
+        "allowed_values": [],
+        "column": "数据/样本",
+        "core": true,
+        "dtype": "count",
+        "label": "样本量",
+        "max_value": null,
+        "min_value": 1.0,
+        "name": "sample_size",
+        "required": true,
+        "unit_required": false
+      },
+      "name": "roundtrip_fieldspec",
+      "passed": true
+    },
+    {
+      "actual": {
+        "base_unit": "fraction",
+        "column": "结果",
+        "dimension": "proportion",
+        "dtype": "proportion",
+        "locator_consistent": true,
+        "missing": false,
+        "missing_token": "",
+        "name": "effect_estimate",
+        "normalized_value": 0.36,
+        "present": true,
+        "quote_char_offset": 69,
+        "quote_match_level": "verbatim",
+        "quote_verified": true,
+        "raw_value": "36%",
+        "source": {
+          "locator_raw": "Results p.5 para1",
+          "page": 5,
+          "paragraph": 1,
+          "quote": "response rate was 36%",
+          "section": "results",
+          "section_index": 1,
+          "table": ""
+        },
+        "unit": "%",
+        "validation_issues": [],
+        "value": 36.0
+      },
+      "expected": {
+        "base_unit": "fraction",
+        "column": "结果",
+        "dimension": "proportion",
+        "dtype": "proportion",
+        "locator_consistent": true,
+        "missing": false,
+        "missing_token": "",
+        "name": "effect_estimate",
+        "normalized_value": 0.36,
+        "present": true,
+        "quote_char_offset": 69,
+        "quote_match_level": "verbatim",
+        "quote_verified": true,
+        "raw_value": "36%",
+        "source": {
+          "locator_raw": "Results p.5 para1",
+          "page": 5,
+          "paragraph": 1,
+          "quote": "response rate was 36%",
+          "section": "results",
+          "section_index": 1,
+          "table": ""
+        },
+        "unit": "%",
+        "validation_issues": [],
+        "value": 36.0
+      },
+      "name": "roundtrip_extractedfield",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternate_extraction": {
+          "sample_size": "118"
+        },
+        "doi": "10.1234/selftest.019",
+        "extractor": "extractor_A",
+        "fields": [
+          {
+            "base_unit": "",
+            "column": "问题",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "research_question",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 33,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Does allocation change response",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "randomly allocated to two arms",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Does allocation change response"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "enum",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "study_design",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 33,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "rct",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "randomly allocated",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "rct"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "methods",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 0,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Random allocation",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "A total of 120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Random allocation"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "intervention",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 33,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Structured checklist",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "randomly allocated to two arms",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Structured checklist"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "comparator",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 55,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Standard care",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "two arms",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Standard care"
+          },
+          {
+            "base_unit": "",
+            "column": "数据/样本",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "population",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 11,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Adults in two arms",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Adults in two arms"
+          },
+          {
+            "base_unit": "count",
+            "column": "数据/样本",
+            "dimension": "count",
+            "dtype": "count",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "sample_size",
+            "normalized_value": 120.0,
+            "present": true,
+            "quote_char_offset": 11,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "120",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": 120
+          },
+          {
+            "base_unit": "fraction",
+            "column": "数据/样本",
+            "dimension": "proportion",
+            "dtype": "proportion",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "percent_female",
+            "normalized_value": 0.45,
+            "present": true,
+            "quote_char_offset": 11,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "45%",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "%",
+            "validation_issues": [],
+            "value": 45.0
+          },
+          {
+            "base_unit": "",
+            "column": "指标",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "outcome_measures",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 69,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Response rate",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "response rate was 36%",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Response rate"
+          },
+          {
+            "base_unit": "",
+            "column": "结果",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "results",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 87,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Response differed between arms",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "36% in the intervention arm",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Response differed between arms"
+          },
+          {
+            "base_unit": "fraction",
+            "column": "结果",
+            "dimension": "proportion",
+            "dtype": "proportion",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "effect_estimate",
+            "normalized_value": 0.36,
+            "present": true,
+            "quote_char_offset": 69,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "36%",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "response rate was 36%",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "%",
+            "validation_issues": [],
+            "value": 36.0
+          },
+          {
+            "base_unit": "fraction",
+            "column": "结果",
+            "dimension": "proportion",
+            "dtype": "proportion",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "adherence_rate",
+            "normalized_value": 0.9,
+            "present": true,
+            "quote_char_offset": 87,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "90%",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "36% in the intervention arm",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "%",
+            "validation_issues": [],
+            "value": 90.0
+          },
+          {
+            "base_unit": "day",
+            "column": "方法",
+            "dimension": "time",
+            "dtype": "time",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "follow_up",
+            "normalized_value": 42.0,
+            "present": true,
+            "quote_char_offset": 120,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "6 weeks",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "follow-up duration was 6 weeks",
+              "section": "discussion",
+              "section_index": 2,
+              "table": ""
+            },
+            "unit": "weeks",
+            "validation_issues": [],
+            "value": 6.0
+          },
+          {
+            "base_unit": "mg",
+            "column": "方法",
+            "dimension": "mass",
+            "dtype": "mass",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "dose",
+            "normalized_value": 500.0,
+            "present": true,
+            "quote_char_offset": 143,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "500 mg",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "6 weeks for all participants",
+              "section": "discussion",
+              "section_index": 2,
+              "table": ""
+            },
+            "unit": "mg",
+            "validation_issues": [],
+            "value": 500.0
+          },
+          {
+            "base_unit": "",
+            "column": "结论/局限",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "conclusion",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 143,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Allocation changed measured response",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "6 weeks for all participants",
+              "section": "discussion",
+              "section_index": 2,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Allocation changed measured response"
+          },
+          {
+            "base_unit": "",
+            "column": "结论/局限",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": true,
+            "missing_token": "未报告",
+            "name": "limitations",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": -1,
+            "quote_match_level": "not_found",
+            "quote_verified": false,
+            "raw_value": "未报告",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "",
+              "section": "discussion",
+              "section_index": -1,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": null
+          }
+        ],
+        "form_version": "1.2.0",
+        "record_id": "X1",
+        "review_note": "",
+        "review_status": "verified",
+        "reviewer": "reviewer_B",
+        "sections": [
+          {
+            "page": 3,
+            "paragraph": 1,
+            "section": "methods",
+            "table": "",
+            "text": "A total of 120 participants were randomly allocated to two arms."
+          },
+          {
+            "page": 5,
+            "paragraph": 1,
+            "section": "results",
+            "table": "",
+            "text": "The response rate was 36% in the intervention arm."
+          },
+          {
+            "page": 7,
+            "paragraph": 1,
+            "section": "discussion",
+            "table": "",
+            "text": "The follow-up duration was 6 weeks for all participants."
+          }
+        ],
+        "source_text": "A total of 120 participants were randomly allocated to two arms.\nThe response rate was 36% in the intervention arm.\nThe follow-up duration was 6 weeks for all participants.",
+        "title": "In-memory verification record",
+        "year": "2025"
+      },
+      "expected": {
+        "alternate_extraction": {
+          "sample_size": "118"
+        },
+        "doi": "10.1234/selftest.019",
+        "extractor": "extractor_A",
+        "fields": [
+          {
+            "base_unit": "",
+            "column": "问题",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "research_question",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 33,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Does allocation change response",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "randomly allocated to two arms",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Does allocation change response"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "enum",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "study_design",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 33,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "rct",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "randomly allocated",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "rct"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "methods",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 0,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Random allocation",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "A total of 120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Random allocation"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "intervention",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 33,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Structured checklist",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "randomly allocated to two arms",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Structured checklist"
+          },
+          {
+            "base_unit": "",
+            "column": "方法",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "comparator",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 55,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Standard care",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "two arms",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Standard care"
+          },
+          {
+            "base_unit": "",
+            "column": "数据/样本",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "population",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 11,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Adults in two arms",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Adults in two arms"
+          },
+          {
+            "base_unit": "count",
+            "column": "数据/样本",
+            "dimension": "count",
+            "dtype": "count",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "sample_size",
+            "normalized_value": 120.0,
+            "present": true,
+            "quote_char_offset": 11,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "120",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": 120
+          },
+          {
+            "base_unit": "fraction",
+            "column": "数据/样本",
+            "dimension": "proportion",
+            "dtype": "proportion",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "percent_female",
+            "normalized_value": 0.45,
+            "present": true,
+            "quote_char_offset": 11,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "45%",
+            "source": {
+              "locator_raw": "Methods p.3 para1",
+              "page": 3,
+              "paragraph": 1,
+              "quote": "120 participants",
+              "section": "methods",
+              "section_index": 0,
+              "table": ""
+            },
+            "unit": "%",
+            "validation_issues": [],
+            "value": 45.0
+          },
+          {
+            "base_unit": "",
+            "column": "指标",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "outcome_measures",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 69,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Response rate",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "response rate was 36%",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Response rate"
+          },
+          {
+            "base_unit": "",
+            "column": "结果",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "results",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 87,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Response differed between arms",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "36% in the intervention arm",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Response differed between arms"
+          },
+          {
+            "base_unit": "fraction",
+            "column": "结果",
+            "dimension": "proportion",
+            "dtype": "proportion",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "effect_estimate",
+            "normalized_value": 0.36,
+            "present": true,
+            "quote_char_offset": 69,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "36%",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "response rate was 36%",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "%",
+            "validation_issues": [],
+            "value": 36.0
+          },
+          {
+            "base_unit": "fraction",
+            "column": "结果",
+            "dimension": "proportion",
+            "dtype": "proportion",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "adherence_rate",
+            "normalized_value": 0.9,
+            "present": true,
+            "quote_char_offset": 87,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "90%",
+            "source": {
+              "locator_raw": "Results p.5 para1",
+              "page": 5,
+              "paragraph": 1,
+              "quote": "36% in the intervention arm",
+              "section": "results",
+              "section_index": 1,
+              "table": ""
+            },
+            "unit": "%",
+            "validation_issues": [],
+            "value": 90.0
+          },
+          {
+            "base_unit": "day",
+            "column": "方法",
+            "dimension": "time",
+            "dtype": "time",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "follow_up",
+            "normalized_value": 42.0,
+            "present": true,
+            "quote_char_offset": 120,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "6 weeks",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "follow-up duration was 6 weeks",
+              "section": "discussion",
+              "section_index": 2,
+              "table": ""
+            },
+            "unit": "weeks",
+            "validation_issues": [],
+            "value": 6.0
+          },
+          {
+            "base_unit": "mg",
+            "column": "方法",
+            "dimension": "mass",
+            "dtype": "mass",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "dose",
+            "normalized_value": 500.0,
+            "present": true,
+            "quote_char_offset": 143,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "500 mg",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "6 weeks for all participants",
+              "section": "discussion",
+              "section_index": 2,
+              "table": ""
+            },
+            "unit": "mg",
+            "validation_issues": [],
+            "value": 500.0
+          },
+          {
+            "base_unit": "",
+            "column": "结论/局限",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": false,
+            "missing_token": "",
+            "name": "conclusion",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": 143,
+            "quote_match_level": "verbatim",
+            "quote_verified": true,
+            "raw_value": "Allocation changed measured response",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "6 weeks for all participants",
+              "section": "discussion",
+              "section_index": 2,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": "Allocation changed measured response"
+          },
+          {
+            "base_unit": "",
+            "column": "结论/局限",
+            "dimension": "",
+            "dtype": "string",
+            "locator_consistent": true,
+            "missing": true,
+            "missing_token": "未报告",
+            "name": "limitations",
+            "normalized_value": null,
+            "present": true,
+            "quote_char_offset": -1,
+            "quote_match_level": "not_found",
+            "quote_verified": false,
+            "raw_value": "未报告",
+            "source": {
+              "locator_raw": "Discussion p.7 para1",
+              "page": 7,
+              "paragraph": 1,
+              "quote": "",
+              "section": "discussion",
+              "section_index": -1,
+              "table": ""
+            },
+            "unit": "",
+            "validation_issues": [],
+            "value": null
+          }
+        ],
+        "form_version": "1.2.0",
+        "record_id": "X1",
+        "review_note": "",
+        "review_status": "verified",
+        "reviewer": "reviewer_B",
+        "sections": [
+          {
+            "page": 3,
+            "paragraph": 1,
+            "section": "methods",
+            "table": "",
+            "text": "A total of 120 participants were randomly allocated to two arms."
+          },
+          {
+            "page": 5,
+            "paragraph": 1,
+            "section": "results",
+            "table": "",
+            "text": "The response rate was 36% in the intervention arm."
+          },
+          {
+            "page": 7,
+            "paragraph": 1,
+            "section": "discussion",
+            "table": "",
+            "text": "The follow-up duration was 6 weeks for all participants."
+          }
+        ],
+        "source_text": "A total of 120 participants were randomly allocated to two arms.\nThe response rate was 36% in the intervention arm.\nThe follow-up duration was 6 weeks for all participants.",
+        "title": "In-memory verification record",
+        "year": "2025"
+      },
+      "name": "roundtrip_extractionrecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternate_value": "118",
+        "field_name": "sample_size",
+        "normalized_alternate": 118.0,
+        "normalized_primary": 120.0,
+        "primary_value": "120",
+        "record_id": "X1",
+        "resolution": "",
+        "status": "verified"
+      },
+      "expected": {
+        "alternate_value": "118",
+        "field_name": "sample_size",
+        "normalized_alternate": 118.0,
+        "normalized_primary": 120.0,
+        "primary_value": "120",
+        "record_id": "X1",
+        "resolution": "",
+        "status": "verified"
+      },
+      "name": "roundtrip_conflictrecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "base_unit": "count",
+        "coefficient_of_variation": null,
+        "dimension": "count",
+        "dimension_consistent": true,
+        "enum_distribution": {
+          "rct": 2
+        },
+        "field_name": "sample_size",
+        "mode_value": "rct",
+        "normalized_max": null,
+        "normalized_mean": 120.0,
+        "normalized_min": null,
+        "normalized_sd": 1.5,
+        "outliers": [
+          "X1"
+        ],
+        "unit_variants": [
+          ""
+        ],
+        "value_count": 2,
+        "within_cv_threshold": true
+      },
+      "expected": {
+        "base_unit": "count",
+        "coefficient_of_variation": null,
+        "dimension": "count",
+        "dimension_consistent": true,
+        "enum_distribution": {
+          "rct": 2
+        },
+        "field_name": "sample_size",
+        "mode_value": "rct",
+        "normalized_max": null,
+        "normalized_mean": 120.0,
+        "normalized_min": null,
+        "normalized_sd": 1.5,
+        "outliers": [
+          "X1"
+        ],
+        "unit_variants": [
+          ""
+        ],
+        "value_count": 2,
+        "within_cv_threshold": true
+      },
+      "name": "roundtrip_fieldconsistency",
+      "passed": true
+    },
+    {
+      "actual": {
+        "changelog": [
+          "1.0.0 建立六列核心抽取字段与来源定位",
+          "1.1.0 增加数值字段的量纲与单位规范化",
+          "1.2.0 增加引句逐字定位校验与冲突值复核状态"
+        ],
+        "created_at": "",
+        "fields": [
+          {
+            "allowed_values": [],
+            "column": "问题",
+            "core": true,
+            "dtype": "string",
+            "label": "研究问题",
+            "max_value": null,
+            "min_value": null,
+            "name": "research_question",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [
+              "case_control",
+              "case_series",
+              "cohort",
+              "controlled",
+              "cross_sectional",
+              "diagnostic",
+              "meta_analysis",
+              "other",
+              "qualitative",
+              "rct",
+              "review"
+            ],
+            "column": "方法",
+            "core": true,
+            "dtype": "enum",
+            "label": "研究设计",
+            "max_value": null,
+            "min_value": null,
+            "name": "study_design",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": true,
+            "dtype": "string",
+            "label": "研究方法",
+            "max_value": null,
+            "min_value": null,
+            "name": "methods",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "string",
+            "label": "干预措施",
+            "max_value": null,
+            "min_value": null,
+            "name": "intervention",
+            "required": false,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "string",
+            "label": "对照措施",
+            "max_value": null,
+            "min_value": null,
+            "name": "comparator",
+            "required": false,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "数据/样本",
+            "core": true,
+            "dtype": "string",
+            "label": "研究对象",
+            "max_value": null,
+            "min_value": null,
+            "name": "population",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "数据/样本",
+            "core": true,
+            "dtype": "count",
+            "label": "样本量",
+            "max_value": null,
+            "min_value": 1.0,
+            "name": "sample_size",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "数据/样本",
+            "core": false,
+            "dtype": "proportion",
+            "label": "女性比例",
+            "max_value": 1.0,
+            "min_value": 0.0,
+            "name": "percent_female",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "指标",
+            "core": true,
+            "dtype": "string",
+            "label": "结局指标",
+            "max_value": null,
+            "min_value": null,
+            "name": "outcome_measures",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "结果",
+            "core": true,
+            "dtype": "string",
+            "label": "主要结果",
+            "max_value": null,
+            "min_value": null,
+            "name": "results",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "结果",
+            "core": false,
+            "dtype": "proportion",
+            "label": "效应估计",
+            "max_value": 1.0,
+            "min_value": 0.0,
+            "name": "effect_estimate",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "结果",
+            "core": false,
+            "dtype": "proportion",
+            "label": "依从率",
+            "max_value": 1.0,
+            "min_value": 0.0,
+            "name": "adherence_rate",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "time",
+            "label": "随访时长",
+            "max_value": null,
+            "min_value": 0.0,
+            "name": "follow_up",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "mass",
+            "label": "干预剂量",
+            "max_value": null,
+            "min_value": 0.0,
+            "name": "dose",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "结论/局限",
+            "core": true,
+            "dtype": "string",
+            "label": "结论",
+            "max_value": null,
+            "min_value": null,
+            "name": "conclusion",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "结论/局限",
+            "core": true,
+            "dtype": "string",
+            "label": "局限",
+            "max_value": null,
+            "min_value": null,
+            "name": "limitations",
+            "required": true,
+            "unit_required": false
+          }
+        ],
+        "version": "1.2.0"
+      },
+      "expected": {
+        "changelog": [
+          "1.0.0 建立六列核心抽取字段与来源定位",
+          "1.1.0 增加数值字段的量纲与单位规范化",
+          "1.2.0 增加引句逐字定位校验与冲突值复核状态"
+        ],
+        "created_at": "",
+        "fields": [
+          {
+            "allowed_values": [],
+            "column": "问题",
+            "core": true,
+            "dtype": "string",
+            "label": "研究问题",
+            "max_value": null,
+            "min_value": null,
+            "name": "research_question",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [
+              "case_control",
+              "case_series",
+              "cohort",
+              "controlled",
+              "cross_sectional",
+              "diagnostic",
+              "meta_analysis",
+              "other",
+              "qualitative",
+              "rct",
+              "review"
+            ],
+            "column": "方法",
+            "core": true,
+            "dtype": "enum",
+            "label": "研究设计",
+            "max_value": null,
+            "min_value": null,
+            "name": "study_design",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": true,
+            "dtype": "string",
+            "label": "研究方法",
+            "max_value": null,
+            "min_value": null,
+            "name": "methods",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "string",
+            "label": "干预措施",
+            "max_value": null,
+            "min_value": null,
+            "name": "intervention",
+            "required": false,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "string",
+            "label": "对照措施",
+            "max_value": null,
+            "min_value": null,
+            "name": "comparator",
+            "required": false,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "数据/样本",
+            "core": true,
+            "dtype": "string",
+            "label": "研究对象",
+            "max_value": null,
+            "min_value": null,
+            "name": "population",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "数据/样本",
+            "core": true,
+            "dtype": "count",
+            "label": "样本量",
+            "max_value": null,
+            "min_value": 1.0,
+            "name": "sample_size",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "数据/样本",
+            "core": false,
+            "dtype": "proportion",
+            "label": "女性比例",
+            "max_value": 1.0,
+            "min_value": 0.0,
+            "name": "percent_female",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "指标",
+            "core": true,
+            "dtype": "string",
+            "label": "结局指标",
+            "max_value": null,
+            "min_value": null,
+            "name": "outcome_measures",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "结果",
+            "core": true,
+            "dtype": "string",
+            "label": "主要结果",
+            "max_value": null,
+            "min_value": null,
+            "name": "results",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "结果",
+            "core": false,
+            "dtype": "proportion",
+            "label": "效应估计",
+            "max_value": 1.0,
+            "min_value": 0.0,
+            "name": "effect_estimate",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "结果",
+            "core": false,
+            "dtype": "proportion",
+            "label": "依从率",
+            "max_value": 1.0,
+            "min_value": 0.0,
+            "name": "adherence_rate",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "time",
+            "label": "随访时长",
+            "max_value": null,
+            "min_value": 0.0,
+            "name": "follow_up",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "方法",
+            "core": false,
+            "dtype": "mass",
+            "label": "干预剂量",
+            "max_value": null,
+            "min_value": 0.0,
+            "name": "dose",
+            "required": false,
+            "unit_required": true
+          },
+          {
+            "allowed_values": [],
+            "column": "结论/局限",
+            "core": true,
+            "dtype": "string",
+            "label": "结论",
+            "max_value": null,
+            "min_value": null,
+            "name": "conclusion",
+            "required": true,
+            "unit_required": false
+          },
+          {
+            "allowed_values": [],
+            "column": "结论/局限",
+            "core": true,
+            "dtype": "string",
+            "label": "局限",
+            "max_value": null,
+            "min_value": null,
+            "name": "limitations",
+            "required": true,
+            "unit_required": false
+          }
+        ],
+        "version": "1.2.0"
+      },
+      "name": "roundtrip_extractionform",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "form_version": "1.2.0",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "内嵌自测数据集",
+        "records": [
+          {
+            "alternate_extraction": {
+              "sample_size": "118"
+            },
+            "doi": "10.1234/selftest.019",
+            "extractor": "extractor_A",
+            "fields": [
+              {
+                "base_unit": "",
+                "column": "问题",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "research_question",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 33,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Does allocation change response",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "randomly allocated to two arms",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Does allocation change response"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "enum",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "study_design",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 33,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "rct",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "randomly allocated",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "rct"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "methods",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 0,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Random allocation",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "A total of 120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Random allocation"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "intervention",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 33,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Structured checklist",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "randomly allocated to two arms",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Structured checklist"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "comparator",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 55,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Standard care",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "two arms",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Standard care"
+              },
+              {
+                "base_unit": "",
+                "column": "数据/样本",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "population",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 11,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Adults in two arms",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Adults in two arms"
+              },
+              {
+                "base_unit": "count",
+                "column": "数据/样本",
+                "dimension": "count",
+                "dtype": "count",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "sample_size",
+                "normalized_value": 120.0,
+                "present": true,
+                "quote_char_offset": 11,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "120",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": 120
+              },
+              {
+                "base_unit": "fraction",
+                "column": "数据/样本",
+                "dimension": "proportion",
+                "dtype": "proportion",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "percent_female",
+                "normalized_value": 0.45,
+                "present": true,
+                "quote_char_offset": 11,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "45%",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "%",
+                "validation_issues": [],
+                "value": 45.0
+              },
+              {
+                "base_unit": "",
+                "column": "指标",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "outcome_measures",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 69,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Response rate",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "response rate was 36%",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Response rate"
+              },
+              {
+                "base_unit": "",
+                "column": "结果",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "results",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 87,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Response differed between arms",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "36% in the intervention arm",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Response differed between arms"
+              },
+              {
+                "base_unit": "fraction",
+                "column": "结果",
+                "dimension": "proportion",
+                "dtype": "proportion",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "effect_estimate",
+                "normalized_value": 0.36,
+                "present": true,
+                "quote_char_offset": 69,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "36%",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "response rate was 36%",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "%",
+                "validation_issues": [],
+                "value": 36.0
+              },
+              {
+                "base_unit": "fraction",
+                "column": "结果",
+                "dimension": "proportion",
+                "dtype": "proportion",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "adherence_rate",
+                "normalized_value": 0.9,
+                "present": true,
+                "quote_char_offset": 87,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "90%",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "36% in the intervention arm",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "%",
+                "validation_issues": [],
+                "value": 90.0
+              },
+              {
+                "base_unit": "day",
+                "column": "方法",
+                "dimension": "time",
+                "dtype": "time",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "follow_up",
+                "normalized_value": 42.0,
+                "present": true,
+                "quote_char_offset": 120,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "6 weeks",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "follow-up duration was 6 weeks",
+                  "section": "discussion",
+                  "section_index": 2,
+                  "table": ""
+                },
+                "unit": "weeks",
+                "validation_issues": [],
+                "value": 6.0
+              },
+              {
+                "base_unit": "mg",
+                "column": "方法",
+                "dimension": "mass",
+                "dtype": "mass",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "dose",
+                "normalized_value": 500.0,
+                "present": true,
+                "quote_char_offset": 143,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "500 mg",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "6 weeks for all participants",
+                  "section": "discussion",
+                  "section_index": 2,
+                  "table": ""
+                },
+                "unit": "mg",
+                "validation_issues": [],
+                "value": 500.0
+              },
+              {
+                "base_unit": "",
+                "column": "结论/局限",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "conclusion",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 143,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Allocation changed measured response",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "6 weeks for all participants",
+                  "section": "discussion",
+                  "section_index": 2,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Allocation changed measured response"
+              },
+              {
+                "base_unit": "",
+                "column": "结论/局限",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": true,
+                "missing_token": "未报告",
+                "name": "limitations",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": -1,
+                "quote_match_level": "not_found",
+                "quote_verified": false,
+                "raw_value": "未报告",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "",
+                  "section": "discussion",
+                  "section_index": -1,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": null
+              }
+            ],
+            "form_version": "1.2.0",
+            "record_id": "X1",
+            "review_note": "",
+            "review_status": "verified",
+            "reviewer": "reviewer_B",
+            "sections": [
+              {
+                "page": 3,
+                "paragraph": 1,
+                "section": "methods",
+                "table": "",
+                "text": "A total of 120 participants were randomly allocated to two arms."
+              },
+              {
+                "page": 5,
+                "paragraph": 1,
+                "section": "results",
+                "table": "",
+                "text": "The response rate was 36% in the intervention arm."
+              },
+              {
+                "page": 7,
+                "paragraph": 1,
+                "section": "discussion",
+                "table": "",
+                "text": "The follow-up duration was 6 weeks for all participants."
+              }
+            ],
+            "source_text": "A total of 120 participants were randomly allocated to two arms.\nThe response rate was 36% in the intervention arm.\nThe follow-up duration was 6 weeks for all participants.",
+            "title": "In-memory verification record",
+            "year": "2025"
+          }
+        ],
+        "reference_date": "2026-11-15"
+      },
+      "expected": {
+        "config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "form_version": "1.2.0",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "内嵌自测数据集",
+        "records": [
+          {
+            "alternate_extraction": {
+              "sample_size": "118"
+            },
+            "doi": "10.1234/selftest.019",
+            "extractor": "extractor_A",
+            "fields": [
+              {
+                "base_unit": "",
+                "column": "问题",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "research_question",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 33,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Does allocation change response",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "randomly allocated to two arms",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Does allocation change response"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "enum",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "study_design",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 33,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "rct",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "randomly allocated",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "rct"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "methods",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 0,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Random allocation",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "A total of 120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Random allocation"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "intervention",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 33,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Structured checklist",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "randomly allocated to two arms",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Structured checklist"
+              },
+              {
+                "base_unit": "",
+                "column": "方法",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "comparator",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 55,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Standard care",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "two arms",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Standard care"
+              },
+              {
+                "base_unit": "",
+                "column": "数据/样本",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "population",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 11,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Adults in two arms",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Adults in two arms"
+              },
+              {
+                "base_unit": "count",
+                "column": "数据/样本",
+                "dimension": "count",
+                "dtype": "count",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "sample_size",
+                "normalized_value": 120.0,
+                "present": true,
+                "quote_char_offset": 11,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "120",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": 120
+              },
+              {
+                "base_unit": "fraction",
+                "column": "数据/样本",
+                "dimension": "proportion",
+                "dtype": "proportion",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "percent_female",
+                "normalized_value": 0.45,
+                "present": true,
+                "quote_char_offset": 11,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "45%",
+                "source": {
+                  "locator_raw": "Methods p.3 para1",
+                  "page": 3,
+                  "paragraph": 1,
+                  "quote": "120 participants",
+                  "section": "methods",
+                  "section_index": 0,
+                  "table": ""
+                },
+                "unit": "%",
+                "validation_issues": [],
+                "value": 45.0
+              },
+              {
+                "base_unit": "",
+                "column": "指标",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "outcome_measures",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 69,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Response rate",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "response rate was 36%",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Response rate"
+              },
+              {
+                "base_unit": "",
+                "column": "结果",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "results",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 87,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Response differed between arms",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "36% in the intervention arm",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Response differed between arms"
+              },
+              {
+                "base_unit": "fraction",
+                "column": "结果",
+                "dimension": "proportion",
+                "dtype": "proportion",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "effect_estimate",
+                "normalized_value": 0.36,
+                "present": true,
+                "quote_char_offset": 69,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "36%",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "response rate was 36%",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "%",
+                "validation_issues": [],
+                "value": 36.0
+              },
+              {
+                "base_unit": "fraction",
+                "column": "结果",
+                "dimension": "proportion",
+                "dtype": "proportion",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "adherence_rate",
+                "normalized_value": 0.9,
+                "present": true,
+                "quote_char_offset": 87,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "90%",
+                "source": {
+                  "locator_raw": "Results p.5 para1",
+                  "page": 5,
+                  "paragraph": 1,
+                  "quote": "36% in the intervention arm",
+                  "section": "results",
+                  "section_index": 1,
+                  "table": ""
+                },
+                "unit": "%",
+                "validation_issues": [],
+                "value": 90.0
+              },
+              {
+                "base_unit": "day",
+                "column": "方法",
+                "dimension": "time",
+                "dtype": "time",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "follow_up",
+                "normalized_value": 42.0,
+                "present": true,
+                "quote_char_offset": 120,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "6 weeks",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "follow-up duration was 6 weeks",
+                  "section": "discussion",
+                  "section_index": 2,
+                  "table": ""
+                },
+                "unit": "weeks",
+                "validation_issues": [],
+                "value": 6.0
+              },
+              {
+                "base_unit": "mg",
+                "column": "方法",
+                "dimension": "mass",
+                "dtype": "mass",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "dose",
+                "normalized_value": 500.0,
+                "present": true,
+                "quote_char_offset": 143,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "500 mg",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "6 weeks for all participants",
+                  "section": "discussion",
+                  "section_index": 2,
+                  "table": ""
+                },
+                "unit": "mg",
+                "validation_issues": [],
+                "value": 500.0
+              },
+              {
+                "base_unit": "",
+                "column": "结论/局限",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": false,
+                "missing_token": "",
+                "name": "conclusion",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": 143,
+                "quote_match_level": "verbatim",
+                "quote_verified": true,
+                "raw_value": "Allocation changed measured response",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "6 weeks for all participants",
+                  "section": "discussion",
+                  "section_index": 2,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": "Allocation changed measured response"
+              },
+              {
+                "base_unit": "",
+                "column": "结论/局限",
+                "dimension": "",
+                "dtype": "string",
+                "locator_consistent": true,
+                "missing": true,
+                "missing_token": "未报告",
+                "name": "limitations",
+                "normalized_value": null,
+                "present": true,
+                "quote_char_offset": -1,
+                "quote_match_level": "not_found",
+                "quote_verified": false,
+                "raw_value": "未报告",
+                "source": {
+                  "locator_raw": "Discussion p.7 para1",
+                  "page": 7,
+                  "paragraph": 1,
+                  "quote": "",
+                  "section": "discussion",
+                  "section_index": -1,
+                  "table": ""
+                },
+                "unit": "",
+                "validation_issues": [],
+                "value": null
+              }
+            ],
+            "form_version": "1.2.0",
+            "record_id": "X1",
+            "review_note": "",
+            "review_status": "verified",
+            "reviewer": "reviewer_B",
+            "sections": [
+              {
+                "page": 3,
+                "paragraph": 1,
+                "section": "methods",
+                "table": "",
+                "text": "A total of 120 participants were randomly allocated to two arms."
+              },
+              {
+                "page": 5,
+                "paragraph": 1,
+                "section": "results",
+                "table": "",
+                "text": "The response rate was 36% in the intervention arm."
+              },
+              {
+                "page": 7,
+                "paragraph": 1,
+                "section": "discussion",
+                "table": "",
+                "text": "The follow-up duration was 6 weeks for all participants."
+              }
+            ],
+            "source_text": "A total of 120 participants were randomly allocated to two arms.\nThe response rate was 36% in the intervention arm.\nThe follow-up duration was 6 weeks for all participants.",
+            "title": "In-memory verification record",
+            "year": "2025"
+          }
+        ],
+        "reference_date": "2026-11-15"
+      },
+      "name": "roundtrip_extractiondataset",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "",
+        "message": "",
+        "path": "",
+        "severity": "info"
+      },
+      "expected": {
+        "code": "",
+        "message": "",
+        "path": "",
+        "severity": "info"
+      },
+      "name": "roundtrip_schemaissue",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 135,
+  "total": 135
+}

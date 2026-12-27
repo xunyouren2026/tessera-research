@@ -1,0 +1,90 @@
+{
+  "artifact_count": 6,
+  "artifacts": [
+    {
+      "path": "092_review_classification.md",
+      "sha256": "95370d9263e3270d3b1cc40cf3563d9b7f64bcd12475cba5360ee11d6b13f11e",
+      "size_bytes": 9951
+    },
+    {
+      "path": "092_review_classification.json",
+      "sha256": "626a653ec045b4ab12cf0f0ec885cc6e0ada693607ea07cf9bd5fcc9b3fa8718",
+      "size_bytes": 14492
+    },
+    {
+      "path": "092_classification.csv",
+      "sha256": "95f1c837a3236fe760f19cd09a15ce8db93fe9d669ba98627bd3e580c6305090",
+      "size_bytes": 1387
+    },
+    {
+      "path": "092_evidence_chain.csv",
+      "sha256": "e8fb59159843b0c1c3bda8666b62ba0cd3d0e06022d3098b3e29342f35f7e16f",
+      "size_bytes": 297
+    },
+    {
+      "path": "092_advisor_confirmations.csv",
+      "sha256": "9f62f282389406f54d2830847c5ff7b84eb6053a78fdfe79fd7cd05c5be9d5a0",
+      "size_bytes": 558
+    },
+    {
+      "path": "092_self_test.json",
+      "sha256": "0382c845a7cbf2b73d9a7a238ac934f66eba60e4b1fb8c28f4fbaafc9664198f",
+      "size_bytes": 24775
+    }
+  ],
+  "blocking_issue_total": 1,
+  "category_counts": {
+    "disagree": 1,
+    "discuss": 2,
+    "must_fix": 3
+  },
+  "gate_state": "pending_advisor_confirmation",
+  "human_review_tag": "HUMAN-REVIEW-REQUIRED: CLASSIFICATION IS CONFIRMED BY THE SUPERVISOR, NOT BY THE PROGRAM",
+  "note": "本步只做三分类完备性判定、证据链完备性校验与导师确认状态登记：没有代替作者判断、没有代替导师确认、没有伪造上游；分布与逐条结论均可由产物复算得到。",
+  "recomputed": {
+    "blocking_issue_total": 1,
+    "category_counts": {
+      "disagree": 1,
+      "discuss": 2,
+      "must_fix": 3
+    },
+    "checks": [
+      {
+        "detail": "从产物读回的分类表行序与重新计算一致",
+        "name": "classification_table_matches",
+        "ok": true
+      },
+      {
+        "detail": "三类计数与重新计算一致",
+        "name": "category_counts_match",
+        "ok": true
+      },
+      {
+        "detail": "台账 6 条，链头 ea31b14081bdc9a0，一致=True",
+        "name": "ledger_recomputed",
+        "ok": true
+      },
+      {
+        "detail": "主产物含人工确认标记",
+        "name": "markdown_carries_human_review_tag",
+        "ok": true
+      },
+      {
+        "detail": "分类明细 CSV 6 行 / 意见 6 条",
+        "name": "classification_csv_row_count",
+        "ok": true
+      },
+      {
+        "detail": "证据链核对表 1 行 / 不同意项 1 条",
+        "name": "evidence_csv_row_count",
+        "ok": true
+      }
+    ],
+    "consistent": true,
+    "gate_state": "pending_advisor_confirmation"
+  },
+  "requires_human": true,
+  "slug": "review_classification",
+  "step": 92,
+  "upstream_tag": "UPSTREAM-AVAILABILITY-RECORDED: MISSING UPSTREAM IS REPORTED AS UNAVAILABLE, NEVER SUBSTITUTED"
+}

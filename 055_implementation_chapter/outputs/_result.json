@@ -1,0 +1,212 @@
+{
+  "acceptance_criteria": "他人可按章节复现；引用 Git 标签与环境快照；不写结果数字",
+  "artifacts": [
+    "055_impl_chapter.json",
+    "055_sections.csv",
+    "055_reference_resolution.csv",
+    "055_number_scan.csv",
+    "055_number_scan.md",
+    "055_self_test.json",
+    "055_verification.json",
+    "055_impl_chapter.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "结构 schema：8 节，要求 8 节，schema 问题 0 条",
+      "evidence": "055_impl_chapter.json",
+      "name": "chapter_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "编号序列 [1, 2, 3, 4, 5, 6, 7, 8]，期望 [1, 2, 3, 4, 5, 6, 7, 8]",
+      "evidence": "055_impl_chapter.json",
+      "name": "section_numbering_continuous",
+      "passed": true
+    },
+    {
+      "detail": "每节正文达到最小长度且非空",
+      "evidence": "055_impl_chapter.json",
+      "name": "every_section_has_body",
+      "passed": true
+    },
+    {
+      "detail": "逐节可复现性：8/8 节三要素齐全，缺项节 []",
+      "evidence": "055_sections.csv",
+      "name": "reproducibility_per_section_passed",
+      "passed": true
+    },
+    {
+      "detail": "16/16 条复现命令可执行",
+      "evidence": "055_sections.csv",
+      "name": "all_reproduction_commands_valid",
+      "passed": true
+    },
+    {
+      "detail": "14/14 条引用键解析到标签/快照登记，悬空 []",
+      "evidence": "055_reference_resolution.csv",
+      "name": "all_references_resolved_to_registries",
+      "passed": true
+    },
+    {
+      "detail": "引用解析表行数应等于解析记录数 14",
+      "evidence": "055_reference_resolution.csv",
+      "name": "reference_table_rows_match",
+      "passed": true
+    },
+    {
+      "detail": "章节正文结论型数字违规 0 条",
+      "evidence": "055_number_scan.md",
+      "name": "no_result_numbers_in_chapter",
+      "passed": true
+    },
+    {
+      "detail": "扫描记录 106 条，全部带位置与命中原文",
+      "evidence": "055_number_scan.csv",
+      "name": "number_scan_records_have_locations_and_originals",
+      "passed": true
+    },
+    {
+      "detail": "扫描明细表行数应等于记录数 106",
+      "evidence": "055_number_scan.csv",
+      "name": "number_scan_table_rows_match",
+      "passed": true
+    },
+    {
+      "detail": "结论型命中与合规豁免均逐条记录，且合规数字有可解释豁免理由",
+      "evidence": "055_number_scan.md",
+      "name": "scan_distinguishes_two_number_classes",
+      "passed": true
+    },
+    {
+      "detail": "术语表词条 16 条，悬空术语引用 []",
+      "evidence": "055_impl_chapter.json",
+      "name": "glossary_consistent",
+      "passed": true
+    },
+    {
+      "detail": "围栏块 15 个，未闭合 []，缺语言标记 []",
+      "evidence": "055_impl_chapter.json",
+      "name": "fenced_blocks_balanced_and_tagged",
+      "passed": true
+    },
+    {
+      "detail": "章节版本 'v0.1-experiment' 在标签登记中可解析",
+      "evidence": "055_impl_chapter.json",
+      "name": "chapter_version_matches_git_tag",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹可由章节正文/参数/登记复算且一致",
+      "evidence": "055_impl_chapter.json",
+      "name": "version_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "055_impl_chapter.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "章节清单 CSV 行数应等于章节数 8",
+      "evidence": "055_sections.csv",
+      "name": "sections_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "实现章节稿包含全部 8 节标题与 key",
+      "evidence": "055_impl_chapter.md",
+      "name": "markdown_contains_all_sections",
+      "passed": true
+    },
+    {
+      "detail": "主产物回写原始验收标准，便于人工复核",
+      "evidence": "055_impl_chapter.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "主产物声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "055_impl_chapter.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 99/99 通过",
+      "evidence": "055_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "阻塞级 schema/登记错误 0 条",
+      "evidence": "055_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "主产物 055_impl_chapter.md 存在",
+      "evidence": "055_implementation_chapter/outputs/055_impl_chapter.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['SYNTHETIC_SELFTEST']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "055_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/055_input.json",
+        "rows": 1,
+        "sha256": "98dc5ad922f7404bb82cbbc3eb378aff256ff24e410829ecfe492f6e4e3f6fbc"
+      }
+    ],
+    "fenced_blocks": 15,
+    "mode": "selftest",
+    "number_scan_allowed": 106,
+    "number_scan_total": 106,
+    "number_scan_violations": 0,
+    "reference_total": 14,
+    "reference_unresolved": 0,
+    "repro_failed_sections": 0,
+    "section_count": 8,
+    "self_test_passed": 99,
+    "self_test_total": 99,
+    "version_fingerprint_sha256": "cf527130d17b98e86d4175e954e88e25792d5c7f19ae55d9baefad4fff8e8311"
+  },
+  "mode": "selftest",
+  "note": "章节正文、参数、标签/快照登记、复现命令与术语表均来自输入材料；程序只做结构、复现性、引用解析与结果数字的程序化核验，不代写研究内容、不写结论读数",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "implementation_chapter",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 55
+}

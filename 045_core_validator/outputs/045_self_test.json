@@ -1,0 +1,1682 @@
+{
+  "cases": [
+    {
+      "actual": "core_validator",
+      "expected": "core_validator",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "045_validator",
+      "expected": "045_validator",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": "044_baseline",
+      "expected": "044_baseline",
+      "name": "baseline_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": "046_improved",
+      "expected": "046_improved",
+      "name": "improved_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.049999826755250165,
+      "expected": 0.05,
+      "name": "chi2_sf_1df",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "chi2_sf_1df_zero",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_bytes_abc",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "canonical_text_case",
+      "passed": true
+    },
+    {
+      "actual": [
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "expected": [
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "name": "scan_imports",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "forbidden_refs_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "research_agent"
+      ],
+      "expected": [
+        "research_agent"
+      ],
+      "name": "forbidden_refs_detected",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "stdlib_only",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "index_record_count",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "index_record_sha256",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "index_record_size",
+      "passed": true
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "name": "index_payload_sorted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_missing_field",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_type_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_range_violation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_enum_illegal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_format_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_duplicate_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "raise_dangling_reference",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "good_input_no_error_violation",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "good_input_evaluate_no_error",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "good_input_assert_valid_no_raise",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "warning_only_no_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "warning_recorded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_required_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_required_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_type_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_type_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_range_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_range_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_enum_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_enum_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_regex_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_regex_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_unique_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_unique_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_reference_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "check_reference_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "type_matches_number",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "type_matches_bool_not_number",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "coerce_number_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "apply_rule_skips_missing_field",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "valid_rule_schema",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_constraint_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_schema_keys_detected",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "ruleset_validate_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "M001",
+        "M002",
+        "M003"
+      ],
+      "expected": [
+        "M001",
+        "M002",
+        "M003"
+      ],
+      "name": "ruleset_rule_ids",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "ruleset_error_rule_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "enum",
+        "range",
+        "reference",
+        "regex",
+        "required",
+        "type",
+        "unique"
+      ],
+      "expected": [
+        "enum",
+        "range",
+        "reference",
+        "regex",
+        "required",
+        "type",
+        "unique"
+      ],
+      "name": "constraints_cover_seven",
+      "passed": true
+    },
+    {
+      "actual": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+      "expected": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+      "name": "ruleset_fingerprint_matches_property",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ruleset_fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "ruleset_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":1,\"b\":2}",
+      "expected": "{\"a\":1,\"b\":2}",
+      "name": "canonical_json_deterministic",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "detection_n_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "detection_rate_one",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "detection_no_missed",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "false_positive_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "false_positive_rate_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detection_metrics_passed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "all_records_is_correct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "every_error_case_hit_rules",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "correct_cases_passed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missed_case_is_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "missed_case_not_passed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "false_positive_is_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "false_positive_not_passed",
+      "passed": true
+    },
+    {
+      "actual": {
+        "constraint": "required",
+        "field": "record_id",
+        "message": "missing id",
+        "params": {},
+        "rule_id": "M001",
+        "severity": "error"
+      },
+      "expected": {
+        "constraint": "required",
+        "field": "record_id",
+        "message": "missing id",
+        "params": {},
+        "rule_id": "M001",
+        "severity": "error"
+      },
+      "name": "roundtrip_rule",
+      "passed": true
+    },
+    {
+      "actual": {
+        "content_fingerprint": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+        "engine": "validator-engine/1.0",
+        "rules": [
+          {
+            "constraint": "required",
+            "field": "record_id",
+            "message": "missing id",
+            "params": {},
+            "rule_id": "M001",
+            "severity": "error"
+          },
+          {
+            "constraint": "required",
+            "field": "metric_value",
+            "message": "missing value",
+            "params": {},
+            "rule_id": "M002",
+            "severity": "error"
+          },
+          {
+            "constraint": "type",
+            "field": "record_id",
+            "message": "id type",
+            "params": {
+              "type": "str"
+            },
+            "rule_id": "M003",
+            "severity": "error"
+          },
+          {
+            "constraint": "type",
+            "field": "metric_value",
+            "message": "value type",
+            "params": {
+              "type": "number"
+            },
+            "rule_id": "M004",
+            "severity": "error"
+          },
+          {
+            "constraint": "range",
+            "field": "metric_value",
+            "message": "range",
+            "params": {
+              "max": 1.0,
+              "min": 0.0
+            },
+            "rule_id": "M005",
+            "severity": "error"
+          },
+          {
+            "constraint": "enum",
+            "field": "label",
+            "message": "enum",
+            "params": {
+              "allowed": [
+                "alpha",
+                "beta"
+              ]
+            },
+            "rule_id": "M006",
+            "severity": "error"
+          },
+          {
+            "constraint": "regex",
+            "field": "record_id",
+            "message": "format",
+            "params": {
+              "pattern": "^[A-Z]{2}-[0-9]{4}$"
+            },
+            "rule_id": "M007",
+            "severity": "error"
+          },
+          {
+            "constraint": "unique",
+            "field": "record_id",
+            "message": "duplicate",
+            "params": {
+              "scope": "dataset"
+            },
+            "rule_id": "M008",
+            "severity": "error"
+          },
+          {
+            "constraint": "reference",
+            "field": "source_ref",
+            "message": "dangling",
+            "params": {
+              "ref_pool": "valid_refs"
+            },
+            "rule_id": "M009",
+            "severity": "error"
+          },
+          {
+            "constraint": "type",
+            "field": "note",
+            "message": "note warning",
+            "params": {
+              "type": "str"
+            },
+            "rule_id": "M010",
+            "severity": "warning"
+          }
+        ],
+        "valid_source_ids": [
+          "SRC-A",
+          "SRC-B"
+        ],
+        "version": "1.0.0-test"
+      },
+      "expected": {
+        "content_fingerprint": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+        "engine": "validator-engine/1.0",
+        "rules": [
+          {
+            "constraint": "required",
+            "field": "record_id",
+            "message": "missing id",
+            "params": {},
+            "rule_id": "M001",
+            "severity": "error"
+          },
+          {
+            "constraint": "required",
+            "field": "metric_value",
+            "message": "missing value",
+            "params": {},
+            "rule_id": "M002",
+            "severity": "error"
+          },
+          {
+            "constraint": "type",
+            "field": "record_id",
+            "message": "id type",
+            "params": {
+              "type": "str"
+            },
+            "rule_id": "M003",
+            "severity": "error"
+          },
+          {
+            "constraint": "type",
+            "field": "metric_value",
+            "message": "value type",
+            "params": {
+              "type": "number"
+            },
+            "rule_id": "M004",
+            "severity": "error"
+          },
+          {
+            "constraint": "range",
+            "field": "metric_value",
+            "message": "range",
+            "params": {
+              "max": 1.0,
+              "min": 0.0
+            },
+            "rule_id": "M005",
+            "severity": "error"
+          },
+          {
+            "constraint": "enum",
+            "field": "label",
+            "message": "enum",
+            "params": {
+              "allowed": [
+                "alpha",
+                "beta"
+              ]
+            },
+            "rule_id": "M006",
+            "severity": "error"
+          },
+          {
+            "constraint": "regex",
+            "field": "record_id",
+            "message": "format",
+            "params": {
+              "pattern": "^[A-Z]{2}-[0-9]{4}$"
+            },
+            "rule_id": "M007",
+            "severity": "error"
+          },
+          {
+            "constraint": "unique",
+            "field": "record_id",
+            "message": "duplicate",
+            "params": {
+              "scope": "dataset"
+            },
+            "rule_id": "M008",
+            "severity": "error"
+          },
+          {
+            "constraint": "reference",
+            "field": "source_ref",
+            "message": "dangling",
+            "params": {
+              "ref_pool": "valid_refs"
+            },
+            "rule_id": "M009",
+            "severity": "error"
+          },
+          {
+            "constraint": "type",
+            "field": "note",
+            "message": "note warning",
+            "params": {
+              "type": "str"
+            },
+            "rule_id": "M010",
+            "severity": "warning"
+          }
+        ],
+        "valid_source_ids": [
+          "SRC-A",
+          "SRC-B"
+        ],
+        "version": "1.0.0-test"
+      },
+      "name": "roundtrip_ruleset",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actual": "x",
+        "constraint": "required",
+        "field": "record_id",
+        "message": "missing id",
+        "rule_id": "M001",
+        "severity": "error"
+      },
+      "expected": {
+        "actual": "x",
+        "constraint": "required",
+        "field": "record_id",
+        "message": "missing id",
+        "rule_id": "M001",
+        "severity": "error"
+      },
+      "name": "roundtrip_violation",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_id": "e1",
+        "category": "missing_field",
+        "context": {
+          "known_ids": [],
+          "valid_refs": [
+            "SRC-A",
+            "SRC-B"
+          ]
+        },
+        "expected": "error",
+        "record": {
+          "label": "alpha",
+          "metric_value": 0.5,
+          "note": "x",
+          "source_ref": "SRC-A"
+        }
+      },
+      "expected": {
+        "case_id": "e1",
+        "category": "missing_field",
+        "context": {
+          "known_ids": [],
+          "valid_refs": [
+            "SRC-A",
+            "SRC-B"
+          ]
+        },
+        "expected": "error",
+        "record": {
+          "label": "alpha",
+          "metric_value": 0.5,
+          "note": "x",
+          "source_ref": "SRC-A"
+        }
+      },
+      "name": "roundtrip_case",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_id": "e1",
+        "category": "missing_field",
+        "detail": "error 级违规 1 条；命中规则 M001",
+        "expected": "error",
+        "hit_rules": [
+          "M001"
+        ],
+        "passed": false,
+        "violations": [
+          {
+            "actual": "<missing>",
+            "constraint": "required",
+            "field": "record_id",
+            "message": "missing id",
+            "rule_id": "M001",
+            "severity": "error"
+          }
+        ]
+      },
+      "expected": {
+        "case_id": "e1",
+        "category": "missing_field",
+        "detail": "error 级违规 1 条；命中规则 M001",
+        "expected": "error",
+        "hit_rules": [
+          "M001"
+        ],
+        "passed": false,
+        "violations": [
+          {
+            "actual": "<missing>",
+            "constraint": "required",
+            "field": "record_id",
+            "message": "missing id",
+            "rule_id": "M001",
+            "severity": "error"
+          }
+        ]
+      },
+      "name": "roundtrip_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detection_rate": 1.0,
+        "false_positive_ids": [],
+        "false_positive_rate": 0.0,
+        "missed_ids": [],
+        "n_correct_expected": 2,
+        "n_detected": 7,
+        "n_errors_expected": 7,
+        "n_false_positive": 0,
+        "n_missed": 0,
+        "n_total": 9
+      },
+      "expected": {
+        "detection_rate": 1.0,
+        "false_positive_ids": [],
+        "false_positive_rate": 0.0,
+        "missed_ids": [],
+        "n_correct_expected": 2,
+        "n_detected": 7,
+        "n_errors_expected": 7,
+        "n_false_positive": 0,
+        "n_missed": 0,
+        "n_total": 9
+      },
+      "name": "roundtrip_metrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "baseline_dir": "b",
+        "baseline_exists": true,
+        "baseline_file_count": 2,
+        "baseline_hashes": [
+          "h2"
+        ],
+        "forbidden_references": [],
+        "improved_dir": "i",
+        "improved_exists": true,
+        "improved_file_count": 2,
+        "improved_hashes": [
+          "h3"
+        ],
+        "module_imports": [
+          "json"
+        ],
+        "non_stdlib_imports": [],
+        "shared_with_baseline": [],
+        "shared_with_improved": [],
+        "status": "checked_no_overlap",
+        "validator_dir": "v",
+        "validator_file_count": 3,
+        "validator_hashes": [
+          "h1"
+        ]
+      },
+      "expected": {
+        "baseline_dir": "b",
+        "baseline_exists": true,
+        "baseline_file_count": 2,
+        "baseline_hashes": [
+          "h2"
+        ],
+        "forbidden_references": [],
+        "improved_dir": "i",
+        "improved_exists": true,
+        "improved_file_count": 2,
+        "improved_hashes": [
+          "h3"
+        ],
+        "module_imports": [
+          "json"
+        ],
+        "non_stdlib_imports": [],
+        "shared_with_baseline": [],
+        "shared_with_improved": [],
+        "status": "checked_no_overlap",
+        "validator_dir": "v",
+        "validator_file_count": 3,
+        "validator_hashes": [
+          "h1"
+        ]
+      },
+      "name": "roundtrip_separation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "separation_independent",
+      "passed": true
+    },
+    {
+      "actual": {
+        "correct_cases": [
+          {
+            "case_id": "c1",
+            "category": "valid",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "pass",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "ok",
+              "record_id": "AB-0001",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "c2",
+            "category": "valid",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "pass",
+            "record": {
+              "label": "beta",
+              "metric_value": 0.0,
+              "note": "",
+              "record_id": "CD-0002",
+              "source_ref": "SRC-B"
+            }
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "error_cases": [
+          {
+            "case_id": "e1",
+            "category": "missing_field",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e2",
+            "category": "type_error",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": "0.5",
+              "note": "x",
+              "record_id": "AB-0002",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e3",
+            "category": "range_violation",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 1.5,
+              "note": "x",
+              "record_id": "AB-0003",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e4",
+            "category": "enum_illegal",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "delta",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "AB-0004",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e5",
+            "category": "format_error",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "bad",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e6",
+            "category": "duplicate_id",
+            "context": {
+              "known_ids": [
+                "AB-0005"
+              ],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "AB-0005",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e7",
+            "category": "dangling_reference",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "AB-0006",
+              "source_ref": "SRC-X"
+            }
+          }
+        ],
+        "metric_note": "note",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "ruleset": {
+          "content_fingerprint": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+          "engine": "validator-engine/1.0",
+          "rules": [
+            {
+              "constraint": "required",
+              "field": "record_id",
+              "message": "missing id",
+              "params": {},
+              "rule_id": "M001",
+              "severity": "error"
+            },
+            {
+              "constraint": "required",
+              "field": "metric_value",
+              "message": "missing value",
+              "params": {},
+              "rule_id": "M002",
+              "severity": "error"
+            },
+            {
+              "constraint": "type",
+              "field": "record_id",
+              "message": "id type",
+              "params": {
+                "type": "str"
+              },
+              "rule_id": "M003",
+              "severity": "error"
+            },
+            {
+              "constraint": "type",
+              "field": "metric_value",
+              "message": "value type",
+              "params": {
+                "type": "number"
+              },
+              "rule_id": "M004",
+              "severity": "error"
+            },
+            {
+              "constraint": "range",
+              "field": "metric_value",
+              "message": "range",
+              "params": {
+                "max": 1.0,
+                "min": 0.0
+              },
+              "rule_id": "M005",
+              "severity": "error"
+            },
+            {
+              "constraint": "enum",
+              "field": "label",
+              "message": "enum",
+              "params": {
+                "allowed": [
+                  "alpha",
+                  "beta"
+                ]
+              },
+              "rule_id": "M006",
+              "severity": "error"
+            },
+            {
+              "constraint": "regex",
+              "field": "record_id",
+              "message": "format",
+              "params": {
+                "pattern": "^[A-Z]{2}-[0-9]{4}$"
+              },
+              "rule_id": "M007",
+              "severity": "error"
+            },
+            {
+              "constraint": "unique",
+              "field": "record_id",
+              "message": "duplicate",
+              "params": {
+                "scope": "dataset"
+              },
+              "rule_id": "M008",
+              "severity": "error"
+            },
+            {
+              "constraint": "reference",
+              "field": "source_ref",
+              "message": "dangling",
+              "params": {
+                "ref_pool": "valid_refs"
+              },
+              "rule_id": "M009",
+              "severity": "error"
+            },
+            {
+              "constraint": "type",
+              "field": "note",
+              "message": "note warning",
+              "params": {
+                "type": "str"
+              },
+              "rule_id": "M010",
+              "severity": "warning"
+            }
+          ],
+          "valid_source_ids": [
+            "SRC-A",
+            "SRC-B"
+          ],
+          "version": "1.0.0-test"
+        }
+      },
+      "expected": {
+        "correct_cases": [
+          {
+            "case_id": "c1",
+            "category": "valid",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "pass",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "ok",
+              "record_id": "AB-0001",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "c2",
+            "category": "valid",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "pass",
+            "record": {
+              "label": "beta",
+              "metric_value": 0.0,
+              "note": "",
+              "record_id": "CD-0002",
+              "source_ref": "SRC-B"
+            }
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "error_cases": [
+          {
+            "case_id": "e1",
+            "category": "missing_field",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e2",
+            "category": "type_error",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": "0.5",
+              "note": "x",
+              "record_id": "AB-0002",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e3",
+            "category": "range_violation",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 1.5,
+              "note": "x",
+              "record_id": "AB-0003",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e4",
+            "category": "enum_illegal",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "delta",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "AB-0004",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e5",
+            "category": "format_error",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "bad",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e6",
+            "category": "duplicate_id",
+            "context": {
+              "known_ids": [
+                "AB-0005"
+              ],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "AB-0005",
+              "source_ref": "SRC-A"
+            }
+          },
+          {
+            "case_id": "e7",
+            "category": "dangling_reference",
+            "context": {
+              "known_ids": [],
+              "valid_refs": [
+                "SRC-A",
+                "SRC-B"
+              ]
+            },
+            "expected": "error",
+            "record": {
+              "label": "alpha",
+              "metric_value": 0.5,
+              "note": "x",
+              "record_id": "AB-0006",
+              "source_ref": "SRC-X"
+            }
+          }
+        ],
+        "metric_note": "note",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "ruleset": {
+          "content_fingerprint": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+          "engine": "validator-engine/1.0",
+          "rules": [
+            {
+              "constraint": "required",
+              "field": "record_id",
+              "message": "missing id",
+              "params": {},
+              "rule_id": "M001",
+              "severity": "error"
+            },
+            {
+              "constraint": "required",
+              "field": "metric_value",
+              "message": "missing value",
+              "params": {},
+              "rule_id": "M002",
+              "severity": "error"
+            },
+            {
+              "constraint": "type",
+              "field": "record_id",
+              "message": "id type",
+              "params": {
+                "type": "str"
+              },
+              "rule_id": "M003",
+              "severity": "error"
+            },
+            {
+              "constraint": "type",
+              "field": "metric_value",
+              "message": "value type",
+              "params": {
+                "type": "number"
+              },
+              "rule_id": "M004",
+              "severity": "error"
+            },
+            {
+              "constraint": "range",
+              "field": "metric_value",
+              "message": "range",
+              "params": {
+                "max": 1.0,
+                "min": 0.0
+              },
+              "rule_id": "M005",
+              "severity": "error"
+            },
+            {
+              "constraint": "enum",
+              "field": "label",
+              "message": "enum",
+              "params": {
+                "allowed": [
+                  "alpha",
+                  "beta"
+                ]
+              },
+              "rule_id": "M006",
+              "severity": "error"
+            },
+            {
+              "constraint": "regex",
+              "field": "record_id",
+              "message": "format",
+              "params": {
+                "pattern": "^[A-Z]{2}-[0-9]{4}$"
+              },
+              "rule_id": "M007",
+              "severity": "error"
+            },
+            {
+              "constraint": "unique",
+              "field": "record_id",
+              "message": "duplicate",
+              "params": {
+                "scope": "dataset"
+              },
+              "rule_id": "M008",
+              "severity": "error"
+            },
+            {
+              "constraint": "reference",
+              "field": "source_ref",
+              "message": "dangling",
+              "params": {
+                "ref_pool": "valid_refs"
+              },
+              "rule_id": "M009",
+              "severity": "error"
+            },
+            {
+              "constraint": "type",
+              "field": "note",
+              "message": "note warning",
+              "params": {
+                "type": "str"
+              },
+              "rule_id": "M010",
+              "severity": "warning"
+            }
+          ],
+          "valid_source_ids": [
+            "SRC-A",
+            "SRC-B"
+          ],
+          "version": "1.0.0-test"
+        }
+      },
+      "name": "roundtrip_input",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cases_sha256": "bb",
+        "cli_code_sha256": "aa",
+        "engine_version": "validator-engine/1.0",
+        "results_sha256": "cc",
+        "ruleset_sha256": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+        "ruleset_version": "1.0.0"
+      },
+      "expected": {
+        "cases_sha256": "bb",
+        "cli_code_sha256": "aa",
+        "engine_version": "validator-engine/1.0",
+        "results_sha256": "cc",
+        "ruleset_sha256": "21fcfee29b93383d29aae404ea0ba615cbec85d26dccbdb300cd0b44eb5b3c22",
+        "ruleset_version": "1.0.0"
+      },
+      "name": "roundtrip_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "csv_render_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "c1",
+        "c2"
+      ],
+      "expected": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "c1",
+        "c2"
+      ],
+      "name": "csv_render_case_ids",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "jsonl_render_row_count",
+      "passed": true
+    },
+    {
+      "actual": "e1",
+      "expected": "e1",
+      "name": "jsonl_render_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rules_md_contains_all_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detection_md_contains_rate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "separation_md_contains_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cli_source_compiles",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cli_imports_stdlib_only",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cli_no_forbidden_refs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cli_has_main",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cli_has_raise_mode",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cli_has_self_check",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cli_has_strict_validate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cli_has_output_dir",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cli_source_compile_helper_negative",
+      "passed": true
+    }
+  ],
+  "passed": 105,
+  "total": 105
+}

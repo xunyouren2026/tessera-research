@@ -1,0 +1,221 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "可复现方法章节（合成自检材料）",
+  "version": "0.3.7-pilot-derived",
+  "method_chapter": {
+    "title": "研究设计与方法章节",
+    "sections": [
+      {
+        "id": "S1",
+        "key": "research_subjects",
+        "title": "研究对象",
+        "number": "3.1",
+        "body": "本研究以公开语料库中的文本片段为研究对象；纳入有效样本 240 条 [R01]。每条记录保留原始标识与来源键，排除重复项。依据术语表，'标注单元'指最小可判定文本块。复现时按包含规则筛选并登记排除计数。",
+        "operational_parameters": {
+          "sample_frame": "公开语料库",
+          "inclusion_rule": "按来源键去重后纳入"
+        },
+        "source_refs": ["R01"],
+        "reproduction_steps": [
+          "运行对象筛选脚本导出 subject_index.csv",
+          "核对入选计数与数字单位表登记的样本规模"
+        ]
+      },
+      {
+        "id": "S2",
+        "key": "data_sources",
+        "title": "数据来源",
+        "number": "3.2",
+        "body": "数据来源于已归档的检索日志与标注导出文件 [R02]；原始文件只读留存，清洗脚本与原始数据分离。数据字典字段与来源键一并登记。复现时按来源键回溯到具体字节。",
+        "operational_parameters": {
+          "source_format": "jsonl",
+          "read_only": true
+        },
+        "source_refs": ["R02"],
+        "reproduction_steps": [
+          "按来源键回溯到原始归档文件字节",
+          "核对只读留存清单与文件哈希"
+        ]
+      },
+      {
+        "id": "S3",
+        "key": "variables_operationalization",
+        "title": "变量与操作化",
+        "number": "3.3",
+        "body": "自变量为文本长度分箱，因变量为类别标签；控制变量包括来源与时间窗。操作化定义见术语表 '标注单元' 与 '一致性阈值'。由 6 名标注者独立赋值 [R01]。",
+        "operational_parameters": {
+          "variable_type": "categorical",
+          "binning": "length",
+          "assigner_count": 6
+        },
+        "source_refs": ["R01", "R02"],
+        "reproduction_steps": [
+          "执行变量操作化映射脚本",
+          "复核赋值字典与分箱边界"
+        ]
+      },
+      {
+        "id": "S4",
+        "key": "metrics_formulas",
+        "title": "指标与公式",
+        "number": "3.4",
+        "body": "主指标为标注者间一致系数，采用算术平均与重标注一致率；公式为 mean(kappa_i) 与 |A∩B|/|A∪B|。阈值判定依据术语表 '一致性阈值'。公式输入与输出单位在数字单位表中登记。",
+        "operational_parameters": {
+          "formula": "mean(kappa_i)",
+          "aggregation": "arithmetic_mean",
+          "overlap": "jaccard"
+        },
+        "source_refs": ["R01"],
+        "reproduction_steps": [
+          "运行指标计算脚本并导出 metrics.json",
+          "复算公式结果与核验记录比对"
+        ]
+      },
+      {
+        "id": "S5",
+        "key": "conditions_randomization",
+        "title": "条件与随机化",
+        "number": "3.5",
+        "body": "实验条件按区块划分，随机化采用确定性种子；分配序列由种子与编号生成，重复 3 轮 [R03]。条件与随机化方案来自 pilot 失败点修订。",
+        "operational_parameters": {
+          "seed": 20261115,
+          "allocation": "deterministic",
+          "blocks": "by_source"
+        },
+        "source_refs": ["R03"],
+        "reproduction_steps": [
+          "以固定种子重建分配序列",
+          "核对序列哈希与轮次记录"
+        ]
+      },
+      {
+        "id": "S6",
+        "key": "collection_cleaning",
+        "title": "采集与清洗流程",
+        "number": "3.6",
+        "body": "采集阶段记录原始时间戳与来源键；清洗阶段执行去重、缺失显式标记与格式规范化，历时 48 小时 [R02]。清洗脚本与原始数据分离，清洗前后行数差登记到核验记录。",
+        "operational_parameters": {
+          "dedup_key": "source_key",
+          "missing_marker": "explicit",
+          "normalization": "nfkc"
+        },
+        "source_refs": ["R02"],
+        "reproduction_steps": [
+          "运行清洗脚本（与原始数据分离）",
+          "核对清洗前后行数差"
+        ]
+      },
+      {
+        "id": "S7",
+        "key": "analysis_methods",
+        "title": "分析方法",
+        "number": "3.7",
+        "body": "分析方法为分层交叉校验与一致性区间估计；多重比较采用校正流程。所有统计计算由复现命令驱动，输出到核验记录。分析口径与术语表保持一致。",
+        "operational_parameters": {
+          "correction": "holm",
+          "stratification": "by_source",
+          "interval": "bootstrap"
+        },
+        "source_refs": ["R01", "R03"],
+        "reproduction_steps": [
+          "运行分析脚本并导出 analysis.json",
+          "复算区间估计与校正流程"
+        ]
+      },
+      {
+        "id": "S8",
+        "key": "reproduction_environment",
+        "title": "复现命令与环境",
+        "number": "3.8",
+        "body": "复现命令与环境：执行复现命令清单，固定随机种子与依赖版本；环境指纹写入核验记录。复现命令逐条给出可执行入口与预期产物文件名 [R03]。",
+        "operational_parameters": {
+          "entrypoint": "python -m research_agent run 37 --selftest",
+          "stdlib_only": true
+        },
+        "source_refs": ["R03"],
+        "reproduction_steps": [
+          "执行复现命令清单",
+          "比对环境指纹与版本指纹"
+        ]
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "id": "D01",
+      "statement": "将标注单元由句子级改为段落级",
+      "rationale": "pilot 中句子级边界歧义导致赋值不一致",
+      "provenance": {"kind": "failure_point", "ref_id": "FP-035-01", "origin_step": 35},
+      "bound_section": "S3"
+    },
+    {
+      "id": "D02",
+      "statement": "随机化分配固定为确定性种子",
+      "rationale": "pilot 中种子未固定导致分配序列不可复现",
+      "provenance": {"kind": "failure_point", "ref_id": "FP-035-02", "origin_step": 35},
+      "bound_section": "S5"
+    },
+    {
+      "id": "D03",
+      "statement": "清洗脚本与原始数据集物理分离",
+      "rationale": "pilot 中脚本与数据混放导致原始字节被覆盖",
+      "provenance": {"kind": "failure_point", "ref_id": "FP-036-01", "origin_step": 36},
+      "bound_section": "S6"
+    },
+    {
+      "id": "D04",
+      "statement": "研究对象采用公开语料库文本片段",
+      "rationale": "初始设计即确定可公开获取、可回溯到字节的数据来源",
+      "provenance": {"kind": "original_design", "ref_id": "OD-01", "origin_step": 0},
+      "bound_section": "S1"
+    },
+    {
+      "id": "D05",
+      "statement": "分析方法采用分层交叉校验",
+      "rationale": "初始设计即确定按来源分层以控制来源异质性",
+      "provenance": {"kind": "original_design", "ref_id": "OD-02", "origin_step": 0},
+      "bound_section": "S7"
+    }
+  ],
+  "provenance_registry": {
+    "failure_points": [
+      {"id": "FP-035-01", "origin_step": 35, "kind": "failure_point", "summary": "pilot 中句子级标注边界歧义"},
+      {"id": "FP-035-02", "origin_step": 35, "kind": "failure_point", "summary": "pilot 中随机种子未固定"},
+      {"id": "FP-036-01", "origin_step": 36, "kind": "failure_point", "summary": "pilot 中清洗脚本与原始数据混放"},
+      {"id": "FP-036-02", "origin_step": 36, "kind": "failure_point", "summary": "设计 v2 中阈值口径变更"}
+    ],
+    "original_designs": [
+      {"id": "OD-01", "origin_step": 0, "kind": "original_design", "summary": "初始采用公开语料库"},
+      {"id": "OD-02", "origin_step": 0, "kind": "original_design", "summary": "初始采用分层交叉校验"}
+    ]
+  },
+  "bibliography": [
+    {"key": "R01", "title": "语料库构建与样本框架技术报告", "year": 2021, "identifier": "report:corpus-2021"},
+    {"key": "R02", "title": "检索日志与标注导出格式规范", "year": 2022, "identifier": "report:export-2022"},
+    {"key": "R03", "title": "确定性随机化与可复现实验指引", "year": 2023, "identifier": "report:repro-2023"}
+  ],
+  "glossary": [
+    {"term": "标注单元", "definition": "可被独立赋值的最小文本块", "aliases": ["标注粒度"]},
+    {"term": "一致性阈值", "definition": "判定两次赋值是否可接受的界值", "aliases": ["阈值"]},
+    {"term": "来源键", "definition": "回溯到原始归档字节的稳定标识", "aliases": []},
+    {"term": "复现命令", "definition": "可在本环境直接执行的入口命令", "aliases": ["复现入口"]},
+    {"term": "pilot 失败点", "definition": "预实验中暴露并登记的具体缺陷编号", "aliases": ["预实验失败点"]}
+  ],
+  "quantities": [
+    {"name": "有效样本规模", "value": 240, "unit": "条"},
+    {"name": "标注者人数", "value": 6, "unit": "名"},
+    {"name": "随机化轮次", "value": 3, "unit": "轮"},
+    {"name": "采集清洗时长", "value": 48, "unit": "小时"}
+  ],
+  "environment": {
+    "python_version": "3.13.12",
+    "random_seed": 20261115,
+    "chapter_number": 3,
+    "dependencies": ["stdlib-only"],
+    "reproduction_commands": [
+      "python -m research_agent run 37 --selftest",
+      "python 037_method_chapter_draft/s037_method_chapter_draft.py --self-test"
+    ]
+  }
+}

@@ -1,0 +1,2346 @@
+{
+  "cases": [
+    {
+      "actual": "deep_read_matrix",
+      "expected": "deep_read_matrix",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "004_read_matrix.csv",
+      "expected": "004_read_matrix.csv",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "question",
+        "method",
+        "conclusion",
+        "limitation"
+      ],
+      "expected": [
+        "question",
+        "method",
+        "conclusion",
+        "limitation"
+      ],
+      "name": "four_columns_order",
+      "passed": true
+    },
+    {
+      "actual": "__MISSING__",
+      "expected": "__MISSING__",
+      "name": "missing_token_literal",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "whitespace_fold",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "unicode_fold",
+      "passed": true
+    },
+    {
+      "actual": "x",
+      "expected": "x",
+      "name": "normalize_title_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "af63f54c86021707",
+      "expected": "af63f54c86021707",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/182",
+      "expected": "10.1000/182",
+      "name": "doi_bare",
+      "passed": true
+    },
+    {
+      "actual": "10.1234/abc.2025",
+      "expected": "10.1234/abc.2025",
+      "name": "doi_from_url",
+      "passed": true
+    },
+    {
+      "actual": "10.5555/xyz_1",
+      "expected": "10.5555/xyz_1",
+      "name": "doi_prefixed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_validate_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_validate_bad",
+      "passed": true
+    },
+    {
+      "actual": 2024,
+      "expected": 2024,
+      "name": "year_int",
+      "passed": true
+    },
+    {
+      "actual": 2023,
+      "expected": 2023,
+      "name": "year_str",
+      "passed": true
+    },
+    {
+      "actual": 2022,
+      "expected": 2022,
+      "name": "year_slash",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "year_bad",
+      "passed": true
+    },
+    {
+      "actual": "doi:10.6000/x",
+      "expected": "doi:10.6000/x",
+      "name": "norm_id_doi",
+      "passed": true
+    },
+    {
+      "actual": "10.6000/x",
+      "expected": "10.6000/x",
+      "name": "norm_id_doi_value",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "norm_id_fallback_empty_doi",
+      "passed": true
+    },
+    {
+      "actual": "ti:fe89d94c5e7ed233",
+      "expected": "ti:fe89d94c5e7ed233",
+      "name": "norm_id_fallback_ti",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        4
+      ],
+      "expected": [
+        4,
+        4
+      ],
+      "name": "page_single",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        6
+      ],
+      "expected": [
+        5,
+        6
+      ],
+      "name": "page_multi",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        5
+      ],
+      "expected": [
+        4,
+        5
+      ],
+      "name": "page_plain_range",
+      "passed": true
+    },
+    {
+      "actual": [
+        10,
+        10
+      ],
+      "expected": [
+        10,
+        10
+      ],
+      "name": "page_double_digit",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "name": "page_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "name": "page_bad_order",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "name": "page_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quote_in_excerpt_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "quote_in_excerpt_false",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "quote_in_excerpt_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quote_case_fold",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "limitation_quote_overlap_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_complete_verified",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bind_complete_trace",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bind_complete_components",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_complete_overlap",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_missing_quote_verified",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_missing_quote_component",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_missing_quote_trace_lt_one",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_untraceable_verified",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_untraceable_component",
+      "passed": true
+    },
+    {
+      "actual": "quote_not_in_excerpt",
+      "expected": "quote_not_in_excerpt",
+      "name": "first_failed_reason",
+      "passed": true
+    },
+    {
+      "actual": "__MISSING__",
+      "expected": "__MISSING__",
+      "name": "mark_missing_empty",
+      "passed": true
+    },
+    {
+      "actual": "证据链",
+      "expected": "证据链",
+      "name": "mark_missing_keeps",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "four_columns_complete",
+      "passed": true
+    },
+    {
+      "actual": [
+        "limitation"
+      ],
+      "expected": [
+        "limitation"
+      ],
+      "name": "four_columns_missing_limitation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "four_columns_short_column",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "row_schema_no_error",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "consistency_clean_no_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "consistency_detects_copy",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_duplicate_ids",
+      "passed": true
+    },
+    {
+      "actual": {
+        "excerpt_ref": "P01#para3",
+        "page": "p.4",
+        "paragraph": 3,
+        "quote": "本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料",
+        "section": "讨论与局限"
+      },
+      "expected": {
+        "excerpt_ref": "P01#para3",
+        "page": "p.4",
+        "paragraph": 3,
+        "quote": "本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料",
+        "section": "讨论与局限"
+      },
+      "name": "roundtrip_sourceanchor",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor": {
+          "excerpt_ref": "P01#para3",
+          "page": "p.4",
+          "paragraph": 3,
+          "quote": "本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料",
+          "section": "讨论与局限"
+        },
+        "conclusion": "观测到覆盖率变化",
+        "consistency_flags": [],
+        "doi": "10.6000/x",
+        "doi_raw": "",
+        "fulltext_excerpt": "第3段：本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料，结论受限。",
+        "limitation": "实验仅在英文摘要集合上完成，未覆盖全文与多语种材料",
+        "limitation_quote_overlap": 0.0,
+        "limitation_verified": false,
+        "method": "基于证据审计的方法流程",
+        "missing_fields": [],
+        "norm_id": "doi:10.6000/x",
+        "paper_id": "P01",
+        "question": "研究问题如何界定",
+        "title": "T",
+        "title_norm": "",
+        "trace_components": {
+          "page_valid": true,
+          "paragraph_positive": true,
+          "quote_present": true,
+          "quote_traceable": true,
+          "section_present": true
+        },
+        "trace_score": 0.0,
+        "venue": "",
+        "year": 2024
+      },
+      "expected": {
+        "anchor": {
+          "excerpt_ref": "P01#para3",
+          "page": "p.4",
+          "paragraph": 3,
+          "quote": "本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料",
+          "section": "讨论与局限"
+        },
+        "conclusion": "观测到覆盖率变化",
+        "consistency_flags": [],
+        "doi": "10.6000/x",
+        "doi_raw": "",
+        "fulltext_excerpt": "第3段：本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料，结论受限。",
+        "limitation": "实验仅在英文摘要集合上完成，未覆盖全文与多语种材料",
+        "limitation_quote_overlap": 0.0,
+        "limitation_verified": false,
+        "method": "基于证据审计的方法流程",
+        "missing_fields": [],
+        "norm_id": "doi:10.6000/x",
+        "paper_id": "P01",
+        "question": "研究问题如何界定",
+        "title": "T",
+        "title_norm": "",
+        "trace_components": {
+          "page_valid": true,
+          "paragraph_positive": true,
+          "quote_present": true,
+          "quote_traceable": true,
+          "section_present": true
+        },
+        "trace_score": 0.0,
+        "venue": "",
+        "year": 2024
+      },
+      "name": "roundtrip_matrixrow",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field": "limitation",
+        "message": "来源绑定缺失",
+        "path": "papers[0].limitation",
+        "severity": "error"
+      },
+      "expected": {
+        "field": "limitation",
+        "message": "来源绑定缺失",
+        "path": "papers[0].limitation",
+        "severity": "error"
+      },
+      "name": "roundtrip_schemaissue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "duplicate_ids": [],
+        "error_flag_count": 0,
+        "excluded_count": 0,
+        "four_column_complete_count": 12,
+        "limitation_quote_overlap_mean": 0.5,
+        "limitation_verified_count": 12,
+        "missing_field_total": 0,
+        "row_count": 12,
+        "total_papers": 12,
+        "trace_score_mean": 1.0
+      },
+      "expected": {
+        "duplicate_ids": [],
+        "error_flag_count": 0,
+        "excluded_count": 0,
+        "four_column_complete_count": 12,
+        "limitation_quote_overlap_mean": 0.5,
+        "limitation_verified_count": 12,
+        "missing_field_total": 0,
+        "row_count": 12,
+        "total_papers": 12,
+        "trace_score_mean": 1.0
+      },
+      "name": "roundtrip_matrixstats",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "e2e_row_count",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "e2e_no_excluded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_all_verified",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "e2e_no_error_flags",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "e2e_trace_mean_one",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_rows": [
+          {
+            "anchor": {
+              "excerpt_ref": "Q00#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 0 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 0 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe0",
+            "doi_raw": "10.6000/probe0",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 0 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 0 的集合上完成了评估。",
+            "limitation": "研究局限编号 0 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 0 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe0",
+            "paper_id": "Q00",
+            "question": "研究问题编号 0 如何界定",
+            "title": "Evidence study number 0",
+            "title_norm": "0 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q01#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 1 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 1 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe1",
+            "doi_raw": "10.6000/probe1",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 1 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 1 的集合上完成了评估。",
+            "limitation": "研究局限编号 1 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 1 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe1",
+            "paper_id": "Q01",
+            "question": "研究问题编号 1 如何界定",
+            "title": "Evidence study number 1",
+            "title_norm": "1 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q02#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 2 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 2 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe2",
+            "doi_raw": "10.6000/probe2",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 2 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 2 的集合上完成了评估。",
+            "limitation": "研究局限编号 2 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 2 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe2",
+            "paper_id": "Q02",
+            "question": "研究问题编号 2 如何界定",
+            "title": "Evidence study number 2",
+            "title_norm": "2 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q03#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 3 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 3 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe3",
+            "doi_raw": "10.6000/probe3",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 3 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 3 的集合上完成了评估。",
+            "limitation": "研究局限编号 3 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 3 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe3",
+            "paper_id": "Q03",
+            "question": "研究问题编号 3 如何界定",
+            "title": "Evidence study number 3",
+            "title_norm": "3 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q04#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 4 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 4 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe4",
+            "doi_raw": "10.6000/probe4",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 4 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 4 的集合上完成了评估。",
+            "limitation": "研究局限编号 4 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 4 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe4",
+            "paper_id": "Q04",
+            "question": "研究问题编号 4 如何界定",
+            "title": "Evidence study number 4",
+            "title_norm": "4 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q05#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 5 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 5 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe5",
+            "doi_raw": "10.6000/probe5",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 5 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 5 的集合上完成了评估。",
+            "limitation": "研究局限编号 5 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 5 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe5",
+            "paper_id": "Q05",
+            "question": "研究问题编号 5 如何界定",
+            "title": "Evidence study number 5",
+            "title_norm": "5 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q06#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 6 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 6 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe6",
+            "doi_raw": "10.6000/probe6",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 6 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 6 的集合上完成了评估。",
+            "limitation": "研究局限编号 6 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 6 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe6",
+            "paper_id": "Q06",
+            "question": "研究问题编号 6 如何界定",
+            "title": "Evidence study number 6",
+            "title_norm": "6 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q07#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 7 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 7 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe7",
+            "doi_raw": "10.6000/probe7",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 7 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 7 的集合上完成了评估。",
+            "limitation": "研究局限编号 7 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 7 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe7",
+            "paper_id": "Q07",
+            "question": "研究问题编号 7 如何界定",
+            "title": "Evidence study number 7",
+            "title_norm": "7 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q08#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 8 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 8 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe8",
+            "doi_raw": "10.6000/probe8",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 8 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 8 的集合上完成了评估。",
+            "limitation": "研究局限编号 8 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 8 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe8",
+            "paper_id": "Q08",
+            "question": "研究问题编号 8 如何界定",
+            "title": "Evidence study number 8",
+            "title_norm": "8 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q09#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 9 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 9 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe9",
+            "doi_raw": "10.6000/probe9",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 9 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 9 的集合上完成了评估。",
+            "limitation": "研究局限编号 9 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 9 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe9",
+            "paper_id": "Q09",
+            "question": "研究问题编号 9 如何界定",
+            "title": "Evidence study number 9",
+            "title_norm": "9 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q10#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 10 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 10 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe10",
+            "doi_raw": "10.6000/probe10",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 10 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 10 的集合上完成了评估。",
+            "limitation": "研究局限编号 10 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 10 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe10",
+            "paper_id": "Q10",
+            "question": "研究问题编号 10 如何界定",
+            "title": "Evidence study number 10",
+            "title_norm": "10 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q11#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 11 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 11 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe11",
+            "doi_raw": "10.6000/probe11",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 11 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 11 的集合上完成了评估。",
+            "limitation": "研究局限编号 11 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 11 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe11",
+            "paper_id": "Q11",
+            "question": "研究问题编号 11 如何界定",
+            "title": "Evidence study number 11",
+            "title_norm": "11 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          }
+        ],
+        "config": {
+          "copy_threshold": 0.9,
+          "max_rows": 15,
+          "min_column_chars": 4,
+          "min_rows": 10,
+          "missing_token": "__MISSING__",
+          "overlap_min": 0.0
+        },
+        "consistency_flags": [],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "excluded": [],
+        "four_columns": [
+          "question",
+          "method",
+          "conclusion",
+          "limitation"
+        ],
+        "issues": [],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检",
+        "reading_protocol": "局限须绑定原文引句",
+        "reference_date": "",
+        "rows": [
+          {
+            "anchor": {
+              "excerpt_ref": "Q00#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 0 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 0 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe0",
+            "doi_raw": "10.6000/probe0",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 0 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 0 的集合上完成了评估。",
+            "limitation": "研究局限编号 0 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 0 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe0",
+            "paper_id": "Q00",
+            "question": "研究问题编号 0 如何界定",
+            "title": "Evidence study number 0",
+            "title_norm": "0 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q01#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 1 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 1 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe1",
+            "doi_raw": "10.6000/probe1",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 1 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 1 的集合上完成了评估。",
+            "limitation": "研究局限编号 1 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 1 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe1",
+            "paper_id": "Q01",
+            "question": "研究问题编号 1 如何界定",
+            "title": "Evidence study number 1",
+            "title_norm": "1 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q02#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 2 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 2 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe2",
+            "doi_raw": "10.6000/probe2",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 2 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 2 的集合上完成了评估。",
+            "limitation": "研究局限编号 2 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 2 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe2",
+            "paper_id": "Q02",
+            "question": "研究问题编号 2 如何界定",
+            "title": "Evidence study number 2",
+            "title_norm": "2 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q03#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 3 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 3 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe3",
+            "doi_raw": "10.6000/probe3",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 3 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 3 的集合上完成了评估。",
+            "limitation": "研究局限编号 3 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 3 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe3",
+            "paper_id": "Q03",
+            "question": "研究问题编号 3 如何界定",
+            "title": "Evidence study number 3",
+            "title_norm": "3 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q04#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 4 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 4 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe4",
+            "doi_raw": "10.6000/probe4",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 4 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 4 的集合上完成了评估。",
+            "limitation": "研究局限编号 4 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 4 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe4",
+            "paper_id": "Q04",
+            "question": "研究问题编号 4 如何界定",
+            "title": "Evidence study number 4",
+            "title_norm": "4 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q05#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 5 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 5 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe5",
+            "doi_raw": "10.6000/probe5",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 5 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 5 的集合上完成了评估。",
+            "limitation": "研究局限编号 5 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 5 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe5",
+            "paper_id": "Q05",
+            "question": "研究问题编号 5 如何界定",
+            "title": "Evidence study number 5",
+            "title_norm": "5 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q06#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 6 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 6 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe6",
+            "doi_raw": "10.6000/probe6",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 6 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 6 的集合上完成了评估。",
+            "limitation": "研究局限编号 6 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 6 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe6",
+            "paper_id": "Q06",
+            "question": "研究问题编号 6 如何界定",
+            "title": "Evidence study number 6",
+            "title_norm": "6 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q07#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 7 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 7 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe7",
+            "doi_raw": "10.6000/probe7",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 7 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 7 的集合上完成了评估。",
+            "limitation": "研究局限编号 7 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 7 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe7",
+            "paper_id": "Q07",
+            "question": "研究问题编号 7 如何界定",
+            "title": "Evidence study number 7",
+            "title_norm": "7 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q08#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 8 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 8 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe8",
+            "doi_raw": "10.6000/probe8",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 8 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 8 的集合上完成了评估。",
+            "limitation": "研究局限编号 8 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 8 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe8",
+            "paper_id": "Q08",
+            "question": "研究问题编号 8 如何界定",
+            "title": "Evidence study number 8",
+            "title_norm": "8 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q09#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 9 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 9 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe9",
+            "doi_raw": "10.6000/probe9",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 9 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 9 的集合上完成了评估。",
+            "limitation": "研究局限编号 9 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 9 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe9",
+            "paper_id": "Q09",
+            "question": "研究问题编号 9 如何界定",
+            "title": "Evidence study number 9",
+            "title_norm": "9 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q10#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 10 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 10 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe10",
+            "doi_raw": "10.6000/probe10",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 10 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 10 的集合上完成了评估。",
+            "limitation": "研究局限编号 10 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 10 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe10",
+            "paper_id": "Q10",
+            "question": "研究问题编号 10 如何界定",
+            "title": "Evidence study number 10",
+            "title_norm": "10 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q11#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 11 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 11 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe11",
+            "doi_raw": "10.6000/probe11",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 11 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 11 的集合上完成了评估。",
+            "limitation": "研究局限编号 11 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 11 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe11",
+            "paper_id": "Q11",
+            "question": "研究问题编号 11 如何界定",
+            "title": "Evidence study number 11",
+            "title_norm": "11 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          }
+        ],
+        "source_file": "",
+        "stats": {
+          "duplicate_ids": [],
+          "error_flag_count": 0,
+          "excluded_count": 0,
+          "four_column_complete_count": 12,
+          "limitation_quote_overlap_mean": 0.722222,
+          "limitation_verified_count": 12,
+          "missing_field_total": 0,
+          "row_count": 12,
+          "total_papers": 12,
+          "trace_score_mean": 1.0
+        }
+      },
+      "expected": {
+        "all_rows": [
+          {
+            "anchor": {
+              "excerpt_ref": "Q00#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 0 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 0 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe0",
+            "doi_raw": "10.6000/probe0",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 0 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 0 的集合上完成了评估。",
+            "limitation": "研究局限编号 0 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 0 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe0",
+            "paper_id": "Q00",
+            "question": "研究问题编号 0 如何界定",
+            "title": "Evidence study number 0",
+            "title_norm": "0 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q01#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 1 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 1 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe1",
+            "doi_raw": "10.6000/probe1",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 1 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 1 的集合上完成了评估。",
+            "limitation": "研究局限编号 1 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 1 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe1",
+            "paper_id": "Q01",
+            "question": "研究问题编号 1 如何界定",
+            "title": "Evidence study number 1",
+            "title_norm": "1 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q02#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 2 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 2 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe2",
+            "doi_raw": "10.6000/probe2",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 2 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 2 的集合上完成了评估。",
+            "limitation": "研究局限编号 2 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 2 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe2",
+            "paper_id": "Q02",
+            "question": "研究问题编号 2 如何界定",
+            "title": "Evidence study number 2",
+            "title_norm": "2 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q03#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 3 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 3 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe3",
+            "doi_raw": "10.6000/probe3",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 3 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 3 的集合上完成了评估。",
+            "limitation": "研究局限编号 3 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 3 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe3",
+            "paper_id": "Q03",
+            "question": "研究问题编号 3 如何界定",
+            "title": "Evidence study number 3",
+            "title_norm": "3 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q04#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 4 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 4 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe4",
+            "doi_raw": "10.6000/probe4",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 4 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 4 的集合上完成了评估。",
+            "limitation": "研究局限编号 4 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 4 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe4",
+            "paper_id": "Q04",
+            "question": "研究问题编号 4 如何界定",
+            "title": "Evidence study number 4",
+            "title_norm": "4 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q05#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 5 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 5 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe5",
+            "doi_raw": "10.6000/probe5",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 5 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 5 的集合上完成了评估。",
+            "limitation": "研究局限编号 5 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 5 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe5",
+            "paper_id": "Q05",
+            "question": "研究问题编号 5 如何界定",
+            "title": "Evidence study number 5",
+            "title_norm": "5 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q06#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 6 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 6 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe6",
+            "doi_raw": "10.6000/probe6",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 6 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 6 的集合上完成了评估。",
+            "limitation": "研究局限编号 6 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 6 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe6",
+            "paper_id": "Q06",
+            "question": "研究问题编号 6 如何界定",
+            "title": "Evidence study number 6",
+            "title_norm": "6 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q07#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 7 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 7 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe7",
+            "doi_raw": "10.6000/probe7",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 7 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 7 的集合上完成了评估。",
+            "limitation": "研究局限编号 7 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 7 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe7",
+            "paper_id": "Q07",
+            "question": "研究问题编号 7 如何界定",
+            "title": "Evidence study number 7",
+            "title_norm": "7 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q08#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 8 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 8 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe8",
+            "doi_raw": "10.6000/probe8",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 8 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 8 的集合上完成了评估。",
+            "limitation": "研究局限编号 8 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 8 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe8",
+            "paper_id": "Q08",
+            "question": "研究问题编号 8 如何界定",
+            "title": "Evidence study number 8",
+            "title_norm": "8 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q09#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 9 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 9 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe9",
+            "doi_raw": "10.6000/probe9",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 9 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 9 的集合上完成了评估。",
+            "limitation": "研究局限编号 9 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 9 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe9",
+            "paper_id": "Q09",
+            "question": "研究问题编号 9 如何界定",
+            "title": "Evidence study number 9",
+            "title_norm": "9 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q10#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 10 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 10 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe10",
+            "doi_raw": "10.6000/probe10",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 10 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 10 的集合上完成了评估。",
+            "limitation": "研究局限编号 10 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 10 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe10",
+            "paper_id": "Q10",
+            "question": "研究问题编号 10 如何界定",
+            "title": "Evidence study number 10",
+            "title_norm": "10 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q11#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 11 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 11 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe11",
+            "doi_raw": "10.6000/probe11",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 11 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 11 的集合上完成了评估。",
+            "limitation": "研究局限编号 11 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 11 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe11",
+            "paper_id": "Q11",
+            "question": "研究问题编号 11 如何界定",
+            "title": "Evidence study number 11",
+            "title_norm": "11 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          }
+        ],
+        "config": {
+          "copy_threshold": 0.9,
+          "max_rows": 15,
+          "min_column_chars": 4,
+          "min_rows": 10,
+          "missing_token": "__MISSING__",
+          "overlap_min": 0.0
+        },
+        "consistency_flags": [],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "excluded": [],
+        "four_columns": [
+          "question",
+          "method",
+          "conclusion",
+          "limitation"
+        ],
+        "issues": [],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检",
+        "reading_protocol": "局限须绑定原文引句",
+        "reference_date": "",
+        "rows": [
+          {
+            "anchor": {
+              "excerpt_ref": "Q00#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 0 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 0 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe0",
+            "doi_raw": "10.6000/probe0",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 0 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 0 的集合上完成了评估。",
+            "limitation": "研究局限编号 0 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 0 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe0",
+            "paper_id": "Q00",
+            "question": "研究问题编号 0 如何界定",
+            "title": "Evidence study number 0",
+            "title_norm": "0 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q01#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 1 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 1 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe1",
+            "doi_raw": "10.6000/probe1",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 1 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 1 的集合上完成了评估。",
+            "limitation": "研究局限编号 1 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 1 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe1",
+            "paper_id": "Q01",
+            "question": "研究问题编号 1 如何界定",
+            "title": "Evidence study number 1",
+            "title_norm": "1 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q02#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 2 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 2 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe2",
+            "doi_raw": "10.6000/probe2",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 2 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 2 的集合上完成了评估。",
+            "limitation": "研究局限编号 2 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 2 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe2",
+            "paper_id": "Q02",
+            "question": "研究问题编号 2 如何界定",
+            "title": "Evidence study number 2",
+            "title_norm": "2 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q03#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 3 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 3 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe3",
+            "doi_raw": "10.6000/probe3",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 3 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 3 的集合上完成了评估。",
+            "limitation": "研究局限编号 3 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 3 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe3",
+            "paper_id": "Q03",
+            "question": "研究问题编号 3 如何界定",
+            "title": "Evidence study number 3",
+            "title_norm": "3 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q04#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 4 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 4 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe4",
+            "doi_raw": "10.6000/probe4",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 4 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 4 的集合上完成了评估。",
+            "limitation": "研究局限编号 4 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 4 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe4",
+            "paper_id": "Q04",
+            "question": "研究问题编号 4 如何界定",
+            "title": "Evidence study number 4",
+            "title_norm": "4 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q05#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 5 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 5 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe5",
+            "doi_raw": "10.6000/probe5",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 5 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 5 的集合上完成了评估。",
+            "limitation": "研究局限编号 5 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 5 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe5",
+            "paper_id": "Q05",
+            "question": "研究问题编号 5 如何界定",
+            "title": "Evidence study number 5",
+            "title_norm": "5 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q06#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 6 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 6 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe6",
+            "doi_raw": "10.6000/probe6",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 6 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 6 的集合上完成了评估。",
+            "limitation": "研究局限编号 6 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 6 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe6",
+            "paper_id": "Q06",
+            "question": "研究问题编号 6 如何界定",
+            "title": "Evidence study number 6",
+            "title_norm": "6 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q07#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 7 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 7 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe7",
+            "doi_raw": "10.6000/probe7",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 7 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 7 的集合上完成了评估。",
+            "limitation": "研究局限编号 7 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 7 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe7",
+            "paper_id": "Q07",
+            "question": "研究问题编号 7 如何界定",
+            "title": "Evidence study number 7",
+            "title_norm": "7 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q08#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 8 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 8 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe8",
+            "doi_raw": "10.6000/probe8",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 8 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 8 的集合上完成了评估。",
+            "limitation": "研究局限编号 8 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 8 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe8",
+            "paper_id": "Q08",
+            "question": "研究问题编号 8 如何界定",
+            "title": "Evidence study number 8",
+            "title_norm": "8 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q09#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 9 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 9 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe9",
+            "doi_raw": "10.6000/probe9",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 9 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 9 的集合上完成了评估。",
+            "limitation": "研究局限编号 9 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 9 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe9",
+            "paper_id": "Q09",
+            "question": "研究问题编号 9 如何界定",
+            "title": "Evidence study number 9",
+            "title_norm": "9 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q10#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 10 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 10 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe10",
+            "doi_raw": "10.6000/probe10",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 10 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 10 的集合上完成了评估。",
+            "limitation": "研究局限编号 10 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 10 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe10",
+            "paper_id": "Q10",
+            "question": "研究问题编号 10 如何界定",
+            "title": "Evidence study number 10",
+            "title_norm": "10 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "anchor": {
+              "excerpt_ref": "Q11#para1",
+              "page": "p.2",
+              "paragraph": 1,
+              "quote": "本实验局限编号为 11 的样本范围与语料覆盖",
+              "section": "讨论"
+            },
+            "conclusion": "研究结论编号 11 的观测结果",
+            "consistency_flags": [],
+            "doi": "10.6000/probe11",
+            "doi_raw": "10.6000/probe11",
+            "fulltext_excerpt": "第1段：结果与讨论。本实验局限编号为 11 的样本范围与语料覆盖，因此结论需谨慎外推。我们在编号为 11 的集合上完成了评估。",
+            "limitation": "研究局限编号 11 样本范围与语料覆盖",
+            "limitation_quote_overlap": 0.722222,
+            "limitation_verified": true,
+            "method": "研究方法编号 11 的流程设计",
+            "missing_fields": [],
+            "norm_id": "doi:10.6000/probe11",
+            "paper_id": "Q11",
+            "question": "研究问题编号 11 如何界定",
+            "title": "Evidence study number 11",
+            "title_norm": "11 evidence number",
+            "trace_components": {
+              "page_valid": true,
+              "paragraph_positive": true,
+              "quote_present": true,
+              "quote_traceable": true,
+              "section_present": true
+            },
+            "trace_score": 1.0,
+            "venue": "Self Test Venue",
+            "year": 2024
+          }
+        ],
+        "source_file": "",
+        "stats": {
+          "duplicate_ids": [],
+          "error_flag_count": 0,
+          "excluded_count": 0,
+          "four_column_complete_count": 12,
+          "limitation_quote_overlap_mean": 0.722222,
+          "limitation_verified_count": 12,
+          "missing_field_total": 0,
+          "row_count": 12,
+          "total_papers": 12,
+          "trace_score_mean": 1.0
+        }
+      },
+      "name": "e2e_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "render_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_fields",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "trace_payload_verified_rows",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "missing_payload_excluded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_states_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_traceability",
+      "passed": true
+    },
+    {
+      "actual": 76,
+      "expected": 76,
+      "name": "self_test_payload_total",
+      "passed": true
+    }
+  ],
+  "passed": 77,
+  "total": 77
+}

@@ -1,0 +1,135 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "submission": {
+    "title": "合成自检：模拟审稿输入",
+    "venue": "自检用虚拟 venue",
+    "track": "regular",
+    "article_type": "research",
+    "language": "zh",
+    "version": "v1"
+  },
+  "rubric": {
+    "rubric_id": "selftest-rubric-v1",
+    "scale_max": 5,
+    "criteria": [
+      {
+        "dimension": "novelty",
+        "label": "新颖性与定位",
+        "weight": 0.2,
+        "expectation": "引言需说明研究空白与本文贡献，定位性断言须有文献支撑",
+        "required_signals": ["gap_statement", "contribution_statement"]
+      },
+      {
+        "dimension": "method_rigor",
+        "label": "方法严谨性",
+        "weight": 0.25,
+        "expectation": "材料、流程、参数可核对，关键组件有消融",
+        "required_signals": ["dataset_description", "reproducibility_details", "ablation"]
+      },
+      {
+        "dimension": "evidence",
+        "label": "证据充分性",
+        "weight": 0.3,
+        "expectation": "有基线对照、统计检验与定量结果",
+        "required_signals": ["baseline_comparison", "statistical_test", "quantitative_result"]
+      },
+      {
+        "dimension": "clarity",
+        "label": "写作清晰度",
+        "weight": 0.1,
+        "expectation": "术语有定义、句子可读、图表被正文引用",
+        "required_signals": []
+      },
+      {
+        "dimension": "reproducibility",
+        "label": "可复现性",
+        "weight": 0.15,
+        "expectation": "代码与数据获取途径明确",
+        "required_signals": ["code_availability", "data_availability"]
+      }
+    ]
+  },
+  "manuscript": {
+    "sections": [
+      {
+        "section_id": "abstract",
+        "title": "摘要",
+        "text": "本文提出一种用于影像分割的端到端流程，并在两个自建数据集上评估。该流程取得 81% 的分割指标，优于对照流程，可以推广到其他影像任务。"
+      },
+      {
+        "section_id": "introduction",
+        "title": "引言",
+        "text": "影像分割在临床工作流中承担关键作用。已有研究多集中在单一中心，跨中心泛化仍是空白。\n本文的贡献如下：提出一种轻量编码结构；给出两阶段训练流程；在两个数据集上完成评估。"
+      },
+      {
+        "section_id": "methods",
+        "title": "方法",
+        "text": "我们使用自建数据集 A 与数据集 B，按 7:3 划分训练与验证。输入统一重采样到 256×256，批大小为 8，训练 80 轮。\n编码器采用 DSC 模块与 DSC 残差单元，解码器使用双线性上采样。损失函数为交叉熵与 Dice 的组合。"
+      },
+      {
+        "section_id": "results",
+        "title": "结果",
+        "text": "在数据集 A 上，流程取得 81% 的分割指标与 74% 的重合指标；在数据集 B 上分别为 79% 与 72%。\n该流程在两个数据集上的表现说明编码结构与训练流程可以共同支持分割任务并且在输入分辨率变化时仍然保持稳定同时不需要额外的后处理步骤因此可以直接用于同类任务的实际部署与批量处理流程。\n多数样本的分割边界与人工标注接近。"
+      },
+      {
+        "section_id": "discussion",
+        "title": "讨论",
+        "text": "该流程在两个数据集上均可用，并且可以扩展到三维数据与多中心场景。"
+      }
+    ]
+  },
+  "known_issues": [
+    {
+      "issue_id": "K-01",
+      "source_step": 85,
+      "code": "value_deviation",
+      "severity": "critical",
+      "location": "results · 第 4 段",
+      "detail": "结果段数值与表格相差 0.13",
+      "action": "按表格原始数据改写该处数值"
+    },
+    {
+      "issue_id": "K-02",
+      "source_step": 84,
+      "code": "author_style",
+      "severity": "warning",
+      "location": "references · 条目 syn2023",
+      "detail": "作者书写缺全名",
+      "action": "统一作者书写格式"
+    },
+    {
+      "issue_id": "K-03",
+      "source_step": 84,
+      "code": "doi_missing",
+      "severity": "warning",
+      "location": "references · 条目 syn2024",
+      "detail": "参考文献缺 DOI",
+      "action": "补 DOI",
+      "resolved": true
+    }
+  ],
+  "policy": {
+    "scale_max": 5.0,
+    "accept_min": 4.0,
+    "minor_min": 3.2,
+    "major_min": 2.2,
+    "accept_min_dimension": 3.5,
+    "dimension_floor": 2.0,
+    "max_major_for_minor": 2,
+    "major_deduction": 0.8,
+    "minor_deduction": 0.3,
+    "coverage_floor": 0.4,
+    "min_section_words": 45,
+    "long_sentence_tokens": 40,
+    "long_sentence_ratio": 0.2,
+    "max_undefined_abbreviations": 2,
+    "max_vague_major": 0,
+    "min_major_issues": 1,
+    "min_issue_total": 3,
+    "min_reason_chars": 24,
+    "min_action_chars": 30,
+    "required_sections": ["introduction", "methods", "results", "discussion"],
+    "weight_tolerance": 1e-06
+  }
+}

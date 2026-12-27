@@ -1,0 +1,250 @@
+{
+  "acceptance_criteria": "导师逐条确认主张-证据匹配；未匹配项不进投稿稿",
+  "artifacts": [
+    "080_approval.md",
+    "080_approval_record.json",
+    "080_claim_decisions.csv",
+    "080_confirmation_ledger.jsonl",
+    "080_pending_actions.json",
+    "080_self_test.json",
+    "080_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物含 22/22 个必需字段；主张 6 条、证据 7 项、决定 5 条、状态表 6 条、台账 5 条",
+      "evidence": "080_approval_record.json",
+      "name": "main_artifact_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "公开等级序 ['A', 'B', 'C', 'D', 'E']、秩 {'A': 5, 'B': 4, 'C': 3, 'D': 2, 'E': 1}，上限规则与批准规则均已声明",
+      "evidence": "080_approval_record.json",
+      "name": "grade_scale_declared",
+      "passed": true
+    },
+    {
+      "detail": "类属性 requires_human=True；主产物与待办产物均声明 requires_human；正文含人工职责声明章节",
+      "evidence": "080_approval.md",
+      "name": "human_gate_declared",
+      "passed": true
+    },
+    {
+      "detail": "从 6 条状态表现场复算状态计数 {'approved_matched': 2, 'approved_above_evidence': 1, 'rejected': 1, 'needs_revision': 1, 'pending': 1, 'conflict': 0, 'invalid': 0}，与存储总账一致=True",
+      "evidence": "080_approval_record.json",
+      "name": "verdict_status_counts_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "带决定编号的主张 5 条且编号互不重复；冲突 0 条、待确认 1 条，合计等于主张总数 6",
+      "evidence": "080_claim_decisions.csv",
+      "name": "single_decision_per_claim",
+      "passed": true
+    },
+    {
+      "detail": "放行 2 条全部满足强度秩 <= 证据上限秩=True；批准超证据 1 条余量均为负=True；匹配项余量非负=True",
+      "evidence": "080_claim_decisions.csv",
+      "name": "approved_strength_within_evidence",
+      "passed": true
+    },
+    {
+      "detail": "4 条未放行主张全部在正文排除清单中列名并带原因代码=True",
+      "evidence": "080_approval.md",
+      "name": "excluded_claims_listed_in_report",
+      "passed": true
+    },
+    {
+      "detail": "2 条放行主张全部出现在正文放行清单=True；门禁放行清单与状态表一致=True",
+      "evidence": "080_approval.md",
+      "name": "released_claims_listed_in_report",
+      "passed": true
+    },
+    {
+      "detail": "待确认 1 条与放行清单交集为空=True",
+      "evidence": "080_approval_record.json",
+      "name": "unconfirmed_claims_never_released",
+      "passed": true
+    },
+    {
+      "detail": "逐条状态表 6 行与 JSON 状态表字段一致=True",
+      "evidence": "080_claim_decisions.csv",
+      "name": "decision_csv_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "台账 5 条逐条复算通过=True，链头一致=True，哈希差异 0 项",
+      "evidence": "080_confirmation_ledger.jsonl",
+      "name": "confirmation_ledger_chain_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "从 5 条决定重放第 1 轮：差异 0 项，冲突主张 []",
+      "evidence": "080_confirmation_ledger.jsonl",
+      "name": "ledger_replay_matches_verdicts",
+      "passed": true
+    },
+    {
+      "detail": "重算 6 条状态，门禁 evidence_mismatch，链头一致=True；存储的重算记录核对 6 条主张、5 条决定",
+      "evidence": "080_approval_record.json",
+      "name": "independent_recompute_passed",
+      "passed": true
+    },
+    {
+      "detail": "破坏性探针 9/9 触发（重复决定/缺决定/超证据/证据引用/缺理由/非法决定词/未知主张/早于开审/未登记确认人）",
+      "evidence": "080_verification.json",
+      "name": "detector_probes_all_fired",
+      "passed": true
+    },
+    {
+      "detail": "从产物重算总账：放行 2、排除 4、覆盖率 0.833333，与存储一致=True",
+      "evidence": "080_approval_record.json",
+      "name": "summary_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "现场复算门禁 evidence_mismatch（存在批准但强度超过证据上限的主张，必须先降级或撤回），与存储门禁一致=True",
+      "evidence": "080_approval_record.json",
+      "name": "gate_state_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "4 条行动项与 4 条未放行主张一一对应，责任人与动作类型均已登记=True",
+      "evidence": "080_pending_actions.json",
+      "name": "actions_cover_every_unreleased_claim",
+      "passed": true
+    },
+    {
+      "detail": "上游 079 可用=True，交叉核对主张 0 条，强度不一致 0 条；输入材料血缘 1 条且哈希合法",
+      "evidence": "080_approval_record.json",
+      "name": "upstream_lineage_honest",
+      "passed": true
+    },
+    {
+      "detail": "主产物登记 4 个配套产物哈希，全部与磁盘字节一致=True",
+      "evidence": "080_approval_record.json",
+      "name": "artifact_hashes_match_files",
+      "passed": true
+    },
+    {
+      "detail": "5 条台账记录均带确认人、可解析时间戳、受控决定词与理由摘要哈希",
+      "evidence": "080_confirmation_ledger.jsonl",
+      "name": "ledger_entries_carry_identity_and_time",
+      "passed": true
+    },
+    {
+      "detail": "阻断级缺陷 1 条、提醒级 1 条，全部在正文与核验记录中登记；未登记代码 []",
+      "evidence": "080_verification.json",
+      "name": "blocking_defects_enumerated",
+      "passed": true
+    },
+    {
+      "detail": "6 条主张的证据上限全部由证据库复算一致=True",
+      "evidence": "080_approval_record.json",
+      "name": "evidence_ceiling_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "第 1 轮决定 5 条、历史 0 条，合计等于台账 5 条",
+      "evidence": "080_approval_record.json",
+      "name": "decision_round_scope_closed",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 152/152 通过（要求 >= 40）",
+      "evidence": "080_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 080_approval.md 存在",
+      "evidence": "080_discussion_approval/outputs/080_approval.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 24 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_079']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:28+00:00",
+  "metrics": {
+    "above_evidence_total": 1,
+    "action_total": 4,
+    "blocking_count": 1,
+    "claim_total": 6,
+    "conflict_total": 0,
+    "coverage_ratio": 0.833333,
+    "current_decisions": 5,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "080_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/080_input.json",
+        "rows": 1,
+        "sha256": "b184d0af099365b19cc1ce0f92cc392a069a103961ffd1b4fe21cc8122176de8"
+      },
+      {
+        "name": "upstream_079",
+        "origin": "UPSTREAM_STEP_079",
+        "path": "079_claim_downgrade/outputs/079_downgrade_log.json",
+        "rows": 1,
+        "sha256": "e47c2c032464f616dbe2c78f2826f42a344e9faeedce970e6cb00570647d4d88"
+      }
+    ],
+    "decision_total": 5,
+    "evidence_total": 7,
+    "excluded_total": 4,
+    "gate_state": "evidence_mismatch",
+    "includable_total": 2,
+    "invalid_total": 0,
+    "ledger_length": 5,
+    "ledger_ok": true,
+    "match_ratio": 0.666667,
+    "matched_total": 2,
+    "mode": "selftest",
+    "needs_revision_total": 1,
+    "pending_total": 1,
+    "probe_count": 9,
+    "probes_all_fired": true,
+    "recompute_ok": true,
+    "rejected_total": 1,
+    "release_ratio": 0.333333,
+    "replay_ok": true,
+    "requires_human_review": true,
+    "self_test_passed": 152,
+    "self_test_total": 152,
+    "upstream_available": true,
+    "upstream_cross_checked": true,
+    "warning_count": 1
+  },
+  "mode": "selftest",
+  "note": "导师逐条确认记录由录入材料提供，程序只做上限复算、状态机闭环、台账哈希链与独立重算；缺记录如实标记待确认，不自动放行；只有「已批准且强度不超过证据上限」的主张进入放行清单",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "discussion_approval",
+  "started_at": "2026-12-27T04:27:28+00:00",
+  "step": 80
+}

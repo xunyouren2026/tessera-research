@@ -1,0 +1,1159 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "w01",
+      "expected": "w01",
+      "name": "normalize_key_strips_punct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "expected": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "coverage_ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "coverage_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": "uncalculated",
+      "expected": "uncalculated",
+      "name": "normalize_type_chinese",
+      "passed": true
+    },
+    {
+      "actual": "missing_baseline",
+      "expected": "missing_baseline",
+      "name": "normalize_type_english",
+      "passed": true
+    },
+    {
+      "actual": "negative",
+      "expected": "negative",
+      "name": "normalize_type_negative_alias",
+      "passed": true
+    },
+    {
+      "actual": "other",
+      "expected": "other",
+      "name": "normalize_type_unknown_falls_to_other",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "normalize_type_unknown_flag",
+      "passed": true
+    },
+    {
+      "actual": "high",
+      "expected": "high",
+      "name": "normalize_severity_chinese",
+      "passed": true
+    },
+    {
+      "actual": "unspecified",
+      "expected": "unspecified",
+      "name": "normalize_severity_unknown",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "severity_weight_critical",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "severity_weight_unspecified",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "type_weight_uncalculated",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "type_weight_other",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "severity_rank_order",
+      "passed": true
+    },
+    {
+      "actual": "admit_unknown",
+      "expected": "admit_unknown",
+      "name": "normalize_answer_kind_chinese",
+      "passed": true
+    },
+    {
+      "actual": "evidence_based",
+      "expected": "evidence_based",
+      "name": "normalize_answer_kind_evidence",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "normalize_answer_kind_absent",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_weakness_count",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "parse_question_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_method_point_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_manuscript_point_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+        "evidence_refs": [
+          "EV-01"
+        ],
+        "raw_type": "未复算",
+        "sections": [
+          "3.1"
+        ],
+        "severity": "critical",
+        "severity_label": "严重",
+        "severity_recognized": true,
+        "severity_weight": 4,
+        "type_recognized": true,
+        "weakness_id": "W-01",
+        "weakness_type": "uncalculated",
+        "weakness_type_label": "未复算"
+      },
+      "expected": {
+        "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+        "evidence_refs": [
+          "EV-01"
+        ],
+        "raw_type": "未复算",
+        "sections": [
+          "3.1"
+        ],
+        "severity": "critical",
+        "severity_label": "严重",
+        "severity_recognized": true,
+        "severity_weight": 4,
+        "type_recognized": true,
+        "weakness_id": "W-01",
+        "weakness_type": "uncalculated",
+        "weakness_type_label": "未复算"
+      },
+      "name": "weakness_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answer_kind": "admit_unknown",
+        "answer_kind_explicit": true,
+        "answer_kind_label": "承认不知道",
+        "answer_points": [
+          "合成回答要点：复算流程已在附录模板中固定。"
+        ],
+        "fallback_plan": {
+          "alternative_evidence": "合成替代证据：以附录中的留一法结果作为替代。",
+          "limitation": "合成受限因素：该复算受限于当前可得的记录范围。",
+          "planned_action": "合成计划补做：在答辩后按既定脚本重跑该复算。"
+        },
+        "method_point_ids": [
+          "M-01"
+        ],
+        "plan_complete": false,
+        "plan_missing_parts": [],
+        "priority_rank": 0,
+        "question_id": "Q-01",
+        "score": 0,
+        "text": "合成问题：关于关键中间量复算步骤如何补做的追问。",
+        "weakness_ids": [
+          "W-01"
+        ]
+      },
+      "expected": {
+        "answer_kind": "admit_unknown",
+        "answer_kind_explicit": true,
+        "answer_kind_label": "承认不知道",
+        "answer_points": [
+          "合成回答要点：复算流程已在附录模板中固定。"
+        ],
+        "fallback_plan": {
+          "alternative_evidence": "合成替代证据：以附录中的留一法结果作为替代。",
+          "limitation": "合成受限因素：该复算受限于当前可得的记录范围。",
+          "planned_action": "合成计划补做：在答辩后按既定脚本重跑该复算。"
+        },
+        "method_point_ids": [
+          "M-01"
+        ],
+        "plan_complete": false,
+        "plan_missing_parts": [],
+        "priority_rank": 0,
+        "question_id": "Q-01",
+        "score": 0,
+        "text": "合成问题：关于关键中间量复算步骤如何补做的追问。",
+        "weakness_ids": [
+          "W-01"
+        ]
+      },
+      "name": "question_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "design",
+        "kind_label": "设计",
+        "point_id": "MP-01",
+        "section": "3.1",
+        "statement": "合成稿件要点：设计层面的陈述点，仅用于结构校验。"
+      },
+      "expected": {
+        "kind": "design",
+        "kind_label": "设计",
+        "point_id": "MP-01",
+        "section": "3.1",
+        "statement": "合成稿件要点：设计层面的陈述点，仅用于结构校验。"
+      },
+      "name": "manuscript_point_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "point_id": "M-01",
+        "sections": [
+          "3.1"
+        ],
+        "statement": "合成方法学要点：口径一，仅用于结构校验。",
+        "topic": "synthetic-topic-a"
+      },
+      "expected": {
+        "point_id": "M-01",
+        "sections": [
+          "3.1"
+        ],
+        "statement": "合成方法学要点：口径一，仅用于结构校验。",
+        "topic": "synthetic-topic-a"
+      },
+      "name": "method_point_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "covered": true,
+        "description": "",
+        "evidence_refs": [],
+        "question_ids": [],
+        "question_total": 0,
+        "sections": [],
+        "severity": "unspecified",
+        "severity_label": "未标注",
+        "top_question_id": "",
+        "weakness_id": "W-1",
+        "weakness_type": "other",
+        "weakness_type_label": "其他"
+      },
+      "expected": {
+        "covered": true,
+        "description": "",
+        "evidence_refs": [],
+        "question_ids": [],
+        "question_total": 0,
+        "sections": [],
+        "severity": "unspecified",
+        "severity_label": "未标注",
+        "top_question_id": "",
+        "weakness_id": "W-1",
+        "weakness_type": "other",
+        "weakness_type_label": "其他"
+      },
+      "name": "coverage_row_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternative_evidence": "",
+        "complete": true,
+        "limitation": "",
+        "missing_parts": [],
+        "planned_action": "",
+        "question_id": "Q-1",
+        "weakness_ids": []
+      },
+      "expected": {
+        "alternative_evidence": "",
+        "complete": true,
+        "limitation": "",
+        "missing_parts": [],
+        "planned_action": "",
+        "question_id": "Q-1",
+        "weakness_ids": []
+      },
+      "name": "plan_row_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dangling_method_refs": [],
+        "dangling_weakness_refs": [],
+        "duplicate_questions": [],
+        "empty_answer_questions": [],
+        "gap_total": 1,
+        "missing_mandatory_types": [],
+        "missing_plan_questions": [],
+        "near_duplicate_pairs": [],
+        "orphan_questions": [],
+        "uncovered_weaknesses": [
+          "W-1"
+        ],
+        "unknown_section_weaknesses": [],
+        "unknown_type_weaknesses": [],
+        "unspecified_severity_weaknesses": []
+      },
+      "expected": {
+        "dangling_method_refs": [],
+        "dangling_weakness_refs": [],
+        "duplicate_questions": [],
+        "empty_answer_questions": [],
+        "gap_total": 1,
+        "missing_mandatory_types": [],
+        "missing_plan_questions": [],
+        "near_duplicate_pairs": [],
+        "orphan_questions": [],
+        "uncovered_weaknesses": [
+          "W-1"
+        ],
+        "unknown_section_weaknesses": [],
+        "unknown_type_weaknesses": [],
+        "unspecified_severity_weaknesses": []
+      },
+      "name": "gap_report_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bank_coverage_rows",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bank_all_covered",
+      "passed": true
+    },
+    {
+      "actual": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expected": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "bank_coverage_ratio_all_one",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bank_type_denominators_total",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bank_mandatory_types_present",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bank_weighted_index_one",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "bank_type_denominator_each_one",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bank_plan_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bank_plan_ratio_one",
+      "passed": true
+    },
+    {
+      "actual": {
+        "admit_unknown": 3,
+        "evidence_based": 5
+      },
+      "expected": {
+        "admit_unknown": 3,
+        "evidence_based": 5
+      },
+      "name": "bank_answer_kind_counts",
+      "passed": true
+    },
+    {
+      "actual": "Q-01",
+      "expected": "Q-01",
+      "name": "bank_priority_order_head",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "bank_priority_order_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bank_gap_clean",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bank_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "bank_coverage_row_covered_flags",
+      "passed": true
+    },
+    {
+      "actual": [
+        "W-03"
+      ],
+      "expected": [
+        "W-03"
+      ],
+      "name": "coverage_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "name": "coverage_gap_denominator_kept",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.0
+      ],
+      "expected": [
+        0.0
+      ],
+      "name": "coverage_gap_ratio_below_one",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_gap_index_below_one",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_gap_not_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-01"
+      ],
+      "expected": [
+        "Q-01"
+      ],
+      "name": "orphan_question_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-01->W-99"
+      ],
+      "expected": [
+        "Q-01->W-99"
+      ],
+      "name": "dangling_ref_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dangling_ref_not_clean",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dangling_ref_not_counted_as_weakness",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_ref_leaves_other_weakness_covered",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-01"
+      ],
+      "expected": [
+        "Q-01"
+      ],
+      "name": "missing_plan_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "planned_action"
+      ],
+      "expected": [
+        "planned_action"
+      ],
+      "name": "missing_plan_parts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_plan_ratio_below_one",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "missing_plan_row_incomplete",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "plan_validation_complete",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alternative_evidence",
+        "limitation",
+        "planned_action"
+      ],
+      "expected": [
+        "alternative_evidence",
+        "limitation",
+        "planned_action"
+      ],
+      "name": "plan_validation_missing_two",
+      "passed": true
+    },
+    {
+      "actual": "admit_unknown",
+      "expected": "admit_unknown",
+      "name": "answer_kind_inferred_admit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "answer_kind_inference_reason_kept",
+      "passed": true
+    },
+    {
+      "actual": "evidence_based",
+      "expected": "evidence_based",
+      "name": "answer_kind_inferred_evidence",
+      "passed": true
+    },
+    {
+      "actual": "admit_unknown",
+      "expected": "admit_unknown",
+      "name": "answer_kind_explicit_wins",
+      "passed": true
+    },
+    {
+      "actual": "显式声明",
+      "expected": "显式声明",
+      "name": "answer_kind_explicit_reason",
+      "passed": true
+    },
+    {
+      "actual": 48,
+      "expected": 48,
+      "name": "priority_score_known",
+      "passed": true
+    },
+    {
+      "actual": 25,
+      "expected": 25,
+      "name": "priority_score_low_severity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-01",
+        "Q-04",
+        "Q-07",
+        "Q-08",
+        "Q-02",
+        "Q-03",
+        "Q-05",
+        "Q-06"
+      ],
+      "expected": [
+        "Q-01",
+        "Q-04",
+        "Q-07",
+        "Q-08",
+        "Q-02",
+        "Q-03",
+        "Q-05",
+        "Q-06"
+      ],
+      "name": "priority_order_stable",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "priority_rank_assigned",
+      "passed": true
+    },
+    {
+      "actual": "Q-04",
+      "expected": "Q-04",
+      "name": "priority_tie_break_by_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "priority_descending_scores",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-08"
+      ],
+      "expected": [
+        "Q-08"
+      ],
+      "name": "duplicate_question_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "near_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "W-01"
+      ],
+      "expected": [
+        "W-01"
+      ],
+      "name": "unknown_section_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "W-01"
+      ],
+      "expected": [
+        "W-01"
+      ],
+      "name": "unknown_type_flagged",
+      "passed": true
+    },
+    {
+      "actual": "other",
+      "expected": "other",
+      "name": "unknown_type_goes_to_other",
+      "passed": true
+    },
+    {
+      "actual": [
+        "W-01"
+      ],
+      "expected": [
+        "W-01"
+      ],
+      "name": "unspecified_severity_flagged",
+      "passed": true
+    },
+    {
+      "actual": "WeaknessReferenceError",
+      "expected": "WeaknessReferenceError",
+      "name": "duplicate_weakness_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "WeaknessReferenceError",
+      "expected": "WeaknessReferenceError",
+      "name": "missing_weakness_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "DefenseSchemaError",
+      "expected": "DefenseSchemaError",
+      "name": "empty_weaknesses_raises",
+      "passed": true
+    },
+    {
+      "actual": "QuestionStructureError",
+      "expected": "QuestionStructureError",
+      "name": "duplicate_question_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "QuestionStructureError",
+      "expected": "QuestionStructureError",
+      "name": "missing_question_text_raises",
+      "passed": true
+    },
+    {
+      "actual": "QuestionStructureError",
+      "expected": "QuestionStructureError",
+      "name": "empty_questions_raises",
+      "passed": true
+    },
+    {
+      "actual": "DefenseSchemaError",
+      "expected": "DefenseSchemaError",
+      "name": "non_mapping_root_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "limitations_entry_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "limitations_category_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        "SL1",
+        "SL2",
+        "SL3"
+      ],
+      "expected": [
+        "SL1",
+        "SL2",
+        "SL3"
+      ],
+      "name": "limitations_entry_ids",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "limitations_byte_length",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "pdf_page_count_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "pdf_page_count_ignores_pages_node",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_unavailable_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_unavailable_no_missing_claim",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_available_verifiable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_available_counts_compared",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "cross_available_entry_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_human_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_upstream_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_question_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_weakness_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_coverage_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_denominator_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_plan_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_gap_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_boundary_statement",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "markdown_free_of_fill_in_markers",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_has_counts",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "json_has_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_has_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+        "evidence_refs": [
+          "EV-01"
+        ],
+        "raw_type": "未复算",
+        "sections": [
+          "3.1"
+        ],
+        "severity": "critical",
+        "severity_label": "严重",
+        "severity_recognized": true,
+        "severity_weight": 4,
+        "type_recognized": true,
+        "weakness_id": "W-01",
+        "weakness_type": "uncalculated",
+        "weakness_type_label": "未复算"
+      },
+      "expected": {
+        "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+        "evidence_refs": [
+          "EV-01"
+        ],
+        "raw_type": "未复算",
+        "sections": [
+          "3.1"
+        ],
+        "severity": "critical",
+        "severity_label": "严重",
+        "severity_recognized": true,
+        "severity_weight": 4,
+        "type_recognized": true,
+        "weakness_id": "W-01",
+        "weakness_type": "uncalculated",
+        "weakness_type_label": "未复算"
+      },
+      "name": "json_roundtrip_bank",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "json_roundtrip_gap_total",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "coverage_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "coverage_csv_covered_flag",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "plan_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "plan_csv_complete_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "plan_csv_has_three_parts",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "verification_artifact_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_requires_human",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 133,
+  "slug": "defense_prep_v1",
+  "step": 91,
+  "total": 133
+}

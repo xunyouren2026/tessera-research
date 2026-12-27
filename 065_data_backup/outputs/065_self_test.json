@@ -1,0 +1,910 @@
+{
+  "cases": [
+    {
+      "actual": "data_backup",
+      "expected": "data_backup",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "065_backup_manifest.json",
+      "expected": "065_backup_manifest.json",
+      "name": "artifact_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": 65,
+      "expected": 65,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "tar.gz",
+        "zip"
+      ],
+      "expected": [
+        "tar.gz",
+        "zip"
+      ],
+      "name": "archive_formats",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty_reference",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_reference",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_matches_framework_io",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hash_equal_case_insensitive",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "hash_equal_different",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 3421780262,
+      "expected": 3421780262,
+      "name": "crc32_reference",
+      "passed": true
+    },
+    {
+      "actual": "cbf29ce484222325",
+      "expected": "cbf29ce484222325",
+      "name": "fnv1a_empty_reference",
+      "passed": true
+    },
+    {
+      "actual": "d1d9e826d3c3982e",
+      "expected": "d1d9e826d3c3982e",
+      "name": "fnv1a_stable",
+      "passed": true
+    },
+    {
+      "actual": "medialocala",
+      "expected": "medialocala",
+      "name": "normalize_media_key",
+      "passed": true
+    },
+    {
+      "actual": "raw/sub/a.bin",
+      "expected": "raw/sub/a.bin",
+      "name": "normalize_rel_backslash",
+      "passed": true
+    },
+    {
+      "actual": "raw/a.bin",
+      "expected": "raw/a.bin",
+      "name": "normalize_rel_dup_slash",
+      "passed": true
+    },
+    {
+      "actual": "raw/measurements_001.csv",
+      "expected": "raw/measurements_001.csv",
+      "name": "validate_rel_accepts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_rel_rejects_traversal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_rel_rejects_absolute",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_rel_rejects_drive",
+      "passed": true
+    },
+    {
+      "actual": "raw/x.csv",
+      "expected": "raw/x.csv",
+      "name": "source_tail_strips_root",
+      "passed": true
+    },
+    {
+      "actual": "bytes:616263",
+      "expected": "bytes:616263",
+      "name": "decode_utf8",
+      "passed": true
+    },
+    {
+      "actual": "bytes:000102030a0dff80414243",
+      "expected": "bytes:000102030a0dff80414243",
+      "name": "decode_base64",
+      "passed": true
+    },
+    {
+      "actual": "bytes:000102030a0dff80414243",
+      "expected": "bytes:000102030a0dff80414243",
+      "name": "decode_hex",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decode_unknown_encoding_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decode_bad_base64_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "media_distinct_true",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "media_distinct_no_reasons",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "media_distinct_false_duplicate",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "media_distinct_false_similar",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "validate_media_config_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_media_single_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_media_no_offsite_raises",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "chunked_sha256_chunk_1",
+      "passed": true
+    },
+    {
+      "actual": 1256,
+      "expected": 1256,
+      "name": "chunked_sha256_size_1",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "chunked_sha256_chunk_3",
+      "passed": true
+    },
+    {
+      "actual": 1256,
+      "expected": 1256,
+      "name": "chunked_sha256_size_3",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "chunked_sha256_chunk_7",
+      "passed": true
+    },
+    {
+      "actual": 1256,
+      "expected": 1256,
+      "name": "chunked_sha256_size_7",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "chunked_sha256_chunk_64",
+      "passed": true
+    },
+    {
+      "actual": 1256,
+      "expected": 1256,
+      "name": "chunked_sha256_size_64",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "chunked_sha256_chunk_65536",
+      "passed": true
+    },
+    {
+      "actual": 1256,
+      "expected": 1256,
+      "name": "chunked_sha256_size_65536",
+      "passed": true
+    },
+    {
+      "actual": 1256,
+      "expected": 1256,
+      "name": "copy_returns_size",
+      "passed": true
+    },
+    {
+      "actual": "bytes:30313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "expected": "bytes:30313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "name": "copy_content_identical",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "copy_hash_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "backup_one_hash_match",
+      "passed": true
+    },
+    {
+      "actual": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "expected": "e19f9c0ded32f8022a538630b213ac8d1f74e1159014238745d3c34968c226b3",
+      "name": "backup_one_src_equals_dst",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "detect_tamper_unchanged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_tamper_after_modify",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "detect_missing_now",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_missing_true",
+      "passed": true
+    },
+    {
+      "actual": "4922e07f26e41bf33238db129c4963ec0c967178142fed7e108a392b904e1e0e",
+      "expected": "4922e07f26e41bf33238db129c4963ec0c967178142fed7e108a392b904e1e0e",
+      "name": "aggregate_deterministic",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "aggregate_changes_on_edit",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "checksum_records_count",
+      "passed": true
+    },
+    {
+      "actual": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "name": "checksum_record_hash",
+      "passed": true
+    },
+    {
+      "actual": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  backups/A/a",
+      "expected": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  backups/A/a",
+      "name": "sha256sum_line_format",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "sha256sum_parse_count",
+      "passed": true
+    },
+    {
+      "actual": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "sha256sum_parse_value",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "sha256sum_ignores_bad_line",
+      "passed": true
+    },
+    {
+      "actual": "bytes:1f8b",
+      "expected": "bytes:1f8b",
+      "name": "tar_starts_with_gzip_magic",
+      "passed": true
+    },
+    {
+      "actual": "bytes:504b",
+      "expected": "bytes:504b",
+      "name": "zip_starts_with_pk_magic",
+      "passed": true
+    },
+    {
+      "actual": [
+        "raw/a.bin",
+        "raw/b.bin"
+      ],
+      "expected": [
+        "raw/a.bin",
+        "raw/b.bin"
+      ],
+      "name": "tar_readback_members",
+      "passed": true
+    },
+    {
+      "actual": "bytes:616c706861",
+      "expected": "bytes:616c706861",
+      "name": "tar_readback_content",
+      "passed": true
+    },
+    {
+      "actual": "bytes:62657461",
+      "expected": "bytes:62657461",
+      "name": "zip_readback_content",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tar_bad_payload_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "zip_bad_payload_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_archive_members_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_archive_detects_bad_hash",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "read_archive_unknown_format_raises",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "restore_file_count",
+      "passed": true
+    },
+    {
+      "actual": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8",
+      "expected": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8",
+      "name": "restore_hash_matches_source",
+      "passed": true
+    },
+    {
+      "actual": "bytes:616c706861",
+      "expected": "bytes:616c706861",
+      "name": "restore_file_on_disk",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "count_files_under",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "conservation_source_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "conservation_per_media",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_all_equal",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "disk_state_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "disk_state_detects_backup_changed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "disk_state_detects_missing_source",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tamper_drill_clean_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tamper_drill_detects_modification",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tamper_drill_detects_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tamper_drill_hash_changed",
+      "passed": true
+    },
+    {
+      "actual": {
+        "content_encoding": "hex",
+        "entry_id": "S1",
+        "materialized_at": "ts",
+        "rel_path": "source/a",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 12
+      },
+      "expected": {
+        "content_encoding": "hex",
+        "entry_id": "S1",
+        "materialized_at": "ts",
+        "rel_path": "source/a",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 12
+      },
+      "name": "roundtrip_source_file",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "ssd",
+        "label": "label",
+        "location": "loc",
+        "media_id": "M1",
+        "offsite": true,
+        "target_dir": "backups/M1"
+      },
+      "expected": {
+        "kind": "ssd",
+        "label": "label",
+        "location": "loc",
+        "media_id": "M1",
+        "offsite": true,
+        "target_dir": "backups/M1"
+      },
+      "name": "roundtrip_media_target",
+      "passed": true
+    },
+    {
+      "actual": {
+        "backed_up_at": "ts",
+        "backup_path": "backups/M1/a",
+        "backup_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "entry_id": "E1",
+        "hash_match": true,
+        "media_id": "M1",
+        "size_bytes": 12,
+        "source_path": "source/a",
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "status": "copied_verified"
+      },
+      "expected": {
+        "backed_up_at": "ts",
+        "backup_path": "backups/M1/a",
+        "backup_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "entry_id": "E1",
+        "hash_match": true,
+        "media_id": "M1",
+        "size_bytes": 12,
+        "source_path": "source/a",
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "status": "copied_verified"
+      },
+      "name": "roundtrip_backup_entry",
+      "passed": true
+    },
+    {
+      "actual": {
+        "media_id": "M1",
+        "record_id": "C1",
+        "registered_at": "ts",
+        "rel_path": "backups/M1/a",
+        "scope": "backup_copy",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "expected": {
+        "media_id": "M1",
+        "record_id": "C1",
+        "registered_at": "ts",
+        "rel_path": "backups/M1/a",
+        "scope": "backup_copy",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "name": "roundtrip_checksum_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "fmt": "zip",
+        "media_id": "M1",
+        "member_count": 1,
+        "members": [
+          {
+            "name": "a",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "rel_path": "archives/M1.zip",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "verified": true
+      },
+      "expected": {
+        "fmt": "zip",
+        "media_id": "M1",
+        "member_count": 1,
+        "members": [
+          {
+            "name": "a",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "rel_path": "archives/M1.zip",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "verified": true
+      },
+      "name": "roundtrip_archive_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "d",
+        "issue_id": "I1",
+        "kind": "missing_backup",
+        "path": "backups/M1/a",
+        "severity": "error"
+      },
+      "expected": {
+        "detail": "d",
+        "issue_id": "I1",
+        "kind": "missing_backup",
+        "path": "backups/M1/a",
+        "severity": "error"
+      },
+      "name": "roundtrip_integrity_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_match": true,
+        "details": [
+          {
+            "match": true,
+            "rel_path": "a"
+          }
+        ],
+        "files_compared": 1,
+        "media_id": "M1",
+        "source_dir": "restore/M1/zip"
+      },
+      "expected": {
+        "all_match": true,
+        "details": [
+          {
+            "match": true,
+            "rel_path": "a"
+          }
+        ],
+        "files_compared": 1,
+        "media_id": "M1",
+        "source_dir": "restore/M1/zip"
+      },
+      "name": "roundtrip_restore_drill",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aggregate_fingerprint": "4922e07f26e41bf33238db129c4963ec0c967178142fed7e108a392b904e1e0e",
+        "archives": [
+          {
+            "fmt": "zip",
+            "media_id": "M1",
+            "member_count": 1,
+            "members": [
+              {
+                "name": "a",
+                "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              }
+            ],
+            "rel_path": "archives/M1.zip",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "verified": true
+          }
+        ],
+        "checksums": [
+          {
+            "media_id": "M1",
+            "record_id": "C1",
+            "registered_at": "ts",
+            "rel_path": "backups/M1/a",
+            "scope": "backup_copy",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "entries": [
+          {
+            "backed_up_at": "ts",
+            "backup_path": "backups/M1/a",
+            "backup_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "entry_id": "E1",
+            "hash_match": true,
+            "media_id": "M1",
+            "size_bytes": 12,
+            "source_path": "source/a",
+            "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "copied_verified"
+          }
+        ],
+        "generated_at": "ts",
+        "issues": [
+          {
+            "detail": "d",
+            "issue_id": "I1",
+            "kind": "missing_backup",
+            "path": "backups/M1/a",
+            "severity": "error"
+          }
+        ],
+        "media": [
+          {
+            "kind": "ssd",
+            "label": "label",
+            "location": "loc",
+            "media_id": "M1",
+            "offsite": true,
+            "target_dir": "backups/M1"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "restore_drills": [
+          {
+            "all_match": true,
+            "details": [
+              {
+                "match": true,
+                "rel_path": "a"
+              }
+            ],
+            "files_compared": 1,
+            "media_id": "M1",
+            "source_dir": "restore/M1/zip"
+          }
+        ],
+        "slug": "data_backup",
+        "sources": [
+          {
+            "content_encoding": "hex",
+            "entry_id": "S1",
+            "materialized_at": "ts",
+            "rel_path": "source/a",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "size_bytes": 12
+          }
+        ],
+        "step": 65
+      },
+      "expected": {
+        "aggregate_fingerprint": "4922e07f26e41bf33238db129c4963ec0c967178142fed7e108a392b904e1e0e",
+        "archives": [
+          {
+            "fmt": "zip",
+            "media_id": "M1",
+            "member_count": 1,
+            "members": [
+              {
+                "name": "a",
+                "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              }
+            ],
+            "rel_path": "archives/M1.zip",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "verified": true
+          }
+        ],
+        "checksums": [
+          {
+            "media_id": "M1",
+            "record_id": "C1",
+            "registered_at": "ts",
+            "rel_path": "backups/M1/a",
+            "scope": "backup_copy",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "entries": [
+          {
+            "backed_up_at": "ts",
+            "backup_path": "backups/M1/a",
+            "backup_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "entry_id": "E1",
+            "hash_match": true,
+            "media_id": "M1",
+            "size_bytes": 12,
+            "source_path": "source/a",
+            "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "copied_verified"
+          }
+        ],
+        "generated_at": "ts",
+        "issues": [
+          {
+            "detail": "d",
+            "issue_id": "I1",
+            "kind": "missing_backup",
+            "path": "backups/M1/a",
+            "severity": "error"
+          }
+        ],
+        "media": [
+          {
+            "kind": "ssd",
+            "label": "label",
+            "location": "loc",
+            "media_id": "M1",
+            "offsite": true,
+            "target_dir": "backups/M1"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "restore_drills": [
+          {
+            "all_match": true,
+            "details": [
+              {
+                "match": true,
+                "rel_path": "a"
+              }
+            ],
+            "files_compared": 1,
+            "media_id": "M1",
+            "source_dir": "restore/M1/zip"
+          }
+        ],
+        "slug": "data_backup",
+        "sources": [
+          {
+            "content_encoding": "hex",
+            "entry_id": "S1",
+            "materialized_at": "ts",
+            "rel_path": "source/a",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "size_bytes": 12
+          }
+        ],
+        "step": 65
+      },
+      "name": "roundtrip_manifest",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_csv_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_jsonl_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_sources_count",
+      "passed": true
+    }
+  ],
+  "passed": 98,
+  "total": 98
+}

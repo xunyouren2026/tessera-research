@@ -1,0 +1,85 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "condition design self-test probe",
+  "factors": [
+    {"name": "prompt_style", "levels": ["plain", "structured"], "role": "independent"},
+    {"name": "retrieval", "levels": ["off", "on"], "role": "independent"},
+    {"name": "verification", "levels": ["none", "self_check"], "role": "independent"}
+  ],
+  "confounders": [
+    {"id": "CF01", "name": "model_version", "control_strategy": "固定同一模型权重"},
+    {"id": "CF02", "name": "input_length", "control_strategy": "统一 token 截断上限"},
+    {"id": "CF03", "name": "evaluator", "control_strategy": "同一评分器与盲法"},
+    {"id": "CF04", "name": "time_budget", "control_strategy": "统一推理时延预算"}
+  ],
+  "conditions": [
+    {
+      "id": "C01",
+      "name": "no_signal_negative",
+      "type": "negative_control",
+      "factor_levels": {"prompt_style": "plain", "retrieval": "off", "verification": "none"},
+      "purpose": "提供无任何处理信号的阴性参照，界定测量下限",
+      "rationale": "该组合不启用待测机制，用作判断背景响应幅度的参照",
+      "confounder_notes": [
+        {"confounder_id": "CF01", "reason": "固定同一模型权重，使模型版本不随条件变化", "control_action": "权重哈希锁定"},
+        {"confounder_id": "CF02", "reason": "统一输入截断长度，消除长度差异带来的偏移", "control_action": "统一截断策略"}
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "plain_prompt_baseline",
+      "type": "baseline",
+      "factor_levels": {"prompt_style": "structured", "retrieval": "off", "verification": "none"},
+      "purpose": "作为结构化提示但无检索无校验的基线对照",
+      "rationale": "仅相对阴性对照改变提示样式，用于隔离提示因子贡献",
+      "confounder_notes": [
+        {"confounder_id": "CF01", "reason": "与阴性对照共用同一模型权重，锁定版本混杂", "control_action": "权重哈希锁定"},
+        {"confounder_id": "CF03", "reason": "评分器保持同一实例并采用盲法，消除评分口径漂移", "control_action": "评分器实例固定"}
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "retrieval_treatment",
+      "type": "treatment",
+      "factor_levels": {"prompt_style": "structured", "retrieval": "on", "verification": "none"},
+      "purpose": "启用检索的处理条件，检验检索因子的净效应",
+      "rationale": "仅相对基线打开检索，保持提示与校验不变以单一因子比较",
+      "confounder_notes": [
+        {"confounder_id": "CF02", "reason": "输入长度统一截断，避免检索引入长度混杂", "control_action": "统一截断策略"},
+        {"confounder_id": "CF04", "reason": "推理时延预算统一，排除计算时间差异", "control_action": "时延预算固定"}
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "verification_ablation",
+      "type": "ablation",
+      "factor_levels": {"prompt_style": "structured", "retrieval": "on", "verification": "self_check"},
+      "purpose": "在处理链上追加自校验环节，观察消融式增量",
+      "rationale": "仅相对处理条件改变校验因子，形成单一因子差异",
+      "confounder_notes": [
+        {"confounder_id": "CF01", "reason": "模型权重与处理条件一致，锁定版本混杂", "control_action": "权重哈希锁定"},
+        {"confounder_id": "CF03", "reason": "评分器与盲法口径保持一致，避免评分漂移", "control_action": "评分器实例固定"}
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "human_reference_positive",
+      "type": "positive_control",
+      "factor_levels": {"prompt_style": "plain", "retrieval": "on", "verification": "self_check"},
+      "purpose": "作为人工参考式的阳性对照，检验体系能否识别已知强信号",
+      "rationale": "与消融条件仅差提示因子，便于核验判定链路的有效性",
+      "confounder_notes": [
+        {"confounder_id": "CF04", "reason": "时延预算与其余条件一致，排除时间预算混杂", "control_action": "时延预算固定"},
+        {"confounder_id": "CF02", "reason": "统一截断长度，避免参考样本长度差异", "control_action": "统一截断策略"}
+      ]
+    }
+  ],
+  "randomization": {
+    "total_sample_size": 123,
+    "seed": 20261115,
+    "strata": {"batch": ["B1", "B2", "B3"]},
+    "weights": {"C01": 1, "C02": 1, "C03": 1, "C04": 1, "C05": 1},
+    "block_repeats": 2
+  }
+}

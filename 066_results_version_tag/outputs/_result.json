@@ -1,0 +1,229 @@
+{
+  "acceptance_criteria": "结果+环境+代码同标签；标签说明写清复现命令",
+  "artifacts": [
+    "066_tag.json",
+    "066_manifest.csv",
+    "066_manifest.jsonl",
+    "066_tag.md",
+    "066_self_test.json",
+    "066_verification.json",
+    "066_tag.txt"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 066_tag.txt 长度 3104，含标签名 v1.0-results",
+      "evidence": "066_tag.txt",
+      "name": "main_tag_txt_contains_tag_name",
+      "passed": true
+    },
+    {
+      "detail": "主产物含标签名/版本/创建时间/指纹/说明/三类清单/复现命令",
+      "evidence": "066_tag.txt",
+      "name": "tag_txt_has_full_schema",
+      "passed": true
+    },
+    {
+      "detail": "结果 2 / 代码 2 / 环境快照 'selftest_inputs/066_registered/environment_snapshot.txt' 同标签",
+      "evidence": "066_tag.json",
+      "name": "three_categories_present_in_one_tag",
+      "passed": true
+    },
+    {
+      "detail": "结果清单 2/2 读盘核验一致，问题 0 条",
+      "evidence": "066_verification.json",
+      "name": "every_result_file_hash_verified",
+      "passed": true
+    },
+    {
+      "detail": "代码清单 2/2 读盘核验一致",
+      "evidence": "066_verification.json",
+      "name": "every_code_file_hash_verified",
+      "passed": true
+    },
+    {
+      "detail": "环境快照 selftest_inputs/066_registered/environment_snapshot.txt 读盘哈希与登记一致",
+      "evidence": "066_verification.json",
+      "name": "environment_snapshot_resolved_and_verified",
+      "passed": true
+    },
+    {
+      "detail": "缺失/悬空/越界引用 0 条",
+      "evidence": "066_verification.json",
+      "name": "no_missing_or_dangling_refs",
+      "passed": true
+    },
+    {
+      "detail": "正式清单哈希不符 0 条",
+      "evidence": "066_verification.json",
+      "name": "no_hash_mismatch_in_formal_manifest",
+      "passed": true
+    },
+    {
+      "detail": "工作树状态 clean（登记哈希 vs 读盘哈希）",
+      "evidence": "066_verification.json",
+      "name": "worktree_clean",
+      "passed": true
+    },
+    {
+      "detail": "复现命令问题 []；命令='python -m research_agent run 66 --selftest && cat 066_results_version_tag/outputs/066_tag.txt'",
+      "evidence": "066_tag.txt",
+      "name": "repro_command_complete",
+      "passed": true
+    },
+    {
+      "detail": "可执行入口 True；主产物引用 True",
+      "evidence": "066_tag.txt",
+      "name": "repro_has_entrypoint_and_artifact_ref",
+      "passed": true
+    },
+    {
+      "detail": "主产物 [5] 节含完整复现命令字符串/工作目录/预期产物/参数",
+      "evidence": "066_tag.txt",
+      "name": "tag_txt_writes_full_repro_command",
+      "passed": true
+    },
+    {
+      "detail": "悬空产物引用 []",
+      "evidence": "066_tag.json",
+      "name": "repro_artifact_reference_consistency",
+      "passed": true
+    },
+    {
+      "detail": "指纹 130755da8670… 重算一致",
+      "evidence": "066_tag.json",
+      "name": "content_fingerprint_recompute_matches",
+      "passed": true
+    },
+    {
+      "detail": "与 3 个前序标签比较，冲突 []",
+      "evidence": "066_tag.json",
+      "name": "tag_name_unique",
+      "passed": true
+    },
+    {
+      "detail": "版本 1.0.0 与标签名 v1.0-results 核心一致",
+      "evidence": "066_tag.json",
+      "name": "semantic_version_consistent_with_tag_name",
+      "passed": true
+    },
+    {
+      "detail": "守恒问题 []；总数 5 去重后 5",
+      "evidence": "066_manifest.csv",
+      "name": "three_manifests_conserved_and_deduped",
+      "passed": true
+    },
+    {
+      "detail": "3/3 探针按预期理由被拦截",
+      "evidence": "066_verification.json",
+      "name": "interception_probes_all_blocked",
+      "passed": true
+    },
+    {
+      "detail": "故意哈希不符样本被 hash_mismatch 理由拦截",
+      "evidence": "066_verification.json",
+      "name": "hash_mismatch_sample_intercepted",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 82/82 通过",
+      "evidence": "066_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "TagRecord.to_dict/from_dict 往返一致",
+      "evidence": "066_tag.json",
+      "name": "tag_schema_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 5 行 / 期望 5 行，哈希列合法",
+      "evidence": "066_manifest.jsonl",
+      "name": "manifest_jsonl_parseable_and_complete",
+      "passed": true
+    },
+    {
+      "detail": "CSV 5 行 / 期望 5 行",
+      "evidence": "066_manifest.csv",
+      "name": "manifest_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 含三类清单表头与复现命令小节",
+      "evidence": "066_tag.md",
+      "name": "markdown_renders_tables_and_repro",
+      "passed": true
+    },
+    {
+      "detail": "主产物 066_tag.txt 存在",
+      "evidence": "066_results_version_tag/outputs/066_tag.txt",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 24 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['SYNTHETIC_SELFTEST']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:26+00:00",
+  "metrics": {
+    "code_file_count": 2,
+    "content_fingerprint": "130755da867074c80960fb05f1e631211bc81dfb4245f7741f5bd54545f9b836",
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "066_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/066_input.json",
+        "rows": 1,
+        "sha256": "dad75a9448250350e25b01e8639634b018dd80c9ca93c758aa6375ae76a529ca"
+      }
+    ],
+    "environment_snapshot": "selftest_inputs/066_registered/environment_snapshot.txt",
+    "fingerprint_ok": true,
+    "integrity_issue_count": 0,
+    "mode": "selftest",
+    "probes_all_blocked": true,
+    "repro_artifact_consistency": true,
+    "repro_command_ok": true,
+    "result_file_count": 2,
+    "self_test_passed": 82,
+    "self_test_total": 82,
+    "semantic_version": "1.0.0",
+    "tag_name": "v1.0-results",
+    "tag_unique": true,
+    "tagging_allowed": true,
+    "verified_file_count": 5,
+    "worktree_state": "clean"
+  },
+  "mode": "selftest",
+  "note": "标签三类引用、版本与复现命令均来自输入材料；程序做真实读盘 SHA-256 核验、程序化拦截与多格式登记，不执行 git 打标签",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "results_version_tag",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 66
+}

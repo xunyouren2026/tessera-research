@@ -1,0 +1,744 @@
+{
+  "analysis_id": "selfcheck-074-negative-interpretation",
+  "analysis_timestamp": "2026-11-16T09:00:00+00:00",
+  "artifact": "074_negative.md",
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "074_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/074_input.json",
+      "rows": 1,
+      "sha256": "51e7cd8067f3ad718c8490885bea8c5f7ca88f452887ecdb467238dabe2d931b"
+    },
+    {
+      "name": "upstream_070",
+      "origin": "UPSTREAM_STEP_070",
+      "path": "070_hypothesis_testing/outputs/070_tests.json",
+      "rows": 1,
+      "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed"
+    },
+    {
+      "name": "upstream_030",
+      "origin": "UPSTREAM_STEP_030",
+      "path": "030_power_analysis/outputs/030_power.md",
+      "rows": 1,
+      "sha256": "e8d960b3ed455e8317868697f303c0577d43858e84c0c92a26c5d510db51d0ee"
+    }
+  ],
+  "genesis": "3d2df3e12d7bd04bf83a891b71dd3a1678fac88235da6392d28c250bcf64d805",
+  "hash_chain": {
+    "genesis": "3d2df3e12d7bd04bf83a891b71dd3a1678fac88235da6392d28c250bcf64d805",
+    "head": "dcb8647457c03d24018b3a82f7741744bf02a0e832f413da011af983ff7c3225",
+    "length": 4,
+    "mismatches": [],
+    "ok": true
+  },
+  "methodology": "判定口径：先由区间反推标准误并复算双侧概率与功效，再对三条候选原因分别给出数值依据；方法不灵敏或功效不足成立时，禁止把阴性读数升级为假设层面的证据；所有概率值低于 alpha 的检验保持阴性归类，不改写为阳性或倾向性表述。",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "records": [
+    {
+      "causes": [
+        {
+          "boundary_note": "即便区间排除所关注效应，区间内的微小效应仍不能排除；此处只能表述为「未获本数据支持」，不能表述为绝对否定。",
+          "cause_id": "HYPOTHESIS_NOT_SUPPORTED",
+          "cause_label": "假设本身错误（所假设的效应缺乏支持）",
+          "evidence_refs": [
+            "070:T1:p_value_effect_ci_n",
+            "030:T1:power_required_n_sesoi",
+            "074_input:method_profiles:T1:instrument-A"
+          ],
+          "metrics": {
+            "ci_excludes_sesoi": true,
+            "method_gate_passed": true,
+            "observed_n": 200,
+            "power": 0.998817,
+            "power_gate_passed": true,
+            "required_n": 63,
+            "small_effect": true
+          },
+          "numeric_basis": [
+            "功效 0.998817 >= 目标 0.8（容差 0.02）",
+            "实际每组样本量 200 >= 所需 63",
+            "区间 [-0.123, 0.183] 排除 [-0.5, 0.5] = True",
+            "观测效应绝对值 0.03 <= 小效应界 0.2",
+            "方法门控通过=True；功效门控通过=True"
+          ],
+          "supported": true
+        },
+        {
+          "boundary_note": "当功效低于目标且区间同时覆盖零与关注效应时，不能据当前读数在无效应与有实际意义效应之间作区分。",
+          "cause_id": "INSUFFICIENT_POWER",
+          "cause_label": "统计功效不足",
+          "evidence_refs": [
+            "070:T1:p_value_effect_ci_n",
+            "030:T1:power_required_n_observed_n_sesoi"
+          ],
+          "metrics": {
+            "ci_includes_null": true,
+            "ci_includes_sesoi": false,
+            "n_short": false,
+            "observed_n": 200,
+            "power": 0.998817,
+            "power_low": false,
+            "required_n": 63,
+            "target_power": 0.8
+          },
+          "numeric_basis": [
+            "功效 0.998817 与目标 0.8（容差 0.02）",
+            "实际每组样本量 200 与所需每组样本量 63",
+            "区间 [-0.123, 0.183] 覆盖零=True 且覆盖关注效应=False"
+          ],
+          "supported": false
+        },
+        {
+          "boundary_note": "方法灵敏度指标未达标时，当前阴性读数只说明该测量链路未检出信号，不直接构成假设层面的证据。",
+          "cause_id": "METHOD_INSENSITIVE",
+          "cause_label": "方法不灵敏",
+          "evidence_refs": [
+            "074_input:method_profiles:T1:instrument-A",
+            "030:T1:sesoi"
+          ],
+          "metrics": {
+            "assay_resolution_effect": 0.1,
+            "dynamic_range_coverage": 0.98,
+            "low_control": false,
+            "low_coverage": false,
+            "low_reliability": false,
+            "poor_resolution": false,
+            "positive_control_detection_rate": 0.96,
+            "reliability": 0.91,
+            "resolution_ratio": 0.2
+          },
+          "numeric_basis": [],
+          "supported": false
+        }
+      ],
+      "consistency": {
+        "alpha_match": true,
+        "ci_contains_point_estimate": true,
+        "ci_width_positive": true,
+        "note": "区间/效应量/概率/功效/样本量在容差内自洽",
+        "overall": true,
+        "p_consistent": true,
+        "p_gap": 0.000751,
+        "p_recomputed": 0.700751,
+        "power_consistent": true,
+        "power_gap": 0.0,
+        "power_recomputed": 0.998817,
+        "required_n_consistent": true,
+        "required_n_gap": 0,
+        "required_n_recomputed": 63,
+        "sample_size_match": true,
+        "standard_error_from_ci": 0.078063,
+        "test_id": "T1",
+        "z_from_effect_and_ci": 0.384307
+      },
+      "hypothesis": {
+        "alpha": 0.05,
+        "ci_high": 0.183,
+        "ci_low": -0.123,
+        "claim_direction": "positive",
+        "effect_size": 0.03,
+        "metric": "standardized_mean_difference",
+        "n_per_group": 200,
+        "p_value": 0.7,
+        "source_step": 70,
+        "test_id": "T1",
+        "test_type": "paired_t"
+      },
+      "method": {
+        "assay_resolution_effect": 0.1,
+        "dynamic_range_coverage": 0.98,
+        "method_name": "instrument-A",
+        "positive_control_detection_rate": 0.96,
+        "reliability": 0.91,
+        "resolution_unit": "standardized_effect",
+        "test_id": "T1"
+      },
+      "neutral_wording": "检验 T1 采用 paired_t，双侧概率为 0.7，alpha 为 0.05，标准化效应量为 0.03，区间为 [-0.123, 0.183]，每组样本量为 200。功效分析给出功效 0.998817，达到目标功效所需每组样本量为 63，所关注效应水平为 0.5。判定档位：证据不支持所关注的效应水平。在方法灵敏度指标达标、功效达到目标且区间排除所关注效应水平的前提下，「效应达到实际关注水平」这一命题未获本数据支持；区间内的微小效应仍不能被排除，故不采用绝对否定措辞。",
+      "power": {
+        "alpha": 0.05,
+        "approximation": "two_sample_normal",
+        "observed_n_per_group": 200,
+        "power": 0.998817,
+        "required_n_per_group": 63,
+        "sesoi": 0.5,
+        "source_step": 30,
+        "test_id": "T1"
+      },
+      "prev_hash": "3d2df3e12d7bd04bf83a891b71dd3a1678fac88235da6392d28c250bcf64d805",
+      "record_hash": "bf08d0fbc1f776c26c97b7719154573bace1038955d97bfc7ff9f4593ef2fbf1",
+      "statement_audits": [
+        {
+          "flags": [
+            "absolute_negative",
+            "overreads_small_effect"
+          ],
+          "grounded": false,
+          "reason": "区间 [-0.123, 0.183] 未穷尽全部效应，绝对化措辞不成立：完全无效、被证伪；区间虽排除关注效应，但点估计 0.03 附近的小效应仍在区间内，不可作绝对否定",
+          "severity": "high",
+          "statement_id": "S1",
+          "test_id": "T1",
+          "text": "该干预完全无效，原假设被证伪。",
+          "text_sha256": "9e603522ed3543ce"
+        }
+      ],
+      "supported_cause_ids": [
+        "HYPOTHESIS_NOT_SUPPORTED"
+      ],
+      "test_id": "T1",
+      "verdict_class": "证据不支持所关注的效应水平"
+    },
+    {
+      "causes": [
+        {
+          "boundary_note": "即便区间排除所关注效应，区间内的微小效应仍不能排除；此处只能表述为「未获本数据支持」，不能表述为绝对否定。",
+          "cause_id": "HYPOTHESIS_NOT_SUPPORTED",
+          "cause_label": "假设本身错误（所假设的效应缺乏支持）",
+          "evidence_refs": [
+            "070:T2:p_value_effect_ci_n",
+            "030:T2:power_required_n_sesoi",
+            "074_input:method_profiles:T2:instrument-B"
+          ],
+          "metrics": {
+            "ci_excludes_sesoi": false,
+            "method_gate_passed": true,
+            "observed_n": 20,
+            "power": 0.352409,
+            "power_gate_passed": false,
+            "required_n": 63,
+            "small_effect": false
+          },
+          "numeric_basis": [
+            "功效 0.352409 >= 目标 0.8（容差 0.02）",
+            "实际每组样本量 20 >= 所需 63",
+            "区间 [-0.15, 0.85] 排除 [-0.5, 0.5] = False",
+            "观测效应绝对值 0.35 <= 小效应界 0.2",
+            "方法门控通过=True；功效门控通过=False"
+          ],
+          "supported": false
+        },
+        {
+          "boundary_note": "当功效低于目标且区间同时覆盖零与关注效应时，不能据当前读数在无效应与有实际意义效应之间作区分。",
+          "cause_id": "INSUFFICIENT_POWER",
+          "cause_label": "统计功效不足",
+          "evidence_refs": [
+            "070:T2:p_value_effect_ci_n",
+            "030:T2:power_required_n_observed_n_sesoi"
+          ],
+          "metrics": {
+            "ci_includes_null": true,
+            "ci_includes_sesoi": true,
+            "n_short": true,
+            "observed_n": 20,
+            "power": 0.352409,
+            "power_low": true,
+            "required_n": 63,
+            "target_power": 0.8
+          },
+          "numeric_basis": [
+            "功效 0.352409 与目标 0.8（容差 0.02）",
+            "实际每组样本量 20 与所需每组样本量 63",
+            "区间 [-0.15, 0.85] 覆盖零=True 且覆盖关注效应=True"
+          ],
+          "supported": true
+        },
+        {
+          "boundary_note": "方法灵敏度指标未达标时，当前阴性读数只说明该测量链路未检出信号，不直接构成假设层面的证据。",
+          "cause_id": "METHOD_INSENSITIVE",
+          "cause_label": "方法不灵敏",
+          "evidence_refs": [
+            "074_input:method_profiles:T2:instrument-B",
+            "030:T2:sesoi"
+          ],
+          "metrics": {
+            "assay_resolution_effect": 0.12,
+            "dynamic_range_coverage": 0.96,
+            "low_control": false,
+            "low_coverage": false,
+            "low_reliability": false,
+            "poor_resolution": false,
+            "positive_control_detection_rate": 0.94,
+            "reliability": 0.89,
+            "resolution_ratio": 0.24
+          },
+          "numeric_basis": [],
+          "supported": false
+        }
+      ],
+      "consistency": {
+        "alpha_match": true,
+        "ci_contains_point_estimate": true,
+        "ci_width_positive": true,
+        "note": "区间/效应量/概率/功效/样本量在容差内自洽",
+        "overall": true,
+        "p_consistent": true,
+        "p_gap": 7.1e-05,
+        "p_recomputed": 0.170071,
+        "power_consistent": true,
+        "power_gap": 0.0,
+        "power_recomputed": 0.352409,
+        "required_n_consistent": true,
+        "required_n_gap": 0,
+        "required_n_recomputed": 63,
+        "sample_size_match": true,
+        "standard_error_from_ci": 0.255107,
+        "test_id": "T2",
+        "z_from_effect_and_ci": 1.371975
+      },
+      "hypothesis": {
+        "alpha": 0.05,
+        "ci_high": 0.85,
+        "ci_low": -0.15,
+        "claim_direction": "positive",
+        "effect_size": 0.35,
+        "metric": "standardized_mean_difference",
+        "n_per_group": 20,
+        "p_value": 0.17,
+        "source_step": 70,
+        "test_id": "T2",
+        "test_type": "paired_t"
+      },
+      "method": {
+        "assay_resolution_effect": 0.12,
+        "dynamic_range_coverage": 0.96,
+        "method_name": "instrument-B",
+        "positive_control_detection_rate": 0.94,
+        "reliability": 0.89,
+        "resolution_unit": "standardized_effect",
+        "test_id": "T2"
+      },
+      "neutral_wording": "检验 T2 采用 paired_t，双侧概率为 0.17，alpha 为 0.05，标准化效应量为 0.35，区间为 [-0.15, 0.85]，每组样本量为 20。功效分析给出功效 0.352409，达到目标功效所需每组样本量为 63，所关注效应水平为 0.5。判定档位：现有数据不足以判定。当前功效低于目标水平且区间同时覆盖零与关注效应水平，本数据不足以在「无效应」与「有实际意义效应」之间作出区分；如需判定，应先补足样本量。",
+      "power": {
+        "alpha": 0.05,
+        "approximation": "two_sample_normal",
+        "observed_n_per_group": 20,
+        "power": 0.352409,
+        "required_n_per_group": 63,
+        "sesoi": 0.5,
+        "source_step": 30,
+        "test_id": "T2"
+      },
+      "prev_hash": "bf08d0fbc1f776c26c97b7719154573bace1038955d97bfc7ff9f4593ef2fbf1",
+      "record_hash": "980081f7f55fe665fac62e5b18b7c74dbcf473203d9a14cda5c643413476cff3",
+      "statement_audits": [
+        {
+          "flags": [
+            "positive_spin_on_negative"
+          ],
+          "grounded": false,
+          "reason": "双侧概率 0.17 不低于 alpha 0.05，却出现倾向性措辞：接近显著、改善趋势",
+          "severity": "high",
+          "statement_id": "S2",
+          "test_id": "T2",
+          "text": "结果提示存在改善趋势，接近显著。",
+          "text_sha256": "c023072b6353d29f"
+        }
+      ],
+      "supported_cause_ids": [
+        "INSUFFICIENT_POWER"
+      ],
+      "test_id": "T2",
+      "verdict_class": "现有数据不足以判定"
+    },
+    {
+      "causes": [
+        {
+          "boundary_note": "即便区间排除所关注效应，区间内的微小效应仍不能排除；此处只能表述为「未获本数据支持」，不能表述为绝对否定。",
+          "cause_id": "HYPOTHESIS_NOT_SUPPORTED",
+          "cause_label": "假设本身错误（所假设的效应缺乏支持）",
+          "evidence_refs": [
+            "070:T3:p_value_effect_ci_n",
+            "030:T3:power_required_n_sesoi",
+            "074_input:method_profiles:T3:instrument-C"
+          ],
+          "metrics": {
+            "ci_excludes_sesoi": true,
+            "method_gate_passed": false,
+            "observed_n": 180,
+            "power": 0.997311,
+            "power_gate_passed": true,
+            "required_n": 63,
+            "small_effect": true
+          },
+          "numeric_basis": [
+            "功效 0.997311 >= 目标 0.8（容差 0.02）",
+            "实际每组样本量 180 >= 所需 63",
+            "区间 [-0.227, 0.387] 排除 [-0.5, 0.5] = True",
+            "观测效应绝对值 0.08 <= 小效应界 0.2",
+            "方法门控通过=False；功效门控通过=True"
+          ],
+          "supported": false
+        },
+        {
+          "boundary_note": "当功效低于目标且区间同时覆盖零与关注效应时，不能据当前读数在无效应与有实际意义效应之间作区分。",
+          "cause_id": "INSUFFICIENT_POWER",
+          "cause_label": "统计功效不足",
+          "evidence_refs": [
+            "070:T3:p_value_effect_ci_n",
+            "030:T3:power_required_n_observed_n_sesoi"
+          ],
+          "metrics": {
+            "ci_includes_null": true,
+            "ci_includes_sesoi": false,
+            "n_short": false,
+            "observed_n": 180,
+            "power": 0.997311,
+            "power_low": false,
+            "required_n": 63,
+            "target_power": 0.8
+          },
+          "numeric_basis": [
+            "功效 0.997311 与目标 0.8（容差 0.02）",
+            "实际每组样本量 180 与所需每组样本量 63",
+            "区间 [-0.227, 0.387] 覆盖零=True 且覆盖关注效应=False"
+          ],
+          "supported": false
+        },
+        {
+          "boundary_note": "方法灵敏度指标未达标时，当前阴性读数只说明该测量链路未检出信号，不直接构成假设层面的证据。",
+          "cause_id": "METHOD_INSENSITIVE",
+          "cause_label": "方法不灵敏",
+          "evidence_refs": [
+            "074_input:method_profiles:T3:instrument-C",
+            "030:T3:sesoi"
+          ],
+          "metrics": {
+            "assay_resolution_effect": 0.8,
+            "dynamic_range_coverage": 0.7,
+            "low_control": true,
+            "low_coverage": true,
+            "low_reliability": true,
+            "poor_resolution": true,
+            "positive_control_detection_rate": 0.55,
+            "reliability": 0.62,
+            "resolution_ratio": 1.6
+          },
+          "numeric_basis": [
+            "阳性对照检出率 0.55 < 阈值 0.8",
+            "信度 0.62 < 阈值 0.7",
+            "动态范围覆盖 0.7 < 阈值 0.9",
+            "分辨力效应 0.8 / 关注效应 0.5 = 1.6 > 阈值 1"
+          ],
+          "supported": true
+        }
+      ],
+      "consistency": {
+        "alpha_match": true,
+        "ci_contains_point_estimate": true,
+        "ci_width_positive": true,
+        "note": "区间/效应量/概率/功效/样本量在容差内自洽",
+        "overall": true,
+        "p_consistent": true,
+        "p_gap": 0.000467,
+        "p_recomputed": 0.609533,
+        "power_consistent": true,
+        "power_gap": 0.0,
+        "power_recomputed": 0.997311,
+        "required_n_consistent": true,
+        "required_n_gap": 0,
+        "required_n_recomputed": 63,
+        "sample_size_match": true,
+        "standard_error_from_ci": 0.156636,
+        "test_id": "T3",
+        "z_from_effect_and_ci": 0.51074
+      },
+      "hypothesis": {
+        "alpha": 0.05,
+        "ci_high": 0.387,
+        "ci_low": -0.227,
+        "claim_direction": "positive",
+        "effect_size": 0.08,
+        "metric": "standardized_mean_difference",
+        "n_per_group": 180,
+        "p_value": 0.61,
+        "source_step": 70,
+        "test_id": "T3",
+        "test_type": "mcnemar_derived"
+      },
+      "method": {
+        "assay_resolution_effect": 0.8,
+        "dynamic_range_coverage": 0.7,
+        "method_name": "instrument-C",
+        "positive_control_detection_rate": 0.55,
+        "reliability": 0.62,
+        "resolution_unit": "standardized_effect",
+        "test_id": "T3"
+      },
+      "neutral_wording": "检验 T3 采用 mcnemar_derived，双侧概率为 0.61，alpha 为 0.05，标准化效应量为 0.08，区间为 [-0.227, 0.387]，每组样本量为 180。功效分析给出功效 0.997311，达到目标功效所需每组样本量为 63，所关注效应水平为 0.5。判定档位：方法灵敏度不足，读数不可据以判定假设。方法灵敏度画像中至少一项指标未达方法学阈值，当前阴性读数只能说明该测量链路未检出信号，不足以支撑假设层面的判断。",
+      "power": {
+        "alpha": 0.05,
+        "approximation": "two_sample_normal",
+        "observed_n_per_group": 180,
+        "power": 0.997311,
+        "required_n_per_group": 63,
+        "sesoi": 0.5,
+        "source_step": 30,
+        "test_id": "T3"
+      },
+      "prev_hash": "980081f7f55fe665fac62e5b18b7c74dbcf473203d9a14cda5c643413476cff3",
+      "record_hash": "005709b2a327da036f41e40ffaf193359c0d4c49c28aab4819297cb4ac8b4e94",
+      "statement_audits": [
+        {
+          "flags": [
+            "absolute_negative",
+            "ignores_method_limitation"
+          ],
+          "grounded": false,
+          "reason": "区间 [-0.227, 0.387] 未穷尽全部效应，绝对化措辞不成立：不成立；方法灵敏度存在未达标指标，含否定含义但未交代方法局限",
+          "severity": "high",
+          "statement_id": "S3",
+          "test_id": "T3",
+          "text": "未观察到组间差异，因此该假设不成立。",
+          "text_sha256": "d0884cd991817144"
+        }
+      ],
+      "supported_cause_ids": [
+        "METHOD_INSENSITIVE"
+      ],
+      "test_id": "T3",
+      "verdict_class": "方法灵敏度不足，读数不可据以判定假设"
+    },
+    {
+      "causes": [
+        {
+          "boundary_note": "即便区间排除所关注效应，区间内的微小效应仍不能排除；此处只能表述为「未获本数据支持」，不能表述为绝对否定。",
+          "cause_id": "HYPOTHESIS_NOT_SUPPORTED",
+          "cause_label": "假设本身错误（所假设的效应缺乏支持）",
+          "evidence_refs": [
+            "070:T4:p_value_effect_ci_n",
+            "030:T4:power_required_n_sesoi",
+            "074_input:method_profiles:T4:instrument-D"
+          ],
+          "metrics": {
+            "ci_excludes_sesoi": false,
+            "method_gate_passed": false,
+            "observed_n": 25,
+            "power": 0.423794,
+            "power_gate_passed": false,
+            "required_n": 63,
+            "small_effect": false
+          },
+          "numeric_basis": [
+            "功效 0.423794 >= 目标 0.8（容差 0.02）",
+            "实际每组样本量 25 >= 所需 63",
+            "区间 [-0.244, 0.844] 排除 [-0.5, 0.5] = False",
+            "观测效应绝对值 0.3 <= 小效应界 0.2",
+            "方法门控通过=False；功效门控通过=False"
+          ],
+          "supported": false
+        },
+        {
+          "boundary_note": "当功效低于目标且区间同时覆盖零与关注效应时，不能据当前读数在无效应与有实际意义效应之间作区分。",
+          "cause_id": "INSUFFICIENT_POWER",
+          "cause_label": "统计功效不足",
+          "evidence_refs": [
+            "070:T4:p_value_effect_ci_n",
+            "030:T4:power_required_n_observed_n_sesoi"
+          ],
+          "metrics": {
+            "ci_includes_null": true,
+            "ci_includes_sesoi": true,
+            "n_short": true,
+            "observed_n": 25,
+            "power": 0.423794,
+            "power_low": true,
+            "required_n": 63,
+            "target_power": 0.8
+          },
+          "numeric_basis": [
+            "功效 0.423794 与目标 0.8（容差 0.02）",
+            "实际每组样本量 25 与所需每组样本量 63",
+            "区间 [-0.244, 0.844] 覆盖零=True 且覆盖关注效应=True"
+          ],
+          "supported": true
+        },
+        {
+          "boundary_note": "方法灵敏度指标未达标时，当前阴性读数只说明该测量链路未检出信号，不直接构成假设层面的证据。",
+          "cause_id": "METHOD_INSENSITIVE",
+          "cause_label": "方法不灵敏",
+          "evidence_refs": [
+            "074_input:method_profiles:T4:instrument-D",
+            "030:T4:sesoi"
+          ],
+          "metrics": {
+            "assay_resolution_effect": 0.18,
+            "dynamic_range_coverage": 0.88,
+            "low_control": true,
+            "low_coverage": true,
+            "low_reliability": true,
+            "poor_resolution": false,
+            "positive_control_detection_rate": 0.6,
+            "reliability": 0.65,
+            "resolution_ratio": 0.36
+          },
+          "numeric_basis": [
+            "阳性对照检出率 0.6 < 阈值 0.8",
+            "信度 0.65 < 阈值 0.7",
+            "动态范围覆盖 0.88 < 阈值 0.9"
+          ],
+          "supported": true
+        }
+      ],
+      "consistency": {
+        "alpha_match": true,
+        "ci_contains_point_estimate": true,
+        "ci_width_positive": true,
+        "note": "区间/效应量/概率/功效/样本量在容差内自洽",
+        "overall": true,
+        "p_consistent": true,
+        "p_gap": 0.000242,
+        "p_recomputed": 0.279758,
+        "power_consistent": true,
+        "power_gap": 0.0,
+        "power_recomputed": 0.423794,
+        "required_n_consistent": true,
+        "required_n_gap": 0,
+        "required_n_recomputed": 63,
+        "sample_size_match": true,
+        "standard_error_from_ci": 0.277556,
+        "test_id": "T4",
+        "z_from_effect_and_ci": 1.080862
+      },
+      "hypothesis": {
+        "alpha": 0.05,
+        "ci_high": 0.844,
+        "ci_low": -0.244,
+        "claim_direction": "positive",
+        "effect_size": 0.3,
+        "metric": "standardized_mean_difference",
+        "n_per_group": 25,
+        "p_value": 0.28,
+        "source_step": 70,
+        "test_id": "T4",
+        "test_type": "wilcoxon_derived"
+      },
+      "method": {
+        "assay_resolution_effect": 0.18,
+        "dynamic_range_coverage": 0.88,
+        "method_name": "instrument-D",
+        "positive_control_detection_rate": 0.6,
+        "reliability": 0.65,
+        "resolution_unit": "standardized_effect",
+        "test_id": "T4"
+      },
+      "neutral_wording": "检验 T4 采用 wilcoxon_derived，双侧概率为 0.28，alpha 为 0.05，标准化效应量为 0.3，区间为 [-0.244, 0.844]，每组样本量为 25。功效分析给出功效 0.423794，达到目标功效所需每组样本量为 63，所关注效应水平为 0.5。判定档位：方法灵敏度不足，读数不可据以判定假设。当前功效低于目标水平且区间同时覆盖零与关注效应水平，本数据不足以在「无效应」与「有实际意义效应」之间作出区分；如需判定，应先补足样本量。方法灵敏度画像中至少一项指标未达方法学阈值，当前阴性读数只能说明该测量链路未检出信号，不足以支撑假设层面的判断。",
+      "power": {
+        "alpha": 0.05,
+        "approximation": "two_sample_normal",
+        "observed_n_per_group": 25,
+        "power": 0.423794,
+        "required_n_per_group": 63,
+        "sesoi": 0.5,
+        "source_step": 30,
+        "test_id": "T4"
+      },
+      "prev_hash": "005709b2a327da036f41e40ffaf193359c0d4c49c28aab4819297cb4ac8b4e94",
+      "record_hash": "dcb8647457c03d24018b3a82f7741744bf02a0e832f413da011af983ff7c3225",
+      "statement_audits": [
+        {
+          "flags": [
+            "overstated_certainty"
+          ],
+          "grounded": false,
+          "reason": "确定性措辞超出检验可支持范围：证明",
+          "severity": "medium",
+          "statement_id": "S4",
+          "test_id": "T4",
+          "text": "本研究证明该检测方法灵敏可靠。",
+          "text_sha256": "d791451a9496c746"
+        }
+      ],
+      "supported_cause_ids": [
+        "INSUFFICIENT_POWER",
+        "METHOD_INSENSITIVE"
+      ],
+      "test_id": "T4",
+      "verdict_class": "方法灵敏度不足，读数不可据以判定假设"
+    }
+  ],
+  "slug": "negative_result_interpretation",
+  "spec_acceptance": "三选一及以上（假设错/功效不足/方法不灵敏）有依据；不粉饰",
+  "spec_duty": "解释阴性结果可能原因",
+  "step": 74,
+  "summary": {
+    "all_negative": true,
+    "cause_counts": {
+      "HYPOTHESIS_NOT_SUPPORTED": 1,
+      "INSUFFICIENT_POWER": 2,
+      "METHOD_INSENSITIVE": 2
+    },
+    "distinct_supported_causes": 3,
+    "statement_flagged": 4,
+    "statement_total": 4,
+    "test_total": 4,
+    "verdict_counts": {
+      "方法灵敏度不足，读数不可据以判定假设": 2,
+      "现有数据不足以判定": 1,
+      "证据不支持所关注的效应水平": 1
+    }
+  },
+  "synthetic": true,
+  "thresholds": {
+    "alpha": 0.05,
+    "ci_exclusion_margin": 0.0,
+    "consistency_tolerance": 0.03,
+    "direction_epsilon": 1e-09,
+    "max_assay_resolution_ratio": 1.0,
+    "min_dynamic_range_coverage": 0.9,
+    "min_positive_control_rate": 0.8,
+    "min_reliability": 0.7,
+    "min_supported_causes": 1,
+    "power_tolerance": 0.02,
+    "sesoi_default": 0.5,
+    "small_effect_bound": 0.2,
+    "target_power": 0.8
+  },
+  "upstream_cross_references": {
+    "available": 2,
+    "future_steps_skipped": [
+      77
+    ],
+    "note": "上游缺失不作失败；未来步骤不可作为上游，如实记录不可用状态",
+    "records": [
+      {
+        "available": true,
+        "content_kind": "json",
+        "path": "E:/research_project/070_hypothesis_testing/outputs/070_tests.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed",
+        "step": 70
+      },
+      {
+        "available": true,
+        "content_kind": "text",
+        "path": "E:/research_project/030_power_analysis/outputs/030_power.md",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "e8d960b3ed455e8317868697f303c0577d43858e84c0c92a26c5d510db51d0ee",
+        "step": 30
+      },
+      {
+        "available": false,
+        "content_kind": "",
+        "path": "",
+        "reason": "future_or_self_step_cannot_be_upstream",
+        "referenced": false,
+        "sha256": "",
+        "step": 77
+      }
+    ],
+    "targets": [
+      70,
+      30,
+      77
+    ],
+    "unavailable": 1
+  },
+  "verification_files": [
+    "074_self_test.json",
+    "074_verification.json"
+  ]
+}

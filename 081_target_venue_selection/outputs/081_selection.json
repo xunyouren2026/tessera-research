@@ -1,0 +1,1165 @@
+{
+  "artifact_hashes": {
+    "081_candidate_scores.csv": "05ca8b288b3499d3144428abcc345a3e9145fb274bf4d36cacb7443a2a592029",
+    "081_format_checklist.csv": "d108807a6fb5a3df9658d94acdc7eafc96390fa7b3d673e3689d784ceb5c2c14",
+    "081_self_test.json": "80241de5d663c12f08043343bde49a8dac9d3815a57c7edc9604db49c445322a",
+    "081_template_manifest.json": "ca8086da5d8e039a476cf062a4310e04e5ad7c0b583b7440a6eb8e2e283bbe2f",
+    "081_venue.md": "badf8df69b7542ce0e5b1ded1f3d651aab030a2b60b09d4ab8b9c93f81837df6"
+  },
+  "bundle": {
+    "as_of": "2026-11-16",
+    "backup_id": "SYNV03",
+    "checklist": [
+      {
+        "action": "补齐能力 double_blind_manuscript 以满足 F01",
+        "capability_key": "double_blind_manuscript",
+        "capability_state": "false",
+        "category": "review_model",
+        "detail": "",
+        "item": "双盲稿件正文",
+        "mandatory": true,
+        "req_id": "F01",
+        "seq": 1,
+        "status": "missing",
+        "status_label": "未满足（能力标记为否）"
+      },
+      {
+        "action": "保持现状，投稿前按官方模板复核一次",
+        "capability_key": "structured_abstract",
+        "capability_state": "true",
+        "category": "front_matter",
+        "detail": "",
+        "item": "结构式摘要 250 词以内",
+        "mandatory": true,
+        "req_id": "F02",
+        "seq": 2,
+        "status": "satisfied",
+        "status_label": "已满足（按稿件能力标记）"
+      },
+      {
+        "action": "保持现状，投稿前按官方模板复核一次",
+        "capability_key": "word_limit_8000",
+        "capability_state": "true",
+        "category": "length",
+        "detail": "",
+        "item": "正文 8000 词以内",
+        "mandatory": true,
+        "req_id": "F03",
+        "seq": 3,
+        "status": "satisfied",
+        "status_label": "已满足（按稿件能力标记）"
+      },
+      {
+        "action": "补齐能力 figure_tiff_600dpi 以满足 F04",
+        "capability_key": "figure_tiff_600dpi",
+        "capability_state": "false",
+        "category": "figures",
+        "detail": "",
+        "item": "图件 600 dpi TIFF",
+        "mandatory": true,
+        "req_id": "F04",
+        "seq": 4,
+        "status": "missing",
+        "status_label": "未满足（能力标记为否）"
+      },
+      {
+        "action": "保持现状，投稿前按官方模板复核一次",
+        "capability_key": "data_availability_statement",
+        "capability_state": "true",
+        "category": "statements",
+        "detail": "",
+        "item": "数据可得性声明",
+        "mandatory": true,
+        "req_id": "F05",
+        "seq": 5,
+        "status": "satisfied",
+        "status_label": "已满足（按稿件能力标记）"
+      },
+      {
+        "action": "保持现状，投稿前按官方模板复核一次",
+        "capability_key": "reference_style_vancouver",
+        "capability_state": "true",
+        "category": "references",
+        "detail": "",
+        "item": "Vancouver 参考文献格式",
+        "mandatory": false,
+        "req_id": "F06",
+        "seq": 6,
+        "status": "satisfied",
+        "status_label": "已满足（按稿件能力标记）"
+      },
+      {
+        "action": "补齐能力 graphical_abstract 以满足 F07",
+        "capability_key": "graphical_abstract",
+        "capability_state": "false",
+        "category": "figures",
+        "detail": "",
+        "item": "图文摘要 5×13 cm",
+        "mandatory": false,
+        "req_id": "F07",
+        "seq": 7,
+        "status": "missing",
+        "status_label": "未满足（能力标记为否）"
+      }
+    ],
+    "config": {
+      "idf_smoothing": 1.0,
+      "max_primary_apc_usd": 2500.0,
+      "min_candidates": 2,
+      "min_core_coverage": 0.34,
+      "min_format_items": 3,
+      "min_scope_cosine": 0.1,
+      "optional_format_weight": 0.5,
+      "prep_days_min": 45
+    },
+    "fingerprint": "56886e14f0aa0fbd913a634ef96c9fc2c6e90c8d91c6bfeb6f1f99e7323a75b9",
+    "guide_digest": {
+      "categories": [
+        "figures",
+        "front_matter",
+        "length",
+        "references",
+        "review_model",
+        "statements"
+      ],
+      "digest": "174bba5aac0926dd6bcee057cf7a98881aeb591fc8e2fa1161ba4e19f97afae3",
+      "guide": {
+        "abstract_limit_words": 250,
+        "figure_format": "TIFF 600 dpi",
+        "reference_style": "Vancouver",
+        "supplementary_allowed": true,
+        "word_limit": 8000
+      },
+      "guide_field_total": 5,
+      "guide_fields": [
+        "abstract_limit_words",
+        "figure_format",
+        "reference_style",
+        "supplementary_allowed",
+        "word_limit"
+      ],
+      "mandatory_total": 5,
+      "optional_total": 2,
+      "requirement_total": 7,
+      "template_completeness": 1.0,
+      "template_parts": {
+        "guide": "synthetic://author-kit/guide",
+        "latex": "synthetic://author-kit/latex",
+        "word": "synthetic://author-kit/docx"
+      },
+      "template_parts_missing": [],
+      "template_parts_provided": [
+        "guide",
+        "latex",
+        "word"
+      ],
+      "venue_id": "SYNV01",
+      "venue_name": "Synthetic Journal of Separation Studies"
+    },
+    "manuscript": {
+      "apc_budget_usd": 2500.0,
+      "approval_ref": {
+        "released_claim_ids": [],
+        "step": 80
+      },
+      "article_type": "research_article",
+      "capabilities": {
+        "cover_letter": true,
+        "data_availability_statement": true,
+        "double_blind_manuscript": false,
+        "figure_tiff_600dpi": false,
+        "graphical_abstract": false,
+        "reference_style_vancouver": true,
+        "structured_abstract": true,
+        "supplementary_material": true,
+        "word_limit_8000": true
+      },
+      "capability_true_total": 6,
+      "core_keyword_total": 4,
+      "figure_count": 6,
+      "keyword_total": 7,
+      "keywords": [
+        {
+          "canonical": "marker stability",
+          "core": true,
+          "term": "marker stability",
+          "tokens": [
+            "marker",
+            "stability"
+          ],
+          "weight": 0.95
+        },
+        {
+          "canonical": "chromatographic fingerprint",
+          "core": true,
+          "term": "chromatographic fingerprint",
+          "tokens": [
+            "chromatographic",
+            "fingerprint"
+          ],
+          "weight": 0.9
+        },
+        {
+          "canonical": "herbal matrix",
+          "core": true,
+          "term": "herbal matrix",
+          "tokens": [
+            "herbal",
+            "matrix"
+          ],
+          "weight": 0.8
+        },
+        {
+          "canonical": "storage condition",
+          "core": true,
+          "term": "storage condition",
+          "tokens": [
+            "condition",
+            "storage"
+          ],
+          "weight": 0.7
+        },
+        {
+          "canonical": "quality control",
+          "core": false,
+          "term": "quality control",
+          "tokens": [
+            "control",
+            "quality"
+          ],
+          "weight": 0.65
+        },
+        {
+          "canonical": "method validation",
+          "core": false,
+          "term": "method validation",
+          "tokens": [
+            "method",
+            "validation"
+          ],
+          "weight": 0.55
+        },
+        {
+          "canonical": "hplc",
+          "core": false,
+          "term": "hplc",
+          "tokens": [
+            "hplc"
+          ],
+          "weight": 0.6
+        }
+      ],
+      "manuscript_id": "MS-SYN-081",
+      "methods": [
+        "reversed phase separation",
+        "photodiode array detection"
+      ],
+      "open_access_preferred": true,
+      "primary_field": "synthetic analytical science",
+      "reference_count": 62,
+      "scope_token_total": 19,
+      "table_count": 3,
+      "title": "Synthetic profile for venue matching checks",
+      "word_count": 8400
+    },
+    "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+    "primary_id": "SYNV01",
+    "recompute_check": {
+      "checked_checklist": 7,
+      "checked_scores": 5,
+      "mismatches": [],
+      "ok": true,
+      "recomputed_fingerprint": "56886e14f0aa0fbd913a634ef96c9fc2c6e90c8d91c6bfeb6f1f99e7323a75b9"
+    },
+    "run_ts": "2026-12-27T04:27:28+00:00",
+    "scores": [
+      {
+        "apc_component": 1.0,
+        "core_coverage": 1.0,
+        "deadline_component": 1.0,
+        "eligibility_codes": [],
+        "eligible": true,
+        "format_score": 0.583333333333,
+        "impact_component": 0.859727892662,
+        "kind": "journal",
+        "mandatory_satisfied": 3,
+        "mandatory_total": 5,
+        "matched_core_terms": [
+          "marker stability",
+          "chromatographic fingerprint",
+          "herbal matrix",
+          "storage condition"
+        ],
+        "matched_keyword_terms": [
+          "marker stability",
+          "chromatographic fingerprint",
+          "herbal matrix",
+          "storage condition",
+          "quality control",
+          "method validation",
+          "hplc"
+        ],
+        "metrics_score": 0.793891157065,
+        "name": "Synthetic Journal of Separation Studies",
+        "oa_component": 1.0,
+        "policy_score": 1.0,
+        "quartile_component": 0.75,
+        "rank": 1,
+        "scope_cosine": 0.672074182168,
+        "scope_score": 0.852433381976,
+        "total": 0.83004460556,
+        "type_score": 1.0,
+        "venue_id": "SYNV01",
+        "weighted_overlap": 1.0
+      },
+      {
+        "apc_component": 1.0,
+        "core_coverage": 0.5,
+        "deadline_component": 1.0,
+        "eligibility_codes": [],
+        "eligible": true,
+        "format_score": 0.777777777778,
+        "impact_component": 0.670727525397,
+        "kind": "journal",
+        "mandatory_satisfied": 2,
+        "mandatory_total": 3,
+        "matched_core_terms": [
+          "marker stability",
+          "herbal matrix"
+        ],
+        "matched_keyword_terms": [
+          "marker stability",
+          "herbal matrix",
+          "quality control"
+        ],
+        "metrics_score": 0.568291010159,
+        "name": "Synthetic Letters in Matrix Analysis",
+        "oa_component": 0.0,
+        "policy_score": 0.666666666667,
+        "quartile_component": 0.5,
+        "rank": 3,
+        "scope_cosine": 0.294323108383,
+        "scope_score": 0.407445398772,
+        "total": 0.60205362911,
+        "type_score": 1.0,
+        "venue_id": "SYNV02",
+        "weighted_overlap": 0.466019417476
+      },
+      {
+        "apc_component": 0.0,
+        "core_coverage": 0.5,
+        "deadline_component": 1.0,
+        "eligibility_codes": [],
+        "eligible": true,
+        "format_score": 0.7,
+        "impact_component": 0.944214883778,
+        "kind": "journal",
+        "mandatory_satisfied": 3,
+        "mandatory_total": 4,
+        "matched_core_terms": [
+          "marker stability",
+          "storage condition"
+        ],
+        "matched_keyword_terms": [
+          "marker stability",
+          "storage condition",
+          "method validation"
+        ],
+        "metrics_score": 0.977685953511,
+        "name": "Synthetic Journal of Chemometric Methods",
+        "oa_component": 1.0,
+        "policy_score": 0.666666666667,
+        "quartile_component": 1.0,
+        "rank": 2,
+        "scope_cosine": 0.256989881856,
+        "scope_score": 0.390645446835,
+        "total": 0.646500840233,
+        "type_score": 1.0,
+        "venue_id": "SYNV03",
+        "weighted_overlap": 0.427184466019
+      },
+      {
+        "apc_component": 1.0,
+        "core_coverage": 0.0,
+        "deadline_component": 0.0,
+        "eligibility_codes": [
+          "ARTICLE_TYPE_INCOMPATIBLE",
+          "DEADLINE_TOO_SOON",
+          "SCOPE_MISMATCH"
+        ],
+        "eligible": false,
+        "format_score": 0.6,
+        "impact_component": 0.0,
+        "kind": "conference",
+        "mandatory_satisfied": 1,
+        "mandatory_total": 2,
+        "matched_core_terms": [],
+        "matched_keyword_terms": [
+          "quality control",
+          "method validation"
+        ],
+        "metrics_score": 0.0,
+        "name": "Synthetic Conference on Applied Measurement",
+        "oa_component": 0.0,
+        "policy_score": 0.333333333333,
+        "quartile_component": 0.0,
+        "rank": 0,
+        "scope_cosine": 0.193202050321,
+        "scope_score": 0.086940922644,
+        "total": 0.18451518751,
+        "type_score": 0.0,
+        "venue_id": "SYNV04",
+        "weighted_overlap": 0.233009708738
+      },
+      {
+        "apc_component": 1.0,
+        "core_coverage": 0.0,
+        "deadline_component": 1.0,
+        "eligibility_codes": [
+          "SCOPE_MISMATCH"
+        ],
+        "eligible": false,
+        "format_score": 1.0,
+        "impact_component": 1.0,
+        "kind": "journal",
+        "mandatory_satisfied": 3,
+        "mandatory_total": 3,
+        "matched_core_terms": [],
+        "matched_keyword_terms": [],
+        "metrics_score": 1.0,
+        "name": "Synthetic Journal of Energy Systems",
+        "oa_component": 1.0,
+        "policy_score": 1.0,
+        "quartile_component": 1.0,
+        "rank": 0,
+        "scope_cosine": 0.0,
+        "scope_score": 0.0,
+        "total": 0.58,
+        "type_score": 1.0,
+        "venue_id": "SYNV05",
+        "weighted_overlap": 0.0
+      }
+    ],
+    "summary": {
+      "backup_id": "SYNV03",
+      "backup_present": true,
+      "backup_total": 0.646500840233,
+      "blocking_total": 0,
+      "candidate_total": 5,
+      "checklist_total": 7,
+      "conference_total": 1,
+      "core_coverage_primary": 1.0,
+      "core_keyword_total": 4,
+      "core_matched_total": 4,
+      "eligible_total": 3,
+      "format_completeness": 0.6,
+      "gate_state": "ready_with_mandatory_gaps",
+      "ineligible_total": 2,
+      "journal_total": 4,
+      "mandatory_missing": 2,
+      "mandatory_satisfied": 3,
+      "mandatory_total": 5,
+      "mean_eligible_total": 0.692866358301,
+      "optional_total": 2,
+      "primary_id": "SYNV01",
+      "primary_total": 0.83004460556,
+      "rank_margin": 0.183543765327,
+      "scope_matched_total": 3,
+      "type_matched_total": 4,
+      "warning_total": 3,
+      "weights_sum": 1.0
+    },
+    "synthetic": true,
+    "thresholds": {
+      "idf_smoothing": 1.0,
+      "max_primary_apc_usd": 2500.0,
+      "min_candidates": 2,
+      "min_core_coverage": 0.34,
+      "min_format_items": 3,
+      "min_scope_cosine": 0.1,
+      "optional_format_weight": 0.5,
+      "prep_days_min": 45
+    },
+    "upstream_check": {
+      "approval_cross_check": {
+        "cross_checked": false,
+        "declared_total": 0,
+        "only_declared": [],
+        "only_upstream": [],
+        "reason": "输入未声明已放行主张编号，仅记录上游放行数量",
+        "upstream_total": 2
+      },
+      "artifact": "080_discussion_approval/outputs/080_approval.md",
+      "available": true,
+      "files": [
+        "080_approval.md"
+      ],
+      "gate_state": "evidence_mismatch",
+      "reason": "上游 080 记录可用，放行清单 2 条；输入未声明已放行主张编号，仅记录上游放行数量",
+      "record_parsed": true,
+      "released_claim_ids": [
+        "MC01",
+        "MC06"
+      ],
+      "released_total": 2,
+      "section_total": 9,
+      "step": 80
+    },
+    "venues": [
+      {
+        "acceptance_rate": 0.24,
+        "apc_usd": 1800.0,
+        "article_types": [
+          "research_article",
+          "review"
+        ],
+        "deadline": {
+          "next_deadline": "",
+          "note": "synthetic rolling policy",
+          "policy": "rolling"
+        },
+        "format_requirements": [
+          {
+            "capability_key": "double_blind_manuscript",
+            "category": "review_model",
+            "detail": "",
+            "item": "双盲稿件正文",
+            "mandatory": true,
+            "req_id": "F01"
+          },
+          {
+            "capability_key": "structured_abstract",
+            "category": "front_matter",
+            "detail": "",
+            "item": "结构式摘要 250 词以内",
+            "mandatory": true,
+            "req_id": "F02"
+          },
+          {
+            "capability_key": "word_limit_8000",
+            "category": "length",
+            "detail": "",
+            "item": "正文 8000 词以内",
+            "mandatory": true,
+            "req_id": "F03"
+          },
+          {
+            "capability_key": "figure_tiff_600dpi",
+            "category": "figures",
+            "detail": "",
+            "item": "图件 600 dpi TIFF",
+            "mandatory": true,
+            "req_id": "F04"
+          },
+          {
+            "capability_key": "data_availability_statement",
+            "category": "statements",
+            "detail": "",
+            "item": "数据可得性声明",
+            "mandatory": true,
+            "req_id": "F05"
+          },
+          {
+            "capability_key": "reference_style_vancouver",
+            "category": "references",
+            "detail": "",
+            "item": "Vancouver 参考文献格式",
+            "mandatory": false,
+            "req_id": "F06"
+          },
+          {
+            "capability_key": "graphical_abstract",
+            "category": "figures",
+            "detail": "",
+            "item": "图文摘要 5×13 cm",
+            "mandatory": false,
+            "req_id": "F07"
+          }
+        ],
+        "guide": {
+          "abstract_limit_words": 250,
+          "figure_format": "TIFF 600 dpi",
+          "reference_style": "Vancouver",
+          "supplementary_allowed": true,
+          "word_limit": 8000
+        },
+        "impact_factor": 3.8,
+        "kind": "journal",
+        "mandatory_total": 5,
+        "name": "Synthetic Journal of Separation Studies",
+        "open_access": true,
+        "primary_field": "synthetic analytical science",
+        "quartile": "Q2",
+        "scope_keywords": [
+          "marker stability",
+          "chromatographic fingerprint",
+          "storage condition",
+          "quality control",
+          "herbal matrix",
+          "method validation",
+          "hplc",
+          "chemometrics"
+        ],
+        "scope_tokens": [
+          "chemometric",
+          "chromatographic",
+          "condition",
+          "control",
+          "fingerprint",
+          "herbal",
+          "hplc",
+          "marker",
+          "matrix",
+          "method",
+          "quality",
+          "stability",
+          "storage",
+          "validation"
+        ],
+        "template_parts_present": [
+          "guide",
+          "latex",
+          "word"
+        ],
+        "template_sources": {
+          "guide": "synthetic://author-kit/guide",
+          "latex": "synthetic://author-kit/latex",
+          "word": "synthetic://author-kit/docx"
+        },
+        "venue_id": "SYNV01"
+      },
+      {
+        "acceptance_rate": 0.31,
+        "apc_usd": 0.0,
+        "article_types": [
+          "research_article",
+          "short_communication"
+        ],
+        "deadline": {
+          "next_deadline": "",
+          "note": "synthetic rolling policy",
+          "policy": "rolling"
+        },
+        "format_requirements": [
+          {
+            "capability_key": "double_blind_manuscript",
+            "category": "review_model",
+            "detail": "",
+            "item": "双盲稿件正文",
+            "mandatory": true,
+            "req_id": "G01"
+          },
+          {
+            "capability_key": "structured_abstract",
+            "category": "front_matter",
+            "detail": "",
+            "item": "结构式摘要",
+            "mandatory": true,
+            "req_id": "G02"
+          },
+          {
+            "capability_key": "word_limit_8000",
+            "category": "length",
+            "detail": "",
+            "item": "正文 8000 词以内",
+            "mandatory": true,
+            "req_id": "G03"
+          },
+          {
+            "capability_key": "supplementary_material",
+            "category": "supplement",
+            "detail": "",
+            "item": "补充材料单列",
+            "mandatory": false,
+            "req_id": "G04"
+          },
+          {
+            "capability_key": "reference_style_vancouver",
+            "category": "references",
+            "detail": "",
+            "item": "Vancouver 参考文献格式",
+            "mandatory": false,
+            "req_id": "G05"
+          },
+          {
+            "capability_key": "cover_letter",
+            "category": "submission",
+            "detail": "",
+            "item": "投稿信",
+            "mandatory": false,
+            "req_id": "G06"
+          }
+        ],
+        "guide": {
+          "abstract_limit_words": 200,
+          "reference_style": "Vancouver",
+          "supplementary_allowed": true,
+          "word_limit": 8000
+        },
+        "impact_factor": 2.4,
+        "kind": "journal",
+        "mandatory_total": 3,
+        "name": "Synthetic Letters in Matrix Analysis",
+        "open_access": false,
+        "primary_field": "synthetic natural product science",
+        "quartile": "Q3",
+        "scope_keywords": [
+          "marker stability",
+          "quality control",
+          "herbal matrix",
+          "extraction",
+          "phytochemical profiling"
+        ],
+        "scope_tokens": [
+          "control",
+          "extraction",
+          "herbal",
+          "marker",
+          "matrix",
+          "phytochemical",
+          "profiling",
+          "quality",
+          "stability"
+        ],
+        "template_parts_present": [
+          "guide",
+          "latex"
+        ],
+        "template_sources": {
+          "guide": "synthetic://letters-kit/guide",
+          "latex": "synthetic://letters-kit/latex",
+          "word": ""
+        },
+        "venue_id": "SYNV02"
+      },
+      {
+        "acceptance_rate": 0.19,
+        "apc_usd": 2900.0,
+        "article_types": [
+          "research_article",
+          "methods_article"
+        ],
+        "deadline": {
+          "next_deadline": "2027-06-30",
+          "note": "synthetic fixed cycle",
+          "policy": "fixed"
+        },
+        "format_requirements": [
+          {
+            "capability_key": "double_blind_manuscript",
+            "category": "review_model",
+            "detail": "",
+            "item": "双盲稿件正文",
+            "mandatory": true,
+            "req_id": "H01"
+          },
+          {
+            "capability_key": "structured_abstract",
+            "category": "front_matter",
+            "detail": "",
+            "item": "结构式摘要",
+            "mandatory": true,
+            "req_id": "H02"
+          },
+          {
+            "capability_key": "word_limit_8000",
+            "category": "length",
+            "detail": "",
+            "item": "正文词数上限",
+            "mandatory": true,
+            "req_id": "H03"
+          },
+          {
+            "capability_key": "data_availability_statement",
+            "category": "statements",
+            "detail": "",
+            "item": "数据可得性声明",
+            "mandatory": true,
+            "req_id": "H04"
+          },
+          {
+            "capability_key": "reference_style_vancouver",
+            "category": "references",
+            "detail": "",
+            "item": "Vancouver 参考文献格式",
+            "mandatory": false,
+            "req_id": "H05"
+          },
+          {
+            "capability_key": "graphical_abstract",
+            "category": "figures",
+            "detail": "",
+            "item": "图文摘要",
+            "mandatory": false,
+            "req_id": "H06"
+          }
+        ],
+        "guide": {
+          "abstract_limit_words": 250,
+          "reference_style": "Vancouver",
+          "word_limit": 8000
+        },
+        "impact_factor": 4.6,
+        "kind": "journal",
+        "mandatory_total": 4,
+        "name": "Synthetic Journal of Chemometric Methods",
+        "open_access": true,
+        "primary_field": "synthetic chemometrics",
+        "quartile": "Q1",
+        "scope_keywords": [
+          "chemometrics",
+          "multivariate calibration",
+          "method validation",
+          "marker stability",
+          "storage condition",
+          "spectral preprocessing"
+        ],
+        "scope_tokens": [
+          "calibration",
+          "chemometric",
+          "condition",
+          "marker",
+          "method",
+          "multivariate",
+          "preprocessing",
+          "spectral",
+          "stability",
+          "storage",
+          "validation"
+        ],
+        "template_parts_present": [
+          "latex",
+          "word"
+        ],
+        "template_sources": {
+          "guide": "",
+          "latex": "synthetic://chemometrics-kit/latex",
+          "word": "synthetic://chemometrics-kit/docx"
+        },
+        "venue_id": "SYNV03"
+      },
+      {
+        "acceptance_rate": 0.42,
+        "apc_usd": 600.0,
+        "article_types": [
+          "conference_paper"
+        ],
+        "deadline": {
+          "next_deadline": "2026-12-01",
+          "note": "synthetic conference cycle",
+          "policy": "fixed"
+        },
+        "format_requirements": [
+          {
+            "capability_key": "word_limit_8000",
+            "category": "length",
+            "detail": "",
+            "item": "四页短文",
+            "mandatory": true,
+            "req_id": "C01"
+          },
+          {
+            "capability_key": "double_blind_manuscript",
+            "category": "review_model",
+            "detail": "",
+            "item": "匿名评审版本",
+            "mandatory": true,
+            "req_id": "C02"
+          },
+          {
+            "capability_key": "cover_letter",
+            "category": "submission",
+            "detail": "",
+            "item": "版权声明",
+            "mandatory": false,
+            "req_id": "C03"
+          }
+        ],
+        "guide": {
+          "blinding": "double-blind",
+          "page_limit": 4
+        },
+        "impact_factor": 0.0,
+        "kind": "conference",
+        "mandatory_total": 2,
+        "name": "Synthetic Conference on Applied Measurement",
+        "open_access": false,
+        "primary_field": "synthetic measurement science",
+        "quartile": "",
+        "scope_keywords": [
+          "method validation",
+          "quality control",
+          "instrumentation",
+          "signal processing"
+        ],
+        "scope_tokens": [
+          "control",
+          "instrumentation",
+          "method",
+          "processing",
+          "quality",
+          "signal",
+          "validation"
+        ],
+        "template_parts_present": [
+          "guide",
+          "latex"
+        ],
+        "template_sources": {
+          "guide": "synthetic://conference-kit/guide",
+          "latex": "synthetic://conference-kit/latex",
+          "word": ""
+        },
+        "venue_id": "SYNV04"
+      },
+      {
+        "acceptance_rate": 0.12,
+        "apc_usd": 2200.0,
+        "article_types": [
+          "research_article"
+        ],
+        "deadline": {
+          "next_deadline": "",
+          "note": "synthetic rolling policy",
+          "policy": "rolling"
+        },
+        "format_requirements": [
+          {
+            "capability_key": "structured_abstract",
+            "category": "front_matter",
+            "detail": "",
+            "item": "结构式摘要",
+            "mandatory": true,
+            "req_id": "E01"
+          },
+          {
+            "capability_key": "word_limit_8000",
+            "category": "length",
+            "detail": "",
+            "item": "正文词数上限",
+            "mandatory": true,
+            "req_id": "E02"
+          },
+          {
+            "capability_key": "data_availability_statement",
+            "category": "statements",
+            "detail": "",
+            "item": "数据可得性声明",
+            "mandatory": true,
+            "req_id": "E03"
+          }
+        ],
+        "guide": {
+          "abstract_limit_words": 200,
+          "reference_style": "numeric"
+        },
+        "impact_factor": 5.2,
+        "kind": "journal",
+        "mandatory_total": 3,
+        "name": "Synthetic Journal of Energy Systems",
+        "open_access": true,
+        "primary_field": "synthetic energy systems",
+        "quartile": "Q1",
+        "scope_keywords": [
+          "power grid",
+          "load forecasting",
+          "energy market",
+          "demand response"
+        ],
+        "scope_tokens": [
+          "demand",
+          "energy",
+          "forecasting",
+          "grid",
+          "load",
+          "market",
+          "power",
+          "response"
+        ],
+        "template_parts_present": [
+          "guide",
+          "latex",
+          "word"
+        ],
+        "template_sources": {
+          "guide": "synthetic://energy-kit/guide",
+          "latex": "synthetic://energy-kit/latex",
+          "word": "synthetic://energy-kit/docx"
+        },
+        "venue_id": "SYNV05"
+      }
+    ],
+    "violations": [
+      {
+        "code": "APC_OVER_BUDGET",
+        "detail": "venue SYNV03 的 APC 2900 超过可承受上限 2500",
+        "severity": "warning",
+        "subject_id": "SYNV03"
+      },
+      {
+        "code": "LOW_ACCEPTANCE_RATE",
+        "detail": "venue SYNV05 接收率 0.120 低于 0.15，仅作风险提示，不计入总分",
+        "severity": "warning",
+        "subject_id": "SYNV05"
+      },
+      {
+        "code": "QUARTILE_UNKNOWN",
+        "detail": "venue SYNV04 的分区 '' 不在 Q1/Q2/Q3/Q4 内，计量子分只按影响因子计算",
+        "severity": "warning",
+        "subject_id": "SYNV04"
+      }
+    ],
+    "weights": {
+      "format": 0.18,
+      "metrics": 0.16,
+      "policy": 0.12,
+      "scope": 0.42,
+      "type": 0.12
+    }
+  },
+  "candidate_fields": [
+    "rank",
+    "venue_id",
+    "name",
+    "kind",
+    "primary_field",
+    "eligible",
+    "eligibility_codes",
+    "scope_cosine",
+    "core_coverage",
+    "weighted_overlap",
+    "scope_score",
+    "type_score",
+    "format_score",
+    "metrics_score",
+    "policy_score",
+    "total",
+    "impact_factor",
+    "quartile",
+    "acceptance_rate",
+    "open_access",
+    "apc_usd",
+    "deadline_policy",
+    "next_deadline",
+    "mandatory_total",
+    "mandatory_satisfied",
+    "matched_core_terms"
+  ],
+  "checklist_fields": [
+    "seq",
+    "req_id",
+    "item",
+    "category",
+    "mandatory",
+    "capability_key",
+    "capability_state",
+    "status",
+    "action"
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "081_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/081_input.json",
+      "rows": 1,
+      "sha256": "19d03595e99881b45f51a89824f84c09640cc62b0167ec674baab741bfb6c7db"
+    },
+    {
+      "name": "upstream_080",
+      "origin": "UPSTREAM_STEP_080",
+      "path": "080_discussion_approval/outputs/080_approval.md",
+      "rows": 1,
+      "sha256": "6da08e4a8c1d5583459e56294de8fb4260f67f4e908155979b8fb14ef8ff83a5"
+    }
+  ],
+  "doc_sections": [
+    "口径与总览",
+    "稿件画像与主题关键词",
+    "候选 venue 与资格判定",
+    "匹配打分矩阵",
+    "主投与备选选择",
+    "主投 venue 格式要求清单",
+    "模板与指南摘要",
+    "数据血缘与独立复核",
+    "后续动作与人工职责",
+    "验收口径逐条自检"
+  ],
+  "format_statuses": [
+    "satisfied",
+    "missing",
+    "unknown"
+  ],
+  "gate_states": [
+    "ready_for_drafting",
+    "ready_with_mandatory_gaps",
+    "backup_missing"
+  ],
+  "quartile_scale": {
+    "Q1": 1.0,
+    "Q2": 0.75,
+    "Q3": 0.5,
+    "Q4": 0.25
+  },
+  "requires_human": true,
+  "slug": "target_venue_selection",
+  "spec": {
+    "acceptance": "scope 匹配本研究成果；格式要求清单化；备选 venue 一个",
+    "artifact": "outputs/081_venue.md",
+    "duty": "确定目标期刊/会议，下载模板与指南",
+    "inputs": "080 确认稿",
+    "number": "081",
+    "outputs": "目标 venue + 模板 + 指南摘要",
+    "rk": ""
+  },
+  "step": 81,
+  "upstream": {
+    "approval_cross_check": {
+      "cross_checked": false,
+      "declared_total": 0,
+      "only_declared": [],
+      "only_upstream": [],
+      "reason": "输入未声明已放行主张编号，仅记录上游放行数量",
+      "upstream_total": 2
+    },
+    "artifact": "080_discussion_approval/outputs/080_approval.md",
+    "available": true,
+    "files": [
+      "080_approval.md"
+    ],
+    "gate_state": "evidence_mismatch",
+    "reason": "上游 080 记录可用，放行清单 2 条；输入未声明已放行主张编号，仅记录上游放行数量",
+    "record_parsed": true,
+    "released_claim_ids": [
+      "MC01",
+      "MC06"
+    ],
+    "released_total": 2,
+    "section_total": 9,
+    "step": 80
+  },
+  "weights_meta": {
+    "keys": [
+      "scope",
+      "type",
+      "format",
+      "metrics",
+      "policy"
+    ],
+    "labels": {
+      "format": "格式要求可满足度",
+      "metrics": "计量指标（四分位 + 影响因子对数刻度）",
+      "policy": "投稿政策（OA / 费用 / 截止）",
+      "scope": "范围匹配（核心覆盖 + TF-IDF 余弦）",
+      "type": "稿件类型兼容"
+    },
+    "normalized": {
+      "format": 0.18,
+      "metrics": 0.16,
+      "policy": 0.12,
+      "scope": 0.42,
+      "type": 0.12
+    },
+    "sum": 1.0
+  }
+}

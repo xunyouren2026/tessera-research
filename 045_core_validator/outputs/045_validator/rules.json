@@ -1,0 +1,151 @@
+{
+  "content_fingerprint": "bcef360694accf1ea52502448fb8caba181683eebbca898be0cdbcba1b2310da",
+  "engine": "validator-engine/1.0",
+  "rules": [
+    {
+      "constraint": "required",
+      "field": "record_id",
+      "message": "record_id 为必填字段：演练记录须带唯一标识（承接 040 结构化记录行标识口径）",
+      "params": {},
+      "rule_id": "R001",
+      "severity": "error"
+    },
+    {
+      "constraint": "type",
+      "field": "record_id",
+      "message": "record_id 必须为字符串类型",
+      "params": {
+        "type": "str"
+      },
+      "rule_id": "R002",
+      "severity": "error"
+    },
+    {
+      "constraint": "regex",
+      "field": "record_id",
+      "message": "record_id 不满足 DRY-NNNN 演练格式约束",
+      "params": {
+        "pattern": "^DRY-[0-9]{4}$"
+      },
+      "rule_id": "R003",
+      "severity": "error"
+    },
+    {
+      "constraint": "unique",
+      "field": "record_id",
+      "message": "record_id 在数据集中重复出现",
+      "params": {
+        "scope": "dataset"
+      },
+      "rule_id": "R004",
+      "severity": "error"
+    },
+    {
+      "constraint": "required",
+      "field": "source_ref",
+      "message": "source_ref 为必填字段：须声明来源标识",
+      "params": {},
+      "rule_id": "R005",
+      "severity": "error"
+    },
+    {
+      "constraint": "reference",
+      "field": "source_ref",
+      "message": "source_ref 引用了不存在的来源标识",
+      "params": {
+        "ref_pool": "valid_refs"
+      },
+      "rule_id": "R006",
+      "severity": "error"
+    },
+    {
+      "constraint": "enum",
+      "field": "chirality_pair",
+      "message": "chirality_pair 取值不在 040 允许的枚举集合内",
+      "params": {
+        "allowed": [
+          "homo",
+          "rac",
+          "hetero"
+        ]
+      },
+      "rule_id": "R007",
+      "severity": "error"
+    },
+    {
+      "constraint": "enum",
+      "field": "orientation_deg",
+      "message": "orientation_deg 取值不在 040 允许的取向枚举内",
+      "params": {
+        "allowed": [
+          "deg0",
+          "deg45",
+          "deg90"
+        ]
+      },
+      "rule_id": "R008",
+      "severity": "error"
+    },
+    {
+      "constraint": "type",
+      "field": "lap_shear_kpa",
+      "message": "lap_shear_kpa 必须为数值类型（029-V04 搭接剪切强度）",
+      "params": {
+        "type": "number"
+      },
+      "rule_id": "R009",
+      "severity": "error"
+    },
+    {
+      "constraint": "range",
+      "field": "lap_shear_kpa",
+      "message": "lap_shear_kpa 取值越界，应位于 [0,500] kPa（029-V04 合理区间）",
+      "params": {
+        "max": 500.0,
+        "min": 0.0
+      },
+      "rule_id": "R010",
+      "severity": "error"
+    },
+    {
+      "constraint": "range",
+      "field": "cure_temp_c",
+      "message": "cure_temp_c 取值越界，应位于 [20,80] ℃",
+      "params": {
+        "max": 80.0,
+        "min": 20.0
+      },
+      "rule_id": "R011",
+      "severity": "error"
+    },
+    {
+      "constraint": "range",
+      "field": "m01_ratio",
+      "message": "m01_ratio（027 主指标 M01=tau_homo/tau_rac）越界，应位于 027 冻结区间 [0,100]",
+      "params": {
+        "max": 100.0,
+        "min": 0.0
+      },
+      "rule_id": "R012",
+      "severity": "error"
+    },
+    {
+      "constraint": "type",
+      "field": "note",
+      "message": "note 建议为字符串类型（警告级，不构成判失败）",
+      "params": {
+        "type": "str"
+      },
+      "rule_id": "R013",
+      "severity": "warning"
+    }
+  ],
+  "valid_source_ids": [
+    "SRC-DRYRUN-01",
+    "SRC-DRYRUN-02",
+    "039-dryrun-batch",
+    "040-structured",
+    "029-data-plan"
+  ],
+  "version": "1.0.0"
+}

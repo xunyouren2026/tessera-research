@@ -1,0 +1,708 @@
+{
+  "cases": [
+    {
+      "actual": "fulltext_retrieval",
+      "expected": "fulltext_retrieval",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "017_fulltexts",
+      "expected": "017_fulltexts",
+      "name": "spec_artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty_bytes",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "dca22bd4c7524ee120705e83053ef7ff01e86ec5e2433fa7b10e02a20f96c71d",
+      "expected": "dca22bd4c7524ee120705e83053ef7ff01e86ec5e2433fa7b10e02a20f96c71d",
+      "name": "sha256_fulltext_retrieval",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_valid_sha256_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_valid_sha256_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_declared_hash_match",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_declared_hash_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_declared_hash_invalid",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/182",
+      "expected": "10.1000/182",
+      "name": "parse_doi_bare",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/182",
+      "expected": "10.1000/182",
+      "name": "parse_doi_url",
+      "passed": true
+    },
+    {
+      "actual": "10.5555/xyz.1",
+      "expected": "10.5555/xyz.1",
+      "name": "parse_doi_dx",
+      "passed": true
+    },
+    {
+      "actual": "10.1234/abc.2025",
+      "expected": "10.1234/abc.2025",
+      "name": "parse_doi_prefixed",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_doi_reject_short",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_doi_reject_cjk",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_doi_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_doi_bad",
+      "passed": true
+    },
+    {
+      "actual": [
+        "10.1000",
+        "1000",
+        "182"
+      ],
+      "expected": [
+        "10.1000",
+        "1000",
+        "182"
+      ],
+      "name": "doi_parts_split",
+      "passed": true
+    },
+    {
+      "actual": "2401.01234v2",
+      "expected": "2401.01234v2",
+      "name": "parse_arxiv_new",
+      "passed": true
+    },
+    {
+      "actual": "2305.12345",
+      "expected": "2305.12345",
+      "name": "parse_arxiv_abs_url",
+      "passed": true
+    },
+    {
+      "actual": "cs.lg/0101001",
+      "expected": "cs.lg/0101001",
+      "name": "parse_arxiv_old",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_arxiv_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_arxiv_month_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_arxiv_month_bad",
+      "passed": true
+    },
+    {
+      "actual": "https://example.com/path",
+      "expected": "https://example.com/path",
+      "name": "normalize_url_strip_tracking",
+      "passed": true
+    },
+    {
+      "actual": "https://example.org/a",
+      "expected": "https://example.org/a",
+      "name": "normalize_url_adds_scheme",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "normalize_url_reject_spaces",
+      "passed": true
+    },
+    {
+      "actual": "2",
+      "expected": "2",
+      "name": "isbn10_check_digit",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": "0",
+      "name": "isbn13_check_digit",
+      "passed": true
+    },
+    {
+      "actual": "0306406152",
+      "expected": "0306406152",
+      "name": "parse_isbn10_valid",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_isbn10_invalid",
+      "passed": true
+    },
+    {
+      "actual": "9783161484100",
+      "expected": "9783161484100",
+      "name": "parse_isbn13_valid",
+      "passed": true
+    },
+    {
+      "actual": 82,
+      "expected": 82,
+      "name": "identifier_checksum_known",
+      "passed": true
+    },
+    {
+      "actual": "82",
+      "expected": "82",
+      "name": "checksum_code_known",
+      "passed": true
+    },
+    {
+      "actual": 57,
+      "expected": 57,
+      "name": "identifier_checksum_arxiv",
+      "passed": true
+    },
+    {
+      "actual": "00",
+      "expected": "00",
+      "name": "checksum_code_zero",
+      "passed": true
+    },
+    {
+      "actual": "doi:10.1000/182#82",
+      "expected": "doi:10.1000/182#82",
+      "name": "identifier_key_known",
+      "passed": true
+    },
+    {
+      "actual": [
+        "doi",
+        "10.1000/182"
+      ],
+      "expected": [
+        "doi",
+        "10.1000/182"
+      ],
+      "name": "classify_doi",
+      "passed": true
+    },
+    {
+      "actual": "arxiv",
+      "expected": "arxiv",
+      "name": "classify_arxiv",
+      "passed": true
+    },
+    {
+      "actual": "url",
+      "expected": "url",
+      "name": "classify_url",
+      "passed": true
+    },
+    {
+      "actual": [
+        "unknown",
+        ""
+      ],
+      "expected": [
+        "unknown",
+        ""
+      ],
+      "name": "classify_unknown",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "e",
+      "expected": "e",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": "a study of full text",
+      "expected": "a study of full text",
+      "name": "normalize_title",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_similarity_identity",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "title_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "83aaf66a1aa629c80fe2872e64a2f087b6b2e1a9a9564aeb15db58a143988e11",
+      "expected": "83aaf66a1aa629c80fe2872e64a2f087b6b2e1a9a9564aeb15db58a143988e11",
+      "name": "title_fingerprint_deterministic",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "title_fingerprint_distinct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_pending_acquired",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_unobtainable_acquired_no_evidence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_unobtainable_acquired_with_evidence",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_acquired_unobtainable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_bogus",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "assert_illegal_transition_raises",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_transition_path_legal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_transition_path_illegal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "pending",
+        "not_acquired",
+        "unobtainable"
+      ],
+      "expected": [
+        "pending",
+        "not_acquired",
+        "unobtainable"
+      ],
+      "name": "derive_status_path_unobtainable",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_status_claim_acquired_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_status_claim_acquired_no_body",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_missing_reason_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_missing_reason_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_missing_reason_bad_enum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_missing_reason_acquired_with_reason",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "acquisition_rate_recompute",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.3333333333333333,
+      "name": "eligible_coverage_recompute",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "eligible_count_recompute",
+      "passed": true
+    },
+    {
+      "actual": {
+        "embargo": 1,
+        "no_electronic": 1,
+        "paywall": 1
+      },
+      "expected": {
+        "embargo": 1,
+        "no_electronic": 1,
+        "paywall": 1
+      },
+      "name": "missing_reason_breakdown",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "attempt_statistics_retryable",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "detect_duplicate_identifiers",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "detect_duplicate_none",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reconcile_manifest_conserved",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reconcile_manifest_detects_gap",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "index_file_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "index_total_bytes",
+      "passed": true
+    },
+    {
+      "actual": "62af5c3cb8da3e4f25061e829ebeea5c7513c54949115b1acc225930a90154da",
+      "expected": "62af5c3cb8da3e4f25061e829ebeea5c7513c54949115b1acc225930a90154da",
+      "name": "index_digest_of_digests_recompute",
+      "passed": true
+    },
+    {
+      "actual": "a.txt",
+      "expected": "a.txt",
+      "name": "index_first_path_sorted",
+      "passed": true
+    },
+    {
+      "actual": {
+        "arxiv_id": "",
+        "arxiv_raw": "",
+        "canonical_url": "",
+        "doi": "10.1000/182",
+        "doi_raw": "",
+        "file_verified": true,
+        "format": "",
+        "fulltext_content": "",
+        "identifier_key": "",
+        "identifier_kind": "",
+        "identifier_value": "",
+        "issues": [
+          "warning_demo"
+        ],
+        "license_tag": "",
+        "local_file": "",
+        "machine_readable": true,
+        "note": "",
+        "reason_code": "",
+        "reason_detail": "",
+        "record_id": "FTX",
+        "retrieved_at": "",
+        "retryable": false,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "size_bytes": 3,
+        "source": "",
+        "status": "acquired",
+        "status_path": [
+          "pending",
+          "acquired"
+        ],
+        "title": "Round Trip",
+        "url_raw": ""
+      },
+      "expected": {
+        "arxiv_id": "",
+        "arxiv_raw": "",
+        "canonical_url": "",
+        "doi": "10.1000/182",
+        "doi_raw": "",
+        "file_verified": true,
+        "format": "",
+        "fulltext_content": "",
+        "identifier_key": "",
+        "identifier_kind": "",
+        "identifier_value": "",
+        "issues": [
+          "warning_demo"
+        ],
+        "license_tag": "",
+        "local_file": "",
+        "machine_readable": true,
+        "note": "",
+        "reason_code": "",
+        "reason_detail": "",
+        "record_id": "FTX",
+        "retrieved_at": "",
+        "retryable": false,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "size_bytes": 3,
+        "source": "",
+        "status": "acquired",
+        "status_path": [
+          "pending",
+          "acquired"
+        ],
+        "title": "Round Trip",
+        "url_raw": ""
+      },
+      "name": "fulltext_record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "digest_match": true,
+        "path": "FTX.md",
+        "recheck_bytes": 1,
+        "recheck_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+        "rel_path": "017_fulltexts/FTX.md",
+        "sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+        "size_bytes": 1,
+        "size_match": true,
+        "verified": true
+      },
+      "expected": {
+        "digest_match": true,
+        "path": "FTX.md",
+        "recheck_bytes": 1,
+        "recheck_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+        "rel_path": "017_fulltexts/FTX.md",
+        "sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+        "size_bytes": 1,
+        "size_match": true,
+        "verified": true
+      },
+      "name": "file_registration_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "at": "2026-01-10",
+        "dst": "acquired",
+        "evidence_ref": "FTX.md",
+        "justified": true,
+        "src": "pending"
+      },
+      "expected": {
+        "at": "2026-01-10",
+        "dst": "acquired",
+        "evidence_ref": "FTX.md",
+        "justified": true,
+        "src": "pending"
+      },
+      "name": "status_transition_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "retrieval_rates_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "demo",
+        "path": "records/A",
+        "severity": "warning"
+      },
+      "expected": {
+        "message": "demo",
+        "path": "records/A",
+        "severity": "warning"
+      },
+      "name": "schema_issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "fulltext_manifest_roundtrip_records",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "fulltext_manifest_roundtrip_files",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_manifest_rows_count",
+      "passed": true
+    },
+    {
+      "actual": "已获取",
+      "expected": "已获取",
+      "name": "render_manifest_rows_status_label",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_jsonl_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "render_jsonl_strips_fulltext",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_contains_record_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_restates_acceptance",
+      "passed": true
+    }
+  ],
+  "passed": 93,
+  "total": 93
+}

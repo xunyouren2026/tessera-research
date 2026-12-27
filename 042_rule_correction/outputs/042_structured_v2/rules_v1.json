@@ -1,0 +1,53 @@
+{
+  "canonical_lines": [
+    "R-BASE-ALL|v1|true|identity|chirality_pair|orientation_deg|catechol_molpct|lap_shear_kpa|interface_energy_jm2|substrate_ra_um|cure_temp_c|ambient_humidity_pct|dry_film_um|040_structuring_script/outputs/040_structured/records.jsonl|{}",
+    "R-FILL-CHIRAL|v1|field == 'chirality_pair' AND is_blank(value)|identity|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{}",
+    "R-FILL-LAPSHEAR|v1|field == 'lap_shear_kpa' AND is_blank(value)|identity|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{}"
+  ],
+  "rule_count": 3,
+  "rules": [
+    {
+      "action": "identity",
+      "applies_to": [
+        "chirality_pair",
+        "orientation_deg",
+        "catechol_molpct",
+        "lap_shear_kpa",
+        "interface_energy_jm2",
+        "substrate_ra_um",
+        "cure_temp_c",
+        "ambient_humidity_pct",
+        "dry_film_um"
+      ],
+      "condition": "true",
+      "evidence_ref": "040_structuring_script/outputs/040_structured/records.jsonl",
+      "params": {},
+      "rule_id": "R-BASE-ALL",
+      "version": "v1"
+    },
+    {
+      "action": "identity",
+      "applies_to": [
+        "chirality_pair"
+      ],
+      "condition": "field == 'chirality_pair' AND is_blank(value)",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01",
+      "params": {},
+      "rule_id": "R-FILL-CHIRAL",
+      "version": "v1"
+    },
+    {
+      "action": "identity",
+      "applies_to": [
+        "lap_shear_kpa"
+      ],
+      "condition": "field == 'lap_shear_kpa' AND is_blank(value)",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02",
+      "params": {},
+      "rule_id": "R-FILL-LAPSHEAR",
+      "version": "v1"
+    }
+  ],
+  "version": "v1",
+  "version_fingerprint": "b2349812ab0f2ce7816a21d1962a4ab4b0db524b3c36d47d3be1a731b4275a90"
+}

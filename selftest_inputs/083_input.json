@@ -1,0 +1,46 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "manuscript": {
+    "title": "合成自检：半监督分割流程的摘要与引言",
+    "venue": "自检用虚拟投稿模板",
+    "language": "zh",
+    "version": "v1"
+  },
+  "abstract": {
+    "problem": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。",
+    "method": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。",
+    "result": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。",
+    "conclusion": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+  },
+  "introduction": {
+    "importance": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。",
+    "prior_work": [
+      "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。",
+      "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。"
+    ],
+    "limitation": "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。",
+    "contribution": [
+      "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。",
+      "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+    ]
+  },
+  "keywords": [
+    "半监督分割",
+    "标注稀缺",
+    "一致性正则"
+  ],
+  "constraints": {
+    "abstract_min_effective": 130,
+    "abstract_max_effective": 360,
+    "abstract_sentence_max_effective": 120,
+    "intro_min_paragraph_effective": 50,
+    "intro_max_paragraph_effective": 480,
+    "min_prior_work": 2,
+    "min_contributions": 2,
+    "keyword_coverage_min": 0.6,
+    "duplicate_threshold": 0.6,
+    "contribution_link_min": 0.15,
+    "quantity_value_tolerance": 0.0
+  }
+}

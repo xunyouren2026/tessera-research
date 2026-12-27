@@ -1,0 +1,253 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 6,
+    "slug": "research_question",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "问题文本、PICO、变量、边界、版本均来自输入材料；程序只做解析、可证伪性/边界检查、gap 对应与版本化，不代写研究问题",
+    "artifacts": [
+      "006_question.json",
+      "006_pico_rows.csv",
+      "006_versions.jsonl",
+      "006_metrics.json",
+      "006_verification.json",
+      "006_self_test.json",
+      "006_research_question.md"
+    ],
+    "metrics": {
+      "question_char_length": 204,
+      "pico_required_present": true,
+      "falsifiable": true,
+      "falsifiability_score": 1.0,
+      "boundary_has_hits": true,
+      "boundary_overreach_free": true,
+      "gap_aligned": true,
+      "gap_overlap": 0.224638,
+      "gap_catalog_size": 11,
+      "upstream_used": true,
+      "version_count": 4,
+      "version_problems": 0,
+      "schema_error_count": 0,
+      "self_test_passed": 92,
+      "self_test_total": 92,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "upstream_005",
+          "path": "005_gap_identification/outputs/005_gap_list.json",
+          "rows": 1,
+          "sha256": "12b2aff30fc76f2eef4bcffb773ff3220ab7b6dd4abede2fe244196293dece20",
+          "origin": "UPSTREAM_STEP_005"
+        },
+        {
+          "name": "006_input",
+          "path": "inputs/006_input.json",
+          "rows": 1,
+          "sha256": "91fbc2c96806fd9dad80423de442271cef9aa70a985f223c4c4e8f5da5dd1c64",
+          "origin": "RESEARCHER_INPUT"
+        },
+        {
+          "name": "006_input",
+          "path": "inputs/006_input.json",
+          "rows": 1,
+          "sha256": "91fbc2c96806fd9dad80423de442271cef9aa70a985f223c4c4e8f5da5dd1c64",
+          "origin": "RESEARCHER_INPUT"
+        },
+        {
+          "name": "006_input",
+          "path": "inputs/006_input.json",
+          "rows": 1,
+          "sha256": "91fbc2c96806fd9dad80423de442271cef9aa70a985f223c4c4e8f5da5dd1c64",
+          "origin": "RESEARCHER_INPUT"
+        },
+        {
+          "name": "006_input",
+          "path": "inputs/006_input.json",
+          "rows": 1,
+          "sha256": "91fbc2c96806fd9dad80423de442271cef9aa70a985f223c4c4e8f5da5dd1c64",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "question_text_nonempty",
+        "passed": true,
+        "detail": "主问题长度 204 字符",
+        "evidence": "006_question.json"
+      },
+      {
+        "name": "pico_three_elements_present",
+        "passed": true,
+        "detail": "缺失三要素 []",
+        "evidence": "006_question.json"
+      },
+      {
+        "name": "pico_annotated_spans_valid",
+        "passed": true,
+        "detail": "已定位要素 4/4",
+        "evidence": "006_pico_rows.csv"
+      },
+      {
+        "name": "outcome_measurable",
+        "passed": true,
+        "detail": "可测量结局信号 ['量']",
+        "evidence": "006_metrics.json"
+      },
+      {
+        "name": "comparable_condition_present",
+        "passed": true,
+        "detail": "比较信号 ['是否', '不同', '与', '之间']",
+        "evidence": "006_metrics.json"
+      },
+      {
+        "name": "interrogative_structure",
+        "passed": true,
+        "detail": "主问题含疑问/可检验结构",
+        "evidence": "006_question.json"
+      },
+      {
+        "name": "falsifiable_flag_true",
+        "passed": true,
+        "detail": "可证伪评分 1.0000，阻断项 []",
+        "evidence": "006_metrics.json"
+      },
+      {
+        "name": "falsifiability_recomputable",
+        "passed": true,
+        "detail": "从问题文本/PICO 重算可证伪性与写入值一致",
+        "evidence": "006_metrics.json"
+      },
+      {
+        "name": "boundary_terms_present",
+        "passed": true,
+        "detail": "边界限定词 5 个",
+        "evidence": "006_verification.json"
+      },
+      {
+        "name": "no_unbounded_extrapolation",
+        "passed": true,
+        "detail": "无限外推词 []",
+        "evidence": "006_verification.json"
+      },
+      {
+        "name": "gap_alignment_exists",
+        "passed": true,
+        "detail": "目标 gap GAP-01 在目录 11 条内",
+        "evidence": "006_verification.json"
+      },
+      {
+        "name": "gap_alignment_overlap_positive",
+        "passed": true,
+        "detail": "与 gap 陈述词元重合 0.2246",
+        "evidence": "006_verification.json"
+      },
+      {
+        "name": "version_chain_valid",
+        "passed": true,
+        "detail": "版本链问题 []",
+        "evidence": "006_versions.jsonl"
+      },
+      {
+        "name": "version_count_sufficient",
+        "passed": true,
+        "detail": "版本数 4",
+        "evidence": "006_versions.jsonl"
+      },
+      {
+        "name": "version_hash_unique",
+        "passed": true,
+        "detail": "各版本内容哈希互不相同",
+        "evidence": "006_versions.jsonl"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 反序列化后与写入内容一致",
+        "evidence": "006_question.json"
+      },
+      {
+        "name": "pico_csv_row_count_matches",
+        "passed": true,
+        "detail": "CSV 行数 11 应等于要素+变量数 11",
+        "evidence": "006_pico_rows.csv"
+      },
+      {
+        "name": "version_jsonl_row_count_matches",
+        "passed": true,
+        "detail": "版本 JSONL 行数应等于版本数 4",
+        "evidence": "006_versions.jsonl"
+      },
+      {
+        "name": "main_markdown_contains_question",
+        "passed": true,
+        "detail": "主产物 Markdown 含唯一主问题原文",
+        "evidence": "006_research_question.md"
+      },
+      {
+        "name": "report_states_acceptance_criterion",
+        "passed": true,
+        "detail": "报告回写原始验收标准便于人工复核",
+        "evidence": "006_research_question.md"
+      },
+      {
+        "name": "report_declares_data_origin",
+        "passed": true,
+        "detail": "报告声明数据来源 RESEARCHER_INPUT",
+        "evidence": "006_research_question.md"
+      },
+      {
+        "name": "no_blocking_schema_errors",
+        "passed": true,
+        "detail": "schema 错误 0 条",
+        "evidence": "006_verification.json"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 92/92 通过",
+        "evidence": "006_self_test.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 006_research_question.md 存在",
+        "evidence": "006_research_question/outputs/006_research_question.md"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 7 个，实际存在 7 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 5 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_005']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:30:30+00:00",
+    "finished_at": "2026-11-17T06:30:31+00:00",
+    "mode": "real"
+  }
+}

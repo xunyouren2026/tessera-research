@@ -1,0 +1,94 @@
+{
+  "config": {
+    "max_future_days": 30,
+    "max_past_days": 3650,
+    "min_basis_chars": 4,
+    "min_panel_members": 3,
+    "min_response_chars": 8,
+    "reference_date": "2026-11-15"
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "date_consistency": {
+    "checked": 11,
+    "defense_day": "2026-11-17",
+    "issues": [],
+    "ok": true
+  },
+  "date_validation": {
+    "defense_day": "2026-11-17",
+    "issues": [],
+    "ok": true,
+    "reference_day": "2026-11-17",
+    "version": "v2",
+    "within_range": true
+  },
+  "notice": "非合成材料，但**不是真实答辩记录**：本文件记录的是围绕 011_proposal_v2 进行的一次模拟预答辩（dry run）。评委为模拟评议角色（姓名、单位、邮箱均为占位，非真实人员），答复为答辩人预答辩口径，由研究智能体起草、待本人确认。012 为人工闸门步骤，正式开题答辩仍需真实评委现场进行并签字，本记录不得视为答辩通过。",
+  "outcome": {
+    "basis": "由逐条闭环状态、未答复计数与评委/日期/待办校验结果推导",
+    "closed_count": 7,
+    "date_ok": true,
+    "followup_count": 2,
+    "panel_ok": true,
+    "requires_followup": true,
+    "task_ok": true,
+    "total_questions": 9,
+    "unanswered_count": 0,
+    "verdict": "closed_with_tasks",
+    "verdict_label": "答复已记录并保留待办跟踪项"
+  },
+  "panel_validation": {
+    "chair_count": 1,
+    "issues": [],
+    "member_count": 5,
+    "min_members": 3,
+    "ok": true,
+    "panel_ids": [
+      "P-CHAIR",
+      "P-EXT",
+      "P-MAT",
+      "P-SEC",
+      "P-STAT"
+    ]
+  },
+  "qa_schema": {
+    "checked": 9,
+    "issues": [],
+    "ok": true,
+    "required_fields": [
+      "编号",
+      "提问人",
+      "问题",
+      "答复",
+      "依据",
+      "状态"
+    ]
+  },
+  "rate": {
+    "all_bounded": true,
+    "answered": 7,
+    "closed": 7,
+    "closure_rate": 0.777778,
+    "response_rate": 1.0,
+    "task_or_deferred": 2,
+    "total": 9,
+    "unanswered": 0,
+    "with_response": 9
+  },
+  "self_test_passed": 108,
+  "self_test_total": 108,
+  "statement": "本地 schema/状态机/日期校验不等于评委已认可；答复正文与依据均来自输入材料，程序不代答",
+  "task_validation": {
+    "issues": [],
+    "ok": true,
+    "task_total": 2,
+    "tracked_count": 2,
+    "tracked_target": "research_tasks.md"
+  },
+  "timeline_validation": {
+    "issues": [],
+    "ok": true,
+    "total_records": 9,
+    "transitions_checked": 18
+  },
+  "unanswered": []
+}

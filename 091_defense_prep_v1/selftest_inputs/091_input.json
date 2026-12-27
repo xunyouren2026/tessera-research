@@ -1,0 +1,185 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "evidence_origin": "SYNTHETIC_SELFTEST",
+  "manuscript_ref": "SYN-DRAFT-0001",
+  "prepared_by": "synthetic-preparer",
+  "defense_round": "synthetic-round-1",
+  "manuscript_points": [
+    {
+      "point_id": "MP-01",
+      "section": "3.1",
+      "kind": "design",
+      "statement": "合成稿件要点：设计层面的陈述点，仅用于结构校验。"
+    },
+    {
+      "point_id": "MP-02",
+      "section": "4.2",
+      "kind": "analysis",
+      "statement": "合成稿件要点：分析层面的陈述点，仅用于结构校验。"
+    },
+    {
+      "point_id": "MP-03",
+      "section": "4.3",
+      "kind": "result",
+      "statement": "合成稿件要点：结果层面的陈述点，仅用于结构校验。"
+    }
+  ],
+  "method_points": [
+    {
+      "point_id": "M-01",
+      "topic": "synthetic-topic-a",
+      "statement": "合成方法学要点：口径一，仅用于结构校验。",
+      "sections": ["3.1"]
+    },
+    {
+      "point_id": "M-02",
+      "topic": "synthetic-topic-b",
+      "statement": "合成方法学要点：口径二，仅用于结构校验。",
+      "sections": ["4.2"]
+    },
+    {
+      "point_id": "M-03",
+      "topic": "synthetic-topic-c",
+      "statement": "合成方法学要点：口径三，仅用于结构校验。",
+      "sections": ["4.3"]
+    }
+  ],
+  "weaknesses": [
+    {
+      "weakness_id": "W-01",
+      "weakness_type": "未复算",
+      "sections": ["3.1"],
+      "severity": "critical",
+      "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+      "evidence_refs": ["EV-01"]
+    },
+    {
+      "weakness_id": "W-02",
+      "weakness_type": "矛盾",
+      "sections": ["3.1"],
+      "severity": "high",
+      "description": "合成弱点：稿件两处的表述方向相反。",
+      "evidence_refs": ["EV-02"]
+    },
+    {
+      "weakness_id": "W-03",
+      "weakness_type": "阴性结果",
+      "sections": ["4.2"],
+      "severity": "high",
+      "description": "合成弱点：一项检验未给出方向性读数。",
+      "evidence_refs": ["EV-03"]
+    },
+    {
+      "weakness_id": "W-04",
+      "weakness_type": "缺基线",
+      "sections": ["4.2"],
+      "severity": "critical",
+      "description": "合成弱点：缺少对照臂，比较缺少参照。",
+      "evidence_refs": ["EV-04"]
+    },
+    {
+      "weakness_id": "W-05",
+      "weakness_type": "样本不足",
+      "sections": ["4.3"],
+      "severity": "medium",
+      "description": "合成弱点：子集上的样本规模受限。",
+      "evidence_refs": ["EV-05"]
+    },
+    {
+      "weakness_id": "W-06",
+      "weakness_type": "过度推广",
+      "sections": ["4.3"],
+      "severity": "low",
+      "description": "合成弱点：结论表述范围宽于材料覆盖范围。",
+      "evidence_refs": ["EV-06"]
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "Q-01",
+      "text": "合成问题：关于关键中间量复算步骤如何补做的追问。",
+      "weakness_ids": ["W-01"],
+      "method_point_ids": ["M-01"],
+      "answer_kind": "承认不知道",
+      "answer_points": ["合成回答要点：复算流程已在附录模板中固定。"],
+      "fallback_plan": {
+        "limitation": "合成受限因素：该复算受限于当前可得的记录范围。",
+        "alternative_evidence": "合成替代证据：以附录中的留一法结果作为替代。",
+        "planned_action": "合成计划补做：答辩后按既定脚本重跑该复算。"
+      }
+    },
+    {
+      "question_id": "Q-02",
+      "text": "合成问题：关于稿件两处表述方向相反如何解释的追问。",
+      "weakness_ids": ["W-02"],
+      "method_point_ids": [],
+      "answer_kind": "有据可答",
+      "answer_points": ["合成回答要点：两处讨论的是不同阶段的量。"]
+    },
+    {
+      "question_id": "Q-03",
+      "text": "合成问题：关于未给出方向性读数的那项检验如何解释的追问。",
+      "weakness_ids": ["W-03"],
+      "method_point_ids": [],
+      "answer_kind": "承认不知道",
+      "answer_points": ["合成回答要点：该检验的方向性读数尚未在稿件中登记。"],
+      "fallback_plan": {
+        "limitation": "合成受限因素：该读数受限于当前的数据留存口径。",
+        "alternative_evidence": "合成替代证据：以区间的完整覆盖作为替代陈述。",
+        "planned_action": "合成计划补做：补跑该检验并把区间写入修订稿。"
+      }
+    },
+    {
+      "question_id": "Q-04",
+      "text": "合成问题：关于缺少对照臂时比较如何成立的追问。",
+      "weakness_ids": ["W-04"],
+      "method_point_ids": ["M-02"],
+      "answer_kind": "有据可答",
+      "answer_points": ["合成回答要点：比较以同期基线读数作为参照。"]
+    },
+    {
+      "question_id": "Q-05",
+      "text": "合成问题：关于子集样本规模受限如何处理的追问。",
+      "weakness_ids": ["W-05"],
+      "method_point_ids": [],
+      "answer_kind": "有据可答",
+      "answer_points": ["合成回答要点：受限范围已在稿件中写明。"]
+    },
+    {
+      "question_id": "Q-06",
+      "text": "合成问题：关于结论表述范围如何收窄的追问。",
+      "weakness_ids": ["W-06"],
+      "method_point_ids": [],
+      "answer_kind": "承认不知道",
+      "answer_points": ["合成回答要点：外推边界尚未写成统一口径。"],
+      "fallback_plan": {
+        "limitation": "合成受限因素：外推边界受限于已覆盖的层级。",
+        "alternative_evidence": "合成替代证据：以已覆盖层级的结果作为替代陈述。",
+        "planned_action": "合成计划补做：在修订稿中逐条改写表述范围。"
+      }
+    },
+    {
+      "question_id": "Q-07",
+      "text": "合成问题：复算步骤补做后结论是否仍然成立的追问。",
+      "weakness_ids": ["W-01"],
+      "method_point_ids": ["M-01"],
+      "answer_kind": "有据可答",
+      "answer_points": ["合成回答要点：复算脚本与主分析共用同一份配置。"]
+    },
+    {
+      "question_id": "Q-08",
+      "text": "合成问题：缺少对照臂后如何重新界定比较口径的追问。",
+      "weakness_ids": ["W-04"],
+      "method_point_ids": ["M-02"],
+      "answer_kind": "有据可答",
+      "answer_points": ["合成回答要点：口径以同期基线读数重新界定。"]
+    }
+  ],
+  "signoff": {
+    "status": "pending",
+    "signed_by": "",
+    "signed_at": "",
+    "note": "等待答辩人本人复核后签署。"
+  }
+}

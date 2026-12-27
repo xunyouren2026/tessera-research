@@ -1,0 +1,129 @@
+{
+  "all_artifacts_consistent": true,
+  "artifact_total": 6,
+  "artifacts": [
+    {
+      "path": "087_section_diff.csv",
+      "sha256": "c20a507d1df46c8d17a31b1c805015f9e45795ae30b2ed3e9c82aa73f94d1283",
+      "size_bytes": 583
+    },
+    {
+      "path": "087_closure.csv",
+      "sha256": "48c0be2bf57787018a51da5083527c13dc9bd7f31d4cb341ea882501e0bffd50",
+      "size_bytes": 3500
+    },
+    {
+      "path": "087_revised_manuscript.md",
+      "sha256": "9ee51ce3270a16e6301fddc7822dd6c9bb9ac9461d490d24438f2fb67e083d63",
+      "size_bytes": 2300
+    },
+    {
+      "path": "087_revision.json",
+      "sha256": "486ea61dcecf2b50d59ff24d652d513fda6cd6d7785cb725c11b9cfebca31819",
+      "size_bytes": 42123
+    },
+    {
+      "path": "087_revision_log.md",
+      "sha256": "c151461e93c0c8281b5a585c65d93cd9ecfbaccb5a2e82cb8f2d90b8a2a54f33",
+      "size_bytes": 15601
+    },
+    {
+      "path": "087_self_test.json",
+      "sha256": "66c89d8bedcaf0319fb767f9fcced84f40de31fa1c9589cacd50cd246fb9e263",
+      "size_bytes": 41855
+    }
+  ],
+  "fingerprint": "d039dc2f0fda71b7c36c0c3b8de7356dde02ad51ce784df9e1a98fc95500f51c",
+  "generated_at": "2026-12-27T04:27:30+00:00",
+  "mode": "selftest",
+  "note": "核验只从磁盘产物重算，不复用内存对象中的判断结果",
+  "recomputed": {
+    "artifacts": {
+      "closure_rows": 13,
+      "diff_rows": 6,
+      "report_chars": 9827,
+      "revised_chars": 1042
+    },
+    "checks": [
+      {
+        "detail": "087_revision.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "closures=13 issues=13",
+        "name": "closure_count_matches_issues",
+        "ok": true
+      },
+      {
+        "detail": "issue_total=13",
+        "name": "json_stats_present",
+        "ok": true
+      },
+      {
+        "detail": "9827 字符",
+        "name": "report_headers_complete",
+        "ok": true
+      },
+      {
+        "detail": "五段机器可复读块齐备",
+        "name": "report_blocks_present",
+        "ok": true
+      },
+      {
+        "detail": "csv=13 json=13",
+        "name": "closure_csv_matches_json",
+        "ok": true
+      },
+      {
+        "detail": "csv=6 json=6",
+        "name": "diff_csv_matches_json",
+        "ok": true
+      },
+      {
+        "detail": "标题 7 个；期望 6 个",
+        "name": "revised_sections_complete",
+        "ok": true
+      }
+    ],
+    "consistent": true
+  },
+  "slug": "revision_by_review",
+  "step": 87,
+  "upstream_match": {
+    "available": true,
+    "extra": [
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "i02",
+      "n07",
+      "n08",
+      "n09"
+    ],
+    "extra_total": 10,
+    "local_total": 13,
+    "matched": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "n01",
+      "n02",
+      "n03",
+      "n04",
+      "n05",
+      "n06",
+      "i01"
+    ],
+    "matched_total": 13,
+    "missing": [],
+    "missing_total": 0,
+    "upstream_total": 23
+  }
+}

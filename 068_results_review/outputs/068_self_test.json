@@ -1,0 +1,808 @@
+{
+  "cases": [
+    {
+      "actual": "results_review",
+      "expected": "results_review",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "068_results_review.md",
+      "expected": "068_results_review.md",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "pending",
+        "reviewed",
+        "reserved"
+      ],
+      "expected": [
+        "pending",
+        "reviewed",
+        "reserved"
+      ],
+      "name": "states_order",
+      "passed": true
+    },
+    {
+      "actual": {},
+      "expected": {},
+      "name": "reserved_is_terminal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markers_contain_wait",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markers_contain_untested",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "valid_id_plain",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "valid_id_reject_space",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "valid_id_reject_empty",
+      "passed": true
+    },
+    {
+      "actual": "C03",
+      "expected": "C03",
+      "name": "normalize_id_upper",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "normalize_token_casefold",
+      "passed": true
+    },
+    {
+      "actual": "AB",
+      "expected": "AB",
+      "name": "fold_unicode_nfkd",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.571428571429,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim_kitten",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_sim_identical",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021,
+      "name": "normal_cdf_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 10.0,
+      "expected": 10,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_rejects_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_rejects_p",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "condition_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "result_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reservation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metrics_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dataset_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "expected": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "name": "freeze_sorted",
+      "passed": true
+    },
+    {
+      "actual": "f93259e488fcd66805dcc8f95a95353ef5290fc1d65a28409efff33b19169681",
+      "expected": "f93259e488fcd66805dcc8f95a95353ef5290fc1d65a28409efff33b19169681",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_is_sha256_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes_on_edit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "freeze_rejects_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "freeze_rejects_duplicate_id",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "canonical_key_fields",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A2",
+        "A4"
+      ],
+      "expected": [
+        "A2",
+        "A4"
+      ],
+      "name": "difference_missing_ids",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A1",
+        "A3"
+      ],
+      "expected": [
+        "A1",
+        "A3"
+      ],
+      "name": "difference_tested_ids",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "difference_no_orphan_tested",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_count_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_disjoint",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        2,
+        2
+      ],
+      "expected": [
+        4,
+        2,
+        2
+      ],
+      "name": "conservation_counts",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_detects_gap",
+      "passed": true
+    },
+    {
+      "actual": {
+        "coverage": 0.666667,
+        "omission_rate": 0.333333
+      },
+      "expected": {
+        "coverage": 0.666667,
+        "omission_rate": 0.333333
+      },
+      "name": "coverage_metrics_12_8_4",
+      "passed": true
+    },
+    {
+      "actual": {
+        "coverage": 0.0,
+        "omission_rate": 0.0
+      },
+      "expected": {
+        "coverage": 0.0,
+        "omission_rate": 0.0
+      },
+      "name": "coverage_metrics_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_orphan_result",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_orphan_tested",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dim_missing": 1,
+        "dim_total": 2,
+        "span": 2
+      },
+      "expected": {
+        "dim_missing": 1,
+        "dim_total": 2,
+        "span": 2
+      },
+      "name": "dimension_span_D",
+      "passed": true
+    },
+    {
+      "actual": 202,
+      "expected": 202,
+      "name": "priority_score_A2",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "priority_score_deterministic",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A2",
+        "A4"
+      ],
+      "expected": [
+        "A2",
+        "A4"
+      ],
+      "name": "rank_missing_order",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "name": "rank_missing_ranks",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "omission_reason_mentions_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "omission_reason_no_fabrication",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "impact_marked_inference",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "impact_non_result",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "build_missing_all_reported",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A2",
+        "A4"
+      ],
+      "expected": [
+        "A2",
+        "A4"
+      ],
+      "name": "parse_reservation_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_reservation_markers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "draft_audit_passed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "draft_audit_qualified_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "draft_audit_checked",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A4"
+      ],
+      "expected": [
+        "A4"
+      ],
+      "name": "reserve_audit_lists_gap",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reserve_audit_gap_not_passed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reserve_audit_fabrication_free",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A2"
+      ],
+      "expected": [
+        "A2"
+      ],
+      "name": "reserve_audit_fabrication_gap",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A2"
+      ],
+      "expected": [
+        "A2"
+      ],
+      "name": "reserve_audit_unmarked_gap",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reserve_audit_unmarked_marker_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reservation_line_wait",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reservation_line_untested",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reservation_line_no_fabrication",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "final_text_covers_all_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "final_audit_passed",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "final_audit_no_gaps",
+      "passed": true
+    },
+    {
+      "actual": "reviewed",
+      "expected": "reviewed",
+      "name": "transition_pending_review",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_pending_review_accepted",
+      "passed": true
+    },
+    {
+      "actual": "reserved",
+      "expected": "reserved",
+      "name": "transition_reviewed_reserve",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_reserved_reject",
+      "passed": true
+    },
+    {
+      "actual": "terminal_state",
+      "expected": "terminal_state",
+      "name": "transition_reserved_reject_reason",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_pending_reserve_illegal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_unknown_state_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A2",
+        "A4"
+      ],
+      "expected": [
+        "A2",
+        "A4"
+      ],
+      "name": "tracker_terminal_ids",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "tracker_terminal_reject_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tracker_terminal_reject_all",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tracker_tested_not_reserved",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "coverage_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_rows_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_tested_has_ref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_validation_all_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "review_validation_rejects_unknown_target",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "review_validation_flags_invalid_decision",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_dataset_universe",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_dataset_results",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_dataset_reviews",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC_SELFTEST",
+      "expected": "SYNTHETIC_SELFTEST",
+      "name": "parse_dataset_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_dataset_rejects_missing_field",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_dataset_rejects_non_mapping",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_conditions_rejects_bad_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_results_rejects_empty_ref",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "matrix_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "omission_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reservation_rows_qualified",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "review_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "omission_payload_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metrics_payload_formula",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_payload_sections",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "verification_payload_draft_gaps",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_wait_marker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_all_missing_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_states_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_declares_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_no_fabrication_phrase",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_limitations_section",
+      "passed": true
+    }
+  ],
+  "passed": 118,
+  "total": 118
+}

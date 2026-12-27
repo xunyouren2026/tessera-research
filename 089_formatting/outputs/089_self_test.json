@@ -1,0 +1,1261 @@
+{
+  "cases": [
+    {
+      "actual": "FIG-01",
+      "expected": "FIG-01",
+      "name": "canonical_id_underscore",
+      "passed": true
+    },
+    {
+      "actual": "RT-03",
+      "expected": "RT-03",
+      "name": "canonical_id_spaces",
+      "passed": true
+    },
+    {
+      "actual": "RT-03",
+      "expected": "RT-03",
+      "name": "canonical_id_three_digits",
+      "passed": true
+    },
+    {
+      "actual": "SUP-A",
+      "expected": "SUP-A",
+      "name": "canonical_id_slash",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "canonical_id_empty",
+      "passed": true
+    },
+    {
+      "actual": "C-07",
+      "expected": "C-07",
+      "name": "canonical_id_idempotent",
+      "passed": true
+    },
+    {
+      "actual": "X-100",
+      "expected": "X-100",
+      "name": "canonical_id_hundred_boundary",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "normalize_space_none",
+      "passed": true
+    },
+    {
+      "actual": "data_availability",
+      "expected": "data_availability",
+      "name": "normalize_key_lowercase_underscore",
+      "passed": true
+    },
+    {
+      "actual": "ab_c",
+      "expected": "ab_c",
+      "name": "normalize_key_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_width_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": 2.68,
+      "expected": 2.68,
+      "name": "round_half_up_half_even_case",
+      "passed": true
+    },
+    {
+      "actual": "1.500",
+      "expected": "1.500",
+      "name": "format_number_fixed",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "format_number_none",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "ratio_or_zero_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "ratio_or_zero_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "count_words_cjk",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "count_words_mixed",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_known",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "id_trailing_number",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "id_trailing_number_none",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sequence_ascending_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "sequence_ascending_false",
+      "passed": true
+    },
+    {
+      "actual": [
+        "b",
+        "a",
+        "c"
+      ],
+      "expected": [
+        "b",
+        "a",
+        "c"
+      ],
+      "name": "unique_preserving_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_text_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_text_differs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quote_span_truncates",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_iso_valid",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_iso_invalid",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "parse_rule_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_reference_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_figure_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_table_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_supplement_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_contribution_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": "citation_key",
+      "expected": "citation_key",
+      "name": "parse_policy_sort",
+      "passed": true
+    },
+    {
+      "actual": "numeric",
+      "expected": "numeric",
+      "name": "parse_policy_style",
+      "passed": true
+    },
+    {
+      "actual": "Alpha, Ann, Beta, Bob",
+      "expected": "Alpha, Ann, Beta, Bob",
+      "name": "reference_roundtrip_authors",
+      "passed": true
+    },
+    {
+      "actual": "10.1234/synthetic.alpha",
+      "expected": "10.1234/synthetic.alpha",
+      "name": "reference_roundtrip_doi",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "manuscript_roundtrip_sections",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "supplement_roundtrip_blocks",
+      "passed": true
+    },
+    {
+      "actual": [
+        "repository",
+        "identifier",
+        "license",
+        "contact"
+      ],
+      "expected": [
+        "repository",
+        "identifier",
+        "license",
+        "contact"
+      ],
+      "name": "policy_roundtrip_required_data_fields",
+      "passed": true
+    },
+    {
+      "actual": "ReferenceSchemaError",
+      "expected": "ReferenceSchemaError",
+      "name": "reference_missing_title_raises",
+      "passed": true
+    },
+    {
+      "actual": "ReferenceSchemaError",
+      "expected": "ReferenceSchemaError",
+      "name": "reference_bad_year_raises",
+      "passed": true
+    },
+    {
+      "actual": "VenueRuleError",
+      "expected": "VenueRuleError",
+      "name": "unknown_rule_type_raises",
+      "passed": true
+    },
+    {
+      "actual": "VenueRuleError",
+      "expected": "VenueRuleError",
+      "name": "unknown_target_group_raises",
+      "passed": true
+    },
+    {
+      "actual": "FormattingSchemaError",
+      "expected": "FormattingSchemaError",
+      "name": "duplicate_rule_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "FormattingSchemaError",
+      "expected": "FormattingSchemaError",
+      "name": "duplicate_reference_key_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "supplement_missing_note_raises",
+      "passed": true
+    },
+    {
+      "actual": "FormattingSchemaError",
+      "expected": "FormattingSchemaError",
+      "name": "synthetic_without_notice_raises",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "unknown_sort_mode_raises",
+      "passed": true
+    },
+    {
+      "actual": "FigureSchemaError",
+      "expected": "FigureSchemaError",
+      "name": "figure_unknown_section_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "view_title_present",
+      "passed": true
+    },
+    {
+      "actual": "合成示例稿件：格式化流程核对",
+      "expected": "合成示例稿件：格式化流程核对",
+      "name": "view_title_value",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "view_reference_count_metric",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "view_doi_filled_metric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "view_citation_marker_found",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "view_unknown_field_absent",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "view_table_column_count",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "view_supplement_block_count",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "rule_outcome_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "expected": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "name": "rule_all_pass_on_clean_input",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "rule_presence_measured",
+      "passed": true
+    },
+    {
+      "actual": 30.0,
+      "expected": 30.0,
+      "name": "rule_min_length_threshold",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "rule_count_min_threshold",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rule_regex_detail_mentions_pattern",
+      "passed": true
+    },
+    {
+      "actual": "pass",
+      "expected": "pass",
+      "name": "rule_cross_reference_figure_ok",
+      "passed": true
+    },
+    {
+      "actual": "pass",
+      "expected": "pass",
+      "name": "rule_cross_reference_citation_ok",
+      "passed": true
+    },
+    {
+      "actual": "pass",
+      "expected": "pass",
+      "name": "rule_unique_keys_ok",
+      "passed": true
+    },
+    {
+      "actual": "pass",
+      "expected": "pass",
+      "name": "rule_optional_count_max_ok",
+      "passed": true
+    },
+    {
+      "actual": "fail",
+      "expected": "fail",
+      "name": "failing_rule_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "failing_rule_reports_measured",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "failing_rule_noncompliant",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "failing_rule_criterion_c1_false",
+      "passed": true
+    },
+    {
+      "actual": "not_applicable",
+      "expected": "not_applicable",
+      "name": "optional_rule_not_applicable",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "expected": 15,
+      "name": "optional_rule_skipped_excluded_from_denominator",
+      "passed": true
+    },
+    {
+      "actual": "fail",
+      "expected": "fail",
+      "name": "required_rule_missing_target_fails",
+      "passed": true
+    },
+    {
+      "actual": "fail",
+      "expected": "fail",
+      "name": "dangling_cross_reference_fails",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_cross_reference_lists_item",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ref_missing"
+      ],
+      "expected": [
+        "ref_missing"
+      ],
+      "name": "unresolved_citation_detected",
+      "passed": true
+    },
+    {
+      "actual": "fail",
+      "expected": "fail",
+      "name": "unresolved_citation_fails_rule",
+      "passed": true
+    },
+    {
+      "actual": "citation_key",
+      "expected": "citation_key",
+      "name": "reference_sort_mode",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ref_a",
+        "ref_b",
+        "ref_c"
+      ],
+      "expected": [
+        "ref_a",
+        "ref_b",
+        "ref_c"
+      ],
+      "name": "reference_sorted_keys",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "name": "reference_index_sequential",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reference_rendered_has_index",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reference_rendered_contains_doi",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "reference_field_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "reference_all_complete",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "reference_incomplete_keys_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ref_a",
+        "ref_c",
+        "ref_b"
+      ],
+      "expected": [
+        "ref_a",
+        "ref_c",
+        "ref_b"
+      ],
+      "name": "reference_sort_author_year_keys",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ref_a",
+        "ref_b",
+        "ref_c"
+      ],
+      "expected": [
+        "ref_a",
+        "ref_b",
+        "ref_c"
+      ],
+      "name": "reference_sort_numeric_keeps_input_order",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reference_style_author_year_has_no_index_prefix",
+      "passed": true
+    },
+    {
+      "actual": "author_year",
+      "expected": "author_year",
+      "name": "reference_style_switched_recorded",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "missing_reference_field_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "container",
+        "doi"
+      ],
+      "expected": [
+        "container",
+        "doi"
+      ],
+      "name": "missing_reference_field_names",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "missing_reference_field_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "missing_reference_field_bundle_reports",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "name": "figure_numbering_continuous",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "name": "figure_rows_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "name": "table_rows_ok",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "table_column_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "figure_count_ok_flag",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "name": "supplement_standalone_all_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "supplement_missing_sections_empty",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "supplement_external_dependencies_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "supplement_render_has_begin_marker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "supplement_render_has_self_marker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "supplement_render_has_standalone_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "supplement_render_lists_body",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "supplement_render_no_external_dependency",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "supplement_missing_section_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "概述"
+      ],
+      "expected": [
+        "概述"
+      ],
+      "name": "supplement_missing_section_names",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "supplement_external_dependency_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "supplement_external_dependency_listed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "data_statement_complete",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "data_missing_count_zero",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "data_required_fields_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "data_rows_all_present",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "data_missing_field_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "license"
+      ],
+      "expected": [
+        "license"
+      ],
+      "name": "data_missing_field_named",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "data_missing_field_bundle_reports",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "name": "contribution_rows_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "contribution_missing_categories_empty",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "contribution_author_total",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A-01": 2,
+        "A-02": 1
+      },
+      "expected": {
+        "A-01": 2,
+        "A-02": 1
+      },
+      "name": "contribution_per_author_counts",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "contribution_missing_category_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "methodology"
+      ],
+      "expected": [
+        "methodology"
+      ],
+      "name": "contribution_missing_category_named",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_structure_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "manuscript_structure_problems",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "manuscript_section_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "manuscript_keyword_total",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "manuscript_too_short_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_too_short_problem_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_compliant",
+      "passed": true
+    },
+    {
+      "actual": [
+        "venue_checklist_fully_passed",
+        "supplementary_materials_standalone",
+        "data_availability_statement_complete",
+        "material_package_complete"
+      ],
+      "expected": [
+        "venue_checklist_fully_passed",
+        "supplementary_materials_standalone",
+        "data_availability_statement_complete",
+        "material_package_complete"
+      ],
+      "name": "bundle_criteria_names",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "bundle_criteria_all_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "bundle_criteria_recompute",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_summary_rule_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_summary_failed_zero",
+      "passed": true
+    },
+    {
+      "actual": "279ddf63021f25d6d8df81729ada5d561527f1ddc3575aeec16e48b7cf0eda07",
+      "expected": "279ddf63021f25d6d8df81729ada5d561527f1ddc3575aeec16e48b7cf0eda07",
+      "name": "bundle_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_fingerprint_changes_with_input",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_citation_marker_count",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_unresolved_citation_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_has_all_headers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_blocks_all_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_contains_notice",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_states_human_review",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "manuscript_lists_failed_rules_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manuscript_lists_failed_rules_when_failing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "references_md_lists_entries",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "figures_md_has_figure_table_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "data_md_has_required_field_table",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contributions_md_lists_rows",
+      "passed": true
+    },
+    {
+      "actual": 89,
+      "expected": 89,
+      "name": "check_payload_roundtrip_step",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "check_payload_rule_rows",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "csv_rows_match_outcomes",
+      "passed": true
+    },
+    {
+      "actual": [
+        "rule_id",
+        "check_item",
+        "rule_type",
+        "target",
+        "required",
+        "status",
+        "measured",
+        "expected",
+        "detail",
+        "failed_owners"
+      ],
+      "expected": [
+        "rule_id",
+        "check_item",
+        "rule_type",
+        "target",
+        "required",
+        "status",
+        "measured",
+        "expected",
+        "detail",
+        "failed_owners"
+      ],
+      "name": "csv_fields_header",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "index_record_kind_mapping",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_index_hashes_empty_is_not_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "supplement_external_regex_matches_relative_path",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "citation_marker_regex_ignores_numeric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "citation_marker_regex_finds_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "citation_author_year_resolves",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "citation_author_year_unknown",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "passed": 173,
+  "slug": "formatting",
+  "step": 89,
+  "total": 173
+}

@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可验证流程（合成自检材料）",
+  "references": [
+    {"ref_id": "P01", "title": "Hallucination Detection in Research Agents", "year": 2024, "venue": "Proc. AgentEval", "doi": "10.1000/ae2024p01", "source_page": "p.3", "tags": ["hallucination", "detection"], "note": "英文摘要二阶段检测"},
+    {"ref_id": "P02", "title": "Reproducibility of Literature Reviews", "year": 2022, "venue": "J. Evidence Synthesis", "doi": "10.1000/jes2022p02", "source_page": "p.5", "tags": ["reproducibility", "screening"], "note": "综述流程复盘"},
+    {"ref_id": "P03", "title": "Claim Verification for Scientific Text", "year": 2023, "venue": "Proc. TextTrust", "doi": "10.1000/tt2023p03", "source_page": "p.2", "tags": ["claim", "evidence"], "note": "论断与证据图谱比对"},
+    {"ref_id": "P04", "title": "Retrieval-Augmented Research Agents", "year": 2024, "venue": "Proc. AgentEval", "doi": "10.1000/ae2024p04", "source_page": "p.7", "tags": ["retrieval", "baseline"], "note": "含检索与无检索对照"},
+    {"ref_id": "P05", "title": "Citation Graph Deduplication", "year": 2021, "venue": "Int. J. Bibliometrics", "doi": "10.1000/ijb2021p05", "source_page": "p.4", "tags": ["deduplication", "doi"], "note": "DOI 与标题双重规范化"},
+    {"ref_id": "P06", "title": "Measuring Factuality in Summaries", "year": 2023, "venue": "Proc. TextTrust", "doi": "10.1000/tt2023p06", "source_page": "p.6", "tags": ["factuality", "metric"], "note": "原子事实逐条核查"},
+    {"ref_id": "P07", "title": "Evidence Audit of Agent Outputs", "year": 2025, "venue": "J. Trustworthy Agents", "doi": "10.1000/jta2025p07", "source_page": "p.1", "tags": ["evidence", "audit"], "note": "引用链追踪"},
+    {"ref_id": "P08", "title": "Hallucination in Long-Form Generation", "year": 2025, "venue": "Proc. AgentEval", "doi": "10.1000/ae2025p08", "source_page": "p.9", "tags": ["hallucination", "longform"], "note": "分段检测与位置分析"}
+  ],
+  "gaps": [
+    {"gap_id": "G01", "type": "unexplored", "statement": "针对科研智能体长文本生成的跨领域幻觉分布，尚缺统一评测基准", "supporting_literature": ["P01", "P08"], "confidence": "high", "keywords": ["长文本", "幻觉", "评测基准"]},
+    {"gap_id": "G02", "type": "flawed", "statement": "现有事实性度量依赖人工原子事实拆分，其主观性未被量化", "supporting_literature": ["P06"], "blank_argument": "现有原子事实拆分方法（P06）未评估标注者间一致性，主观性缺乏量化依据", "confidence": "medium", "keywords": ["事实性", "原子事实", "主观性"]},
+    {"gap_id": "G03", "type": "new_scenario", "statement": "多智能体协作产出的论断溯源协议尚未在新场景验证", "blank_argument": "尚无针对多智能体协作场景的溯源评测集，现有协议仅在单智能体设置下验证", "confidence": "medium", "keywords": ["多智能体", "溯源", "新场景"]},
+    {"gap_id": "G04", "type": "没人做过", "statement": "非英文文献的引文去重方法研究不足", "supporting_literature": ["P05"], "confidence": "low", "keywords": ["非英文", "引文去重"]},
+    {"gap_id": "G05", "type": "unexplored", "statement": "跨库检索结果的语义级去重缺乏公开可复现基线", "supporting_literature": ["P01", "P05"], "blank_argument": "现有去重工作（P05）未公开跨库语义级去重的统一评测集与基线实现", "confidence": "high", "keywords": ["跨库", "语义去重", "基线"]}
+  ]
+}

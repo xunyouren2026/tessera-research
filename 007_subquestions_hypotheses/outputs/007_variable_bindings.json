@@ -1,0 +1,74 @@
+{
+  "all_complete": true,
+  "bindings": [
+    {
+      "all_dv_measurable": true,
+      "all_iv_measurable": true,
+      "binding_complete": true,
+      "controlled_names": [
+        "基座模型版本",
+        "解码温度",
+        "提示模板"
+      ],
+      "dependent_names": [
+        "事实性错误率"
+      ],
+      "hypothesis_id": "H1",
+      "independent_names": [
+        "生成条件",
+        "检索片段数"
+      ],
+      "issues": [],
+      "outcome_measurable": true,
+      "outcome_metric_id": "M-FACT-ERR",
+      "outcome_name": "事实性错误率",
+      "outcome_scale": "continuous",
+      "subquestion_id": "SQ1"
+    },
+    {
+      "all_dv_measurable": true,
+      "all_iv_measurable": true,
+      "binding_complete": true,
+      "controlled_names": [
+        "引用风格约束",
+        "检索库快照"
+      ],
+      "dependent_names": [
+        "引用可核验比例"
+      ],
+      "hypothesis_id": "H2",
+      "independent_names": [
+        "生成条件"
+      ],
+      "issues": [],
+      "outcome_measurable": true,
+      "outcome_metric_id": "M-CITE-VER",
+      "outcome_name": "引用可核验比例",
+      "outcome_scale": "binary",
+      "subquestion_id": "SQ2"
+    },
+    {
+      "all_dv_measurable": true,
+      "all_iv_measurable": true,
+      "binding_complete": true,
+      "controlled_names": [
+        "并发度",
+        "硬件型号"
+      ],
+      "dependent_names": [
+        "端到端响应时延"
+      ],
+      "hypothesis_id": "H3",
+      "independent_names": [
+        "生成条件"
+      ],
+      "issues": [],
+      "outcome_measurable": true,
+      "outcome_metric_id": "M-LATENCY",
+      "outcome_name": "端到端响应时延",
+      "outcome_scale": "continuous",
+      "subquestion_id": "SQ3"
+    }
+  ],
+  "count": 3
+}

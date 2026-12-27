@@ -1,0 +1,186 @@
+{
+  "acceptance_criteria": "100% 结果记录四要素齐全；缺一项即标记不可复现",
+  "artifacts": [
+    "064_integrity_report.json",
+    "064_report_checksum.json",
+    "064_integrity_records.csv",
+    "064_integrity_records.jsonl",
+    "064_repair_suggestions.json",
+    "064_self_test.json",
+    "064_verification.json",
+    "064_integrity_report.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物含四要素定义/字段映射/链规范/总览/逐条明细/修复建议",
+      "evidence": "064_integrity_report.json",
+      "name": "main_report_is_structured_json",
+      "passed": true
+    },
+    {
+      "detail": "四要素标准名、含义、实际字段名、判定规则均成文",
+      "evidence": "064_integrity_report.json",
+      "name": "four_elements_defined_in_writing",
+      "passed": true
+    },
+    {
+      "detail": "field_map 覆盖 ['env_ref', 'input_ref', 'output_ref', 'run_param']",
+      "evidence": "064_integrity_report.json",
+      "name": "field_map_covers_all_four_elements",
+      "passed": true
+    },
+    {
+      "detail": "总记录 19 条，逐条明细 19 条，覆盖数 19",
+      "evidence": "064_integrity_report.json",
+      "name": "every_record_checked_once",
+      "passed": true
+    },
+    {
+      "detail": "全部记录逐条记录四要素存在/解析/齐备标志",
+      "evidence": "064_integrity_report.json",
+      "name": "every_record_has_four_element_flags",
+      "passed": true
+    },
+    {
+      "detail": "逐条复算：缺任一要素或链断即为 irreproducible，不因其他要素放行",
+      "evidence": "064_integrity_report.json",
+      "name": "missing_any_marks_irreproducible_strict",
+      "passed": true
+    },
+    {
+      "detail": "报告 19=8+11；逐条重数 8+11",
+      "evidence": "064_integrity_report.json",
+      "name": "conservation_total_equals_repro_plus_irrepro",
+      "passed": true
+    },
+    {
+      "detail": "完整率 0.421053 复算自 8/19",
+      "evidence": "064_integrity_report.json",
+      "name": "completeness_rate_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "缺失项分布复算一致：{'input_ref': 4, 'output_ref': 3, 'run_param': 4, 'env_ref': 4}",
+      "evidence": "064_integrity_report.json",
+      "name": "missing_distribution_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "链适用=True（复算=True），断链 2 条且均有重算/前驱依据，链自洽条声明哈希等于重算哈希",
+      "evidence": "064_integrity_report.json",
+      "name": "hash_chain_applicability_and_recompute",
+      "passed": true
+    },
+    {
+      "detail": "2 条断链记录均标 irreproducible 并列入明细",
+      "evidence": "064_integrity_report.json",
+      "name": "chain_broken_records_flagged_irreproducible",
+      "passed": true
+    },
+    {
+      "detail": "2 条悬空引用均标缺失且不可复现",
+      "evidence": "064_integrity_report.json",
+      "name": "dangling_references_flagged",
+      "passed": true
+    },
+    {
+      "detail": "修复建议覆盖 17 个问题实例，按类型聚合并声明不改原始记录",
+      "evidence": "064_repair_suggestions.json",
+      "name": "repair_suggestions_aggregated_without_mutation",
+      "passed": true
+    },
+    {
+      "detail": "读回主产物字典重算 SHA-256 与校验和文件一致",
+      "evidence": "064_report_checksum.json",
+      "name": "report_sha256_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "CSV 19 行 / JSONL 19 行 与 JSON 逐条明细 ID 序列一致",
+      "evidence": "064_integrity_records.csv",
+      "name": "multiformat_records_consistent",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含四要素定义、守恒说明与全部逐条记录 ID",
+      "evidence": "064_integrity_report.md",
+      "name": "markdown_report_complete",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 138/138 通过",
+      "evidence": "064_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告回写验收标准并声明数据来源 064_input(SYNTHETIC_SELFTEST)",
+      "evidence": "064_integrity_report.json",
+      "name": "report_declares_criterion_and_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物 064_integrity_report.json 存在",
+      "evidence": "064_record_integrity_check/outputs/064_integrity_report.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['SYNTHETIC_SELFTEST']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:26+00:00",
+  "metrics": {
+    "chain_applicable": true,
+    "chain_broken_count": 2,
+    "completeness_rate": 0.421053,
+    "data_origin": "064_input(SYNTHETIC_SELFTEST)",
+    "data_origins": [
+      {
+        "name": "064_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/064_input.json",
+        "rows": 1,
+        "sha256": "eb7dd2a111beb8ed259741162ffebf52930552bf78e17aae47ad0ee1a718a5e7"
+      }
+    ],
+    "irreproducible_count": 11,
+    "mode": "selftest",
+    "reproducible_count": 8,
+    "self_test_passed": 138,
+    "self_test_total": 138,
+    "strict_mode": true,
+    "total_records": 19
+  },
+  "mode": "selftest",
+  "note": "逐条复核完成：8/19 条可复现，哈希链适用=True，缺一项即标记不可复现，未修改任何原始记录",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "record_integrity_check",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 64
+}

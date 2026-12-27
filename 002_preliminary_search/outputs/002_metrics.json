@@ -1,0 +1,83 @@
+{
+  "coverage": {
+    "database_coverage_ratio": 0.166667,
+    "distinct_databases": 2,
+    "distinct_fields": [],
+    "field_coverage_ratio": 0.0,
+    "group_count": 4,
+    "operator_coverage_ratio": 0.666667,
+    "operators": [
+      "AND",
+      "OR"
+    ],
+    "overall_score": 0.36529,
+    "term_uniqueness": 0.913043,
+    "total_terms": 23,
+    "unique_terms": 21,
+    "window_coverage_ratio": 0.3,
+    "window_union_years": 3
+  },
+  "coverage_formula": "0.30*db_ratio + 0.20*field_ratio + 0.20*operator_ratio + 0.15*term_uniqueness + 0.15*window_ratio",
+  "hot_cold": {
+    "band_counts": {
+      "cold": 0,
+      "hot": 1,
+      "warm": 3
+    },
+    "grand_total": 10,
+    "group_count": 4,
+    "max_hits": 4,
+    "mean_hits": 2.5,
+    "median_hits": 2.0,
+    "min_hits": 2,
+    "p25": 2.0,
+    "p75": 2.5,
+    "per_group": [
+      {
+        "group_id": "G1",
+        "heat_band": "hot",
+        "hit_share": 0.4,
+        "log_heat": 0.69897,
+        "total_hits": 4
+      },
+      {
+        "group_id": "G2",
+        "heat_band": "warm",
+        "hit_share": 0.2,
+        "log_heat": 0.477121,
+        "total_hits": 2
+      },
+      {
+        "group_id": "G3",
+        "heat_band": "warm",
+        "hit_share": 0.2,
+        "log_heat": 0.477121,
+        "total_hits": 2
+      },
+      {
+        "group_id": "G4",
+        "heat_band": "warm",
+        "hit_share": 0.2,
+        "log_heat": 0.477121,
+        "total_hits": 2
+      }
+    ],
+    "thresholds": {
+      "log_base": 10.0,
+      "p25": 2.0,
+      "p75": 2.5
+    }
+  },
+  "hot_cold_bands": [
+    "hot",
+    "warm",
+    "cold"
+  ],
+  "weights": {
+    "database": 0.3,
+    "field": 0.2,
+    "operator": 0.2,
+    "term": 0.15,
+    "window": 0.15
+  }
+}

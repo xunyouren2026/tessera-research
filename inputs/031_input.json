@@ -1,0 +1,119 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料，但不是已采集的真实观测数据：本标注手册由研究者（research_agent 代执行，非导师本人）为本课题『手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响』设计，用于规划 DS01 自建实验中搭接剪切试片断口失效模式的人工判读任务，并直接衔接到 032 的双人预标注（Cohen's kappa）。标签定义属材料粘接失效分析的领域约定与本研究的设计假设，尚未经真实试片判读校验；全部示例（source=protocol-illustrative，locator=031-EX-xx:Lx）均为教学示例（illustrative design examples），不是真实观测数据、不是已核验文献引文、不构成真实实验结论，不得伪造文献页码或实验记录定位。血缘承接本课题真实上游 028 条件设计（5 条件/120 例/seed=20261118）、029 数据源设计（DS01 自建实验，9 字段↔9 变量一一对应），以及 026 变量操作化（V04=搭接剪切粘接强度 kPa）、027 预注册冻结（M01=tau_homo/tau_rac）、030 功效分析（d=0.5 规划假设下 n=64/组，如实记录 028 的 24 例/条件功效不足）。诚信披露：026/027/028/029/030 的 SKILL.md 标注上游为『007 假设』，但 007 产物实际主题是『检索增强/RAG 事实性错误率』，与本课题无关；本步一律引用本课题 021-029 真实编号，不冒充 007。027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK。任何确认/审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批。断口失效判读只是 tau 物理解读的辅助分类变量，不替代主指标本身。",
+  "data_origin": "RESEARCHER_INPUT",
+  "version": "v1.0.0",
+  "title": "胶原基粘接材料搭接剪切断口失效模式标注手册 v1.0（本课题设计稿）",
+  "annotation_target": "搭接剪切试片断口失效模式的单标签人工显微判读：把每个试片断裂后的断口形貌判为内聚失效(cohesive_failure)、界面失效(interfacial_failure)、混合失效(mixed_failure)或基材失效(substrate_failure)之一。该判读是 DS01 自建实验中真实需要人工完成的任务，直接决定主指标 V04 搭接剪切强度 tau 的物理解读（内聚受限/界面受限/基底受限），并为 032 的双人预标注一致性与 Cohen's kappa 提供离散分类对象。",
+  "tags": [
+    {
+      "id": "T01",
+      "name": "cohesive_failure",
+      "definition": "断裂主平面位于胶原基胶层内部，断口两侧基底均残留可见胶层、基底表面不可裸见；表明胶层本体强度是搭接剪切的主控环节，此时测得的 tau 主要反映胶层内聚强度而非界面结合。",
+      "positive_examples": [
+        {"text": "断口两侧均见乳白色胶原胶层残留，胶层被撕裂成纤维状，基底沟槽被胶填满不可见", "source": "protocol-illustrative", "locator": "031-EX-01:L1", "note": "教学示例：两侧残胶、主平面在胶层内，非真实试片"},
+        {"text": "显微下断口呈胶层本体拉丝与孔洞，两侧表面胶原特征峰强度相当", "source": "protocol-illustrative", "locator": "031-EX-02:L1", "note": "教学示例：两侧残胶量相当，非真实观测/文献引文"}
+      ],
+      "negative_examples": [
+        {"text": "一侧基底露出抛光金属光泽、对侧为完整胶膜，界面分离清晰可辨", "source": "protocol-illustrative", "locator": "031-EX-03:L1", "note": "教学示例：界面分离，应归 interfacial_failure"},
+        {"text": "断裂面贯穿基底本体，胶层仍粘附于两片基底表面且保持完整", "source": "protocol-illustrative", "locator": "031-EX-04:L1", "note": "教学示例：基材断裂，应归 substrate_failure"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B01", "text": "判为内聚失效须断口主平面在胶层内部且两侧基底均残留可见胶层；仅单侧见残胶、对侧露出洁净基底者不归本类。", "covers": ["scope"]},
+        {"rule_id": "B02", "text": "内聚与界面残胶并存时，胶层内撕裂面积大于 60% 且连续者归本类；接近各半者归 mixed_failure，不重复计数。", "covers": ["overlap"]},
+        {"rule_id": "B03", "text": "基底本体先断裂导致胶层被整体剥离者，即使胶层表面粗糙也不归本类，应判 substrate_failure。", "covers": ["exception"]}
+      ],
+      "ambiguity_guide": "残胶面积接近各半时先按 B02 量化，仍存疑进入歧义处理流程；不得自行改判为界面失效。",
+      "version": "v1.0.0",
+      "parent": "",
+      "mutually_exclusive_with": ["T02", "T03", "T04"]
+    },
+    {
+      "id": "T02",
+      "name": "interfacial_failure",
+      "definition": "断裂主平面位于胶原基胶层与基底的界面，一侧基底露出无残胶的洁净区域、对侧胶膜基本完整；表明界面结合是本环节薄弱点，此时 tau 反映界面粘附而非胶层本体强度。",
+      "positive_examples": [
+        {"text": "一侧基底露出均匀抛光纹路且无残胶，对侧附着完整胶膜，界面分界线平直", "source": "protocol-illustrative", "locator": "031-EX-05:L1", "note": "教学示例：界面洁净分离，非真实试片"},
+        {"text": "断口能谱显示基底元素峰在一侧突增、胶原峰仅见于对侧，界面两侧成分截然分开", "source": "protocol-illustrative", "locator": "031-EX-06:L1", "note": "教学示例：界面成分突变，非真实观测/文献引文"}
+      ],
+      "negative_examples": [
+        {"text": "两侧基底均覆盖等量撕裂胶层，胶本体呈纤维状拉丝", "source": "protocol-illustrative", "locator": "031-EX-07:L1", "note": "教学示例：内聚主导，应归 cohesive_failure"},
+        {"text": "胶层仍完好粘附两侧，裂纹扩展进入基底本体使其一分为二", "source": "protocol-illustrative", "locator": "031-EX-08:L1", "note": "教学示例：基材断裂，应归 substrate_failure"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B04", "text": "判为界面失效须断口沿胶-基底界面扩展且至少一侧基底露出无残胶洁净区；薄层均匀残胶覆盖不视为界面分离。", "covers": ["scope"]},
+        {"rule_id": "B05", "text": "界面与内聚特征并存时，界面洁净面积大于 60% 归本类，接近各半归 mixed_failure；与 B02 使用同一面积口径，避免重复计数。", "covers": ["overlap"]},
+        {"rule_id": "B06", "text": "若加载初期出现边缘脱粘但最终断口主平面在胶层内部，按最终断口判为 cohesive_failure，不以脱粘事件先后改判本类。", "covers": ["temporal"]}
+      ],
+      "ambiguity_guide": "对薄层残胶是否算界面分离存疑时先查 B04 与 B05，仍存疑进入歧义处理流程。",
+      "version": "v1.0.0",
+      "parent": "",
+      "mutually_exclusive_with": ["T01", "T03", "T04"]
+    },
+    {
+      "id": "T03",
+      "name": "mixed_failure",
+      "definition": "同一断口上胶层内聚撕裂与胶-基底界面分离并存且面积相当（各约 40% 至 60%），无法以单一主平面归类；本类是单标签协议下的折中类别，避免把混合形貌强行归入任一纯类，其 tau 解读须同时保留内聚与界面两种可能。",
+      "positive_examples": [
+        {"text": "断口约一半区域为胶层纤维状撕裂、另一半为露出基底的洁净界面，两种形貌连续交错各占近半", "source": "protocol-illustrative", "locator": "031-EX-09:L1", "note": "教学示例：两形貌各半，非真实试片"},
+        {"text": "同一试片不同象限分别呈现内聚残胶与界面洁净区，面积比约 55 比 45，无单一形貌过半", "source": "protocol-illustrative", "locator": "031-EX-10:L1", "note": "教学示例：面积相当，非真实观测/文献引文"}
+      ],
+      "negative_examples": [
+        {"text": "断口九成以上为胶层内部撕裂，仅边缘少量界面分离", "source": "protocol-illustrative", "locator": "031-EX-11:L1", "note": "教学示例：内聚主导，应归 cohesive_failure"},
+        {"text": "断口几乎全部沿界面分离，仅零星少量胶层残留", "source": "protocol-illustrative", "locator": "031-EX-12:L1", "note": "教学示例：界面主导，应归 interfacial_failure"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B07", "text": "只有内聚与界面形貌面积均处于 40% 至 60% 且无明显主导时才归本类；任一类明显过半（大于 60%）应归对应纯类。", "covers": ["scope"]},
+        {"rule_id": "B08", "text": "本类与内聚、界面两类互斥，须先用 T01/T02 面积规则排除主导类再落入本类，避免同一断口被重复计数。", "covers": ["overlap"]},
+        {"rule_id": "B09", "text": "若混合形貌由制样缺陷（气泡、污染、涂布不匀）造成而非正常断裂扩展，应标记缺陷并进入歧义流程，不直接归本类。", "covers": ["exception"]}
+      ],
+      "ambiguity_guide": "面积比例在 40%/60% 临界附近或疑为制样缺陷时，查 B07/B09 并进入歧义处理流程，禁止凭印象二选一。",
+      "version": "v1.0.0",
+      "parent": "",
+      "mutually_exclusive_with": ["T01", "T02", "T04"]
+    },
+    {
+      "id": "T04",
+      "name": "substrate_failure",
+      "definition": "断裂主平面位于基底材料内部，胶层本身保持完整并粘附在断裂后的两片基底上；此时测得的 tau 受基底本体强度限制，不能解读为胶层内聚强度或界面粘附强度。",
+      "positive_examples": [
+        {"text": "基底沿沟槽根部断裂成两半，两断面上胶层连续完整未撕裂，破坏发生在基底本体", "source": "protocol-illustrative", "locator": "031-EX-13:L1", "note": "教学示例：基底贯穿断裂，非真实试片"},
+        {"text": "断口可见基底晶粒或纤维拔出形貌，胶层作为完整薄膜覆盖其上且无内聚撕裂痕迹", "source": "protocol-illustrative", "locator": "031-EX-14:L1", "note": "教学示例：基底本体形貌，非真实观测/文献引文"}
+      ],
+      "negative_examples": [
+        {"text": "基底表面洁净露出、对侧为完整胶膜，断裂沿胶-基底界面发生", "source": "protocol-illustrative", "locator": "031-EX-15:L1", "note": "教学示例：界面失效，应归 interfacial_failure"},
+        {"text": "两侧基底均残留撕裂胶层，基底本体完好未断", "source": "protocol-illustrative", "locator": "031-EX-16:L1", "note": "教学示例：内聚失效，应归 cohesive_failure"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B10", "text": "判为基材失效须见基底本体贯穿断裂痕迹（晶粒或纤维拔出、沟槽根部撕裂）且胶层完整；胶层整片剥离而基底未断者不归本类。", "covers": ["scope"]},
+        {"rule_id": "B11", "text": "基底断裂与胶层内聚同时可见时，以基底是否贯穿断裂为准：贯穿断裂归本类，仅表面浅层损伤仍按胶层形貌归类。", "covers": ["overlap"]},
+        {"rule_id": "B12", "text": "剥离过程中基底先出现浅表裂纹但最终主断口在胶层内者，按最终主断口归 cohesive_failure；本类仅记最终贯穿基底断裂。", "covers": ["temporal"]}
+      ],
+      "ambiguity_guide": "浅表裂纹是否算贯穿断裂存疑时查 B10/B11/B12，仍存疑进入歧义处理流程，不得因基底可见就草率归本类。",
+      "version": "v1.0.0",
+      "parent": "",
+      "mutually_exclusive_with": ["T01", "T02", "T03"]
+    }
+  ],
+  "ambiguity_flow": {
+    "trigger_conditions": [
+      "两名标注者对同一试片的断口主类判断不一致（如内聚 vs 混合）",
+      "内聚与界面残胶面积落入 40% 至 60% 的临界带且难以量化（B02/B05/B07）",
+      "断口形貌同时命中两个互斥标签的边界规则，或出现 B01-B12 未覆盖的新情形",
+      "疑为制样缺陷（气泡、污染、涂布不匀、基底浅裂）造成而非正常断裂扩展（B09/B12）",
+      "仅见单侧残胶或基底浅表裂纹，无法判断主平面位于胶层、界面还是基底"
+    ],
+    "adjudicator": "第二标注员（资深，具材料失效分析背景）主持裁决；两人仍无法达成一致时提交研究者（research_agent 代执行，非导师本人）做自审裁决，不冒充真实导师或伦理审批。",
+    "adjudication_basis": [
+      "标签定义（T01-T04）",
+      "边界规则 B01-B12 与面积口径（60% 主导阈值、40%-60% 混合带）",
+      "教学正反例对照（031-EX-01 至 031-EX-16，illustrative design examples，非真实数据）",
+      "届时真实试片的断口显微图像与能谱原始记录（按 DS01 试片编号归档，本手册不含此类真实记录）",
+      "上一轮分歧裁决记录（031_ambiguity_cases.json 按协议指纹归档）"
+    ],
+    "archive": "分歧案例写入 031_ambiguity_cases.json，关联当次协议指纹并标注裁决人、裁决依据与最终标签；示例来源一律为 protocol-illustrative / 031-EX-xx，不引用文献页码或实验记录定位。",
+    "states": ["detected", "clarifying", "adjudicating", "archived"],
+    "initial_state": "detected",
+    "terminal_state": "archived"
+  }
+}

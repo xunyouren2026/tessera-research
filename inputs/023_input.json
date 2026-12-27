@@ -1,0 +1,119 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料：本文献片段与引句逐条来自已发表论文摘要原文（经 Crossref 官方 API 核实），doc_id 对应真实 DOI/arXiv ID；passages.text 为摘要原文片段，assumptions.source.quote 为其中逐字子串。assumption/accepted_by/evidence_never_tested/test_proposal 为研究者依 021 共识与 022 矛盾识别结果所做的分析判断，不是文献自带字段。相对 019 的关系：本批为识别隐含假设另经 Crossref 补检真实文献，已在 source_note 标注，不冒充 019 原始提取表。程序只做逐字定位、显式性/可检验性/影响分级与依赖图计算，不替研究者确证假设真伪。",
+  "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响",
+  "main_question": "手性构型与上下左右取向如何决定胶黏剂的宏观粘接强度，以及现有文献结论能否在同一指标口径下相互比较",
+  "source_note": "P01=Adv. Mater. 2026 DOI 10.1002/adma.73961；DOPA=Nat. Commun. 2023 DOI 10.1038/s41467-023-38845-3；ORIENT-GROOVE=Adv. Mater. Interfaces 2018 DOI 10.1002/admi.201801268；ORIENT-LCE=arXiv:1208.2348。全部经 Crossref/公开摘要核实。引句为英文摘要原文；中文分析字段为研究者判断。",
+  "documents": [
+    {
+      "doc_id": "P01",
+      "title": "Chirality-Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films (Adv. Mater. 2026, 10.1002/adma.73961)",
+      "passages": [
+        {
+          "page": 1,
+          "paragraph": 1,
+          "text": "Homochiral films demonstrate strong interfacial adhesion and can withstand a weight of up to 3 kg per 0.2 mg cm of film, whereas heterochiral or racemic pairings show minimal adhesion. The enantioselectivity was further validated through macroscopic adhesion experiments and atomic force microscopy."
+        }
+      ]
+    },
+    {
+      "doc_id": "DOPA",
+      "title": "Enzymatic polymerization of enantiomeric L-3,4-dihydroxyphenylalanine into films with enhanced rigidity and stability (Nat. Commun. 2023, 10.1038/s41467-023-38845-3)",
+      "passages": [
+        {
+          "page": 1,
+          "paragraph": 1,
+          "text": "The different molecular arrangements and self-assembly mechanisms of the L+D-racemic mixtures, whose oxidation products have increased binding energy, resulting in stronger intermolecular forces, which significantly increases the elastic modulus. This study provides a pathway for the fabrication of biomimetic polymeric materials with enhanced physicochemical properties by controlling the chirality of monomers."
+        }
+      ]
+    },
+    {
+      "doc_id": "ORIENT-GROOVE",
+      "title": "Controlled Adhesion Anisotropy between Two Rectangular Grooved Surfaces (Adv. Mater. Interfaces 2018, 10.1002/admi.201801268)",
+      "passages": [
+        {
+          "page": 1,
+          "paragraph": 1,
+          "text": "the strongest adhesion appears when the grooves are parallel to each other, while the weakest adhesion exists at a perpendicular crossing contact. The corresponding adhesion force can be varied by over two orders of magnitude by changing the aligning state."
+        }
+      ]
+    },
+    {
+      "doc_id": "ORIENT-LCE",
+      "title": "Tack energy and switchable adhesion of liquid crystal elastomers (arXiv:1208.2348)",
+      "passages": [
+        {
+          "page": 1,
+          "paragraph": 1,
+          "text": "The tack energy is larger in the parallel alignment than the isotropic case by over a factor of two. The tack energy for the perpendicular alignment can be 50% less than the isotropic case."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {"cid": "c1", "text": "同手性配对带来强宏观界面粘附（P01）"},
+    {"cid": "c2", "text": "外消旋共组装提升薄膜刚度与稳定性（DOPA）"},
+    {"cid": "c3", "text": "取向/对准状态显著调制粘附（GROOVE 与 LCE）"}
+  ],
+  "dependency_edges": [
+    {"src": "a01", "dst": "c1", "kind": "supports"},
+    {"src": "a02", "dst": "c2", "kind": "supports"},
+    {"src": "a03", "dst": "c3", "kind": "supports"},
+    {"src": "a04", "dst": "c3", "kind": "supports"},
+    {"src": "a01", "dst": "a02", "kind": "depends_on"}
+  ],
+  "assumptions": [
+    {
+      "aid": "a01",
+      "assumption": "宏观界面粘附承重可作为材料“粘附强度”的通用代表指标，可与其它力学量跨研究比较",
+      "accepted_by": "手性-粘附宏观实验研究默认接受",
+      "evidence_never_tested": "未在同一材料体系同时测量宏观粘附力与弹性模量或 tack 能并检验其等价性",
+      "related_to_main": true,
+      "category": "measurement",
+      "polarity": "affirm",
+      "subject": "宏观粘附承重与粘附强度概念",
+      "attribute": "指标可通约性",
+      "test_proposal": "在同一批样品上并行测宏观搭接剪切强度、弹性模量与 tack 能，报告三者相关性与量纲换算关系",
+      "source": {"doc_id": "P01", "page": 1, "paragraph": 1, "quote": "Homochiral films demonstrate strong interfacial adhesion and can withstand a weight of up to 3 kg"}
+    },
+    {
+      "aid": "a02",
+      "assumption": "外消旋配对因结合能增加而使材料更稳定，等同于其粘接表现更强",
+      "accepted_by": "外消旋共组装力学研究默认接受",
+      "evidence_never_tested": "弹性模量提升未在宏观粘接强度指标上被检验，未证明刚度增益可外推为粘接力增益",
+      "related_to_main": true,
+      "category": "definitional",
+      "polarity": "affirm",
+      "subject": "外消旋共组装的模量增益",
+      "attribute": "向宏观粘接强度的等价外推",
+      "test_proposal": "对同手性与外消旋薄膜在相同基底上测搭接剪切强度，检验模量差异是否伴随粘接力同向变化",
+      "source": {"doc_id": "DOPA", "page": 1, "paragraph": 1, "quote": "whose oxidation products have increased binding energy, resulting in stronger intermolecular forces, which significantly increases the elastic modulus"}
+    },
+    {
+      "aid": "a03",
+      "assumption": "宏观沟槽几何取向产生的粘附各向异性可外推到分子或介观手性取向",
+      "accepted_by": "方向性粘附与手性材料研究默认接受",
+      "evidence_never_tested": "未在同一材料中跨尺度对照宏观取向与分子手性取向对粘附的贡献",
+      "related_to_main": true,
+      "category": "generalization",
+      "polarity": "affirm",
+      "subject": "取向粘附各向异性",
+      "attribute": "跨尺度外推有效性",
+      "test_proposal": "构筑同时具备宏观取向与分子手性的样品，做二因子实验分离两种取向对粘接强度的效应",
+      "source": {"doc_id": "ORIENT-GROOVE", "page": 1, "paragraph": 1, "quote": "the strongest adhesion appears when the grooves are parallel to each other, while the weakest adhesion exists at a perpendicular crossing contact"}
+    },
+    {
+      "aid": "a04",
+      "assumption": "探针 tack 能的方向性可代表材料在实际服役条件下的粘接强度方向性",
+      "accepted_by": "LCE 压敏胶建模与评测默认接受",
+      "evidence_never_tested": "tack 能方向性未在服役剥离或剪切工况下被检验，未报告与实际接头强度的一致性",
+      "related_to_main": true,
+      "category": "methodological",
+      "polarity": "affirm",
+      "subject": "探针 tack 能测试",
+      "attribute": "对服役粘接的代表性",
+      "test_proposal": "对同一 LCE 材料同时做探针 tack 与实际 180 度剥离、搭接剪切测试，比较方向效应一致性",
+      "source": {"doc_id": "ORIENT-LCE", "page": 1, "paragraph": 1, "quote": "The tack energy is larger in the parallel alignment than the isotropic case by over a factor of two"}
+    }
+  ]
+}

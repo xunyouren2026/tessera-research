@@ -1,0 +1,270 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "变量操作化自检项目",
+  "hypothesis_ref": "007-H1",
+  "variables": [
+    {
+      "id": "V01",
+      "name": "学习时长",
+      "role": "IV",
+      "var_type": "continuous",
+      "description": "干预周期内累计在线学习时长",
+      "control_strategy": "随机化分组以平衡该自变量的分配",
+      "direction": "higher_is_better",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [3.1, 4.7, 2.2, 5.9, 4.0, 6.3, 3.8],
+      "measurement": {
+        "method": "累计在线时长=Σ(登出时刻-登入时刻)",
+        "unit": "h",
+        "dimension": "T",
+        "source": "学习平台会话日志",
+        "timepoint": "T0 干预期内逐日累加",
+        "range_min": 0.0,
+        "range_max": 24.0,
+        "level": "ratio",
+        "instrument": "平台会话日志导出",
+        "formula_ref": "REF-METRIC-V01",
+        "category_count": 0
+      }
+    },
+    {
+      "id": "V02",
+      "name": "前测成绩",
+      "role": "IV",
+      "var_type": "continuous",
+      "description": "干预前标准化测验得分",
+      "control_strategy": "作为分层随机化的分层变量",
+      "direction": "higher_is_better",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [7.2, 6.1, 8.4, 5.0, 7.9, 6.6, 8.1],
+      "measurement": {
+        "method": "标准化前测验总分",
+        "unit": "score",
+        "dimension": "1",
+        "source": "教务系统成绩库",
+        "timepoint": "T0 干预前一周",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "level": "interval",
+        "instrument": "标准化测验卷",
+        "formula_ref": "REF-METRIC-V02",
+        "category_count": 0
+      }
+    },
+    {
+      "id": "V03",
+      "name": "后测成绩",
+      "role": "DV",
+      "var_type": "continuous",
+      "description": "干预后标准化测验得分（主指标）",
+      "control_strategy": "盲法评分以规避评分者期望效应",
+      "direction": "higher_is_better",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [12.0, 18.0, 11.0, 21.0, 15.0, 23.0, 14.0],
+      "measurement": {
+        "method": "标准化后测验总分",
+        "unit": "score",
+        "dimension": "1",
+        "source": "教务系统成绩库",
+        "timepoint": "T1 干预结束后一周",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "level": "ratio",
+        "instrument": "标准化测验卷",
+        "formula_ref": "REF-METRIC-V03",
+        "category_count": 0
+      }
+    },
+    {
+      "id": "V04",
+      "name": "错误次数",
+      "role": "DV",
+      "var_type": "count",
+      "description": "任务内操作错误累计次数",
+      "control_strategy": "双人独立计数后核对",
+      "direction": "lower_is_better",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [1.0, 0.0, 2.0, 1.0, 0.0, 3.0, 1.0],
+      "measurement": {
+        "method": "任务日志内错误事件计数",
+        "unit": "count",
+        "dimension": "1",
+        "source": "实验任务记录",
+        "timepoint": "T1 单次任务结束时",
+        "range_min": 0.0,
+        "range_max": 50.0,
+        "level": "ratio",
+        "instrument": "实验任务记录系统",
+        "formula_ref": "REF-METRIC-V04",
+        "category_count": 0
+      }
+    },
+    {
+      "id": "V05",
+      "name": "分组标签",
+      "role": "CONTROL",
+      "var_type": "categorical",
+      "description": "实验组/对照组的分组编码",
+      "control_strategy": "区组随机化并固定分配比例",
+      "direction": "neutral",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0],
+      "measurement": {
+        "method": "随机分组编码查表",
+        "unit": "category",
+        "dimension": "1",
+        "source": "随机化分配表",
+        "timepoint": "T0 分配入组时",
+        "range_min": 0.0,
+        "range_max": 3.0,
+        "level": "nominal",
+        "instrument": "随机化分配表",
+        "formula_ref": "REF-METRIC-V05",
+        "category_count": 4
+      }
+    },
+    {
+      "id": "V06",
+      "name": "年级",
+      "role": "CONTROL",
+      "var_type": "ordinal",
+      "description": "受试者所在年级序号",
+      "control_strategy": "按年级分层以控制成熟度差异",
+      "direction": "neutral",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [1.0, 2.0, 2.0, 3.0, 2.0, 3.0, 3.0],
+      "measurement": {
+        "method": "学籍库年级字段序号化",
+        "unit": "category",
+        "dimension": "1",
+        "source": "学籍数据库",
+        "timepoint": "T0 基线登记时",
+        "range_min": 1.0,
+        "range_max": 4.0,
+        "level": "ordinal",
+        "instrument": "学籍数据库",
+        "formula_ref": "REF-METRIC-V06",
+        "category_count": 4
+      }
+    },
+    {
+      "id": "V07",
+      "name": "体重",
+      "role": "CONFOUNDER",
+      "var_type": "continuous",
+      "description": "基线体重，可能同时影响活动耐受与测验表现",
+      "control_strategy": "纳入协变量并在随机化时分层",
+      "direction": "neutral",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [60.5, 62.1, 59.8, 63.4, 61.0, 64.2, 60.9],
+      "measurement": {
+        "method": "校准电子秤读数",
+        "unit": "kg",
+        "dimension": "M",
+        "source": "入学体检表",
+        "timepoint": "T0 基线体检",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "level": "ratio",
+        "instrument": "校准电子秤",
+        "formula_ref": "REF-METRIC-V07",
+        "category_count": 0
+      }
+    },
+    {
+      "id": "V08",
+      "name": "基线活跃度",
+      "role": "CONFOUNDER",
+      "var_type": "continuous",
+      "description": "干预前平台会话时长，与学习时长及后测表现均相关",
+      "control_strategy": "作为协变量纳入模型并做倾向分层",
+      "direction": "neutral",
+      "hypothesis_ref": "007-H1",
+      "extra_roles": [],
+      "probe": [60.5, 62.1, 59.8, 63.4, 61.0, 64.2, 60.9],
+      "measurement": {
+        "method": "基线会话累计时长",
+        "unit": "min",
+        "dimension": "T",
+        "source": "学习平台会话日志",
+        "timepoint": "T0 干预前一周",
+        "range_min": 0.0,
+        "range_max": 120.0,
+        "level": "ratio",
+        "instrument": "平台会话日志导出",
+        "formula_ref": "REF-METRIC-V08",
+        "category_count": 0
+      }
+    }
+  ],
+  "causal_edges": [
+    {
+      "edge_id": "E1",
+      "from_id": "V01",
+      "to_id": "V03",
+      "kind": "causal",
+      "note": "学习时长对后测成绩的方向性声明"
+    },
+    {
+      "edge_id": "E2",
+      "from_id": "V02",
+      "to_id": "V03",
+      "kind": "causal",
+      "note": "前测成绩对后测成绩的方向性声明"
+    },
+    {
+      "edge_id": "E3",
+      "from_id": "V01",
+      "to_id": "V04",
+      "kind": "causal",
+      "note": "学习时长对错误次数的方向性声明"
+    }
+  ],
+  "confounder_bindings": [
+    {
+      "binding_id": "B1",
+      "confounder_id": "V07",
+      "iv_id": "V01",
+      "dv_id": "V03",
+      "mechanism": "同时影响可耐受学习时长与测验体能表现"
+    },
+    {
+      "binding_id": "B2",
+      "confounder_id": "V07",
+      "iv_id": "V02",
+      "dv_id": "V03",
+      "mechanism": "与基线学业准备度共同波动"
+    },
+    {
+      "binding_id": "B3",
+      "confounder_id": "V08",
+      "iv_id": "V01",
+      "dv_id": "V04",
+      "mechanism": "基线活跃习惯同时关联干预投入与操作熟练度"
+    }
+  ],
+  "declared_operations": [
+    {"variable_id": "V01", "operation": "mean"},
+    {"variable_id": "V03", "operation": "cv"},
+    {"variable_id": "V05", "operation": "mode"},
+    {"variable_id": "V06", "operation": "median"},
+    {"variable_id": "V02", "operation": "pearson"}
+  ],
+  "primary_metric_variable": "V03",
+  "config": {
+    "collinearity_threshold": 0.9,
+    "min_role_count": 1,
+    "duplicate_name_threshold": 0.92,
+    "range_overlap_threshold": 0.8,
+    "reference_unit": "s"
+  },
+  "unit_overrides": {}
+}

@@ -1,0 +1,766 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "ELIG_CHIRAL",
+      "description": "I1 全文确证以对映体组成/手性构型/螺旋结构为自变量",
+      "expected": true,
+      "field": "chirality_variable",
+      "operator": "is_true",
+      "reason_code": "WRONG_POPULATION",
+      "required": true
+    },
+    {
+      "criterion_id": "ELIG_ADH_STRENGTH",
+      "description": "I2 全文报告至少一项定量化粘接强度指标",
+      "expected": true,
+      "field": "adhesion_strength_quantified",
+      "operator": "is_true",
+      "reason_code": "WRONG_OUTCOME",
+      "required": true
+    },
+    {
+      "criterion_id": "EXCL_CELL_ONLY",
+      "description": "E2 仅为细胞/组织粘附，缺材料层间定量强度",
+      "expected": true,
+      "field": "cell_adhesion_only",
+      "operator": "is_true",
+      "reason_code": "",
+      "required": false
+    },
+    {
+      "criterion_id": "EXCL_NO_CHIRAL_LINK",
+      "description": "E1 手性与粘接无因果关联，主题为材料制备/其它",
+      "expected": true,
+      "field": "no_chirality_adhesion_link",
+      "operator": "is_true",
+      "reason_code": "",
+      "required": false
+    }
+  ],
+  "default_expression_note": "显式 decision_expression 优先；缺省时由 required 条件 AND、非 required 条件 NOT 构造",
+  "entries": [
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "adhesion_strength_quantified",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=1 | AND(1,1)->1 | EXCL_CELL_ONLY=0 | NOT->1 | AND(1,1)->1 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(1,1)->1",
+      "expression_value": true,
+      "final_decision": "include",
+      "hit_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH"
+      ],
+      "machine_decision": "include",
+      "miss_ids": [
+        "EXCL_CELL_ONLY",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P01",
+      "variables": {
+        "ELIG_ADH_STRENGTH": true,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=0 | AND(1,0)->0 | EXCL_CELL_ONLY=0 | NOT->1 | AND(0,1)->0 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(0,1)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "ELIG_CHIRAL"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_ADH_STRENGTH",
+        "EXCL_CELL_ONLY",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P02",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "cell_adhesion_only",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=0 | AND(1,0)->0 | EXCL_CELL_ONLY=1 | NOT->0 | AND(0,0)->0 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(0,1)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "ELIG_CHIRAL",
+        "EXCL_CELL_ONLY"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_ADH_STRENGTH",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P03",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": true,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "cell_adhesion_only",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=0 | AND(1,0)->0 | EXCL_CELL_ONLY=1 | NOT->0 | AND(0,0)->0 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(0,1)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "ELIG_CHIRAL",
+        "EXCL_CELL_ONLY"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_ADH_STRENGTH",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P04",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": true,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "adhesion_strength_quantified",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=1 | AND(1,1)->1 | EXCL_CELL_ONLY=0 | NOT->1 | AND(1,1)->1 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(1,1)->1",
+      "expression_value": true,
+      "final_decision": "include",
+      "hit_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH"
+      ],
+      "machine_decision": "include",
+      "miss_ids": [
+        "EXCL_CELL_ONLY",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P05",
+      "variables": {
+        "ELIG_ADH_STRENGTH": true,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": false,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "chirality_variable",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": true,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=0 | ELIG_ADH_STRENGTH=0 | AND(0,0)->0 | EXCL_CELL_ONLY=0 | NOT->1 | AND(0,1)->0 | EXCL_NO_CHIRAL_LINK=1 | NOT->0 | AND(0,0)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH",
+        "EXCL_CELL_ONLY"
+      ],
+      "record_id": "P06",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": false,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": true
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "adhesion_strength_quantified",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=1 | AND(1,1)->1 | EXCL_CELL_ONLY=0 | NOT->1 | AND(1,1)->1 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(1,1)->1",
+      "expression_value": true,
+      "final_decision": "include",
+      "hit_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH"
+      ],
+      "machine_decision": "include",
+      "miss_ids": [
+        "EXCL_CELL_ONLY",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P07",
+      "variables": {
+        "ELIG_ADH_STRENGTH": true,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": false,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "chirality_variable",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": true,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=0 | ELIG_ADH_STRENGTH=0 | AND(0,0)->0 | EXCL_CELL_ONLY=0 | NOT->1 | AND(0,1)->0 | EXCL_NO_CHIRAL_LINK=1 | NOT->0 | AND(0,0)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH",
+        "EXCL_CELL_ONLY"
+      ],
+      "record_id": "P08",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": false,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": true
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": true,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "chirality_variable",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "adhesion_strength_quantified",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=1 | ELIG_ADH_STRENGTH=1 | AND(1,1)->1 | EXCL_CELL_ONLY=0 | NOT->1 | AND(1,1)->1 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(1,1)->1",
+      "expression_value": true,
+      "final_decision": "include",
+      "hit_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH"
+      ],
+      "machine_decision": "include",
+      "miss_ids": [
+        "EXCL_CELL_ONLY",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P09",
+      "variables": {
+        "ELIG_ADH_STRENGTH": true,
+        "ELIG_CHIRAL": true,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": false,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "chirality_variable",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": true,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=0 | ELIG_ADH_STRENGTH=0 | AND(0,0)->0 | EXCL_CELL_ONLY=0 | NOT->1 | AND(0,1)->0 | EXCL_NO_CHIRAL_LINK=1 | NOT->0 | AND(0,0)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH",
+        "EXCL_CELL_ONLY"
+      ],
+      "record_id": "P10",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": false,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": true
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": false,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "chirality_variable",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "cell_adhesion_only",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": true,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=0 | ELIG_ADH_STRENGTH=0 | AND(0,0)->0 | EXCL_CELL_ONLY=0 | NOT->1 | AND(0,1)->0 | EXCL_NO_CHIRAL_LINK=1 | NOT->0 | AND(0,0)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH",
+        "EXCL_CELL_ONLY"
+      ],
+      "record_id": "P11",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": false,
+        "EXCL_CELL_ONLY": false,
+        "EXCL_NO_CHIRAL_LINK": true
+      }
+    },
+    {
+      "criterion_results": [
+        {
+          "actual": false,
+          "criterion_id": "ELIG_CHIRAL",
+          "expected": true,
+          "explanation": "ELIG_CHIRAL: field=chirality_variable operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "chirality_variable",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "ELIG_ADH_STRENGTH",
+          "expected": true,
+          "explanation": "ELIG_ADH_STRENGTH: field=adhesion_strength_quantified operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "adhesion_strength_quantified",
+          "hit": false,
+          "operator": "is_true"
+        },
+        {
+          "actual": true,
+          "criterion_id": "EXCL_CELL_ONLY",
+          "expected": true,
+          "explanation": "EXCL_CELL_ONLY: field=cell_adhesion_only operator=is_true expected=True actual=True -> bool(True)=True -> 命中",
+          "field": "cell_adhesion_only",
+          "hit": true,
+          "operator": "is_true"
+        },
+        {
+          "actual": false,
+          "criterion_id": "EXCL_NO_CHIRAL_LINK",
+          "expected": true,
+          "explanation": "EXCL_NO_CHIRAL_LINK: field=no_chirality_adhesion_link operator=is_true expected=True actual=False -> bool(False)=False -> 未命中",
+          "field": "no_chirality_adhesion_link",
+          "hit": false,
+          "operator": "is_true"
+        }
+      ],
+      "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+      "expression_trace": "ELIG_CHIRAL=0 | ELIG_ADH_STRENGTH=0 | AND(0,0)->0 | EXCL_CELL_ONLY=1 | NOT->0 | AND(0,0)->0 | EXCL_NO_CHIRAL_LINK=0 | NOT->1 | AND(0,1)->0",
+      "expression_value": false,
+      "final_decision": "exclude",
+      "hit_ids": [
+        "EXCL_CELL_ONLY"
+      ],
+      "machine_decision": "exclude",
+      "miss_ids": [
+        "ELIG_CHIRAL",
+        "ELIG_ADH_STRENGTH",
+        "EXCL_NO_CHIRAL_LINK"
+      ],
+      "record_id": "P12",
+      "variables": {
+        "ELIG_ADH_STRENGTH": false,
+        "ELIG_CHIRAL": false,
+        "EXCL_CELL_ONLY": true,
+        "EXCL_NO_CHIRAL_LINK": false
+      }
+    }
+  ],
+  "expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+  "slug": "fulltext_screening",
+  "step": 18
+}

@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "path": "084_citation_details.csv",
+      "sha256": "f209f7ea2fba52dd82e09c80f53ff194e430a9342f9268cad85dce64a87f2b44",
+      "size_bytes": 1034
+    },
+    {
+      "path": "084_revision_list.csv",
+      "sha256": "66d08a789a251643081a9bc59ed132c7ada2a69c0815d4291feba29c63dc1483",
+      "size_bytes": 836
+    },
+    {
+      "path": "084_citation_check.json",
+      "sha256": "dcc9fb0aeb8554003ff9e5016a039bf00a04c44f1bd9949b2c12a76f655e361d",
+      "size_bytes": 60932
+    },
+    {
+      "path": "084_citation_check.md",
+      "sha256": "a44e5740ebf23c0b8448dd26694c8defaedb48e58118db12bd51a194287e6377",
+      "size_bytes": 11037
+    },
+    {
+      "path": "084_self_test.json",
+      "sha256": "fe8e811b8a9336bd6732e8ca262ab88a379617f45ce58848f96beb78ece658f4",
+      "size_bytes": 174223
+    }
+  ],
+  "fingerprint": "4fa5f4cfef54799e1f590dc2f92911c6288ee78fe146a4e55af9dece2126f600",
+  "generated_at": "2026-12-27T04:27:29+00:00",
+  "mode": "selftest",
+  "network_checked": false,
+  "network_statement": "未联网核验：环境无网络，本报告只用本地规则检查 DOI 格式、字段完整性与正文—题录一致性；不构成文献存在性的外部确认",
+  "recomputed_from_artifacts": {
+    "citation_count_matches": true,
+    "detail_csv_readable": true,
+    "detail_rows_match": true,
+    "existence_block_has_all_keys": true,
+    "fingerprint_matches": true,
+    "json_readable": true,
+    "markdown_readable": true,
+    "reference_count_matches": true,
+    "revision_csv_readable": true,
+    "revision_rows_match": true
+  },
+  "requires_human": false,
+  "slug": "citation_verification",
+  "step": 84,
+  "summary": {
+    "citation_total": 9,
+    "doi_valid_rate": 1.0,
+    "error_total": 0,
+    "existence_consistent_rate": 1.0,
+    "reference_total": 6,
+    "revision_total": 4,
+    "support_classified_rate": 1.0,
+    "unsupported_rate": 0.0,
+    "warning_total": 3
+  },
+  "upstream": {
+    "comparison": {
+      "available": true,
+      "doi_mismatch": [],
+      "extra_in_upstream": [
+        "a2020",
+        "b2021"
+      ],
+      "matched_keys": [],
+      "missing_in_upstream": [
+        "syn2019base",
+        "syn2020survey",
+        "syn2021seg",
+        "syn2022eval",
+        "syn2023unc",
+        "syn2024robust"
+      ],
+      "reference_total": 6,
+      "upstream_total": 2
+    },
+    "state": {
+      "available": true,
+      "dois": {
+        "a2020": "10.1000/seg2020",
+        "b2021": "10.1000/eval2021"
+      },
+      "keys": [
+        "a2020",
+        "b2021"
+      ],
+      "label": "full_draft_v1",
+      "main_artifact": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+      "path": "082_full_draft_v1/outputs/082_references.csv",
+      "reason": "已读取 082 参考文献表用于键与 DOI 对照",
+      "rows": 2,
+      "sha256": "c907b6e7f4deebfd1351264b161b76bba56b844ef6dc9531e827bb9066b9c56f",
+      "step": 82
+    }
+  },
+  "verification_scope": "offline_metadata_rules_only"
+}

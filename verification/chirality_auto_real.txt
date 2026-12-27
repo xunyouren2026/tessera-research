@@ -1,0 +1,26 @@
+{
+  "api_version": "1.0.0",
+  "action": "auto",
+  "ok": true,
+  "error": "",
+  "data": {
+    "goal": "topic",
+    "domain": "",
+    "mode": "real",
+    "max_steps": 5,
+    "stop_code": "HUMAN_GATE_PENDING",
+    "stop_detail": "步骤 001 需要人工参与；请人工完成后用 `ledger_confirm` 如实登记，程序不代签",
+    "stop_meaning": "推荐步是人工闸门，需人类操作，程序停在此处不代签",
+    "completed": false,
+    "executed_steps": [],
+    "trace": [
+      {
+        "action": "human_gate",
+        "step": 1,
+        "reason_code": "GOAL_ANCHOR"
+      }
+    ],
+    "notice": "REAL 模式；人工闸门与结论仍需人类确认",
+    "generated_at": "2026-11-17T04:43:37+00:00"
+  }
+}

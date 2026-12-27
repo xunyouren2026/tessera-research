@@ -1,0 +1,1725 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.6667,
+      "expected": 0.6667,
+      "name": "normalized_similarity_known",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "3 1 method control",
+      "expected": "3 1 method control",
+      "name": "normalize_title_strips_punctuation",
+      "passed": true
+    },
+    {
+      "actual": "synmid0096",
+      "expected": "synmid0096",
+      "name": "compact_text_removes_spaces",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_true_text",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "as_bool_false_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_default",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "as_int_from_text",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "as_int_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "as_text_list_from_string",
+      "passed": true
+    },
+    {
+      "actual": "1 小时 1 分 1 秒",
+      "expected": "1 小时 1 分 1 秒",
+      "name": "format_duration_known",
+      "passed": true
+    },
+    {
+      "actual": "0 秒",
+      "expected": "0 秒",
+      "name": "format_duration_zero",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C-01",
+        "C-02"
+      ],
+      "expected": [
+        "C-01",
+        "C-02"
+      ],
+      "name": "extract_comment_ids_known",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "parse_version_with_prefix",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_version_bare",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "parse_version_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "parse_version_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "timestamp_hour",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "timestamp_offset_hours",
+      "passed": true
+    },
+    {
+      "actual": "datetime.timezone.utc",
+      "expected": "datetime.timezone.utc",
+      "name": "timestamp_zulu_is_utc",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "timestamp_date_only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "timestamp_naive_is_naive",
+      "passed": true
+    },
+    {
+      "actual": 30,
+      "expected": 30,
+      "name": "timestamp_minute_precision",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "timestamp_to_utc_shifts",
+      "passed": true
+    },
+    {
+      "actual": "ValueError",
+      "expected": "ValueError",
+      "name": "timestamp_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": "ValueError",
+      "expected": "ValueError",
+      "name": "timestamp_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "ValueError",
+      "expected": "ValueError",
+      "name": "timestamp_bad_day_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_section_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_change_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_response_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_commitment_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_file_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_prior_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": {
+        "body": "3.1 Method and control condition\nWe added the control condition description and the make-up protocol.",
+        "body_chars": 101,
+        "body_sha256": "602cdf46bcc8b5cab0e4200a49f546062e34e76759fd8b17bdca5810935726e5",
+        "order": 1,
+        "revised": true,
+        "section_id": "3.1",
+        "title": "Method and control condition"
+      },
+      "expected": {
+        "body": "3.1 Method and control condition\nWe added the control condition description and the make-up protocol.",
+        "body_chars": 101,
+        "body_sha256": "602cdf46bcc8b5cab0e4200a49f546062e34e76759fd8b17bdca5810935726e5",
+        "order": 1,
+        "revised": true,
+        "section_id": "3.1",
+        "title": "Method and control condition"
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor": "control condition",
+        "anchor_sha256": "76d06058a8bf0bec1140033d5dc72c580243a33c0f22da6239fa77e99eaaa1d7",
+        "change_id": "CH-01",
+        "section_id": "3.1",
+        "substantive": true,
+        "summary": "Added the control condition description."
+      },
+      "expected": {
+        "anchor": "control condition",
+        "anchor_sha256": "76d06058a8bf0bec1140033d5dc72c580243a33c0f22da6239fa77e99eaaa1d7",
+        "change_id": "CH-01",
+        "section_id": "3.1",
+        "substantive": true,
+        "summary": "Added the control condition description."
+      },
+      "name": "change_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "change_location": "3.1",
+        "comment_id": "C-01",
+        "entry_id": "RL-01",
+        "response_chars": 75,
+        "response_sha256": "1db18aca26ea555433ba627a2a87b6844f40a93708d38f598187cfe78d23eb67",
+        "response_text": "We thank the reviewer; the control condition has been added in section 3.1.",
+        "reviewer_id": "",
+        "revision_ref": "CH-01"
+      },
+      "expected": {
+        "change_location": "3.1",
+        "comment_id": "C-01",
+        "entry_id": "RL-01",
+        "response_chars": 75,
+        "response_sha256": "1db18aca26ea555433ba627a2a87b6844f40a93708d38f598187cfe78d23eb67",
+        "response_text": "We thank the reviewer; the control condition has been added in section 3.1.",
+        "reviewer_id": "",
+        "revision_ref": "CH-01"
+      },
+      "name": "response_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "comment_id": "C-01",
+        "commitment_id": "CM-C-01-001",
+        "statement": "Synthetic commitment one: state the control condition make-up protocol.",
+        "statement_chars": 71,
+        "status": "fulfilled",
+        "status_label": "已兑现（可在返修稿中定位）"
+      },
+      "expected": {
+        "comment_id": "C-01",
+        "commitment_id": "CM-C-01-001",
+        "statement": "Synthetic commitment one: state the control condition make-up protocol.",
+        "statement_chars": 71,
+        "status": "fulfilled",
+        "status_label": "已兑现（可在返修稿中定位）"
+      },
+      "name": "commitment_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "content": "3.1 Method and control condition\nWe added the control condition description and the make-up protocol.\n3.2 Results and reading consistency\nWe re-checked each reading point by point and stated the discrepancy.\n4.1 Discussion and boundary statement\nWe added the boundary statement for the restricted condition range.\n",
+        "content_chars": 314,
+        "content_sha256": "26882398b8e04e7d1a46c6a09305f2c978a8674205e1e6f574d9fb86beaa0013",
+        "name": "manuscript_revised.md",
+        "role": "revised_manuscript",
+        "sha256": "26882398b8e04e7d1a46c6a09305f2c978a8674205e1e6f574d9fb86beaa0013",
+        "size_bytes": 314
+      },
+      "expected": {
+        "content": "3.1 Method and control condition\nWe added the control condition description and the make-up protocol.\n3.2 Results and reading consistency\nWe re-checked each reading point by point and stated the discrepancy.\n4.1 Discussion and boundary statement\nWe added the boundary statement for the restricted condition range.\n",
+        "content_chars": 314,
+        "content_sha256": "26882398b8e04e7d1a46c6a09305f2c978a8674205e1e6f574d9fb86beaa0013",
+        "name": "manuscript_revised.md",
+        "role": "revised_manuscript",
+        "sha256": "26882398b8e04e7d1a46c6a09305f2c978a8674205e1e6f574d9fb86beaa0013",
+        "size_bytes": 314
+      },
+      "name": "file_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "decision_expected_at": "2026-12-15T23:59:00+08:00",
+        "letter_finalized_at": "2026-11-16T09:00:00+08:00",
+        "manuscript_finalized_at": "2026-11-15T20:00:00+08:00",
+        "manuscript_id": "SYN-MID-0096",
+        "manuscript_number": "SJR-2026-0042",
+        "notes": "Synthetic resubmission record.",
+        "status": "submitted",
+        "submitted_at": "2026-11-16T10:30:00+08:00",
+        "submitter": "Synth Author A",
+        "venue": "Synthetic Journal of Review Replies",
+        "version": 2,
+        "version_raw": "v2"
+      },
+      "expected": {
+        "decision_expected_at": "2026-12-15T23:59:00+08:00",
+        "letter_finalized_at": "2026-11-16T09:00:00+08:00",
+        "manuscript_finalized_at": "2026-11-15T20:00:00+08:00",
+        "manuscript_id": "SYN-MID-0096",
+        "manuscript_number": "SJR-2026-0042",
+        "notes": "Synthetic resubmission record.",
+        "status": "submitted",
+        "submitted_at": "2026-11-16T10:30:00+08:00",
+        "submitter": "Synth Author A",
+        "venue": "Synthetic Journal of Review Replies",
+        "version": 2,
+        "version_raw": "v2"
+      },
+      "name": "submission_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "manuscript_number": "SJR-2026-0031",
+        "note": "Synthetic first-round submission.",
+        "submitted_at": "2026-05-01T09:00:00+08:00",
+        "version": 1,
+        "version_raw": "v1"
+      },
+      "expected": {
+        "manuscript_number": "SJR-2026-0031",
+        "note": "Synthetic first-round submission.",
+        "submitted_at": "2026-05-01T09:00:00+08:00",
+        "version": 1,
+        "version_raw": "v1"
+      },
+      "name": "prior_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "file_hash_format_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "submission_is_submitted",
+      "passed": true
+    },
+    {
+      "actual": "matched_section_id",
+      "expected": "matched_section_id",
+      "name": "locate_by_section_id",
+      "passed": true
+    },
+    {
+      "actual": "3.1",
+      "expected": "3.1",
+      "name": "locate_by_section_id_section",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CH-01"
+      ],
+      "expected": [
+        "CH-01"
+      ],
+      "name": "locate_by_section_id_covered",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "locate_by_section_id_similarity",
+      "passed": true
+    },
+    {
+      "actual": "matched_section_title",
+      "expected": "matched_section_title",
+      "name": "locate_by_section_title",
+      "passed": true
+    },
+    {
+      "actual": "3.2",
+      "expected": "3.2",
+      "name": "locate_by_section_title_section",
+      "passed": true
+    },
+    {
+      "actual": "matched_change_anchor",
+      "expected": "matched_change_anchor",
+      "name": "locate_by_change_anchor",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CH-03"
+      ],
+      "expected": [
+        "CH-03"
+      ],
+      "name": "locate_by_change_anchor_covered",
+      "passed": true
+    },
+    {
+      "actual": "matched_manuscript_text",
+      "expected": "matched_manuscript_text",
+      "name": "locate_by_manuscript_text",
+      "passed": true
+    },
+    {
+      "actual": "unmatched",
+      "expected": "unmatched",
+      "name": "locate_miss_status",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "locate_miss_covered_empty",
+      "passed": true
+    },
+    {
+      "actual": "empty_location",
+      "expected": "empty_location",
+      "name": "locate_empty_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_forward_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_reverse_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_one_to_one",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "coverage_unmatched_empty",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "coverage_uncovered_empty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "coverage_matching_size",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RL-01",
+        "RL-02",
+        "RL-03"
+      ],
+      "expected": [
+        "RL-01",
+        "RL-02",
+        "RL-03"
+      ],
+      "name": "coverage_pairs_sorted",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "coverage_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CH-01"
+      ],
+      "expected": [
+        "CH-01"
+      ],
+      "name": "coverage_row_covered",
+      "passed": true
+    },
+    {
+      "actual": "3.1",
+      "expected": "3.1",
+      "name": "coverage_row_section",
+      "passed": true
+    },
+    {
+      "actual": {
+        "change_ids": [
+          "CH-01",
+          "CH-02",
+          "CH-03"
+        ],
+        "change_total": 3,
+        "forward_ok": true,
+        "issues": [],
+        "matched_change_ids": [
+          "CH-01",
+          "CH-02",
+          "CH-03"
+        ],
+        "matching_pairs": [
+          [
+            "RL-01",
+            "CH-01"
+          ],
+          [
+            "RL-02",
+            "CH-02"
+          ],
+          [
+            "RL-03",
+            "CH-03"
+          ]
+        ],
+        "matching_size": 3,
+        "one_to_one": true,
+        "response_total": 3,
+        "reverse_ok": true,
+        "rows": [
+          {
+            "change_location": "3.1",
+            "comment_id": "C-01",
+            "covered_change_ids": [
+              "CH-01"
+            ],
+            "covered_total": 1,
+            "detail": "章节编号 3.1 在返修稿中存在",
+            "entry_id": "RL-01",
+            "locate_label": "命中章节编号",
+            "locate_status": "matched_section_id",
+            "located_section_id": "3.1",
+            "matched_similarity": 1.0,
+            "revision_ref": "CH-01"
+          },
+          {
+            "change_location": "3.2",
+            "comment_id": "C-02",
+            "covered_change_ids": [
+              "CH-02"
+            ],
+            "covered_total": 1,
+            "detail": "章节编号 3.2 在返修稿中存在",
+            "entry_id": "RL-02",
+            "locate_label": "命中章节编号",
+            "locate_status": "matched_section_id",
+            "located_section_id": "3.2",
+            "matched_similarity": 1.0,
+            "revision_ref": "CH-02"
+          },
+          {
+            "change_location": "4.1",
+            "comment_id": "C-03",
+            "covered_change_ids": [
+              "CH-03"
+            ],
+            "covered_total": 1,
+            "detail": "章节编号 4.1 在返修稿中存在",
+            "entry_id": "RL-03",
+            "locate_label": "命中章节编号",
+            "locate_status": "matched_section_id",
+            "located_section_id": "4.1",
+            "matched_similarity": 1.0,
+            "revision_ref": "CH-03"
+          }
+        ],
+        "uncovered_change_ids": [],
+        "unmatched_entry_ids": []
+      },
+      "expected": {
+        "change_ids": [
+          "CH-01",
+          "CH-02",
+          "CH-03"
+        ],
+        "change_total": 3,
+        "forward_ok": true,
+        "issues": [],
+        "matched_change_ids": [
+          "CH-01",
+          "CH-02",
+          "CH-03"
+        ],
+        "matching_pairs": [
+          [
+            "RL-01",
+            "CH-01"
+          ],
+          [
+            "RL-02",
+            "CH-02"
+          ],
+          [
+            "RL-03",
+            "CH-03"
+          ]
+        ],
+        "matching_size": 3,
+        "one_to_one": true,
+        "response_total": 3,
+        "reverse_ok": true,
+        "rows": [
+          {
+            "change_location": "3.1",
+            "comment_id": "C-01",
+            "covered_change_ids": [
+              "CH-01"
+            ],
+            "covered_total": 1,
+            "detail": "章节编号 3.1 在返修稿中存在",
+            "entry_id": "RL-01",
+            "locate_label": "命中章节编号",
+            "locate_status": "matched_section_id",
+            "located_section_id": "3.1",
+            "matched_similarity": 1.0,
+            "revision_ref": "CH-01"
+          },
+          {
+            "change_location": "3.2",
+            "comment_id": "C-02",
+            "covered_change_ids": [
+              "CH-02"
+            ],
+            "covered_total": 1,
+            "detail": "章节编号 3.2 在返修稿中存在",
+            "entry_id": "RL-02",
+            "locate_label": "命中章节编号",
+            "locate_status": "matched_section_id",
+            "located_section_id": "3.2",
+            "matched_similarity": 1.0,
+            "revision_ref": "CH-02"
+          },
+          {
+            "change_location": "4.1",
+            "comment_id": "C-03",
+            "covered_change_ids": [
+              "CH-03"
+            ],
+            "covered_total": 1,
+            "detail": "章节编号 4.1 在返修稿中存在",
+            "entry_id": "RL-03",
+            "locate_label": "命中章节编号",
+            "locate_status": "matched_section_id",
+            "located_section_id": "4.1",
+            "matched_similarity": 1.0,
+            "revision_ref": "CH-03"
+          }
+        ],
+        "uncovered_change_ids": [],
+        "unmatched_entry_ids": []
+      },
+      "name": "coverage_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_broken_forward_false",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_broken_reverse_false",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RL-01"
+      ],
+      "expected": [
+        "RL-01"
+      ],
+      "name": "coverage_broken_unmatched",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_broken_uncovered_includes_ch01",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_broken_one_to_one_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_broken_issue_recorded",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RL-01"
+      ],
+      "expected": [
+        "RL-01"
+      ],
+      "name": "coverage_dangling_ref_unmatched",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_dangling_ref_forward_false",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CH-04"
+      ],
+      "expected": [
+        "CH-04"
+      ],
+      "name": "coverage_reverse_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_reverse_gap_forward_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_reverse_gap_reverse_false",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coverage_reverse_gap_one_to_one_false",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "archive_status_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_version_monotonic",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "archive_highest_prior",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_number_unique",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "archive_number_status_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_not_before_letter",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_not_before_manuscript",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_decision_window_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "archive_pending_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_version_rollback_detected",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "archive_version_rollback_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_version_rollback_issue",
+      "passed": true
+    },
+    {
+      "actual": [
+        "SJR-2026-0031"
+      ],
+      "expected": [
+        "SJR-2026-0031"
+      ],
+      "name": "archive_duplicate_number_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_duplicate_number_unique_false",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "archive_duplicate_number_status",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "archive_duplicate_number_status",
+      "passed": true
+    },
+    {
+      "actual": "missing",
+      "expected": "missing",
+      "name": "archive_missing_number_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_missing_number_pending",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "archive_bad_charset_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_inverted_not_before_letter",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "archive_inverted_status",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "archive_pending_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_pending_field_listed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "archive_pending_submitted_present",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "commitment_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "commitment_fulfilled",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "commitment_open",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "commitment_dangling_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CM-C-01-001"
+      ],
+      "expected": [
+        "CM-C-01-001"
+      ],
+      "name": "commitment_dangling_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "commitment_dangling_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "manifest_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_sha256_all_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_size_all_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_required_flag",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "manifest_tampered_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_tampered_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "manifest_size_tampered_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_content_verifiable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "manifest_content_consistent",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "manifest_content_missing_anchor_empty",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "manifest_content_missing_location_empty",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "ledger_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_chain_consistent",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "ledger_mismatched_empty",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "ledger_head_length",
+      "passed": true
+    },
+    {
+      "actual": "0000000000000000000000000000000000000000000000000000000000000000",
+      "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+      "name": "ledger_first_prev_is_zero",
+      "passed": true
+    },
+    {
+      "actual": "83fe61d7db7603d1d46e0544946dc8fb7efc638484b12761cad8fa702bc84836",
+      "expected": "83fe61d7db7603d1d46e0544946dc8fb7efc638484b12761cad8fa702bc84836",
+      "name": "ledger_second_prev_matches_first",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ledger_detects_tampering",
+      "passed": true
+    },
+    {
+      "actual": "complete",
+      "expected": "complete",
+      "name": "bundle_overall_complete",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "bundle_human_gate_confirmed",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "bundle_pending_when_no_submission",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "bundle_invalid_on_version_rollback",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "bundle_invalid_on_unlocated_response",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_header_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_eof_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_catalog",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_pages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_page_object",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_font",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_stream",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_text_operator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_offline_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_contains_manuscript_number",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ascii_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_object_offsets_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_startxref_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_size_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_length_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_matches_streams",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_positive",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 114,
+        "10": 4651,
+        "11": 7433,
+        "2": 163,
+        "3": 232,
+        "4": 329,
+        "5": 431,
+        "6": 651,
+        "7": 787,
+        "8": 924,
+        "9": 1061
+      },
+      "expected": {
+        "1": 114,
+        "10": 4651,
+        "11": 7433,
+        "2": 163,
+        "3": 232,
+        "4": 329,
+        "5": 431,
+        "6": 651,
+        "7": 787,
+        "8": 924,
+        "9": 1061
+      },
+      "name": "pdf_offsets_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_offsets_point_at_objects",
+      "passed": true
+    },
+    {
+      "actual": 8161,
+      "expected": 8161,
+      "name": "pdf_xref_offset_equals_startxref",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "pdf_object_count_formula",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "pdf_size_formula",
+      "passed": true
+    },
+    {
+      "actual": "b'%PDF-1.4\\n% step096 resubmission receipt; stdlib-pdf-1.4; ascii-transliterated content; full text in companion .md\\n1 0 obj\\n<< /Type /Catalog /Pages 2 0 R >>\\nendobj\\n2 0 obj\\n<< /Type /Pages /Kids [6 0 R 7 0 R 8 0 R] /Count 3 >>\\nendobj\\n3 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>\\nendobj\\n4 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>\\nendobj\\n5 0 obj\\n<< /Title (Resubmission receipt SYN-MID-0096) /Author (Synth Author A) /Producer (research_agent stdlib pdf14 \\\\(step096 resubmission\\\\)) /Creator (Step096-Resubmission) /CreationDate (D:20261116110000Z) >>\\nendobj\\n6 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>\\nendobj\\n7 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>\\nendobj\\n8 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>\\nendobj\\n9 0 obj\\n<< /Length 3538 >>\\nstream\\nBT\\n/F1 10 Tf\\n14 TL\\n1 0 0 1 54 744 Tm\\n/F2 13 Tf\\n(RESUBMISSION RECEIPT / [U+8FD4][U+4FEE][U+63D0][U+4EA4][U+56DE][U+6267]) Tj\\n/F1 10 Tf\\nT*\\n(Step 096 resubmission | Venue: Synthetic Journal of Review Replies) Tj\\nT*\\n(Manuscript id: SYN-MID-0096) Tj\\nT*\\n(Manuscript number: SJR-2026-0042) Tj\\nT*\\n(Revision version: v2) Tj\\nT*\\n(Submitted at: 2026-11-16T10:30:00+08:00) Tj\\nT*\\n(Manuscript finalized at: 2026-11-15T20:00:00+08:00) Tj\\nT*\\n(Response letter finalized at: 2026-11-16T09:00:00+08:00) Tj\\nT*\\n(Decision expected at: 2026-12-15T23:59:00+08:00) Tj\\nT*\\n(Submitter: Synth Author A) Tj\\nT*\\n(Submission status: submitted) Tj\\nT*\\n(Overall state: complete) Tj\\nT*\\n(Data origin: SYNTHETIC_SELFTEST | Mode: selftest) Tj\\nT*\\n(Generated at: 2026-11-16T11:00:00+00:00) Tj\\nT*\\n(Fingerprint: a30f41a8dee6ed1645103ae681889434b8ec55238dd463c6f9605bcada41f8a1) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(OFFLINE NOTICE / [U+79BB][U+7EBF][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(OFFLINE-RESUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM) Tj\\nT*\\n([U+672C][U+7A0B][U+5E8F][U+672A][U+8054][U+7F51][U+63D0][U+4EA4][U+8FD4][U+4FEE][U+7A3F][U+FF1) Tj\\nT*\\n(A][U+4EC5][U+5728][U+672C][U+5730][U+6838][U+5BF9][U+4FEE][U+8BA2][U+7A3F][U+4E0E][U+56DE][U+5) Tj\\nT*\\n(90D][U+4FE1][U+7684][U+5BF9][U+5E94][U+5173][U+7CFB][U+3001][U+767B][U+8BB0][U+5E76][U+5F52][U) Tj\\nT*\\n(+6863][U+63D0][U+4EA4][U+8BB0][U+5F55][U+FF0C][U+6CA1][U+6709][U+8BBF][U+95EE][U+4EFB][U+4F55]) Tj\\nT*\\n([U+671F][U+520A][U+6295][U+7A3F][U+7CFB][U+7EDF][U+FF0C][U+4E5F][U+6CA1][U+6709][U+4EE3][U+66F) Tj\\nT*\\n(F][U+4F5C][U+8005][U+5B8C][U+6210][U+4EFB][U+4F55][U+63D0][U+4EA4][U+52A8][U+4F5C][U+3002]) Tj\\nT*\\n([U+672C][U+56DE][U+6267][U+7531][U+6B65][U+9AA4] 096 [U+5728][U+672C][U+5730][U+751F][U+6210][) Tj\\nT*\\n(U+FF0C][U+7528][U+4E8E][U+5F52][U+6863][U+8FD4][U+4FEE][U+63D0][U+4EA4][U+8BB0][U+5F55][U+FF1B) Tj\\nT*\\n(][U+5B83][U+8BC1][U+660E][U+5F55][U+5165][U+6750][U+6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF) Tj\\nT*\\n(0C][U+4E0D][U+7B49][U+4E8E][U+671F][U+520A][U+5DF2][U+53D7][U+7406][U+8FD4][U+4FEE][U+7A3F][U+) Tj\\nT*\\n(FF0C][U+4E5F][U+4E0D][U+4EE3][U+8868][U+7F16][U+8F91][U+6216][U+5BA1][U+7A3F][U+4EBA][U+5DF2][) Tj\\nT*\\n(U+4F5C][U+51FA][U+6700][U+7EC8][U+51B3][U+5B9A][U+3002]) Tj\\nT*\\n([U+6CA1][U+6709][U+771F][U+5B9E][U+63D0][U+4EA4][U+8BB0][U+5F55][U+65F6][U+FF0C][U+76F8][U+517) Tj\\nT*\\n(3][U+5B57][U+6BB5][U+4E00][U+5F8B][U+8BB0][U+4E3A] pending[U+FF1A][U+7A0B][U+5E8F][U+4E0D][U+4) Tj\\nT*\\n(EE3][U+586B][U+63D0][U+4EA4][U+65F6][U+95F4][U+3001][U+7A3F][U+4EF6][U+7F16][U+53F7][U+3001][U) Tj\\nT*\\n(+7248][U+672C][U+53F7][U+6216][U+51B3][U+5B9A][U+65E5][U+671F][U+3002]) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(CORRESPONDENCE CHECK / [U+4E00][U+4E00][U+5BF9][U+5E94][U+6838][U+5BF9]) Tj\\n/F1 10 Tf\\nT*\\n(ONE-TO-ONE: EVERY RESPONSE ENTRY MUST LOCATE ITS CHANGE LOCATION IN THE REVISED MANUSCRIPT) Tj\\nT*\\n(REVERSE-COVERAGE: EVERY SUBSTANTIVE CHANGE MUST BE EXPLAINED BY AT LEAST ONE RESPONSE ENTRY) Tj\\nT*\\n(Response entries: 3 | Revised sections: 3 | Change entries: 3) Tj\\nT*\\n(Forward ok: True | Reverse ok: True | One-to-one: True) Tj\\nT*\\n(Maximum matching size: 3 \\\\\\\\\\\\(responses 3, changes 3\\\\\\\\\\\\)) Tj\\nT*\\n(Unmatched response entries: none) Tj\\nT*\\n(Uncovered change entries \\\\\\\\\\\\(reverse difference\\\\\\\\\\\\): none) Tj\\nT*\\n(  [RL-01] comment C-01 | location 3.1 | matched_section_id | section 3.1 | covered: CH-01 | si) Tj\\nT*\\n(m 1.0) Tj\\nT*\\n(  [RL-02] comment C-02 | location 3.2 | matched_section_id | section 3.2 | covered: CH-02 | si) Tj\\nT*\\n(m 1.0) Tj\\nT*\\n(  [RL-03] comment C-03 | location 4.1 | matched_section_id | section 4.1 | covered: CH-03 | si) Tj\\nET\\nendstream\\nendobj\\n10 0 obj\\n<< /Length 2729 >>\\nstream\\nBT\\n/F1 10 Tf\\n14 TL\\n1 0 0 1 54 744 Tm\\n(m 1.0) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(COMMITMENTS / [U+627F][U+8BFA][U+6E05][U+5355]) Tj\\n/F1 10 Tf\\nT*\\n(Commitment total: 1 | fulfilled: 1 | open: 0) Tj\\nT*\\n(Dangling commitments: none) Tj\\nT*\\n(Unbacked fulfilled commitments: none) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(SUBMISSION ARCHIVE / [U+63D0][U+4EA4][U+8BB0][U+5F55][U+5B58][U+6863]) Tj\\n/F1 10 Tf\\nT*\\n(ARCHIVE: VERSION MUST BE MONOTONIC, MANUSCRIPT NUMBER UNIQUE, SUBMISSION TIME NOT EARLIER THAN) Tj\\nT*\\n( THE FINAL LETTER) Tj\\nT*\\n(Archive status: ok) Tj\\nT*\\n(Version monotonic: True \\\\\\\\\\\\(current 2, highest prior 1\\\\\\\\\\\\)) Tj\\nT*\\n(Manuscript number unique: True | status ok | duplicates: none) Tj\\nT*\\n(Submitted at present: True | not before letter: True | not before manuscript: True) Tj\\nT*\\n(Decision window ok: True) Tj\\nT*\\n(Pending fields: none) Tj\\nT*\\n(Archive ledger length: 2 | chain consistent: True | head d4f2c10f3bb249ed) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(FILE MANIFEST / [U+6587][U+4EF6][U+6E05][U+5355][U+590D][U+7B97]) Tj\\n/F1 10 Tf\\nT*\\n(MANIFEST: EVERY LISTED FILE CARRIES A SHA-256 THAT THE PROGRAM RECOMPUTES INDEPENDENTLY) Tj\\nT*\\n(Manifest files: 3 | content cross check verifiable: True) Tj\\nT*\\n(Content cross check consistent: True | [U+5DF2][U+7528][U+767B][U+8BB0][U+6B63][U+6587][U+7684) Tj\\nT*\\n(][U+72EC][U+7ACB][U+590D][U+7B97][U+7ED3][U+679C][U+4E0E][U+6E05][U+5355][U+6458][U+8981][U+4E) Tj\\nT*\\n(92][U+76F8][U+5370][U+8BC1]) Tj\\nT*\\n(  - manuscript_revised.md | sha256 match True | size match True | declared 314 B | recomputed ) Tj\\nT*\\n(314 B) Tj\\nT*\\n(  - response_letter_final.md | sha256 match True | size match True | declared 198 B | recomput) Tj\\nT*\\n(ed 198 B) Tj\\nT*\\n(  - supplements/SUP-A.md | sha256 match True | size match True | declared 94 B | recomputed 94) Tj\\nT*\\n( B) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(UPSTREAM / [U+4E0A][U+6E38][U+56DE][U+590D][U+4FE1][U+7EC8][U+7A3F]) Tj\\n/F1 10 Tf\\nT*\\n(Step 95 available: True) Tj\\nT*\\n(Path: 095_response_letter_final/outputs) Tj\\nT*\\n(Detail: ) Tj\\nT*\\n(Reason: ) Tj\\nT*\\n(Comment id cross check verifiable: True) Tj\\nT*\\n(Matched comment ids: none) Tj\\nT*\\n(Local-only comment ids: C-01, C-02, C-03) Tj\\nT*\\n(Upstream-only comment ids: none) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(DISCLAIMERS / [U+8FB9][U+754C][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(1. [U+672C][U+7A0B][U+5E8F][U+6CA1][U+6709][U+66FF][U+4F5C][U+8005][U+63D0][U+4EA4][U+8FD4][U+) Tj\\nT*\\n(4FEE][U+7A3F][U+FF0C][U+4E5F][U+6CA1][U+6709][U+8054][U+7F51][U+8BBF][U+95EE][U+4EFB][U+4F55][) Tj\\nT*\\n(U+671F][U+520A][U+7CFB][U+7EDF][U+3002]) Tj\\nT*\\n(2. [U+63D0][U+4EA4][U+8BB0][U+5F55][U+5B57][U+6BB5][U+7531][U+7814][U+7A76][U+8005][U+5F55][U+) Tj\\nT*\\n(5165][U+FF1B][U+7A0B][U+5E8F][U+53EA][U+505A][U+6838][U+5BF9][U+3001][U+5F52][U+6863][U+4E0E][) Tj\\nT*\\n(U+7559][U+75D5][U+3002]) Tj\\nET\\nendstream\\nendobj\\n11 0 obj\\n<< /Length 676 >>\\nstream\\nBT\\n/F1 10 Tf\\n14 TL\\n1 0 0 1 54 744 Tm\\n(3. [U+4E00][U+4E00][U+5BF9][U+5E94][U+6838][U+5BF9][U+53EA][U+8BC1][U+660E][U+5F55][U+5165][U+) Tj\\nT*\\n(6750][U+6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF0C][U+4E0D][U+4EE3][U+8868][U+671F][U+520A][) Tj\\nT*\\n(U+5DF2][U+53D7][U+7406][U+3002]) Tj\\nT*\\n(4. [U+6700][U+7EC8][U+51B3][U+5B9A][U+7531][U+671F][U+520A][U+4E0E][U+5BA1][U+7A3F][U+4EBA][U+) Tj\\nT*\\n(4F5C][U+51FA][U+FF0C][U+7A0B][U+5E8F][U+4E0D][U+4EE3][U+4E3A][U+51B3][U+5B9A][U+3002]) Tj\\nT*\\n(5. [U+7F3A][U+8BB0][U+5F55][U+65F6][U+76F8][U+5173][U+5B57][U+6BB5][U+5982][U+5B9E][U+8BB0][U+) Tj\\nT*\\n(4E3A] pending[U+FF0C][U+4E0D][U+7F16][U+9020][U+3001][U+4E0D][U+63A8][U+65AD][U+3002]) Tj\\nET\\nendstream\\nendobj\\nxref\\n0 12\\n0000000000 65535 f \\n0000000114 00000 n \\n0000000163 00000 n \\n0000000232 00000 n \\n0000000329 00000 n \\n0000000431 00000 n \\n0000000651 00000 n \\n0000000787 00000 n \\n0000000924 00000 n \\n0000001061 00000 n \\n0000004651 00000 n \\n0000007433 00000 n \\ntrailer\\n<< /Size 12 /Root 1 0 R /Info 5 0 R >>\\nstartxref\\n8161\\n%%EOF\\n'",
+      "expected": "b'%PDF-1.4\\n% step096 resubmission receipt; stdlib-pdf-1.4; ascii-transliterated content; full text in companion .md\\n1 0 obj\\n<< /Type /Catalog /Pages 2 0 R >>\\nendobj\\n2 0 obj\\n<< /Type /Pages /Kids [6 0 R 7 0 R 8 0 R] /Count 3 >>\\nendobj\\n3 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>\\nendobj\\n4 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>\\nendobj\\n5 0 obj\\n<< /Title (Resubmission receipt SYN-MID-0096) /Author (Synth Author A) /Producer (research_agent stdlib pdf14 \\\\(step096 resubmission\\\\)) /Creator (Step096-Resubmission) /CreationDate (D:20261116110000Z) >>\\nendobj\\n6 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>\\nendobj\\n7 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>\\nendobj\\n8 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>\\nendobj\\n9 0 obj\\n<< /Length 3538 >>\\nstream\\nBT\\n/F1 10 Tf\\n14 TL\\n1 0 0 1 54 744 Tm\\n/F2 13 Tf\\n(RESUBMISSION RECEIPT / [U+8FD4][U+4FEE][U+63D0][U+4EA4][U+56DE][U+6267]) Tj\\n/F1 10 Tf\\nT*\\n(Step 096 resubmission | Venue: Synthetic Journal of Review Replies) Tj\\nT*\\n(Manuscript id: SYN-MID-0096) Tj\\nT*\\n(Manuscript number: SJR-2026-0042) Tj\\nT*\\n(Revision version: v2) Tj\\nT*\\n(Submitted at: 2026-11-16T10:30:00+08:00) Tj\\nT*\\n(Manuscript finalized at: 2026-11-15T20:00:00+08:00) Tj\\nT*\\n(Response letter finalized at: 2026-11-16T09:00:00+08:00) Tj\\nT*\\n(Decision expected at: 2026-12-15T23:59:00+08:00) Tj\\nT*\\n(Submitter: Synth Author A) Tj\\nT*\\n(Submission status: submitted) Tj\\nT*\\n(Overall state: complete) Tj\\nT*\\n(Data origin: SYNTHETIC_SELFTEST | Mode: selftest) Tj\\nT*\\n(Generated at: 2026-11-16T11:00:00+00:00) Tj\\nT*\\n(Fingerprint: a30f41a8dee6ed1645103ae681889434b8ec55238dd463c6f9605bcada41f8a1) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(OFFLINE NOTICE / [U+79BB][U+7EBF][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(OFFLINE-RESUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM) Tj\\nT*\\n([U+672C][U+7A0B][U+5E8F][U+672A][U+8054][U+7F51][U+63D0][U+4EA4][U+8FD4][U+4FEE][U+7A3F][U+FF1) Tj\\nT*\\n(A][U+4EC5][U+5728][U+672C][U+5730][U+6838][U+5BF9][U+4FEE][U+8BA2][U+7A3F][U+4E0E][U+56DE][U+5) Tj\\nT*\\n(90D][U+4FE1][U+7684][U+5BF9][U+5E94][U+5173][U+7CFB][U+3001][U+767B][U+8BB0][U+5E76][U+5F52][U) Tj\\nT*\\n(+6863][U+63D0][U+4EA4][U+8BB0][U+5F55][U+FF0C][U+6CA1][U+6709][U+8BBF][U+95EE][U+4EFB][U+4F55]) Tj\\nT*\\n([U+671F][U+520A][U+6295][U+7A3F][U+7CFB][U+7EDF][U+FF0C][U+4E5F][U+6CA1][U+6709][U+4EE3][U+66F) Tj\\nT*\\n(F][U+4F5C][U+8005][U+5B8C][U+6210][U+4EFB][U+4F55][U+63D0][U+4EA4][U+52A8][U+4F5C][U+3002]) Tj\\nT*\\n([U+672C][U+56DE][U+6267][U+7531][U+6B65][U+9AA4] 096 [U+5728][U+672C][U+5730][U+751F][U+6210][) Tj\\nT*\\n(U+FF0C][U+7528][U+4E8E][U+5F52][U+6863][U+8FD4][U+4FEE][U+63D0][U+4EA4][U+8BB0][U+5F55][U+FF1B) Tj\\nT*\\n(][U+5B83][U+8BC1][U+660E][U+5F55][U+5165][U+6750][U+6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF) Tj\\nT*\\n(0C][U+4E0D][U+7B49][U+4E8E][U+671F][U+520A][U+5DF2][U+53D7][U+7406][U+8FD4][U+4FEE][U+7A3F][U+) Tj\\nT*\\n(FF0C][U+4E5F][U+4E0D][U+4EE3][U+8868][U+7F16][U+8F91][U+6216][U+5BA1][U+7A3F][U+4EBA][U+5DF2][) Tj\\nT*\\n(U+4F5C][U+51FA][U+6700][U+7EC8][U+51B3][U+5B9A][U+3002]) Tj\\nT*\\n([U+6CA1][U+6709][U+771F][U+5B9E][U+63D0][U+4EA4][U+8BB0][U+5F55][U+65F6][U+FF0C][U+76F8][U+517) Tj\\nT*\\n(3][U+5B57][U+6BB5][U+4E00][U+5F8B][U+8BB0][U+4E3A] pending[U+FF1A][U+7A0B][U+5E8F][U+4E0D][U+4) Tj\\nT*\\n(EE3][U+586B][U+63D0][U+4EA4][U+65F6][U+95F4][U+3001][U+7A3F][U+4EF6][U+7F16][U+53F7][U+3001][U) Tj\\nT*\\n(+7248][U+672C][U+53F7][U+6216][U+51B3][U+5B9A][U+65E5][U+671F][U+3002]) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(CORRESPONDENCE CHECK / [U+4E00][U+4E00][U+5BF9][U+5E94][U+6838][U+5BF9]) Tj\\n/F1 10 Tf\\nT*\\n(ONE-TO-ONE: EVERY RESPONSE ENTRY MUST LOCATE ITS CHANGE LOCATION IN THE REVISED MANUSCRIPT) Tj\\nT*\\n(REVERSE-COVERAGE: EVERY SUBSTANTIVE CHANGE MUST BE EXPLAINED BY AT LEAST ONE RESPONSE ENTRY) Tj\\nT*\\n(Response entries: 3 | Revised sections: 3 | Change entries: 3) Tj\\nT*\\n(Forward ok: True | Reverse ok: True | One-to-one: True) Tj\\nT*\\n(Maximum matching size: 3 \\\\\\\\\\\\(responses 3, changes 3\\\\\\\\\\\\)) Tj\\nT*\\n(Unmatched response entries: none) Tj\\nT*\\n(Uncovered change entries \\\\\\\\\\\\(reverse difference\\\\\\\\\\\\): none) Tj\\nT*\\n(  [RL-01] comment C-01 | location 3.1 | matched_section_id | section 3.1 | covered: CH-01 | si) Tj\\nT*\\n(m 1.0) Tj\\nT*\\n(  [RL-02] comment C-02 | location 3.2 | matched_section_id | section 3.2 | covered: CH-02 | si) Tj\\nT*\\n(m 1.0) Tj\\nT*\\n(  [RL-03] comment C-03 | location 4.1 | matched_section_id | section 4.1 | covered: CH-03 | si) Tj\\nET\\nendstream\\nendobj\\n10 0 obj\\n<< /Length 2729 >>\\nstream\\nBT\\n/F1 10 Tf\\n14 TL\\n1 0 0 1 54 744 Tm\\n(m 1.0) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(COMMITMENTS / [U+627F][U+8BFA][U+6E05][U+5355]) Tj\\n/F1 10 Tf\\nT*\\n(Commitment total: 1 | fulfilled: 1 | open: 0) Tj\\nT*\\n(Dangling commitments: none) Tj\\nT*\\n(Unbacked fulfilled commitments: none) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(SUBMISSION ARCHIVE / [U+63D0][U+4EA4][U+8BB0][U+5F55][U+5B58][U+6863]) Tj\\n/F1 10 Tf\\nT*\\n(ARCHIVE: VERSION MUST BE MONOTONIC, MANUSCRIPT NUMBER UNIQUE, SUBMISSION TIME NOT EARLIER THAN) Tj\\nT*\\n( THE FINAL LETTER) Tj\\nT*\\n(Archive status: ok) Tj\\nT*\\n(Version monotonic: True \\\\\\\\\\\\(current 2, highest prior 1\\\\\\\\\\\\)) Tj\\nT*\\n(Manuscript number unique: True | status ok | duplicates: none) Tj\\nT*\\n(Submitted at present: True | not before letter: True | not before manuscript: True) Tj\\nT*\\n(Decision window ok: True) Tj\\nT*\\n(Pending fields: none) Tj\\nT*\\n(Archive ledger length: 2 | chain consistent: True | head d4f2c10f3bb249ed) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(FILE MANIFEST / [U+6587][U+4EF6][U+6E05][U+5355][U+590D][U+7B97]) Tj\\n/F1 10 Tf\\nT*\\n(MANIFEST: EVERY LISTED FILE CARRIES A SHA-256 THAT THE PROGRAM RECOMPUTES INDEPENDENTLY) Tj\\nT*\\n(Manifest files: 3 | content cross check verifiable: True) Tj\\nT*\\n(Content cross check consistent: True | [U+5DF2][U+7528][U+767B][U+8BB0][U+6B63][U+6587][U+7684) Tj\\nT*\\n(][U+72EC][U+7ACB][U+590D][U+7B97][U+7ED3][U+679C][U+4E0E][U+6E05][U+5355][U+6458][U+8981][U+4E) Tj\\nT*\\n(92][U+76F8][U+5370][U+8BC1]) Tj\\nT*\\n(  - manuscript_revised.md | sha256 match True | size match True | declared 314 B | recomputed ) Tj\\nT*\\n(314 B) Tj\\nT*\\n(  - response_letter_final.md | sha256 match True | size match True | declared 198 B | recomput) Tj\\nT*\\n(ed 198 B) Tj\\nT*\\n(  - supplements/SUP-A.md | sha256 match True | size match True | declared 94 B | recomputed 94) Tj\\nT*\\n( B) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(UPSTREAM / [U+4E0A][U+6E38][U+56DE][U+590D][U+4FE1][U+7EC8][U+7A3F]) Tj\\n/F1 10 Tf\\nT*\\n(Step 95 available: True) Tj\\nT*\\n(Path: 095_response_letter_final/outputs) Tj\\nT*\\n(Detail: ) Tj\\nT*\\n(Reason: ) Tj\\nT*\\n(Comment id cross check verifiable: True) Tj\\nT*\\n(Matched comment ids: none) Tj\\nT*\\n(Local-only comment ids: C-01, C-02, C-03) Tj\\nT*\\n(Upstream-only comment ids: none) Tj\\nT*\\n( ) Tj\\n/F2 11 Tf\\nT*\\n(DISCLAIMERS / [U+8FB9][U+754C][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(1. [U+672C][U+7A0B][U+5E8F][U+6CA1][U+6709][U+66FF][U+4F5C][U+8005][U+63D0][U+4EA4][U+8FD4][U+) Tj\\nT*\\n(4FEE][U+7A3F][U+FF0C][U+4E5F][U+6CA1][U+6709][U+8054][U+7F51][U+8BBF][U+95EE][U+4EFB][U+4F55][) Tj\\nT*\\n(U+671F][U+520A][U+7CFB][U+7EDF][U+3002]) Tj\\nT*\\n(2. [U+63D0][U+4EA4][U+8BB0][U+5F55][U+5B57][U+6BB5][U+7531][U+7814][U+7A76][U+8005][U+5F55][U+) Tj\\nT*\\n(5165][U+FF1B][U+7A0B][U+5E8F][U+53EA][U+505A][U+6838][U+5BF9][U+3001][U+5F52][U+6863][U+4E0E][) Tj\\nT*\\n(U+7559][U+75D5][U+3002]) Tj\\nET\\nendstream\\nendobj\\n11 0 obj\\n<< /Length 676 >>\\nstream\\nBT\\n/F1 10 Tf\\n14 TL\\n1 0 0 1 54 744 Tm\\n(3. [U+4E00][U+4E00][U+5BF9][U+5E94][U+6838][U+5BF9][U+53EA][U+8BC1][U+660E][U+5F55][U+5165][U+) Tj\\nT*\\n(6750][U+6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF0C][U+4E0D][U+4EE3][U+8868][U+671F][U+520A][) Tj\\nT*\\n(U+5DF2][U+53D7][U+7406][U+3002]) Tj\\nT*\\n(4. [U+6700][U+7EC8][U+51B3][U+5B9A][U+7531][U+671F][U+520A][U+4E0E][U+5BA1][U+7A3F][U+4EBA][U+) Tj\\nT*\\n(4F5C][U+51FA][U+FF0C][U+7A0B][U+5E8F][U+4E0D][U+4EE3][U+4E3A][U+51B3][U+5B9A][U+3002]) Tj\\nT*\\n(5. [U+7F3A][U+8BB0][U+5F55][U+65F6][U+76F8][U+5173][U+5B57][U+6BB5][U+5982][U+5B9E][U+8BB0][U+) Tj\\nT*\\n(4E3A] pending[U+FF0C][U+4E0D][U+7F16][U+9020][U+3001][U+4E0D][U+63A8][U+65AD][U+3002]) Tj\\nET\\nendstream\\nendobj\\nxref\\n0 12\\n0000000000 65535 f \\n0000000114 00000 n \\n0000000163 00000 n \\n0000000232 00000 n \\n0000000329 00000 n \\n0000000431 00000 n \\n0000000651 00000 n \\n0000000787 00000 n \\n0000000924 00000 n \\n0000001061 00000 n \\n0000004651 00000 n \\n0000007433 00000 n \\ntrailer\\n<< /Size 12 /Root 1 0 R /Info 5 0 R >>\\nstartxref\\n8161\\n%%EOF\\n'",
+      "name": "pdf_document_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "pdf_layout_page_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_startxref",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_wrap_rejects_zero_width",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_paginate_rejects_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_build_rejects_empty_lines",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)c\\\\d",
+      "expected": "a\\(b\\)c\\\\d",
+      "name": "pdf_escape_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "[U+4E2D]",
+      "expected": "[U+4E2D]",
+      "name": "ascii_transliterate_cjk",
+      "passed": true
+    },
+    {
+      "actual": "返修提交回执中文",
+      "expected": "返修提交回执中文",
+      "name": "ascii_restore_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "D:20261116110000Z",
+      "expected": "D:20261116110000Z",
+      "name": "pdf_date_string_format",
+      "passed": true
+    },
+    {
+      "actual": "ManuscriptStructureError",
+      "expected": "ManuscriptStructureError",
+      "name": "duplicate_section_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ManuscriptStructureError",
+      "expected": "ManuscriptStructureError",
+      "name": "missing_section_title_raises",
+      "passed": true
+    },
+    {
+      "actual": "ManuscriptStructureError",
+      "expected": "ManuscriptStructureError",
+      "name": "orphan_change_section_raises",
+      "passed": true
+    },
+    {
+      "actual": "ManuscriptStructureError",
+      "expected": "ManuscriptStructureError",
+      "name": "missing_change_anchor_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseLetterError",
+      "expected": "ResponseLetterError",
+      "name": "duplicate_response_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseLetterError",
+      "expected": "ResponseLetterError",
+      "name": "duplicate_comment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseLetterError",
+      "expected": "ResponseLetterError",
+      "name": "missing_change_location_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseLetterError",
+      "expected": "ResponseLetterError",
+      "name": "empty_responses_raises",
+      "passed": true
+    },
+    {
+      "actual": "ManifestConsistencyError",
+      "expected": "ManifestConsistencyError",
+      "name": "duplicate_file_name_raises",
+      "passed": true
+    },
+    {
+      "actual": "ManifestConsistencyError",
+      "expected": "ManifestConsistencyError",
+      "name": "missing_file_content_raises",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "missing_venue_raises",
+      "passed": true
+    },
+    {
+      "actual": "ArchiveRecordError",
+      "expected": "ArchiveRecordError",
+      "name": "bad_submission_version_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_cross_verifiable",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "expected": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "name": "upstream_cross_matched",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C-99"
+      ],
+      "expected": [
+        "C-99"
+      ],
+      "name": "upstream_cross_upstream_only",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_cross_excludes_other_families",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C"
+      ],
+      "expected": [
+        "C"
+      ],
+      "name": "upstream_cross_prefix_family",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "upstream_cross_local_only_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_cross_all_local_answered",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_cross_missing_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "upstream_cross_missing_matched_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_cross_missing_detail_kept",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C-02",
+        "C-03"
+      ],
+      "expected": [
+        "C-02",
+        "C-03"
+      ],
+      "name": "upstream_cross_partial_local_only",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_cross_partial_all_answered_false",
+      "passed": true
+    },
+    {
+      "actual": "C",
+      "expected": "C",
+      "name": "identifier_prefix_known",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "identifier_prefix_none",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_offline_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_offline_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_archive_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_number",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_free_of_unfilled_tokens",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "correspondence_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "RL-01",
+      "expected": "RL-01",
+      "name": "correspondence_csv_first_entry",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "archive_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "resubmission",
+      "expected": "resubmission",
+      "name": "archive_csv_last_kind",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "archive_csv_hash_present",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "manifest_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "manifest_csv_sha_match_flag",
+      "passed": true
+    },
+    {
+      "actual": "complete",
+      "expected": "complete",
+      "name": "json_payload_has_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_block_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": "OFFLINE-RESUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM",
+      "expected": "OFFLINE-RESUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM",
+      "name": "json_payload_offline_tag",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "receipt_lines_contain_key_facts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "receipt_lines_carry_page_sections",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 223,
+  "slug": "resubmission",
+  "step": 96,
+  "total": 223
+}

@@ -1,0 +1,13 @@
+section_key,section_index,claim_id,topic,polarity,strength,citation_count,citations,relates_to,char_count,cluster_id,text
+question,1,Q1,手性比例,neutral,moderate,2,"R01,R02",,58,1,本问题聚焦手性比例（同手性-异手性配对）如何改变界面粘接强度，宏观测量的选择直接决定结论表达 [R01][R02]。
+question,1,Q2,方向取向,neutral,moderate,2,"R04,R05",,56,2,上下左右方向在文献中以宏观构型取向与分子手性两种尺度出现，其粘接强度效应是否同源尚不清楚 [R04][R05]。
+question,1,Q3,可比性,neutral,moderate,2,"R03,R06",,50,3,跨研究比较粘接强度需要统一指标口径，否则不同力学量之间的方向结论不可直接对照 [R03][R06]。
+consensus,2,C1,同手性,support,strong,1,R01,,51,4,在同手性膜体系中，同手性配对的界面粘附显著强于异手性或外消旋配对，且经宏观实验与显微验证 [R01]。
+consensus,2,C2,序列规整,support,moderate,1,R07,,49,5,序列规整度提升与立体定向交替共聚一起带来粘接强度的定量提高，构成结构-强度的正向证据 [R07]。
+consensus,2,C3,取向调制,support,strong,3,"R04,R05,R06",,52,6,取向或对准状态能够显著调制粘附，平行构型通常给出更强粘附、垂直构型更弱 [R04][R05][R06]。
+contradiction,3,X1,指标错配,contradict,moderate,2,"R01,R03",C1,69,7,同手性被报告为强粘附，而外消旋被报告为结合能与模量增加；二者方向相反但测量对象不同，构成指标错配的伪矛盾而非真对立 [R01][R03]。
+contradiction,3,X2,刚度与粘附,mixed,moderate,2,"R03,R01","C1,C2",55,8,刚度提升（弹性模量）是否被外推为粘接力提升，在不同研究间口径不一致，需在同一指标下复核 [R03][R01]。
+contradiction,3,X3,方向分歧,contradict,weak,2,"R04,R05",C3,55,9,宏观沟槽取向与介晶取向都报告方向效应，但二者是否同一机制尚无对照，方向结论存在外推分歧 [R04][R05]。
+gap,4,G1,同指标对照,neutral,moderate,3,"R01,R03,R06","X1,X2",68,10,尚缺在同一材料、同一指标下并行测量宏观粘附力、弹性模量与 tack 能的研究，无法判定方向结论的真冲突 [R01][R03][R06]。
+gap,4,G2,跨尺度外推,neutral,weak,2,"R04,R02",X3,52,11,宏观取向与分子手性取向的跨尺度效应未被二因子实验分离，方向-强度机制归属仍是空白 [R04][R02]。
+gap,4,G3,隐含假设检验,neutral,moderate,2,"R01,R03",X2,51,12,“粘附力可代表通用粘附强度”“模量增益可外推为粘接力”等默认假设尚未被系统检验 [R01][R03]。

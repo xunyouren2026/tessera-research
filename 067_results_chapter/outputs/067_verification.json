@@ -1,0 +1,197 @@
+{
+  "check_passed": 18,
+  "check_total": 18,
+  "checks": [
+    {
+      "detail": "结果段讨论/推测性表述命中 0 处",
+      "evidence": "067_scan_report.json",
+      "name": "results_discussion_separation",
+      "passed": true
+    },
+    {
+      "detail": "结果段 3 个、讨论段 1 个",
+      "evidence": "067_chapter.json",
+      "name": "both_section_kinds_present",
+      "passed": true
+    },
+    {
+      "detail": "无来源引用键的裸数字 0 处",
+      "evidence": "067_scan_report.json",
+      "name": "every_number_has_source_key",
+      "passed": true
+    },
+    {
+      "detail": "悬空来源引用键 0 条",
+      "evidence": "067_number_provenance.json",
+      "name": "every_source_key_resolves",
+      "passed": true
+    },
+    {
+      "detail": "复算匹配 12/12，不符 0 条",
+      "evidence": "067_number_provenance.json",
+      "name": "every_number_recomputes_from_file",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数应等于数值陈述数 12",
+      "evidence": "067_number_provenance.csv",
+      "name": "provenance_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "登记 3 条，遗漏 0 条：[]",
+      "evidence": "067_negative_findings.json",
+      "name": "all_negative_results_present",
+      "passed": true
+    },
+    {
+      "detail": "阴性正文标记 4 处，登记 3 条",
+      "evidence": "067_negative_findings.json",
+      "name": "no_positive_only_bias",
+      "passed": true
+    },
+    {
+      "detail": "阴性清单文件逐条留痕 3 条",
+      "evidence": "067_negative_findings.json",
+      "name": "negative_findings_json_complete",
+      "passed": true
+    },
+    {
+      "detail": "表格未在正文覆盖的数字 {}",
+      "evidence": "067_scan_report.json",
+      "name": "table_numbers_match_narrative",
+      "passed": true
+    },
+    {
+      "detail": "假设遗漏 []、悬空 []",
+      "evidence": "067_scan_report.json",
+      "name": "hypothesis_ids_all_mapped",
+      "passed": true
+    },
+    {
+      "detail": "编号 ['3.1', '3.2', '3.3', '4']，断点 0 处",
+      "evidence": "067_scan_report.json",
+      "name": "section_numbering_continuous",
+      "passed": true
+    },
+    {
+      "detail": "术语违规 0 处",
+      "evidence": "067_scan_report.json",
+      "name": "terminology_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物声明输入指纹 cf117f398a70… 与版本标签",
+      "evidence": "067_results_chapter.md",
+      "name": "version_fingerprint_recorded",
+      "passed": true
+    },
+    {
+      "detail": "主产物含全部 4 个小节编号与标题",
+      "evidence": "067_results_chapter.md",
+      "name": "markdown_contains_all_sections",
+      "passed": true
+    },
+    {
+      "detail": "扫描报告覆盖 8 个维度及 8 个聚合字段",
+      "evidence": "067_scan_report.json",
+      "name": "scan_report_aggregates_all_dimensions",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 94/94 通过",
+      "evidence": "067_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "章节结构 JSON 往返一致",
+      "evidence": "067_chapter.json",
+      "name": "structured_chapter_json_roundtrip",
+      "passed": true
+    }
+  ],
+  "criteria": "结果与讨论分离；每个数字可回溯到具体文件；阴性结果同样呈现",
+  "data_origins": [
+    {
+      "name": "067_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/067_input.json",
+      "rows": 1,
+      "sha256": "c68f22205f381359310f0da00bd834c18182489ec604ec916b3e9590706838af"
+    },
+    {
+      "name": "067_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/067_input.json",
+      "rows": 1,
+      "sha256": "c68f22205f381359310f0da00bd834c18182489ec604ec916b3e9590706838af"
+    },
+    {
+      "name": "upstream_058",
+      "origin": "UPSTREAM_STEP_058",
+      "path": "058_improved_full_run/outputs/058_improved_results.json",
+      "rows": 1,
+      "sha256": "a5275ad89af728fc9da5bbbc2866a50c4f947097e5814eb38a19626009317618"
+    }
+  ],
+  "fingerprint": {
+    "algorithm": "SHA-256 (hex)",
+    "generated_at": "2026-12-27T04:27:26+00:00",
+    "input_fingerprint": "cf117f398a70a75e916bbba709db993d0f20a824acd7bfc1d0cdb63a7f340092",
+    "main_artifact": "067_results_chapter.md",
+    "main_artifact_sha256": "6b487d1147dabbcd38d4bfe7311cb815e5b5960dbced9892110482533a4fee1d",
+    "slug": "results_chapter",
+    "step": 67,
+    "structured_artifacts": [
+      {
+        "name": "067_chapter.json",
+        "sha256": "4e331565e3710bab992c31b197588ea1f3fb0e5c3edc52a17fffe34583a0fbbc"
+      },
+      {
+        "name": "067_number_provenance.json",
+        "sha256": "6aae25be9288a0d7b01047afe0f9c453d7a5128e8c359eda902221071f95b922"
+      },
+      {
+        "name": "067_number_provenance.csv",
+        "sha256": "74da4901faeebb4f92b1fc9d39c540f68bb012316f62b829edce0402e949d242"
+      },
+      {
+        "name": "067_negative_findings.json",
+        "sha256": "b1cd8bca3b27e9b4a48312d4167f6398340c41c0e25ff9f8b47d97d8602e4398"
+      },
+      {
+        "name": "067_scan_report.json",
+        "sha256": "c9039466dc10019be9a8b1c2caaa577da6ba97fd60019d64f1602e1f6d22423d"
+      },
+      {
+        "name": "067_self_test.json",
+        "sha256": "0590c07496a26c7a523113d3cd65bb09bad8c8db78c453bab6e1d3ce7f5e8ee7"
+      }
+    ],
+    "version_tag": "RC-067-SELFTEST-v1"
+  },
+  "slug": "results_chapter",
+  "statement": "本步只做结果章节结构校验、数字溯源复算与集合比对；不代写研究结论，不隐藏阴性结果，不把格式校验说成已查证",
+  "step": 67,
+  "summary": {
+    "bare_number_count": 0,
+    "dangling_key_count": 0,
+    "discussion_marker_hits_in_results": 0,
+    "discussion_section_count": 1,
+    "hypothesis_dangling": 0,
+    "hypothesis_missing": 0,
+    "issue_total": 0,
+    "matched_count": 12,
+    "mismatch_count": 0,
+    "negative_missing": 0,
+    "negative_registered": 3,
+    "number_statement_count": 12,
+    "numbering_issue_count": 0,
+    "result_section_count": 3,
+    "section_count": 4,
+    "table_number_count": 10,
+    "terminology_issue_count": 0,
+    "uncited_table_number_count": 0
+  }
+}

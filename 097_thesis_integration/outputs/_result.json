@@ -1,0 +1,19 @@
+{
+  "acceptance_criteria": "统一叙事线索（不是论文拼盘）；每章回指核心问题；未发表工作如实标注",
+  "artifacts": [],
+  "blocked": false,
+  "checks": [],
+  "error": "CoreQuestionError: 核心问题 Q2 依赖的 Q1 不在核心问题清单中",
+  "finished_at": "2026-12-27T05:44:02+00:00",
+  "metrics": {
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\research_project\\research_agent\\core.py\", line 527, in execute\n    result = self.run()\n  File \"E:\\research_project\\097_thesis_integration\\s097_thesis_integration.py\", line 3867, in run\n    self.parsed = parse_input(payload)\n                  ~~~~~~~~~~~^^^^^^^^^\n  File \"E:\\research_project\\097_thesis_integration\\s097_thesis_integration.py\", line 1178, in parse_input\n    questions = parse_core_questions(data.get(\"core_questions\"))\n  File \"E:\\research_project\\097_thesis_integration\\s097_thesis_integration.py\", line 1088, in parse_core_questions\n    raise CoreQuestionError(\n        f\"核心问题 {question.question_id} 依赖的 \"\n        f\"{dependency} 不在核心问题清单中\")\n_probe_097.CoreQuestionError: 核心问题 Q2 依赖的 Q1 不在核心问题清单中\n"
+  },
+  "mode": "selftest",
+  "note": "执行异常",
+  "ok": false,
+  "passed": false,
+  "requires_human": true,
+  "slug": "thesis_integration",
+  "started_at": "2026-12-27T05:44:02+00:00",
+  "step": 97
+}

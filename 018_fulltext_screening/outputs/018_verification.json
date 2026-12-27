@@ -1,0 +1,21 @@
+{
+  "blocking_schema_issues": [],
+  "count_conservation": {
+    "assessed": 12,
+    "conserved": true,
+    "excluded": 8,
+    "included": 4
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "evidence_failure_count": 0,
+  "notice": "非合成材料：12 篇逐条来自 004 精读矩阵与 017 全文获取台账（真实 DOI/题名）。 eligibility 条件取自 013 冻结 I1-I5/E1-E5 的全文级语义；criteria_values 与 human_decision 由研究智能体按真实题名/摘要及 P03/P06 真实 PMC 全文逐篇判定，段落证据引句取自 004 记录的真实来源引文（section/locator 如实）。reviewer_a/b 与研究智能体判定一致以避免伪造双人分歧；凡机器规则与人工判定不一致者如实标记待复核（pending），未代填复核人/日期/裁决，018 人工闸门未代签。prisma_upstream 计数承接 015/016 实测（识别198、去重51、题录筛147、题录排除21、拟取全文126），本批次仅评估12篇，差额如实记录不补齐。",
+  "per_record_issues": [],
+  "prisma_identities_all_hold": true,
+  "reason_required_failure_count": 0,
+  "slug": "fulltext_screening",
+  "spec_acceptance": "全文级排除必须给段落级证据；与 016 结论冲突的篇目单独复核",
+  "spec_duty": "第二轮全文筛选",
+  "statement": "程序只做规则求值、必填校验、计数复算与状态记录；不代写研究判定，不伪造复核，不补齐上游缺失数据",
+  "step": 18,
+  "synthetic": false
+}

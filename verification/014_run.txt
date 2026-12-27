@@ -1,0 +1,35 @@
+    def run(self) -> StepResult:
+        self.ctx.event("load_inputs", inputs=[INPUT_NAME])
+        self.registry = load_execution_input(self.ctx)
+        self.ctx.event("analyze_batches",
+                       count=len(self.registry.batches),
+                       execution_date=self.registry.execution_date)
+        self._analyze()
+        written = self._write()
+        registry = self.registry
+        assert registry is not None
+        return self.ctx.result(
+            artifacts=written,
+            metrics={
+                "protocol_id": registry.protocol_id,
+                "execution_date": registry.execution_date,
+                "batch_count": len(registry.batches),
+                "export_file_count": len(self.export_rels),
+                "missing_database_count": len(registry.missing_databases),
+                "duplicate_export_group_count": len(registry.duplicate_groups),
+                "cross_database_cluster_count": len(registry.cross_db_clusters),
+                "grand_total_raw": registry.grand_total_raw,
+                "grand_total_effective": registry.grand_total_effective,
+                "all_conserved": self.verification_payload.get(
+                    "all_conserved", False),
+                "manifest_all_ok": self.integrity_payload.get(
+                    "manifest_check", {}).get("all_ok", False),
+                "self_test_passed": sum(1 for c in self.selftest_results
+                                        if c["passed"]),
+                "self_test_total": len(self.selftest_results),
+                "data_origin": registry.data_origin,
+            },
+            note="原始导出文本来自输入材料并按字节原样落盘；程序真实执行了多格式"
+                 "解析、计数守恒、重复导出检测、缺失标记、状态机与 SHA-256 清单"
+                 "复核，不联网、不代真文献、不改写检索式",
+        )

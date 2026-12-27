@@ -1,0 +1,194 @@
+{
+  "algorithm": "four_section_review_synthesis",
+  "author_listing_signals": {
+    "consensus": {
+      "author_density": 0.0,
+      "author_heading_flag": false,
+      "author_mention_count": 0,
+      "author_year_hits": 0,
+      "density_exceeded": false,
+      "enumeration_count": 0,
+      "enumeration_exceeded": false,
+      "enumeration_samples": [],
+      "et_al_hits": 0,
+      "is_author_listing": false,
+      "section_key": "consensus",
+      "token_count": 120
+    },
+    "contradiction": {
+      "author_density": 0.0,
+      "author_heading_flag": false,
+      "author_mention_count": 0,
+      "author_year_hits": 0,
+      "density_exceeded": false,
+      "enumeration_count": 0,
+      "enumeration_exceeded": false,
+      "enumeration_samples": [],
+      "et_al_hits": 0,
+      "is_author_listing": false,
+      "section_key": "contradiction",
+      "token_count": 140
+    },
+    "gap": {
+      "author_density": 0.0,
+      "author_heading_flag": false,
+      "author_mention_count": 0,
+      "author_year_hits": 0,
+      "density_exceeded": false,
+      "enumeration_count": 0,
+      "enumeration_exceeded": false,
+      "enumeration_samples": [],
+      "et_al_hits": 0,
+      "is_author_listing": false,
+      "section_key": "gap",
+      "token_count": 123
+    },
+    "question": {
+      "author_density": 0.0,
+      "author_heading_flag": false,
+      "author_mention_count": 0,
+      "author_year_hits": 0,
+      "density_exceeded": false,
+      "enumeration_count": 0,
+      "enumeration_exceeded": false,
+      "enumeration_samples": [],
+      "et_al_hits": 0,
+      "is_author_listing": false,
+      "section_key": "question",
+      "token_count": 128
+    }
+  },
+  "authorship_status_enum": [
+    "drafted",
+    "reviewed",
+    "approved"
+  ],
+  "cross_edges": [
+    {
+      "dst": "C1",
+      "dst_section": "consensus",
+      "src": "X1",
+      "src_section": "contradiction",
+      "valid": true
+    },
+    {
+      "dst": "C1",
+      "dst_section": "consensus",
+      "src": "X2",
+      "src_section": "contradiction",
+      "valid": true
+    },
+    {
+      "dst": "C2",
+      "dst_section": "consensus",
+      "src": "X2",
+      "src_section": "contradiction",
+      "valid": true
+    },
+    {
+      "dst": "C3",
+      "dst_section": "consensus",
+      "src": "X3",
+      "src_section": "contradiction",
+      "valid": true
+    },
+    {
+      "dst": "X1",
+      "dst_section": "contradiction",
+      "src": "G1",
+      "src_section": "gap",
+      "valid": true
+    },
+    {
+      "dst": "X2",
+      "dst_section": "contradiction",
+      "src": "G1",
+      "src_section": "gap",
+      "valid": true
+    },
+    {
+      "dst": "X3",
+      "dst_section": "contradiction",
+      "src": "G2",
+      "src_section": "gap",
+      "valid": true
+    },
+    {
+      "dst": "X2",
+      "dst_section": "contradiction",
+      "src": "G3",
+      "src_section": "gap",
+      "valid": true
+    }
+  ],
+  "dangling_citations": [],
+  "issue_counts": {
+    "error": 0,
+    "warning": 1
+  },
+  "issues": [
+    {
+      "code": "doi_format",
+      "level": "warning",
+      "message": "DOI 未通过本地格式规则：arXiv:1208.2348",
+      "path": "references/R06/doi"
+    }
+  ],
+  "polarity_enum": [
+    "support",
+    "contradict",
+    "neutral",
+    "mixed"
+  ],
+  "removed_claims": [],
+  "section_order": [
+    "question",
+    "consensus",
+    "contradiction",
+    "gap"
+  ],
+  "statement": "引用绑定为离线标识符级校验，不等于内容已核实；程序不新增文献、不代写正文、不推进人工审阅状态",
+  "strength_enum": [
+    "strong",
+    "moderate",
+    "weak"
+  ],
+  "toc": [
+    {
+      "anchor": "sec-1-研究问题与分析脉络-研究问题与分析脉络",
+      "citation_count": 6,
+      "claim_count": 3,
+      "index": 1,
+      "key": "question",
+      "numbered_heading": "1. 研究问题与分析脉络",
+      "title": "研究问题与分析脉络"
+    },
+    {
+      "anchor": "sec-2-领域共识-领域共识",
+      "citation_count": 5,
+      "claim_count": 3,
+      "index": 2,
+      "key": "consensus",
+      "numbered_heading": "2. 领域共识",
+      "title": "领域共识"
+    },
+    {
+      "anchor": "sec-3-矛盾与分歧-含指标错配的伪矛盾-矛盾与分歧含指标错配的伪矛盾",
+      "citation_count": 6,
+      "claim_count": 3,
+      "index": 3,
+      "key": "contradiction",
+      "numbered_heading": "3. 矛盾与分歧（含指标错配的伪矛盾）",
+      "title": "矛盾与分歧（含指标错配的伪矛盾）"
+    },
+    {
+      "anchor": "sec-4-研究空白-研究空白",
+      "citation_count": 7,
+      "claim_count": 3,
+      "index": 4,
+      "key": "gap",
+      "numbered_heading": "4. 研究空白",
+      "title": "研究空白"
+    }
+  ]
+}

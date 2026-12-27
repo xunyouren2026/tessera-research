@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "project_title": "低资源中文命名实体识别的领域适配方法研究",
+  "research_question": "在标注样本受限的条件下，指令微调与检索增强两类领域适配策略能否稳定提升中文命名实体识别的泛化能力？",
+  "revision_meta": {
+    "version_from": "v1",
+    "version_to": "v2",
+    "supervisor": "评审组",
+    "reviewer": "开题评审小组",
+    "review_date": "2026-01-08",
+    "revision_date": "2026-01-20",
+    "reference_date": "2026-01-20",
+    "meeting_ref": "kickoff-review-2026-01-08"
+  },
+  "section_order": [
+    "background", "objectives", "methods", "expected_results", "timeline", "risks"
+  ],
+  "v1_sections": {
+    "background": "命名实体识别是信息抽取的基础任务，在中文场景面临分词边界模糊与领域术语稀疏等困难。近年来通用语言模型被广泛用于该任务，但在标注资源受限时表现不够稳定，缺乏系统的领域适配分析。现有工作多聚焦高资源设定，对低资源条件下的适配策略缺少对照。",
+    "objectives": "本课题拟比较指令微调与检索增强两类领域适配策略，目标是给出在低资源中文命名实体识别上可复现的选型依据。",
+    "methods": "拟采用指令微调与检索增强两条技术路线。指令微调通过构造任务指令微调模型参数；检索增强通过外部词典召回候选实体。评测采用公开数据集，指标为 F1。",
+    "expected_results": "预期提出一种面向低资源中文命名实体识别的领域适配框架，并形成可复用的评测流程。",
+    "timeline": "第 1-2 月文献与数据，第 3-5 月方法实现，第 6-8 月实验，第 9-10 月写作。",
+    "risks": "低资源标注数据稀缺；评测集可能存在领域偏移。"
+  },
+  "v2_sections": {
+    "background": "命名实体识别是信息抽取的基础任务，在中文场景面临分词边界模糊与领域术语稀疏等困难。近年来通用语言模型被广泛用于该任务，但在标注资源受限时表现不够稳定，缺乏系统的领域适配分析。现有工作多聚焦高资源设定，对低资源条件下的适配策略缺少对照。因此，有必要在统一评测协议下比较不同适配路线的样本效率与泛化边界。",
+    "objectives": "本课题拟比较指令微调与检索增强两类领域适配策略，目标是给出在低资源中文命名实体识别上可复现的选型依据，并明确其适用条件与统计功效边界。",
+    "methods": "拟采用指令微调与检索增强两条技术路线，并以全参数微调作为参照。选择指令微调而非全参数微调的方法学论证如下：在受限标注设定下，全参数微调需要大量标注且易过拟合；指令微调仅更新少量软提示参数，在小样本上即可稳定收敛，显存占用更低，故优先采用指令微调路线。指令微调通过构造任务指令更新模型参数；检索增强通过外部词典召回候选实体并拼接上下文。评测指标为精确率、召回率与 F1，基线系统为三个公开实现，均固定版本号、随机种子与数据划分，并公开评测脚本以保证可复现性。收敛判据以验证集指标连续若干轮不再提升为准。",
+    "expected_results": "预期提出一种面向低资源中文命名实体识别的领域适配框架，形成可复用的评测流程与基线对照表，并给出不同标注规模下的选型建议。",
+    "timeline": "里程碑按可核验交付物组织：M1 完成文献矩阵与数据清单并通过许可核验；M2 交付可运行的方法实现与单元测试；M3 交付固定种子的实验结果与基线对照表；M4 完成论文初稿与复现实验包。每个里程碑以脚本与数据版本号作为验收依据。",
+    "risks": "低资源标注数据稀缺，拟通过功效分析估算最小样本量并预留余量；评测集可能存在领域偏移，将增加跨领域留一法作为稳健性检验并如实报告性能衰减；另需关注数据许可与伦理合规，均使用公开许可语料。"
+  },
+  "required_changes": [
+    {"change_id": "R1", "description": "补充方法学论证：说明为何选择指令微调而非全参数微调", "category": "must", "severity": "high", "section": "methods", "reviewer": "评审委员甲", "raised_at": "2026-01-08"},
+    {"change_id": "R2", "description": "明确评测指标与基线系统的可复现性", "category": "must", "severity": "high", "section": "methods", "reviewer": "评审委员乙", "raised_at": "2026-01-08"},
+    {"change_id": "R3", "description": "给出时间窗口与里程碑的可核验依据", "category": "must", "severity": "medium", "section": "timeline", "reviewer": "评审委员甲", "raised_at": "2026-01-08"}
+  ],
+  "suggested_changes": [
+    {"change_id": "S1", "description": "考虑增加与规则方法的对照实验", "category": "should", "severity": "low", "section": "methods", "reviewer": "评审委员丙", "raised_at": "2026-01-08"},
+    {"change_id": "S2", "description": "补充跨领域稳健性讨论", "category": "discuss", "severity": "medium", "section": "risks", "reviewer": "评审委员乙", "raised_at": "2026-01-08"}
+  ],
+  "decisions": [
+    {"change_id": "R1", "action": "adopt", "rationale": "已在方法论证中补充参数效率与显存约束的对比分析，并给出可复算的收敛判据", "evidence_ref": "v2:methods#arg-1", "decided_by": "研究生", "decided_at": "2026-01-18", "bound_section": "methods"},
+    {"change_id": "R2", "action": "adopt", "rationale": "已列出精确率、召回率与 F1 及三个公开基线及其版本与随机种子，并公开评测脚本", "evidence_ref": "v2:methods#metrics", "decided_by": "研究生", "decided_at": "2026-01-18", "bound_section": "methods"},
+    {"change_id": "R3", "action": "adopt", "rationale": "已把里程碑改为按数据集、脚本与版本号可核验的交付物", "evidence_ref": "v2:timeline#m1", "decided_by": "研究生", "decided_at": "2026-01-19", "bound_section": "timeline"},
+    {"change_id": "S1", "action": "reject", "rationale": "规则方法在该领域召回偏低，纳入会稀释核心贡献，留作后续讨论并记录理由", "evidence_ref": "review-minutes#s1", "decided_by": "研究生", "decided_at": "2026-01-19", "bound_section": "methods"},
+    {"change_id": "S2", "action": "adopt", "rationale": "已在风险章节加入跨领域留一法稳健性检验的安排", "evidence_ref": "v2:risk#loocv", "decided_by": "研究生", "decided_at": "2026-01-19", "bound_section": "risks"}
+  ],
+  "method_argument": "领域适配论证：在受限标注设定下，全参数微调需要大量标注且易过拟合；指令微调仅更新少量软提示参数，在小样本上即可稳定收敛，显存占用更低，故优先采用指令微调路线，并以检索增强作为对照分支。"
+}

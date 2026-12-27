@@ -1,0 +1,209 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "label_enum": ["relevant", "irrelevant", "partial", "undecidable"],
+  "annotator_weights": {
+    "annotator_A": 1.0,
+    "annotator_B": 1.0,
+    "annotator_C": 0.8,
+    "annotator_D": 0.6,
+    "annotator_E": 1.2
+  },
+  "reference_date": "2026-11-15",
+  "rules": [
+    {"rule_id": "R-INCLUSION-01", "statement": "标题或摘要明确满足纳入标准时标注 relevant"},
+    {"rule_id": "R-EXCLUSION-02", "statement": "研究对象或评价指标明确不符时标注 irrelevant"},
+    {"rule_id": "R-PARTIAL-03", "statement": "证据不足或仅部分符合纳入条件时标注 partial"},
+    {"rule_id": "R-TIE-04", "statement": "两方分歧且投票平局时由裁决人依据原文复核裁定"},
+    {"rule_id": "R-AMBIG-05", "statement": "文本本身存在无法消解的歧义时标注 undecidable"}
+  ],
+  "samples": [
+    {
+      "sample_id": "S001",
+      "label_a": "relevant",
+      "label_b": "relevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "relevant"}
+      ]
+    },
+    {
+      "sample_id": "S002",
+      "label_a": "irrelevant",
+      "label_b": "irrelevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "irrelevant"},
+        {"annotator": "annotator_B", "label": "irrelevant"},
+        {"annotator": "annotator_C", "label": "irrelevant"}
+      ]
+    },
+    {
+      "sample_id": "S003",
+      "label_a": "partial",
+      "label_b": "partial",
+      "votes": [
+        {"annotator": "annotator_A", "label": "partial"},
+        {"annotator": "annotator_B", "label": "partial"}
+      ]
+    },
+    {
+      "sample_id": "S004",
+      "label_a": "relevant",
+      "label_b": "relevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "relevant"},
+        {"annotator": "annotator_C", "label": "relevant"},
+        {"annotator": "annotator_D", "label": "relevant"}
+      ]
+    },
+    {
+      "sample_id": "S005",
+      "label_a": "relevant",
+      "label_b": "irrelevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "irrelevant"},
+        {"annotator": "annotator_C", "label": "relevant"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "relevant",
+        "reason": "依据 R-INCLUSION-01 与 R-TIE-04 复核原始文本，样本摘要明确包含纳入标准所要求的判定要素，第三位标注者的 relevant 票与原文一致，故采纳 relevant 并驳回 irrelevant。",
+        "adjudicator": "adjudicator_chen",
+        "adjudication_date": "2026-11-12",
+        "rule_ids": ["R-INCLUSION-01", "R-TIE-04"],
+        "evidence_refs": ["evidence/annotation_guideline_v2.md#sec3.2", "evidence/S005_review_note.md#line7"]
+      }
+    },
+    {
+      "sample_id": "S006",
+      "label_a": "relevant",
+      "label_b": "partial",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "partial"},
+        {"annotator": "annotator_C", "label": "partial"},
+        {"annotator": "annotator_D", "label": "partial"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "partial",
+        "reason": "依据 R-PARTIAL-03 复核，原文仅部分满足纳入条件且缺少关键评价指标，多数标注者的 partial 与证据一致，故采纳 partial 而不是 relevant。",
+        "adjudicator": "adjudicator_li",
+        "adjudication_date": "2026-11-11",
+        "rule_ids": ["R-PARTIAL-03"],
+        "evidence_refs": ["evidence/S006_fulltext_excerpt.md#para4"]
+      }
+    },
+    {
+      "sample_id": "S007",
+      "label_a": "relevant",
+      "label_b": "irrelevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "irrelevant"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "undecidable",
+        "reason": "依据 R-AMBIG-05 与 R-TIE-04，文本存在无法消解的指代歧义，两方标注各执一词且投票平局，裁决人复核原始段落判定无法归类，采用 undecidable 第三标签。",
+        "adjudicator": "adjudicator_wang",
+        "adjudication_date": "2026-11-13",
+        "rule_ids": ["R-AMBIG-05", "R-TIE-04"],
+        "evidence_refs": ["evidence/S007_ambiguity_log.md#entry2", "evidence/annotation_guideline_v2.md#sec5"]
+      }
+    },
+    {
+      "sample_id": "S008",
+      "label_a": "irrelevant",
+      "label_b": "relevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "irrelevant"},
+        {"annotator": "annotator_B", "label": "relevant"},
+        {"annotator": "annotator_C", "label": "relevant"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "relevant",
+        "reason": "依据 R-INCLUSION-01 复核原始摘要，纳入要素齐备且研究对象明确吻合，标注为 relevant 的一方与原文一致，故采纳 relevant 驳回 irrelevant。",
+        "adjudicator": "adjudicator_chen",
+        "adjudication_date": "2026-11-10",
+        "rule_ids": ["R-INCLUSION-01"],
+        "evidence_refs": ["evidence/S008_abstract.md#line3"]
+      }
+    },
+    {
+      "sample_id": "S009",
+      "label_a": "partial",
+      "label_b": "relevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "partial"},
+        {"annotator": "annotator_B", "label": "relevant"},
+        {"annotator": "annotator_C", "label": "relevant"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "relevant",
+        "reason": "依据 R-INCLUSION-01 与 R-PARTIAL-03，原文证据充分支持完整纳入，partial 标注源于标注者误读次要段落，复核后采纳 relevant。",
+        "adjudicator": "adjudicator_zhao",
+        "adjudication_date": "2026-11-14",
+        "rule_ids": ["R-INCLUSION-01", "R-PARTIAL-03"],
+        "evidence_refs": ["evidence/S009_recheck.md#note1"]
+      }
+    },
+    {
+      "sample_id": "S010",
+      "label_a": "relevant",
+      "label_b": "irrelevant",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "irrelevant"},
+        {"annotator": "annotator_C", "label": "relevant"},
+        {"annotator": "annotator_D", "label": "irrelevant"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "irrelevant",
+        "reason": "依据 R-EXCLUSION-02 与 R-TIE-04，多数投票与加权投票结论不一致且均未形成稳定多数，裁决人逐句复核后认定研究对象明确不符，采纳 irrelevant，投票结果仅作对照记录。",
+        "adjudicator": "adjudicator_li",
+        "adjudication_date": "2026-11-09",
+        "rule_ids": ["R-EXCLUSION-02", "R-TIE-04"],
+        "evidence_refs": ["evidence/S010_object_mismatch.md#para2", "evidence/annotation_guideline_v2.md#sec2"]
+      }
+    },
+    {
+      "sample_id": "S011",
+      "label_a": "partial",
+      "label_b": "undecidable",
+      "votes": [
+        {"annotator": "annotator_A", "label": "partial"},
+        {"annotator": "annotator_B", "label": "undecidable"},
+        {"annotator": "annotator_C", "label": "partial"},
+        {"annotator": "annotator_D", "label": "undecidable"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "partial",
+        "reason": "依据 R-PARTIAL-03 与 R-TIE-04，证据部分满足但不足以判定完全无法归类，复核原始段落维持 partial，驳回 undecidable。",
+        "adjudicator": "adjudicator_wang",
+        "adjudication_date": "2026-11-08",
+        "rule_ids": ["R-PARTIAL-03", "R-TIE-04"],
+        "evidence_refs": ["evidence/S011_borderline_note.md#entry5"]
+      }
+    },
+    {
+      "sample_id": "S012",
+      "label_a": "relevant",
+      "label_b": "partial",
+      "votes": [
+        {"annotator": "annotator_A", "label": "relevant"},
+        {"annotator": "annotator_B", "label": "partial"},
+        {"annotator": "annotator_C", "label": "relevant"},
+        {"annotator": "annotator_D", "label": "partial"},
+        {"annotator": "annotator_E", "label": "relevant"}
+      ],
+      "adjudication": {
+        "adjudicated_label": "irrelevant",
+        "reason": "依据 R-EXCLUSION-02 与 R-TIE-04，两方的 relevant 与 partial 均未反映原文明确排除的研究对象，裁决人复核纳入标准后判定应为 irrelevant，采用第三标签并记录投票对照。",
+        "adjudicator": "adjudicator_zhao",
+        "adjudication_date": "2026-11-13",
+        "rule_ids": ["R-EXCLUSION-02", "R-TIE-04"],
+        "evidence_refs": ["evidence/S012_exclusion_criteria.md#sec1", "evidence/S012_review_note.md#line9"]
+      }
+    }
+  ]
+}

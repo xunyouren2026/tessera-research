@@ -1,0 +1,319 @@
+{
+  "acceptance_criteria": "验证器独立于生成代码（物理分离）；对错误输入必须报错而非放过",
+  "artifacts": [
+    "045_validator/_index.json",
+    "045_validator/cases.json",
+    "045_validator/README.md",
+    "045_validator/rules.json",
+    "045_validator/run_summary.json",
+    "045_validator/strict_report.json",
+    "045_validator/validation_results.csv",
+    "045_validator/validation_results.json",
+    "045_validator/validation_results.jsonl",
+    "045_validator/validation_results.md",
+    "045_validator/validator_cli.py",
+    "045_validator/version_fingerprint.json",
+    "045_report.md",
+    "045_self_test.json",
+    "045_verification.json",
+    "045_separation.json",
+    "045_detection.json",
+    "045_validation_records.csv",
+    "045_validation_records.jsonl"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "独立目录 045_validator 存在=True",
+      "evidence": "045_validator",
+      "name": "validator_dir_is_independent_directory",
+      "passed": true
+    },
+    {
+      "detail": "目录内真实文件 12 个：['README.md', '_index.json', 'cases.json', 'rules.json', 'run_summary.json', 'strict_report.json']",
+      "evidence": "045_validator/_index.json",
+      "name": "validator_dir_has_multiple_real_files",
+      "passed": true
+    },
+    {
+      "detail": "独立入口脚本 validator_cli.py 存在",
+      "evidence": "045_validator/validator_cli.py",
+      "name": "validator_dir_has_cli_entry",
+      "passed": true
+    },
+    {
+      "detail": "独立规则集与样本集均在目录内",
+      "evidence": "045_validator/rules.json",
+      "name": "validator_dir_has_rules_and_cases",
+      "passed": true
+    },
+    {
+      "detail": "规则 13 条，六字段与参数校验通过=True",
+      "evidence": "045_validator/rules.json",
+      "name": "ruleset_schema_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "全部约束类型在七类白名单内=True",
+      "evidence": "045_validator/rules.json",
+      "name": "rule_constraints_within_allowed_set",
+      "passed": true
+    },
+    {
+      "detail": "全部严重度合法=True",
+      "evidence": "045_validator/rules.json",
+      "name": "rule_severities_within_allowed_set",
+      "passed": true
+    },
+    {
+      "detail": "规则内容指纹可复算一致=True",
+      "evidence": "045_validator/rules.json",
+      "name": "ruleset_content_fingerprint_recomputes",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 登记 11 个文件，重算哈希一致=True",
+      "evidence": "045_validator/_index.json",
+      "name": "index_json_hashes_recompute_correctly",
+      "passed": true
+    },
+    {
+      "detail": "清单覆盖 11 个 / 实际 11 个，含 _index.json=True",
+      "evidence": "045_validator/_index.json",
+      "name": "index_json_lists_all_directory_files",
+      "passed": true
+    },
+    {
+      "detail": "独立入口脚本源码可被 compile() 接受=True",
+      "evidence": "045_validator/validator_cli.py",
+      "name": "cli_entry_is_valid_python",
+      "passed": true
+    },
+    {
+      "detail": "import=['__future__', 'argparse', 'csv', 'hashlib', 'io', 'json', 'pathlib', 're', 'sys']，非标准库=[]，禁用引用=[]",
+      "evidence": "045_validator/validator_cli.py",
+      "name": "entry_script_dependencies_stdlib_only",
+      "passed": true
+    },
+    {
+      "detail": "验证器自检 rc=0",
+      "evidence": "045_validator/run_summary.json",
+      "name": "cli_self_check_returncode_zero",
+      "passed": true
+    },
+    {
+      "detail": "错误样本 11 条，真实抛错 11 条，rc=0",
+      "evidence": "045_validator/strict_report.json",
+      "name": "strict_mode_all_error_inputs_raise",
+      "passed": true
+    },
+    {
+      "detail": "逐条结果 16 条 / 输入样本 16 条",
+      "evidence": "045_validator/validation_results.json",
+      "name": "results_record_count_matches_cases",
+      "passed": true
+    },
+    {
+      "detail": "每条记录含 case_id/通过或失败/命中规则/违规明细/详情",
+      "evidence": "045_validator/validation_results.json",
+      "name": "every_result_has_full_fields",
+      "passed": true
+    },
+    {
+      "detail": "错误检出率 1.000000",
+      "evidence": "045_detection.json",
+      "name": "error_detection_rate_is_one",
+      "passed": true
+    },
+    {
+      "detail": "漏检 0 条：[]",
+      "evidence": "045_detection.json",
+      "name": "no_missed_errors",
+      "passed": true
+    },
+    {
+      "detail": "误报率 0.000000",
+      "evidence": "045_detection.json",
+      "name": "false_positive_rate_is_zero",
+      "passed": true
+    },
+    {
+      "detail": "误报 0 条：[]",
+      "evidence": "045_detection.json",
+      "name": "no_false_positives",
+      "passed": true
+    },
+    {
+      "detail": "已知错误样本全部被判失败（检出）",
+      "evidence": "045_validator/validation_results.json",
+      "name": "known_errors_all_detected",
+      "passed": true
+    },
+    {
+      "detail": "已知正确样本全部通过（防一律报错）",
+      "evidence": "045_validator/validation_results.json",
+      "name": "known_correct_all_pass",
+      "passed": true
+    },
+    {
+      "detail": "CSV 解析 16 行 / 记录 16 条",
+      "evidence": "045_validator/validation_results.csv",
+      "name": "csv_render_parseable",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 解析 16 行 / 记录 16 条",
+      "evidence": "045_validator/validation_results.jsonl",
+      "name": "jsonl_render_parseable",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 渲染包含全部记录 id",
+      "evidence": "045_validator/validation_results.md",
+      "name": "markdown_render_contains_all_ids",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹登记的脚本 SHA-256 与真实文件一致",
+      "evidence": "045_validator/version_fingerprint.json",
+      "name": "version_fingerprint_cli_code_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹登记的样本集 SHA-256 与真实文件一致",
+      "evidence": "045_validator/version_fingerprint.json",
+      "name": "version_fingerprint_cases_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹登记的逐条结果 SHA-256 与真实文件一致",
+      "evidence": "045_validator/version_fingerprint.json",
+      "name": "version_fingerprint_results_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹登记的规则集 SHA-256 与内容指纹一致",
+      "evidence": "045_validator/version_fingerprint.json",
+      "name": "version_fingerprint_ruleset_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "两次运行 SHA-256 一致=True",
+      "evidence": "045_validator/validation_results.json",
+      "name": "determinism_rerun_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "与基线共享 0 个，与改进实现共享 0 个哈希",
+      "evidence": "045_separation.json",
+      "name": "physical_separation_no_shared_hashes",
+      "passed": true
+    },
+    {
+      "detail": "禁用引用=[]，非标准库依赖=[]",
+      "evidence": "045_separation.json",
+      "name": "physical_separation_no_forbidden_refs",
+      "passed": true
+    },
+    {
+      "detail": "基线侧文件 11 个，改进侧文件 18 个",
+      "evidence": "045_separation.json",
+      "name": "physical_separation_both_sides_present",
+      "passed": true
+    },
+    {
+      "detail": "血缘来源 ['045_input', 'upstream_027']，上游 027 可用=True",
+      "evidence": "_result.json",
+      "name": "data_lineage_includes_input_and_upstream",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 105/105 通过",
+      "evidence": "045_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 045_validator 存在",
+      "evidence": "045_core_validator/outputs/045_validator",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 12",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 19 个，实际存在 19 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 35 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_027']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:51+00:00",
+  "metrics": {
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "045_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/045_input.json",
+        "rows": 1,
+        "sha256": "f9b378c6286a25d46d96624db11529d018a32b014c8e07939f6bd24672e6630a"
+      },
+      {
+        "name": "upstream_027",
+        "origin": "UPSTREAM_STEP_027",
+        "path": "027_metric_definition/outputs/027_metrics.md",
+        "rows": 1,
+        "sha256": "32566613721403b4718704acaa2e831813c9713c3897c807d9b7617cc048ba90"
+      }
+    ],
+    "detection_rate": 1.0,
+    "determinism_byte_identical": true,
+    "false_positive_rate": 0.0,
+    "index_file_count": 11,
+    "mode": "real",
+    "n_correct_cases": 5,
+    "n_error_cases": 11,
+    "n_false_positive": 0,
+    "n_missed": 0,
+    "n_rules": 13,
+    "ruleset_version": "1.0.0",
+    "self_test_passed": 105,
+    "self_test_total": 105,
+    "separation_status": "checked_no_overlap",
+    "shared_hash_total": 0,
+    "strict_all_raised": true,
+    "upstream_027_available": true
+  },
+  "mode": "real",
+  "note": "独立验证器在 045_validator/ 内由独立入口脚本真实运行；逐类错误输入真实抛错、正确输入通过、错误 100% 检出、正确 0 误报，物理分离经三目录文件哈希与模块依赖扫描证明。",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "core_validator",
+  "started_at": "2026-12-27T04:37:51+00:00",
+  "step": 45
+}

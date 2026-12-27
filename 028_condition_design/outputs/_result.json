@@ -1,0 +1,235 @@
+{
+  "acceptance_criteria": "至少含阴性/基线对照；每个条件说明排除什么混杂",
+  "artifacts": [
+    "028_conditions.json",
+    "028_condition_detail.json",
+    "028_conditions.csv",
+    "028_allocation.csv",
+    "028_allocation.jsonl",
+    "028_pairwise.csv",
+    "028_condition_graph.json",
+    "028_condition_graph.dot",
+    "028_condition_graph.svg",
+    "028_balance.json",
+    "028_metrics.json",
+    "028_verification.json",
+    "028_self_test.json",
+    "028_condition_report.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 028_conditions.json / 规格 028_conditions.json",
+      "evidence": "028_conditions.json",
+      "name": "main_artifact_name_matches_spec",
+      "passed": true
+    },
+    {
+      "detail": "主产物条件数 5 / 矩阵 5",
+      "evidence": "028_conditions.json",
+      "name": "main_payload_condition_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "对照条件数 2，阴性/基线齐全 True",
+      "evidence": "028_conditions.json",
+      "name": "negative_or_baseline_control_present",
+      "passed": true
+    },
+    {
+      "detail": "全部条件类型落在五种枚举内",
+      "evidence": "028_conditions.json",
+      "name": "all_condition_types_valid",
+      "passed": true
+    },
+    {
+      "detail": "出现的类型 ['ablation', 'baseline', 'negative_control', 'positive_control', 'treatment']",
+      "evidence": "028_conditions.json",
+      "name": "all_five_condition_types_present",
+      "passed": true
+    },
+    {
+      "detail": "每个条件至少一条混杂排除说明",
+      "evidence": "028_condition_detail.json",
+      "name": "every_condition_has_confounder_notes",
+      "passed": true
+    },
+    {
+      "detail": "未绑定说明 0 条，绑定层级 BOUND_TO_UPSTREAM_026",
+      "evidence": "028_conditions.json",
+      "name": "confounder_notes_all_bound",
+      "passed": true
+    },
+    {
+      "detail": "设计空间组合数 18 / 重算 18",
+      "evidence": "028_conditions.json",
+      "name": "factor_combination_count_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "条件因子组合键无重复（去重生效）",
+      "evidence": "028_conditions.json",
+      "name": "condition_combination_keys_unique",
+      "passed": true
+    },
+    {
+      "detail": "成对判定 10 / 期望 10",
+      "evidence": "028_pairwise.csv",
+      "name": "pairwise_pair_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "单因子可比对 5 组",
+      "evidence": "028_pairwise.csv",
+      "name": "comparable_pairs_are_single_factor",
+      "passed": true
+    },
+    {
+      "detail": "观测和 120 / 记录数 120 / 总数 120",
+      "evidence": "028_balance.json",
+      "name": "allocation_conservation_ok",
+      "passed": true
+    },
+    {
+      "detail": "固定种子复跑分配序列指纹一致",
+      "evidence": "028_balance.json",
+      "name": "allocation_reproducible_fixed_seed",
+      "passed": true
+    },
+    {
+      "detail": "卡方 0.0 / 容差达标 True",
+      "evidence": "028_balance.json",
+      "name": "allocation_balance_within_tolerance",
+      "passed": true
+    },
+    {
+      "detail": "节点 5 / 边 5",
+      "evidence": "028_condition_graph.json",
+      "name": "condition_graph_nodes_match",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 5 / 条件数 5",
+      "evidence": "028_conditions.csv",
+      "name": "conditions_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "SVG 关系图结构合法且节点数匹配",
+      "evidence": "028_condition_graph.svg",
+      "name": "svg_graph_wellformed",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 87/87 通过",
+      "evidence": "028_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "数据来源 RESEARCHER_INPUT",
+      "evidence": "028_conditions.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "error 级 schema 问题 0 条",
+      "evidence": "028_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "主产物 028_conditions.json 存在",
+      "evidence": "028_condition_design/outputs/028_conditions.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 14 个，实际存在 14 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_026', 'UPSTREAM_STEP_027']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:03+00:00",
+  "metrics": {
+    "adopted_conditions": 5,
+    "all_five_types": true,
+    "block_size": 10,
+    "chi_square": 0.0,
+    "comparable_count": 5,
+    "condition_count": 5,
+    "confounder_binding_level": "BOUND_TO_UPSTREAM_026",
+    "conservation_ok": true,
+    "control_count": 2,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "028_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/028_input.json",
+        "rows": 1,
+        "sha256": "850d2a74d5cbf441fb7492978dd18901fd9049264225630b7a00396dec1fe3be"
+      },
+      {
+        "name": "upstream_026",
+        "origin": "UPSTREAM_STEP_026",
+        "path": "026_operationalization/outputs/026_variables.json",
+        "rows": 1,
+        "sha256": "5792d978f105287f9beb9f577ee0a6b8513c6d0de453cce1e18adfbd2769fe10"
+      },
+      {
+        "name": "upstream_027",
+        "origin": "UPSTREAM_STEP_027",
+        "path": "027_metric_definition/outputs/027_metrics.md",
+        "rows": 1,
+        "sha256": "edb0e46935045bf4a49f7ee0a93d224415ea10943ef814e68df41623c9b845d9"
+      }
+    ],
+    "design_coverage": 0.2777777777777778,
+    "factor_count": 3,
+    "graph_edge_count": 5,
+    "graph_node_count": 5,
+    "max_abs_deviation": 0.0,
+    "mode": "real",
+    "observed_sum": 120,
+    "pair_count": 10,
+    "schema_error_count": 0,
+    "seed": 20261118,
+    "self_test_passed": 87,
+    "self_test_total": 87,
+    "stratum_count": 2,
+    "total_combinations": 18,
+    "total_sample_size": 120,
+    "upstream_026_status": "present",
+    "upstream_027_status": "present",
+    "within_tolerance": true
+  },
+  "mode": "real",
+  "note": "条件、因子、混杂说明、样本量、分层与权重均来自输入材料；程序只做结构化、全组合枚举、单因子可比性判定、确定性区组随机化与守恒/平衡复算，不代写研究判定，随机化方案不等于已入组",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "condition_design",
+  "started_at": "2026-12-27T05:01:03+00:00",
+  "step": 28
+}

@@ -1,0 +1,144 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "description": "步骤 057 baseline_full_run 的合成自检登记：完整评估集、基线参数、固定种子、环境快照登记、源码指纹登记、协议登记与 UTC 运行登记。本材料不是科研证据，仅用于验证全量运行/失败保留/时间戳与环境引用/确定性重跑的代码路径。",
+  "seed": 20261115,
+  "system_id": "baseline-token-prototype-v0",
+  "run_label": "baseline_full_run_selftest",
+  "parameters": {
+    "normalization": "nfkd_fold_lower",
+    "tie_break": "lexicographic_label",
+    "confidence_mode": "normalized_margin",
+    "jitter_amplitude": 0.05,
+    "max_input_chars": 4096,
+    "default_labels": ["relevant", "irrelevant", "partial"],
+    "label_profiles": {
+      "relevant": {
+        "gene": 2.0,
+        "expression": 1.5,
+        "cohort": 1.0,
+        "assay": 1.2,
+        "significant": 1.1
+      },
+      "irrelevant": {
+        "weather": 2.0,
+        "traffic": 1.8,
+        "sports": 1.3,
+        "menu": 1.0,
+        "forecast": 1.0
+      },
+      "partial": {
+        "limited": 1.5,
+        "unclear": 1.2,
+        "borderline": 1.0,
+        "cohort": 0.4,
+        "assay": 0.4
+      }
+    }
+  },
+  "evaluation_set": {
+    "set_id": "EVAL-057-SELFTEST-FULL",
+    "source": "synthetic_selftest_registry",
+    "sampling": "none_full_census",
+    "samples": [
+      {"sample_id": "S001", "input": "gene expression in cohort", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S002", "input": "weather forecast and traffic", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S003", "input": "limited evidence unclear", "expected_label": "partial", "group": "core"},
+      {"sample_id": "S004", "input": "assay significant gene", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S005", "input": "sports menu forecast", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S006", "input": "cohort assay borderline", "expected_label": "partial", "group": "borderline"},
+      {"sample_id": "S007", "input": "gene gene gene significant", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S008", "input": "traffic weather sports", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S009", "input": "unclear borderline limited", "expected_label": "partial", "group": "core"},
+      {"sample_id": "S010", "input": "expression cohort assay significant", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S011", "input": "menu forecast traffic", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S012", "input": "limited cohort gene", "expected_label": "partial", "group": "borderline"},
+      {"sample_id": "S013", "input": "expression significant", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S014", "input": "weather menu", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S015", "input": "unclear unclear borderline", "expected_label": "partial", "group": "core"},
+      {"sample_id": "S016", "input": "assay cohort gene expression", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S017", "input": "traffic sports forecast", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S018", "input": "limited unclear cohort", "expected_label": "partial", "group": "core"},
+      {"sample_id": "S019", "input": "significant gene expression", "expected_label": "relevant", "group": "core"},
+      {"sample_id": "S020", "input": "weather traffic menu sports", "expected_label": "irrelevant", "group": "core"},
+      {"sample_id": "S021", "input": "", "expected_label": "relevant", "group": "failure_probe"},
+      {"sample_id": "S022", "input": 12345, "expected_label": "relevant", "group": "failure_probe"},
+      {"sample_id": "S023", "input": "gene expression", "expected_label": "nonexistent_label", "group": "failure_probe"},
+      {"sample_id": "S024", "input": "gene assay", "expected_label": "relevant", "group": "failure_probe", "force_failure": true, "failure_reason": "注入的运行期异常：基线执行器在判定阶段被显式标记为失败"}
+    ]
+  },
+  "environment_registry": {
+    "registry_id": "ENVREG-057",
+    "snapshots": [
+      {
+        "snapshot_id": "ENV-057-CPU-01",
+        "python": "3.13.12",
+        "platform": "win32",
+        "blas": "none",
+        "locale": "C.UTF-8",
+        "captured_at_utc": "2026-11-15T08:00:00Z",
+        "config_sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9"
+      },
+      {
+        "snapshot_id": "ENV-057-CPU-02",
+        "python": "3.13.12",
+        "platform": "linux",
+        "blas": "openblas",
+        "locale": "C.UTF-8",
+        "captured_at_utc": "2026-11-15T08:05:00Z",
+        "config_sha256": "3a7d0b95e2c1f4806db73e5c90a1f2b4d6e8c0a3579b1d4e6f80a2c5b7d9e1f304"
+      }
+    ]
+  },
+  "source_fingerprints": [
+    {
+      "fingerprint_id": "SRC-057-BASELINE-01",
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "path": "057_baseline_full_run/s057_baseline_full_run.py",
+      "note": "基线执行器源码指纹登记项"
+    },
+    {
+      "fingerprint_id": "SRC-057-EVAL-01",
+      "sha256": "7d1f3a5b9c02e4681ad3f6b8c0e2a4d7f91b3c5e6082a4d7f90b1c3e5a7d9f2b4c",
+      "path": "selftest_inputs/057_input.json",
+      "note": "评估集登记指纹项"
+    }
+  ],
+  "protocol_registry": {
+    "registry_id": "PROREG-057",
+    "protocols": [
+      {
+        "protocol_id": "PROTO-057-FROZEN-01",
+        "status": "frozen",
+        "rounds": 1,
+        "retry_rule": "no_retry_keep_failure",
+        "seed_policy": "fixed_from_input",
+        "sampling_policy": "full_census_no_sampling",
+        "frozen_at_utc": "2026-11-14T23:00:00Z",
+        "relates_to_step": 56
+      },
+      {
+        "protocol_id": "PROTO-057-DRAFT-00",
+        "status": "superseded",
+        "rounds": 1,
+        "retry_rule": "unspecified",
+        "seed_policy": "unspecified",
+        "sampling_policy": "unspecified",
+        "frozen_at_utc": "2026-11-13T10:00:00Z",
+        "relates_to_step": 56
+      }
+    ]
+  },
+  "run_registry": {
+    "run_id": "RUN-057-SELFTEST-0001",
+    "started_at_utc": "2026-11-15T09:00:00Z",
+    "finished_at_utc": "2026-11-15T09:42:17Z",
+    "timezone": "UTC",
+    "clock_source": "input_run_registry_not_wallclock"
+  },
+  "references": {
+    "environment_snapshot_ref": "ENV-057-CPU-01",
+    "source_fingerprint_ref": "SRC-057-BASELINE-01",
+    "protocol_ref": "PROTO-057-FROZEN-01"
+  }
+}

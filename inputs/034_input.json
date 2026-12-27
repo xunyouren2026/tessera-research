@@ -1,0 +1,29 @@
+{
+  "synthetic": false,
+  "data_origin": "RESEARCHER_INPUT",
+  "notice": "诚信声明与数据血缘：本流水线由研究者（research_agent 代执行，非真人实验员／标注员）为本课题『手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响』构造，性质为端到端流程可行性演练／dry-run pilot，不是真实预实验。sample_records 是研究者录入的规划性演练数据：group 用 028 条件矩阵 C01-C05，value 为按 029 V04 口径规划的搭接剪切强度 tau(kPa) 数量级占位值，note 为规划性断口失效模式备注；均非真实试片观测、非真人标注结果。本演练仅验证多阶段流水线能按 DAG 拓扑序真实跑通、逐阶段日志能落盘、失败能被显式记录；全部日志与产物不构成真实实验证据、不得作为预实验结果引用。真实 pilot 须用 029 DS01 自建实验数据源的真实试片与真人标注后重跑。synthetic=false：本文件是研究者录入的规划性演练材料，不是 selftest_inputs 中情感分类的合成自检语料，也不得按合成材料对待。上游血缘一律引用本课题真实编号：033 断口失效模式标注手册 v2（四标签 cohesive/interfacial/mixed/substrate_failure，v1 1.0.0→v2 2.0.0，消除 032 的内聚／界面／混合边界歧义）；029 数据源设计（DS01 自建实验，9 字段↔9 变量一一对应，主变量 V04=搭接剪切粘接强度 kPa）；028 条件设计（5 条件 C01-C05，seed=20261118）；030 功效分析（d=0.5 规划假设 n=64/组，028 的 24 例/条件功效不足）；027 预注册冻结（M01=tau_homo/tau_rac）；026 变量操作化。诚信披露：007 产物实际主题为检索增强／RAG 事实性错误率，与本课题无关，一律引用 021-032 真实编号，不冒充 007；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认／审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批；032 演练矩阵 kappa 不构成真实评分者间信度证据，真实 kappa 须两名真人对真实试片独立标注后重测。实现边界：annotate 阶段由程序按观测值确定性三分位分箱并计算哈希前缀标签，并非真人按 033 v2 四标签显微判读；四标签规划判读只作为 note 字段留痕，真实四标签判读须真人依 033 v2 手册完成。校验设计：config.json 的 pilot_allowed_groups 已注册为 028 的 C01-C05，使合规演练样本按条件枚举校验；另故意录入 1 条不合规样本（record_id 重复且 value 非数值），用于触发 validate 阶段显式失败记录，失败绝不静默吞掉。",
+  "pilot_id": "PILOT-034-DRYRUN-20261118",
+  "seed": 20261118,
+  "method_note": "端到端流程可行性演练（dry-run pilot）：六阶段 DAG 按拓扑序 load→validate→(structure∥annotate)→review→aggregate 真实执行；样本为研究者录入的规划性演练材料（10 条合规 + 1 条故意不合规）。validate 阶段对重复编号与非数值 value 显式抛错并登记失败明细，下游阶段基于降级输出继续执行，验证链路端到端跑通且失败不静默。value 仅按 029 V04（kPa，0-500）口径规划数量级，非真实试片测量值。",
+  "pipeline": [
+    {"stage_id": "load", "label": "装载演练样本（断口失效判读候选集）", "kind": "io", "depends_on": []},
+    {"stage_id": "validate", "label": "校验（编号唯一／数值性／条件枚举 C01-C05）", "kind": "check", "depends_on": ["load"]},
+    {"stage_id": "structure", "label": "结构化映射（029 九字段↔九变量，V04 tau 为主变量）", "kind": "transform", "depends_on": ["validate"]},
+    {"stage_id": "annotate", "label": "标注（033 v2 四标签规划判读占位＋确定性分箱）", "kind": "transform", "depends_on": ["validate"]},
+    {"stage_id": "review", "label": "复核（标注与 tau 对应一致性复算）", "kind": "check", "depends_on": ["structure", "annotate"]},
+    {"stage_id": "aggregate", "label": "汇总（按 C01-C05 条件汇总 tau）", "kind": "reduce", "depends_on": ["review"]}
+  ],
+  "sample_records": [
+    {"record_id": "C01-01", "group": "C01", "value": 92.4, "note": "规划演练：C01 rac_low_neg 阴性参照；预计界面失效 interfacial_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C01-02", "group": "C01", "value": 88.7, "note": "规划演练：C01 rac_low_neg 阴性参照；预计界面失效 interfacial_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C02-01", "group": "C02", "value": 151.3, "note": "规划演练：C02 homo_low_baseline 手性基线；预计混合失效 mixed_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C02-02", "group": "C02", "value": 146.8, "note": "规划演练：C02 homo_low_baseline 手性基线；预计混合失效 mixed_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C03-01", "group": "C03", "value": 248.6, "note": "规划演练：C03 homo_high_treatment 主处理；预计内聚失效 cohesive_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C03-02", "group": "C03", "value": 255.1, "note": "规划演练：C03 homo_high_treatment 主处理；预计内聚失效 cohesive_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C04-01", "group": "C04", "value": 168.2, "note": "规划演练：C04 homo_high_deg90_ablation 取向消融；预计混合失效 mixed_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C04-02", "group": "C04", "value": 161.9, "note": "规划演练：C04 homo_high_deg90_ablation 取向消融；预计界面失效 interfacial_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C05-01", "group": "C05", "value": 272.5, "note": "规划演练：C05 homo_high_deg45_pos 阳性参照；预计内聚失效 cohesive_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C05-02", "group": "C05", "value": 266.3, "note": "规划演练：C05 homo_high_deg45_pos 阳性参照；预计基材失效 substrate_failure（规划判读，非真人标注，非真实试片）"},
+    {"record_id": "C05-01", "group": "C05", "value": "未量化", "note": "故意不合规演练样本：record_id 与 C05-01 重复且 value 非数值，用于触发 validate 阶段显式失败记录（非真实试片，非真人标注；失败不静默吞掉）"}
+  ]
+}

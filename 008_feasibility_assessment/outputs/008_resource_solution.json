@@ -1,0 +1,143 @@
+{
+  "capacities": {
+    "budget_k": 60.0,
+    "gpu_hours": 480.0,
+    "person_months": 12.0,
+    "storage_tb": 8.0
+  },
+  "exact_solution": {
+    "capacities": {
+      "budget_k": 60.0,
+      "gpu_hours": 480.0,
+      "person_months": 12.0,
+      "storage_tb": 8.0
+    },
+    "consumption": {
+      "budget_k": 50.0,
+      "gpu_hours": 400.0,
+      "person_months": 12.0,
+      "storage_tb": 7.0
+    },
+    "feasible": true,
+    "gap": 8.333333,
+    "method": "exact_subset_enumeration",
+    "selected_ids": [
+      "T1",
+      "T2",
+      "T3",
+      "T5",
+      "T7"
+    ],
+    "task_count": 5,
+    "total_value": 185.0,
+    "upper_bound": 193.333333
+  },
+  "exact_verified": true,
+  "greedy_solution": {
+    "capacities": {
+      "budget_k": 60.0,
+      "gpu_hours": 480.0,
+      "person_months": 12.0,
+      "storage_tb": 8.0
+    },
+    "consumption": {
+      "budget_k": 50.0,
+      "gpu_hours": 400.0,
+      "person_months": 12.0,
+      "storage_tb": 7.0
+    },
+    "feasible": true,
+    "gap": 8.333333,
+    "method": "greedy_ratio",
+    "selected_ids": [
+      "T2",
+      "T5",
+      "T7",
+      "T1",
+      "T3"
+    ],
+    "task_count": 5,
+    "total_value": 185.0,
+    "upper_bound": 193.333333
+  },
+  "tasks": [
+    {
+      "consumption": {
+        "budget_k": 15.0,
+        "gpu_hours": 120.0,
+        "person_months": 3.0,
+        "storage_tb": 2.0
+      },
+      "label": "主实验全量训练",
+      "task_id": "T1",
+      "value": 50.0
+    },
+    {
+      "consumption": {
+        "budget_k": 12.0,
+        "gpu_hours": 100.0,
+        "person_months": 2.0,
+        "storage_tb": 1.0
+      },
+      "label": "基线系统复现",
+      "task_id": "T2",
+      "value": 45.0
+    },
+    {
+      "consumption": {
+        "budget_k": 10.0,
+        "gpu_hours": 80.0,
+        "person_months": 4.0,
+        "storage_tb": 2.0
+      },
+      "label": "消融实验组",
+      "task_id": "T3",
+      "value": 40.0
+    },
+    {
+      "consumption": {
+        "budget_k": 18.0,
+        "gpu_hours": 150.0,
+        "person_months": 3.0,
+        "storage_tb": 3.0
+      },
+      "label": "扩展数据集评测",
+      "task_id": "T4",
+      "value": 35.0
+    },
+    {
+      "consumption": {
+        "budget_k": 8.0,
+        "gpu_hours": 60.0,
+        "person_months": 2.0,
+        "storage_tb": 1.0
+      },
+      "label": "敏感性分析",
+      "task_id": "T5",
+      "value": 30.0
+    },
+    {
+      "consumption": {
+        "budget_k": 9.0,
+        "gpu_hours": 90.0,
+        "person_months": 2.0,
+        "storage_tb": 1.0
+      },
+      "label": "失败案例库构建",
+      "task_id": "T6",
+      "value": 25.0
+    },
+    {
+      "consumption": {
+        "budget_k": 5.0,
+        "gpu_hours": 40.0,
+        "person_months": 1.0,
+        "storage_tb": 1.0
+      },
+      "label": "环境快照与备份",
+      "task_id": "T7",
+      "value": 20.0
+    }
+  ],
+  "upper_bound": 193.333333
+}

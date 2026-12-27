@@ -1,0 +1,774 @@
+{
+  "cases": [
+    {
+      "actual": "index_building",
+      "expected": "index_building",
+      "name": "spec_num_slug",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "043_index",
+      "expected": "043_index",
+      "name": "artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "self_test_notice",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode_accent",
+      "passed": true
+    },
+    {
+      "actual": "hello",
+      "expected": "hello",
+      "name": "normalize_term_basic",
+      "passed": true
+    },
+    {
+      "actual": "bm25",
+      "expected": "bm25",
+      "name": "normalize_term_punct",
+      "passed": true
+    },
+    {
+      "actual": "倒排",
+      "expected": "倒排",
+      "name": "normalize_term_keeps_cjk",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_cjk_char_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_cjk_char_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_stopword_the",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_stopword_index",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tokenize_no_stopwords",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_inverted",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "tokenize_positions_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        "倒",
+        "排",
+        "索",
+        "引"
+      ],
+      "expected": [
+        "倒",
+        "排",
+        "索",
+        "引"
+      ],
+      "name": "tokenize_cjk_char_split",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "doc_postings_quick_tf",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doc_postings_positions_sorted",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "doc_postings_repeated_tf",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "name": "doc_postings_repeated_positions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "token_positions_tf_equals_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "inverted_df_quick",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "inverted_cf_quick",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_a",
+        "d_b"
+      ],
+      "expected": [
+        "d_a",
+        "d_b"
+      ],
+      "name": "inverted_postings_sorted",
+      "passed": true
+    },
+    {
+      "actual": [
+        "blue",
+        "brown",
+        "dog",
+        "fox",
+        "lazy",
+        "quick"
+      ],
+      "expected": [
+        "blue",
+        "brown",
+        "dog",
+        "fox",
+        "lazy",
+        "quick"
+      ],
+      "name": "inverted_terms_sorted",
+      "passed": true
+    },
+    {
+      "actual": [
+        3,
+        3,
+        2
+      ],
+      "expected": [
+        3,
+        3,
+        2
+      ],
+      "name": "doc_lengths",
+      "passed": true
+    },
+    {
+      "actual": 2.6666666666666665,
+      "expected": 2.6666666666666665,
+      "name": "avgdl_fraction",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_a",
+        "d_b",
+        "d_c"
+      ],
+      "expected": [
+        "d_a",
+        "d_b",
+        "d_c"
+      ],
+      "name": "doc_stats_sorted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "statistics_conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "statistics_tf_equals_positions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "statistics_postings_equals_unique",
+      "passed": true
+    },
+    {
+      "actual": 0.47000362924573563,
+      "expected": 0.47000362924573563,
+      "name": "idf_lucene_df2",
+      "passed": true
+    },
+    {
+      "actual": 0.9808292530117263,
+      "expected": 0.9808292530117263,
+      "name": "idf_lucene_df1",
+      "passed": true
+    },
+    {
+      "actual": 1.3862943611198906,
+      "expected": 1.3862943611198906,
+      "name": "idf_none_df1",
+      "passed": true
+    },
+    {
+      "actual": 0.9808292530117262,
+      "expected": 0.9808292530117262,
+      "name": "idf_robertson",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "idf_unknown_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "idf_table_all_positive",
+      "passed": true
+    },
+    {
+      "actual": 0.4449738501734775,
+      "expected": 0.4449738501734775,
+      "name": "bm25_component_formula",
+      "passed": true
+    },
+    {
+      "actual": 0.4449738501734775,
+      "expected": 0.4449738501734775,
+      "name": "bm25_component_matches_ref",
+      "passed": true
+    },
+    {
+      "actual": 0.4449738501734775,
+      "expected": 0.4449738501734775,
+      "name": "bm25_score_single_term",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "bm25_score_absent_term",
+      "passed": true
+    },
+    {
+      "actual": 0.889947700346955,
+      "expected": 0.889947700346955,
+      "name": "bm25_score_two_terms",
+      "passed": true
+    },
+    {
+      "actual": [
+        "TERM",
+        "AND",
+        "TERM"
+      ],
+      "expected": [
+        "TERM",
+        "AND",
+        "TERM"
+      ],
+      "name": "lex_and_kinds",
+      "passed": true
+    },
+    {
+      "actual": [
+        "TERM",
+        "OR",
+        "TERM",
+        "NOT",
+        "TERM"
+      ],
+      "expected": [
+        "TERM",
+        "OR",
+        "TERM",
+        "NOT",
+        "TERM"
+      ],
+      "name": "lex_case_insensitive",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LP",
+        "TERM",
+        "OR",
+        "TERM",
+        "RP"
+      ],
+      "expected": [
+        "LP",
+        "TERM",
+        "OR",
+        "TERM",
+        "RP"
+      ],
+      "name": "lex_parens",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "TERM",
+          "fulltext"
+        ]
+      ],
+      "expected": [
+        [
+          "TERM",
+          "fulltext"
+        ]
+      ],
+      "name": "lex_quoted_phrase",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "TERM",
+          "bm25"
+        ]
+      ],
+      "expected": [
+        [
+          "TERM",
+          "bm25"
+        ]
+      ],
+      "name": "lex_normalizes_term",
+      "passed": true
+    },
+    {
+      "actual": [
+        "TERM",
+        "fox"
+      ],
+      "expected": [
+        "TERM",
+        "fox"
+      ],
+      "name": "ast_single_term",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "ast_and",
+      "passed": true
+    },
+    {
+      "actual": "OR",
+      "expected": "OR",
+      "name": "ast_precedence_or_root",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "ast_precedence_and_child",
+      "passed": true
+    },
+    {
+      "actual": "NOT",
+      "expected": "NOT",
+      "name": "ast_not_child",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "ast_paren_root",
+      "passed": true
+    },
+    {
+      "actual": [
+        "AND",
+        [
+          "OR",
+          [
+            "TERM",
+            "a"
+          ],
+          [
+            "TERM",
+            "b"
+          ]
+        ],
+        [
+          "TERM",
+          "c"
+        ]
+      ],
+      "expected": [
+        "AND",
+        [
+          "OR",
+          [
+            "TERM",
+            "a"
+          ],
+          [
+            "TERM",
+            "b"
+          ]
+        ],
+        [
+          "TERM",
+          "c"
+        ]
+      ],
+      "name": "ast_dict_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_unmatched_paren_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "index"
+      ],
+      "expected": [
+        "index"
+      ],
+      "name": "collect_positive",
+      "passed": true
+    },
+    {
+      "actual": [
+        "boolean"
+      ],
+      "expected": [
+        "boolean"
+      ],
+      "name": "collect_negative",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_a",
+        "d_b"
+      ],
+      "expected": [
+        "d_a",
+        "d_b"
+      ],
+      "name": "eval_and",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_a",
+        "d_c"
+      ],
+      "expected": [
+        "d_a",
+        "d_c"
+      ],
+      "name": "eval_or",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_b"
+      ],
+      "expected": [
+        "d_b"
+      ],
+      "name": "eval_not",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_a",
+        "d_b",
+        "d_c"
+      ],
+      "expected": [
+        "d_a",
+        "d_b",
+        "d_c"
+      ],
+      "name": "rank_tie_break_by_id",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d_b",
+        "d_c",
+        "d_a"
+      ],
+      "expected": [
+        "d_b",
+        "d_c",
+        "d_a"
+      ],
+      "name": "rank_score_desc",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "name": "rank_rank_numbers",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_all_present",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "coverage_none_present",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_empty_terms",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "execute_candidate_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "execute_expected_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "execute_top_ranked_positive",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "execute_coverage",
+      "passed": true
+    },
+    {
+      "actual": [
+        "AND",
+        "TERM"
+      ],
+      "expected": [
+        "AND",
+        "TERM"
+      ],
+      "name": "execute_ast_ops",
+      "passed": true
+    },
+    {
+      "actual": "76a79e27f672dccc0accc2cb8d2cabb48dff0f9405b355395e390d3af944f180",
+      "expected": "76a79e27f672dccc0accc2cb8d2cabb48dff0f9405b355395e390d3af944f180",
+      "name": "canonical_bytes_deterministic",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "sha256_hex_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_hex_is_hex",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rebuild_same_order_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rebuild_shuffled_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rebuild_all_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rebuild_hashes_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "corpus_sha256_order_sensitive",
+      "passed": true
+    },
+    {
+      "actual": "e5e717d59e3788ab3287f5e3f812ace43426a9621d53a28d51a9f52ba5789f61",
+      "expected": "e5e717d59e3788ab3287f5e3f812ace43426a9621d53a28d51a9f52ba5789f61",
+      "name": "corpus_sha256_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_sha256_is_hex",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_document",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_posting",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_postings_list",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_doc_stats",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_sampled_query",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_build_params",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_query_outcome",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "sampled_outcome_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "sampled_hit_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sampled_at_least_one_hit",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "sampled_probe_no_candidates",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "reconstruct_term_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "reconstruct_df_quick",
+      "passed": true
+    }
+  ],
+  "passed": 95,
+  "total": 95
+}

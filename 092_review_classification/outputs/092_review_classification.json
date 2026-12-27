@@ -1,0 +1,426 @@
+{
+  "category_labels": {
+    "disagree": "不同意",
+    "discuss": "可讨论",
+    "must_fix": "必须改"
+  },
+  "category_order": [
+    "must_fix",
+    "discuss",
+    "disagree"
+  ],
+  "classification_table": [
+    {
+      "action_complete": true,
+      "action_required": true,
+      "advisor": "synthetic-advisor",
+      "advisor_decision": "confirmed",
+      "advisor_decision_label": "导师已确认",
+      "category": "must_fix",
+      "category_label": "必须改",
+      "comment_id": "C-01",
+      "confirmed_at": "2026-01-06T10:00:00+00:00",
+      "evidence_complete": false,
+      "evidence_ids": [],
+      "evidence_required": false,
+      "issue_codes": [],
+      "priority_rank": 1,
+      "priority_score": 194,
+      "rationale": "合成理由一：缺少对照条件会改变结论的适用范围。",
+      "rationale_length": 23,
+      "resolved_evidence_ids": [],
+      "reviewer_category": "must_fix",
+      "sections": [
+        "3.1",
+        "3.2"
+      ],
+      "severity": "critical",
+      "severity_label": "致命",
+      "status": "confirmed",
+      "status_label": "分类已闭环（导师已确认）",
+      "unknown_evidence_ids": []
+    },
+    {
+      "action_complete": true,
+      "action_required": true,
+      "advisor": "synthetic-advisor",
+      "advisor_decision": "confirmed",
+      "advisor_decision_label": "导师已确认",
+      "category": "must_fix",
+      "category_label": "必须改",
+      "comment_id": "C-02",
+      "confirmed_at": "2026-01-06T10:05:00+00:00",
+      "evidence_complete": false,
+      "evidence_ids": [],
+      "evidence_required": false,
+      "issue_codes": [],
+      "priority_rank": 2,
+      "priority_score": 152,
+      "rationale": "合成理由二：读数与脚本不一致，必须先核对。",
+      "rationale_length": 21,
+      "resolved_evidence_ids": [],
+      "reviewer_category": "",
+      "sections": [
+        "4.1"
+      ],
+      "severity": "high",
+      "severity_label": "高",
+      "status": "confirmed",
+      "status_label": "分类已闭环（导师已确认）",
+      "unknown_evidence_ids": []
+    },
+    {
+      "action_complete": false,
+      "action_required": false,
+      "advisor": "synthetic-advisor",
+      "advisor_decision": "confirmed",
+      "advisor_decision_label": "导师已确认",
+      "category": "discuss",
+      "category_label": "可讨论",
+      "comment_id": "C-03",
+      "confirmed_at": "2026-01-06T10:10:00+00:00",
+      "evidence_complete": false,
+      "evidence_ids": [],
+      "evidence_required": false,
+      "issue_codes": [],
+      "priority_rank": 3,
+      "priority_score": 102,
+      "rationale": "合成理由三：边界说明可在讨论部分展开。",
+      "rationale_length": 19,
+      "resolved_evidence_ids": [],
+      "reviewer_category": "discuss",
+      "sections": [
+        "5.1"
+      ],
+      "severity": "medium",
+      "severity_label": "中",
+      "status": "confirmed",
+      "status_label": "分类已闭环（导师已确认）",
+      "unknown_evidence_ids": []
+    },
+    {
+      "action_complete": false,
+      "action_required": false,
+      "advisor": "synthetic-advisor",
+      "advisor_decision": "confirmed",
+      "advisor_decision_label": "导师已确认",
+      "category": "disagree",
+      "category_label": "不同意",
+      "comment_id": "C-04",
+      "confirmed_at": "2026-01-06T10:15:00+00:00",
+      "evidence_complete": true,
+      "evidence_ids": [
+        "EV-03",
+        "EV-01"
+      ],
+      "evidence_required": true,
+      "issue_codes": [],
+      "priority_rank": 4,
+      "priority_score": 142,
+      "rationale": "合成理由四：外推超出已覆盖的条件组合。",
+      "rationale_length": 19,
+      "resolved_evidence_ids": [
+        "EV-03",
+        "EV-01"
+      ],
+      "reviewer_category": "disagree",
+      "sections": [
+        "5.2"
+      ],
+      "severity": "high",
+      "severity_label": "高",
+      "status": "confirmed",
+      "status_label": "分类已闭环（导师已确认）",
+      "unknown_evidence_ids": []
+    },
+    {
+      "action_complete": false,
+      "action_required": false,
+      "advisor": "synthetic-advisor",
+      "advisor_decision": "confirmed",
+      "advisor_decision_label": "导师已确认",
+      "category": "discuss",
+      "category_label": "可讨论",
+      "comment_id": "C-05",
+      "confirmed_at": "2026-01-06T10:20:00+00:00",
+      "evidence_complete": false,
+      "evidence_ids": [],
+      "evidence_required": false,
+      "issue_codes": [],
+      "priority_rank": 5,
+      "priority_score": 62,
+      "rationale": "合成理由五：校正口径的选择可以补充说明。",
+      "rationale_length": 20,
+      "resolved_evidence_ids": [],
+      "reviewer_category": "",
+      "sections": [
+        "4.2"
+      ],
+      "severity": "low",
+      "severity_label": "低",
+      "status": "confirmed",
+      "status_label": "分类已闭环（导师已确认）",
+      "unknown_evidence_ids": []
+    },
+    {
+      "action_complete": true,
+      "action_required": true,
+      "advisor": "synthetic-advisor",
+      "advisor_decision": "pending",
+      "advisor_decision_label": "待导师确认",
+      "category": "must_fix",
+      "category_label": "必须改",
+      "comment_id": "C-06",
+      "confirmed_at": "2026-01-06T10:25:00+00:00",
+      "evidence_complete": false,
+      "evidence_ids": [],
+      "evidence_required": false,
+      "issue_codes": [
+        "ADVISOR_CONFIRMATION_PENDING"
+      ],
+      "priority_rank": 6,
+      "priority_score": 112,
+      "rationale": "合成理由六：正文与附录编号不一致需先对齐。",
+      "rationale_length": 21,
+      "resolved_evidence_ids": [],
+      "reviewer_category": "",
+      "sections": [
+        "6.1"
+      ],
+      "severity": "medium",
+      "severity_label": "中",
+      "status": "pending_advisor",
+      "status_label": "分类待导师确认",
+      "unknown_evidence_ids": []
+    }
+  ],
+  "comment_status_labels": {
+    "confirmed": "分类已闭环（导师已确认）",
+    "multi_classified": "多分类（同一意见有多个互异分类）",
+    "pending_advisor": "分类待导师确认",
+    "rejected_by_advisor": "导师否决该分类",
+    "revision_requested": "导师要求修改分类",
+    "unclassified": "未分类"
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "disclaimers": [
+    "本程序只核验「每条意见是否恰好落入三类之一」「不同意项是否备齐证据链」「必须改项是否写出可执行修改要求」以及「导师确认状态是否如实记录」；分类判断与确认结论由作者与导师本人作出，程序不代为裁决。",
+    "分类值与确认结论均来自录入材料，程序不代替作者或导师判断。",
+    "证据链只核验编号是否已登记且确实存在，不核验证据内容是否成立。",
+    "缺导师确认记录一律记为待确认，程序不自动通过、不代为签字。",
+    "上游 087 / 091 不可用时如实标注，不以任何方式推断其内容。",
+    "自检产物携带 SYNTHETIC 声明，不是科研证据。"
+  ],
+  "fingerprint": "1185dcd1a0f0926ac5a0e4f8d11d3566b372e3ac29d32d8947a14aa7ad22ab47",
+  "gate": {
+    "blocking_reasons": [
+      "1 条意见尚未获得导师确认"
+    ],
+    "confirmed_comment_ids": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05"
+    ],
+    "multi_classified_comment_ids": [],
+    "pending_comment_ids": [
+      "C-06"
+    ],
+    "rejected_comment_ids": [],
+    "revision_requested_comment_ids": [],
+    "state": "pending_advisor_confirmation",
+    "unclassified_comment_ids": []
+  },
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "human_review_tag": "HUMAN-REVIEW-REQUIRED: CLASSIFICATION IS CONFIRMED BY THE SUPERVISOR, NOT BY THE PROGRAM",
+  "issues": [
+    {
+      "category": "must_fix",
+      "code": "ADVISOR_CONFIRMATION_PENDING",
+      "comment_id": "C-06",
+      "detail": "导师尚未给出确认结论",
+      "severity": "blocking"
+    },
+    {
+      "category": "",
+      "code": "EVIDENCE_NOT_REFERENCED",
+      "comment_id": "",
+      "detail": "证据 EV-02 已登记但未被任何不同意项引用",
+      "severity": "warning"
+    },
+    {
+      "category": "",
+      "code": "EVIDENCE_NOT_REFERENCED",
+      "comment_id": "",
+      "detail": "证据 EV-04 已登记但未被任何不同意项引用",
+      "severity": "warning"
+    }
+  ],
+  "ledger": [
+    {
+      "action_sha256": "4df893b7ad9e5f5d729889c538bffcab2206485ff8d6c13c6ff708e93d5f8a27",
+      "category": "must_fix",
+      "comment_id": "C-01",
+      "entry_hash": "a43a59b0be0dfdb5f0bc61885210e1ba241da7ba520a60e294ea6e4e88e1313f",
+      "evidence_ids": "",
+      "prev_hash": "",
+      "rationale_sha256": "cb05592da46addf53ce49449b4262a1a17014da7ff2d35d908a64a51434bfe61",
+      "seq": 1
+    },
+    {
+      "action_sha256": "4372df8d0d979682e1426b14cd5e1224fa3dd0bafc6ab1c2e42db58bb25daf72",
+      "category": "must_fix",
+      "comment_id": "C-02",
+      "entry_hash": "00b9186267b6d27d775f5967f3406e18b606f75188fc88c4b65072abff404989",
+      "evidence_ids": "",
+      "prev_hash": "a43a59b0be0dfdb5f0bc61885210e1ba241da7ba520a60e294ea6e4e88e1313f",
+      "rationale_sha256": "00470f3bb2cfa0a7677fd9cb468711d33f29e5b9bf88e0157a53415acbeeebf4",
+      "seq": 2
+    },
+    {
+      "action_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "discuss",
+      "comment_id": "C-03",
+      "entry_hash": "3812c10046f058a82d11afb2d243e89776945e5cba134fc20118798e618fe83a",
+      "evidence_ids": "",
+      "prev_hash": "00b9186267b6d27d775f5967f3406e18b606f75188fc88c4b65072abff404989",
+      "rationale_sha256": "5b78016429d1613c58079a8b4de1d9b85adc6d6cf657e06782f907a0a2e31670",
+      "seq": 3
+    },
+    {
+      "action_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "disagree",
+      "comment_id": "C-04",
+      "entry_hash": "e0bfd32c2b79b45099583186088bb0c8ad35e8ed0e7a0877b7dbee0ed999b707",
+      "evidence_ids": "EV-03; EV-01",
+      "prev_hash": "3812c10046f058a82d11afb2d243e89776945e5cba134fc20118798e618fe83a",
+      "rationale_sha256": "00e27d6f80266c013ff0125cab6a62d99e76455985adb26a5dc3c5cd0a1c7a67",
+      "seq": 4
+    },
+    {
+      "action_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "discuss",
+      "comment_id": "C-05",
+      "entry_hash": "0d6b0a5bd65632075b26d3918b91b4ca68a4c7bb85dbc8fc9acd44bc2f7eab17",
+      "evidence_ids": "",
+      "prev_hash": "e0bfd32c2b79b45099583186088bb0c8ad35e8ed0e7a0877b7dbee0ed999b707",
+      "rationale_sha256": "1be16382d1fc83a9ece63508d3b6a414f3d492b2a6afca6934e230a637635308",
+      "seq": 5
+    },
+    {
+      "action_sha256": "4251ba4eb79e563bd64cc56fc15e2d5d0779a1f1230fa62232892c496855f7b0",
+      "category": "must_fix",
+      "comment_id": "C-06",
+      "entry_hash": "ea31b14081bdc9a001473e8bd990c91a728c69dbea64a1b54b46b968e312493f",
+      "evidence_ids": "",
+      "prev_hash": "0d6b0a5bd65632075b26d3918b91b4ca68a4c7bb85dbc8fc9acd44bc2f7eab17",
+      "rationale_sha256": "7dd0ac1f6eac573274a348aa94d543d826cc5f4985b5d49c1562d3c084cb15a7",
+      "seq": 6
+    }
+  ],
+  "ledger_check": {
+    "head": "ea31b14081bdc9a001473e8bd990c91a728c69dbea64a1b54b46b968e312493f",
+    "length": 6,
+    "mismatches": [],
+    "ok": true
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "review_id": "SYN-ROUND-1",
+  "slug": "review_classification",
+  "spec_acceptance": "每条意见三类之一；不同意项准备证据链；分类结果经导师确认",
+  "spec_duty": "收到审稿意见，分类：必须改/可讨论/不同意",
+  "spec_inputs": "审稿意见",
+  "spec_outputs": "意见分类表",
+  "spec_rk": "I4",
+  "step": 92,
+  "submission_ref": "SYN-SUB-0042",
+  "summary": {
+    "advisor_confirmation_ratio": 0.833333,
+    "advisor_confirmed_total": 5,
+    "advisor_total": 2,
+    "agreement_pair_total": 3,
+    "blocking_issue_total": 1,
+    "category_counts": {
+      "disagree": 1,
+      "discuss": 2,
+      "must_fix": 3
+    },
+    "category_ratios": {
+      "disagree": 0.166667,
+      "discuss": 0.333333,
+      "must_fix": 0.5
+    },
+    "classification_coverage_ratio": 1.0,
+    "classified_total": 6,
+    "closed_total": 5,
+    "closure_interval_center": 0.703219,
+    "closure_interval_lower": 0.436491,
+    "closure_interval_upper": 0.969947,
+    "closure_ratio": 0.833333,
+    "comment_total": 6,
+    "concentration_index": 0.388889,
+    "confirmation_total": 6,
+    "decision_total": 6,
+    "disagree_evidence_complete_ratio": 1.0,
+    "disagree_evidence_complete_total": 1,
+    "disagree_total": 1,
+    "entropy": 1.011404,
+    "evidence_total": 4,
+    "must_fix_action_complete_ratio": 1.0,
+    "must_fix_action_complete_total": 3,
+    "must_fix_total": 3,
+    "priority_order": [
+      "C-01",
+      "C-02",
+      "C-04",
+      "C-06",
+      "C-03",
+      "C-05"
+    ],
+    "reviewer_category_kappa": 1.0,
+    "unclassified_total": 0,
+    "warning_issue_total": 2
+  },
+  "synthetic": true,
+  "upstream": {
+    "cross_check": {
+      "comment_total": 6,
+      "counts_compared": true,
+      "detail": "已按上游产物可用性与本步意见数登记对照口径",
+      "qa_bank_available": true,
+      "qa_bank_heading_total": 20,
+      "revision_available": true,
+      "revision_heading_total": 24,
+      "verifiable": true
+    },
+    "upstream_087": {
+      "artifact": "087_revision_log.md",
+      "available": true,
+      "byte_length": 15601,
+      "detail": "按字符计 9827 个字符；标题行 23 处",
+      "heading_total": 24,
+      "label": "087 修订记录",
+      "path": "087_revision_by_review/outputs/087_revision_log.md",
+      "reason": "",
+      "sha256": "c151461e93c0c8281b5a585c65d93cd9ecfbaccb5a2e82cb8f2d90b8a2a54f33",
+      "size_bytes": 15601,
+      "step": 87
+    },
+    "upstream_091": {
+      "artifact": "091_qa_bank.md",
+      "available": true,
+      "byte_length": 10272,
+      "detail": "按字符计 5246 个字符；标题行 19 处",
+      "heading_total": 20,
+      "label": "091 答辩题库",
+      "path": "091_defense_prep_v1/outputs/091_qa_bank.md",
+      "reason": "",
+      "sha256": "ada715b7738d5b4ed656faac23f0aff5e3ddeb284b90f8bc94f92abc6b4ce963",
+      "size_bytes": 10272,
+      "step": 91
+    }
+  },
+  "upstream_tag": "UPSTREAM-AVAILABILITY-RECORDED: MISSING UPSTREAM IS REPORTED AS UNAVAILABLE, NEVER SUBSTITUTED",
+  "venue": "SYN-VENUE"
+}

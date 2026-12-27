@@ -1,0 +1,262 @@
+{
+  "project_title": "手性比例与加载方向对胶黏剂粘接强度的调控",
+  "reference_date": "2026-11-17",
+  "synthetic": false,
+  "upstream_bindings": [
+    "006 主问题：ee 0%-100% 9 个等距水平 × 双加载几何，结局为界面粘接强度（kPa）与 g_abs",
+    "007 假设：H1 强度-ee 非单调（two-sided）、H2 方向比偏离 1（two-sided）、H3 g_abs 与强度正关联（one-sided greater）",
+    "007 功效：每组 16 / 12 / 18 个平行样（α=0.05，power=0.8）"
+  ],
+  "dimensions": {
+    "data": {
+      "weight": 0.35,
+      "indicators": [
+        {
+          "key": "D1_fulltext_ratio",
+          "label": "关键文献可获全文比例（004 的 12 篇中拿到开放全文的篇数占比）",
+          "raw_value": 0.25,
+          "benchmark": 0.6,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.4
+        },
+        {
+          "key": "D2_pilot_completeness",
+          "label": "预实验条目完成比例（夹具对中、固化窗口、CD 重复性、膜厚控制、基材活化共 5 项）",
+          "raw_value": 0.6,
+          "benchmark": 0.8,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.3
+        },
+        {
+          "key": "D3_instrument_data_yield",
+          "label": "仪器单次测量有效数据产出率（剔除失效试片后）",
+          "raw_value": 0.85,
+          "benchmark": 0.9,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.3
+        }
+      ]
+    },
+    "compute": {
+      "weight": 0.15,
+      "indicators": [
+        {
+          "key": "C1_cpu_hours",
+          "label": "统计分析可用机时（小时/月，含混合效应模型自助法重采样）",
+          "raw_value": 120,
+          "benchmark": 80,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.5
+        },
+        {
+          "key": "C2_software_coverage",
+          "label": "所需软件许可覆盖比例（统计、CD 解析、图像处理）",
+          "raw_value": 0.75,
+          "benchmark": 0.8,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.5
+        }
+      ]
+    },
+    "time": {
+      "weight": 0.3,
+      "indicators": [
+        {
+          "key": "T1_schedule_slack",
+          "label": "总工期缓冲比例（18 个月计划中的机动周占比）",
+          "raw_value": 0.18,
+          "benchmark": 0.15,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.4
+        },
+        {
+          "key": "T2_booking_lead_weeks",
+          "label": "万能试验机平均预约提前期（周）",
+          "raw_value": 4,
+          "benchmark": 6,
+          "higher_is_better": false,
+          "method": "benchmark",
+          "weight": 0.3
+        },
+        {
+          "key": "T3_throughput_ratio",
+          "label": "试片制备实际产出与计划产出之比（每周）",
+          "raw_value": 0.7,
+          "benchmark": 0.8,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.3
+        }
+      ]
+    },
+    "ethics": {
+      "weight": 0.2,
+      "indicators": [
+        {
+          "key": "E1_chemical_safety",
+          "label": "化学品安全规程落实比例（SDS 归档、通风柜、丙烯酸酯单体暴露控制）",
+          "raw_value": 0.8,
+          "benchmark": 0.9,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.6
+        },
+        {
+          "key": "E2_waste_disposal",
+          "label": "废液与废试片合规处置覆盖比例",
+          "raw_value": 0.9,
+          "benchmark": 0.9,
+          "higher_is_better": true,
+          "method": "benchmark",
+          "weight": 0.4
+        }
+      ]
+    }
+  },
+  "risks": [
+    {
+      "risk_id": "RK01",
+      "dimension": "data",
+      "description": "关键文献（对题的 Wiley/ACS 论文）拿不到合法全文，精读只能停在摘要级，削弱假设的先例支撑",
+      "likelihood": 4,
+      "impact": 4,
+      "alternative_ids": ["AL01"]
+    },
+    {
+      "risk_id": "RK02",
+      "dimension": "data",
+      "description": "手性丙烯酸酯单体批次间光学纯度波动，导致同一 ee 水平下强度离散度偏大",
+      "likelihood": 3,
+      "impact": 3,
+      "alternative_ids": []
+    },
+    {
+      "risk_id": "RK03",
+      "dimension": "time",
+      "description": "万能试验机与 CD 光谱仪排期冲突，双方向配对测试被推迟",
+      "likelihood": 4,
+      "impact": 3,
+      "alternative_ids": ["AL02"]
+    },
+    {
+      "risk_id": "RK04",
+      "dimension": "compute",
+      "description": "混合效应模型与自助法重采样所需统计软件许可不足，分析周期拉长",
+      "likelihood": 2,
+      "impact": 3,
+      "alternative_ids": []
+    },
+    {
+      "risk_id": "RK05",
+      "dimension": "ethics",
+      "description": "丙烯酸酯单体与光引发剂的职业暴露，操作者长期接触风险",
+      "likelihood": 3,
+      "impact": 4,
+      "alternative_ids": ["AL03"]
+    },
+    {
+      "risk_id": "RK06",
+      "dimension": "data",
+      "description": "同一试片先后做剥离与剪切时，第一次加载引入的微损伤污染第二次测量",
+      "likelihood": 3,
+      "impact": 4,
+      "alternative_ids": ["AL04"]
+    }
+  ],
+  "alternatives": [
+    {
+      "alternative_id": "AL01",
+      "risk_id": "RK01",
+      "description": "通过机构订阅与馆际互借获取全文；同时用作者自存稿/预印本补齐，仍不可得的篇目在 004 中降级并标注证据等级",
+      "likelihood_reduction": 0.5,
+      "impact_reduction": 0.4,
+      "note": "已在 004 实施分档标注（2 篇全文级 / 10 篇摘要级），残余风险降为中等"
+    },
+    {
+      "alternative_id": "AL02",
+      "risk_id": "RK03",
+      "description": "提前 8 周锁定机时，并与校分析测试中心签订备用时段协议",
+      "likelihood_reduction": 0.5,
+      "impact_reduction": 0.4,
+      "note": "备用时段不额外计费，仅需提前确认样品量"
+    },
+    {
+      "alternative_id": "AL03",
+      "risk_id": "RK05",
+      "description": "全部配制与涂布在通风柜内完成，配戴丁腈手套与护目镜，纳入职业健康年度监测",
+      "likelihood_reduction": 0.45,
+      "impact_reduction": 0.5,
+      "note": "按所在单位化学品管理办法执行，记录留档"
+    },
+    {
+      "alternative_id": "AL04",
+      "risk_id": "RK06",
+      "description": "改为同一 ee 水平制备孪生试片，剥离与剪切各用一片，避免二次加载污染",
+      "likelihood_reduction": 0.5,
+      "impact_reduction": 0.45,
+      "note": "试片用量增加约一倍，已在 007 的每组 16/12/18 个平行样中计入"
+    }
+  ],
+  "ethics_flags": {
+    "involves_human_subjects": false,
+    "involves_animals": false,
+    "sensitive_personal_data": false,
+    "health_data": false,
+    "minors": false,
+    "genetic_data": false,
+    "cross_border_transfer": false,
+    "secondary_use": false,
+    "public_release": true
+  },
+  "compliance_evidence": {},
+  "resources": {
+    "capacities": {
+      "person_week": 96,
+      "instrument_hour": 240
+    },
+    "tasks": [
+      {
+        "task_id": "TK01",
+        "label": "试片制备与固化（含孪生试片）",
+        "value": 30,
+        "consumption": {"person_week": 20, "instrument_hour": 20}
+      },
+      {
+        "task_id": "TK02",
+        "label": "搭接剪切测试（9 个 ee 水平）",
+        "value": 40,
+        "consumption": {"person_week": 12, "instrument_hour": 60}
+      },
+      {
+        "task_id": "TK03",
+        "label": "90° 剥离测试",
+        "value": 30,
+        "consumption": {"person_week": 10, "instrument_hour": 50}
+      },
+      {
+        "task_id": "TK04",
+        "label": "圆二色光谱测 g_abs",
+        "value": 25,
+        "consumption": {"person_week": 8, "instrument_hour": 40}
+      },
+      {
+        "task_id": "TK05",
+        "label": "统计分析、图表与写作",
+        "value": 35,
+        "consumption": {"person_week": 24, "instrument_hour": 0}
+      },
+      {
+        "task_id": "TK06",
+        "label": "补充实验：基材表面能梯度验证",
+        "value": 15,
+        "consumption": {"person_week": 30, "instrument_hour": 90}
+      }
+    ]
+  }
+}

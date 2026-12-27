@@ -1,0 +1,1106 @@
+{
+  "cases": [
+    {
+      "actual": "baseline_implementation",
+      "expected": "baseline_implementation",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "044_baseline",
+      "expected": "044_baseline",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": "046_improved",
+      "expected": "046_improved",
+      "name": "improved_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.049999826755250165,
+      "expected": 0.05,
+      "name": "chi2_sf_1df",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "chi2_sf_1df_zero",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "  abc  123 ",
+      "expected": "  abc  123 ",
+      "name": "normalize_lower",
+      "passed": true
+    },
+    {
+      "actual": "AbC",
+      "expected": "AbC",
+      "name": "normalize_keep_case",
+      "passed": true
+    },
+    {
+      "actual": [
+        "aa",
+        "bb",
+        "cc"
+      ],
+      "expected": [
+        "aa",
+        "bb",
+        "cc"
+      ],
+      "name": "tokenize_basic",
+      "passed": true
+    },
+    {
+      "actual": [
+        "aa",
+        "bb"
+      ],
+      "expected": [
+        "aa",
+        "bb"
+      ],
+      "name": "tokenize_stopwords",
+      "passed": true
+    },
+    {
+      "actual": [
+        "bbb",
+        "cccc"
+      ],
+      "expected": [
+        "bbb",
+        "cccc"
+      ],
+      "name": "tokenize_min_len",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 2,
+        "b": 1
+      },
+      "expected": {
+        "a": 2,
+        "b": 1
+      },
+      "name": "token_counts",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "jaccard_half",
+      "passed": true
+    },
+    {
+      "actual": 0.9999999999999998,
+      "expected": 1.0,
+      "name": "cosine_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cosine_orthogonal",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "m1",
+          "m4"
+        ],
+        [
+          "m2",
+          "m3"
+        ],
+        {
+          "m1": "train",
+          "m2": "test",
+          "m3": "test",
+          "m4": "train"
+        }
+      ],
+      "expected": [
+        [
+          "m1",
+          "m4"
+        ],
+        [
+          "m2",
+          "m3"
+        ],
+        {
+          "m1": "train",
+          "m2": "test",
+          "m3": "test",
+          "m4": "train"
+        }
+      ],
+      "name": "split_reproducible",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "split_covers_all",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B"
+      ],
+      "expected": [
+        "A",
+        "B"
+      ],
+      "name": "split_both_classes_in_train",
+      "passed": true
+    },
+    {
+      "actual": [
+        "aa",
+        "bb",
+        "xx",
+        "yy"
+      ],
+      "expected": [
+        "aa",
+        "bb",
+        "xx",
+        "yy"
+      ],
+      "name": "vocab_sorted",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "fit_vocab_size",
+      "passed": true
+    },
+    {
+      "actual": -0.6931471805599453,
+      "expected": -0.6931471805599453,
+      "name": "fit_prior_A",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fit_model_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "score_tokens_m1_A_gt_B",
+      "passed": true
+    },
+    {
+      "actual": "A",
+      "expected": "A",
+      "name": "predict_m1_label",
+      "passed": true
+    },
+    {
+      "actual": "B",
+      "expected": "B",
+      "name": "predict_m3_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predict_score_bounded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "softmax_sums_one",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "A",
+        "B",
+        "B"
+      ],
+      "expected": [
+        "A",
+        "A",
+        "B",
+        "B"
+      ],
+      "name": "pipeline_labels",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pipeline_n_records",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_all_correct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_correct_flag_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "serialize_deterministic_bytes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "serialize_is_bytes",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "confusion_AA",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "confusion_BB",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "confusion_AB",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "summarize_n_correct",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "summarize_rate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "params_validate_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "expected": [
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "name": "scan_imports",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "forbidden_refs_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "research_agent"
+      ],
+      "expected": [
+        "research_agent"
+      ],
+      "name": "forbidden_refs_detected",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "stdlib_only",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "index_record_count",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "index_record_sha256",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "index_record_size",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        0.984615385,
+        4.158883083,
+        {
+          "A": -3.442019376,
+          "B": -7.60090246
+        }
+      ],
+      "expected": [
+        "A",
+        0.984615385,
+        4.158883083,
+        {
+          "A": -3.442019376,
+          "B": -7.60090246
+        }
+      ],
+      "name": "recompute_from_model_matches",
+      "passed": true
+    },
+    {
+      "actual": {
+        "id": "s1",
+        "label": "set_a",
+        "text": "some text"
+      },
+      "expected": {
+        "id": "s1",
+        "label": "set_a",
+        "text": "some text"
+      },
+      "name": "roundtrip_sample",
+      "passed": true
+    },
+    {
+      "actual": {
+        "lowercase": false,
+        "max_features": 10,
+        "min_token_len": 3,
+        "remove_stopwords": true,
+        "seed": 99,
+        "smoothing_alpha": 0.5,
+        "tie_break": "prior",
+        "train_fraction": 0.6
+      },
+      "expected": {
+        "lowercase": false,
+        "max_features": 10,
+        "min_token_len": 3,
+        "remove_stopwords": true,
+        "seed": 99,
+        "smoothing_alpha": 0.5,
+        "tie_break": "prior",
+        "train_fraction": 0.6
+      },
+      "name": "roundtrip_params",
+      "passed": true
+    },
+    {
+      "actual": {
+        "algorithm": "multinomial_naive_bayes_wordfreq",
+        "class_doc_count": {
+          "A": 2,
+          "B": 2
+        },
+        "class_token_total": {
+          "A": 6,
+          "B": 6
+        },
+        "labels": [
+          "A",
+          "B"
+        ],
+        "log_prior": {
+          "A": -0.6931471805599453,
+          "B": -0.6931471805599453
+        },
+        "log_prob": {
+          "A": {
+            "aa": -0.916290731874155,
+            "bb": -0.916290731874155,
+            "xx": -2.3025850929940455,
+            "yy": -2.3025850929940455
+          },
+          "B": {
+            "aa": -2.3025850929940455,
+            "bb": -2.3025850929940455,
+            "xx": -0.916290731874155,
+            "yy": -0.916290731874155
+          }
+        },
+        "n_test": 0,
+        "n_train": 4,
+        "seed": 7,
+        "smoothing_alpha": 1.0,
+        "test_ids": [],
+        "train_ids": [],
+        "version": "1.0.0",
+        "vocab": [
+          "aa",
+          "bb",
+          "xx",
+          "yy"
+        ],
+        "vocab_size": 4
+      },
+      "expected": {
+        "algorithm": "multinomial_naive_bayes_wordfreq",
+        "class_doc_count": {
+          "A": 2,
+          "B": 2
+        },
+        "class_token_total": {
+          "A": 6,
+          "B": 6
+        },
+        "labels": [
+          "A",
+          "B"
+        ],
+        "log_prior": {
+          "A": -0.6931471805599453,
+          "B": -0.6931471805599453
+        },
+        "log_prob": {
+          "A": {
+            "aa": -0.916290731874155,
+            "bb": -0.916290731874155,
+            "xx": -2.3025850929940455,
+            "yy": -2.3025850929940455
+          },
+          "B": {
+            "aa": -2.3025850929940455,
+            "bb": -2.3025850929940455,
+            "xx": -0.916290731874155,
+            "yy": -0.916290731874155
+          }
+        },
+        "n_test": 0,
+        "n_train": 4,
+        "seed": 7,
+        "smoothing_alpha": 1.0,
+        "test_ids": [],
+        "train_ids": [],
+        "version": "1.0.0",
+        "vocab": [
+          "aa",
+          "bb",
+          "xx",
+          "yy"
+        ],
+        "vocab_size": 4
+      },
+      "name": "roundtrip_model",
+      "passed": true
+    },
+    {
+      "actual": {
+        "correct": true,
+        "expected": "A",
+        "id": "m1",
+        "log_scores": {
+          "A": -3.64050587,
+          "B": -6.530877628
+        },
+        "margin": 2.890371758,
+        "predicted": "A",
+        "score": 0.947368421,
+        "split": "train",
+        "tokens": [
+          "aa",
+          "aa",
+          "bb"
+        ]
+      },
+      "expected": {
+        "correct": true,
+        "expected": "A",
+        "id": "m1",
+        "log_scores": {
+          "A": -3.64050587,
+          "B": -6.530877628
+        },
+        "margin": 2.890371758,
+        "predicted": "A",
+        "score": 0.947368421,
+        "split": "train",
+        "tokens": [
+          "aa",
+          "aa",
+          "bb"
+        ]
+      },
+      "name": "roundtrip_prediction",
+      "passed": true
+    },
+    {
+      "actual": {
+        "algorithm": "multinomial_naive_bayes_wordfreq",
+        "model": {
+          "algorithm": "multinomial_naive_bayes_wordfreq",
+          "class_doc_count": {
+            "A": 1,
+            "B": 1
+          },
+          "class_token_total": {
+            "A": 3,
+            "B": 3
+          },
+          "labels": [
+            "A",
+            "B"
+          ],
+          "log_prior": {
+            "A": -0.6931471805599453,
+            "B": -0.6931471805599453
+          },
+          "log_prob": {
+            "A": {
+              "aa": -0.8472978603872037,
+              "bb": -1.252762968495368,
+              "xx": -1.9459101490553135,
+              "yy": -1.9459101490553135
+            },
+            "B": {
+              "aa": -1.9459101490553135,
+              "bb": -1.9459101490553135,
+              "xx": -1.252762968495368,
+              "yy": -0.8472978603872037
+            }
+          },
+          "n_test": 2,
+          "n_train": 2,
+          "seed": 7,
+          "smoothing_alpha": 1.0,
+          "test_ids": [
+            "m2",
+            "m3"
+          ],
+          "train_ids": [
+            "m1",
+            "m4"
+          ],
+          "version": "1.0.0",
+          "vocab": [
+            "aa",
+            "bb",
+            "xx",
+            "yy"
+          ],
+          "vocab_size": 4
+        },
+        "params": {
+          "lowercase": true,
+          "max_features": 0,
+          "min_token_len": 1,
+          "remove_stopwords": false,
+          "seed": 7,
+          "smoothing_alpha": 1.0,
+          "tie_break": "lexicographic",
+          "train_fraction": 0.75
+        },
+        "records": [
+          {
+            "correct": true,
+            "expected": "A",
+            "id": "m1",
+            "log_scores": {
+              "A": -3.64050587,
+              "B": -6.530877628
+            },
+            "margin": 2.890371758,
+            "predicted": "A",
+            "score": 0.947368421,
+            "split": "train",
+            "tokens": [
+              "aa",
+              "aa",
+              "bb"
+            ]
+          },
+          {
+            "correct": true,
+            "expected": "A",
+            "id": "m2",
+            "log_scores": {
+              "A": -4.045970978,
+              "B": -6.530877628
+            },
+            "margin": 2.48490665,
+            "predicted": "A",
+            "score": 0.923076923,
+            "split": "test",
+            "tokens": [
+              "aa",
+              "bb",
+              "bb"
+            ]
+          },
+          {
+            "correct": true,
+            "expected": "B",
+            "id": "m3",
+            "log_scores": {
+              "A": -6.530877628,
+              "B": -4.045970978
+            },
+            "margin": 2.48490665,
+            "predicted": "B",
+            "score": 0.923076923,
+            "split": "test",
+            "tokens": [
+              "xx",
+              "xx",
+              "yy"
+            ]
+          },
+          {
+            "correct": true,
+            "expected": "B",
+            "id": "m4",
+            "log_scores": {
+              "A": -6.530877628,
+              "B": -3.64050587
+            },
+            "margin": 2.890371758,
+            "predicted": "B",
+            "score": 0.947368421,
+            "split": "train",
+            "tokens": [
+              "xx",
+              "yy",
+              "yy"
+            ]
+          }
+        ],
+        "seed": 7,
+        "summary": {
+          "correct_rate": 1.0,
+          "n_correct": 4,
+          "n_samples": 4
+        },
+        "version": "1.0.0"
+      },
+      "expected": {
+        "algorithm": "multinomial_naive_bayes_wordfreq",
+        "model": {
+          "algorithm": "multinomial_naive_bayes_wordfreq",
+          "class_doc_count": {
+            "A": 1,
+            "B": 1
+          },
+          "class_token_total": {
+            "A": 3,
+            "B": 3
+          },
+          "labels": [
+            "A",
+            "B"
+          ],
+          "log_prior": {
+            "A": -0.6931471805599453,
+            "B": -0.6931471805599453
+          },
+          "log_prob": {
+            "A": {
+              "aa": -0.8472978603872037,
+              "bb": -1.252762968495368,
+              "xx": -1.9459101490553135,
+              "yy": -1.9459101490553135
+            },
+            "B": {
+              "aa": -1.9459101490553135,
+              "bb": -1.9459101490553135,
+              "xx": -1.252762968495368,
+              "yy": -0.8472978603872037
+            }
+          },
+          "n_test": 2,
+          "n_train": 2,
+          "seed": 7,
+          "smoothing_alpha": 1.0,
+          "test_ids": [
+            "m2",
+            "m3"
+          ],
+          "train_ids": [
+            "m1",
+            "m4"
+          ],
+          "version": "1.0.0",
+          "vocab": [
+            "aa",
+            "bb",
+            "xx",
+            "yy"
+          ],
+          "vocab_size": 4
+        },
+        "params": {
+          "lowercase": true,
+          "max_features": 0,
+          "min_token_len": 1,
+          "remove_stopwords": false,
+          "seed": 7,
+          "smoothing_alpha": 1.0,
+          "tie_break": "lexicographic",
+          "train_fraction": 0.75
+        },
+        "records": [
+          {
+            "correct": true,
+            "expected": "A",
+            "id": "m1",
+            "log_scores": {
+              "A": -3.64050587,
+              "B": -6.530877628
+            },
+            "margin": 2.890371758,
+            "predicted": "A",
+            "score": 0.947368421,
+            "split": "train",
+            "tokens": [
+              "aa",
+              "aa",
+              "bb"
+            ]
+          },
+          {
+            "correct": true,
+            "expected": "A",
+            "id": "m2",
+            "log_scores": {
+              "A": -4.045970978,
+              "B": -6.530877628
+            },
+            "margin": 2.48490665,
+            "predicted": "A",
+            "score": 0.923076923,
+            "split": "test",
+            "tokens": [
+              "aa",
+              "bb",
+              "bb"
+            ]
+          },
+          {
+            "correct": true,
+            "expected": "B",
+            "id": "m3",
+            "log_scores": {
+              "A": -6.530877628,
+              "B": -4.045970978
+            },
+            "margin": 2.48490665,
+            "predicted": "B",
+            "score": 0.923076923,
+            "split": "test",
+            "tokens": [
+              "xx",
+              "xx",
+              "yy"
+            ]
+          },
+          {
+            "correct": true,
+            "expected": "B",
+            "id": "m4",
+            "log_scores": {
+              "A": -6.530877628,
+              "B": -3.64050587
+            },
+            "margin": 2.890371758,
+            "predicted": "B",
+            "score": 0.947368421,
+            "split": "train",
+            "tokens": [
+              "xx",
+              "yy",
+              "yy"
+            ]
+          }
+        ],
+        "seed": 7,
+        "summary": {
+          "correct_rate": 1.0,
+          "n_correct": 4,
+          "n_samples": 4
+        },
+        "version": "1.0.0"
+      },
+      "name": "roundtrip_result",
+      "passed": true
+    },
+    {
+      "actual": {
+        "baseline_dir": "b",
+        "baseline_file_count": 3,
+        "baseline_hashes": [
+          "h1",
+          "h2"
+        ],
+        "forbidden_references": [],
+        "improved_dir": "i",
+        "improved_exists": false,
+        "improved_file_count": 0,
+        "improved_hashes": [],
+        "module_imports": [
+          "json"
+        ],
+        "non_stdlib_imports": [],
+        "shared_hashes": [],
+        "status": "improved_artifact_absent_recorded"
+      },
+      "expected": {
+        "baseline_dir": "b",
+        "baseline_file_count": 3,
+        "baseline_hashes": [
+          "h1",
+          "h2"
+        ],
+        "forbidden_references": [],
+        "improved_dir": "i",
+        "improved_exists": false,
+        "improved_file_count": 0,
+        "improved_hashes": [],
+        "module_imports": [
+          "json"
+        ],
+        "non_stdlib_imports": [],
+        "shared_hashes": [],
+        "status": "improved_artifact_absent_recorded"
+      },
+      "name": "roundtrip_independence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "independence_absent_is_independent",
+      "passed": true
+    },
+    {
+      "actual": {
+        "byte_identical": true,
+        "command": "python baseline_cli.py --verify",
+        "n_bytes": 10,
+        "run1_sha256": "aa",
+        "run2_sha256": "aa",
+        "verify_reported_sha256": "aa",
+        "verify_returncode": 0
+      },
+      "expected": {
+        "byte_identical": true,
+        "command": "python baseline_cli.py --verify",
+        "n_bytes": 10,
+        "run1_sha256": "aa",
+        "run2_sha256": "aa",
+        "verify_reported_sha256": "aa",
+        "verify_returncode": 0
+      },
+      "name": "roundtrip_determinism",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "determinism_report_passed",
+      "passed": true
+    },
+    {
+      "actual": {
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "label_noise_note": "",
+        "labels": [
+          "A",
+          "B"
+        ],
+        "notice": "",
+        "params": {
+          "lowercase": true,
+          "max_features": 0,
+          "min_token_len": 1,
+          "remove_stopwords": false,
+          "seed": 7,
+          "smoothing_alpha": 1.0,
+          "tie_break": "lexicographic",
+          "train_fraction": 0.75
+        },
+        "samples": [
+          {
+            "id": "m1",
+            "label": "A",
+            "text": "aa aa bb"
+          },
+          {
+            "id": "m2",
+            "label": "A",
+            "text": "aa bb bb"
+          },
+          {
+            "id": "m3",
+            "label": "B",
+            "text": "xx xx yy"
+          },
+          {
+            "id": "m4",
+            "label": "B",
+            "text": "xx yy yy"
+          }
+        ]
+      },
+      "expected": {
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "label_noise_note": "",
+        "labels": [
+          "A",
+          "B"
+        ],
+        "notice": "",
+        "params": {
+          "lowercase": true,
+          "max_features": 0,
+          "min_token_len": 1,
+          "remove_stopwords": false,
+          "seed": 7,
+          "smoothing_alpha": 1.0,
+          "tie_break": "lexicographic",
+          "train_fraction": 0.75
+        },
+        "samples": [
+          {
+            "id": "m1",
+            "label": "A",
+            "text": "aa aa bb"
+          },
+          {
+            "id": "m2",
+            "label": "A",
+            "text": "aa bb bb"
+          },
+          {
+            "id": "m3",
+            "label": "B",
+            "text": "xx xx yy"
+          },
+          {
+            "id": "m4",
+            "label": "B",
+            "text": "xx yy yy"
+          }
+        ]
+      },
+      "name": "roundtrip_input",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "program_source_compiles",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "program_imports_stdlib_only",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "program_no_forbidden_refs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "program_has_run_and_main",
+      "passed": true
+    }
+  ],
+  "passed": 69,
+  "total": 69
+}

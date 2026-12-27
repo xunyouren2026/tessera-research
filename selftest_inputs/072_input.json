@@ -1,0 +1,60 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 72,
+  "slug": "sensitivity_analysis",
+  "project_label": "paired-evaluation-synthetic-corpus",
+  "run_timestamp": "2026-11-15T09:00:00+00:00",
+  "seed": 20261115,
+  "metric_definition": {
+    "signal": "paired_difference",
+    "formula": "delta_i = treatment_i - baseline_i; 主指标为按评估口径聚合后的 delta 综合值",
+    "higher_is_better": true,
+    "aggregation_unit": "per-sample paired difference"
+  },
+  "thresholds": {
+    "alpha": 0.05,
+    "practical_threshold": 1.0,
+    "robustness_target": 1.0,
+    "direction_epsilon": 0.000000001,
+    "trim_fraction": 0.1,
+    "bootstrap_replications": 400,
+    "min_samples_for_significance": 2
+  },
+  "evaluation_set": [
+    {"id": "e01", "baseline": 0.0,  "treatment": 6.0, "weight": 1.0, "stratum": "A"},
+    {"id": "e02", "baseline": 0.0,  "treatment": 7.0, "weight": 1.0, "stratum": "A"},
+    {"id": "e03", "baseline": 0.0,  "treatment": 8.0, "weight": 1.2, "stratum": "A"},
+    {"id": "e04", "baseline": 0.0,  "treatment": 7.0, "weight": 0.9, "stratum": "A"},
+    {"id": "e05", "baseline": 0.0,  "treatment": 6.0, "weight": 0.8, "stratum": "A"},
+    {"id": "e06", "baseline": 10.0, "treatment": 6.0, "weight": 1.0, "stratum": "B"},
+    {"id": "e07", "baseline": 10.0, "treatment": 5.0, "weight": 1.1, "stratum": "B"},
+    {"id": "e08", "baseline": 10.0, "treatment": 7.0, "weight": 1.0, "stratum": "B"}
+  ],
+  "primary_experiment": {
+    "variant_id": "PRIMARY",
+    "metric": "mean",
+    "subset": "all",
+    "seed": 20261115,
+    "declared_conclusion": {
+      "direction": "+",
+      "significant": false,
+      "threshold_met": true
+    }
+  },
+  "variant_declarations": [
+    {"variant_id": "V01", "dimension": "metric",       "value": "mean",       "declared_at": "2026-11-14T08:00:00+00:00"},
+    {"variant_id": "V02", "dimension": "metric",       "value": "median",     "declared_at": "2026-11-14T08:05:00+00:00"},
+    {"variant_id": "V03", "dimension": "subset",       "value": "stratum:A",  "declared_at": "2026-11-14T08:10:00+00:00"},
+    {"variant_id": "V04", "dimension": "subset",       "value": "stratum:B",  "declared_at": "2026-11-14T08:15:00+00:00"},
+    {"variant_id": "V05", "dimension": "perturbation", "value": "scale:0.2",  "declared_at": "2026-11-14T08:20:00+00:00"},
+    {"variant_id": "V06", "dimension": "seed",         "value": "seed:7777",  "declared_at": "2026-11-14T08:25:00+00:00"}
+  ],
+  "upstream_cross_references": [61, 67, 77],
+  "limitation_policy": {
+    "trigger": "robustness < robustness_target",
+    "require_entry_per_failed_variant": true,
+    "agenda_owner": "discussion-chapter-owner",
+    "status_when_open": "open_for_writeup"
+  }
+}

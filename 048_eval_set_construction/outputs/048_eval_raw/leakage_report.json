@@ -1,0 +1,107 @@
+{
+  "blocked_count": 2,
+  "blocked_records": [
+    {
+      "action": "blocked",
+      "hit_metrics": [
+        "norm_fingerprint",
+        "edit_similarity",
+        "jaro_winkler",
+        "token_fingerprint"
+      ],
+      "match": {
+        "edit_hit": true,
+        "edit_similarity": 1.0,
+        "exact_fingerprint_equal": true,
+        "is_leak": true,
+        "jaro_winkler": 1.0,
+        "jw_hit": true,
+        "token_fingerprint_equal": true,
+        "token_hit": true,
+        "token_jaccard": 1.0
+      },
+      "matched_text": "baseline signal stable clear gain robust",
+      "matched_training_id": "train_0001",
+      "sample_id": "c027",
+      "source_id": "SRC-LEAK"
+    },
+    {
+      "action": "blocked",
+      "hit_metrics": [
+        "edit_similarity",
+        "jaro_winkler"
+      ],
+      "match": {
+        "edit_hit": true,
+        "edit_similarity": 0.975,
+        "exact_fingerprint_equal": false,
+        "is_leak": true,
+        "jaro_winkler": 0.99,
+        "jw_hit": true,
+        "token_fingerprint_equal": false,
+        "token_hit": false,
+        "token_jaccard": 0.714286
+      },
+      "matched_text": "baseline signal stable clear gain robust",
+      "matched_training_id": "train_0001",
+      "sample_id": "c028",
+      "source_id": "SRC-LEAK"
+    }
+  ],
+  "duplicates_removed": 2,
+  "final_eval_size": 16,
+  "final_intersection_size": 0,
+  "metrics_used": [
+    "norm_fingerprint",
+    "edit_similarity",
+    "jaro_winkler",
+    "token_jaccard"
+  ],
+  "removed_duplicates": [
+    {
+      "kept_sample_id": "c001",
+      "norm_fingerprint": "37afe38d9a861830aec143df66e047b02cb28dfb6b047def335d97558a62ecb4",
+      "reason": "duplicate_normalized_fingerprint",
+      "sample_id": "c012"
+    },
+    {
+      "kept_sample_id": "c027",
+      "norm_fingerprint": "7745291dda6895f48ecd587681239edbaff5b4bdbaed3af380551ef7ac589cbf",
+      "reason": "duplicate_normalized_fingerprint",
+      "sample_id": "c029"
+    }
+  ],
+  "screened_candidates": 18,
+  "statement": "零泄漏由规范化指纹与三种近似重复度量复算得到；命中泄漏的候选在构建期被显式拦截并逐条登记。",
+  "step": 48,
+  "thresholds": {
+    "edit_similarity": 0.92,
+    "jaro_winkler": 0.94,
+    "token_jaccard": 0.9
+  },
+  "training_corpus_size": 25,
+  "training_sources": [
+    {
+      "available": true,
+      "count": 6,
+      "file": "selftest_inputs/048_input.json",
+      "origin": "inline_048_input",
+      "sha256": "09a839d2224f2ab4a62de5a026e284d9ddabe73b68d13a9b23a3f78b03fd9d06"
+    },
+    {
+      "available": true,
+      "count": 24,
+      "file": "samples.json",
+      "note": "可选上游训练语料；缺失或读取失败时 available=false",
+      "origin": "upstream_044_samples",
+      "sha256": "7e9b5cac6d8a2164c10c00bf875418821f2e36e36596c89e06b6eac67c75e951"
+    },
+    {
+      "available": true,
+      "count": 0,
+      "note": "指标准则上游；仅记录可用性与内容哈希，不并入训练文本",
+      "origin": "upstream_027_metrics",
+      "sha256": "8314936bb06687e506e34dbc21b94d34565310697ecb0f4793e7344ee0db1db2"
+    }
+  ]
+}

@@ -1,0 +1,1736 @@
+{
+  "cases": [
+    {
+      "actual": "abstract_screening",
+      "expected": "abstract_screening",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "003_abstract_screening.csv",
+      "expected": "003_abstract_screening.csv",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "relevant",
+        "possibly",
+        "irrelevant"
+      ],
+      "expected": [
+        "relevant",
+        "possibly",
+        "irrelevant"
+      ],
+      "name": "tiers_order",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "whitespace_fold",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "unicode_fold",
+      "passed": true
+    },
+    {
+      "actual": "x",
+      "expected": "x",
+      "name": "normalize_title_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_latin",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "af63f54c86021707",
+      "expected": "af63f54c86021707",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/182",
+      "expected": "10.1000/182",
+      "name": "doi_bare",
+      "passed": true
+    },
+    {
+      "actual": "10.1234/abc.2025",
+      "expected": "10.1234/abc.2025",
+      "name": "doi_from_url",
+      "passed": true
+    },
+    {
+      "actual": "10.5555/xyz_1",
+      "expected": "10.5555/xyz_1",
+      "name": "doi_prefixed",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "doi_reject_cjk",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_validate_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_validate_bad",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "doi_normalize_invalid",
+      "passed": true
+    },
+    {
+      "actual": 2024,
+      "expected": 2024,
+      "name": "year_int",
+      "passed": true
+    },
+    {
+      "actual": 2023,
+      "expected": 2023,
+      "name": "year_str",
+      "passed": true
+    },
+    {
+      "actual": 2022,
+      "expected": 2022,
+      "name": "year_slash",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "year_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "phrase_substring",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "phrase_word_boundary",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "phrase_word_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "phrase_cjk",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "score_weighted",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "score_hit_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "score_title_hits",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "score_abstract_hits",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "score_details_recompute",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "decide_relevant",
+      "passed": true
+    },
+    {
+      "actual": "R1",
+      "expected": "R1",
+      "name": "decide_rule_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decide_reason_explainable",
+      "passed": true
+    },
+    {
+      "actual": "possibly",
+      "expected": "possibly",
+      "name": "decide_possibly",
+      "passed": true
+    },
+    {
+      "actual": "irrelevant",
+      "expected": "irrelevant",
+      "name": "decide_irrelevant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "decide_bad_threshold",
+      "passed": true
+    },
+    {
+      "actual": {
+        "possible_min": 2,
+        "relevant_min": 6
+      },
+      "expected": {
+        "possible_min": 2,
+        "relevant_min": 6
+      },
+      "name": "threshold_validate_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "threshold_rejects_equal",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_by_doi_kept",
+      "passed": true
+    },
+    {
+      "actual": "doi_exact",
+      "expected": "doi_exact",
+      "name": "dedup_by_doi_basis",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_removed_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_by_title_kept",
+      "passed": true
+    },
+    {
+      "actual": "title_fuzzy",
+      "expected": "title_fuzzy",
+      "name": "dedup_by_title_basis",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedup_distinct_kept",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "dedup_distinct_no_cluster",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "dedup_empty",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "confusion_offdiag",
+      "passed": true
+    },
+    {
+      "actual": 0.6000000000000001,
+      "expected": 0.6,
+      "name": "kappa_known",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "kappa_po_known",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "kappa_pe_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "kappa_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "kappa_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kappa_bad_label",
+      "passed": true
+    },
+    {
+      "actual": [
+        "relevant",
+        false
+      ],
+      "expected": [
+        "relevant",
+        false
+      ],
+      "name": "adjudicate_agree",
+      "passed": true
+    },
+    {
+      "actual": [
+        "possibly",
+        true
+      ],
+      "expected": [
+        "possibly",
+        true
+      ],
+      "name": "adjudicate_disagree",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adjudicate_bad_machine",
+      "passed": true
+    },
+    {
+      "actual": {
+        "irrelevant": 1,
+        "possibly": 1,
+        "relevant": 2
+      },
+      "expected": {
+        "irrelevant": 1,
+        "possibly": 1,
+        "relevant": 2
+      },
+      "name": "tally_three",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "ratios_sum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_identity_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_balance_ok",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "prisma_included",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "prisma_excluded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_detects_bad_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_detects_count_range",
+      "passed": true
+    },
+    {
+      "actual": [
+        "citation",
+        "evidence"
+      ],
+      "expected": [
+        "citation",
+        "evidence"
+      ],
+      "name": "keywords_clean",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field": "title",
+        "keyword": "citation",
+        "weight": 3
+      },
+      "expected": {
+        "field": "title",
+        "keyword": "citation",
+        "weight": 3
+      },
+      "name": "roundtrip_keywordhit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract": "We verify claims.",
+        "doi": "10.1000/x",
+        "doi_raw": "",
+        "fingerprint": "ae70fc8f5906c564",
+        "missing_fields": [
+          "venue"
+        ],
+        "record_id": "R1",
+        "reviewer_a": "relevant",
+        "reviewer_b": "possibly",
+        "source_db": "",
+        "title": "Evidence Study",
+        "title_norm": "evidence",
+        "venue": "",
+        "year": 2024
+      },
+      "expected": {
+        "abstract": "We verify claims.",
+        "doi": "10.1000/x",
+        "doi_raw": "",
+        "fingerprint": "ae70fc8f5906c564",
+        "missing_fields": [
+          "venue"
+        ],
+        "record_id": "R1",
+        "reviewer_a": "relevant",
+        "reviewer_b": "possibly",
+        "source_db": "",
+        "title": "Evidence Study",
+        "title_norm": "evidence",
+        "venue": "",
+        "year": 2024
+      },
+      "name": "roundtrip_abstractrecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract_hits": 0,
+        "adjudicated": true,
+        "agreement": false,
+        "final_decision": "possibly",
+        "hit_count": 1,
+        "machine_decision": "possibly",
+        "matched_keywords": [
+          "citation"
+        ],
+        "reason": "规则 R2：标题命中 1 词",
+        "record_id": "R1",
+        "reviewer_a": "relevant",
+        "reviewer_b": "possibly",
+        "rule_id": "R2",
+        "title_hits": 1,
+        "weighted_score": 3
+      },
+      "expected": {
+        "abstract_hits": 0,
+        "adjudicated": true,
+        "agreement": false,
+        "final_decision": "possibly",
+        "hit_count": 1,
+        "machine_decision": "possibly",
+        "matched_keywords": [
+          "citation"
+        ],
+        "reason": "规则 R2：标题命中 1 词",
+        "record_id": "R1",
+        "reviewer_a": "relevant",
+        "reviewer_b": "possibly",
+        "rule_id": "R2",
+        "title_hits": 1,
+        "weighted_score": 3
+      },
+      "name": "roundtrip_decision",
+      "passed": true
+    },
+    {
+      "actual": {
+        "basis": "doi_exact",
+        "canonical_id": "R1",
+        "member_ids": [
+          "R1",
+          "R2"
+        ],
+        "removed_ids": [
+          "R2"
+        ],
+        "similarity": 1.0
+      },
+      "expected": {
+        "basis": "doi_exact",
+        "canonical_id": "R1",
+        "member_ids": [
+          "R1",
+          "R2"
+        ],
+        "removed_ids": [
+          "R2"
+        ],
+        "similarity": 1.0
+      },
+      "name": "roundtrip_cluster",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudicated_count": 0,
+        "agreement_rate": 0.0,
+        "cohens_kappa": 1.0,
+        "counts": {
+          "irrelevant": 1,
+          "possibly": 1,
+          "relevant": 2
+        },
+        "disagreement_count": 0,
+        "expected_agreement": 1.0,
+        "include_count": 3,
+        "machine_final_alignment": 0.0,
+        "observed_agreement": 1.0,
+        "ratios": {
+          "irrelevant": 0.25,
+          "possibly": 0.25,
+          "relevant": 0.5
+        },
+        "total": 4
+      },
+      "expected": {
+        "adjudicated_count": 0,
+        "agreement_rate": 0.0,
+        "cohens_kappa": 1.0,
+        "counts": {
+          "irrelevant": 1,
+          "possibly": 1,
+          "relevant": 2
+        },
+        "disagreement_count": 0,
+        "expected_agreement": 1.0,
+        "include_count": 3,
+        "machine_final_alignment": 0.0,
+        "observed_agreement": 1.0,
+        "ratios": {
+          "irrelevant": 0.25,
+          "possibly": 0.25,
+          "relevant": 0.5
+        },
+        "total": 4
+      },
+      "name": "roundtrip_stats",
+      "passed": true
+    },
+    {
+      "actual": {
+        "balance_ok": true,
+        "duplicates_removed": 2,
+        "excluded": 1,
+        "identified": 6,
+        "identity_detail": "identified=6, screened=4, removed=2, excluded=1, included=3",
+        "identity_ok": true,
+        "included": 3,
+        "screened": 4
+      },
+      "expected": {
+        "balance_ok": true,
+        "duplicates_removed": 2,
+        "excluded": 1,
+        "identified": 6,
+        "identity_detail": "identified=6, screened=4, removed=2, excluded=1, included=3",
+        "identity_ok": true,
+        "included": 3,
+        "screened": 4
+      },
+      "name": "roundtrip_prisma",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "e2e_decision_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_all_valid_tiers",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "e2e_include_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_prisma_balance",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "e2e_no_duplicates",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_reasons_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "render_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_fields",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "min_include": 10,
+          "possible_min": 2,
+          "relevant_min": 6,
+          "title_jaccard_min": 0.85,
+          "title_sim_threshold": 0.88
+        },
+        "data_origin": "",
+        "decisions": [
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S00",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S01",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S02",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S03",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S04",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S05",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S06",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S07",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S08",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S09",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 0,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "irrelevant",
+            "hit_count": 0,
+            "machine_decision": "irrelevant",
+            "matched_keywords": [],
+            "reason": "规则 R3：标题命中 0 词（无），摘要命中 0 词（无）；加权分 0（标题词×3、摘要词×1），命中词数 0；阈值 相关≥6 / 可能相关≥2，故判为不相关。",
+            "record_id": "S10",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "rule_id": "R3",
+            "title_hits": 0,
+            "weighted_score": 0
+          },
+          {
+            "abstract_hits": 0,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "irrelevant",
+            "hit_count": 0,
+            "machine_decision": "irrelevant",
+            "matched_keywords": [],
+            "reason": "规则 R3：标题命中 0 词（无），摘要命中 0 词（无）；加权分 0（标题词×3、摘要词×1），命中词数 0；阈值 相关≥6 / 可能相关≥2，故判为不相关。",
+            "record_id": "S11",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "rule_id": "R3",
+            "title_hits": 0,
+            "weighted_score": 0
+          }
+        ],
+        "disagreements": [],
+        "duplicates": [],
+        "identified_count": 12,
+        "issues": [],
+        "notice": "",
+        "prisma": {
+          "balance_ok": true,
+          "duplicates_removed": 0,
+          "excluded": 2,
+          "identified": 12,
+          "identity_detail": "identified=12, screened=12, removed=0, excluded=2, included=10",
+          "identity_ok": true,
+          "included": 10,
+          "screened": 12
+        },
+        "project_title": "自检",
+        "protocol": "",
+        "records": [
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "249b653dc8f38d41",
+            "missing_fields": [],
+            "record_id": "S00",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 0",
+            "title_norm": "0 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "4a5f3804edc4f038",
+            "missing_fields": [],
+            "record_id": "S01",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 1",
+            "title_norm": "1 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "e48d24bc31db0c5b",
+            "missing_fields": [],
+            "record_id": "S02",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 2",
+            "title_norm": "2 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "b7e19ae16ab193da",
+            "missing_fields": [],
+            "record_id": "S03",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 3",
+            "title_norm": "3 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "014d4be02528cc95",
+            "missing_fields": [],
+            "record_id": "S04",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 4",
+            "title_norm": "4 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "eb4bbbf11172719c",
+            "missing_fields": [],
+            "record_id": "S05",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 5",
+            "title_norm": "5 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "8eab51cf21b6705f",
+            "missing_fields": [],
+            "record_id": "S06",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 6",
+            "title_norm": "6 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "407a644abe9f9a5e",
+            "missing_fields": [],
+            "record_id": "S07",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 7",
+            "title_norm": "7 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "d8b359a87ac56419",
+            "missing_fields": [],
+            "record_id": "S08",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 8",
+            "title_norm": "8 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "01316f57d026a010",
+            "missing_fields": [],
+            "record_id": "S09",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 9",
+            "title_norm": "9 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "We measure oven temperature and dough acidity over time.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "07da28e44d0f1c87",
+            "missing_fields": [],
+            "record_id": "S10",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "source_db": "memory",
+            "title": "Sourdough baking kinetics trial number 10",
+            "title_norm": "10 baking kinetics number sourdough trial",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "We measure oven temperature and dough acidity over time.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "9021a7ad8be483d2",
+            "missing_fields": [],
+            "record_id": "S11",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "source_db": "memory",
+            "title": "Sourdough baking kinetics trial number 11",
+            "title_norm": "11 baking kinetics number sourdough trial",
+            "venue": "Self Test Venue",
+            "year": 2024
+          }
+        ],
+        "reference_date": "",
+        "removed_records": [],
+        "reviewers": [
+          "reviewer_a",
+          "reviewer_b"
+        ],
+        "source_file": "",
+        "stats": {
+          "adjudicated_count": 0,
+          "agreement_rate": 1.0,
+          "cohens_kappa": 1.0,
+          "counts": {
+            "irrelevant": 2,
+            "possibly": 0,
+            "relevant": 10
+          },
+          "disagreement_count": 0,
+          "expected_agreement": 0.722222,
+          "include_count": 10,
+          "machine_final_alignment": 1.0,
+          "observed_agreement": 1.0,
+          "ratios": {
+            "irrelevant": 0.166667,
+            "possibly": 0.0,
+            "relevant": 0.833333
+          },
+          "total": 12
+        },
+        "topic_keywords": [
+          "hallucination",
+          "citation",
+          "evidence",
+          "verification"
+        ]
+      },
+      "expected": {
+        "config": {
+          "min_include": 10,
+          "possible_min": 2,
+          "relevant_min": 6,
+          "title_jaccard_min": 0.85,
+          "title_sim_threshold": 0.88
+        },
+        "data_origin": "",
+        "decisions": [
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S00",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S01",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S02",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S03",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S04",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S05",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S06",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S07",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S08",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 1,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "relevant",
+            "hit_count": 4,
+            "machine_decision": "relevant",
+            "matched_keywords": [
+              "hallucination",
+              "citation",
+              "evidence",
+              "verification"
+            ],
+            "reason": "规则 R1：标题命中 3 词（hallucination, citation, verification），摘要命中 1 词（evidence）；加权分 10（标题词×3、摘要词×1），命中词数 4；阈值 相关≥6 / 可能相关≥2，故判为相关。",
+            "record_id": "S09",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "rule_id": "R1",
+            "title_hits": 3,
+            "weighted_score": 10
+          },
+          {
+            "abstract_hits": 0,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "irrelevant",
+            "hit_count": 0,
+            "machine_decision": "irrelevant",
+            "matched_keywords": [],
+            "reason": "规则 R3：标题命中 0 词（无），摘要命中 0 词（无）；加权分 0（标题词×3、摘要词×1），命中词数 0；阈值 相关≥6 / 可能相关≥2，故判为不相关。",
+            "record_id": "S10",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "rule_id": "R3",
+            "title_hits": 0,
+            "weighted_score": 0
+          },
+          {
+            "abstract_hits": 0,
+            "adjudicated": false,
+            "agreement": true,
+            "final_decision": "irrelevant",
+            "hit_count": 0,
+            "machine_decision": "irrelevant",
+            "matched_keywords": [],
+            "reason": "规则 R3：标题命中 0 词（无），摘要命中 0 词（无）；加权分 0（标题词×3、摘要词×1），命中词数 0；阈值 相关≥6 / 可能相关≥2，故判为不相关。",
+            "record_id": "S11",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "rule_id": "R3",
+            "title_hits": 0,
+            "weighted_score": 0
+          }
+        ],
+        "disagreements": [],
+        "duplicates": [],
+        "identified_count": 12,
+        "issues": [],
+        "notice": "",
+        "prisma": {
+          "balance_ok": true,
+          "duplicates_removed": 0,
+          "excluded": 2,
+          "identified": 12,
+          "identity_detail": "identified=12, screened=12, removed=0, excluded=2, included=10",
+          "identity_ok": true,
+          "included": 10,
+          "screened": 12
+        },
+        "project_title": "自检",
+        "protocol": "",
+        "records": [
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "249b653dc8f38d41",
+            "missing_fields": [],
+            "record_id": "S00",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 0",
+            "title_norm": "0 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "4a5f3804edc4f038",
+            "missing_fields": [],
+            "record_id": "S01",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 1",
+            "title_norm": "1 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "e48d24bc31db0c5b",
+            "missing_fields": [],
+            "record_id": "S02",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 2",
+            "title_norm": "2 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "b7e19ae16ab193da",
+            "missing_fields": [],
+            "record_id": "S03",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 3",
+            "title_norm": "3 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "014d4be02528cc95",
+            "missing_fields": [],
+            "record_id": "S04",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 4",
+            "title_norm": "4 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "eb4bbbf11172719c",
+            "missing_fields": [],
+            "record_id": "S05",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 5",
+            "title_norm": "5 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "8eab51cf21b6705f",
+            "missing_fields": [],
+            "record_id": "S06",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 6",
+            "title_norm": "6 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "407a644abe9f9a5e",
+            "missing_fields": [],
+            "record_id": "S07",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 7",
+            "title_norm": "7 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "d8b359a87ac56419",
+            "missing_fields": [],
+            "record_id": "S08",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 8",
+            "title_norm": "8 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "Evidence retrieval supports claim checking in research agents.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "01316f57d026a010",
+            "missing_fields": [],
+            "record_id": "S09",
+            "reviewer_a": "relevant",
+            "reviewer_b": "relevant",
+            "source_db": "memory",
+            "title": "Hallucination and citation verification study number 9",
+            "title_norm": "9 citation hallucination number verification",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "We measure oven temperature and dough acidity over time.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "07da28e44d0f1c87",
+            "missing_fields": [],
+            "record_id": "S10",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "source_db": "memory",
+            "title": "Sourdough baking kinetics trial number 10",
+            "title_norm": "10 baking kinetics number sourdough trial",
+            "venue": "Self Test Venue",
+            "year": 2024
+          },
+          {
+            "abstract": "We measure oven temperature and dough acidity over time.",
+            "doi": "",
+            "doi_raw": "",
+            "fingerprint": "9021a7ad8be483d2",
+            "missing_fields": [],
+            "record_id": "S11",
+            "reviewer_a": "irrelevant",
+            "reviewer_b": "irrelevant",
+            "source_db": "memory",
+            "title": "Sourdough baking kinetics trial number 11",
+            "title_norm": "11 baking kinetics number sourdough trial",
+            "venue": "Self Test Venue",
+            "year": 2024
+          }
+        ],
+        "reference_date": "",
+        "removed_records": [],
+        "reviewers": [
+          "reviewer_a",
+          "reviewer_b"
+        ],
+        "source_file": "",
+        "stats": {
+          "adjudicated_count": 0,
+          "agreement_rate": 1.0,
+          "cohens_kappa": 1.0,
+          "counts": {
+            "irrelevant": 2,
+            "possibly": 0,
+            "relevant": 10
+          },
+          "disagreement_count": 0,
+          "expected_agreement": 0.722222,
+          "include_count": 10,
+          "machine_final_alignment": 1.0,
+          "observed_agreement": 1.0,
+          "ratios": {
+            "irrelevant": 0.166667,
+            "possibly": 0.0,
+            "relevant": 0.833333
+          },
+          "total": 12
+        },
+        "topic_keywords": [
+          "hallucination",
+          "citation",
+          "evidence",
+          "verification"
+        ]
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_states_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_prisma",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_kappa",
+      "passed": true
+    },
+    {
+      "actual": 93,
+      "expected": 93,
+      "name": "self_test_payload_total",
+      "passed": true
+    }
+  ],
+  "passed": 94,
+  "total": 94
+}

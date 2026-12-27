@@ -1,0 +1,61 @@
+{
+  "dispute_count": 4,
+  "disputes": [
+    {
+      "distinct_labels": 2,
+      "gold_label": "relevant",
+      "item_id": "S002",
+      "labels": {
+        "annotator_A": "relevant",
+        "annotator_B": "irrelevant",
+        "annotator_C": "relevant"
+      },
+      "priority_used": [],
+      "reason": "多数投票：标签 relevant 获 2/3 票",
+      "resolution_mode": "majority"
+    },
+    {
+      "distinct_labels": 2,
+      "gold_label": "irrelevant",
+      "item_id": "S003",
+      "labels": {
+        "annotator_A": "irrelevant",
+        "annotator_B": "relevant"
+      },
+      "priority_used": [
+        "annotator_A",
+        "annotator_B"
+      ],
+      "reason": "平局（各 1 票），按标注者优先级仲裁取 annotator_A 的标签 irrelevant",
+      "resolution_mode": "tie_break"
+    },
+    {
+      "distinct_labels": 2,
+      "gold_label": "irrelevant",
+      "item_id": "S006",
+      "labels": {
+        "annotator_A": "relevant",
+        "annotator_B": "irrelevant",
+        "annotator_C": "irrelevant"
+      },
+      "priority_used": [],
+      "reason": "多数投票：标签 irrelevant 获 2/3 票",
+      "resolution_mode": "majority"
+    },
+    {
+      "distinct_labels": 2,
+      "gold_label": "partial",
+      "item_id": "S007",
+      "labels": {
+        "annotator_A": "partial",
+        "annotator_B": "relevant"
+      },
+      "priority_used": [
+        "annotator_A",
+        "annotator_B"
+      ],
+      "reason": "平局（各 1 票），按标注者优先级仲裁取 annotator_A 的标签 partial",
+      "resolution_mode": "tie_break"
+    }
+  ]
+}

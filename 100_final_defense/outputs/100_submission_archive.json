@@ -1,0 +1,174 @@
+{
+  "archive_check": {
+    "duplicate_numbers": [],
+    "highest_prior_version": "1.1",
+    "issues": [],
+    "not_before_defense": true,
+    "not_before_finalization": true,
+    "number_present": true,
+    "number_status": "ok",
+    "number_unique": true,
+    "pending_fields": [],
+    "status": "ok",
+    "submitted_at_present": true,
+    "system_present": true,
+    "system_ref_present": true,
+    "version": "2",
+    "version_monotonic": true,
+    "version_raw": "v2.0"
+  },
+  "chain_verification": {
+    "consistent": true,
+    "detail": "链长 3 条，链头摘要 38afa2b08c8cf2ff…，不一致条目 0 条",
+    "head_sha256": "38afa2b08c8cf2ff1b46f4103dcc79e73cbc1ca43f70955f09950a7f5eeb98c0",
+    "length": 3,
+    "mismatched_seqs": []
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "defense": {
+    "defended_at": "2026-11-16T14:00:00+08:00",
+    "minutes_total": 3,
+    "venue": "合成答辩室"
+  },
+  "generated_artifacts": [
+    {
+      "path": "100_final_thesis.pdf",
+      "sha256": "723e9be02115d7b05b520ed06f2d2174dc48a4244c3a6e8f90b80349fdd99a71",
+      "size_bytes": 23411
+    },
+    {
+      "path": "100_final_thesis.md",
+      "sha256": "3a3e025ca842e589b83b7de02223e57d55c4268d8d2096975d80c39faadae879",
+      "size_bytes": 8318
+    },
+    {
+      "path": "100_defense_receipt.md",
+      "sha256": "e403ffc99c96a9bdf04307f1cd972608fc92184e38e71ce3e6853b6da15df620",
+      "size_bytes": 4232
+    },
+    {
+      "path": "100_defense_record.csv",
+      "sha256": "de13c3308a7a69f89ab2bab87fffd02b70c22c030fc5fbc0c2eebc0bc7e2b4a0",
+      "size_bytes": 1012
+    },
+    {
+      "path": "100_revision_closure.csv",
+      "sha256": "69a51e0b0791f710279fabdea1e73a71d4601c09a4c9ec887dd84c2f76b8d50f",
+      "size_bytes": 810
+    },
+    {
+      "path": "100_leftover_closure.csv",
+      "sha256": "5bb278c5d257fb0075a55264b63e5a9ac03adeb84ef8661f20c053b6416a7371",
+      "size_bytes": 861
+    }
+  ],
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "human_gate_state": "confirmed",
+  "manifest_checks": [
+    {
+      "declared_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "declared_size": 469,
+      "issues": [],
+      "name": "100_final_thesis_body.md",
+      "recomputed_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "recomputed_size": 469,
+      "required_role": true,
+      "role": "final_thesis_body",
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "declared_sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "declared_size": 143,
+      "issues": [],
+      "name": "100_defense_minutes.md",
+      "recomputed_sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "recomputed_size": 143,
+      "required_role": false,
+      "role": "defense_minutes",
+      "sha256_match": true,
+      "size_match": true
+    }
+  ],
+  "manifest_cross": {
+    "body_file_name": "100_final_thesis_body.md",
+    "body_file_present": true,
+    "consistent": true,
+    "detail": "已用清单中终稿正文复算 2 条修订锚点，未命中 0 条",
+    "missing_anchor_ids": [],
+    "verifiable": true
+  },
+  "mode": "selftest",
+  "overall_state": "archived",
+  "prior_submissions": [
+    {
+      "manuscript_number": "SYNTH-THESIS-0000",
+      "note": "合成历史提交一：初稿",
+      "submitted_at": "2026-06-15T10:00:00+08:00",
+      "version": "1",
+      "version_raw": "v1.0"
+    },
+    {
+      "manuscript_number": "SYNTH-THESIS-0000-R1",
+      "note": "合成历史提交二：校样稿",
+      "submitted_at": "2026-09-20T10:00:00+08:00",
+      "version": "1.1",
+      "version_raw": "v1.1"
+    }
+  ],
+  "slug": "final_defense",
+  "statements": {
+    "archive": "本归档由步骤 100 在本地生成，用于记录正式答辩、终稿修订闭环与学校系统提交回执；它证明录入材料内部自洽，不等于学位系统已经受理或学位委员会已经作出评定。",
+    "no_judge": "本程序未代替评委提问：评委问题的文本只能由研究者在答辩现场如实录入，程序只做逐条记录、差集核对与归档，不生成、不推断任何提问内容。",
+    "offline": "本程序未联网提交学位论文终稿：仅在本地核对答辩记录、修订闭环与遗留项处置，并登记、归档提交回执；没有访问任何学校学位系统，也没有代替作者完成任何提交动作。",
+    "pending": "缺少真实提交记录、人工确认或上游证据时，相关字段一律记为 pending：程序不代填提交时间、稿件编号、版本号、系统受理号或遗留项处置结论。"
+  },
+  "step": 100,
+  "submission": {
+    "manuscript_number": "SYNTH-THESIS-0001",
+    "operator": "合成提交人",
+    "receipt_note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+    "status": "submitted",
+    "submitted_at": "2026-11-16T21:00:00+08:00",
+    "system": "合成学位系统",
+    "system_ref": "SYNTH-SYS-0001",
+    "version": "2",
+    "version_raw": "v2.0"
+  },
+  "submission_chain": [
+    {
+      "kind": "prior_submission",
+      "manuscript_number": "SYNTH-THESIS-0000",
+      "note": "合成历史提交一：初稿",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_sha256": "2816a416332ad428a69bd9176a945f477900b377618759cebcc79f143f7b7a1e",
+      "seq": 1,
+      "submitted_at": "2026-06-15T10:00:00+08:00",
+      "version": "1"
+    },
+    {
+      "kind": "prior_submission",
+      "manuscript_number": "SYNTH-THESIS-0000-R1",
+      "note": "合成历史提交二：校样稿",
+      "prev_hash": "2816a416332ad428a69bd9176a945f477900b377618759cebcc79f143f7b7a1e",
+      "record_sha256": "af008250f12a129dfcffb791ab4ab7d2b2117f92920311381decc41d0097f9cb",
+      "seq": 2,
+      "submitted_at": "2026-09-20T10:00:00+08:00",
+      "version": "1.1"
+    },
+    {
+      "kind": "final_thesis_submission",
+      "manuscript_number": "SYNTH-THESIS-0001",
+      "note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+      "prev_hash": "af008250f12a129dfcffb791ab4ab7d2b2117f92920311381decc41d0097f9cb",
+      "record_sha256": "38afa2b08c8cf2ff1b46f4103dcc79e73cbc1ca43f70955f09950a7f5eeb98c0",
+      "seq": 3,
+      "submitted_at": "2026-11-16T21:00:00+08:00",
+      "version": "2"
+    }
+  ],
+  "tags": {
+    "archive": "ARCHIVE: VERSION IS MONOTONIC, SUBMISSION TIME IS NOT EARLIER THAN THE DEFENSE, MANIFEST SHA-256 IS RECOMPUTED",
+    "offline": "OFFLINE-SUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM"
+  }
+}

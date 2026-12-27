@@ -1,0 +1,50 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料，但不是已采集的真实实验数据：本数据源清单与采集协议由研究者（research_agent 代执行）依据 026 变量操作化、027 预注册指标、028 单因子阶梯条件矩阵，规划本课题『手性比例与方向对胶黏剂粘接强度的影响』所需数据的来源与采集方式。DS01 为自建实验测量来源（材料试片制备+力学测试+环境记录），不含人类受试与敏感数据；许可 internal-approved 为本研究组自建数据的内部受控标识，不冒充任何外部法务授权；本记录不构成已完成的法律或伦理审查。variables_026 的 9 个变量逐条对应 026 的 V01-V09，采集字段与变量在类型/单位/取值范围上一一对应。血缘承接 026/027/028（RESEARCHER_INPUT），不引用与本课题无关的 007 RAG 假设产物。",
+  "project_title": "手性比例与方向对胶黏剂粘接强度的影响（029 数据源与采集协议）",
+  "reference_date": "2026-11-18",
+  "data_origin_note": "本清单为研究设计阶段的数据来源规划（plan），不是已采集数据的清单；许可与审批字段如实反映自建数据的内部受控状态，程序只做格式合法性与一一对应校验，不代替法务/伦理审批。",
+  "variables_026": [
+    {"variable_id": "V01", "name": "手性配对类型", "role": "IV", "data_type": "enum", "unit": "category", "value_range": {}, "allowed_values": ["homo", "rac", "hetero"], "measurement": "按投料手性比例编码", "description": "对应 026-V01；三水平 homochiral/racemic/heterochiral"},
+    {"variable_id": "V02", "name": "相对取向角", "role": "IV", "data_type": "enum", "unit": "category", "value_range": {}, "allowed_values": ["deg0", "deg45", "deg90"], "measurement": "取向夹具刻度设定", "description": "对应 026-V02；0/45/90 度三档"},
+    {"variable_id": "V03", "name": "儿茶酚交联密度", "role": "IV", "data_type": "float", "unit": "percent", "value_range": {"min": 0, "max": 100}, "allowed_values": [], "measurement": "交联单体摩尔百分比", "description": "对应 026-V03；catechol mol%"},
+    {"variable_id": "V04", "name": "搭接剪切粘接强度", "role": "DV", "data_type": "float", "unit": "kPa", "value_range": {"min": 0, "max": 500}, "allowed_values": [], "measurement": "搭接剪切峰值载荷除以粘接面积", "description": "对应 026-V04；027 主指标 M01 的分子/分母来源"},
+    {"variable_id": "V05", "name": "界面断裂能", "role": "DV", "data_type": "float", "unit": "J/m2", "value_range": {"min": 0, "max": 100}, "allowed_values": [], "measurement": "180° 剥离平台力除以胶层宽度", "description": "对应 026-V05；027 次指标 M03 的来源"},
+    {"variable_id": "V06", "name": "基底表面粗糙度Ra", "role": "control", "data_type": "float", "unit": "um", "value_range": {"min": 0, "max": 10}, "allowed_values": [], "measurement": "白光干涉轮廓仪测 Ra", "description": "对应 026-V06；028 的 CF03 基底粗糙度"},
+    {"variable_id": "V07", "name": "固化温度", "role": "control", "data_type": "float", "unit": "degC", "value_range": {"min": 20, "max": 80}, "allowed_values": [], "measurement": "恒温箱温度传感器记录", "description": "对应 026-V07；固化环境温度（定距）"},
+    {"variable_id": "V08", "name": "环境湿度", "role": "confounder", "data_type": "float", "unit": "percent", "value_range": {"min": 0, "max": 100}, "allowed_values": [], "measurement": "温湿度记录仪读取相对湿度", "description": "对应 026-V08；028 的 CF01"},
+    {"variable_id": "V09", "name": "涂层厚度", "role": "confounder", "data_type": "float", "unit": "um", "value_range": {"min": 0, "max": 200}, "allowed_values": [], "measurement": "膜厚仪台阶法测干膜厚度", "description": "对应 026-V09；028 的 CF02"}
+  ],
+  "data_sources": [
+    {
+      "id": "DS01",
+      "name": "自建手性-粘附实验测量数据集",
+      "type": "self_collected",
+      "provider": "本研究组自建（research_agent 代规划）",
+      "license_id": "internal-approved",
+      "ethics_approval_no": "",
+      "acquisition_method": "manual_entry",
+      "verifiable_ref": "E:/research_project/026_operationalization/outputs/026_variables.json; E:/research_project/028_condition_design/outputs/028_conditions.json",
+      "update_frequency": "on_demand",
+      "retention_period": "P5Y",
+      "contains_human_subjects": false,
+      "contains_animal_data": false,
+      "contains_sensitive_data": false,
+      "privacy_basis": "none",
+      "sampling_plan": {"method": "stratified", "fraction": 1.0, "seed": 20261118, "strata": ["chirality", "orientation", "batch"], "note": "按 028 条件矩阵分层，固定种子区组随机化分配试片"},
+      "desensitization_plan": {"method": "not-required", "fields": [], "note": "材料试片测量数据不含个人数据，无需脱敏"},
+      "fields": [
+        {"field_id": "F01", "name": "手性配对类型编码", "maps_to": "V01", "data_type": "enum", "unit": "category", "value_range": {}, "allowed_values": ["homo", "rac", "hetero"], "nullable": false, "pii_flag": false, "description": "投料记录中的手性配对编码"},
+        {"field_id": "F02", "name": "相对取向角档位", "maps_to": "V02", "data_type": "enum", "unit": "category", "value_range": {}, "allowed_values": ["deg0", "deg45", "deg90"], "nullable": false, "pii_flag": false, "description": "装配夹具角度档位编码"},
+        {"field_id": "F03", "name": "儿茶酚摩尔百分比", "maps_to": "V03", "data_type": "float", "unit": "percent", "value_range": {"min": 0, "max": 100}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "交联单体投料摩尔百分比"},
+        {"field_id": "F04", "name": "搭接剪切强度值", "maps_to": "V04", "data_type": "float", "unit": "kPa", "value_range": {"min": 0, "max": 500}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "试验机换算的剪切强度 kPa"},
+        {"field_id": "F05", "name": "界面断裂能值", "maps_to": "V05", "data_type": "float", "unit": "J/m2", "value_range": {"min": 0, "max": 100}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "剥离试验换算的界面断裂能"},
+        {"field_id": "F06", "name": "基底粗糙度Ra值", "maps_to": "V06", "data_type": "float", "unit": "um", "value_range": {"min": 0, "max": 10}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "轮廓仪测得的 Ra"},
+        {"field_id": "F07", "name": "固化温度值", "maps_to": "V07", "data_type": "float", "unit": "degC", "value_range": {"min": 20, "max": 80}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "固化过程温度记录"},
+        {"field_id": "F08", "name": "环境湿度值", "maps_to": "V08", "data_type": "float", "unit": "percent", "value_range": {"min": 0, "max": 100}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "测试舱相对湿度"},
+        {"field_id": "F09", "name": "干膜厚度值", "maps_to": "V09", "data_type": "float", "unit": "um", "value_range": {"min": 0, "max": 200}, "allowed_values": [], "nullable": false, "pii_flag": false, "description": "膜厚仪测得的干膜厚度"}
+      ],
+      "notes": "材料实验自建数据，无人类受试/动物/敏感数据；许可为内部受控标识，需真人研究者在正式采集前完成法务与伦理确认"
+    }
+  ]
+}

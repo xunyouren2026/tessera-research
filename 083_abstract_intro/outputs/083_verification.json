@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "path": "083_element_map.csv",
+      "sha256": "f579e3232c3628f07bc9e74085a10b7393ed242c706427c4920dff38311f2ce5",
+      "size_bytes": 1219
+    },
+    {
+      "path": "083_sentence_metrics.csv",
+      "sha256": "6d3284574c8a80cb0c465485bf1ce4b612aee3ea3bfabc721252299f15778c67",
+      "size_bytes": 1188
+    },
+    {
+      "path": "083_issues.csv",
+      "sha256": "00ea1e17be4fb0ff1775ffa679895d409690f06ac95d973c69bea1fd6cc28381",
+      "size_bytes": 182
+    },
+    {
+      "path": "083_structure.json",
+      "sha256": "bbc11a320860007833c4a3db19c663f317f01db6e2340c1d7570163256d31a02",
+      "size_bytes": 23884
+    },
+    {
+      "path": "083_abstract_intro.md",
+      "sha256": "8fc294104baa58b72c209020605ae0b2e8611cb487a74f568accccae2582e6d5",
+      "size_bytes": 8564
+    },
+    {
+      "path": "083_self_test.json",
+      "sha256": "711c1b15484fc3ebfe1fc23b76eec5151a74bedd4030488f7d620d3cffffa8d9",
+      "size_bytes": 83185
+    }
+  ],
+  "fingerprint": "2e148422996ee880681b73d0b8e31a55992b1e98dbc5ba8983a70287bc4475dc",
+  "generated_at": "2026-12-27T04:27:28+00:00",
+  "mode": "selftest",
+  "notes": {
+    "author": "合成自检作者（非真实署名）",
+    "available": true,
+    "notes": [
+      "核对关键词与目标期刊的字数上限是否一致",
+      "确认贡献条目与结果表逐条对应"
+    ],
+    "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE"
+  },
+  "recomputed_from_artifacts": {
+    "abstract_effective_length": 164,
+    "abstract_keyword_coverage": 1.0,
+    "abstract_matches_bundle": true,
+    "abstract_sentence_count": 4,
+    "abstract_sentences": [
+      "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。",
+      "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。",
+      "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。",
+      "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+    ],
+    "element_count_matches": true,
+    "fingerprint_matches": true,
+    "markdown_readable": true,
+    "paragraph_effective_lengths": {
+      "contribution": 75,
+      "importance": 57,
+      "limitation": 100
+    },
+    "paragraphs_match_bundle": true,
+    "stored_error_total": 0,
+    "structure_readable": true
+  },
+  "requires_human": true,
+  "slug": "abstract_intro",
+  "status": "pending_author_review",
+  "step": 83,
+  "structure": {
+    "abstract_effective_length": 164,
+    "abstract_sentence_count": 4,
+    "contribution_count": 2,
+    "error_total": 0,
+    "intro_paragraph_count": 3,
+    "issue_total": 1,
+    "keyword_coverage": 1.0,
+    "prior_work_count": 2,
+    "warning_total": 1
+  },
+  "upstream": {
+    "available": true,
+    "chars": 3410,
+    "keyword_coverage": 0.0,
+    "keyword_found": 0,
+    "keyword_total": 3,
+    "label": "full_draft_v1",
+    "main_artifact": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+    "missing_numbers": [
+      "0.83"
+    ],
+    "number_found": 0,
+    "number_total": 1,
+    "numbers": [
+      "0.83"
+    ],
+    "path": "082_full_draft_v1/outputs/082_draft_v1.md",
+    "reason": "已读取 082 Markdown 全文用于数字对齐",
+    "sha256": "753670b80951c7e106c588b33834d0e86d1611b09ec86094e54b288794a4862e",
+    "step": 82
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "protocol": {
+    "protocol_id": "ANNOT-PROTO-050",
+    "version": "1.3.0",
+    "label_set": ["relevant", "irrelevant", "partial"],
+    "guideline": "依据评估集标注手册对每条样本判定相关性；三类互斥，partial 用于主体相关但证据不完整的样本。",
+    "blinding_instructions": "第二标注者在密封表单上独立标注，不得查看第一标注者标签、记录或任何汇总结果。",
+    "frozen_at": "2026-11-01T12:00:00Z",
+    "kappa_convention": "landis_koch_substantial"
+  },
+  "thresholds": {
+    "kappa_min": 0.60,
+    "percent_agreement_min": 0.75,
+    "per_label_agreement_min": 0.60
+  },
+  "annotators": {
+    "first": {
+      "annotator_id": "ANNOT-A1",
+      "name": "第一标注者",
+      "role": "primary",
+      "started_at": "2026-11-02T09:00:00Z",
+      "finished_at": "2026-11-02T17:00:00Z"
+    },
+    "second": {
+      "annotator_id": "ANNOT-B2",
+      "name": "第二标注者（独立盲标）",
+      "role": "independent_secondary",
+      "started_at": "2026-11-03T09:00:00Z",
+      "finished_at": "2026-11-03T17:00:00Z",
+      "blind_attestation": {
+        "attested_at": "2026-11-03T17:10:00Z",
+        "did_not_view_first_labels": true,
+        "method": "sealed_form",
+        "form_id": "BF-050-02",
+        "witness": "coordination_office"
+      }
+    }
+  },
+  "first_annotations": [
+    {"sample_id": "S001", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:01:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S002", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:02:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S003", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:03:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S004", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:04:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S005", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:05:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S006", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:06:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S007", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:07:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S008", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:08:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S009", "label": "irrelevant", "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:09:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S010", "label": "irrelevant", "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:10:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S011", "label": "irrelevant", "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:11:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S012", "label": "irrelevant", "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:12:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S013", "label": "partial",    "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:13:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S014", "label": "partial",    "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:14:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S015", "label": "partial",    "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:15:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S016", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:16:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S017", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:17:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S018", "label": "irrelevant", "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:18:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S019", "label": "partial",    "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:19:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"},
+    {"sample_id": "S020", "label": "relevant",   "annotator_id": "ANNOT-A1", "annotated_at": "2026-11-02T09:20:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-01"}
+  ],
+  "second_annotations": [
+    {"sample_id": "S001", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:01:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S002", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:02:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S003", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:03:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S004", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:04:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S005", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:05:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S006", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:06:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S007", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:07:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S008", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:08:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S009", "label": "irrelevant", "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:09:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S010", "label": "irrelevant", "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:10:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S011", "label": "irrelevant", "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:11:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S012", "label": "irrelevant", "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:12:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S013", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:13:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S014", "label": "relevant",   "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:14:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S015", "label": "irrelevant", "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:15:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S016", "label": "partial",    "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:16:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S017", "label": "partial",    "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:17:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S018", "label": "partial",    "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:18:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S019", "label": "partial",    "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:19:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"},
+    {"sample_id": "S020", "label": "irrelevant", "annotator_id": "ANNOT-B2", "annotated_at": "2026-11-03T09:20:00Z", "protocol_version": "1.3.0", "blind_form_id": "BF-050-02"}
+  ],
+  "adjudication_records": [
+    {"record_id": "ADJ-001", "sample_id": "S013", "adjudicated_label": "relevant", "adjudicator": "arbiter_01", "reason": "依据手册 3.2 条，主体相关但证据不完整的样本仍判为 relevant，记录裁决理由", "adjudicated_at": "2026-11-05T10:00:00Z"}
+  ],
+  "revision_plan": {
+    "triggered": true,
+    "reason": "Cohen kappa 与 partial 标签逐标签一致率低于惯例阈值，触发手册重训与分歧重标",
+    "actions": [
+      {"action_id": "R1", "target_type": "label", "label": "partial",
+       "action": "澄清 partial 与 relevant/irrelevant 的判定边界，更新手册 3.2 条后对全部涉及 partial 的样本重标",
+       "sample_ids": ["S013", "S014", "S015", "S016", "S017", "S018", "S019"],
+       "owner": "annotation_lead", "due": "2026-12-01"},
+      {"action_id": "R2", "target_type": "sample", "label": "",
+       "action": "对 S20 的 relevant/irrelevant 分歧组织第三方裁决并回写裁决理由",
+       "sample_ids": ["S020"], "owner": "adjudication_board", "due": "2026-12-02"}
+    ]
+  }
+}

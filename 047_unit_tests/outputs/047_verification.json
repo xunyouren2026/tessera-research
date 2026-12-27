@@ -1,0 +1,86 @@
+{
+  "artifact_dir": "047_tests",
+  "assertion_audit": {
+    "passed": true,
+    "total_exceptional": 14,
+    "unasserted_case_ids": [],
+    "with_raises": 14
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "fingerprint_count": 7,
+  "independent_run": {
+    "command": "python run_tests.py",
+    "ok_output": true,
+    "returncode": 0,
+    "stdout_tail": "ian (test_suite.TestNormal.test_normal_percentile_median) ... ok test_normal_safe_divide (test_suite.TestNormal.test_normal_safe_divide) ... ok ---------------------------------------------------------------------- Ran 45 tests in 0.004s OK"
+  },
+  "input_case_definition_count": 13,
+  "input_declared_categories": [
+    "boundary",
+    "exceptional",
+    "normal"
+  ],
+  "input_expected_exceptions": [
+    "ValueError",
+    "ZeroDivisionError",
+    "TypeError",
+    "KeyError",
+    "IndexError"
+  ],
+  "input_function_spec_count": 14,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "pass_rate_wilson_lower_bound": 0.9213484011502668,
+  "source_case_count": 45,
+  "source_exception_names": [
+    "IndexError",
+    "KeyError",
+    "TypeError",
+    "ValueError",
+    "ZeroDivisionError"
+  ],
+  "source_line_count_p50": 89.5,
+  "source_line_count_p95": 166.0,
+  "source_target_functions": [
+    "chunk_list",
+    "clamp",
+    "dict_lookup",
+    "fibonacci",
+    "grade_from_score",
+    "is_palindrome",
+    "item_at",
+    "levenshtein",
+    "linear_search",
+    "mean",
+    "normalize_token",
+    "parse_positive_int",
+    "percentile",
+    "safe_divide"
+  ],
+  "source_three_category_counts": {
+    "boundary": 17,
+    "exceptional": 14,
+    "normal": 14
+  },
+  "step": 47,
+  "summary": {
+    "all_green": true,
+    "counts": {
+      "boundary": 17,
+      "exceptional": 14,
+      "normal": 14
+    },
+    "duration_seconds": 0.001026800000545336,
+    "errors": 0,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "passed": 45,
+    "ran_tests": 45,
+    "skipped": 0,
+    "total": 45
+  },
+  "upstream_availability": {
+    "44": true,
+    "45": true,
+    "46": true
+  }
+}

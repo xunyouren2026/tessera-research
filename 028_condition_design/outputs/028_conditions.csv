@@ -1,0 +1,6 @@
+condition_id,name,type,is_control_anchor,purpose,rationale,factor_levels,combination_key,confounder_note_count,confounder_ids,allocated
+C01,rac_low_neg,negative_control,1,提供外消旋、无儿茶酚增强、0° 取向的阴性参照，界定搭接剪切强度的背景下限,该组合不启用同手性配对与儿茶酚增强两项待测机制，用作判断背景响应幅度的阴性锚点,catechol=low|chirality=rac|orientation=deg0,catechol=low|chirality=rac|orientation=deg0,2,"CF01,CF02",24
+C02,homo_low_baseline,baseline,1,与 C01 仅差 chirality 的基线条件，用于在同一剪切指标下估计手性主效应（对应 027-M01）,保留低儿茶酚与 0° 取向，仅把配对改为同手性，构成单因子可比对 C01-C02,catechol=low|chirality=homo|orientation=deg0,catechol=low|chirality=homo|orientation=deg0,2,"CF02,CF03",24
+C03,homo_high_treatment,treatment,0,主处理条件：同手性加高儿茶酚交联、0° 取向；与 C02 仅差 catechol，估计儿茶酚增强效应,在基线上只提升儿茶酚交联密度，构成单因子可比对 C02-C03，并作为取向消融的参照,catechol=high|chirality=homo|orientation=deg0,catechol=high|chirality=homo|orientation=deg0,2,"CF01,CF02",24
+C04,homo_high_deg90_ablation,ablation,0,取向消融条件：把 0° 改为 90°，与 C03 仅差 orientation，估计取向各向异性效应（对应 027-M02）,移除平行取向增益后测垂直方向强度，构成单因子可比对 C03-C04,catechol=high|chirality=homo|orientation=deg90,catechol=high|chirality=homo|orientation=deg90,2,"CF03,CF01",24
+C05,homo_high_deg45_pos,positive_control,0,阳性参照条件：同手性加高儿茶酚、45° 中间取向，预期强度高于阴性参照，确认检测体系有响应,45° 为中间取向水平，与 C03/C04 各差一个取向因子，构成单因子可比对，验证体系可检出取向梯度,catechol=high|chirality=homo|orientation=deg45,catechol=high|chirality=homo|orientation=deg45,2,"CF02,CF03",24

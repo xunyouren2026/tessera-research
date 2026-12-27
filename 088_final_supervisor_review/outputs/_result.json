@@ -1,0 +1,237 @@
+{
+  "acceptance_criteria": "贡献声明与 gap/假设对应；局限性覆盖红队清单；作者顺序/署名确认",
+  "artifacts": [
+    "088_correspondence.csv",
+    "088_followups.csv",
+    "088_review.json",
+    "088_final_review.md",
+    "088_self_test.json",
+    "088_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 7950 字符（下限 3000），必需小节 7/7 齐备",
+      "evidence": "088_final_review.md",
+      "name": "main_report_complete",
+      "passed": true
+    },
+    {
+      "detail": "重算 4 条贡献，全部对应完整=True，状态不一致 无",
+      "evidence": "088_review.json",
+      "name": "contribution_link_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "锚点缺口 0 条，证据缺口 0 条；已登记锚点 5 个、证据 5 个",
+      "evidence": "088_correspondence.csv",
+      "name": "contribution_references_exist",
+      "passed": true
+    },
+    {
+      "detail": "红队清单 5 条，已覆盖 5 条，缺失 无",
+      "evidence": "088_correspondence.csv",
+      "name": "limitations_cover_red_team",
+      "passed": true
+    },
+    {
+      "detail": "覆盖行 5/5，未覆盖 无",
+      "evidence": "088_review.json",
+      "name": "red_team_coverage_rows_complete",
+      "passed": true
+    },
+    {
+      "detail": "顺序号 [1, 2, 3, 4]；重复 []，跳号 []，越界 []",
+      "evidence": "088_correspondence.csv",
+      "name": "author_order_is_permutation",
+      "passed": true
+    },
+    {
+      "detail": "归属冲突 0 条；匹配 4/4，未归属 无",
+      "evidence": "088_correspondence.csv",
+      "name": "author_contribution_consistent",
+      "passed": true
+    },
+    {
+      "detail": "署名记录存在=True，顺序逆序数=0，合规=True",
+      "evidence": "088_final_review.md",
+      "name": "signature_confirmed",
+      "passed": true
+    },
+    {
+      "detail": "受审目标 12 个，缺记录 无",
+      "evidence": "088_review.json",
+      "name": "decisions_cover_all_targets",
+      "passed": true
+    },
+    {
+      "detail": "记录 12 条；通过 12、驳回 0、缺记录 0",
+      "evidence": "088_review.json",
+      "name": "decision_counts_consistent",
+      "passed": true
+    },
+    {
+      "detail": "未通过/未审定 0 个，未进待办 无；待办 0 条",
+      "evidence": "088_followups.csv",
+      "name": "followups_cover_non_approved",
+      "passed": true
+    },
+    {
+      "detail": "CSV 0 行 / JSON 0 行，顺序一致=True",
+      "evidence": "088_followups.csv",
+      "name": "followup_table_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "CSV 38 行 / 重算 38 行",
+      "evidence": "088_correspondence.csv",
+      "name": "correspondence_matrix_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "判据 4 行，不满足/不可复算 无",
+      "evidence": "088_review.json",
+      "name": "acceptance_criteria_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "重算 d12156b502cb3967… vs 记录 d12156b502cb3967…",
+      "evidence": "088_review.json",
+      "name": "fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "链长 12，问题 无",
+      "evidence": "088_review.json",
+      "name": "decision_ledger_chain_valid",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 110/110 通过，要求 >= 40 且全过",
+      "evidence": "088_self_test.json",
+      "name": "module_self_test_sufficient",
+      "passed": true
+    },
+    {
+      "detail": "模式 selftest，合成声明=存在",
+      "evidence": "088_final_review.md",
+      "name": "mode_notice_consistent",
+      "passed": true
+    },
+    {
+      "detail": "requires_human=True 且报告含两条人工职责声明",
+      "evidence": "088_final_review.md",
+      "name": "human_confirmation_disclaimer",
+      "passed": true
+    },
+    {
+      "detail": "上游 2 个，异常 无，可用 2 个",
+      "evidence": "088_review.json",
+      "name": "upstream_snapshots_truthful",
+      "passed": true
+    },
+    {
+      "detail": "主产物 088_final_review.md 存在",
+      "evidence": "088_final_supervisor_review/outputs/088_final_review.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_078', 'UPSTREAM_STEP_087']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:30+00:00",
+  "metrics": {
+    "anchor_unresolved_total": 0,
+    "author_conflict_total": 0,
+    "author_order_ok": true,
+    "author_total": 4,
+    "author_unowned_total": 0,
+    "contribution_linked": 4,
+    "contribution_ratio": 1.0,
+    "contribution_total": 4,
+    "coverage_ratio": 1.0,
+    "criteria_failed": 0,
+    "data_origins": [
+      {
+        "name": "088_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/088_input.json",
+        "rows": 1,
+        "sha256": "bd1ff0063e5382bfb0a7c0203eb11c65d40065dcb66300130e342fdfbc2ed79c"
+      },
+      {
+        "name": "upstream_087",
+        "origin": "UPSTREAM_STEP_087",
+        "path": "087_revision_by_review/outputs/087_revision_log.md",
+        "rows": 1,
+        "sha256": "fe4084fcd8a66ad0fe9340c0804c7d393f0140495eef07b689fee9d487229dcd"
+      },
+      {
+        "name": "upstream_078",
+        "origin": "UPSTREAM_STEP_078",
+        "path": "078_red_team_review/outputs/078_redteam.md",
+        "rows": 1,
+        "sha256": "140ec08adac8953d6f03307564a91b173387ba4be8c6874ea4aa6d94d4caaea2"
+      }
+    ],
+    "decision_approved": 12,
+    "decision_invalid": 0,
+    "decision_needs_revision": 0,
+    "decision_pending": 0,
+    "decision_rejected": 0,
+    "decision_target_total": 12,
+    "decision_total": 12,
+    "evidence_unresolved_total": 0,
+    "fingerprint": "d12156b502cb3967e85bfe999a3affef310e80f0af32a0a00f7eaaf796044e30",
+    "followup_blocking": 0,
+    "followup_total": 0,
+    "gate_state": "approved_records_complete",
+    "ledger_length": 12,
+    "ledger_ok": true,
+    "limitation_total": 5,
+    "mode": "selftest",
+    "red_team_covered": 5,
+    "red_team_total": 5,
+    "red_team_uncovered": 0,
+    "requires_human_signature": true,
+    "self_test_passed": 110,
+    "self_test_total": 110,
+    "signature_present": true,
+    "signature_tau": 0,
+    "signature_valid": true,
+    "upstream_available": 2,
+    "upstream_matched": 5,
+    "upstream_missing": 0
+  },
+  "mode": "selftest",
+  "note": "贡献声明、局限条目、作者与终审意见均来自录入材料；程序核对了对应/覆盖/署名与意见完备性，但学术判断与最终签署仍须导师本人完成，approved_records_complete 只表示材料层面的对应关系齐备",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "final_supervisor_review",
+  "started_at": "2026-12-27T04:27:30+00:00",
+  "step": 88
+}

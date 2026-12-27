@@ -1,0 +1,712 @@
+{
+  "cases": [
+    {
+      "actual": "supervisor_review",
+      "expected": "supervisor_review",
+      "name": "spec_slug",
+      "passed": true
+    },
+    {
+      "actual": "010_review_notes.md",
+      "expected": "010_review_notes.md",
+      "name": "spec_artifact",
+      "passed": true
+    },
+    {
+      "actual": "010_review_notes.md",
+      "expected": "010_review_notes.md",
+      "name": "artifact_main_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": [
+        "必须改",
+        "建议改",
+        "讨论"
+      ],
+      "expected": [
+        "必须改",
+        "建议改",
+        "讨论"
+      ],
+      "name": "severities",
+      "passed": true
+    },
+    {
+      "actual": [
+        "不采纳",
+        "已闭环"
+      ],
+      "expected": [
+        "不采纳",
+        "已闭环"
+      ],
+      "name": "closed_states",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "states_count",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "tokenize",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "b5d4045c3f46",
+      "expected": "b5d4045c3f46",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "parse_date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_cn",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-01",
+      "expected": "2025-03-01",
+      "name": "parse_date_month",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": 30,
+      "expected": 30,
+      "name": "days_between",
+      "passed": true
+    },
+    {
+      "actual": -31,
+      "expected": -31,
+      "name": "days_between_negative",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_open_to_ack",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_resolved_to_verified",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_terminal_no_out",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_illegal_skip",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_unknown_state",
+      "passed": true
+    },
+    {
+      "actual": "已修订",
+      "expected": "已修订",
+      "name": "apply_transition_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "apply_transition_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_sequence_legal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "transition_sequence_illegal",
+      "passed": true
+    },
+    {
+      "actual": "处理中但尚未形成修订",
+      "expected": "处理中但尚未形成修订",
+      "name": "unclosed_reason_in_progress",
+      "passed": true
+    },
+    {
+      "actual": "处于终态但闭环回执不全（缺复核人、日期或书面理由）",
+      "expected": "处于终态但闭环回执不全（缺复核人、日期或书面理由）",
+      "name": "unclosed_reason_terminal_no_evidence",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "unclosed_reason_closed",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "schema_no_errors",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "meta_no_errors",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "comment_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "all_ids_unique",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "all_severities_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "all_actionable",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "actionability_count",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "state_histories_legal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_detects_bad_severity",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_detects_illegal_history",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "closure_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "closed_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R02",
+        "R04",
+        "R05"
+      ],
+      "expected": [
+        "R02",
+        "R04",
+        "R05"
+      ],
+      "name": "unclosed_ids",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "closure_rate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_r01_closed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_r03_rejected_closed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "closure_r02_open",
+      "passed": true
+    },
+    {
+      "actual": "处理中但尚未形成修订",
+      "expected": "处理中但尚未形成修订",
+      "name": "closure_r02_reason",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "closure_r06_transitions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_all_legal",
+      "passed": true
+    },
+    {
+      "actual": {
+        "建议改": 2,
+        "必须改": 3,
+        "讨论": 1
+      },
+      "expected": {
+        "建议改": 2,
+        "必须改": 3,
+        "讨论": 1
+      },
+      "name": "severity_counts",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "severity_counts_sum",
+      "passed": true
+    },
+    {
+      "actual": {
+        "不采纳": 1,
+        "处理中": 1,
+        "已延期": 1,
+        "已闭环": 2,
+        "待处理": 1
+      },
+      "expected": {
+        "不采纳": 1,
+        "处理中": 1,
+        "已延期": 1,
+        "已闭环": 2,
+        "待处理": 1
+      },
+      "name": "state_counts",
+      "passed": true
+    },
+    {
+      "actual": {
+        "不采纳": 1,
+        "待补充": 0,
+        "部分采纳": 1,
+        "采纳": 2
+      },
+      "expected": {
+        "不采纳": 1,
+        "待补充": 0,
+        "部分采纳": 1,
+        "采纳": 2
+      },
+      "name": "action_counts",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "section_counts_all_one",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "must_fix_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "must_fix_closed",
+      "passed": true
+    },
+    {
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "must_fix_closure_rate",
+      "passed": true
+    },
+    {
+      "actual": 6.0,
+      "expected": 6.0,
+      "name": "weighted_open_score",
+      "passed": true
+    },
+    {
+      "actual": 6.0,
+      "expected": 6.0,
+      "name": "weighted_open_score_helper",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "closure_rate_in_stats",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "duplicate_pairs_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_check_all_resolved",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cross_check_orphan_empty",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cross_check_closed_without_revision",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cross_check_closed_without_verifier",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cross_check_unknown_actions",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "cross_check_unresolved_due",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "expected": 15,
+      "name": "trace_records",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "trace_all_legal",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "trace_initial_kind",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_review_meta",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_review_comment",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_revision_record",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_closure_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_closure_trace",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_review_stats",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_review_dataset",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "comment_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "comment_rows_r01_closed",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "expected": 15,
+      "name": "trace_jsonl_records",
+      "passed": true
+    },
+    {
+      "actual": "record_and_validate_only",
+      "expected": "record_and_validate_only",
+      "name": "structure_program_role",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structure_requires_human",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "structure_comment_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "不采纳",
+        "已闭环"
+      ],
+      "expected": [
+        "不采纳",
+        "已闭环"
+      ],
+      "name": "stats_payload_closed_states",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "plain_text_has_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "plain_text_has_closure_rate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_has_table",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_escaped",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_has_ids",
+      "passed": true
+    },
+    {
+      "actual": "local_record_and_closure_validation",
+      "expected": "local_record_and_closure_validation",
+      "name": "verification_level",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R02",
+        "R04",
+        "R05"
+      ],
+      "expected": [
+        "R02",
+        "R04",
+        "R05"
+      ],
+      "name": "verification_unclosed_ids",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    }
+  ],
+  "passed": 103,
+  "total": 103
+}

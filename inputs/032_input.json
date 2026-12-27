@@ -1,0 +1,99 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料，但不是已采集的真实观测数据，也不是两名真人标注者的真实独立判断：本标注矩阵由研究者（research_agent 代执行，非真人独立标注）为本课题『手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响』构造，性质是『标注协议可行性演练 / 流程预跑（dry-run pilot）』，用于验证 kappa 计算代码路径、阈值判定逻辑与『不达标→修订计划』闭环逻辑。标注者 ID（role_a / role_b）只是矩阵里的角色标签，不代表真实人类受试或真实标注员；程序对这份输入真实计算出 Cohen's kappa 及全部统计量，但该数值不构成真实 inter-annotator reliability 证据，真实 kappa 必须由两名真人对真实断口试片独立标注后才能得到，不得以本演练结果替代。synthetic=false：本文件是研究者录入的规划性演练材料，不是 selftest_inputs 中情感分类的合成自检语料，不得按合成材料对待，也不得冒充真实观测。上游血缘一律引用本课题真实编号 021-031：承接 031 标注手册 v1.0.0（协议指纹 1c3f708869135ad636efb3fbf3b42d1d1aeb4406687f087bac5135a057c470ea）的四个断口失效标签——内聚失效 cohesive_failure、界面失效 interfacial_failure、混合失效 mixed_failure、基材失效 substrate_failure；更早上游为 026 变量操作化（V04=搭接剪切粘接强度 kPa）、027 预注册冻结主指标（M01=tau_homo/tau_rac，其变量表交叉核验为 LOCAL_REGISTRY_FALLBACK）、028 条件设计（5 条件/120 例/seed=20261118）、029 数据源设计（DS01 自建实验）、030 功效分析（d=0.5 规划假设下 n=64/组，并如实记录 028 的 24 例/条件在该中等效应下功效不足）。诚信披露：026-031 的 SKILL.md 曾标注上游『007 假设』，但 007 产物实际主题是『检索增强/RAG 事实性错误率』，与本课题无关，一律引用 021-031 真实编号，不冒充 007。任何确认/审批均为『研究者自审（research_agent 代执行，非导师本人）』，不构成真实导师或伦理审批；human_review.signoff_state 由程序置为 pending_human_confirmation，未伪造任何真人确认。名义分类说明：断口失效模式是名义分类、无天然序，category_values 仅为满足加权 kappa 接口而赋予的任意索引 0/1/2/3，不代表物理 ordinal 距离；线性/二次加权 kappa 仅作参考，主统计量是未加权 Cohen's kappa。演练矩阵如实包含 1 个显式缺失单元（F037：role_b 因疑为制样缺陷无法判读，声明为 null），按 missing_policy=explicit 计入 n_missing 并在 dropped_pairs 中记录，不静默丢弃。演练矩阵算得 Cohen's kappa≈0.6226 < 目标 0.7（领域惯例），如实判定为不达标：本演练矩阵刻意保留内聚/界面/混合三类边界的真实歧义，不刻意造虚高 kappa 假装一致性好；因此提供闭环修订计划，指向 033 annotation_protocol_v2 要消除的歧义（面积口径 40%-60% 临界带、薄层残胶是否算界面分离、混合形貌与制样缺陷的区分），计划只由程序校验结构完整性，不替人批准。以上全部内容均不得被表述为真实评分者间信度结论或真实实验结论。",
+  "data_origin": "RESEARCHER_INPUT",
+  "pilot_id": "PILOT-032-DRYRUN-20261118",
+  "annotation_manual_ref": "031_annotation_protocol_v1/outputs/031_annotation_v1.md",
+  "categories": [
+    "cohesive_failure",
+    "interfacial_failure",
+    "mixed_failure",
+    "substrate_failure"
+  ],
+  "category_values": {
+    "cohesive_failure": 0.0,
+    "interfacial_failure": 1.0,
+    "mixed_failure": 2.0,
+    "substrate_failure": 3.0
+  },
+  "raters": ["role_a", "role_b"],
+  "missing_policy": "explicit",
+  "target_kappa": 0.7,
+  "items": [
+    {"item_id": "F001", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F002", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F003", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F004", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F005", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F006", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F007", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F008", "labels": {"role_a": "cohesive_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F009", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F010", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F011", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F012", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F013", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F014", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F015", "labels": {"role_a": "interfacial_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F016", "labels": {"role_a": "mixed_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F017", "labels": {"role_a": "mixed_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F018", "labels": {"role_a": "mixed_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F019", "labels": {"role_a": "mixed_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F020", "labels": {"role_a": "mixed_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F021", "labels": {"role_a": "mixed_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F022", "labels": {"role_a": "substrate_failure", "role_b": "substrate_failure"}},
+    {"item_id": "F023", "labels": {"role_a": "substrate_failure", "role_b": "substrate_failure"}},
+    {"item_id": "F024", "labels": {"role_a": "substrate_failure", "role_b": "substrate_failure"}},
+    {"item_id": "F025", "labels": {"role_a": "substrate_failure", "role_b": "substrate_failure"}},
+    {"item_id": "F026", "labels": {"role_a": "substrate_failure", "role_b": "substrate_failure"}},
+    {"item_id": "F027", "labels": {"role_a": "cohesive_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F028", "labels": {"role_a": "mixed_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F029", "labels": {"role_a": "cohesive_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F030", "labels": {"role_a": "mixed_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F031", "labels": {"role_a": "interfacial_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F032", "labels": {"role_a": "mixed_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F033", "labels": {"role_a": "interfacial_failure", "role_b": "mixed_failure"}},
+    {"item_id": "F034", "labels": {"role_a": "cohesive_failure", "role_b": "interfacial_failure"}},
+    {"item_id": "F035", "labels": {"role_a": "interfacial_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F036", "labels": {"role_a": "substrate_failure", "role_b": "cohesive_failure"}},
+    {"item_id": "F037", "labels": {"role_a": "cohesive_failure", "role_b": null}}
+  ],
+  "revision_plan": {
+    "summary": "演练矩阵 Cohen's kappa≈0.6226 未达目标 0.7（领域惯例），如实走不达标-修订计划路径；低一致标签为 cohesive_failure / interfacial_failure / mixed_failure，substrate_failure 逐标签 kappa≈0.8929 达标。修订计划逐条绑定三个低一致标签，指向 033 annotation_protocol_v2 要消除的歧义：40%-60% 面积临界带口径、薄层残胶是否算界面分离、混合形貌与制样缺陷的区分。本计划仅为研究者（research_agent 代执行，非真人独立标注）对演练矩阵的结构化修订安排，程序只校验结构与证据闭环，不替真人批准；真实 kappa 仍须两名真人对真实试片独立标注后重新测量。",
+    "actions": [
+      {
+        "action_id": "R1",
+        "target_label": "cohesive_failure",
+        "issue": "内聚失效与混合失效、界面失效在 40%-60% 残胶面积临界带判定不一致（演练单元 F027/F029 内聚 vs 混合，F034 内聚 vs 界面，F036 基材 vs 内聚），逐标签 kappa≈0.5532 低于 0.7",
+        "proposed_rule": "在 033 annotation_protocol_v2 中把 B02/B05/B07 的 60% 主导阈值与 40%-60% 混合带改为可量化的网格面积测量流程，规定两侧残胶面积估读的取样网格与取整规则，并补充临界带正/反例；仍存疑按 031 歧义流程由第二标注员裁决，不由个人改判。",
+        "evidence_item_ids": ["F027", "F029", "F034", "F036"],
+        "owner": "研究者自审（research_agent 代执行；真人标注负责人待指派）",
+        "status": "open",
+        "created_at": "2026-11-18",
+        "reviewer": ""
+      },
+      {
+        "action_id": "R2",
+        "target_label": "interfacial_failure",
+        "issue": "界面失效与混合失效在薄层残胶是否算界面分离上判定不一致（演练单元 F031/F033 界面 vs 混合，F032 混合 vs 界面，F035 界面 vs 内聚），逐标签 kappa≈0.6429 低于 0.7",
+        "proposed_rule": "在 033 annotation_protocol_v2 中为 B04 增加薄层均匀残胶的判定上限（如连续残胶厚度或覆盖比例阈值）与能谱佐证条目，明确『薄层覆盖不视为界面分离』与『洁净区露出』的可操作判据，并规定与 B05 共用同一面积口径以避免重复计数。",
+        "evidence_item_ids": ["F031", "F032", "F033", "F035"],
+        "owner": "研究者自审（research_agent 代执行；真人标注负责人待指派）",
+        "status": "open",
+        "created_at": "2026-11-18",
+        "reviewer": ""
+      },
+      {
+        "action_id": "R3",
+        "target_label": "mixed_failure",
+        "issue": "混合失效同时与内聚、界面两类混淆（演练单元 F027/F028 与内聚互判、F031/F032 与界面互判），逐标签 kappa≈0.5000 为四标签最低，低于 0.7",
+        "proposed_rule": "在 033 annotation_protocol_v2 中收紧 B07 使 mixed_failure 仅在两形貌面积均落入 40%-60% 且无主导时落入；对疑为制样缺陷（气泡、污染、涂布不匀）的混合形貌按 B09 先标记缺陷并进入歧义流程，不直接归本类；补充各象限形貌面积估读的一致口径与正/反例。",
+        "evidence_item_ids": ["F027", "F028", "F031", "F032"],
+        "owner": "研究者自审（research_agent 代执行；真人标注负责人待指派）",
+        "status": "open",
+        "created_at": "2026-11-18",
+        "reviewer": ""
+      }
+    ]
+  }
+}

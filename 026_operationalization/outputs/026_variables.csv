@@ -1,0 +1,10 @@
+id,name,role,role_label,var_type,measurement_level,level_label,unit,dimension,range_min,range_max,method,source,timepoint,instrument,formula_ref,control_strategy,direction,hypothesis_ref,operational,dimension_consistent,probe_length
+V01,手性配对类型,IV,自变量,categorical,nominal,定类,category,1,0.0,2.0,按配料手性比例编码为 0/1/2 并核对投料单,配投料记录与手性试剂批号单,T0 配胶投料时,投料记录表,REF-CHIRALITY-PAIRING,同一基底、同一涂层工艺下按随机区组分配三水平,neutral,021-c01（同手性配对强粘附共识）；023-a02（外消旋模量增益外推粘接力的待检假设）,1,1,7
+V02,相对取向角,IV,自变量,ordinal,ordinal,定序,category,1,0.0,2.0,取向夹具刻度设定 0/45/90 度并编码 0/1/2,装配夹具角度记录表,T0 试片装配时,角度可调取向夹具,REF-REL-ORIENT,用同一取向夹具固定三档角度，随机化试片装配顺序,neutral,021-c05（方向对强度影响证据不足）；023-a03（宏观取向可外推分子手性的待检假设）,1,1,7
+V03,儿茶酚交联密度,IV,自变量,continuous,ratio,定比,percent,1,0.0,100.0,按交联单体摩尔百分比计算 catechol mol%,配投料记录与交联剂批号单,T0 配胶投料时,精密电子天平与配料台账,REF-CATECHOL-MOLPCT,按梯度配比配制并随机分配到各实验组,higher_is_better,021-c03（儿茶酚交联增强粘附共识）,1,1,7
+V04,搭接剪切粘接强度,DV,因变量,continuous,ratio,定比,kPa,M L^-1 T^-2,0.0,500.0,搭接剪切峰值载荷除以粘接面积 F/A,万能材料试验机原始载荷-位移曲线,T1 固化 24h 后测试,校准万能材料试验机,REF-LAP-SHEAR,统一试样尺寸、加载速率与豚鼠/基底处理，测试者盲法,higher_is_better,022-F01/F02/F03/F04（在同一指标下重判指标错配伪矛盾）；023-a01（宏观粘附力作为通用强度指标的待检假设）,1,1,7
+V05,界面断裂能,DV,因变量,continuous,ratio,定比,J/m2,M T^-2,0.0,100.0,180° 剥离平台力除以胶层宽度 G=F/w,剥离试验机原始力-位移曲线,T1 固化 24h 后测试,校准剥离试验机,REF-PEEL-G,统一剥离速率与背衬材料，双人独立读数核对,higher_is_better,023-a01（不同宏观粘附量是否可互换表述的待检假设）,1,1,7
+V06,基底表面粗糙度Ra,CONTROL,控制变量,continuous,ratio,定比,um,L,0.0,10.0,白光干涉轮廓仪测算术平均粗糙度 Ra,台阶仪抽检报告,T0 基底预处理后,白光干涉轮廓仪,REF-RA,同一抛光工艺制备并逐片抽检 Ra 落在窄区间,neutral,设计控制项（非假设变量）；对应 022 的可比性条件控制,1,1,7
+V07,固化温度,CONTROL,控制变量,continuous,interval,定距,degC,K,20.0,80.0,恒温箱温度传感器连续记录固化温度,恒温箱温度日志,T0 固化全程,校准温度传感器,REF-CURE-TEMP,恒温箱统一设定并连续记录偏差,neutral,设计控制项（非假设变量）；对应 022 的条件可比性控制,1,1,7
+V08,环境湿度,CONFOUNDER,混杂变量,continuous,ratio,定比,percent,1,0.0,100.0,温湿度记录仪读取测试舱相对湿度,测试舱温湿度日志,T1 力学测试全程,校准温湿度记录仪,REF-RH,在模型中加入湿度协变量并按湿度区间分层随机化,neutral,设计混杂项（对应 021-c03 水下/湿度相关粘附条件）,1,1,7
+V09,涂层厚度,CONFOUNDER,混杂变量,continuous,ratio,定比,um,L,0.0,200.0,膜厚仪台阶法测干膜厚度,椭偏仪测量报告,T1 固化后测试前,膜厚仪/椭偏仪,REF-FILM-THICKNESS,作为协变量纳入模型，并按厚度分档区组随机化,neutral,设计混杂项（对应 023-a02 刚度/用量与粘附混淆）,1,1,7

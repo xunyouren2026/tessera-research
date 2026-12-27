@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "pilot_id": "pilot-034-selftest",
+  "seed": 20261115,
+  "method_note": "小样本跑通六阶段流水线；含一条不合规样本用于触发校验阶段的显式失败记录",
+  "pipeline": [
+    {"stage_id": "load", "label": "输入装载", "kind": "io", "depends_on": []},
+    {"stage_id": "validate", "label": "校验", "kind": "check", "depends_on": ["load"]},
+    {"stage_id": "structure", "label": "结构化", "kind": "transform", "depends_on": ["validate"]},
+    {"stage_id": "annotate", "label": "标注", "kind": "transform", "depends_on": ["validate"]},
+    {"stage_id": "review", "label": "复核", "kind": "check", "depends_on": ["structure", "annotate"]},
+    {"stage_id": "aggregate", "label": "汇总", "kind": "reduce", "depends_on": ["review"]}
+  ],
+  "sample_records": [
+    {"record_id": "r01", "group": "A", "value": 1.2, "note": "小样本记录一"},
+    {"record_id": "r02", "group": "A", "value": 2.4, "note": "小样本记录二"},
+    {"record_id": "r03", "group": "B", "value": 0.8, "note": "小样本记录三"},
+    {"record_id": "r04", "group": "B", "value": 3.1, "note": "小样本记录四"},
+    {"record_id": "r05", "group": "C", "value": 1.9, "note": "小样本记录五"},
+    {"record_id": "r06", "group": "C", "value": 2.7, "note": "小样本记录六"},
+    {"record_id": "r07", "group": "A", "value": 1.5, "note": "小样本记录七"},
+    {"record_id": "r02", "group": "A", "value": "未量化", "note": "不合规样本：编号重复且观测值非数值，用于触发校验阶段显式失败记录"}
+  ]
+}

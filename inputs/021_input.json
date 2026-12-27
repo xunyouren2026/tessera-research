@@ -1,0 +1,134 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料：候选共识主张与每条证据的 stance 由研究者依据 12 篇手性-粘附真实文献（doc_id=P01-P12，题名与摘要原文）逐条分析判断后录入；statement 与 stance 不是文献自带字段，属研究者的分析判断，不是文献原文结论。study_id 对应真实文献；note 摘录/转述自对应摘要原文；study_type 按论文实际研究性质归类（材料实验=unspecified，模拟=simulation，不虚报 RCT 等高等级设计）。程序仅依据录入证据分布做三态判定与可解释性计算，不代写或背书任何研究结论。",
+  "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响",
+  "reference_date": "2026-11-17",
+  "upstream_basis": "step_020_literature_clustering：12 篇真实文献 doc_id=P01-P12（簇 C00 水凝胶/螺旋，C01 手性/薄膜，C02 取向/纳米卷）",
+  "config_note": "沿用步骤默认方法学参数；全局 config.json 未覆盖任何 consensus_* 阈值。denominator=decisive，min_support=2，min_total_studies=2，min_decisive=1，consensus_threshold=0.60，agreement_threshold=0.80，majority_threshold=0.50，max_counterexample_ratio=0.50。",
+  "consensus_candidates": [
+    {
+      "cid": "c01",
+      "statement": "同手性配对在界面粘附中显著强于异手性或外消旋配对（对映选择性粘附）",
+      "source_topic": "enantioselective_adhesion / chiral_film_fabrication（020 簇 C01）",
+      "note": "研究者据 P01/P02/P04 摘要归纳；三条证据均直接支持，无反对证据。",
+      "refs": [
+        {
+          "study_id": "P01",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要原文：Homochiral films demonstrate strong interfacial adhesion and can withstand a weight of up to 3 kg per 0.2 mg·cm−2, whereas heterochiral or racemic pairings show minimal adhesion."
+        },
+        {
+          "study_id": "P02",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：溶剂极性驱动超分子手性层级（Ala/Glu 构型分别支配），螺旋纳米纤维显著影响细胞粘附与增殖，支持手性状态调控界面/生物粘附。"
+        },
+        {
+          "study_id": "P04",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：自排序同手性 L-Phe 衍生物（LPPF+LPFA）水凝胶比单组分体系具更优细胞粘附与增殖能力。"
+        }
+      ]
+    },
+    {
+      "cid": "c02",
+      "statement": "分子手性可向介观/超分子结构传递并调控细胞行为",
+      "source_topic": "chirality_transfer / chirality_induced_morphology / pitch_regulated_cell_response（020 簇 C00-C01）",
+      "note": "研究者据 P02/P03/P10 摘要归纳为支持，P08 摘要提供明确反例（动力学冻结后手性消散），故判为多数而非一致。",
+      "refs": [
+        {
+          "study_id": "P02",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：溶剂极性驱动 stereochemical dominance，实现分子到超分子手性的层级传递与放大。"
+        },
+        {
+          "study_id": "P10",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：受限手性中心堆叠使分子手性传递到介观，形成左手扭曲二氧化硅纳米带，无药物抑制肿瘤细胞活性达 60%（非手性组装 <30%）。"
+        },
+        {
+          "study_id": "P03",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：单组分超分子纳米纤维实现可编程螺旋节距，用于节距调控的细胞响应。"
+        },
+        {
+          "study_id": "P08",
+          "stance": "oppose",
+          "study_type": "simulation",
+          "note": "摘要：this chirality dissipates upon dynamical arrest, resulting in a final gel structure that resembles a conventional colloidal gel ... no sign of odd mechanical responses；反对'手性可稳定保留到终态并带来宏观机械效应'。"
+        }
+      ]
+    },
+    {
+      "cid": "c03",
+      "statement": "儿茶酚/多巴胺官能化与超分子交联可增强软材料的水下/组织粘附",
+      "source_topic": "tissue_adhesion_hydrogel / underwater_adhesion（020 簇 C00）",
+      "note": "研究者据 P07/P05 摘要归纳；两条独立实验证据同向支持，无反对证据。",
+      "refs": [
+        {
+          "study_id": "P07",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：多巴胺接枝单螺旋 β-葡聚糖（Cur-DA）水凝胶借助儿茶酚介导界面作用呈高粘附性、可注射与自愈合，适用于创面管理。"
+        },
+        {
+          "study_id": "P05",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：胶体超分子交联剂物理缩合阳离子寡肽成全水下粘合剂，粘附强度可在 11.6–186.7 kPa 调节，7 天 PBS 浸泡保留 >50% 剪切强度。"
+        }
+      ]
+    },
+    {
+      "cid": "c04",
+      "statement": "分子手性的绝对左右方向（L/D 或 left/right）本身即可跨体系普适预测粘接强度大小",
+      "source_topic": "手性方向 vs 界面粘附（本项目核心问题，020 簇 C00-C02 交叉）",
+      "note": "研究者设置的对照性命题：现有证据并不同向。P10 提供唯一直接支持，P01/P06/P08 从'配对匹配而非绝对方向''取向/应变主导''手性终态消散'三个角度反对。独立支撑仅 1 条、未达 min_support=2，程序据口径判为证据不足而非共识，不强行下结论。",
+      "refs": [
+        {
+          "study_id": "P10",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：左手（left-handed）扭曲纳米带产生明显功能差异，提示绝对手性方向可带来效应差异。"
+        },
+        {
+          "study_id": "P01",
+          "stance": "oppose",
+          "study_type": "unspecified",
+          "note": "摘要证明的是同手性/异手性'配对是否匹配'决定粘附强弱，而非绝对左右方向本身决定强度；与本命题口径不一致。"
+        },
+        {
+          "study_id": "P06",
+          "stance": "oppose",
+          "study_type": "unspecified",
+          "note": "摘要：应变工程与 UV 可调胶带实现高密度取向石墨烯纳米卷，粘附/转移由应变与外部取向主导，非分子手性的绝对左右决定。"
+        },
+        {
+          "study_id": "P08",
+          "stance": "oppose",
+          "study_type": "simulation",
+          "note": "摘要：手性在动力学冻结后消散、无奇异性机械响应，反对'绝对手性方向普适决定宏观力学/粘附'。"
+        }
+      ]
+    },
+    {
+      "cid": "c05",
+      "statement": "上下左右方向对胶黏剂宏观粘接强度存在单调影响",
+      "source_topic": "方向-粘接强度（本项目核心研究问题，020 簇 C02 离群方向）",
+      "note": "该命题正是本项目拟研究的问题：12 篇文献中仅 P06 涉及方向/取向与胶带粘附，且非针对'上下左右'的受控实验。支撑文献数不足门槛，如实判为证据不足，绝不强行判共识。",
+      "refs": [
+        {
+          "study_id": "P06",
+          "stance": "support",
+          "study_type": "unspecified",
+          "note": "摘要：UV 可调胶带与应变工程实现取向纳米卷，是唯一涉及方向/取向与胶带粘附的文献，但并非对'上下左右'方向的受控粘接实验，证据单例。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "acceptance_criteria": "每个指标有公式；主指标唯一且预先声明（防事后换指标）",
+  "canonical_forms": {
+    "M01": "tau_homo/tau_rac",
+    "M02": "tau_0/tau_90",
+    "M03": "G_homo/G_rac",
+    "M04": "tau_rac/tau_homo"
+  },
+  "deduplication": {
+    "duplicate_group_count": 0,
+    "duplicate_groups": [],
+    "group_count": 4,
+    "removed_count": 0
+  },
+  "dimension_checks": [
+    {
+      "consistent": true,
+      "declared_dimension": "dimensionless",
+      "error": "",
+      "inferred_dimension": "dimensionless",
+      "metric_id": "M01"
+    },
+    {
+      "consistent": true,
+      "declared_dimension": "dimensionless",
+      "error": "",
+      "inferred_dimension": "dimensionless",
+      "metric_id": "M02"
+    },
+    {
+      "consistent": true,
+      "declared_dimension": "dimensionless",
+      "error": "",
+      "inferred_dimension": "dimensionless",
+      "metric_id": "M03"
+    },
+    {
+      "consistent": true,
+      "declared_dimension": "dimensionless",
+      "error": "",
+      "inferred_dimension": "dimensionless",
+      "metric_id": "M04"
+    }
+  ],
+  "direction_checks": [
+    {
+      "direction": "higher_is_better",
+      "direction_label": "越大越好",
+      "metric_id": "M01",
+      "optimum_boundary": "range_max",
+      "valid": true
+    },
+    {
+      "direction": "higher_is_better",
+      "direction_label": "越大越好",
+      "metric_id": "M02",
+      "optimum_boundary": "range_max",
+      "valid": true
+    },
+    {
+      "direction": "higher_is_better",
+      "direction_label": "越大越好",
+      "metric_id": "M03",
+      "optimum_boundary": "range_max",
+      "valid": true
+    },
+    {
+      "direction": "lower_is_better",
+      "direction_label": "越小越好",
+      "metric_id": "M04",
+      "optimum_boundary": "range_min",
+      "valid": true
+    }
+  ],
+  "error_count": 0,
+  "freeze": {
+    "changes": [],
+    "clean": true,
+    "current_count": 4,
+    "current_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084",
+    "frozen_count": 4,
+    "frozen_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084",
+    "primary_current": "M01",
+    "primary_declared": "M01",
+    "recorded_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084"
+  },
+  "generated_at": "2026-12-27T05:01:03+00:00",
+  "issues": [],
+  "normalization_idempotent": true,
+  "predeclaration": {
+    "declared_at": "2026-11-18T00:00:00+00:00",
+    "earliest_result": "2026-12-01T09:00:00+00:00",
+    "issues": [],
+    "result_count": 3
+  },
+  "primary_uniqueness": {
+    "ok": true,
+    "primary_ids": [
+      "M01"
+    ]
+  },
+  "security_probes": [
+    {
+      "detail": "分母恒为零应被拦截",
+      "expect_exception": "division_by_zero",
+      "formula": "(tau_homo+tau_rac)/(tau_90-tau_90)",
+      "intercepted": true,
+      "observed_exception": "FormulaDivisionByZero",
+      "probe_id": "P01"
+    },
+    {
+      "detail": "属性访问字符不在白名单",
+      "expect_exception": "security",
+      "formula": "tau_homo.__class__",
+      "intercepted": true,
+      "observed_exception": "FormulaSecurityError",
+      "probe_id": "P02"
+    },
+    {
+      "detail": "分号不在白名单",
+      "expect_exception": "security",
+      "formula": "tau_homo+tau_rac;t",
+      "intercepted": true,
+      "observed_exception": "FormulaSecurityError",
+      "probe_id": "P03"
+    },
+    {
+      "detail": "括号不匹配应判语法错误",
+      "expect_exception": "syntax",
+      "formula": "(tau_homo+tau_rac",
+      "intercepted": true,
+      "observed_exception": "FormulaSyntaxError",
+      "probe_id": "P04"
+    }
+  ],
+  "statement": "离线可复算校验：公式白名单解析、变量引用、量纲方向、预先声明时序、指纹冻结与事后变更、逐样本代入复算；标识符与自测材料均标注来源层级",
+  "step": 27,
+  "upstream": {
+    "allowed_names": [
+      "G_homo",
+      "G_rac",
+      "t",
+      "tau_0",
+      "tau_90",
+      "tau_hetero",
+      "tau_homo",
+      "tau_rac"
+    ],
+    "local_count": 8,
+    "missing_from_upstream": [],
+    "note": "上游 026 变量表产物不存在或不可解析，无法与上游交叉核验；改用本步输入自带变量表完成公式变量引用校验（如实记录，不编造上游）",
+    "source_label": "LOCAL_REGISTRY_FALLBACK",
+    "upstream_available": false,
+    "upstream_count": 0
+  },
+  "warning_count": 0
+}

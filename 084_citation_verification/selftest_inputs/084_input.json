@@ -1,0 +1,175 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "manuscript": {
+    "title": "合成自检：引用核查输入",
+    "venue": "自检用虚拟刊物",
+    "language": "zh",
+    "version": "v1"
+  },
+  "policy": {
+    "min_references": 1,
+    "require_doi": true,
+    "require_journal": true,
+    "year_min": 1900,
+    "year_max": 2026,
+    "support_threshold": 0.62,
+    "weak_threshold": 0.30,
+    "anchor_overlap_min": 2,
+    "min_doi_valid_rate": 1.0,
+    "min_existence_consistent_rate": 1.0,
+    "min_support_classified_rate": 1.0,
+    "max_unsupported_rate": 0.0,
+    "max_out_of_context": 0,
+    "max_dangling": 0,
+    "max_uncited": 0,
+    "max_error_issues": 0,
+    "max_warning_issues": 12,
+    "max_revision_items": 40
+  },
+  "references": [
+    {
+      "key": "syn2021seg",
+      "number": 1,
+      "authors": ["Li M", "Zhao Q"],
+      "title": "半监督分割的一致性正则训练流程",
+      "year": 2021,
+      "doi": "10.1000/syn.2021.0001",
+      "journal": "合成期刊甲",
+      "volume": "12",
+      "pages": "101-118",
+      "type": "journal",
+      "abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。"
+    },
+    {
+      "key": "syn2022eval",
+      "number": 2,
+      "authors": ["Chen R"],
+      "title": "分割评测口径与标注预算的对照观察",
+      "year": 2022,
+      "doi": "10.1000/syn.2022.0002",
+      "journal": "合成期刊乙",
+      "volume": "8",
+      "pages": "55-70",
+      "type": "journal",
+      "abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。"
+    },
+    {
+      "key": "syn2020survey",
+      "number": 3,
+      "authors": ["Wang H", "Xu J", "Lin Y"],
+      "title": "医学影像分割方法综述",
+      "year": 2020,
+      "doi": "10.1000/syn.2020.0003",
+      "journal": "合成综述刊",
+      "volume": "",
+      "pages": "1-40",
+      "type": "journal",
+      "abstract": "综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。"
+    },
+    {
+      "key": "syn2023unc",
+      "number": 4,
+      "authors": ["Zhang"],
+      "title": "不确定性估计在伪标签筛选中的作用",
+      "year": 2023,
+      "doi": "10.1000/syn.2023.0004",
+      "journal": "合成期刊丙",
+      "volume": "5",
+      "pages": "210-225",
+      "type": "journal",
+      "abstract": "以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。"
+    },
+    {
+      "key": "syn2019base",
+      "number": 5,
+      "authors": ["Gao L", "He Y"],
+      "title": "全监督分割的基线配置与复现要点",
+      "year": 2019,
+      "doi": "10.1000/syn.2019.0005",
+      "journal": "合成期刊丁",
+      "volume": "3",
+      "pages": "12-29",
+      "type": "journal",
+      "abstract": "全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。"
+    },
+    {
+      "key": "syn2024robust",
+      "number": 6,
+      "authors": ["Zhou K"],
+      "title": "跨中心验证的分割鲁棒性观察.",
+      "year": 2024,
+      "doi": "10.1000/syn.2024.0006",
+      "journal": "合成期刊戊",
+      "volume": "9",
+      "pages": "77-93",
+      "type": "journal",
+      "abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "c01",
+      "key": "syn2021seg",
+      "section": "引言",
+      "sentence": "在标注稀缺条件下，一致性正则与伪标签筛选可以保持分割一致性 [syn2021seg]。",
+      "claim": "一致性正则与伪标签筛选可以保持分割一致性"
+    },
+    {
+      "citation_id": "c02",
+      "key": "syn2021seg",
+      "section": "讨论",
+      "sentence": "伪标签噪声会累积并影响训练稳定性 [syn2021seg]。",
+      "claim": "伪标签噪声会累积并影响训练稳定性"
+    },
+    {
+      "citation_id": "c03",
+      "key": "syn2022eval",
+      "section": "方法",
+      "sentence": "评测口径差异会放大跨中心比较的方差 [syn2022eval]。",
+      "claim": "评测口径差异会放大跨中心比较的方差"
+    },
+    {
+      "citation_id": "c04",
+      "key": "syn2020survey",
+      "section": "引言",
+      "sentence": "综述比较全监督与半监督分割路线 [syn2020survey]。",
+      "claim": "综述比较全监督与半监督分割路线"
+    },
+    {
+      "citation_id": "c05",
+      "key": "syn2023unc",
+      "section": "方法",
+      "sentence": "不确定性估计筛选伪标签可降低噪声累积 [syn2023unc]。",
+      "claim": "不确定性估计筛选伪标签可降低噪声累积"
+    },
+    {
+      "citation_id": "c06",
+      "key": "syn2019base",
+      "section": "引言",
+      "sentence": "全监督分割依赖大规模像素级标注 [syn2019base]。",
+      "claim": "全监督分割依赖大规模像素级标注"
+    },
+    {
+      "citation_id": "c07",
+      "key": "syn2024robust",
+      "section": "结果",
+      "sentence": "跨中心验证显示分割一致性随中心差异变化 [syn2024robust]。",
+      "claim": "跨中心验证显示分割一致性随中心差异变化"
+    },
+    {
+      "citation_id": "c08",
+      "key": "syn2022eval",
+      "section": "结果",
+      "sentence": "标注预算下降时指标波动上升 [syn2022eval]。",
+      "claim": "标注预算下降时指标波动上升"
+    },
+    {
+      "citation_id": "c09",
+      "key": "syn2024robust",
+      "section": "讨论",
+      "sentence": "跨中心比较需要同时报告标注预算 [syn2024robust]。",
+      "claim": "需要同时报告标注预算"
+    }
+  ]
+}

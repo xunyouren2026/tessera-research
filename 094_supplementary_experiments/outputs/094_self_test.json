@@ -1,0 +1,1531 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "c01",
+      "expected": "c01",
+      "name": "normalize_key_strips_punct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "expected": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_hex_pattern",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "text_length_counts_chars",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "text_length_strips_edges",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "text_length_collapses_inner_space",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a.b": 1
+      },
+      "expected": {
+        "a.b": 1
+      },
+      "name": "flatten_mapping_nested",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 1,
+        "b": 2
+      },
+      "expected": {
+        "a": 1,
+        "b": 2
+      },
+      "name": "flatten_mapping_flat",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "mean_known",
+      "passed": true
+    },
+    {
+      "actual": 1.666667,
+      "expected": 1.666667,
+      "name": "sample_variance_known",
+      "passed": true
+    },
+    {
+      "actual": 4.571429,
+      "expected": 4.571429,
+      "name": "sample_variance_reference_set",
+      "passed": true
+    },
+    {
+      "actual": 1.290994,
+      "expected": 1.290994,
+      "name": "sample_stdev_known",
+      "passed": true
+    },
+    {
+      "actual": 0.645497,
+      "expected": 0.645497,
+      "name": "standard_error_known",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "median_odd",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "median_even",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "quantile_linear_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "quantile_linear_zero",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "quantile_linear_one",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021,
+      "expected": 0.9750021,
+      "name": "normal_cdf_known",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "student_t_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 2.228139,
+      "expected": 2.228139,
+      "name": "t_critical_df10",
+      "passed": true
+    },
+    {
+      "actual": 12.706205,
+      "expected": 12.706205,
+      "name": "t_critical_df1",
+      "passed": true
+    },
+    {
+      "actual": 2.042272,
+      "expected": 2.042272,
+      "name": "t_critical_df30",
+      "passed": true
+    },
+    {
+      "actual": 0.05,
+      "expected": 0.05,
+      "name": "two_sided_p_at_critical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "two_sided_p_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.05,
+      "expected": 0.05,
+      "name": "two_sided_p_df1_at_critical",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "regularized_incomplete_beta_half",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "regularized_incomplete_beta_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "regularized_incomplete_beta_one",
+      "passed": true
+    },
+    {
+      "actual": 0.4902,
+      "expected": 0.4902,
+      "name": "wilson_interval_known_lower",
+      "passed": true
+    },
+    {
+      "actual": 0.9433,
+      "expected": 0.9433,
+      "name": "wilson_interval_known_upper",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "wilson_interval_zero_total",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "safe_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cohens_d_identical_groups",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "hedges_g_zero_for_identical",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "welch_unavailable_for_single_point",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bootstrap_reproducible",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bootstrap_unavailable_for_single_point",
+      "passed": true
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "name": "status_alias_success",
+      "passed": true
+    },
+    {
+      "actual": "failed",
+      "expected": "failed",
+      "name": "status_alias_failed",
+      "passed": true
+    },
+    {
+      "actual": "incomplete",
+      "expected": "incomplete",
+      "name": "status_alias_incomplete",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "status_alias_unknown_absent",
+      "passed": true
+    },
+    {
+      "actual": "执行失败",
+      "expected": "执行失败",
+      "name": "status_label_known",
+      "passed": true
+    },
+    {
+      "actual": "未闭环（没有任何执行记录）",
+      "expected": "未闭环（没有任何执行记录）",
+      "name": "closure_label_known",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "closure_order_has_four_states",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "execution_status_order_has_three",
+      "passed": true
+    },
+    {
+      "actual": "056",
+      "expected": "056",
+      "name": "reference_protocol_step_is_056",
+      "passed": true
+    },
+    {
+      "actual": "094_supplementary",
+      "expected": "094_supplementary",
+      "name": "artifact_dir_from_spec",
+      "passed": true
+    },
+    {
+      "actual": "supplementary_experiments",
+      "expected": "supplementary_experiments",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_commitment_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_execution_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": {
+        "comment_id": "C-01",
+        "commitment_id": "CM-01",
+        "environment_requirement_count": 1,
+        "environment_requirements": {
+          "device_class": "合成-A"
+        },
+        "priority": "high",
+        "protocol_ref": "056",
+        "requested_experiment": "合成对照实验甲",
+        "statement": "合成承诺一：按冻结协议补做受限条件下的对照实验。",
+        "statement_chars": 24,
+        "statement_sha256": "c4bfef5a8f129ae1d9480dafd045941eefc43c62c36febd0cfbb779e70597fad"
+      },
+      "expected": {
+        "comment_id": "C-01",
+        "commitment_id": "CM-01",
+        "environment_requirement_count": 1,
+        "environment_requirements": {
+          "device_class": "合成-A"
+        },
+        "priority": "high",
+        "protocol_ref": "056",
+        "requested_experiment": "合成对照实验甲",
+        "statement": "合成承诺一：按冻结协议补做受限条件下的对照实验。",
+        "statement_chars": 24,
+        "statement_sha256": "c4bfef5a8f129ae1d9480dafd045941eefc43c62c36febd0cfbb779e70597fad"
+      },
+      "name": "commitment_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "declared_differences": [],
+        "fingerprint": "",
+        "parameter_count": 4,
+        "parameters": {
+          "batch_size": 32,
+          "conditions": [
+            "合成条件一",
+            "合成条件二"
+          ],
+          "rounds": 3,
+          "seed": 20261115
+        },
+        "protocol_ref": "056"
+      },
+      "expected": {
+        "declared_differences": [],
+        "fingerprint": "",
+        "parameter_count": 4,
+        "parameters": {
+          "batch_size": 32,
+          "conditions": [
+            "合成条件一",
+            "合成条件二"
+          ],
+          "rounds": 3,
+          "seed": 20261115
+        },
+        "protocol_ref": "056"
+      },
+      "name": "protocol_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "component_count": 3,
+        "components": {
+          "device_class": "合成-A",
+          "framework": "合成框架-1",
+          "os": "合成系统-1"
+        },
+        "declared_differences": [],
+        "env_id": "SYN-ENV-MAIN",
+        "fingerprint": "19d33724000cd7e81aea8923b83a89ab654a9943502f788d83389d7f759a4db2"
+      },
+      "expected": {
+        "component_count": 3,
+        "components": {
+          "device_class": "合成-A",
+          "framework": "合成框架-1",
+          "os": "合成系统-1"
+        },
+        "declared_differences": [],
+        "env_id": "SYN-ENV-MAIN",
+        "fingerprint": "19d33724000cd7e81aea8923b83a89ab654a9943502f788d83389d7f759a4db2"
+      },
+      "name": "environment_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "commitment_ids": [
+          "CM-01"
+        ],
+        "data_point_total": 3,
+        "declared_environment_diffs": [],
+        "declared_protocol_diffs": [],
+        "environment_components": {},
+        "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "environment_id": "SYN-ENV-SUPP",
+        "execution_id": "SE-01",
+        "experiment_name": "合成对照实验甲",
+        "failure_reason": "",
+        "finished_at": "2026-02-10T10:00:00+00:00",
+        "metric_names": [
+          "合成主指标"
+        ],
+        "metrics": {
+          "合成主指标": [
+            0.76,
+            0.78,
+            0.77
+          ]
+        },
+        "note": "",
+        "operator": "synthetic-operator",
+        "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+        "protocol_params": {
+          "batch_size": 32,
+          "conditions": [
+            "合成条件一",
+            "合成条件二"
+          ],
+          "rounds": 3,
+          "seed": 20261115
+        },
+        "protocol_ref": "056",
+        "started_at": "2026-02-10T09:00:00+00:00",
+        "status": "success",
+        "status_label": "执行成功"
+      },
+      "expected": {
+        "commitment_ids": [
+          "CM-01"
+        ],
+        "data_point_total": 3,
+        "declared_environment_diffs": [],
+        "declared_protocol_diffs": [],
+        "environment_components": {},
+        "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "environment_id": "SYN-ENV-SUPP",
+        "execution_id": "SE-01",
+        "experiment_name": "合成对照实验甲",
+        "failure_reason": "",
+        "finished_at": "2026-02-10T10:00:00+00:00",
+        "metric_names": [
+          "合成主指标"
+        ],
+        "metrics": {
+          "合成主指标": [
+            0.76,
+            0.78,
+            0.77
+          ]
+        },
+        "note": "",
+        "operator": "synthetic-operator",
+        "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+        "protocol_params": {
+          "batch_size": 32,
+          "conditions": [
+            "合成条件一",
+            "合成条件二"
+          ],
+          "rounds": 3,
+          "seed": 20261115
+        },
+        "protocol_ref": "056",
+        "started_at": "2026-02-10T09:00:00+00:00",
+        "status": "success",
+        "status_label": "执行成功"
+      },
+      "name": "execution_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "baseline_available": false,
+        "baseline_mean": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "cohens_d": 0.0,
+        "comparison_available": false,
+        "degrees_freedom": 0.0,
+        "difference_from_baseline": 0.0,
+        "hedges_g": 0.0,
+        "maximum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "metric_name": "m",
+        "minimum": 0.0,
+        "p_value_two_sided": 0.0,
+        "point_count": 3,
+        "relative_difference": 0.0,
+        "standard_error": 0.0,
+        "stdev": 0.0,
+        "t_interval_lower": 0.0,
+        "t_interval_upper": 0.0,
+        "t_statistic": 0.0
+      },
+      "expected": {
+        "baseline_available": false,
+        "baseline_mean": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "cohens_d": 0.0,
+        "comparison_available": false,
+        "degrees_freedom": 0.0,
+        "difference_from_baseline": 0.0,
+        "hedges_g": 0.0,
+        "maximum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "metric_name": "m",
+        "minimum": 0.0,
+        "p_value_two_sided": 0.0,
+        "point_count": 3,
+        "relative_difference": 0.0,
+        "standard_error": 0.0,
+        "stdev": 0.0,
+        "t_interval_lower": 0.0,
+        "t_interval_upper": 0.0,
+        "t_statistic": 0.0
+      },
+      "name": "metric_statistics_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "closure_label": "已闭环（执行成功）",
+        "closure_state": "closed_success",
+        "comment_id": "",
+        "commitment_id": "CM-01",
+        "failed_total": 0,
+        "incomplete_total": 0,
+        "issue_codes": [],
+        "linked_execution_ids": [],
+        "linked_execution_total": 0,
+        "priority": "",
+        "protocol_ref": "",
+        "requested_experiment": "",
+        "success_total": 0
+      },
+      "expected": {
+        "closure_label": "已闭环（执行成功）",
+        "closure_state": "closed_success",
+        "comment_id": "",
+        "commitment_id": "CM-01",
+        "failed_total": 0,
+        "incomplete_total": 0,
+        "issue_codes": [],
+        "linked_execution_ids": [],
+        "linked_execution_total": 0,
+        "priority": "",
+        "protocol_ref": "",
+        "requested_experiment": "",
+        "success_total": 0
+      },
+      "name": "closure_row_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "commitment_ids": [],
+        "data_point_total": 0,
+        "environment_consistent": false,
+        "environment_differences": [],
+        "environment_differences_declared": [],
+        "environment_fingerprint_matches": false,
+        "environment_undeclared_differences": [],
+        "execution_id": "SE-01",
+        "experiment_name": "",
+        "failure_reason": "",
+        "issue_codes": [],
+        "protocol_consistent": false,
+        "protocol_differences": [],
+        "protocol_differences_declared": [],
+        "protocol_ref_matches": false,
+        "protocol_undeclared_differences": [],
+        "statistics": [],
+        "status": "failed",
+        "status_label": "执行失败"
+      },
+      "expected": {
+        "commitment_ids": [],
+        "data_point_total": 0,
+        "environment_consistent": false,
+        "environment_differences": [],
+        "environment_differences_declared": [],
+        "environment_fingerprint_matches": false,
+        "environment_undeclared_differences": [],
+        "execution_id": "SE-01",
+        "experiment_name": "",
+        "failure_reason": "",
+        "issue_codes": [],
+        "protocol_consistent": false,
+        "protocol_differences": [],
+        "protocol_differences_declared": [],
+        "protocol_ref_matches": false,
+        "protocol_undeclared_differences": [],
+        "statistics": [],
+        "status": "failed",
+        "status_label": "执行失败"
+      },
+      "name": "execution_outcome_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_outcome_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_closure_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_execution_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_commitment_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_closed_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_open_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_closure_ratio_one",
+      "passed": true
+    },
+    {
+      "actual": {
+        "failed": 1,
+        "incomplete": 1,
+        "success": 2
+      },
+      "expected": {
+        "failed": 1,
+        "incomplete": 1,
+        "success": 2
+      },
+      "name": "bundle_status_counts",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_failure_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_incomplete_total",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "bundle_failure_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_protocol_consistency_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_environment_consistency_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_declared_protocol_diff_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_blocking_issue_zero",
+      "passed": true
+    },
+    {
+      "actual": "closed_success",
+      "expected": "closed_success",
+      "name": "bundle_closure_cm01_success",
+      "passed": true
+    },
+    {
+      "actual": "closed_with_failure",
+      "expected": "closed_with_failure",
+      "name": "bundle_closure_cm03_failure",
+      "passed": true
+    },
+    {
+      "actual": "closed_with_incomplete",
+      "expected": "closed_with_incomplete",
+      "name": "bundle_closure_cm04_incomplete",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_closure_cm03_failed_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_ledger_ok",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_ledger_length",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_recompute_ok",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "bundle_data_point_total",
+      "passed": true
+    },
+    {
+      "actual": "failed",
+      "expected": "failed",
+      "name": "failed_execution_has_outcome",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "failed_execution_keeps_failure_reason",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "failed_execution_keeps_metrics",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "failed_execution_counted_in_aggregate",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "failed_execution_present_in_summary_status",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "incomplete_execution_counted_in_aggregate",
+      "passed": true
+    },
+    {
+      "actual": 0.732,
+      "expected": 0.732,
+      "name": "aggregate_mean_includes_failed_points",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "aggregate_excludes_nothing",
+      "passed": true
+    },
+    {
+      "actual": "open_no_execution",
+      "expected": "open_no_execution",
+      "name": "commitment_without_execution_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "commitment_without_execution_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "commitment_without_execution_open_total",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "commitment_without_execution_closure_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "commitment_without_execution_blocking",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "commitment_without_execution_still_listed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "protocol_diff_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "protocol_diff_undeclared_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "protocol_not_consistent_when_undeclared",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "protocol_undeclared_difference_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "protocol_diff_blocking_issue",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "protocol_declared_difference_recorded",
+      "passed": true
+    },
+    {
+      "actual": "rounds",
+      "expected": "rounds",
+      "name": "protocol_declared_difference_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "protocol_declared_difference_has_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "protocol_consistent_when_declared",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "protocol_ref_mismatch_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "protocol_ref_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "protocol_ref_mismatch_blocking",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "env_diff_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_diff_undeclared_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "env_not_consistent_when_undeclared",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "env_fingerprint_mismatch",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "env_diff_blocking_issue",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "env_diff_declared_recorded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_diff_declared_has_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_consistent_when_declared",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "env_declared_no_blocking_issue",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "metric_point_count",
+      "passed": true
+    },
+    {
+      "actual": 0.7725,
+      "expected": 0.7725,
+      "name": "metric_mean_known",
+      "passed": true
+    },
+    {
+      "actual": 0.017078,
+      "expected": 0.017078,
+      "name": "metric_stdev_known",
+      "passed": true
+    },
+    {
+      "actual": 0.008539,
+      "expected": 0.008539,
+      "name": "metric_standard_error_known",
+      "passed": true
+    },
+    {
+      "actual": 0.775,
+      "expected": 0.775,
+      "name": "metric_median_known",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "metric_minimum_known",
+      "passed": true
+    },
+    {
+      "actual": 0.79,
+      "expected": 0.79,
+      "name": "metric_maximum_known",
+      "passed": true
+    },
+    {
+      "actual": 0.72,
+      "expected": 0.72,
+      "name": "metric_baseline_mean_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0525,
+      "expected": 0.0525,
+      "name": "metric_difference_from_baseline_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_comparison_available",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_t_statistic_sign",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_p_value_in_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_ci_contains_mean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_t_interval_contains_mean",
+      "passed": true
+    },
+    {
+      "actual": 0.745325,
+      "expected": 0.745325,
+      "name": "metric_t_interval_recomputable",
+      "passed": true
+    },
+    {
+      "actual": 0.027175,
+      "expected": 0.027175,
+      "name": "metric_t_interval_symmetric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_cohens_d_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_hedges_g_positive",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "metric_single_point_no_baseline",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "metric_single_point_stdev_zero",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "ledger_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "ledger_seq_continuous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_chain_contiguous",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ledger_detects_tamper",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_tamper_reports_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_untampered_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_unavailable_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_available_verifiable",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "cross_commitment_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_closure_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_protocol_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_environment_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_failure_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_summary_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_execution_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_commitment_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_failure_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_closure_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_upstream_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_lists_failed_execution",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "markdown_free_of_reserved_markers",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "json_outcome_rows",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "json_closure_rows",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "json_ledger_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_has_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "json_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": 56,
+      "expected": 56,
+      "name": "json_reference_protocol_step",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "closure_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "closed_success",
+      "expected": "closed_success",
+      "name": "closure_csv_first_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_csv_failure_row_present",
+      "passed": true
+    },
+    {
+      "actual": "failed",
+      "expected": "failed",
+      "name": "execution_payload_keeps_status",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "execution_payload_has_record_hash",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "index_verify_empty_is_not_ok",
+      "passed": true
+    },
+    {
+      "actual": "SupplementConsistencyError",
+      "expected": "SupplementConsistencyError",
+      "name": "index_record_requires_existing_file",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "index_verify_detects_wrong_hash",
+      "passed": true
+    },
+    {
+      "actual": "CommitmentIdentityError",
+      "expected": "CommitmentIdentityError",
+      "name": "duplicate_commitment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "CommitmentIdentityError",
+      "expected": "CommitmentIdentityError",
+      "name": "missing_commitment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "missing_commitment_statement_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "empty_commitments_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "missing_executions_raises",
+      "passed": true
+    },
+    {
+      "actual": "CommitmentIdentityError",
+      "expected": "CommitmentIdentityError",
+      "name": "duplicate_execution_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ExecutionRecordError",
+      "expected": "ExecutionRecordError",
+      "name": "unknown_execution_status_raises",
+      "passed": true
+    },
+    {
+      "actual": "ExecutionRecordError",
+      "expected": "ExecutionRecordError",
+      "name": "non_numeric_data_point_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "missing_main_experiment_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "non_mapping_root_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "invalid_min_points_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupplementSchemaError",
+      "expected": "SupplementSchemaError",
+      "name": "invalid_coverage_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_commitment_ref_code",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "generated_at": "2026-12-27T04:27:34+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "passed": 201,
+  "slug": "supplementary_experiments",
+  "step": 94,
+  "total": 201
+}

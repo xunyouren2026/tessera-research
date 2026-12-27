@@ -1,0 +1,10 @@
+discrepancy_id,sample_id,baseline_output,improved_output,category,reason,evidence_ref,reviewer,review_date,status,reviewed_at,resolved_at
+D001,S002,relevant,irrelevant,annotation_error,金标准标签为 relevant，仅基线一方命中，按规则 R2 判为标注错,E-059-S002,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D002,S003,partial,relevant,boundary_case,两方均有效但标签分别为 partial 与 relevant，置信度差低于阈值，按规则 R3 判为边界案例,E-059-S003,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D003,S004,relevant,,system_defect,改进侧状态失败且输出为空，按规则 R1 判为系统缺陷,E-059-S004,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D004,S006,relevant,partial,annotation_error,金标准标签为 partial，仅改进一方命中，按规则 R2 判为标注错,E-059-S006,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D005,S007,undecidable,relevant,boundary_case,两方均有效但含边界标签 undecidable，置信度差低于阈值，按规则 R3 判为边界案例,E-059-S007,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D006,S008,partial,irrelevant,boundary_case,两方均有效但标签分别为 partial 与 irrelevant，置信度差低于阈值，按规则 R3 判为边界案例,E-059-S008,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D007,S009,,relevant,system_defect,基线侧状态失败且输出为空，按规则 R1 判为系统缺陷,E-059-S009,自检复核员,2026-11-15,resolved,2026-11-15T10:00:00Z,2026-11-15T10:30:00Z
+D008,S011,irrelevant,relevant,annotation_error,金标准标签为 relevant，仅改进一方命中，按规则 R2 判为标注错,E-059-S011,自检复核员,2026-11-15,reviewed,2026-11-15T10:00:00Z,
+D009,S012,partial,undecidable,boundary_case,两方均有效但含边界标签 partial 与 undecidable，置信度差低于阈值，按规则 R3 判为边界案例,E-059-S012,自检复核员,2026-11-15,reviewed,2026-11-15T10:00:00Z,

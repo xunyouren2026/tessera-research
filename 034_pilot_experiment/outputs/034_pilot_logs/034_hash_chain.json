@@ -1,0 +1,49 @@
+{
+  "algorithm": "record_hash = SHA-256(prev_hash | canonical_json(chain_core))",
+  "genesis": "e7f518f5bbe6bb0ce51cb01275989d5932d4e4e22e9d25059b49bea303e8bbda",
+  "link_count": 6,
+  "links": [
+    {
+      "prev_hash": "e7f518f5bbe6bb0ce51cb01275989d5932d4e4e22e9d25059b49bea303e8bbda",
+      "record_hash": "40eb623acfd9df70b0f89d836cd930d1c77e9c98e295b22ca353f603c46b8d31",
+      "seq": 1,
+      "stage_id": "load"
+    },
+    {
+      "prev_hash": "40eb623acfd9df70b0f89d836cd930d1c77e9c98e295b22ca353f603c46b8d31",
+      "record_hash": "186cb8494a8e7ca2f8a3dc7b186b25d43a80029b9492602fb8f336d28a1b9044",
+      "seq": 2,
+      "stage_id": "validate"
+    },
+    {
+      "prev_hash": "186cb8494a8e7ca2f8a3dc7b186b25d43a80029b9492602fb8f336d28a1b9044",
+      "record_hash": "14949446cbd155b0ef0e274571008d4a1977896cdab53080f97b8a7074ed130c",
+      "seq": 3,
+      "stage_id": "structure"
+    },
+    {
+      "prev_hash": "14949446cbd155b0ef0e274571008d4a1977896cdab53080f97b8a7074ed130c",
+      "record_hash": "59f006985be172b30c4825321001f85cb39e927b2a0f9779c52471ab95502fe3",
+      "seq": 4,
+      "stage_id": "annotate"
+    },
+    {
+      "prev_hash": "59f006985be172b30c4825321001f85cb39e927b2a0f9779c52471ab95502fe3",
+      "record_hash": "d51d7227a23a1c2ccc3e08ba0fe537acc3a2f22c4d8c92f747c5011a762a8f72",
+      "seq": 5,
+      "stage_id": "review"
+    },
+    {
+      "prev_hash": "d51d7227a23a1c2ccc3e08ba0fe537acc3a2f22c4d8c92f747c5011a762a8f72",
+      "record_hash": "24a5427f5e4659ba5b447ab85a9fba02845f2b1e449c725bb9e6362791ae5a35",
+      "seq": 6,
+      "stage_id": "aggregate"
+    }
+  ],
+  "verification": {
+    "checked": 6,
+    "head": "24a5427f5e4659ba5b447ab85a9fba02845f2b1e449c725bb9e6362791ae5a35",
+    "ok": true,
+    "reason": "intact"
+  }
+}

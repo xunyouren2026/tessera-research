@@ -1,0 +1,29 @@
+{
+  "synthetic": false,
+  "notice": "诚信声明：本失败点日志由研究者（research_agent 代执行，非真人实验员／标注员）依据本课题『手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响』034 预实验 dry-run 演练流水线显式登记的失败记录整理。唯一承接的失败点为 FAIL-002-validate：validate 阶段发现演练样本 C05-01 record_id 重复且 value 非数值（'未量化'），seq=2，演练时钟原始记录 2026-01-01T09:00:00.020+00:00（本清单按整秒记为 2026-01-01T09:00:00+00:00），错误类 StageValidationError，异常类别 input_validation；来源 034_pilot_logs/034_failures.json。该失败来自 034 演练中的输入校验失败，不是真实仪器／环境／真人操作事故；演练样本为研究者录入的规划性材料（029 DS01 口径占位值、028 条件矩阵 C01-C05、033 v2 四标签规划判读），非真实试片观测。时间戳沿用 034 演练时钟并在此注明。validate 阶段显式登记失败后降级输出，下游 structure/annotate/review/aggregate 阶段继续执行，未阻断流水线，故 blocks_downstream=false。日志『只追加不删除』由程序以 open('a') 逐行 flush 追加 + SHA-256 哈希链（prev_hash/record_hash）保证，历史行不删不改；status_updates 仅登记状态推进事件。本清单不构成真实实验事故记录。诚信披露：007 产物实际主题为检索增强／RAG 事实性错误率，与本课题无关，一律引用 021-032 真实编号，不冒充 007；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认／审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批。synthetic=false：本文件是研究者录入的规划性演练材料，不是 selftest_inputs 中情感分类的合成自检语料，也不得按合成材料对待。",
+  "step": 35,
+  "slug": "failure_point_log",
+  "metadata": {
+    "pilot_batch": "PILOT-034-DRYRUN-20261118",
+    "source_hint": "034_pilot_experiment/outputs/034_pilot_logs/034_failures.json（FAIL-002-validate, seq=2, StageValidationError/input_validation）",
+    "reviewer": "研究者自审（research_agent 代执行，非导师本人）"
+  },
+  "failures": [
+    {
+      "id": "FP-0001",
+      "timestamp_utc": "2026-01-01T09:00:00+00:00",
+      "source_step": "034_pilot_experiment",
+      "phase": "pilot_run",
+      "cause_category": "protocol_deviation",
+      "description": "承接 034 演练显式登记失败 FAIL-002-validate：validate 阶段发现演练样本 C05-01 record_id 重复且 value 非数值（'未量化'），StageValidationError / input_validation；该不合规样本由研究者故意录入以触发校验失败，属输入数据规范偏离（编号唯一性／数值性）。validate 降级后下游结构／标注／复核／汇总阶段继续执行，未阻断流水线。此为演练输入校验失败，非真实仪器或环境事故。",
+      "impact": "data_integrity",
+      "severity": "medium",
+      "evidence_ref": "034_pilot_logs/034_failures.json",
+      "status": "open",
+      "blocks_downstream": false
+    }
+  ],
+  "status_updates": [
+    {"id": "FP-0001", "target_status": "acknowledged"}
+  ]
+}

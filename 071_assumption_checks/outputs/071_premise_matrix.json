@@ -1,0 +1,102 @@
+{
+  "columns": 5,
+  "conclusion_levels": [
+    "satisfied",
+    "violated",
+    "insufficient_evidence"
+  ],
+  "matrix": [
+    {
+      "cells": {
+        "independence": {
+          "check_method": "wald_wolfowitz_runs(+lag1_autocorr)",
+          "conclusion": "violated",
+          "criterion": "游程正态近似双侧 p >= alpha(0.05)",
+          "p_value": 0.009660622997484958,
+          "statistic": 2.5877458475338284
+        },
+        "measurement_level": {
+          "check_method": "ordinal_level_comparison",
+          "conclusion": "satisfied",
+          "criterion": "actual_level(interval) >= required_level(interval)",
+          "p_value": null,
+          "statistic": 0.0
+        },
+        "normality": {
+          "check_method": "jarque_bera(+ks_asymptotic_approx)",
+          "conclusion": "satisfied",
+          "criterion": "Jarque-Bera p >= alpha(0.05)",
+          "p_value": 0.24184725445600652,
+          "statistic": 2.838897864074438
+        },
+        "sample_size": {
+          "check_method": "power_based_required_n(normal_approx)",
+          "conclusion": "violated",
+          "criterion": "每组最少样本量 per_group_min >= required_per_group(63)",
+          "p_value": null,
+          "statistic": 8.0
+        },
+        "variance_homogeneity": {
+          "check_method": "levene_median_brown_forsythe",
+          "conclusion": "violated",
+          "criterion": "Levene W 的 F(df1=1,df2=14) 上尾 p >= alpha(0.05)",
+          "p_value": 2.391292311685627e-05,
+          "statistic": 38.20013108472611
+        }
+      },
+      "method": "independent_t",
+      "overall": "violated",
+      "test_id": "T070_01"
+    },
+    {
+      "cells": {
+        "independence": {
+          "check_method": "wald_wolfowitz_runs(+lag1_autocorr)",
+          "conclusion": "satisfied",
+          "criterion": "游程正态近似双侧 p >= alpha(0.05)",
+          "p_value": 0.5366317789686867,
+          "statistic": -0.6179143806533247
+        },
+        "measurement_level": {
+          "check_method": "ordinal_level_comparison",
+          "conclusion": "satisfied",
+          "criterion": "actual_level(interval) >= required_level(interval)",
+          "p_value": null,
+          "statistic": 0.0
+        },
+        "normality": {
+          "check_method": "jarque_bera(+ks_asymptotic_approx)",
+          "conclusion": "violated",
+          "criterion": "Jarque-Bera p >= alpha(0.05)",
+          "p_value": 0.008374665939298923,
+          "statistic": 9.565088179822908
+        },
+        "sample_size": {
+          "check_method": "power_based_required_n(normal_approx)",
+          "conclusion": "violated",
+          "criterion": "每组最少样本量 per_group_min >= required_per_group(63)",
+          "p_value": null,
+          "statistic": 8.0
+        },
+        "variance_homogeneity": {
+          "check_method": "levene_median_brown_forsythe",
+          "conclusion": "satisfied",
+          "criterion": "Levene W 的 F(df1=1,df2=14) 上尾 p >= alpha(0.05)",
+          "p_value": 0.3674637634445165,
+          "statistic": 0.867383512544803
+        }
+      },
+      "method": "paired_t",
+      "overall": "violated",
+      "test_id": "T070_02"
+    }
+  ],
+  "premise_keys": [
+    "normality",
+    "variance_homogeneity",
+    "independence",
+    "sample_size",
+    "measurement_level"
+  ],
+  "rows": 2
+}

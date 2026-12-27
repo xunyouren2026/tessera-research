@@ -1,0 +1,152 @@
+[
+  {
+    "avoid": "calibration",
+    "constraint_id": "NC-035-calibration",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0004",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「calibration」",
+    "source_step": 35
+  },
+  {
+    "avoid": "data_loss",
+    "constraint_id": "NC-035-data_loss",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0006",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「data_loss」",
+    "source_step": 35
+  },
+  {
+    "avoid": "encoding",
+    "constraint_id": "NC-035-encoding",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0001",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「encoding」",
+    "source_step": 35
+  },
+  {
+    "avoid": "environment",
+    "constraint_id": "NC-035-environment",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0005",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「environment」",
+    "source_step": 35
+  },
+  {
+    "avoid": "instrument",
+    "constraint_id": "NC-035-instrument",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0002",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「instrument」",
+    "source_step": 35
+  },
+  {
+    "avoid": "protocol_deviation",
+    "constraint_id": "NC-035-protocol_deviation",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0001",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「protocol_deviation」",
+    "source_step": 35
+  },
+  {
+    "avoid": "software",
+    "constraint_id": "NC-035-software",
+    "evidence_ref": "035_failure_point_log/outputs/035_failures.jsonl",
+    "exemplar_id": "FP-0003",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_035",
+    "rule": "避免重现历史失败类别「software」",
+    "source_step": 35
+  },
+  {
+    "avoid": "assertion_mismatch",
+    "constraint_id": "NC-062-assertion_mismatch",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0004",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「assertion_mismatch」",
+    "source_step": 62
+  },
+  {
+    "avoid": "config_error",
+    "constraint_id": "NC-062-config_error",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0006",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「config_error」",
+    "source_step": 62
+  },
+  {
+    "avoid": "crash",
+    "constraint_id": "NC-062-crash",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0007",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「crash」",
+    "source_step": 62
+  },
+  {
+    "avoid": "data_missing",
+    "constraint_id": "NC-062-data_missing",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0001",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「data_missing」",
+    "source_step": 62
+  },
+  {
+    "avoid": "io_error",
+    "constraint_id": "NC-062-io_error",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0005",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「io_error」",
+    "source_step": 62
+  },
+  {
+    "avoid": "numeric_divergence",
+    "constraint_id": "NC-062-numeric_divergence",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0003",
+    "observed_count": 1,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「numeric_divergence」",
+    "source_step": 62
+  },
+  {
+    "avoid": "timeout",
+    "constraint_id": "NC-062-timeout",
+    "evidence_ref": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+    "exemplar_id": "FC-0002",
+    "observed_count": 2,
+    "origin": "FAILURE_LIBRARY_062",
+    "rule": "避免重现历史失败类别「timeout」",
+    "source_step": 62
+  },
+  {
+    "avoid": "atomic_write_tmp_leftover",
+    "constraint_id": "NC-GLOBAL-TMP-LEFTOVER",
+    "evidence_ref": "062_failure_case_library/outputs/.062_append_log.json.rl32l98o.tmp",
+    "exemplar_id": "",
+    "observed_count": 1,
+    "origin": "GLOBAL_SCAN",
+    "rule": "原子写临时文件不应残留；发现即视为一次中断写入的证据",
+    "source_step": 0
+  }
+]

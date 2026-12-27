@@ -1,0 +1,369 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "review": {
+    "review_id": "086-SIM-REVIEW-v1",
+    "source_step": 86,
+    "venue": "自检用虚拟 venue",
+    "recommendation": "major_revision",
+    "issues": [
+      {
+        "issue_id": "M01",
+        "severity": "major",
+        "code": "abstract_overclaim",
+        "section": "abstract",
+        "location": "abstract · 第 1 段 第 2 句",
+        "quote": "该案例在 2 个合成数据集上运行，一致率为 81%，未报告区间估计。",
+        "why": "摘要只给点估计并直接外推，读者无法判断适用范围。",
+        "action": "改写摘要：补区间估计与适用范围，限定到本案例的判定任务。",
+        "acceptance": "摘要同时含区间与适用范围两项。"
+      },
+      {
+        "issue_id": "M02",
+        "severity": "major",
+        "code": "uncited_claim",
+        "section": "introduction",
+        "location": "introduction · 第 2 段 第 2 句",
+        "quote": "该结构为首次提出。",
+        "why": "首创性断言缺少文献支撑，新颖性无法核验。",
+        "action": "降级措辞并补检索范围说明与引用。",
+        "acceptance": "该句含引用标记与检索范围限定。"
+      },
+      {
+        "issue_id": "M03",
+        "severity": "major",
+        "code": "no_ablation",
+        "section": "methods",
+        "location": "methods · 第 2 段",
+        "quote": "筛选器采用二元判定模块与复核模块。",
+        "why": "没有组件移除实验，无法判断各模块的贡献。",
+        "action": "补充消融设置段落，说明移除方式与重复次数。",
+        "acceptance": "方法节含消融设置且给出重复次数。"
+      },
+      {
+        "issue_id": "M04",
+        "severity": "major",
+        "code": "no_statistical_test",
+        "section": "results",
+        "location": "results · 第 2 段 第 2 句",
+        "quote": "差异的检验结果未报告。",
+        "why": "只报点估计无法区分真实差异与抽样波动。",
+        "action": "补充配对检验并报告样本量与 p 值。",
+        "acceptance": "结果节含检验名、样本量与 p 值。"
+      },
+      {
+        "issue_id": "M05",
+        "severity": "major",
+        "code": "percentage_without_uncertainty",
+        "section": "results",
+        "location": "results · 第 1 段 第 1 句",
+        "quote": "在数据集 A 上一致率为 81%，漏检率为 9%。",
+        "why": "百分比没有区间，读者无法判断稳定性。",
+        "action": "为主要百分比补充 95% 置信区间。",
+        "acceptance": "结果节每个百分比都带区间。"
+      },
+      {
+        "issue_id": "M06",
+        "severity": "major",
+        "code": "no_data_availability",
+        "section": "discussion",
+        "location": "discussion · 文末声明缺失",
+        "quote": "",
+        "why": "缺少数据可用性声明，复现路径中断。",
+        "action": "在讨论节补充数据可用性声明。",
+        "acceptance": "讨论节含数据标识与获取途径。"
+      },
+      {
+        "issue_id": "n01",
+        "severity": "minor",
+        "code": "no_limitation",
+        "section": "discussion",
+        "location": "discussion · 第 1 段",
+        "quote": "该记录结构可以复用到其他筛选任务。",
+        "why": "未交代适用边界，容易把结论外推过远。",
+        "action": "补充两条局限并各给后续验证方向。",
+        "acceptance": "讨论节含两条局限。"
+      },
+      {
+        "issue_id": "n02",
+        "severity": "minor",
+        "code": "thin_section",
+        "section": "discussion",
+        "location": "discussion · 第 1 段",
+        "quote": "该记录结构可以复用到其他筛选任务。",
+        "why": "讨论节篇幅偏短。",
+        "action": "扩写讨论节。",
+        "acceptance": "讨论节段落数增加。"
+      },
+      {
+        "issue_id": "n03",
+        "severity": "minor",
+        "code": "undefined_abbreviation",
+        "section": "methods",
+        "location": "methods · 第 2 段",
+        "quote": "筛选器采用二元判定模块与复核模块。",
+        "why": "模块名称首次出现未给英文全称。",
+        "action": "在首次出现处补英文全称与缩写。",
+        "acceptance": "首次出现处含括号定义。"
+      },
+      {
+        "issue_id": "n04",
+        "severity": "minor",
+        "code": "no_figure_reference",
+        "section": "results",
+        "location": "results · 第 4 段",
+        "quote": "结果段没有引用任何图表。",
+        "why": "结果段与图表脱节。",
+        "action": "在结果段引用图 1。",
+        "acceptance": "结果段出现图 1 的引用。"
+      },
+      {
+        "issue_id": "n05",
+        "severity": "minor",
+        "code": "vague_quantity",
+        "section": "results",
+        "location": "results · 第 3 段 第 1 句",
+        "quote": "多数记录的一致性判定与人工判定接近。",
+        "why": "模糊数量使读者无法复核规模。",
+        "action": "把模糊数量替换为分子与分母。",
+        "acceptance": "该句含具体数字与分母。"
+      },
+      {
+        "issue_id": "n06",
+        "severity": "minor",
+        "code": "no_seed_or_repeat",
+        "section": "methods",
+        "location": "methods · 第 2 段 第 3 句",
+        "quote": "随机初始化未记录种子。",
+        "why": "含随机过程却没有种子与重复次数。",
+        "action": "写明种子数值与重复次数。",
+        "acceptance": "方法节含种子数值与重复次数。"
+      },
+      {
+        "issue_id": "i01",
+        "severity": "info",
+        "code": "citation_format",
+        "section": "references",
+        "location": "references · 条目 B",
+        "quote": "[2] 合成条目 B. 2021.",
+        "why": "条目格式与其余条目不完全统一。",
+        "action": "统一作者与年份写法。",
+        "acceptance": "全部条目格式一致。"
+      }
+    ]
+  },
+  "original_manuscript": {
+    "version": "v1",
+    "sections": [
+      {
+        "section_id": "abstract",
+        "title": "摘要",
+        "text": "本文报告一个用于文献筛选流程的自检案例，目的是验证流程记录是否完整。\n该案例在 2 个合成数据集上运行，一致率为 81%，未报告区间估计。"
+      },
+      {
+        "section_id": "introduction",
+        "title": "引言",
+        "text": "文献筛选是系统综述流程中的关键环节，其记录质量直接影响复核难度。已有研究多描述单团队流程，跨团队复用的记录规范仍缺少对照[1]。\n本文的贡献如下：给出可逐条追溯的记录结构；给出闭环校验规则；在 2 个合成数据集上演示。该结构为首次提出。"
+      },
+      {
+        "section_id": "methods",
+        "title": "方法",
+        "text": "自检使用合成数据集 A 与合成数据集 B，各 40 条记录，按 7:3 划分训练与验证。批大小为 8，训练 80 轮。\n筛选器采用二元判定模块与复核模块。评价指标为一致率与漏检率。随机初始化未记录种子。"
+      },
+      {
+        "section_id": "results",
+        "title": "结果",
+        "text": "在数据集 A 上一致率为 81%，漏检率为 9%；在数据集 B 上分别为 79% 与 11%。\n对照流程在同一划分上分别为 76% 与 13%。差异的检验结果未报告。\n多数记录的一致性判定与人工判定接近。\n结果段没有引用任何图表。"
+      },
+      {
+        "section_id": "discussion",
+        "title": "讨论",
+        "text": "该记录结构可以复用到其他筛选任务。"
+      },
+      {
+        "section_id": "references",
+        "title": "参考文献",
+        "text": "[1] 合成条目 A. 2020.\n[2] 合成条目 B. 2021."
+      }
+    ]
+  },
+  "revised_manuscript": {
+    "version": "v2",
+    "sections": [
+      {
+        "section_id": "abstract",
+        "title": "摘要",
+        "text": "本文报告一个用于文献筛选流程的自检案例，目的是验证流程记录是否完整。\n该案例在 2 个合成数据集（各 40 条记录）上运行，一致率为 81%（95% CI 76%–86%），结论仅适用于本案例的二元判定任务。"
+      },
+      {
+        "section_id": "introduction",
+        "title": "引言",
+        "text": "文献筛选是系统综述流程中的关键环节，其记录质量直接影响复核难度。已有研究多描述单团队流程，跨团队复用的记录规范仍缺少对照[1]。\n本文的贡献如下：给出可逐条追溯的记录结构；给出闭环校验规则；在 2 个合成数据集上演示。据我们所知的检索范围内，尚未见到同类记录结构[1-2]，该判断受检索范围限制。"
+      },
+      {
+        "section_id": "methods",
+        "title": "方法",
+        "text": "自检使用合成数据集 A 与合成数据集 B，各 40 条记录，按 7:3 划分训练与验证。批大小为 8，训练 80 轮，随机种子固定为 20261115，重复 3 次并报告均值。\n筛选器采用二元判定模块（binary decision module, BDM）与复核模块。评价指标为一致率与漏检率。\n消融设置：分别移除复核模块与二元判定模块，其余设置保持不变，在同一划分上各运行 3 次。\n代码与运行说明见 https://example.org/selftest-repo （版本 v2.1），入口脚本为 run_pipeline.py。"
+      },
+      {
+        "section_id": "results",
+        "title": "结果",
+        "text": "在数据集 A 上一致率为 81%（95% CI 76%–86%），漏检率为 9%；在数据集 B 上分别为 79%（95% CI 73%–85%）与 11%。\n对照流程在同一划分上分别为 76% 与 13%。配对检验采用 McNemar 检验，n = 40，p = 0.031。\n32/40 条记录的一致性判定与人工判定相同。\n图 1 给出两个数据集上逐条判定的差异分布。"
+      },
+      {
+        "section_id": "discussion",
+        "title": "讨论",
+        "text": "该记录结构可以复用到其他筛选任务。\n局限有两条：其一，样本为合成记录，未覆盖真实筛选中的长尾条目；其二，一致率仅按二元判定计算，未评价多分类场景。两条局限都需要在真实数据上复核。\n数据可用性：合成数据随代码仓库一并提供，获取途径为仓库 data 目录。"
+      },
+      {
+        "section_id": "references",
+        "title": "参考文献",
+        "text": "[1] 合成条目 A. 2020.\n[2] 合成条目 B. 2021."
+      }
+    ]
+  },
+  "revision_actions": [
+    {
+      "action_id": "A01",
+      "issue_id": "M01",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "abstract",
+      "original_text": "该案例在 2 个合成数据集上运行，一致率为 81%",
+      "revised_text": "该案例在 2 个合成数据集（各 40 条记录）上运行，一致率为 81%（95% CI 76%–86%），结论仅适用于本案例的二元判定任务",
+      "new_location": "abstract · 第 1 段 第 2 句"
+    },
+    {
+      "action_id": "A02",
+      "issue_id": "M02",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "introduction",
+      "original_text": "该结构为首次提出。",
+      "revised_text": "据我们所知的检索范围内，尚未见到同类记录结构[1-2]，该判断受检索范围限制。",
+      "new_location": "introduction · 第 2 段 第 2 句"
+    },
+    {
+      "action_id": "A03",
+      "issue_id": "M03",
+      "disposition": "accepted",
+      "change_type": "insert",
+      "section": "methods",
+      "original_text": "",
+      "revised_text": "消融设置：分别移除复核模块与二元判定模块，其余设置保持不变，在同一划分上各运行 3 次。",
+      "new_location": "methods · 第 3 段"
+    },
+    {
+      "action_id": "A04",
+      "issue_id": "M04",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "results",
+      "original_text": "差异的检验结果未报告。",
+      "revised_text": "配对检验采用 McNemar 检验，n = 40，p = 0.031。",
+      "new_location": "results · 第 2 段 第 2 句"
+    },
+    {
+      "action_id": "A05",
+      "issue_id": "M05",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "results",
+      "original_text": "在数据集 A 上一致率为 81%，漏检率为 9%",
+      "revised_text": "在数据集 A 上一致率为 81%（95% CI 76%–86%），漏检率为 9%",
+      "new_location": "results · 第 1 段 第 1 句"
+    },
+    {
+      "action_id": "A06",
+      "issue_id": "M06",
+      "disposition": "accepted",
+      "change_type": "insert",
+      "section": "discussion",
+      "original_text": "",
+      "revised_text": "数据可用性：合成数据随代码仓库一并提供，获取途径为仓库 data 目录。",
+      "new_location": "discussion · 第 3 段"
+    },
+    {
+      "action_id": "A07",
+      "issue_id": "n01",
+      "disposition": "accepted",
+      "change_type": "insert",
+      "section": "discussion",
+      "original_text": "",
+      "revised_text": "局限有两条：其一，样本为合成记录，未覆盖真实筛选中的长尾条目；其二，一致率仅按二元判定计算，未评价多分类场景。",
+      "new_location": "discussion · 第 2 段"
+    },
+    {
+      "action_id": "A08",
+      "issue_id": "n02",
+      "disposition": "rejected",
+      "change_type": "none",
+      "section": "discussion",
+      "original_text": "",
+      "revised_text": "",
+      "reason_code": "journal_length_limit",
+      "reason": "讨论节受期刊 600 字上限约束，扩展内容已放入补充材料，与补充材料重复。"
+    },
+    {
+      "action_id": "A09",
+      "issue_id": "n03",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "methods",
+      "original_text": "筛选器采用二元判定模块与复核模块。",
+      "revised_text": "筛选器采用二元判定模块（binary decision module, BDM）与复核模块。",
+      "new_location": "methods · 第 2 段 第 1 句"
+    },
+    {
+      "action_id": "A10",
+      "issue_id": "n04",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "results",
+      "original_text": "结果段没有引用任何图表。",
+      "revised_text": "图 1 给出两个数据集上逐条判定的差异分布。",
+      "new_location": "results · 第 4 段"
+    },
+    {
+      "action_id": "A11",
+      "issue_id": "n05",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "results",
+      "original_text": "多数记录的一致性判定与人工判定接近。",
+      "revised_text": "32/40 条记录的一致性判定与人工判定相同。",
+      "new_location": "results · 第 3 段"
+    },
+    {
+      "action_id": "A12",
+      "issue_id": "n06",
+      "disposition": "accepted",
+      "change_type": "replace",
+      "section": "methods",
+      "original_text": "随机初始化未记录种子。",
+      "revised_text": "随机种子固定为 20261115，重复 3 次并报告均值。",
+      "new_location": "methods · 第 1 段 第 2 句"
+    },
+    {
+      "action_id": "A13",
+      "issue_id": "i01",
+      "disposition": "deferred",
+      "change_type": "none",
+      "section": "references",
+      "original_text": "",
+      "revised_text": "",
+      "reason_code": "typesetting_stage",
+      "reason": "引用格式将在排版阶段统一处理，条目内容已核对。",
+      "reason_evidence": "[2] 合成条目 B. 2021."
+    }
+  ],
+  "policy": {
+    "min_major_closure": 1.0,
+    "min_reject_reason_chars": 16,
+    "min_match_chars": 8,
+    "max_deferred_ratio": 0.34,
+    "min_word_growth": -0.05,
+    "min_log_chars": 3500,
+    "match_prefix_chars": 24
+  }
+}

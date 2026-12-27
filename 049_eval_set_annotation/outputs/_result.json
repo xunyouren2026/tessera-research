@@ -1,0 +1,246 @@
+{
+  "acceptance_criteria": "标注者按手册执行；歧义样本单独队列",
+  "artifacts": [
+    "049_annotations_v1.json",
+    "049_annotations_detail.json",
+    "049_annotations.csv",
+    "049_annotations.jsonl",
+    "049_ambiguity_queue.csv",
+    "049_statistics.json",
+    "049_verification.json",
+    "049_self_test.json",
+    "049_annotations_v1.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物顶层键 17 个，必备 17 个",
+      "evidence": "049_annotations_v1.json",
+      "name": "main_artifact_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "主产物手册指纹等于对规范化手册真实计算的 SHA-256",
+      "evidence": "049_annotations_v1.json",
+      "name": "manual_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "12/12 条标注的依据规则均存在于手册",
+      "evidence": "049_annotations_v1.json",
+      "name": "every_annotation_binds_existing_rule",
+      "passed": true
+    },
+    {
+      "detail": "核验记录中的悬空引用 0 条",
+      "evidence": "049_verification.json",
+      "name": "no_dangling_rule_refs_recorded",
+      "passed": true
+    },
+    {
+      "detail": "全部标注所用版本与手册 1.2.0 一致",
+      "evidence": "049_annotations_v1.json",
+      "name": "manual_version_consistent",
+      "passed": true
+    },
+    {
+      "detail": "全部标签在手册标签枚举内",
+      "evidence": "049_annotations_v1.json",
+      "name": "label_enum_legal",
+      "passed": true
+    },
+    {
+      "detail": "全部标注者已注册且处于活跃状态",
+      "evidence": "049_annotations_v1.json",
+      "name": "annotator_registered_and_active",
+      "passed": true
+    },
+    {
+      "detail": "全部标注者受训手册版本与当前手册一致",
+      "evidence": "049_annotations_v1.json",
+      "name": "annotator_trained_version_matches",
+      "passed": true
+    },
+    {
+      "detail": "无标注者命中其标注样本的回避约束",
+      "evidence": "049_annotations_v1.json",
+      "name": "annotator_independence_no_excluded",
+      "passed": true
+    },
+    {
+      "detail": "标注样本 12/12 覆盖且无重复",
+      "evidence": "049_annotations_v1.json",
+      "name": "per_sample_exactly_one_annotation",
+      "passed": true
+    },
+    {
+      "detail": "时间戳可解析、明确 UTC、录入序号递增且时间非递减",
+      "evidence": "049_annotations_v1.json",
+      "name": "timestamps_utc_valid_and_ordered",
+      "passed": true
+    },
+    {
+      "detail": "已决标注 8 条全部按手册执行",
+      "evidence": "049_annotations_v1.json",
+      "name": "decided_all_manual_compliant",
+      "passed": true
+    },
+    {
+      "detail": "独立队列 4 项，状态均为 pending_adjudication",
+      "evidence": "049_annotations_v1.json",
+      "name": "ambiguity_queue_separate_and_pending",
+      "passed": true
+    },
+    {
+      "detail": "每条队列项均带枚举内原因与非空触发证据",
+      "evidence": "049_annotations_v1.json",
+      "name": "ambiguity_reasons_explainable",
+      "passed": true
+    },
+    {
+      "detail": "已决 8 与队列 4 样本 ID 不相交",
+      "evidence": "049_annotations_v1.json",
+      "name": "queue_decided_disjoint",
+      "passed": true
+    },
+    {
+      "detail": "已决+队列 = 8+4 = 样本 12",
+      "evidence": "049_annotations_v1.json",
+      "name": "union_conservation_covers_all_samples",
+      "passed": true
+    },
+    {
+      "detail": "主产物标签分布等于从已决标注真实复算",
+      "evidence": "049_statistics.json",
+      "name": "statistics_label_distribution_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "主产物置信中位数等于真实分位数复算",
+      "evidence": "049_statistics.json",
+      "name": "statistics_confidence_median_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "主产物与运行时守恒校验均为 complete",
+      "evidence": "049_annotations_v1.json",
+      "name": "conservation_record_complete",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 12 应等于标注数 12",
+      "evidence": "049_annotations.csv",
+      "name": "csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行数 12 应等于标注数 12",
+      "evidence": "049_annotations.jsonl",
+      "name": "jsonl_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "队列 CSV 4 行，样本均属于独立队列",
+      "evidence": "049_ambiguity_queue.csv",
+      "name": "queue_csv_only_ambiguous_samples",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "049_annotations_detail.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "每条标注均有合规状态、终态与完整闭环轨迹",
+      "evidence": "049_annotations_v1.json",
+      "name": "lifecycle_closed_for_every_annotation",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告回写原始验收标准并声明数据来源",
+      "evidence": "049_annotations_v1.md",
+      "name": "markdown_states_acceptance_and_origin",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 116/116 通过",
+      "evidence": "049_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 049_annotations_v1.json 存在",
+      "evidence": "049_eval_set_annotation/outputs/049_annotations_v1.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 26 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_048']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:23+00:00",
+  "metrics": {
+    "ambiguity_queue_count": 4,
+    "ambiguity_rate": 0.333333,
+    "annotation_count": 12,
+    "conservation_complete": true,
+    "dangling_rule_ref_count": 0,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "049_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/049_input.json",
+        "rows": 1,
+        "sha256": "23b15bc6717ab9279f0db393c461bb7cb1b27e1de799ba6f949e28aaeb9b444f"
+      },
+      {
+        "name": "upstream_048",
+        "origin": "UPSTREAM_STEP_048",
+        "path": "048_eval_set_construction/outputs/048_eval_raw",
+        "rows": 9,
+        "sha256": "7604be518d69882abeb09ee9c9320ac1cf2ab3c429a95563411e95eebab83f65"
+      }
+    ],
+    "decided_count": 8,
+    "manual_fingerprint": "23ef979469cd69d375812e639468c070aeee788f71273ddfd09fb01d3b449b42",
+    "manual_version": "1.2.0",
+    "mode": "selftest",
+    "sample_count": 12,
+    "schema_error_count": 0,
+    "self_test_passed": 116,
+    "self_test_total": 116,
+    "upstream_048_available": true
+  },
+  "mode": "selftest",
+  "note": "标注标签、依据规则、置信均来自输入材料；程序只做按手册合规校验、歧义识别与隔离、统计与渲染，不代写标签、不替人裁决",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "eval_set_annotation",
+  "started_at": "2026-12-27T04:27:23+00:00",
+  "step": 49
+}

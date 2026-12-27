@@ -1,0 +1,211 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "batch": {
+    "batch_id": "BATCH-039-DRYRUN-20261118",
+    "collected_at": "2026-01-01T09:00:00+00:00",
+    "collector": "research_agent(dry-run,非真人实验员)",
+    "protocol_ref": "029_data_source_design/outputs/029_data_plan.md"
+  },
+  "licenses": [
+    {
+      "license_id": "internal-approved",
+      "name": "内部演练数据-仅限方法验证",
+      "requires_attribution": false,
+      "allows_redistribution": false
+    }
+  ],
+  "raw_files": [
+    {
+      "source_id": "SRC-DRYRUN-01",
+      "filename": "dryrun_lap_shear_C01.csv",
+      "format": "csv",
+      "source_uri": "internal://dryrun/DS01/C01/lap_shear",
+      "license_id": "internal-approved",
+      "collected_at": "2026-01-01T09:03:00+00:00",
+      "content": "chirality_pair,orientation_deg,catechol_molpct,lap_shear_kpa,interface_energy_jm2,substrate_ra_um,cure_temp_c,ambient_humidity_pct,dry_film_um\nrac,deg0,2.0,118.5,28.4,0.9,37.0,46.0,52.0\nrac,deg0,2.0,124.3,30.1,1.1,37.0,48.0,55.0\nrac,deg0,2.0,112.7,26.8,0.8,37.0,45.0,50.0\n"
+    },
+    {
+      "source_id": "SRC-DRYRUN-02",
+      "filename": "dryrun_lap_shear_C02.csv",
+      "format": "csv",
+      "source_uri": "internal://dryrun/DS01/C02/lap_shear",
+      "license_id": "internal-approved",
+      "collected_at": "2026-01-01T09:06:00+00:00",
+      "content": "chirality_pair,orientation_deg,catechol_molpct,lap_shear_kpa,interface_energy_jm2,substrate_ra_um,cure_temp_c,ambient_humidity_pct,dry_film_um\nhomo,deg0,2.0,186.2,44.7,1.0,37.0,47.0,54.0\nhomo,deg0,2.0,192.8,46.3,1.2,37.0,49.0,57.0\nhomo,deg0,2.0,180.5,43.1,0.9,37.0,46.0,51.0\n"
+    },
+    {
+      "source_id": "SRC-DRYRUN-03",
+      "filename": "dryrun_declaration.txt",
+      "format": "txt",
+      "source_uri": "internal://dryrun/notes/integrity_declaration",
+      "license_id": "internal-approved",
+      "collected_at": "2026-01-01T09:09:00+00:00",
+      "content": "039 原始数据采集批次诚信声明（规划性演练材料 / dry-run）\n\n批次：BATCH-039-DRYRUN-20261118\n采集者：research_agent(dry-run,非真人实验员)\n采集时钟：2026-01-01T09:00:00+00:00（演练时钟，非真实采集时刻）\n协议引用：029_data_source_design/outputs/029_data_plan.md\n\n【前置门禁状态】\n038 design_approval 人工闸门当前 gate=BLOCKED，8 项必审全部 confirmed=false，\nconfirmed_count=0/8，无任何真人导师书面确认；阶段四动作已被程序化拦截。\n本批次不声称已通过导师审批，不声称已进入正式数据采集。\n\n【本批材料性质】\n本批次由研究者（research_agent 代执行，非真人实验员）为本课题构造，\n性质为规划性演练原始数据（dry-run），用于验证原始文件只读留存、\n清洗脚本与原始数据物理分离、数据字典登记三条代码路径是否真实可执行。\n所有 CSV 数值均为规划演练值，非真实试片测量、非真实实验观测。\nsource_uri 使用内部演练标识 internal://dryrun/...，不代表任何外部真实数据源。\n采集时钟为演练时钟，非真实采集时刻。\n本批材料不构成真实科研证据、不构成正式研究数据、不得冒充真实采集。\n真实采集须待 038 门禁取得真人导师书面确认后，用 029 DS01 真实试片执行。\n\n【上游血缘与既有披露】\n数据源与字段定义承接 029（DS01，9 字段对应 026 V01-V09）、028 条件矩阵 C01-C05、\n030 功效 d=0.5 下 n=64/组、036 设计 v2 每条件 64 例规划、037 方法章节 8 节。\n007 实为 RAG 主题与本课题无关，血缘一律引用本课题 021-038，不冒充 007。\n027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false）。\n所有确认/审批为研究者自审（research_agent 代执行，非导师本人），\n不构成真实导师或伦理审批。\n\n【原始文件清单】\ndryrun_lap_shear_C01.csv：C01 条件（rac/deg0/low）规划演练记录 3 行\ndryrun_lap_shear_C02.csv：C02 条件（homo/deg0/low）规划演练记录 3 行\ndryrun_declaration.txt：本声明（只读留存，不参与表头一致性比对）\n"
+    }
+  ],
+  "data_dictionary": [
+    {
+      "field_name": "chirality_pair",
+      "dtype": "string",
+      "unit": "category",
+      "value_range": "enum:homo,rac,hetero",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F01（026 V01）手性配对类型编码；homo 同手性、rac 外消旋、hetero 杂手性；规划演练值，非真实试片投料记录"
+    },
+    {
+      "field_name": "orientation_deg",
+      "dtype": "string",
+      "unit": "category",
+      "value_range": "enum:deg0,deg45,deg90",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F02（026 V02）相对取向角档位；deg0/deg45/deg90 三档；规划演练值，非真实夹具设定"
+    },
+    {
+      "field_name": "catechol_molpct",
+      "dtype": "float",
+      "unit": "percent",
+      "value_range": "numeric:0:100",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F03（026 V03）儿茶酚摩尔百分比；规划演练值，非真实投料测量"
+    },
+    {
+      "field_name": "lap_shear_kpa",
+      "dtype": "float",
+      "unit": "kPa",
+      "value_range": "numeric:0:500",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F04（026 V04）搭接剪切粘接强度（主变量 V04）；规划演练值，非真实力学测试读数"
+    },
+    {
+      "field_name": "interface_energy_jm2",
+      "dtype": "float",
+      "unit": "J/m2",
+      "value_range": "numeric:0:100",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F05（026 V05）界面断裂能；规划演练值，非真实剥离试验读数"
+    },
+    {
+      "field_name": "substrate_ra_um",
+      "dtype": "float",
+      "unit": "um",
+      "value_range": "numeric:0:10",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F06（026 V06）基底表面粗糙度 Ra；规划演练值，非真实轮廓仪读数"
+    },
+    {
+      "field_name": "cure_temp_c",
+      "dtype": "float",
+      "unit": "degC",
+      "value_range": "numeric:20:80",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F07（026 V07）固化温度；规划演练值，非真实温度传感器记录"
+    },
+    {
+      "field_name": "ambient_humidity_pct",
+      "dtype": "float",
+      "unit": "percent",
+      "value_range": "numeric:0:100",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F08（026 V08）环境湿度；规划演练值，非真实湿度记录"
+    },
+    {
+      "field_name": "dry_film_um",
+      "dtype": "float",
+      "unit": "um",
+      "value_range": "numeric:0:200",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C01.csv",
+      "description": "对应 029 DS01 F09（026 V09）干膜厚度；规划演练值，非真实膜厚仪读数"
+    },
+    {
+      "field_name": "chirality_pair",
+      "dtype": "string",
+      "unit": "category",
+      "value_range": "enum:homo,rac,hetero",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F01（026 V01）手性配对类型编码；homo 同手性、rac 外消旋、hetero 杂手性；规划演练值，非真实试片投料记录"
+    },
+    {
+      "field_name": "orientation_deg",
+      "dtype": "string",
+      "unit": "category",
+      "value_range": "enum:deg0,deg45,deg90",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F02（026 V02）相对取向角档位；deg0/deg45/deg90 三档；规划演练值，非真实夹具设定"
+    },
+    {
+      "field_name": "catechol_molpct",
+      "dtype": "float",
+      "unit": "percent",
+      "value_range": "numeric:0:100",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F03（026 V03）儿茶酚摩尔百分比；规划演练值，非真实投料测量"
+    },
+    {
+      "field_name": "lap_shear_kpa",
+      "dtype": "float",
+      "unit": "kPa",
+      "value_range": "numeric:0:500",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F04（026 V04）搭接剪切粘接强度（主变量 V04）；规划演练值，非真实力学测试读数"
+    },
+    {
+      "field_name": "interface_energy_jm2",
+      "dtype": "float",
+      "unit": "J/m2",
+      "value_range": "numeric:0:100",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F05（026 V05）界面断裂能；规划演练值，非真实剥离试验读数"
+    },
+    {
+      "field_name": "substrate_ra_um",
+      "dtype": "float",
+      "unit": "um",
+      "value_range": "numeric:0:10",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F06（026 V06）基底表面粗糙度 Ra；规划演练值，非真实轮廓仪读数"
+    },
+    {
+      "field_name": "cure_temp_c",
+      "dtype": "float",
+      "unit": "degC",
+      "value_range": "numeric:20:80",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F07（026 V07）固化温度；规划演练值，非真实温度传感器记录"
+    },
+    {
+      "field_name": "ambient_humidity_pct",
+      "dtype": "float",
+      "unit": "percent",
+      "value_range": "numeric:0:100",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F08（026 V08）环境湿度；规划演练值，非真实湿度记录"
+    },
+    {
+      "field_name": "dry_film_um",
+      "dtype": "float",
+      "unit": "um",
+      "value_range": "numeric:0:200",
+      "missing_code": "NA",
+      "source_file": "dryrun_lap_shear_C02.csv",
+      "description": "对应 029 DS01 F09（026 V09）干膜厚度；规划演练值，非真实膜厚仪读数"
+    }
+  ]
+}

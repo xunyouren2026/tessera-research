@@ -1,0 +1,211 @@
+{
+  "acceptance_criteria": "全量无抽样；失败样本保留并计数；结果含时间戳与环境引用",
+  "artifacts": [
+    "057_baseline_results.json",
+    "057_baseline_records.jsonl",
+    "057_baseline_records.csv",
+    "057_baseline_report.md",
+    "057_aggregation.json",
+    "057_self_test.json",
+    "057_verification.json",
+    "057_run_metadata.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "输入 24 条，结果记录 24 条，主产物 records 24 条",
+      "evidence": "057_baseline_results.json",
+      "name": "full_run_conservation_input_equals_records",
+      "passed": true
+    },
+    {
+      "detail": "覆盖样本 24 个，缺失 0，多余 0",
+      "evidence": "057_baseline_results.json",
+      "name": "id_coverage_exact_no_missing_no_extra",
+      "passed": true
+    },
+    {
+      "detail": "失败记录 4 条，均带失败原因与原始输出未产生说明",
+      "evidence": "057_baseline_results.json",
+      "name": "failure_samples_retained_with_reason",
+      "passed": true
+    },
+    {
+      "detail": "24 = 20 + 4",
+      "evidence": "057_baseline_results.json",
+      "name": "conservation_equation_total_equals_success_plus_failed",
+      "passed": true
+    },
+    {
+      "detail": "输入 ID 24 个，结果 ID 24 个",
+      "evidence": "057_baseline_results.json",
+      "name": "no_silent_drop_every_input_id_has_record",
+      "passed": true
+    },
+    {
+      "detail": "检查 24 条记录的 15 个必需字段",
+      "evidence": "057_baseline_results.json",
+      "name": "every_record_has_required_fields",
+      "passed": true
+    },
+    {
+      "detail": "起 2026-11-15T09:00:00Z / 止 2026-11-15T09:42:17Z",
+      "evidence": "057_baseline_results.json",
+      "name": "utc_start_finish_timestamps_valid",
+      "passed": true
+    },
+    {
+      "detail": "环境快照 ENV-057-CPU-01 命中登记=True",
+      "evidence": "057_baseline_results.json",
+      "name": "environment_snapshot_reference_resolved",
+      "passed": true
+    },
+    {
+      "detail": "源码指纹 SRC-057-BASELINE-01 命中登记=True，sha256 合法=True",
+      "evidence": "057_baseline_results.json",
+      "name": "source_fingerprint_reference_resolved",
+      "passed": true
+    },
+    {
+      "detail": "复算 3 类引用，全部命中=True",
+      "evidence": "057_baseline_results.json",
+      "name": "no_dangling_result_references",
+      "passed": true
+    },
+    {
+      "detail": "记录哈希 ab5b63377f550dfc… 与主产物一致",
+      "evidence": "057_baseline_results.json",
+      "name": "results_sha256_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "聚合指标由主产物 records 复算并与落盘值一致",
+      "evidence": "057_aggregation.json",
+      "name": "aggregation_recomputed_from_records",
+      "passed": true
+    },
+    {
+      "detail": "重跑 24 条，与主产物逐字节一致",
+      "evidence": "057_verification.json",
+      "name": "deterministic_rerun_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "协议 PROTO-057-FROZEN-01 命中登记；上游 056 可用=True（缺失如实记录）",
+      "evidence": "057_baseline_results.json",
+      "name": "protocol_reference_recorded_and_upstream_honest",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 24 行 / 结果 24 条",
+      "evidence": "057_baseline_records.jsonl",
+      "name": "jsonl_row_count_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "CSV 24 行 / 结果 24 条",
+      "evidence": "057_baseline_records.csv",
+      "name": "csv_row_count_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "每条耗时由确定性成本模型派生，可逐条复算且为正",
+      "evidence": "057_run_metadata.json",
+      "name": "duration_deterministic_and_positive",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 100/100 通过",
+      "evidence": "057_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "逐条记录 JSON 往返一致",
+      "evidence": "057_baseline_results.json",
+      "name": "records_json_roundtrip_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物 057_baseline_results.json 存在",
+      "evidence": "057_baseline_full_run/outputs/057_baseline_results.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_056']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "conservation_equation_holds": true,
+    "data_origins": [
+      {
+        "name": "057_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/057_input.json",
+        "rows": 1,
+        "sha256": "526c6d26961a755297d3d0ad97fab4750c74a460c0ae26100021a18407103234"
+      },
+      {
+        "name": "upstream_056",
+        "origin": "UPSTREAM_STEP_056",
+        "path": "056_experiment_protocol/outputs/056_protocol.md",
+        "rows": 1,
+        "sha256": "aa6621acea54d2ca2b1bc77a6eba750960291c78df33d345cdea273e86dabb39"
+      }
+    ],
+    "deterministic_rerun_expected": true,
+    "environment_snapshot_id": "ENV-057-CPU-01",
+    "failed_count_retained": 4,
+    "full_run_no_sampling": true,
+    "id_coverage_full": true,
+    "input_sample_count": 24,
+    "mode": "selftest",
+    "protocol_ref": "PROTO-057-FROZEN-01",
+    "result_record_count": 24,
+    "results_sha256": "ab5b63377f550dfc99052d85b2b1f06b2500d463b0ba1bdacd1eb28fc805e3ba",
+    "self_test_passed": 100,
+    "self_test_total": 100,
+    "source_fingerprint_ref": "SRC-057-BASELINE-01",
+    "source_fingerprint_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "success_count": 20,
+    "timestamps": {
+      "finished_at_utc": "2026-11-15T09:42:17Z",
+      "source": "input_run_registry (no wall-clock in results)",
+      "started_at_utc": "2026-11-15T09:00:00Z"
+    },
+    "upstream_056_available": true,
+    "upstream_056_note": "已读取上游 056 冻结协议产物并纳入数据血缘"
+  },
+  "mode": "selftest",
+  "note": "对完整评估集逐条真实执行确定性基线；失败样本保留并计数；时间戳与环境/源码引用均来自输入登记；固定种子下重跑逐字节一致",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "baseline_full_run",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 57
+}

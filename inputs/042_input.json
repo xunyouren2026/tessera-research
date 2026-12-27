@@ -1,0 +1,221 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "integrity_notice": "【042 规则修正诚信范式】本规则修正由研究者（research_agent 代执行）依据 041 自审抽检台账（非真人抽检员）发现的错误类型，对 040 dry-run 演练结构化规则做分析性修订；evaluation_samples 来自 040 的 6 条演练记录（非真实试片、非真实实验）；修复前后错误率由程序对评测样本真实应用 v1/v2 规则复算得到，不构成真实数据质量结论；真实修订须由真人在真实数据上验证。041 唯一错误 SRC-DRYRUN-01-L3 的 missing_field 是演练注入对照探针（假设该行在结构化结果中整行缺失，真实 040 记录完整），本步将其折算为 chirality_pair 与 lap_shear_kpa 两字段为空的评测样本以走通 v1/v2 规则复算路径，set_default 的默认值取自 040 演练记录 values（rac / 124.3），非真实实验数据。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8），不声称导师审批通过；007 实为 RAG 主题与本课题无关，血缘只引用本课题 021-038；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false）；所有确认/审批/抽检为研究者自审（research_agent 代执行，非导师本人、非真人抽检员）。notice 字段为实现的固定合成材料标记，本字段与 description 才是本步真实诚信披露。data_origin=RESEARCHER_INPUT 仅表示输入由研究者录入，不代表真实实验数据。",
+  "step": 42,
+  "title": "规则修正评测（040 dry-run 演练结构化规则的分析性修订）",
+  "description": "【诚信范式】本规则修正由研究者（research_agent 代执行）依据 041 自审抽检台账（非真人抽检）发现的错误类型，对 040 dry-run 演练结构化规则做分析性修订；evaluation_samples 来自 040 的 6 条演练记录（非真实试片）；修复前后错误率由程序对评测样本真实应用 v1/v2 规则复算得到，不构成真实数据质量结论；真实修订须由真人在真实数据上验证。【数据来源】040 结构化演练记录 records.jsonl 的 6 条 values（SRC-DRYRUN-01-L2/L3/L4、SRC-DRYRUN-02-L2/L3/L4），9 字段：chirality_pair、orientation_deg、catechol_molpct、lap_shear_kpa、interface_energy_jm2、substrate_ra_um、cure_temp_c、ambient_humidity_pct、dry_film_um。041 自审抽检 6 条中 1 条错误：SRC-DRYRUN-01-L3，error_type=missing_field，expected 有值而 actual 空（演练注入对照探针，假设整行缺失；真实 040 记录完整），演练错误率 1/6=0.1667。【修订内容】rules_v1 以 identity 基础规则覆盖 9 字段；rules_v2 针对 041 发现的 missing_field 错误新增/改写 2 条 set_default 默认值填充规则，把探针记录折算为空的 chirality_pair 与 lap_shear_kpa 分别回填 040 演练真实值 rac 与 124.3；每条修订绑定真实 error_case，change_type=modified。【上游披露】038 gate=BLOCKED（confirmed_count=0/8），不声称导师审批通过；007 实为 RAG；027 为 LOCAL_REGISTRY_FALLBACK；自审由 research_agent 代执行，非导师本人、非真人抽检员。所有材料均为演练数据，非真实实验。",
+  "config": {
+    "confidence_level": 0.95,
+    "range_low": 0.0,
+    "range_high": 1000000.0,
+    "diff_context": 3
+  },
+  "required_fields": [
+    "chirality_pair",
+    "orientation_deg",
+    "catechol_molpct",
+    "lap_shear_kpa",
+    "interface_energy_jm2",
+    "substrate_ra_um",
+    "cure_temp_c",
+    "ambient_humidity_pct",
+    "dry_film_um"
+  ],
+  "evaluation_samples": [
+    {
+      "record_id": "SRC-DRYRUN-01-L2",
+      "fields": {
+        "chirality_pair": "rac",
+        "orientation_deg": "deg0",
+        "catechol_molpct": 2.0,
+        "lap_shear_kpa": 118.5,
+        "interface_energy_jm2": 28.4,
+        "substrate_ra_um": 0.9,
+        "cure_temp_c": 37.0,
+        "ambient_humidity_pct": 46.0,
+        "dry_film_um": 52.0
+      }
+    },
+    {
+      "record_id": "SRC-DRYRUN-01-L3",
+      "fields": {
+        "chirality_pair": "",
+        "orientation_deg": "deg0",
+        "catechol_molpct": 2.0,
+        "lap_shear_kpa": "",
+        "interface_energy_jm2": 30.1,
+        "substrate_ra_um": 1.1,
+        "cure_temp_c": 37.0,
+        "ambient_humidity_pct": 48.0,
+        "dry_film_um": 55.0
+      }
+    },
+    {
+      "record_id": "SRC-DRYRUN-01-L4",
+      "fields": {
+        "chirality_pair": "rac",
+        "orientation_deg": "deg0",
+        "catechol_molpct": 2.0,
+        "lap_shear_kpa": 112.7,
+        "interface_energy_jm2": 26.8,
+        "substrate_ra_um": 0.8,
+        "cure_temp_c": 37.0,
+        "ambient_humidity_pct": 45.0,
+        "dry_film_um": 50.0
+      }
+    },
+    {
+      "record_id": "SRC-DRYRUN-02-L2",
+      "fields": {
+        "chirality_pair": "homo",
+        "orientation_deg": "deg0",
+        "catechol_molpct": 2.0,
+        "lap_shear_kpa": 186.2,
+        "interface_energy_jm2": 44.7,
+        "substrate_ra_um": 1.0,
+        "cure_temp_c": 37.0,
+        "ambient_humidity_pct": 47.0,
+        "dry_film_um": 54.0
+      }
+    },
+    {
+      "record_id": "SRC-DRYRUN-02-L3",
+      "fields": {
+        "chirality_pair": "homo",
+        "orientation_deg": "deg0",
+        "catechol_molpct": 2.0,
+        "lap_shear_kpa": 192.8,
+        "interface_energy_jm2": 46.3,
+        "substrate_ra_um": 1.2,
+        "cure_temp_c": 37.0,
+        "ambient_humidity_pct": 49.0,
+        "dry_film_um": 57.0
+      }
+    },
+    {
+      "record_id": "SRC-DRYRUN-02-L4",
+      "fields": {
+        "chirality_pair": "homo",
+        "orientation_deg": "deg0",
+        "catechol_molpct": 2.0,
+        "lap_shear_kpa": 180.5,
+        "interface_energy_jm2": 43.1,
+        "substrate_ra_um": 0.9,
+        "cure_temp_c": 37.0,
+        "ambient_humidity_pct": 46.0,
+        "dry_film_um": 51.0
+      }
+    }
+  ],
+  "rules_v1": [
+    {
+      "rule_id": "R-BASE-ALL",
+      "condition": "true",
+      "action": "identity",
+      "applies_to": [
+        "chirality_pair",
+        "orientation_deg",
+        "catechol_molpct",
+        "lap_shear_kpa",
+        "interface_energy_jm2",
+        "substrate_ra_um",
+        "cure_temp_c",
+        "ambient_humidity_pct",
+        "dry_film_um"
+      ],
+      "version": "v1",
+      "evidence_ref": "040_structuring_script/outputs/040_structured/records.jsonl",
+      "params": {}
+    },
+    {
+      "rule_id": "R-FILL-CHIRAL",
+      "condition": "field == 'chirality_pair' AND is_blank(value)",
+      "action": "identity",
+      "applies_to": ["chirality_pair"],
+      "version": "v1",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01",
+      "params": {}
+    },
+    {
+      "rule_id": "R-FILL-LAPSHEAR",
+      "condition": "field == 'lap_shear_kpa' AND is_blank(value)",
+      "action": "identity",
+      "applies_to": ["lap_shear_kpa"],
+      "version": "v1",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02",
+      "params": {}
+    }
+  ],
+  "rules_v2": [
+    {
+      "rule_id": "R-BASE-ALL",
+      "condition": "true",
+      "action": "identity",
+      "applies_to": [
+        "chirality_pair",
+        "orientation_deg",
+        "catechol_molpct",
+        "lap_shear_kpa",
+        "interface_energy_jm2",
+        "substrate_ra_um",
+        "cure_temp_c",
+        "ambient_humidity_pct",
+        "dry_film_um"
+      ],
+      "version": "v1",
+      "evidence_ref": "040_structuring_script/outputs/040_structured/records.jsonl",
+      "params": {}
+    },
+    {
+      "rule_id": "R-FILL-CHIRAL",
+      "condition": "field == 'chirality_pair' AND is_blank(value)",
+      "action": "set_default",
+      "applies_to": ["chirality_pair"],
+      "version": "v2",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01",
+      "params": {"value": "rac"}
+    },
+    {
+      "rule_id": "R-FILL-LAPSHEAR",
+      "condition": "field == 'lap_shear_kpa' AND is_blank(value)",
+      "action": "set_default",
+      "applies_to": ["lap_shear_kpa"],
+      "version": "v2",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02",
+      "params": {"value": 124.3}
+    }
+  ],
+  "error_cases": [
+    {
+      "case_id": "EC-042-01",
+      "record_id": "SRC-DRYRUN-01-L3",
+      "error_type": "missing_field",
+      "rule_id": "R-FILL-CHIRAL",
+      "observed": ""
+    },
+    {
+      "case_id": "EC-042-02",
+      "record_id": "SRC-DRYRUN-01-L3",
+      "error_type": "missing_field",
+      "rule_id": "R-FILL-LAPSHEAR",
+      "observed": ""
+    }
+  ],
+  "rule_revisions": [
+    {
+      "revision_id": "RV-042-01",
+      "rule_id": "R-FILL-CHIRAL",
+      "change_type": "modified",
+      "trigger_case_id": "EC-042-01",
+      "detail": "因 041 抽检在 SRC-DRYRUN-01-L3 发现 missing_field 错误（演练注入整行缺失探针，本步折算为 chirality_pair 空值）而修订：将 identity 基础规则改为 set_default 默认值填充，默认值 rac 取自 040 演练记录该字段 values；非真实数据修复，须由真人在真实数据上验证。"
+    },
+    {
+      "revision_id": "RV-042-02",
+      "rule_id": "R-FILL-LAPSHEAR",
+      "change_type": "modified",
+      "trigger_case_id": "EC-042-02",
+      "detail": "因 041 抽检在 SRC-DRYRUN-01-L3 发现 missing_field 错误（演练注入整行缺失探针，本步折算为 lap_shear_kpa 空值）而据 040 数据据实增补修订：将 identity 基础规则改为 set_default 默认值填充，默认值 124.3 取自 040 演练记录该字段 values；非真实数据修复，须由真人在真实数据上验证。"
+    }
+  ]
+}

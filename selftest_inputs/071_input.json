@@ -1,0 +1,95 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "reference_date": "2026-01-01",
+  "alpha": 0.05,
+  "target_power": 0.8,
+  "groups": {
+    "control":   [1.95, 2.05, 2.00, 1.98, 2.02, 2.01, 1.99, 2.03],
+    "treatment": [1.00, 3.50, 0.50, 4.00, 2.00, 5.50, 1.50, 4.50],
+    "paired_a":  [5.00, 5.20, 4.90, 5.10, 5.00, 5.30, 4.80, 5.10],
+    "paired_b":  [5.10, 5.00, 5.20, 4.90, 5.10, 5.20, 5.00, 9.90]
+  },
+  "residuals": [0.10, -0.21, 0.05, 0.31, -0.12, 0.02, 0.19, -0.05, 0.15, -0.18, 0.07, -0.09],
+  "sample_sizes": {"control": 8, "treatment": 8},
+  "cohen_d": 0.5,
+  "tests": [
+    {
+      "test_id": "T070_01",
+      "link_070_hypothesis_id": "H3",
+      "method": "independent_t",
+      "data_refs": ["control", "treatment"],
+      "measurement_level": "interval",
+      "adopted_method": "welch_t",
+      "reported_p": 0.03
+    },
+    {
+      "test_id": "T070_02",
+      "link_070_hypothesis_id": "H1",
+      "method": "paired_t",
+      "data_refs": ["paired_a", "paired_b"],
+      "measurement_level": "interval",
+      "adopted_method": "wilcoxon_signed_rank",
+      "reported_p": 0.04
+    }
+  ],
+  "substitution_map": [
+    {
+      "id": "S1",
+      "original_method": "independent_t",
+      "trigger": "variance_homogeneity",
+      "alternative": "welch_t",
+      "reason": "方差齐性被违反时合并方差 t 检验的 I 类错误率失控，Welch 用分离方差与 Satterthwaite 自由度校正"
+    },
+    {
+      "id": "S2",
+      "original_method": "independent_t",
+      "trigger": "normality",
+      "alternative": "mann_whitney_u",
+      "reason": "正态性被违反且样本量不足以依赖中心极限定理时改用基于秩的 Mann-Whitney U"
+    },
+    {
+      "id": "S3",
+      "original_method": "paired_t",
+      "trigger": "normality",
+      "alternative": "wilcoxon_signed_rank",
+      "reason": "配对差非正态时配对 t 的分布假设不成立，改用 Wilcoxon 符号秩检验"
+    },
+    {
+      "id": "S4",
+      "original_method": "*",
+      "trigger": "normality",
+      "alternative": "rank_based_test",
+      "reason": "通用兜底：正态性不满足时改用基于秩的方法或置换检验"
+    },
+    {
+      "id": "S5",
+      "original_method": "*",
+      "trigger": "variance_homogeneity",
+      "alternative": "welch_t_or_robust",
+      "reason": "通用兜底：方差不齐改用 Welch 类或稳健标准误方法"
+    },
+    {
+      "id": "S6",
+      "original_method": "*",
+      "trigger": "sample_size",
+      "alternative": "exact_test_or_collect_more",
+      "reason": "样本量不足以达到目标功效时改用精确检验或补充样本，并如实报告功效不足"
+    },
+    {
+      "id": "S7",
+      "original_method": "*",
+      "trigger": "independence",
+      "alternative": "mixed_model_or_cluster_robust",
+      "reason": "独立性被违反时改用混合效应模型或聚类稳健标准误"
+    },
+    {
+      "id": "S8",
+      "original_method": "*",
+      "trigger": "measurement_level",
+      "alternative": "ordinal_or_categorical_test",
+      "reason": "测量层级不足时改用适配该层级的秩检验或分类数据检验"
+    }
+  ],
+  "reported_pvalues": [0.008, 0.021, 0.043, 0.134, 0.002]
+}

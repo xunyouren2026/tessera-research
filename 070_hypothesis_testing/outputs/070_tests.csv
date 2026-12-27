@@ -1,0 +1,6 @@
+hypothesis_id,method,statistic_name,statistic,df,p_value,adjusted_p_holm,adjusted_p_bh,effect_kind,effect_value,effect_ci_low,effect_ci_high,ci_low,ci_high,conclusion,conclusion_basis,method_matched,data_ref
+H1,paired_t,t,18.4397233,11.0,1.3e-09,6.4e-09,6.4e-09,cohen_dz,5.32308961,3.02792178,7.61825743,1.6658753,2.11745803,拒绝 H0,holm_adjusted_p,1,paired_continuous
+H2,mcnemar_exact,discordant_pairs,9.0,,0.03515625,0.140625,0.087890625,odds_ratio,4.0,1.12878637,14.17451555,0.19515158,1.0,不拒绝 H0,holm_adjusted_p,1,binary_paired
+H3,welch_t,t,-1.33916315,17.996079,0.1971876574,0.3943753149,0.2464845718,hedges_g,-0.57352675,-1.43357887,0.28652537,-0.46239418,0.10239418,不拒绝 H0,holm_adjusted_p,1,independent_continuous
+H4,wilcoxon,W,7.0,,0.078125,0.234375,0.1302083333,rank_biserial,0.68888889,-0.03861895,1.41639673,-9.36892644,23.36892644,不拒绝 H0,holm_adjusted_p,1,wilcoxon_paired
+H5,sign_test,positive_signs,3.0,,1.0,1.0,1.0,proportion_positive,0.42857143,0.06197211,0.79517075,0.0,7.0,不拒绝 H0,holm_adjusted_p,1,sign_paired

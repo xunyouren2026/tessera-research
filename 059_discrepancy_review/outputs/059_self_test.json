@@ -1,0 +1,1064 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_collapse",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode_accent",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "normalize_label_case",
+      "passed": true
+    },
+    {
+      "actual": "a study of x",
+      "expected": "a study of x",
+      "name": "normalize_output_stable",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "valid_date_iso",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "valid_date_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "valid_date_text",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.959963986120195,
+      "expected": 1.959964,
+      "name": "normal_ppf_975",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "normal_ppf_half",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_ppf_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": 0.049999826755250165,
+      "expected": 0.05,
+      "name": "chi2_sf_1df_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wilson_contains_point",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wilson_bounded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wilson_width_positive",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0.0,
+        0.0
+      ],
+      "name": "wilson_zero_n",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "sample_count_full",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "sample_count_half",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "sample_count_ratio_one",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sample_count_invalid_mode_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sample_count_invalid_ratio_raises",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "select_full_returns_all",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "select_full_sorted",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S001",
+        "S004",
+        "S005",
+        "S006",
+        "S009"
+      ],
+      "expected": [
+        "S001",
+        "S004",
+        "S005",
+        "S006",
+        "S009"
+      ],
+      "name": "select_sampling_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "select_sampling_no_duplicates",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "select_sampling_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "select_sampling_sorted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "select_sampling_other_seed_valid",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_full_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_full_flag",
+      "passed": true
+    },
+    {
+      "actual": "5/9",
+      "expected": "5/9",
+      "name": "coverage_sampling_relation",
+      "passed": true
+    },
+    {
+      "actual": 0.555556,
+      "expected": 0.555556,
+      "name": "coverage_sampling_recompute",
+      "passed": true
+    },
+    {
+      "actual": "reviewed",
+      "expected": "reviewed",
+      "name": "transition_pending_reviewed",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "transition_reviewed_resolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_terminal_rejects",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_skip_rejects",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_terminal",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "status_consistency_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "status_consistency_missing_reviewer",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "status_consistency_skip_detected",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "replay_final_state",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "replay_no_violations",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "review_schema_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_schema_detects_empty",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confidence": 0.9,
+        "label": "relevant",
+        "note": "n",
+        "output": "relevant",
+        "sample_id": "S001",
+        "status": "success"
+      },
+      "expected": {
+        "confidence": 0.9,
+        "label": "relevant",
+        "note": "n",
+        "output": "relevant",
+        "sample_id": "S001",
+        "status": "success"
+      },
+      "name": "roundtrip_system_output",
+      "passed": true
+    },
+    {
+      "actual": {
+        "outputs": [
+          {
+            "confidence": 0.9,
+            "label": "relevant",
+            "note": "n",
+            "output": "relevant",
+            "sample_id": "S001",
+            "status": "success"
+          }
+        ],
+        "source_step": 57,
+        "system_id": "sys"
+      },
+      "expected": {
+        "outputs": [
+          {
+            "confidence": 0.9,
+            "label": "relevant",
+            "note": "n",
+            "output": "relevant",
+            "sample_id": "S001",
+            "status": "success"
+          }
+        ],
+        "source_step": 57,
+        "system_id": "sys"
+      },
+      "name": "roundtrip_system_result",
+      "passed": true
+    },
+    {
+      "actual": {
+        "baseline": {
+          "confidence": 0.9,
+          "label": "relevant",
+          "note": "n",
+          "output": "relevant",
+          "sample_id": "S001",
+          "status": "success"
+        },
+        "canonical_baseline": "relevant",
+        "canonical_improved": "partial",
+        "diff_kind": "label_mismatch",
+        "discrepancy_id": "D001",
+        "edit_distance": 8,
+        "improved": {
+          "confidence": 0.5,
+          "label": "partial",
+          "note": "",
+          "output": "partial",
+          "sample_id": "S001",
+          "status": "success"
+        },
+        "sample_id": "S001"
+      },
+      "expected": {
+        "baseline": {
+          "confidence": 0.9,
+          "label": "relevant",
+          "note": "n",
+          "output": "relevant",
+          "sample_id": "S001",
+          "status": "success"
+        },
+        "canonical_baseline": "relevant",
+        "canonical_improved": "partial",
+        "diff_kind": "label_mismatch",
+        "discrepancy_id": "D001",
+        "edit_distance": 8,
+        "improved": {
+          "confidence": 0.5,
+          "label": "partial",
+          "note": "",
+          "output": "partial",
+          "sample_id": "S001",
+          "status": "success"
+        },
+        "sample_id": "S001"
+      },
+      "name": "roundtrip_discrepancy",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "system_defect",
+        "description": "d",
+        "enabled": true,
+        "predicate": "invalid_output_on_either_side",
+        "priority": 10,
+        "rule_id": "R1"
+      },
+      "expected": {
+        "category": "system_defect",
+        "description": "d",
+        "enabled": true,
+        "predicate": "invalid_output_on_either_side",
+        "priority": 10,
+        "rule_id": "R1"
+      },
+      "name": "roundtrip_rule",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "system_defect",
+        "chosen_rule_id": "R1",
+        "discrepancy_id": "D001",
+        "evidence": [
+          "e1",
+          "e2"
+        ],
+        "matched_rules": [
+          "R1",
+          "R3"
+        ],
+        "reason": "reason"
+      },
+      "expected": {
+        "category": "system_defect",
+        "chosen_rule_id": "R1",
+        "discrepancy_id": "D001",
+        "evidence": [
+          "e1",
+          "e2"
+        ],
+        "matched_rules": [
+          "R1",
+          "R3"
+        ],
+        "reason": "reason"
+      },
+      "name": "roundtrip_classification",
+      "passed": true
+    },
+    {
+      "actual": {
+        "baseline_output": "a",
+        "category": "boundary_case",
+        "discrepancy_id": "D001",
+        "evidence_ref": "E-1",
+        "improved_output": "b",
+        "reason": "依据规则判定",
+        "resolved_at": "2026-11-15T10:30:00Z",
+        "review_date": "2026-11-15",
+        "reviewed_at": "2026-11-15T10:00:00Z",
+        "reviewer": "复核员",
+        "sample_id": "S001",
+        "status": "resolved"
+      },
+      "expected": {
+        "baseline_output": "a",
+        "category": "boundary_case",
+        "discrepancy_id": "D001",
+        "evidence_ref": "E-1",
+        "improved_output": "b",
+        "reason": "依据规则判定",
+        "resolved_at": "2026-11-15T10:30:00Z",
+        "review_date": "2026-11-15",
+        "reviewed_at": "2026-11-15T10:00:00Z",
+        "reviewer": "复核员",
+        "sample_id": "S001",
+        "status": "resolved"
+      },
+      "name": "roundtrip_review_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actor": "a",
+        "at": "t",
+        "discrepancy_id": "D001",
+        "from_status": "pending",
+        "to_status": "reviewed"
+      },
+      "expected": {
+        "actor": "a",
+        "at": "t",
+        "discrepancy_id": "D001",
+        "from_status": "pending",
+        "to_status": "reviewed"
+      },
+      "name": "roundtrip_transition",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotation_error": 3,
+        "boundary_case": 4,
+        "classified_total": 9,
+        "equation": "eq",
+        "equation_holds": true,
+        "mode": "full",
+        "review_set_conservation": true,
+        "review_set_size": 9,
+        "reviewed_count": 9,
+        "system_defect": 2,
+        "total_discrepancies": 9,
+        "unclassified": 0
+      },
+      "expected": {
+        "annotation_error": 3,
+        "boundary_case": 4,
+        "classified_total": 9,
+        "equation": "eq",
+        "equation_holds": true,
+        "mode": "full",
+        "review_set_conservation": true,
+        "review_set_size": 9,
+        "reviewed_count": 9,
+        "system_defect": 2,
+        "total_discrepancies": 9,
+        "unclassified": 0
+      },
+      "name": "roundtrip_distribution",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "m",
+        "path": "p",
+        "severity": "error"
+      },
+      "expected": {
+        "message": "m",
+        "path": "p",
+        "severity": "error"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allowed_labels": [
+          "relevant",
+          "partial"
+        ],
+        "baseline": {
+          "outputs": [
+            {
+              "confidence": 0.9,
+              "label": "relevant",
+              "note": "n",
+              "output": "relevant",
+              "sample_id": "S001",
+              "status": "success"
+            }
+          ],
+          "source_step": 57,
+          "system_id": "sys"
+        },
+        "boundary_config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "gold_labels": {
+          "S001": "relevant"
+        },
+        "improved": {
+          "outputs": [
+            {
+              "confidence": 0.9,
+              "label": "relevant",
+              "note": "n",
+              "output": "relevant",
+              "sample_id": "S001",
+              "status": "success"
+            }
+          ],
+          "source_step": 57,
+          "system_id": "sys"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_label": "",
+        "review_date": "",
+        "review_mode": {
+          "mode": "full",
+          "sample_ratio": 1.0,
+          "seed": 1
+        },
+        "review_records": [
+          {
+            "baseline_output": "a",
+            "category": "boundary_case",
+            "discrepancy_id": "D001",
+            "evidence_ref": "E-1",
+            "improved_output": "b",
+            "reason": "依据规则判定",
+            "resolved_at": "2026-11-15T10:30:00Z",
+            "review_date": "2026-11-15",
+            "reviewed_at": "2026-11-15T10:00:00Z",
+            "reviewer": "复核员",
+            "sample_id": "S001",
+            "status": "resolved"
+          }
+        ],
+        "reviewer": "",
+        "rules": [
+          {
+            "category": "system_defect",
+            "description": "d",
+            "enabled": true,
+            "predicate": "invalid_output_on_either_side",
+            "priority": 10,
+            "rule_id": "R1"
+          }
+        ],
+        "sampling_validation": {},
+        "synthetic": true,
+        "transitions": [
+          {
+            "actor": "复核员",
+            "at": "2026-11-15T10:00:00Z",
+            "discrepancy_id": "D001",
+            "from_status": "pending",
+            "to_status": "reviewed"
+          },
+          {
+            "actor": "复核员",
+            "at": "2026-11-15T10:30:00Z",
+            "discrepancy_id": "D001",
+            "from_status": "reviewed",
+            "to_status": "resolved"
+          }
+        ]
+      },
+      "expected": {
+        "allowed_labels": [
+          "relevant",
+          "partial"
+        ],
+        "baseline": {
+          "outputs": [
+            {
+              "confidence": 0.9,
+              "label": "relevant",
+              "note": "n",
+              "output": "relevant",
+              "sample_id": "S001",
+              "status": "success"
+            }
+          ],
+          "source_step": 57,
+          "system_id": "sys"
+        },
+        "boundary_config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "gold_labels": {
+          "S001": "relevant"
+        },
+        "improved": {
+          "outputs": [
+            {
+              "confidence": 0.9,
+              "label": "relevant",
+              "note": "n",
+              "output": "relevant",
+              "sample_id": "S001",
+              "status": "success"
+            }
+          ],
+          "source_step": 57,
+          "system_id": "sys"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_label": "",
+        "review_date": "",
+        "review_mode": {
+          "mode": "full",
+          "sample_ratio": 1.0,
+          "seed": 1
+        },
+        "review_records": [
+          {
+            "baseline_output": "a",
+            "category": "boundary_case",
+            "discrepancy_id": "D001",
+            "evidence_ref": "E-1",
+            "improved_output": "b",
+            "reason": "依据规则判定",
+            "resolved_at": "2026-11-15T10:30:00Z",
+            "review_date": "2026-11-15",
+            "reviewed_at": "2026-11-15T10:00:00Z",
+            "reviewer": "复核员",
+            "sample_id": "S001",
+            "status": "resolved"
+          }
+        ],
+        "reviewer": "",
+        "rules": [
+          {
+            "category": "system_defect",
+            "description": "d",
+            "enabled": true,
+            "predicate": "invalid_output_on_either_side",
+            "priority": 10,
+            "rule_id": "R1"
+          }
+        ],
+        "sampling_validation": {},
+        "synthetic": true,
+        "transitions": [
+          {
+            "actor": "复核员",
+            "at": "2026-11-15T10:00:00Z",
+            "discrepancy_id": "D001",
+            "from_status": "pending",
+            "to_status": "reviewed"
+          },
+          {
+            "actor": "复核员",
+            "at": "2026-11-15T10:30:00Z",
+            "discrepancy_id": "D001",
+            "from_status": "reviewed",
+            "to_status": "resolved"
+          }
+        ]
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "pairing_discrepancy_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "pairing_agreement_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pairing_conservation",
+      "passed": true
+    },
+    {
+      "actual": [
+        "D001",
+        "D002"
+      ],
+      "expected": [
+        "D001",
+        "D002"
+      ],
+      "name": "pairing_ids_sequential",
+      "passed": true
+    },
+    {
+      "actual": "label_mismatch",
+      "expected": "label_mismatch",
+      "name": "pairing_diff_label",
+      "passed": true
+    },
+    {
+      "actual": "missing_output_on_side",
+      "expected": "missing_output_on_side",
+      "name": "pairing_diff_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pairing_edit_distance",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S002",
+        "S003",
+        "S004"
+      ],
+      "expected": [
+        "S002",
+        "S003",
+        "S004"
+      ],
+      "name": "pairing_detects_orphan",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S009"
+      ],
+      "expected": [
+        "S009"
+      ],
+      "name": "pairing_detects_orphan_other_side",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S001"
+      ],
+      "expected": [
+        "S001"
+      ],
+      "name": "pairing_detects_duplicate",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "default_rule_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "annotation_error",
+        "boundary_case",
+        "system_defect"
+      ],
+      "expected": [
+        "annotation_error",
+        "boundary_case",
+        "system_defect"
+      ],
+      "name": "default_rule_categories",
+      "passed": true
+    },
+    {
+      "actual": "annotation_error",
+      "expected": "annotation_error",
+      "name": "classify_annotation_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_annotation_evidence",
+      "passed": true
+    },
+    {
+      "actual": "system_defect",
+      "expected": "system_defect",
+      "name": "classify_system_defect",
+      "passed": true
+    },
+    {
+      "actual": "boundary_case",
+      "expected": "boundary_case",
+      "name": "classify_boundary_case",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_boundary_evidence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_chosen_is_single",
+      "passed": true
+    },
+    {
+      "actual": "unclassified",
+      "expected": "unclassified",
+      "name": "classify_unclassified_when_no_rule",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "classify_all_count",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "classify_all_no_unclassified",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_all_exactly_one_each",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "distribution_three_sum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "distribution_equation_holds",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "distribution_unclassified_zero",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "distribution_detects_broken_conservation",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "distribution_flags_unclassified",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "distribution_unclassified_fails",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S001",
+        "S002",
+        "S003"
+      ],
+      "expected": [
+        "S001",
+        "S002",
+        "S003"
+      ],
+      "name": "collect_sample_ids_recursive",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "cross_check_overlap",
+      "passed": true
+    },
+    {
+      "actual": [
+        "S009"
+      ],
+      "expected": [
+        "S009"
+      ],
+      "name": "cross_check_only_upstream",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_check_missing_honest",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "cross_check_missing_no_fake",
+      "passed": true
+    },
+    {
+      "actual": 0.975,
+      "expected": 0.975,
+      "name": "effective_config_default_ci",
+      "passed": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "effective_config_override_margin",
+      "passed": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "boundary_config_override_applied",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_all_categories",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_discrepancy_ids",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_json_roundtrip_parse",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_detail_rows",
+      "passed": true
+    },
+    {
+      "actual": "annotation_error",
+      "expected": "annotation_error",
+      "name": "render_detail_category_field",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_review_rows",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_rule_rows",
+      "passed": true
+    }
+  ],
+  "passed": 103,
+  "total": 103
+}

@@ -1,0 +1,53 @@
+{
+  "category_ids": [
+    "C_MODEL",
+    "C_SYSTEM",
+    "C_REASONING",
+    "C_KNOWLEDGE",
+    "C_TIMEOUT",
+    "C_TOOL",
+    "C_FORMAT"
+  ],
+  "chronology_check": "passed",
+  "classified_cases": 11,
+  "conservation": {
+    "balanced": true,
+    "by_category": {
+      "C_KNOWLEDGE": 3,
+      "C_REASONING": 3,
+      "C_TIMEOUT": 2,
+      "C_TOOL": 3
+    },
+    "classified_cases": 11,
+    "total_cases": 11
+  },
+  "dangling_check": "passed",
+  "data_origins": [
+    "063_input",
+    "upstream_062"
+  ],
+  "frozen_check": "passed",
+  "frozen_fingerprint": "b43bf68604bb85ec63c21de46c38b0471b5c0eec51f8453a6776fa5f0d8ccb3f",
+  "leaf_ids": [
+    "C_REASONING",
+    "C_KNOWLEDGE",
+    "C_TIMEOUT",
+    "C_TOOL",
+    "C_FORMAT"
+  ],
+  "multi_hit_cases": [
+    "F003"
+  ],
+  "n_cases": 11,
+  "reject_unclassified": true,
+  "representative_strategy": "most_severe",
+  "scheme_defined_at": "2025-01-05T00:00:00Z",
+  "step": 63,
+  "upstream_062": {
+    "artifact": "outputs/062_failure_cases.jsonl",
+    "available": true,
+    "note": "上游产物存在，仅登记来源可用性；本步归类以必需输入为准",
+    "step": 62
+  },
+  "zero_hit_cases": []
+}

@@ -1,0 +1,250 @@
+{
+  "acceptance_criteria": "结构四段式；一页一事；局限单独成页；时长可控",
+  "artifacts": [
+    "098_slides.pdf",
+    "098_slides.md",
+    "098_defense_slides.json",
+    "098_slide_timing.csv",
+    "098_structure_audit.csv",
+    "098_self_test.json",
+    "098_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 098_slides.pdf 字节 4202，PDF 头尾合法=True",
+      "evidence": "098_slides.pdf",
+      "name": "defense_pdf_exists_and_is_pdf",
+      "passed": true
+    },
+    {
+      "detail": "从 PDF 字节解析出 13 个对象偏移，逐个指向对应 'N 0 obj'=True",
+      "evidence": "098_slides.pdf",
+      "name": "pdf_xref_offsets_point_to_objects",
+      "passed": true
+    },
+    {
+      "detail": "字节级校验 all_ok=True，页数声明 4，内容流 4 个",
+      "evidence": "098_slides.pdf",
+      "name": "pdf_structure_validated",
+      "passed": true
+    },
+    {
+      "detail": "PDF 内声明页数 4，内容流 4 个，幻灯片 4 张",
+      "evidence": "098_slides.pdf",
+      "name": "pdf_page_count_equals_slide_total",
+      "passed": true
+    },
+    {
+      "detail": "同名 .md 3205 字符，逐页小节 4 个 / 幻灯片 4 张，含全部机器标记",
+      "evidence": "098_slides.md",
+      "name": "companion_markdown_with_declarations",
+      "passed": true
+    },
+    {
+      "detail": "结构化报告区块 15/15 齐备，缺失 []",
+      "evidence": "098_defense_slides.json",
+      "name": "structured_report_complete",
+      "passed": true
+    },
+    {
+      "detail": "段落顺序 ['question', 'method', 'contribution', 'limitation']，缺失 []，顺序正确=True，各段连续=True",
+      "evidence": "098_structure_audit.csv",
+      "name": "four_part_structure_complete_and_ordered",
+      "passed": true
+    },
+    {
+      "detail": "混页 0 页，要点超载 0 页，重算混页 0",
+      "evidence": "098_structure_audit.csv",
+      "name": "one_topic_per_page_holds",
+      "passed": true
+    },
+    {
+      "detail": "局限页 1 页（页号 [4]），混页 0 条，连续=True",
+      "evidence": "098_structure_audit.csv",
+      "name": "limitation_isolated_on_own_page",
+      "passed": true
+    },
+    {
+      "detail": "估算总用时 0.4 分钟，上限 15.0 分钟，在限内=True",
+      "evidence": "098_slide_timing.csv",
+      "name": "estimated_time_within_total_budget",
+      "passed": true
+    },
+    {
+      "detail": "逐页用时合计 0.4000 分钟；按词数÷语速手算 0.4000 分钟；语速 130 词/分",
+      "evidence": "098_slide_timing.csv",
+      "name": "time_estimate_recomputed_from_word_counts",
+      "passed": true
+    },
+    {
+      "detail": "时长表 4 行，CSV 分钟合计 0.4000，复算合计 0.4000",
+      "evidence": "098_slide_timing.csv",
+      "name": "timing_csv_matches_recomputed_minutes",
+      "passed": true
+    },
+    {
+      "detail": "结构核对表 4 行，其中局限页 1 页",
+      "evidence": "098_structure_audit.csv",
+      "name": "structure_csv_matches_slide_pages",
+      "passed": true
+    },
+    {
+      "detail": "总时长在限内，无需压缩，压缩方案为空",
+      "evidence": "098_slide_timing.csv",
+      "name": "compression_plan_consistent_with_deficit",
+      "passed": true
+    },
+    {
+      "detail": "上游 097 可用=True，产物记录的可用标记=True，不可用原因已登记=False",
+      "evidence": "098_defense_slides.json",
+      "name": "upstream_availability_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "人工确认状态 confirmed；确认人 合成作者 B（Synthetic Candidate B）",
+      "evidence": "098_defense_slides.json",
+      "name": "human_confirmation_gate_state_consistent",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 200/200 通过，核验记录登记 6 个产物",
+      "evidence": "098_self_test.json",
+      "name": "verification_and_selftest_records_written",
+      "passed": true
+    },
+    {
+      "detail": "磁盘复算 10 项，一致=True",
+      "evidence": "098_verification.json",
+      "name": "artifacts_recomputed_from_disk_consistent",
+      "passed": true
+    },
+    {
+      "detail": "边界声明在中文全文与结构化报告中均出现，声明条目 6 条",
+      "evidence": "098_defense_slides.json",
+      "name": "scope_statements_declared_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "产物记录的总体状态 ready_for_defense；阻断性问题 0 条，提示 0 条",
+      "evidence": "098_defense_slides.json",
+      "name": "overall_state_consistent_with_components",
+      "passed": true
+    },
+    {
+      "detail": "无讲稿的页 0 页；结构核对表 4 行",
+      "evidence": "098_structure_audit.csv",
+      "name": "every_page_carries_speaker_script",
+      "passed": true
+    },
+    {
+      "detail": "重新计算的指纹 88c381a6e7d6ea63…，产物记录 88c381a6e7d6ea63…",
+      "evidence": "098_defense_slides.json",
+      "name": "deck_fingerprint_recomputed_matches",
+      "passed": true
+    },
+    {
+      "detail": "主产物 098_slides.pdf 存在",
+      "evidence": "098_defense_slides/outputs/098_slides.pdf",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_097']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:37+00:00",
+  "metrics": {
+    "compression_page_total": 0,
+    "compression_pages": [],
+    "data_origins": [
+      {
+        "name": "098_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/098_input.json",
+        "rows": 1,
+        "sha256": "1b7010eabd5a3200d285217a37a4e1889799e97f53c04c4d1651a1011bf8c7af"
+      },
+      {
+        "name": "upstream_097",
+        "origin": "UPSTREAM_STEP_097",
+        "path": "097_thesis_integration/outputs/097_thesis_draft.pdf",
+        "rows": 1,
+        "sha256": "51e637f4ca54894d46a96df551939bb385c876cf6a05811b0bb412b9b37dd34a"
+      }
+    ],
+    "defense_title": "合成答辩演练稿（Synthetic Defense Deck）",
+    "deficit_minutes": 0.0,
+    "error_finding_total": 0,
+    "estimated_total_minutes": 0.4,
+    "fingerprint": "88c381a6e7d6ea636828b1c4aecc1cb0234604089bbad6e22c437f20a83e9a5c",
+    "human_gate_state": "confirmed",
+    "limitation_contiguous": true,
+    "limitation_mixed_total": 0,
+    "limitation_page_total": 1,
+    "missing_sections": [],
+    "mixed_topic_page_total": 0,
+    "mode": "selftest",
+    "order_valid": true,
+    "overall_state": "ready_for_defense",
+    "overloaded_page_total": 0,
+    "page_budget_minutes": 2.0,
+    "pdf_byte_length": 4202,
+    "pdf_page_count": 4,
+    "pdf_validation_ok": true,
+    "point_total": 4,
+    "requires_human_confirmation": true,
+    "section_order": [
+      "question",
+      "method",
+      "contribution",
+      "limitation"
+    ],
+    "section_page_counts": {
+      "contribution": 1,
+      "limitation": 1,
+      "method": 1,
+      "question": 1
+    },
+    "sections_contiguous": true,
+    "self_test_passed": 200,
+    "self_test_total": 200,
+    "slide_total": 4,
+    "total_budget_minutes": 15.0,
+    "upstream_available": true,
+    "upstream_path": "097_thesis_integration/outputs/097_thesis_draft.pdf",
+    "warning_finding_total": 0,
+    "within_budget": true,
+    "words_per_minute": 130
+  },
+  "mode": "selftest",
+  "note": "答辩稿只做结构层核对与时长估算：四段式、一页一事、局限单独成页与时长上限全部由输入材料与上游 097 产物复算得到；不评价学术贡献、不代写研究结论、不代替作者上台答辩。上游 097 缺失时如实记为不可用，不以任何方式推断其内容。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "defense_slides",
+  "started_at": "2026-12-27T04:27:37+00:00",
+  "step": 98
+}

@@ -1,0 +1,222 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "submission_ref": "SYN-SUB-0095",
+  "review_round": "SYN-ROUND-2",
+  "venue": "SYN-VENUE",
+  "thresholds": {
+    "min_tone_score": 60,
+    "max_tone_score_dispersion": 12.0,
+    "min_courtesy_ratio": 0.8,
+    "min_argument_source_ratio": 1.0,
+    "min_commitment_closure_ratio": 1.0,
+    "min_review_closure_ratio": 1.0,
+    "source_chi2_alpha": 0.05,
+    "review_tone_tolerance": 30.0
+  },
+  "letter": {
+    "version": "SYN-FINAL-1",
+    "salutation": "尊敬的编辑与审稿人：",
+    "closing": "此致\n敬礼",
+    "source_label": "合成终稿"
+  },
+  "entries": [
+    {
+      "entry_id": "RS-01",
+      "comment_id": "C-01",
+      "reviewer_id": "R-1",
+      "kind": "argument",
+      "text": "感谢审稿人指出对照条件设置缺失的问题。根据登记的实验设置，本轮修订已在方法节补充对照条件与补做口径 [EV-01]，我们接受该条建议，因此该缺口已在本轮消除。",
+      "citations": ["EV-01"],
+      "change_location": "3.1",
+      "commitment_ids": ["CM-C-01-001"],
+      "section_title": "回应 C-01"
+    },
+    {
+      "entry_id": "RS-02",
+      "comment_id": "C-02",
+      "reviewer_id": "R-1",
+      "kind": "argument",
+      "text": "感谢审稿人要求核对读数的一致性。基于附录登记的计算脚本，本文已逐点重算并说明差异来源 [EV-02]，我们同意该条意见并已按要求修订对应结果节。",
+      "citations": ["EV-02"],
+      "change_location": "3.2",
+      "commitment_ids": ["CM-C-02-001"],
+      "section_title": "回应 C-02"
+    },
+    {
+      "entry_id": "RS-03",
+      "comment_id": "C-03",
+      "reviewer_id": "R-2",
+      "kind": "acknowledgement",
+      "text": "感谢审稿人的建议。我们接受在讨论部分补充边界说明的建议，已按要求修订并说明受限条件下的适用范围。",
+      "citations": [],
+      "change_location": "4.1",
+      "commitment_ids": [],
+      "section_title": "回应 C-03"
+    },
+    {
+      "entry_id": "RS-04",
+      "comment_id": "C-04",
+      "reviewer_id": "R-2",
+      "kind": "argument",
+      "text": "感谢审稿人对结论适用范围的关注。我们理解该条意见的依据 [EV-03]，但本文已覆盖的条件组合与尚未覆盖的组合并不相同，因此我们不接受该条外推建议，并在局限性一节说明这一范围限制。",
+      "citations": ["EV-03"],
+      "change_location": "4.2",
+      "commitment_ids": ["CM-C-04-001"],
+      "section_title": "回应 C-04"
+    },
+    {
+      "entry_id": "RS-05",
+      "comment_id": "C-05",
+      "reviewer_id": "R-3",
+      "kind": "argument",
+      "text": "感谢审稿人关于校正口径的提醒。根据统计部分的登记内容，我们保留现有校正方式的写法，并按建议补充其定义说明 [EV-04]，我们同意在该处补充说明。",
+      "citations": ["EV-04"],
+      "change_location": "5.1",
+      "commitment_ids": [],
+      "section_title": "回应 C-05"
+    },
+    {
+      "entry_id": "RS-06",
+      "comment_id": "C-06",
+      "reviewer_id": "R-3",
+      "kind": "action",
+      "text": "感谢审稿人指出的编号错位。我们已按要求修订附录清单，逐条对齐正文引用编号 [EV-04]。",
+      "citations": [],
+      "change_location": "5.2",
+      "commitment_ids": [],
+      "section_title": "回应 C-06"
+    }
+  ],
+  "commitments": [
+    {
+      "commitment_id": "CM-C-01-001",
+      "comment_id": "C-01",
+      "statement": "合成承诺一：在方法节补充对照条件与补做口径。",
+      "requested_experiment": "对照条件补做",
+      "protocol_ref": "056"
+    },
+    {
+      "commitment_id": "CM-C-02-001",
+      "comment_id": "C-02",
+      "statement": "合成承诺二：补写读数逐点核对说明。",
+      "requested_experiment": "读数逐点重算",
+      "protocol_ref": "056"
+    },
+    {
+      "commitment_id": "CM-C-04-001",
+      "comment_id": "C-04",
+      "statement": "合成承诺三：在局限性一节说明结论的适用范围。",
+      "requested_experiment": "适用范围重算",
+      "protocol_ref": "056"
+    }
+  ],
+  "supplementary_records": [
+    {
+      "record_id": "SE-01",
+      "commitment_ids": ["CM-C-01-001"],
+      "experiment_name": "对照条件补做",
+      "status": "success",
+      "summary": "合成执行记录：对照条件补做已按冻结协议完成。",
+      "protocol_ref": "056"
+    },
+    {
+      "record_id": "SE-02",
+      "commitment_ids": ["CM-C-02-001"],
+      "experiment_name": "读数逐点重算",
+      "status": "failed",
+      "summary": "合成执行记录：读数重算在受限条件下中断，已登记失败原因。",
+      "protocol_ref": "056"
+    },
+    {
+      "record_id": "SE-03",
+      "commitment_ids": ["CM-C-04-001"],
+      "experiment_name": "适用范围重算",
+      "status": "incomplete",
+      "summary": "合成执行记录：适用范围重算只完成了第一轮，已登记未完成说明。",
+      "protocol_ref": "056"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EV-01",
+      "kind": "稿件数据",
+      "locator": "3.1 表 1",
+      "note": "合成出处：对照条件读数登记。"
+    },
+    {
+      "source_id": "EV-02",
+      "kind": "计算脚本",
+      "locator": "附录 B",
+      "note": "合成出处：读数重算脚本。"
+    },
+    {
+      "source_id": "EV-03",
+      "kind": "外部文献",
+      "locator": "参考文献清单",
+      "note": "合成出处：适用范围既有说法。"
+    },
+    {
+      "source_id": "EV-04",
+      "kind": "稿件数据",
+      "locator": "5.2 附录清单",
+      "note": "合成出处：附录编号登记。"
+    }
+  ],
+  "supervisor_reviews": [
+    {
+      "review_id": "SR-01",
+      "comment_id": "C-01",
+      "verdict": "通过",
+      "requirement": "合成修改要求一：语气与出处均符合要求。",
+      "tone_score": 86,
+      "reviewed_at": "2026-02-20T09:00:00+00:00",
+      "reviewer": "synthetic-supervisor"
+    },
+    {
+      "review_id": "SR-02",
+      "comment_id": "C-02",
+      "verdict": "通过",
+      "requirement": "合成修改要求二：保留逐点核对说明即可。",
+      "tone_score": 84,
+      "reviewed_at": "2026-02-20T09:10:00+00:00",
+      "reviewer": "synthetic-supervisor"
+    },
+    {
+      "review_id": "SR-03",
+      "comment_id": "C-03",
+      "verdict": "已按要求修订",
+      "requirement": "合成修改要求三：补充边界说明后即可。",
+      "tone_score": 80,
+      "reviewed_at": "2026-02-20T09:20:00+00:00",
+      "reviewer": "synthetic-supervisor"
+    },
+    {
+      "review_id": "SR-04",
+      "comment_id": "C-04",
+      "verdict": "通过",
+      "requirement": "合成修改要求四：保留有理有据的不同意见写法。",
+      "tone_score": 80,
+      "reviewed_at": "2026-02-20T09:30:00+00:00",
+      "reviewer": "synthetic-supervisor"
+    },
+    {
+      "review_id": "SR-05",
+      "comment_id": "C-05",
+      "verdict": "通过",
+      "requirement": "合成修改要求五：补充定义说明即可。",
+      "tone_score": 85,
+      "reviewed_at": "2026-02-20T09:40:00+00:00",
+      "reviewer": "synthetic-supervisor"
+    },
+    {
+      "review_id": "SR-06",
+      "comment_id": "C-06",
+      "verdict": "通过",
+      "requirement": "合成修改要求六：编号对齐后可提交。",
+      "tone_score": 65,
+      "reviewed_at": "2026-02-20T09:50:00+00:00",
+      "reviewer": "synthetic-supervisor"
+    }
+  ]
+}

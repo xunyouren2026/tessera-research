@@ -1,0 +1,1511 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "lcs_length_classic",
+      "passed": true
+    },
+    {
+      "actual": 0.615385,
+      "expected": 0.615385,
+      "name": "char_similarity_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "char_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "char_similarity_empty_side",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "jaccard_token_sets",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_known_abc",
+      "passed": true
+    },
+    {
+      "actual": 2.68,
+      "expected": 2.68,
+      "name": "round_half_up_2675",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "count_words_mixed",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_folds",
+      "passed": true
+    },
+    {
+      "actual": "xxxxxxxxxx…",
+      "expected": "xxxxxxxxxx…",
+      "name": "quote_span_truncates",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "split_lines_drops_blank",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contains_normalized_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "name": "line_numbers_of_hit",
+      "passed": true
+    },
+    {
+      "actual": "major",
+      "expected": "major",
+      "name": "severity_alias_critical",
+      "passed": true
+    },
+    {
+      "actual": "minor",
+      "expected": "minor",
+      "name": "severity_alias_warning",
+      "passed": true
+    },
+    {
+      "actual": "partially_accepted",
+      "expected": "partially_accepted",
+      "name": "disposition_alias_partial",
+      "passed": true
+    },
+    {
+      "actual": "rejected",
+      "expected": "rejected",
+      "name": "disposition_alias_declined",
+      "passed": true
+    },
+    {
+      "actual": "replace",
+      "expected": "replace",
+      "name": "change_alias_rewrite",
+      "passed": true
+    },
+    {
+      "actual": [
+        "equal",
+        "delete",
+        "equal",
+        "insert"
+      ],
+      "expected": [
+        "equal",
+        "delete",
+        "equal",
+        "insert"
+      ],
+      "name": "diff_ops_kinds",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "diff_stats_added",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "diff_stats_removed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "diff_stats_unchanged",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        0,
+        1
+      ],
+      "expected": [
+        2,
+        0,
+        1
+      ],
+      "name": "diff_stats_empty_side",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "hunk_groups_single_rewrite",
+      "passed": true
+    },
+    {
+      "actual": [
+        "B"
+      ],
+      "expected": [
+        "B"
+      ],
+      "name": "hunk_groups_deleted",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "diff_stats_rewrite_hunks",
+      "passed": true
+    },
+    {
+      "actual": "lcs_dp",
+      "expected": "lcs_dp",
+      "name": "text_similarity_small_uses_lcs",
+      "passed": true
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.666667,
+      "name": "text_similarity_value",
+      "passed": true
+    },
+    {
+      "actual": {
+        "acceptance": "新句子出现",
+        "action": "改写旧句子",
+        "code": "mini",
+        "has_quote": true,
+        "issue_id": "X01",
+        "location": "methods · 第 2 段",
+        "quote": "旧句子。",
+        "section": "methods",
+        "severity": "major",
+        "severity_label": "major（必须闭环）",
+        "source_ref": "",
+        "why": "合成用例的理由"
+      },
+      "expected": {
+        "acceptance": "新句子出现",
+        "action": "改写旧句子",
+        "code": "mini",
+        "has_quote": true,
+        "issue_id": "X01",
+        "location": "methods · 第 2 段",
+        "quote": "旧句子。",
+        "section": "methods",
+        "severity": "major",
+        "severity_label": "major（必须闭环）",
+        "source_ref": "",
+        "why": "合成用例的理由"
+      },
+      "name": "review_item_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action_id": "AX1",
+        "change_label": "改写",
+        "change_type": "replace",
+        "char_delta": 0,
+        "disposition": "accepted",
+        "disposition_label": "采纳并改稿",
+        "issue_id": "X01",
+        "new_location": "methods · 第 2 段",
+        "operator": "",
+        "original_text": "旧句子。",
+        "reason": "",
+        "reason_code": "",
+        "reason_code_label": "",
+        "reason_evidence": "",
+        "revised_text": "新句子。",
+        "section": "methods"
+      },
+      "expected": {
+        "action_id": "AX1",
+        "change_label": "改写",
+        "change_type": "replace",
+        "char_delta": 0,
+        "disposition": "accepted",
+        "disposition_label": "采纳并改稿",
+        "issue_id": "X01",
+        "new_location": "methods · 第 2 段",
+        "operator": "",
+        "original_text": "旧句子。",
+        "reason": "",
+        "reason_code": "",
+        "reason_code_label": "",
+        "reason_evidence": "",
+        "revised_text": "新句子。",
+        "section": "methods"
+      },
+      "name": "revision_action_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "lines": 2,
+        "order": 0,
+        "paragraphs": 2,
+        "section_id": "methods",
+        "sha256": "eba8ef03865bd5f3cd18426f2b2c19fda7417deffbea304096a1395a1c394d61",
+        "text": "段落一。\n段落二。",
+        "title": "方法",
+        "words": 6
+      },
+      "expected": {
+        "lines": 2,
+        "order": 0,
+        "paragraphs": 2,
+        "section_id": "methods",
+        "sha256": "eba8ef03865bd5f3cd18426f2b2c19fda7417deffbea304096a1395a1c394d61",
+        "text": "段落一。\n段落二。",
+        "title": "方法",
+        "words": 6
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "label": "manuscript",
+        "lines": 2,
+        "section_ids": [
+          "methods"
+        ],
+        "sections": [
+          {
+            "lines": 2,
+            "order": 0,
+            "paragraphs": 2,
+            "section_id": "methods",
+            "sha256": "b75a77dafb81164668ff47d3f4061a13c368bd9c2fd4719581b892ce06b72d82",
+            "text": "段落一。\n旧句子。",
+            "title": "方法",
+            "words": 6
+          }
+        ],
+        "sha256": "b75a77dafb81164668ff47d3f4061a13c368bd9c2fd4719581b892ce06b72d82",
+        "version": "v1",
+        "words": 6
+      },
+      "expected": {
+        "label": "manuscript",
+        "lines": 2,
+        "section_ids": [
+          "methods"
+        ],
+        "sections": [
+          {
+            "lines": 2,
+            "order": 0,
+            "paragraphs": 2,
+            "section_id": "methods",
+            "sha256": "b75a77dafb81164668ff47d3f4061a13c368bd9c2fd4719581b892ce06b72d82",
+            "text": "段落一。\n旧句子。",
+            "title": "方法",
+            "words": 6
+          }
+        ],
+        "sha256": "b75a77dafb81164668ff47d3f4061a13c368bd9c2fd4719581b892ce06b72d82",
+        "version": "v1",
+        "words": 6
+      },
+      "name": "manuscript_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "acceptable": true,
+        "action_count": 1,
+        "action_ids": [
+          "AX1"
+        ],
+        "closed": true,
+        "code": "mini",
+        "corroborated": true,
+        "disposition": "accepted",
+        "issue_id": "X01",
+        "located": true,
+        "located_line": 2,
+        "location": "methods · 第 2 段",
+        "matched_ops": 2,
+        "note": "合成用例",
+        "quote": "旧句子。",
+        "quote_retired": true,
+        "reason": "",
+        "reason_code": "",
+        "reason_code_label": "",
+        "reason_ok": true,
+        "section": "methods",
+        "severity": "major",
+        "status": "closed",
+        "status_label": "已闭环（改稿已定位且 diff 佐证）"
+      },
+      "expected": {
+        "acceptable": true,
+        "action_count": 1,
+        "action_ids": [
+          "AX1"
+        ],
+        "closed": true,
+        "code": "mini",
+        "corroborated": true,
+        "disposition": "accepted",
+        "issue_id": "X01",
+        "located": true,
+        "located_line": 2,
+        "location": "methods · 第 2 段",
+        "matched_ops": 2,
+        "note": "合成用例",
+        "quote": "旧句子。",
+        "quote_retired": true,
+        "reason": "",
+        "reason_code": "",
+        "reason_code_label": "",
+        "reason_ok": true,
+        "section": "methods",
+        "severity": "major",
+        "status": "closed",
+        "status_label": "已闭环（改稿已定位且 diff 佐证）"
+      },
+      "name": "closure_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "added_chars": 4,
+        "added_lines": 1,
+        "changed": true,
+        "note": "合成用例",
+        "original_lines": 2,
+        "removed_chars": 3,
+        "removed_lines": 1,
+        "revised_lines": 2,
+        "rewrite_hunks": 1,
+        "section_id": "methods",
+        "similarity": 0.5,
+        "similarity_method": "lcs_dp",
+        "title": "方法",
+        "unchanged_lines": 1
+      },
+      "expected": {
+        "added_chars": 4,
+        "added_lines": 1,
+        "changed": true,
+        "note": "合成用例",
+        "original_lines": 2,
+        "removed_chars": 3,
+        "removed_lines": 1,
+        "revised_lines": 2,
+        "rewrite_hunks": 1,
+        "section_id": "methods",
+        "similarity": 0.5,
+        "similarity_method": "lcs_dp",
+        "title": "方法",
+        "unchanged_lines": 1
+      },
+      "name": "section_diff_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "artifact": "086_sim_review.md",
+        "available": false,
+        "detail": "",
+        "label": "simulated_review",
+        "parsed": 0,
+        "path": "",
+        "reason": "合成用例",
+        "sha256": "",
+        "step": 86
+      },
+      "expected": {
+        "artifact": "086_sim_review.md",
+        "available": false,
+        "detail": "",
+        "label": "simulated_review",
+        "parsed": 0,
+        "path": "",
+        "reason": "合成用例",
+        "sha256": "",
+        "step": 86
+      },
+      "name": "upstream_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "match_prefix_chars": 24,
+        "max_deferred_ratio": 0.34,
+        "min_log_chars": 3500,
+        "min_major_closure": 1.0,
+        "min_match_chars": 4,
+        "min_reject_reason_chars": 8,
+        "min_word_growth": -0.05
+      },
+      "expected": {
+        "match_prefix_chars": 24,
+        "max_deferred_ratio": 0.34,
+        "min_log_chars": 3500,
+        "min_major_closure": 1.0,
+        "min_match_chars": 4,
+        "min_reject_reason_chars": 8,
+        "min_word_growth": -0.05
+      },
+      "name": "policy_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a_start": 2,
+        "b_start": 3,
+        "block_id": "U01",
+        "deleted": [
+          "旧行"
+        ],
+        "deleted_lines": 1,
+        "inserted": [
+          "新行"
+        ],
+        "inserted_lines": 1,
+        "note": "合成用例",
+        "section_id": "methods"
+      },
+      "expected": {
+        "a_start": 2,
+        "b_start": 3,
+        "block_id": "U01",
+        "deleted": [
+          "旧行"
+        ],
+        "deleted_lines": 1,
+        "inserted": [
+          "新行"
+        ],
+        "inserted_lines": 1,
+        "note": "合成用例",
+        "section_id": "methods"
+      },
+      "name": "unregistered_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "RevisionSchemaError",
+      "expected": "RevisionSchemaError",
+      "name": "parse_review_requires_issues",
+      "passed": true
+    },
+    {
+      "actual": "IssueSchemaError",
+      "expected": "IssueSchemaError",
+      "name": "parse_review_rejects_duplicate",
+      "passed": true
+    },
+    {
+      "actual": "IssueSchemaError",
+      "expected": "IssueSchemaError",
+      "name": "parse_review_rejects_unknown_severity",
+      "passed": true
+    },
+    {
+      "actual": "ActionSchemaError",
+      "expected": "ActionSchemaError",
+      "name": "action_rejects_contradiction",
+      "passed": true
+    },
+    {
+      "actual": "ActionSchemaError",
+      "expected": "ActionSchemaError",
+      "name": "action_rejects_accepted_without_change",
+      "passed": true
+    },
+    {
+      "actual": "RevisionSchemaError",
+      "expected": "RevisionSchemaError",
+      "name": "parse_input_requires_synthetic_notice",
+      "passed": true
+    },
+    {
+      "actual": "RevisionSchemaError",
+      "expected": "RevisionSchemaError",
+      "name": "parse_input_rejects_same_version",
+      "passed": true
+    },
+    {
+      "actual": "ActionSchemaError",
+      "expected": "ActionSchemaError",
+      "name": "parse_input_rejects_unknown_section",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "policy_rejects_low_closure_threshold",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "policy_rejects_short_reason_min",
+      "passed": true
+    },
+    {
+      "actual": "closed",
+      "expected": "closed",
+      "name": "closure_major_accepted_is_closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "name": "closure_major_accepted_flags",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "closure_major_matched_ops",
+      "passed": true
+    },
+    {
+      "actual": "open_location_unresolved",
+      "expected": "open_location_unresolved",
+      "name": "closure_major_missing_text",
+      "passed": true
+    },
+    {
+      "actual": "open_action_missing",
+      "expected": "open_action_missing",
+      "name": "closure_major_without_action",
+      "passed": true
+    },
+    {
+      "actual": [
+        "declined_with_reason",
+        false,
+        false
+      ],
+      "expected": [
+        "declined_with_reason",
+        false,
+        false
+      ],
+      "name": "closure_major_rejected_not_closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "partially_closed",
+        true,
+        true
+      ],
+      "expected": [
+        "partially_closed",
+        true,
+        true
+      ],
+      "name": "closure_major_partial_closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "declined_without_reason",
+        false
+      ],
+      "expected": [
+        "declined_without_reason",
+        false
+      ],
+      "name": "closure_minor_rejected_without_reason",
+      "passed": true
+    },
+    {
+      "actual": "declined_without_reason",
+      "expected": "declined_without_reason",
+      "name": "closure_minor_short_reason_unjustified",
+      "passed": true
+    },
+    {
+      "actual": [
+        "declined_with_reason",
+        true
+      ],
+      "expected": [
+        "declined_with_reason",
+        true
+      ],
+      "name": "closure_minor_reason_complete",
+      "passed": true
+    },
+    {
+      "actual": "closed",
+      "expected": "closed",
+      "name": "closure_minor_accepted_closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "info_no_action",
+        true
+      ],
+      "expected": [
+        "info_no_action",
+        true
+      ],
+      "name": "closure_info_no_action",
+      "passed": true
+    },
+    {
+      "actual": "open_diff_uncorroborated",
+      "expected": "open_diff_uncorroborated",
+      "name": "closure_major_not_in_diff",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "name": "closure_delete_action_located",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bundle_issue_total",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bundle_action_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_orphan_actions",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_major_closed",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_major_closure_rate",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_minor_unjustified",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_added_lines",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bundle_removed_lines",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_unregistered_blocks",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_unregistered_lines",
+      "passed": true
+    },
+    {
+      "actual": "methods",
+      "expected": "methods",
+      "name": "bundle_unregistered_section",
+      "passed": true
+    },
+    {
+      "actual": "U01",
+      "expected": "U01",
+      "name": "bundle_unregistered_id",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bundle_quote_residual",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_quote_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        "closed",
+        "closed",
+        "closed",
+        "declined_with_reason",
+        "deferred_with_reason"
+      ],
+      "expected": [
+        "closed",
+        "closed",
+        "closed",
+        "declined_with_reason",
+        "deferred_with_reason"
+      ],
+      "name": "bundle_status_sequence",
+      "passed": true
+    },
+    {
+      "actual": [
+        "abstract",
+        "methods",
+        "results"
+      ],
+      "expected": [
+        "abstract",
+        "methods",
+        "results"
+      ],
+      "name": "bundle_changed_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_located_lines_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_criteria_all_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "major_closure_complete",
+        "minor_reason_complete",
+        "diff_available"
+      ],
+      "expected": [
+        "major_closure_complete",
+        "minor_reason_complete",
+        "diff_available"
+      ],
+      "name": "bundle_criteria_names",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bundle_section_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_headers_complete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_synthetic_notice",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_blocks_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "report_accept_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_major_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_minor_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_closure_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "revised_md_has_all_sections",
+      "passed": true
+    },
+    {
+      "actual": "51eedead584b685326a9076c7025affa3896445e58a9e541d5817ea06a3115de",
+      "expected": "51eedead584b685326a9076c7025affa3896445e58a9e541d5817ea06a3115de",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes_with_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "criterion_recompute_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "criterion_recompute_fail",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actions": [
+          {
+            "action_id": "A01",
+            "change_label": "改写",
+            "change_type": "replace",
+            "char_delta": 15,
+            "disposition": "accepted",
+            "disposition_label": "采纳并改稿",
+            "issue_id": "M01",
+            "new_location": "abstract · 第 2 段",
+            "operator": "",
+            "original_text": "第二段：案例报告 71% 一致率。",
+            "reason": "",
+            "reason_code": "",
+            "reason_code_label": "",
+            "reason_evidence": "",
+            "revised_text": "第二段：案例报告 71%（95% CI 66%-76%）一致率。",
+            "section": "abstract"
+          },
+          {
+            "action_id": "A02",
+            "change_label": "改写",
+            "change_type": "replace",
+            "char_delta": 7,
+            "disposition": "accepted",
+            "disposition_label": "采纳并改稿",
+            "issue_id": "M02",
+            "new_location": "methods · 第 2 段",
+            "operator": "",
+            "original_text": "第二段：随机过程未记录种子。",
+            "reason": "",
+            "reason_code": "",
+            "reason_code_label": "",
+            "reason_evidence": "",
+            "revised_text": "第二段：随机种子固定为 7，重复 3 次。",
+            "section": "methods"
+          },
+          {
+            "action_id": "A03",
+            "change_label": "改写",
+            "change_type": "replace",
+            "char_delta": 16,
+            "disposition": "accepted",
+            "disposition_label": "采纳并改稿",
+            "issue_id": "n01",
+            "new_location": "results · 第 1 段",
+            "operator": "",
+            "original_text": "第一段：一致率为 71%。",
+            "reason": "",
+            "reason_code": "",
+            "reason_code_label": "",
+            "reason_evidence": "",
+            "revised_text": "第一段：一致率为 71%（95% CI 66%-76%）。",
+            "section": "results"
+          },
+          {
+            "action_id": "A04",
+            "change_label": "未改动",
+            "change_type": "none",
+            "char_delta": 0,
+            "disposition": "rejected",
+            "disposition_label": "不采纳",
+            "issue_id": "n02",
+            "new_location": "",
+            "operator": "",
+            "original_text": "",
+            "reason": "方法节受期刊篇幅上限约束，扩展说明放入补充材料。",
+            "reason_code": "journal_length_limit",
+            "reason_code_label": "受期刊篇幅上限约束",
+            "reason_evidence": "",
+            "revised_text": "",
+            "section": "methods"
+          },
+          {
+            "action_id": "A05",
+            "change_label": "未改动",
+            "change_type": "none",
+            "char_delta": 0,
+            "disposition": "deferred",
+            "disposition_label": "延后处理",
+            "issue_id": "i01",
+            "new_location": "",
+            "operator": "",
+            "original_text": "",
+            "reason": "术语写法将在排版阶段统一处理。",
+            "reason_code": "typesetting_stage",
+            "reason_code_label": "留待排版阶段统一处理",
+            "reason_evidence": "一致率为 71%",
+            "revised_text": "",
+            "section": "results"
+          }
+        ],
+        "issues": [
+          {
+            "acceptance": "摘要同时含区间与适用范围",
+            "action": "补充区间估计与适用范围",
+            "code": "abstract_scope",
+            "has_quote": true,
+            "issue_id": "M01",
+            "location": "abstract · 第 2 段",
+            "quote": "案例报告 71% 一致率。",
+            "section": "abstract",
+            "severity": "major",
+            "severity_label": "major（必须闭环）",
+            "source_ref": "",
+            "why": "摘要只给点估计，未给区间与适用范围。"
+          },
+          {
+            "acceptance": "方法节含种子数值与重复次数",
+            "action": "在方法节写明种子与重复次数",
+            "code": "no_seed",
+            "has_quote": true,
+            "issue_id": "M02",
+            "location": "methods · 第 2 段",
+            "quote": "随机过程未记录种子。",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须闭环）",
+            "source_ref": "",
+            "why": "含随机过程却未记录种子，他人无法复现。"
+          },
+          {
+            "acceptance": "结果含区间",
+            "action": "为一致率补充区间",
+            "code": "no_uncertainty",
+            "has_quote": true,
+            "issue_id": "n01",
+            "location": "results · 第 1 段",
+            "quote": "一致率为 71%。",
+            "section": "results",
+            "severity": "minor",
+            "severity_label": "minor（须给处置理由）",
+            "source_ref": "",
+            "why": "结果只报点估计。"
+          },
+          {
+            "acceptance": "方法节段落数增加",
+            "action": "扩写方法节",
+            "code": "thin_methods",
+            "has_quote": true,
+            "issue_id": "n02",
+            "location": "methods · 第 1 段",
+            "quote": "流程包含两个模块。",
+            "section": "methods",
+            "severity": "minor",
+            "severity_label": "minor（须给处置理由）",
+            "source_ref": "",
+            "why": "方法描述偏短。"
+          },
+          {
+            "acceptance": "全文术语写法一致",
+            "action": "统一术语写法",
+            "code": "style_note",
+            "has_quote": false,
+            "issue_id": "i01",
+            "location": "results · 第 1 段",
+            "quote": "",
+            "section": "results",
+            "severity": "info",
+            "severity_label": "info（备注）",
+            "source_ref": "",
+            "why": "术语写法前后不完全统一。"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "original": {
+          "label": "原稿",
+          "lines": 5,
+          "section_ids": [
+            "abstract",
+            "methods",
+            "results"
+          ],
+          "sections": [
+            {
+              "lines": 2,
+              "order": 0,
+              "paragraphs": 2,
+              "section_id": "abstract",
+              "sha256": "39dcddc4410e14a81e3f92e1c48f583c38aa705bacbb5f53096511aac5b78d8c",
+              "text": "第一段：合成案例说明。\n第二段：案例报告 71% 一致率。",
+              "title": "摘要",
+              "words": 19
+            },
+            {
+              "lines": 2,
+              "order": 1,
+              "paragraphs": 2,
+              "section_id": "methods",
+              "sha256": "8a6a5bb3ee1409b77e74b251ebba930285b08deeb18bbfa4827118a272d55734",
+              "text": "第一段：流程包含两个模块。\n第二段：随机过程未记录种子。",
+              "title": "方法",
+              "words": 23
+            },
+            {
+              "lines": 1,
+              "order": 2,
+              "paragraphs": 1,
+              "section_id": "results",
+              "sha256": "764dc7cb5b3b930f56719424897b6cce42a601452c43075f129e6a545fec7ec6",
+              "text": "第一段：一致率为 71%。",
+              "title": "结果",
+              "words": 7
+            }
+          ],
+          "sha256": "6d60a47c4c47431be3518a2851a5ae5543c29a5caf7d8d6e4e6fc1105bce9e93",
+          "version": "v1",
+          "words": 49
+        },
+        "policy": {
+          "match_prefix_chars": 24,
+          "max_deferred_ratio": 0.34,
+          "min_log_chars": 1200,
+          "min_major_closure": 1.0,
+          "min_match_chars": 6,
+          "min_reject_reason_chars": 8,
+          "min_word_growth": -0.05
+        },
+        "review_meta": {
+          "issue_total": 5,
+          "recommendation": "major_revision",
+          "review_id": "SIM-REVIEW-087",
+          "source_step": 86,
+          "venue": "自检用虚拟 venue"
+        },
+        "revised": {
+          "label": "修订稿",
+          "lines": 6,
+          "section_ids": [
+            "abstract",
+            "methods",
+            "results"
+          ],
+          "sections": [
+            {
+              "lines": 2,
+              "order": 0,
+              "paragraphs": 2,
+              "section_id": "abstract",
+              "sha256": "0f79d0957e7c036c1353afdf4a967ed029b6d9a4b58d3786978fe2a92e5031c4",
+              "text": "第一段：合成案例说明。\n第二段：案例报告 71%（95% CI 66%-76%）一致率。",
+              "title": "摘要",
+              "words": 20
+            },
+            {
+              "lines": 3,
+              "order": 1,
+              "paragraphs": 3,
+              "section_id": "methods",
+              "sha256": "d853896096718c06e6414a9d7c9e5ffe645f7ebe22551b032db335807a063b33",
+              "text": "第一段：流程包含两个模块。\n第二段：随机种子固定为 7，重复 3 次。\n第三段：补充编辑性说明一句。",
+              "title": "方法",
+              "words": 36
+            },
+            {
+              "lines": 1,
+              "order": 2,
+              "paragraphs": 1,
+              "section_id": "results",
+              "sha256": "d2501aa82382ec89d343702de9cae29679529d58c827d5f20de5b9aa93c52a2b",
+              "text": "第一段：一致率为 71%（95% CI 66%-76%）。",
+              "title": "结果",
+              "words": 8
+            }
+          ],
+          "sha256": "d5e35d31cf8bcc81f1e8a9302afc83fcb164e826c74e6d3f9bf85c49ed6f0dba",
+          "version": "v2",
+          "words": 64
+        },
+        "synthetic": true
+      },
+      "expected": {
+        "actions": [
+          {
+            "action_id": "A01",
+            "change_label": "改写",
+            "change_type": "replace",
+            "char_delta": 15,
+            "disposition": "accepted",
+            "disposition_label": "采纳并改稿",
+            "issue_id": "M01",
+            "new_location": "abstract · 第 2 段",
+            "operator": "",
+            "original_text": "第二段：案例报告 71% 一致率。",
+            "reason": "",
+            "reason_code": "",
+            "reason_code_label": "",
+            "reason_evidence": "",
+            "revised_text": "第二段：案例报告 71%（95% CI 66%-76%）一致率。",
+            "section": "abstract"
+          },
+          {
+            "action_id": "A02",
+            "change_label": "改写",
+            "change_type": "replace",
+            "char_delta": 7,
+            "disposition": "accepted",
+            "disposition_label": "采纳并改稿",
+            "issue_id": "M02",
+            "new_location": "methods · 第 2 段",
+            "operator": "",
+            "original_text": "第二段：随机过程未记录种子。",
+            "reason": "",
+            "reason_code": "",
+            "reason_code_label": "",
+            "reason_evidence": "",
+            "revised_text": "第二段：随机种子固定为 7，重复 3 次。",
+            "section": "methods"
+          },
+          {
+            "action_id": "A03",
+            "change_label": "改写",
+            "change_type": "replace",
+            "char_delta": 16,
+            "disposition": "accepted",
+            "disposition_label": "采纳并改稿",
+            "issue_id": "n01",
+            "new_location": "results · 第 1 段",
+            "operator": "",
+            "original_text": "第一段：一致率为 71%。",
+            "reason": "",
+            "reason_code": "",
+            "reason_code_label": "",
+            "reason_evidence": "",
+            "revised_text": "第一段：一致率为 71%（95% CI 66%-76%）。",
+            "section": "results"
+          },
+          {
+            "action_id": "A04",
+            "change_label": "未改动",
+            "change_type": "none",
+            "char_delta": 0,
+            "disposition": "rejected",
+            "disposition_label": "不采纳",
+            "issue_id": "n02",
+            "new_location": "",
+            "operator": "",
+            "original_text": "",
+            "reason": "方法节受期刊篇幅上限约束，扩展说明放入补充材料。",
+            "reason_code": "journal_length_limit",
+            "reason_code_label": "受期刊篇幅上限约束",
+            "reason_evidence": "",
+            "revised_text": "",
+            "section": "methods"
+          },
+          {
+            "action_id": "A05",
+            "change_label": "未改动",
+            "change_type": "none",
+            "char_delta": 0,
+            "disposition": "deferred",
+            "disposition_label": "延后处理",
+            "issue_id": "i01",
+            "new_location": "",
+            "operator": "",
+            "original_text": "",
+            "reason": "术语写法将在排版阶段统一处理。",
+            "reason_code": "typesetting_stage",
+            "reason_code_label": "留待排版阶段统一处理",
+            "reason_evidence": "一致率为 71%",
+            "revised_text": "",
+            "section": "results"
+          }
+        ],
+        "issues": [
+          {
+            "acceptance": "摘要同时含区间与适用范围",
+            "action": "补充区间估计与适用范围",
+            "code": "abstract_scope",
+            "has_quote": true,
+            "issue_id": "M01",
+            "location": "abstract · 第 2 段",
+            "quote": "案例报告 71% 一致率。",
+            "section": "abstract",
+            "severity": "major",
+            "severity_label": "major（必须闭环）",
+            "source_ref": "",
+            "why": "摘要只给点估计，未给区间与适用范围。"
+          },
+          {
+            "acceptance": "方法节含种子数值与重复次数",
+            "action": "在方法节写明种子与重复次数",
+            "code": "no_seed",
+            "has_quote": true,
+            "issue_id": "M02",
+            "location": "methods · 第 2 段",
+            "quote": "随机过程未记录种子。",
+            "section": "methods",
+            "severity": "major",
+            "severity_label": "major（必须闭环）",
+            "source_ref": "",
+            "why": "含随机过程却未记录种子，他人无法复现。"
+          },
+          {
+            "acceptance": "结果含区间",
+            "action": "为一致率补充区间",
+            "code": "no_uncertainty",
+            "has_quote": true,
+            "issue_id": "n01",
+            "location": "results · 第 1 段",
+            "quote": "一致率为 71%。",
+            "section": "results",
+            "severity": "minor",
+            "severity_label": "minor（须给处置理由）",
+            "source_ref": "",
+            "why": "结果只报点估计。"
+          },
+          {
+            "acceptance": "方法节段落数增加",
+            "action": "扩写方法节",
+            "code": "thin_methods",
+            "has_quote": true,
+            "issue_id": "n02",
+            "location": "methods · 第 1 段",
+            "quote": "流程包含两个模块。",
+            "section": "methods",
+            "severity": "minor",
+            "severity_label": "minor（须给处置理由）",
+            "source_ref": "",
+            "why": "方法描述偏短。"
+          },
+          {
+            "acceptance": "全文术语写法一致",
+            "action": "统一术语写法",
+            "code": "style_note",
+            "has_quote": false,
+            "issue_id": "i01",
+            "location": "results · 第 1 段",
+            "quote": "",
+            "section": "results",
+            "severity": "info",
+            "severity_label": "info（备注）",
+            "source_ref": "",
+            "why": "术语写法前后不完全统一。"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "original": {
+          "label": "原稿",
+          "lines": 5,
+          "section_ids": [
+            "abstract",
+            "methods",
+            "results"
+          ],
+          "sections": [
+            {
+              "lines": 2,
+              "order": 0,
+              "paragraphs": 2,
+              "section_id": "abstract",
+              "sha256": "39dcddc4410e14a81e3f92e1c48f583c38aa705bacbb5f53096511aac5b78d8c",
+              "text": "第一段：合成案例说明。\n第二段：案例报告 71% 一致率。",
+              "title": "摘要",
+              "words": 19
+            },
+            {
+              "lines": 2,
+              "order": 1,
+              "paragraphs": 2,
+              "section_id": "methods",
+              "sha256": "8a6a5bb3ee1409b77e74b251ebba930285b08deeb18bbfa4827118a272d55734",
+              "text": "第一段：流程包含两个模块。\n第二段：随机过程未记录种子。",
+              "title": "方法",
+              "words": 23
+            },
+            {
+              "lines": 1,
+              "order": 2,
+              "paragraphs": 1,
+              "section_id": "results",
+              "sha256": "764dc7cb5b3b930f56719424897b6cce42a601452c43075f129e6a545fec7ec6",
+              "text": "第一段：一致率为 71%。",
+              "title": "结果",
+              "words": 7
+            }
+          ],
+          "sha256": "6d60a47c4c47431be3518a2851a5ae5543c29a5caf7d8d6e4e6fc1105bce9e93",
+          "version": "v1",
+          "words": 49
+        },
+        "policy": {
+          "match_prefix_chars": 24,
+          "max_deferred_ratio": 0.34,
+          "min_log_chars": 1200,
+          "min_major_closure": 1.0,
+          "min_match_chars": 6,
+          "min_reject_reason_chars": 8,
+          "min_word_growth": -0.05
+        },
+        "review_meta": {
+          "issue_total": 5,
+          "recommendation": "major_revision",
+          "review_id": "SIM-REVIEW-087",
+          "source_step": 86,
+          "venue": "自检用虚拟 venue"
+        },
+        "revised": {
+          "label": "修订稿",
+          "lines": 6,
+          "section_ids": [
+            "abstract",
+            "methods",
+            "results"
+          ],
+          "sections": [
+            {
+              "lines": 2,
+              "order": 0,
+              "paragraphs": 2,
+              "section_id": "abstract",
+              "sha256": "0f79d0957e7c036c1353afdf4a967ed029b6d9a4b58d3786978fe2a92e5031c4",
+              "text": "第一段：合成案例说明。\n第二段：案例报告 71%（95% CI 66%-76%）一致率。",
+              "title": "摘要",
+              "words": 20
+            },
+            {
+              "lines": 3,
+              "order": 1,
+              "paragraphs": 3,
+              "section_id": "methods",
+              "sha256": "d853896096718c06e6414a9d7c9e5ffe645f7ebe22551b032db335807a063b33",
+              "text": "第一段：流程包含两个模块。\n第二段：随机种子固定为 7，重复 3 次。\n第三段：补充编辑性说明一句。",
+              "title": "方法",
+              "words": 36
+            },
+            {
+              "lines": 1,
+              "order": 2,
+              "paragraphs": 1,
+              "section_id": "results",
+              "sha256": "d2501aa82382ec89d343702de9cae29679529d58c827d5f20de5b9aa93c52a2b",
+              "text": "第一段：一致率为 71%（95% CI 66%-76%）。",
+              "title": "结果",
+              "words": 8
+            }
+          ],
+          "sha256": "d5e35d31cf8bcc81f1e8a9302afc83fcb164e826c74e6d3f9bf85c49ed6f0dba",
+          "version": "v2",
+          "words": 64
+        },
+        "synthetic": true
+      },
+      "name": "parsed_input_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        4,
+        1
+      ],
+      "expected": [
+        1,
+        4,
+        1
+      ],
+      "name": "upstream_match_counts",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_match_unavailable",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "generated_at": "2026-12-27T04:27:30+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "passed": 97,
+  "slug": "revision_by_review",
+  "step": 87,
+  "total": 97
+}

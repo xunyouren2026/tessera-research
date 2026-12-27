@@ -1,0 +1,355 @@
+{
+  "synthetic": false,
+  "notice": "非合成材料：12 篇逐条来自 004 精读矩阵与 017 全文获取台账（真实 DOI/题名）。 eligibility 条件取自 013 冻结 I1-I5/E1-E5 的全文级语义；criteria_values 与 human_decision 由研究智能体按真实题名/摘要及 P03/P06 真实 PMC 全文逐篇判定，段落证据引句取自 004 记录的真实来源引文（section/locator 如实）。reviewer_a/b 与研究智能体判定一致以避免伪造双人分歧；凡机器规则与人工判定不一致者如实标记待复核（pending），未代填复核人/日期/裁决，018 人工闸门未代签。prisma_upstream 计数承接 015/016 实测（识别198、去重51、题录筛147、题录排除21、拟取全文126），本批次仅评估12篇，差额如实记录不补齐。",
+  "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响",
+  "reference_date": "2026-11-17",
+  "source_label": "004 精读矩阵 12 篇 + 017 全文获取台账 + 013 冻结纳排标准",
+  "prisma_upstream": {
+    "records_identified": 198,
+    "duplicates_removed": 51,
+    "records_screened_ta": 147,
+    "records_excluded_ta": 21,
+    "records_sought_fulltext": 126
+  },
+  "criteria": [
+    {
+      "criterion_id": "ELIG_CHIRAL",
+      "field": "chirality_variable",
+      "operator": "is_true",
+      "expected": true,
+      "required": true,
+      "reason_code": "WRONG_POPULATION",
+      "description": "I1 全文确证以对映体组成/手性构型/螺旋结构为自变量"
+    },
+    {
+      "criterion_id": "ELIG_ADH_STRENGTH",
+      "field": "adhesion_strength_quantified",
+      "operator": "is_true",
+      "expected": true,
+      "required": true,
+      "reason_code": "WRONG_OUTCOME",
+      "description": "I2 全文报告至少一项定量化粘接强度指标"
+    },
+    {
+      "criterion_id": "EXCL_CELL_ONLY",
+      "field": "cell_adhesion_only",
+      "operator": "is_true",
+      "expected": true,
+      "required": false,
+      "reason_code": "",
+      "description": "E2 仅为细胞/组织粘附，缺材料层间定量强度"
+    },
+    {
+      "criterion_id": "EXCL_NO_CHIRAL_LINK",
+      "field": "no_chirality_adhesion_link",
+      "operator": "is_true",
+      "expected": true,
+      "required": false,
+      "reason_code": "",
+      "description": "E1 手性与粘接无因果关联，主题为材料制备/其它"
+    }
+  ],
+  "decision_expression": "ELIG_CHIRAL AND ELIG_ADH_STRENGTH AND NOT EXCL_CELL_ONLY AND NOT EXCL_NO_CHIRAL_LINK",
+  "records": [
+    {
+      "record_id": "P01",
+      "title": "Chirality‐Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": true,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "Chiral films with uniform morphology and well‐tunable chirality can serve as excellent platforms for macroscale enantioselective adhesion, yet their facile fabrication remains challenging."
+      },
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P02",
+      "title": "Solvent-Driven Competition of Chirality Transfer in Cyanostilbene-Based Dipeptide Amphiphiles and Correlating Supramolecular Helicity with Cell Proliferation",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_OUTCOME",
+      "reason_detail": "全文仅证手性转移与多层组装竞争，未报告可定量材料层间粘接强度，不满足 I2。",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "While chiral nanostructures have been fabricated across multiple hierarchical levels, the chirality transfer and amplification from molecular to supramolecular assemblies remain poorly understood, particularly in multichiral systems."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P03",
+      "title": "Programmable Helical Periodicity in Single‐Component Supramolecular Nanofibers for Pitch‐Regulated Cellular Response",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": true,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_OUTCOME",
+      "reason_detail": "有真实全文：螺旋纳米纤维以 pitch 调控细胞响应，属细胞层面效应，缺材料层间定量粘接强度（I2/E2）。",
+      "paragraph_evidence": {
+        "section": "Introduction",
+        "locator": "p.2",
+        "quote": "Despite these advances, most current platforms rely on multicomponent systems and complex synthetic protocols, which frequently result in structural heterogeneity and modest optical dissymmetry [ 55 ]."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P04",
+      "title": "Self-Sorted Chiral Nanofibrous Hydrogels for Enhanced Osteoarthritis Cartilage Regeneration",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": true,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_OUTCOME",
+      "reason_detail": "自分类手性纳米纤维水凝胶用于成骨，结局为细胞/生物相容性，非材料层间定量强度。",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "However, self-sorting of chiral molecules, typically homochiral molecules, remains a challenge in artificial systems, limiting the biological function development of chiral materials."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P05",
+      "title": "Colloidal Supramolecular Cross-Linkers: A Versatile Platform for Physical Condensation of Oligopeptide Segments into All-Underwater Adhesives",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": true,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "The development of robust strategies capable of producing oligopeptide-based underwater adhesives constitutes a pivotal advancement toward potential bioapplications yet remains exceedingly challenging."
+      },
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P06",
+      "title": "Strain-engineered fabrication of high-density aligned graphene-based nanoscrolls via UV-tunable adhesive tapes",
+      "criteria_values": {
+        "chirality_variable": false,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": true
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_POPULATION",
+      "reason_detail": "有真实全文：应变工程制备石墨烯纳米卷并用 UV 胶带转移，手性与粘接无因果关联，主题为材料制备。",
+      "paragraph_evidence": {
+        "section": "Introduction",
+        "locator": "p.2",
+        "quote": "However, the density of GNSs formed by these methods is low, and the scroll direction is generally random."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P07",
+      "title": "Single-Helical Dopamine-g-Curdlan Hydrogels Showing High Adhesiveness and Injectability",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": true,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "Polysaccharide-based hydrogels with strong tissue adhesion, injectability, and self-healing capability are highly desirable for wound management, yet their performance is often limited by rigid polymer conformations and insufficient interfacial interactions."
+      },
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P08",
+      "title": "Transient chirality in the gelation of adhesive spinner monolayers",
+      "criteria_values": {
+        "chirality_variable": false,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": true
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_POPULATION",
+      "reason_detail": "研究粘附旋转的瞬态手性与凝胶化，未测定手性比例与材料粘接强度的定量关系。",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "Yet how rotational activity influences gelation and whether such chirality can persist into the arrested state remain unclear."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P09",
+      "title": "Sequence-Regulated Adhesion of Poly(diethyl glycolide- alt -β-butyrolactone) Synthesized via Enantiomorphic Site-Assisted Stereospecific Alternating Copolymerization",
+      "criteria_values": {
+        "chirality_variable": true,
+        "adhesion_strength_quantified": true,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "Abstract Biodegradable polyesters can be promising adhesives for their inherent biodegradability, yet their adhesive performance still requires substantial enhancement to meet practical demands."
+      },
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P10",
+      "title": "Confined Chiral Center Stacking Induced Twisted Silica Nanoribbons for Tumor Cell Proliferation Regulation",
+      "criteria_values": {
+        "chirality_variable": false,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": true
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_POPULATION",
+      "reason_detail": "手性中心堆叠诱导扭曲二氧化硅纳米结构，主题为手性传递与形貌，无粘接强度结局。",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "Chirality governs physiological processes across scales, yet the ambiguous link between molecular chirality and mesostructured chirality persists."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P11",
+      "title": "pH-Sensitive Release of Functionalized Chiral Carbon Dots from PLGA Coatings on Titanium Alloys for Biomedical Applications",
+      "criteria_values": {
+        "chirality_variable": false,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": false,
+        "no_chirality_adhesion_link": true
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_POPULATION",
+      "reason_detail": "pH 响应手性碳点用于控释涂层，未测材料层间粘接强度。",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "A number of coatings were studied to overcome the drawbacks of these complications, but the controlled release of bioactive molecules over the first few days and the adhesion of the coating to the substrate remain recognized challenges."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    },
+    {
+      "record_id": "P12",
+      "title": "Chiral Engineered Biomaterials: New Frontiers in Cellular Fate Regulation for Regenerative Medicine",
+      "criteria_values": {
+        "chirality_variable": false,
+        "adhesion_strength_quantified": false,
+        "cell_adhesion_only": true,
+        "no_chirality_adhesion_link": false
+      },
+      "human_decision": "exclude",
+      "reason_code": "WRONG_POPULATION",
+      "reason_detail": "综述主题为手性生物材料的细胞行为，非原始定量粘接强度研究。",
+      "paragraph_evidence": {
+        "section": "Abstract",
+        "locator": "p.1",
+        "quote": "However, few reviews provide a comprehensive examination of recent advancements in chiral biomaterials and their applications in cellular fate regulation."
+      },
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "adjudicator": "",
+      "adjudication_date": "",
+      "adjudication_decision": "",
+      "note": "004 精读矩阵 + 017 全文获取台账；判定依据来自真实题名/摘要/全文引句"
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "closure": [
+    {
+      "closure_label": "已闭环（执行成功）",
+      "closure_state": "closed_success",
+      "comment_id": "C-01",
+      "commitment_id": "CM-C-01-001",
+      "failed_total": 0,
+      "incomplete_total": 0,
+      "issue_codes": [],
+      "linked_record_ids": [
+        "SE-01"
+      ],
+      "linked_record_total": 1,
+      "protocol_ref": "056",
+      "requested_experiment": "对照条件补做",
+      "success_total": 1
+    },
+    {
+      "closure_label": "已闭环（存在失败执行，已如实登记）",
+      "closure_state": "closed_with_failure",
+      "comment_id": "C-02",
+      "commitment_id": "CM-C-02-001",
+      "failed_total": 1,
+      "incomplete_total": 0,
+      "issue_codes": [],
+      "linked_record_ids": [
+        "SE-02"
+      ],
+      "linked_record_total": 1,
+      "protocol_ref": "056",
+      "requested_experiment": "读数逐点重算",
+      "success_total": 0
+    },
+    {
+      "closure_label": "已闭环（存在未完成执行，已如实登记）",
+      "closure_state": "closed_with_incomplete",
+      "comment_id": "C-04",
+      "commitment_id": "CM-C-04-001",
+      "failed_total": 0,
+      "incomplete_total": 1,
+      "issue_codes": [],
+      "linked_record_ids": [
+        "SE-03"
+      ],
+      "linked_record_total": 1,
+      "protocol_ref": "056",
+      "requested_experiment": "适用范围重算",
+      "success_total": 0
+    }
+  ],
+  "closure_order": [
+    "closed_success",
+    "closed_with_failure",
+    "closed_with_incomplete",
+    "open_no_record"
+  ],
+  "commitments": [
+    {
+      "comment_id": "C-01",
+      "commitment_id": "CM-C-01-001",
+      "protocol_ref": "056",
+      "requested_experiment": "对照条件补做",
+      "statement": "合成承诺一：在方法节补充对照条件与补做口径。",
+      "statement_chars": 22,
+      "statement_sha256": "cc1479108d8f16a5fbb48e81bedc2c88c830145318b7141f7b8ec48a4ebee579"
+    },
+    {
+      "comment_id": "C-02",
+      "commitment_id": "CM-C-02-001",
+      "protocol_ref": "056",
+      "requested_experiment": "读数逐点重算",
+      "statement": "合成承诺二：补写读数逐点核对说明。",
+      "statement_chars": 17,
+      "statement_sha256": "a9685f007996f2dbe125e85ec6f272caf6a80bc9aaaf9221481a54028d6c12d0"
+    },
+    {
+      "comment_id": "C-04",
+      "commitment_id": "CM-C-04-001",
+      "protocol_ref": "056",
+      "requested_experiment": "适用范围重算",
+      "statement": "合成承诺三：在局限性一节说明结论的适用范围。",
+      "statement_chars": 22,
+      "statement_sha256": "693f0f1811c51e60d78e172de631472a579ef1056e620e6c468d5cde1ddb99d1"
+    }
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "disclaimers": [
+    "本程序不代写回复信正文，终稿逐字来自录入的回复信条目。",
+    "本程序不替导师做审阅结论，审阅结论与语气评分均由导师录入。",
+    "语气终检采用零命中口径：对抗性措辞命中一次即判不合格。",
+    "论证出处终检只核验引用是否已登记，不判断论证是否成立。",
+    "承诺闭环中失败与未完成的执行和成功执行同等登记，不做过滤。",
+    "上游 093 / 094 不可用时如实标注，不以任何方式推断其内容。",
+    "自检产物携带 SYNTHETIC 声明，不是科研证据。"
+  ],
+  "entries": [
+    {
+      "change_location": "3.1",
+      "citation_total": 1,
+      "citations": [
+        "EV-01"
+      ],
+      "comment_id": "C-01",
+      "commitment_ids": [
+        "CM-C-01-001"
+      ],
+      "entry_id": "RS-01",
+      "kind": "argument",
+      "kind_label": "论证",
+      "reviewer_id": "R-1",
+      "section_title": "回应 C-01",
+      "text": "感谢审稿人指出对照条件设置缺失的问题。根据登记的实验设置，本轮修订已在方法节补充对照条件与补做口径 [EV-01]，我们接受该条建议，因此该缺口已在本轮消除。",
+      "text_chars": 79,
+      "text_sha256": "d8a7ffb06b9ad631ef0f9df387b6ea65893c19d11248523ea2c7f353c0b43db4"
+    },
+    {
+      "change_location": "3.2",
+      "citation_total": 1,
+      "citations": [
+        "EV-02"
+      ],
+      "comment_id": "C-02",
+      "commitment_ids": [
+        "CM-C-02-001"
+      ],
+      "entry_id": "RS-02",
+      "kind": "argument",
+      "kind_label": "论证",
+      "reviewer_id": "R-1",
+      "section_title": "回应 C-02",
+      "text": "感谢审稿人要求核对读数的一致性。基于附录登记的计算脚本，本文已逐点重算并说明差异来源 [EV-02]，我们同意该条意见并已按要求修订对应结果节。",
+      "text_chars": 72,
+      "text_sha256": "56eb9378d5840de3579f3a12ccf0707b76d4ce572c4d0fc31c6fcde19a45d4ec"
+    },
+    {
+      "change_location": "4.1",
+      "citation_total": 0,
+      "citations": [],
+      "comment_id": "C-03",
+      "commitment_ids": [],
+      "entry_id": "RS-03",
+      "kind": "acknowledgement",
+      "kind_label": "确认致谢",
+      "reviewer_id": "R-2",
+      "section_title": "回应 C-03",
+      "text": "感谢审稿人的建议。我们接受在讨论部分补充边界说明的建议，已按要求修订并说明受限条件下的适用范围。",
+      "text_chars": 48,
+      "text_sha256": "38025d7a36cf317ee8569b881adf570d64f62ed313329807c812e5709ea6e11a"
+    },
+    {
+      "change_location": "4.2",
+      "citation_total": 1,
+      "citations": [
+        "EV-03"
+      ],
+      "comment_id": "C-04",
+      "commitment_ids": [
+        "CM-C-04-001"
+      ],
+      "entry_id": "RS-04",
+      "kind": "argument",
+      "kind_label": "论证",
+      "reviewer_id": "R-2",
+      "section_title": "回应 C-04",
+      "text": "感谢审稿人对结论适用范围的关注。我们理解该条意见的依据 [EV-03]，但本文已覆盖的条件组合与尚未覆盖的组合并不相同，因此我们不接受该条外推建议，并在局限性一节说明这一范围限制。",
+      "text_chars": 90,
+      "text_sha256": "cc4be72483b9540050eea5a50513b198314911083a519a8b992cb85ff3405cfe"
+    },
+    {
+      "change_location": "5.1",
+      "citation_total": 1,
+      "citations": [
+        "EV-04"
+      ],
+      "comment_id": "C-05",
+      "commitment_ids": [],
+      "entry_id": "RS-05",
+      "kind": "argument",
+      "kind_label": "论证",
+      "reviewer_id": "R-3",
+      "section_title": "回应 C-05",
+      "text": "感谢审稿人关于校正口径的提醒。根据统计部分的登记内容，我们保留现有校正方式的写法，并按建议补充其定义说明 [EV-04]，我们同意在该处补充说明。",
+      "text_chars": 73,
+      "text_sha256": "cf0f47b635bef51d3b55e19b8b0ff94487b7be444cba8e9a040f71d03f779bcc"
+    },
+    {
+      "change_location": "5.2",
+      "citation_total": 0,
+      "citations": [],
+      "comment_id": "C-06",
+      "commitment_ids": [],
+      "entry_id": "RS-06",
+      "kind": "action",
+      "kind_label": "修改行动",
+      "reviewer_id": "R-3",
+      "section_title": "回应 C-06",
+      "text": "感谢审稿人指出的编号错位。我们已按要求修订附录清单，逐条对齐正文引用编号 [EV-04]。",
+      "text_chars": 45,
+      "text_sha256": "502736e7d7b4e31c5cf754796d6e5469587e9962b79a3d7bc96331a9c7949079"
+    }
+  ],
+  "entry_kind_order": [
+    "argument",
+    "action",
+    "acknowledgement"
+  ],
+  "fingerprint": "08e0b433e1ce766f6d5ad03ed37fb66df5a49c741366076c36fda604da3beea0",
+  "generated_at": "2026-12-27T04:27:36+00:00",
+  "issues": [],
+  "ledger": [
+    {
+      "comment_id": "C-01",
+      "entry_hash": "3d1363f500a64969a53ac0076f171ea33354b060f709ef98458f82ace47bd191",
+      "entry_id": "RS-01",
+      "kind": "argument",
+      "prev_hash": "",
+      "record_sha256": "11cf9eddc8e76fc906e7e584259310a3606b522e812afcda00d1ef6d2e2baf7e",
+      "seq": 1,
+      "source_digest": "d9a2481d91395ac3ad058480197c354149a6df14646d4f679fab3fc5094c4620",
+      "tone_score": 85
+    },
+    {
+      "comment_id": "C-02",
+      "entry_hash": "f242fe191646a410168723322e86081570970cd4413b9c9d31ebc31bdd84a7a3",
+      "entry_id": "RS-02",
+      "kind": "argument",
+      "prev_hash": "3d1363f500a64969a53ac0076f171ea33354b060f709ef98458f82ace47bd191",
+      "record_sha256": "bcd852715c3e72ad8e3b655fd846fe768ccbc7421ef16bb3aecde5220873b89b",
+      "seq": 2,
+      "source_digest": "2408bc6dc0886436a59b8b58a8bb494633a98216736d813ead9a942dd69f642e",
+      "tone_score": 85
+    },
+    {
+      "comment_id": "C-03",
+      "entry_hash": "edd2a2ad580e502358f4c104d188e2e0e0cc671d3304ffffc361a9be62b0a2c4",
+      "entry_id": "RS-03",
+      "kind": "acknowledgement",
+      "prev_hash": "f242fe191646a410168723322e86081570970cd4413b9c9d31ebc31bdd84a7a3",
+      "record_sha256": "4989313cfbc265983630615e892a5b3dd859c1bae7af73001adb020a717e8509",
+      "seq": 3,
+      "source_digest": "83daea6f02859f6609d4bbba5f7ad845aba4dc4d854b3a3e954ad8fc1f7bce17",
+      "tone_score": 80
+    },
+    {
+      "comment_id": "C-04",
+      "entry_hash": "ba30bc33d48e1cb163dd5f51a9b6a0a449c995dfe30c694b948aa6aa28fa7ebb",
+      "entry_id": "RS-04",
+      "kind": "argument",
+      "prev_hash": "edd2a2ad580e502358f4c104d188e2e0e0cc671d3304ffffc361a9be62b0a2c4",
+      "record_sha256": "8161e114bae4c156c6858a2646d91f8bab0042325a7d2f7794e2e4e27ea6f5e2",
+      "seq": 4,
+      "source_digest": "3e6a220e96ef08c4ed7564641f965801eeab85930dbd31755b01393fb0b46ab2",
+      "tone_score": 80
+    },
+    {
+      "comment_id": "C-05",
+      "entry_hash": "0ecf105e6a4701e2e5571ec4acff1b8508fe8b76d751854766707252c4846c19",
+      "entry_id": "RS-05",
+      "kind": "argument",
+      "prev_hash": "ba30bc33d48e1cb163dd5f51a9b6a0a449c995dfe30c694b948aa6aa28fa7ebb",
+      "record_sha256": "049b02868506c0dfccf59e2bea4d9dd874fb17c84b8e9d558fc5a9f685b66aae",
+      "seq": 5,
+      "source_digest": "32da426ea34b13fdbd3286c1accdbfaafec1ec4f977dde42acd1bb360e305608",
+      "tone_score": 85
+    },
+    {
+      "comment_id": "C-06",
+      "entry_hash": "4d748583e1dcff2d6417f905333f8e30185121ee59e1847fc1793bfce2b956af",
+      "entry_id": "RS-06",
+      "kind": "action",
+      "prev_hash": "0ecf105e6a4701e2e5571ec4acff1b8508fe8b76d751854766707252c4846c19",
+      "record_sha256": "3aacc795152069922d77f895a1fb44057058c604a7923e48ba5ef5757cb9dbf3",
+      "seq": 6,
+      "source_digest": "83daea6f02859f6609d4bbba5f7ad845aba4dc4d854b3a3e954ad8fc1f7bce17",
+      "tone_score": 65
+    }
+  ],
+  "ledger_check": {
+    "head": "4d748583e1dcff2d6417f905333f8e30185121ee59e1847fc1793bfce2b956af",
+    "length": 6,
+    "mismatches": [],
+    "ok": true
+  },
+  "letter_meta": {
+    "closing": "此致 敬礼",
+    "salutation": "尊敬的编辑与审稿人：",
+    "source_label": "合成终稿",
+    "version": "SYN-FINAL-1"
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "provenance": [
+    {
+      "bracket_citations": [
+        "EV-01"
+      ],
+      "cited": [
+        "EV-01"
+      ],
+      "cited_total": 1,
+      "comment_id": "C-01",
+      "dangling_bracket_citations": [],
+      "entry_id": "RS-01",
+      "is_argument_entry": true,
+      "provenance_ok": true,
+      "registered": [
+        "EV-01"
+      ],
+      "registered_total": 1,
+      "source_kinds": [
+        "稿件数据"
+      ],
+      "source_ok": true,
+      "unregistered": [],
+      "unregistered_total": 0
+    },
+    {
+      "bracket_citations": [
+        "EV-02"
+      ],
+      "cited": [
+        "EV-02"
+      ],
+      "cited_total": 1,
+      "comment_id": "C-02",
+      "dangling_bracket_citations": [],
+      "entry_id": "RS-02",
+      "is_argument_entry": true,
+      "provenance_ok": true,
+      "registered": [
+        "EV-02"
+      ],
+      "registered_total": 1,
+      "source_kinds": [
+        "计算脚本"
+      ],
+      "source_ok": true,
+      "unregistered": [],
+      "unregistered_total": 0
+    },
+    {
+      "bracket_citations": [],
+      "cited": [],
+      "cited_total": 0,
+      "comment_id": "C-03",
+      "dangling_bracket_citations": [],
+      "entry_id": "RS-03",
+      "is_argument_entry": false,
+      "provenance_ok": true,
+      "registered": [],
+      "registered_total": 0,
+      "source_kinds": [],
+      "source_ok": true,
+      "unregistered": [],
+      "unregistered_total": 0
+    },
+    {
+      "bracket_citations": [
+        "EV-03"
+      ],
+      "cited": [
+        "EV-03"
+      ],
+      "cited_total": 1,
+      "comment_id": "C-04",
+      "dangling_bracket_citations": [],
+      "entry_id": "RS-04",
+      "is_argument_entry": true,
+      "provenance_ok": true,
+      "registered": [
+        "EV-03"
+      ],
+      "registered_total": 1,
+      "source_kinds": [
+        "外部文献"
+      ],
+      "source_ok": true,
+      "unregistered": [],
+      "unregistered_total": 0
+    },
+    {
+      "bracket_citations": [
+        "EV-04"
+      ],
+      "cited": [
+        "EV-04"
+      ],
+      "cited_total": 1,
+      "comment_id": "C-05",
+      "dangling_bracket_citations": [],
+      "entry_id": "RS-05",
+      "is_argument_entry": true,
+      "provenance_ok": true,
+      "registered": [
+        "EV-04"
+      ],
+      "registered_total": 1,
+      "source_kinds": [
+        "稿件数据"
+      ],
+      "source_ok": true,
+      "unregistered": [],
+      "unregistered_total": 0
+    },
+    {
+      "bracket_citations": [
+        "EV-04"
+      ],
+      "cited": [],
+      "cited_total": 0,
+      "comment_id": "C-06",
+      "dangling_bracket_citations": [],
+      "entry_id": "RS-06",
+      "is_argument_entry": false,
+      "provenance_ok": true,
+      "registered": [],
+      "registered_total": 0,
+      "source_kinds": [],
+      "source_ok": true,
+      "unregistered": [],
+      "unregistered_total": 0
+    }
+  ],
+  "records": [
+    {
+      "commitment_ids": [
+        "CM-C-01-001"
+      ],
+      "experiment_name": "对照条件补做",
+      "protocol_ref": "056",
+      "record_id": "SE-01",
+      "record_sha256": "8445ff5f35434c299987a04171d19695d4374d1c0c9629afc740e54566c3039f",
+      "status": "success",
+      "status_label": "执行成功",
+      "summary": "合成执行记录：对照条件补做已按冻结协议完成。",
+      "summary_chars": 22
+    },
+    {
+      "commitment_ids": [
+        "CM-C-02-001"
+      ],
+      "experiment_name": "读数逐点重算",
+      "protocol_ref": "056",
+      "record_id": "SE-02",
+      "record_sha256": "ccd5633422349dd512f9dbe3ae2b901cb0640073e1d12a691b2f6ac6da5c8567",
+      "status": "failed",
+      "status_label": "执行失败",
+      "summary": "合成执行记录：读数重算在受限条件下中断，已登记失败原因。",
+      "summary_chars": 28
+    },
+    {
+      "commitment_ids": [
+        "CM-C-04-001"
+      ],
+      "experiment_name": "适用范围重算",
+      "protocol_ref": "056",
+      "record_id": "SE-03",
+      "record_sha256": "7de937cca937d18f703d00d2352738db47f0eafb6a1b9826fed7dca861b62b74",
+      "status": "incomplete",
+      "status_label": "未完成",
+      "summary": "合成执行记录：适用范围重算只完成了第一轮，已登记未完成说明。",
+      "summary_chars": 30
+    }
+  ],
+  "review_closure": [
+    {
+      "closed": true,
+      "comment_id": "C-01",
+      "entry_found": true,
+      "issue_codes": [],
+      "recomputed_tone_score": 85.0,
+      "requirement": "合成修改要求一：语气与出处均符合要求。",
+      "review_id": "SR-01",
+      "tone_score": 86.0,
+      "tone_score_delta": 1.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "closed": true,
+      "comment_id": "C-02",
+      "entry_found": true,
+      "issue_codes": [],
+      "recomputed_tone_score": 85.0,
+      "requirement": "合成修改要求二：保留逐点核对说明即可。",
+      "review_id": "SR-02",
+      "tone_score": 84.0,
+      "tone_score_delta": -1.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "closed": true,
+      "comment_id": "C-03",
+      "entry_found": true,
+      "issue_codes": [],
+      "recomputed_tone_score": 80.0,
+      "requirement": "合成修改要求三：补充边界说明后即可。",
+      "review_id": "SR-03",
+      "tone_score": 80.0,
+      "tone_score_delta": 0.0,
+      "verdict": "revised_as_required",
+      "verdict_label": "已按要求修订"
+    },
+    {
+      "closed": true,
+      "comment_id": "C-04",
+      "entry_found": true,
+      "issue_codes": [],
+      "recomputed_tone_score": 80.0,
+      "requirement": "合成修改要求四：保留有理有据的不同意见写法。",
+      "review_id": "SR-04",
+      "tone_score": 80.0,
+      "tone_score_delta": 0.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "closed": true,
+      "comment_id": "C-05",
+      "entry_found": true,
+      "issue_codes": [],
+      "recomputed_tone_score": 85.0,
+      "requirement": "合成修改要求五：补充定义说明即可。",
+      "review_id": "SR-05",
+      "tone_score": 85.0,
+      "tone_score_delta": 0.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "closed": true,
+      "comment_id": "C-06",
+      "entry_found": true,
+      "issue_codes": [],
+      "recomputed_tone_score": 65.0,
+      "requirement": "合成修改要求六：编号对齐后可提交。",
+      "review_id": "SR-06",
+      "tone_score": 65.0,
+      "tone_score_delta": 0.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    }
+  ],
+  "review_round": "SYN-ROUND-2",
+  "review_verdict_order": [
+    "pass",
+    "revised_as_required",
+    "needs_revision",
+    "pending"
+  ],
+  "reviews": [
+    {
+      "comment_id": "C-01",
+      "requirement": "合成修改要求一：语气与出处均符合要求。",
+      "requirement_chars": 19,
+      "review_id": "SR-01",
+      "reviewed_at": "2026-02-20T09:00:00+00:00",
+      "reviewer": "synthetic-supervisor",
+      "tone_score": 86.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "comment_id": "C-02",
+      "requirement": "合成修改要求二：保留逐点核对说明即可。",
+      "requirement_chars": 19,
+      "review_id": "SR-02",
+      "reviewed_at": "2026-02-20T09:10:00+00:00",
+      "reviewer": "synthetic-supervisor",
+      "tone_score": 84.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "comment_id": "C-03",
+      "requirement": "合成修改要求三：补充边界说明后即可。",
+      "requirement_chars": 18,
+      "review_id": "SR-03",
+      "reviewed_at": "2026-02-20T09:20:00+00:00",
+      "reviewer": "synthetic-supervisor",
+      "tone_score": 80.0,
+      "verdict": "revised_as_required",
+      "verdict_label": "已按要求修订"
+    },
+    {
+      "comment_id": "C-04",
+      "requirement": "合成修改要求四：保留有理有据的不同意见写法。",
+      "requirement_chars": 22,
+      "review_id": "SR-04",
+      "reviewed_at": "2026-02-20T09:30:00+00:00",
+      "reviewer": "synthetic-supervisor",
+      "tone_score": 80.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "comment_id": "C-05",
+      "requirement": "合成修改要求五：补充定义说明即可。",
+      "requirement_chars": 17,
+      "review_id": "SR-05",
+      "reviewed_at": "2026-02-20T09:40:00+00:00",
+      "reviewer": "synthetic-supervisor",
+      "tone_score": 85.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    },
+    {
+      "comment_id": "C-06",
+      "requirement": "合成修改要求六：编号对齐后可提交。",
+      "requirement_chars": 17,
+      "review_id": "SR-06",
+      "reviewed_at": "2026-02-20T09:50:00+00:00",
+      "reviewer": "synthetic-supervisor",
+      "tone_score": 65.0,
+      "verdict": "pass",
+      "verdict_label": "通过"
+    }
+  ],
+  "slug": "response_letter_final",
+  "source_kind_distribution": {
+    "chi2_degrees": 2,
+    "chi2_p_value": 0.778801,
+    "chi2_statistic": 0.5,
+    "counts": [
+      1,
+      2,
+      1
+    ],
+    "entropy_bits": 1.5,
+    "kinds": [
+      "外部文献",
+      "稿件数据",
+      "计算脚本"
+    ],
+    "total": 4
+  },
+  "sources": [
+    {
+      "kind": "稿件数据",
+      "locator": "3.1 表 1",
+      "note": "合成出处：对照条件读数登记。",
+      "source_id": "EV-01",
+      "source_key": "ev01"
+    },
+    {
+      "kind": "计算脚本",
+      "locator": "附录 B",
+      "note": "合成出处：读数重算脚本。",
+      "source_id": "EV-02",
+      "source_key": "ev02"
+    },
+    {
+      "kind": "外部文献",
+      "locator": "参考文献清单",
+      "note": "合成出处：适用范围既有说法。",
+      "source_id": "EV-03",
+      "source_key": "ev03"
+    },
+    {
+      "kind": "稿件数据",
+      "locator": "5.2 附录清单",
+      "note": "合成出处：附录编号登记。",
+      "source_id": "EV-04",
+      "source_key": "ev04"
+    }
+  ],
+  "spec_acceptance": "语气专业不对抗；每条论证有出处；承诺事项全部闭环",
+  "spec_duty": "导师审阅回复信语气与论证",
+  "spec_inputs": "093/094",
+  "spec_outputs": "回复信终稿",
+  "spec_rk": "G5",
+  "step": 95,
+  "submission_ref": "SYN-SUB-0095",
+  "summary": {
+    "adversarial_entries": [],
+    "adversarial_entry_total": 0,
+    "adversarial_hit_total": 0,
+    "argument_entry_total": 4,
+    "argument_missing_source_entries": [],
+    "argument_source_ratio": 1.0,
+    "argument_with_source_total": 4,
+    "blocking_issue_total": 0,
+    "closed_total": 3,
+    "closure_counts": {
+      "closed_success": 1,
+      "closed_with_failure": 1,
+      "closed_with_incomplete": 1,
+      "open_no_record": 0
+    },
+    "closure_interval_center": 0.719247,
+    "closure_interval_lower": 0.438494,
+    "closure_interval_upper": 1.0,
+    "closure_ratio": 1.0,
+    "commitment_total": 3,
+    "courtesy_entry_total": 6,
+    "courtesy_ratio": 1.0,
+    "entry_total": 6,
+    "gate_all": true,
+    "gate_commitment": true,
+    "gate_provenance": true,
+    "gate_review": true,
+    "gate_tone": true,
+    "low_tone_entries": [],
+    "open_commitments": [],
+    "open_reviews": [],
+    "open_total": 0,
+    "record_total": 3,
+    "review_closed_total": 6,
+    "review_closure_ratio": 1.0,
+    "review_interval_center": 0.804828,
+    "review_interval_lower": 0.609657,
+    "review_interval_upper": 1.0,
+    "review_open_total": 0,
+    "review_total": 6,
+    "review_verdict_counts": {
+      "needs_revision": 0,
+      "pass": 5,
+      "pending": 0,
+      "revised_as_required": 1
+    },
+    "source_kind_distribution": {
+      "chi2_degrees": 2,
+      "chi2_p_value": 0.778801,
+      "chi2_statistic": 0.5,
+      "counts": [
+        1,
+        2,
+        1
+      ],
+      "entropy_bits": 1.5,
+      "kinds": [
+        "外部文献",
+        "稿件数据",
+        "计算脚本"
+      ],
+      "total": 4
+    },
+    "tone_score_cv": 0.096825,
+    "tone_score_iqr": 5.0,
+    "tone_score_max": 85,
+    "tone_score_mean": 80.0,
+    "tone_score_min": 65,
+    "tone_score_range": 20.0,
+    "tone_score_stdev": 7.745967,
+    "warning_issue_total": 0
+  },
+  "synthetic": true,
+  "tone_dispersion": {
+    "available": true,
+    "count": 6,
+    "cv": 0.096825,
+    "iqr": 5.0,
+    "maximum": 85.0,
+    "mean": 80.0,
+    "minimum": 65.0,
+    "range": 20.0,
+    "reason": "",
+    "stdev": 7.745967
+  },
+  "tone_profiles": [
+    {
+      "adversarial_hit_total": 0,
+      "adversarial_terms": [],
+      "blame_free": true,
+      "blame_hits": [],
+      "comment_id": "C-01",
+      "concession": true,
+      "concession_hits": [
+        "我们接受"
+      ],
+      "courtesy": true,
+      "courtesy_hits": [
+        "感谢"
+      ],
+      "entry_id": "RS-01",
+      "limitation": false,
+      "limitation_hits": [],
+      "reason": true,
+      "reason_hits": [
+        "根据"
+      ],
+      "tone_score": 85,
+      "tone_score_max": 100
+    },
+    {
+      "adversarial_hit_total": 0,
+      "adversarial_terms": [],
+      "blame_free": true,
+      "blame_hits": [],
+      "comment_id": "C-02",
+      "concession": true,
+      "concession_hits": [
+        "我们同意",
+        "已按要求修订"
+      ],
+      "courtesy": true,
+      "courtesy_hits": [
+        "感谢"
+      ],
+      "entry_id": "RS-02",
+      "limitation": false,
+      "limitation_hits": [],
+      "reason": true,
+      "reason_hits": [
+        "基于"
+      ],
+      "tone_score": 85,
+      "tone_score_max": 100
+    },
+    {
+      "adversarial_hit_total": 0,
+      "adversarial_terms": [],
+      "blame_free": true,
+      "blame_hits": [],
+      "comment_id": "C-03",
+      "concession": true,
+      "concession_hits": [
+        "我们接受",
+        "已按要求修订"
+      ],
+      "courtesy": true,
+      "courtesy_hits": [
+        "感谢"
+      ],
+      "entry_id": "RS-03",
+      "limitation": true,
+      "limitation_hits": [
+        "边界",
+        "适用范围"
+      ],
+      "reason": false,
+      "reason_hits": [],
+      "tone_score": 80,
+      "tone_score_max": 100
+    },
+    {
+      "adversarial_hit_total": 0,
+      "adversarial_terms": [],
+      "blame_free": true,
+      "blame_hits": [],
+      "comment_id": "C-04",
+      "concession": false,
+      "concession_hits": [],
+      "courtesy": true,
+      "courtesy_hits": [
+        "感谢",
+        "我们理解"
+      ],
+      "entry_id": "RS-04",
+      "limitation": true,
+      "limitation_hits": [
+        "局限",
+        "限制",
+        "适用范围"
+      ],
+      "reason": true,
+      "reason_hits": [
+        "依据"
+      ],
+      "tone_score": 80,
+      "tone_score_max": 100
+    },
+    {
+      "adversarial_hit_total": 0,
+      "adversarial_terms": [],
+      "blame_free": true,
+      "blame_hits": [],
+      "comment_id": "C-05",
+      "concession": true,
+      "concession_hits": [
+        "我们同意"
+      ],
+      "courtesy": true,
+      "courtesy_hits": [
+        "感谢"
+      ],
+      "entry_id": "RS-05",
+      "limitation": false,
+      "limitation_hits": [],
+      "reason": true,
+      "reason_hits": [
+        "根据"
+      ],
+      "tone_score": 85,
+      "tone_score_max": 100
+    },
+    {
+      "adversarial_hit_total": 0,
+      "adversarial_terms": [],
+      "blame_free": true,
+      "blame_hits": [],
+      "comment_id": "C-06",
+      "concession": true,
+      "concession_hits": [
+        "我们已按要求",
+        "已按要求修订"
+      ],
+      "courtesy": true,
+      "courtesy_hits": [
+        "感谢"
+      ],
+      "entry_id": "RS-06",
+      "limitation": false,
+      "limitation_hits": [],
+      "reason": false,
+      "reason_hits": [],
+      "tone_score": 65,
+      "tone_score_max": 100
+    }
+  ],
+  "tone_weight_max": 100,
+  "tone_weights": {
+    "adversarial_penalty": 25,
+    "blame_penalty": 30,
+    "concession": 20,
+    "courtesy": 25,
+    "limitation": 15,
+    "no_blame": 20,
+    "reason": 20
+  },
+  "upstream": {
+    "cross_check": {
+      "detail": "已登记上游 093 与 094 的产物可用性、字节数与 SHA-256，可用于人工对照",
+      "entry_total": 6,
+      "letter_upstream_available": true,
+      "supplementary_upstream_available": true,
+      "verifiable": true
+    },
+    "upstream_093": {
+      "artifact": "093_response_v1.md",
+      "available": true,
+      "detail": "按字符计 6415 个字符",
+      "file_count": 1,
+      "heading_total": 22,
+      "label": "093 回复信 v1 产物",
+      "path": "093_response_letter_v1/outputs/093_response_v1.md",
+      "reason": "",
+      "sha256": "b754bc6f41e6a421d7fc767da313e19ada001d00ae0975168643131040697c1a",
+      "size_bytes": 12993,
+      "step": 93
+    },
+    "upstream_094": {
+      "artifact": "094_supplementary",
+      "available": true,
+      "detail": "目录产物，共 8 个文件，按目录内文件摘要合成指纹",
+      "file_count": 8,
+      "heading_total": 17,
+      "label": "094 补充实验产物",
+      "path": "094_supplementary_experiments/outputs/094_supplementary",
+      "reason": "",
+      "sha256": "a3fd257f9a63480713ec3ed7cea4f608fc786f1571d9b9cdf8a79ae090a8e916",
+      "size_bytes": 49861,
+      "step": 94
+    }
+  },
+  "venue": "SYN-VENUE"
+}

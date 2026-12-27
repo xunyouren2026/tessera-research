@@ -1,0 +1,187 @@
+{
+  "acceptance_criteria": "每条检验的前提有检查结论；不满足时换方法并说明",
+  "artifacts": [
+    "071_assumptions.json",
+    "071_assumptions.md",
+    "071_premise_matrix.csv",
+    "071_premise_matrix.json",
+    "071_substitutions.csv",
+    "071_substitutions.jsonl",
+    "071_diagnostics.jsonl",
+    "071_self_test.json",
+    "071_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 071_assumptions.json 解析为步骤 71 报告",
+      "evidence": "071_assumptions.json",
+      "name": "main_artifact_parses",
+      "passed": true
+    },
+    {
+      "detail": "2 条检验，每条 5 类前提齐全",
+      "evidence": "071_assumptions.json",
+      "name": "every_test_has_full_premise_set",
+      "passed": true
+    },
+    {
+      "detail": "10 个前提均有结论/方法/统计量或判据",
+      "evidence": "071_assumptions.json",
+      "name": "every_premise_has_conclusion_method_and_evidence",
+      "passed": true
+    },
+    {
+      "detail": "2 个正态性前提均由 JB 给出卡方 p",
+      "evidence": "071_assumptions.json",
+      "name": "normality_computed_by_jarque_bera",
+      "passed": true
+    },
+    {
+      "detail": "逐检验复算 2 条 Levene W/p 与 F 分布 SF 一致，自由度有效（汇总 W=0.867383512544803）",
+      "evidence": "071_assumptions.json",
+      "name": "homogeneity_levene_f_sf_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "游程 R=10 z=1.816590212458495 p 与正态近似复算一致",
+      "evidence": "071_assumptions.json",
+      "name": "independence_runs_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "诊断明细同时含 IQR 规则与 MAD 规则",
+      "evidence": "071_diagnostics.jsonl",
+      "name": "outliers_iqr_and_mad_rules",
+      "passed": true
+    },
+    {
+      "detail": "所需每组 63，残差自由度 14 为正",
+      "evidence": "071_assumptions.json",
+      "name": "sample_size_and_df_validated",
+      "passed": true
+    },
+    {
+      "detail": "5 个 violated 前提均在替代表中有记录",
+      "evidence": "071_assumptions.json",
+      "name": "every_violated_premise_has_substitution",
+      "passed": true
+    },
+    {
+      "detail": "5 条替代记录均含建议/理由/是否改用/结果方法",
+      "evidence": "071_assumptions.json",
+      "name": "substitution_records_closed_loop",
+      "passed": true
+    },
+    {
+      "detail": "映射表 8 条规则字段齐全，SHA-256 复算一致",
+      "evidence": "071_assumptions.json",
+      "name": "substitution_map_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "前提矩阵 2 行 × 5 列，单元格无缺",
+      "evidence": "071_premise_matrix.json",
+      "name": "premise_matrix_shape",
+      "passed": true
+    },
+    {
+      "detail": "CSV/JSONL/Markdown 均可被标准解析器读回且内容完整",
+      "evidence": "071_premise_matrix.csv",
+      "name": "multiformat_artifacts_parse",
+      "passed": true
+    },
+    {
+      "detail": "KS 近似方法与适用边界在主产物中显式标注",
+      "evidence": "071_assumptions.json",
+      "name": "ks_approximation_declared",
+      "passed": true
+    },
+    {
+      "detail": "上游 070 可用=True，登记检验 5 个，关联网 2 条，data_origin=SYNTHETIC_SELFTEST",
+      "evidence": "071_assumptions.json",
+      "name": "upstream_and_provenance_recorded",
+      "passed": true
+    },
+    {
+      "detail": "Holm 校正 5 个 p 值均合法",
+      "evidence": "071_assumptions.json",
+      "name": "holm_correction_valid",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 116/116 通过",
+      "evidence": "071_self_test.json",
+      "name": "self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 071_assumptions.json 存在",
+      "evidence": "071_assumption_checks/outputs/071_assumptions.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_070']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:26+00:00",
+  "metrics": {
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "071_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/071_input.json",
+        "rows": 1,
+        "sha256": "ede76d1d60af79f40a3c5357b860cadaffa84fd96fe7028df16a10cf61740250"
+      },
+      {
+        "name": "upstream_070",
+        "origin": "UPSTREAM_STEP_070",
+        "path": "070_hypothesis_testing/outputs/070_tests.json",
+        "rows": 1,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed"
+      }
+    ],
+    "mode": "selftest",
+    "n_applied": 2,
+    "n_premise_cells": 10,
+    "n_substitutions": 5,
+    "n_tests": 2,
+    "n_violated": 5,
+    "self_test_passed": 116,
+    "self_test_total": 116,
+    "upstream_070_available": true
+  },
+  "mode": "selftest",
+  "note": "前提矩阵逐条给出结论；violated 前提已给出替代方法、理由及是否改用的闭环记录",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "assumption_checks",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 71
+}

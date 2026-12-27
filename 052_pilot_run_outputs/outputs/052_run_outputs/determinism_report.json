@@ -1,0 +1,57 @@
+{
+  "common_basis": {
+    "blocked": false,
+    "env_match": true,
+    "eval_match": true,
+    "platform_match": true,
+    "python_match": true,
+    "reason": "同评估集同环境，校验通过"
+  },
+  "conservation": {
+    "baseline": {
+      "detail": "输入 12 条 / 输出 12 条，ID 顺序一致=True",
+      "input_count": 12,
+      "ok": true,
+      "output_count": 12
+    },
+    "improved": {
+      "detail": "输入 12 条 / 输出 12 条，ID 顺序一致=True",
+      "input_count": 12,
+      "ok": true,
+      "output_count": 12
+    }
+  },
+  "determinism": {
+    "baseline": {
+      "first_sha256": "d04b1c9ca8202499855620989b112d97045bb888fb7e9a2135ae32d3cc326af7",
+      "identical": true,
+      "record_count": 12,
+      "second_sha256": "d04b1c9ca8202499855620989b112d97045bb888fb7e9a2135ae32d3cc326af7",
+      "system_id": "baseline"
+    },
+    "improved": {
+      "first_sha256": "de97cb25268e276efeeb85803b772693a3966e35a2dde378b9870b24a138a8dc",
+      "identical": true,
+      "record_count": 12,
+      "second_sha256": "de97cb25268e276efeeb85803b772693a3966e35a2dde378b9870b24a138a8dc",
+      "system_id": "improved"
+    }
+  },
+  "env_fingerprint": "d42382c9146cc2c9d17c11b6f4c65ed9196d0472610bdcf05f1af90172d7d056",
+  "eval_set_sha256": "1bf965a7b2bae79f9f810c8056cb27effe1707b98426d37a34b0e476e9a419b0",
+  "no_tamper": {
+    "baseline": {
+      "checked": 12,
+      "detail": "逐条直接重算比对 12 条，全部一致",
+      "ok": true
+    },
+    "improved": {
+      "checked": 12,
+      "detail": "逐条直接重算比对 12 条，全部一致",
+      "ok": true
+    }
+  },
+  "note": "确定性字节一致仅针对原始输出记录；含时间戳的元数据不参与比对",
+  "slug": "pilot_run_outputs",
+  "step": 52
+}

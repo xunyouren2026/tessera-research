@@ -1,0 +1,204 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 15,
+    "slug": "deduplication",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "去重由 DOI/标题双重判重与并查集实算；PRISMA 计数记录前后数量与守恒恒等式，不评文献质量",
+    "artifacts": [
+      "015_prisma_counts.json",
+      "015_deduplicated.json",
+      "015_clusters.csv",
+      "015_records.csv",
+      "015_similarity_matrix.csv",
+      "015_decisions.jsonl",
+      "015_decisions.json",
+      "015_duplicates_log.json",
+      "015_preprint_links.json",
+      "015_verification.json",
+      "015_self_test.json",
+      "015_report.md",
+      "015_report.html"
+    ],
+    "metrics": {
+      "identified": 198,
+      "duplicates_removed": 51,
+      "deduplicated": 147,
+      "cluster_count": 147,
+      "self_test_passed": 132,
+      "self_test_total": 132,
+      "full_decision_comparisons": 258,
+      "naive_all_pairs": 19503,
+      "blocking_reduction_ratio": 0.986771,
+      "preprint_link_count": 0,
+      "upstream_014_used": true,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "015_input",
+          "path": "inputs/015_input.json",
+          "rows": 1,
+          "sha256": "502083c0dcfe657cad5d954890c6ed45b64fddcdfd248b0945ccf47890ba6814",
+          "origin": "RESEARCHER_INPUT"
+        },
+        {
+          "name": "upstream_014",
+          "path": "014_search_execution/outputs/014_raw_exports",
+          "rows": 6,
+          "sha256": "976c59c1dc4963169c93b65db42a681f153c401c2f13cd6f34c91e79c229e982",
+          "origin": "UPSTREAM_STEP_014"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "prisma_artifact_parseable",
+        "passed": true,
+        "detail": "PRISMA 计数 JSON 存在且含 prisma 字段",
+        "evidence": "015_prisma_counts.json"
+      },
+      {
+        "name": "identified_matches_input",
+        "passed": true,
+        "detail": "产物 identified=198，输入记录数=198",
+        "evidence": "015_prisma_counts.json"
+      },
+      {
+        "name": "prisma_conservation_identity",
+        "passed": true,
+        "detail": "identified(198) - removed(51) = deduplicated(147) 且产物声明 holds",
+        "evidence": "015_prisma_counts.json"
+      },
+      {
+        "name": "deduplicated_equals_cluster_count",
+        "passed": true,
+        "detail": "簇明细行数 147，deduplicated=147",
+        "evidence": "015_clusters.csv"
+      },
+      {
+        "name": "duplicates_log_complete",
+        "passed": true,
+        "detail": "重复日志 51 条，removed=51，且每条带 reason",
+        "evidence": "015_duplicates_log.json"
+      },
+      {
+        "name": "doi_duplicate_detected",
+        "passed": true,
+        "detail": "DOI 精确判重至少命中一组 removed 记录",
+        "evidence": "015_duplicates_log.json"
+      },
+      {
+        "name": "title_duplicate_detected",
+        "passed": true,
+        "detail": "题名模糊判重至少命中一组 removed 记录（双重判重第二路）",
+        "evidence": "015_duplicates_log.json"
+      },
+      {
+        "name": "cluster_partition_valid",
+        "passed": true,
+        "detail": "簇成员 198 个且唯一、覆盖全部输入",
+        "evidence": "015_deduplicated.json"
+      },
+      {
+        "name": "every_cluster_has_valid_representative",
+        "passed": true,
+        "detail": "每簇代表 id 属于该簇且成员无重复",
+        "evidence": "015_deduplicated.json"
+      },
+      {
+        "name": "similarity_matrix_well_formed",
+        "passed": true,
+        "detail": "相似度矩阵 198×198，对称且对角线为 1",
+        "evidence": "015_similarity_matrix.csv"
+      },
+      {
+        "name": "blocking_reduces_comparisons",
+        "passed": true,
+        "detail": "完整打分候选对受控于阻塞，削减比 0.986771",
+        "evidence": "015_verification.json"
+      },
+      {
+        "name": "decision_reasons_traceable",
+        "passed": true,
+        "detail": "每条判重决定带 reason、signals，且条数与 removed 一致",
+        "evidence": "015_decisions.json"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "全流程结果 JSON 反序列化后再序列化完全一致",
+        "evidence": "015_deduplicated.json"
+      },
+      {
+        "name": "records_csv_row_count_matches",
+        "passed": true,
+        "detail": "记录归属 CSV 198 行，输入 198 条",
+        "evidence": "015_records.csv"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌确定性自测 132/132 通过（要求 >= 40 条）",
+        "evidence": "015_self_test.json"
+      },
+      {
+        "name": "report_states_criterion_origin_identity",
+        "passed": true,
+        "detail": "Markdown 报告含验收标准、数据来源与守恒恒等式",
+        "evidence": "015_report.md"
+      },
+      {
+        "name": "config_and_identity_recorded",
+        "passed": true,
+        "detail": "核验产物记录实际阈值、理由优先级与恒等式成立状态",
+        "evidence": "015_verification.json"
+      },
+      {
+        "name": "preprint_links_reference_valid_ids",
+        "passed": true,
+        "detail": "预印本关联明细引用的记录/簇 id 均有效",
+        "evidence": "015_preprint_links.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 015_prisma_counts.json 存在",
+        "evidence": "015_deduplication/outputs/015_prisma_counts.json"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 13 个，实际存在 13 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_014']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-18T03:26:34+00:00",
+    "finished_at": "2026-11-18T03:27:58+00:00",
+    "mode": "real"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "artifact_count": 7,
+  "artifacts": [
+    {
+      "path": "090_submission_receipt.pdf",
+      "sha256": "5ce3c468e50e88b02a79e7ebabd8066b0bed43bfafe007cad9ef8c87f4b30270",
+      "size_bytes": 6671
+    },
+    {
+      "path": "090_submission_receipt.md",
+      "sha256": "6be503b603d4a733a4a9d6fd48e850a0c8bf6fac2dce0e19bc893bc512b8e38e",
+      "size_bytes": 5967
+    },
+    {
+      "path": "090_submission_receipt.json",
+      "sha256": "4b3e5222d61510a8b7e1560aec2baf528ba05b0c5322eb6f1b01281de2acc9e9",
+      "size_bytes": 12689
+    },
+    {
+      "path": "090_checklist.csv",
+      "sha256": "85e9d302ca8074d267761a17c05b75c9d3500fa047ba69c9eeb8e7e295cc93a9",
+      "size_bytes": 1109
+    },
+    {
+      "path": "090_author_map.csv",
+      "sha256": "bcbdba79330e6569102fbf225dd13333daf8a7c673d09fe74a15a5981fd8670c",
+      "size_bytes": 571
+    },
+    {
+      "path": "090_pdf_layout.json",
+      "sha256": "484dc0a4c5279abdcb3823c19b567bb025e0d89e9f07c88ef03d5a093694724f",
+      "size_bytes": 1518
+    },
+    {
+      "path": "090_self_test.json",
+      "sha256": "6347555b335229ccad431d49bd39c8effb94b2e797cb10e6896f3f43c1b90850",
+      "size_bytes": 47797
+    }
+  ],
+  "human_gate_state": "confirmed",
+  "note": "本步只做投稿记录的一致性核对与回执归档：没有联网、没有代替作者提交、没有编造稿件编号；所有结论均可由本文件与产物复算得到。",
+  "offline": true,
+  "offline_tag": "OFFLINE-SUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM",
+  "overall_state": "complete",
+  "recomputed": {
+    "checks": [
+      {
+        "detail": "读回 090_submission_receipt.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "从产物读回的作者—贡献核对结论与重新计算一致",
+        "name": "consistency_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "稿件编号核对结论重新计算一致",
+        "name": "number_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "提交时序核对结论重新计算一致",
+        "name": "timeline_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "磁盘上的 PDF 字节结构校验 all_ok=True",
+        "name": "pdf_bytes_valid_on_disk",
+        "ok": true
+      },
+      {
+        "detail": "中文全文含离线声明标记与说明",
+        "name": "markdown_carries_offline_notice",
+        "ok": true
+      },
+      {
+        "detail": "清单 11 行 / 必填项 11 项",
+        "name": "checklist_row_count_matches",
+        "ok": true
+      }
+    ],
+    "consistent": true,
+    "overall_state": "complete",
+    "pdf_validation": {
+      "all_ok": true,
+      "ascii_decodable": true,
+      "catalog_ok": true,
+      "comment_ok": true,
+      "content_operators_ok": true,
+      "declared_size": 10,
+      "endobj_count": 9,
+      "endobj_count_matches": true,
+      "eof_ok": true,
+      "font_bold_ok": true,
+      "font_ok": true,
+      "header_ok": true,
+      "length_fields_consistent": true,
+      "nonempty": true,
+      "object_count": 9,
+      "object_offsets_valid": true,
+      "page_count_declared": 2,
+      "page_count_matches_streams": true,
+      "page_objects": 2,
+      "page_ok": true,
+      "pages_ok": true,
+      "size_matches": true,
+      "startxref_keyword_ok": true,
+      "startxref_offset_valid": true,
+      "startxref_value": 6393,
+      "stream_count": 2,
+      "stream_ok": true,
+      "text_operator_ok": true,
+      "trailer_ok": true,
+      "xref_entries_valid": true,
+      "xref_keyword_ok": true
+    }
+  },
+  "requires_human": true,
+  "slug": "submission",
+  "step": 90
+}

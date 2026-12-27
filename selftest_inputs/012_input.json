@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "proposal_version": "v2",
+  "defense_date": "2026-01-22",
+  "reference_date": "2026-01-22",
+  "venue": "开题答辩会议室 A",
+  "session_note": "答辩记录由答辩秘书现场录入，程序仅做结构化与闭环校验，不代替任何人作答。",
+  "panel": [
+    {"member_id": "P1", "name": "评审委员甲", "role": "chair", "affiliation": "本校", "expertise": "自然语言处理", "email": "chair@example.edu", "attend": true},
+    {"member_id": "P2", "name": "评审委员乙", "role": "member", "affiliation": "本校", "expertise": "机器学习", "email": "member2@example.edu", "attend": true},
+    {"member_id": "P3", "name": "评审委员丙", "role": "external", "affiliation": "外校", "expertise": "信息抽取", "email": "ext@example.edu", "attend": true},
+    {"member_id": "P4", "name": "导师", "role": "advisor", "affiliation": "本校", "expertise": "中文信息处理", "email": "advisor@example.edu", "attend": true}
+  ],
+  "questions": [
+    {"question_id": "Q1", "asker_id": "P1", "question_text": "低资源标注样本是否满足方法学所需的统计功效？", "category": "statistics", "severity": "high", "raised_at": "2026-01-22", "target_section": "methods", "basis_required": true},
+    {"question_id": "Q2", "asker_id": "P2", "question_text": "与已有领域适配方法相比，本工作的增量创新点是否明确？", "category": "novelty", "severity": "high", "raised_at": "2026-01-22", "target_section": "expected_results", "basis_required": true},
+    {"question_id": "Q3", "asker_id": "P1", "question_text": "评测集存在领域偏移，结论外推性如何保证？", "category": "methodology", "severity": "medium", "raised_at": "2026-01-22", "target_section": "risks", "basis_required": true},
+    {"question_id": "Q4", "asker_id": "P3", "question_text": "伦理审查与数据合规是否已规划？", "category": "ethics", "severity": "low", "raised_at": "2026-01-22", "target_section": "risks", "basis_required": false},
+    {"question_id": "Q5", "asker_id": "P4", "question_text": "检索增强分支的失败回退策略是什么？", "category": "feasibility", "severity": "medium", "raised_at": "2026-01-22", "target_section": "methods", "basis_required": true},
+    {"question_id": "Q6", "asker_id": "P2", "question_text": "进度安排是否留有复现实验的缓冲？", "category": "resources", "severity": "low", "raised_at": "2026-01-22", "target_section": "timeline", "basis_required": false}
+  ],
+  "answers": [
+    {"question_id": "Q1", "response_text": "已用功效分析估算最小样本量并预留余量，预实验已收敛，详见修订后方法章节。", "basis": "v2 方法章节功效分析段；预实验记录 EXP-2026-01", "status": "answered", "responder": "研究生", "responded_at": "2026-01-22", "evidence_refs": ["v2:methods#power", "EXP-2026-01"], "task_id": ""},
+    {"question_id": "Q2", "response_text": "需在相关工作章节补充与主流适配方案的逐点对比后闭环。", "basis": "答辩现场记录；待补对比表", "status": "task", "responder": "研究生", "responded_at": "2026-01-22", "evidence_refs": ["minutes:Q2"], "task_id": "T1"},
+    {"question_id": "Q3", "response_text": "将增加跨领域留一法作为稳健性检验并如实报告性能衰减。", "basis": "v2 风险章节稳健性检验段", "status": "answered", "responder": "研究生", "responded_at": "2026-01-22", "evidence_refs": ["v2:risk#loocv"], "task_id": ""},
+    {"question_id": "Q4", "response_text": "数据均来自公开许可语料，已在风险章节注明合规来源。", "basis": "v2 风险章节合规段；数据许可清单", "status": "answered", "responder": "研究生", "responded_at": "2026-01-22", "evidence_refs": ["v2:risk#compliance"], "task_id": ""},
+    {"question_id": "Q5", "response_text": "现场已说明检索为空时退化为纯指令微调基线，需补入方法章节文字。", "basis": "答辩现场记录；方法章节待补失败回退段", "status": "deferred", "responder": "研究生", "responded_at": "2026-01-22", "evidence_refs": ["minutes:Q5"], "task_id": "T2"},
+    {"question_id": "Q6", "response_text": "进度表已列出复现实验缓冲，按里程碑交付物验收。", "basis": "v2 计划章节里程碑表", "status": "answered", "responder": "研究生", "responded_at": "2026-01-22", "evidence_refs": ["v2:timeline#m4"], "task_id": ""}
+  ],
+  "tasks": [
+    {"task_id": "T1", "question_id": "Q2", "description": "在相关工作章节补充主流适配方案的逐点对比", "owner": "研究生", "due_date": "2026-02-15", "tracked_in": "research_tasks.md", "status": "open"},
+    {"task_id": "T2", "question_id": "Q5", "description": "在方法章节补充检索失败回退策略的文字说明", "owner": "研究生", "due_date": "2026-02-10", "tracked_in": "research_tasks.md", "status": "open"}
+  ]
+}

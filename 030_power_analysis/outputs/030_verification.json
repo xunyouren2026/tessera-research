@@ -1,0 +1,224 @@
+{
+  "approximation_notes": [
+    {
+      "description": "Lanczos log-gamma（g=7, 9 项系数），相对误差约 1e-15",
+      "error_source": "9 项截断 + 反射公式",
+      "label": "Lanczos 逼近",
+      "location": "log-gamma",
+      "magnitude_hint": "相对误差 ~1e-15"
+    },
+    {
+      "description": "不完全 gamma P(a,x) 级数展开，收敛判据 |term|<EPS*|sum|；不完全 gamma Q(a,x) Lentz 连分数，收敛判据 |delta-1|<EPS",
+      "error_source": "级数 / 连分数截断判据 EPS",
+      "label": "级数 / Lentz 连分数两支",
+      "location": "incomplete-gamma",
+      "magnitude_hint": "EPS=3e-14"
+    },
+    {
+      "description": "erf(x)=P(1/2,x^2)，把误差函数归约到不完全 gamma",
+      "error_source": "继承 P/Q 的截断误差",
+      "label": "误差函数归约到不完全 gamma",
+      "location": "erf/erfc",
+      "magnitude_hint": "与不完全 gamma 同阶"
+    },
+    {
+      "description": "不完全 beta I_x(a,b) Lentz 连分数 + 对称变换",
+      "error_source": "连分数截断 + log-gamma 前置因子",
+      "label": "Lentz 连分数 + 对称变换",
+      "location": "incomplete-beta",
+      "magnitude_hint": "EPS=3e-15"
+    },
+    {
+      "description": "标准正态 CDF=0.5*erfc(-z/sqrt2)，继承 erfc 的求积误差",
+      "error_source": "erfc 的求积误差",
+      "label": "erfc 构造的正态 CDF/SF",
+      "location": "normal-cdf",
+      "magnitude_hint": "尾部无相消"
+    },
+    {
+      "description": "Acklam 有理逼近作为初值（绝对误差约 1e-9）；Halley 迭代用自实现的 CDF/PDF 细化到机器精度",
+      "error_source": "初值有理逼近 + 有限次迭代",
+      "label": "Acklam + Halley",
+      "location": "normal-ppf",
+      "magnitude_hint": "Halley 4 次"
+    },
+    {
+      "description": "中心 t CDF 由 I_{df/(df+t^2)}(df/2,1/2) 精确表达；对中心 t CDF 二分求根（求根容差 1e-13）",
+      "error_source": "I_x 连分数 + 分位数求根容差",
+      "label": "中心 t 由不完全 beta 精确表达",
+      "location": "student-t",
+      "magnitude_hint": "求根容差 1e-13"
+    },
+    {
+      "description": "非中心 t 近似为 N(ncp,1)：忽略分母卡方波动，小样本偏低估",
+      "error_source": "忽略分母卡方波动",
+      "label": "正态近似路径（对比用）",
+      "location": "noncentral-t",
+      "magnitude_hint": "小自由度偏差明显"
+    },
+    {
+      "description": "非中心 F=Poisson(ncp^2/2) 混合中心 F 的精确级数",
+      "error_source": "级数权重截断",
+      "label": "泊松—不完全 beta 精确级数",
+      "location": "noncentral-F",
+      "magnitude_hint": "TOL=1e-14"
+    },
+    {
+      "description": "非中心 t 功效的一维自适应 Simpson 求积（离散化+截断误差）；卡方变量积分上限按 Q(df/2, u/2)<1e-13 截断",
+      "error_source": "离散化 + 尾部截断",
+      "label": "自适应 Simpson 精确积分",
+      "location": "noncentral-t-integral",
+      "magnitude_hint": "EPS=1e-11, 尾<1e-13"
+    },
+    {
+      "description": "最小样本量由功效函数二分反解，步长=1 组，整数取整",
+      "error_source": "整数取整 + 功效函数求值误差",
+      "label": "最小样本量反解",
+      "location": "bisection",
+      "magnitude_hint": "步长 1 组，上界 5000000"
+    }
+  ],
+  "bisection": {
+    "converged": true,
+    "expansions": [
+      {
+        "n": 4,
+        "power": 0.09228237923828653
+      },
+      {
+        "n": 8,
+        "power": 0.154047502336093
+      },
+      {
+        "n": 16,
+        "power": 0.2777445238106263
+      },
+      {
+        "n": 32,
+        "power": 0.5036381673680084
+      },
+      {
+        "n": 64,
+        "power": 0.8014595579222593
+      }
+    ],
+    "iterations": [
+      {
+        "hi": 64,
+        "iteration": 0,
+        "lo": 32,
+        "mid": 48,
+        "power": 0.6788384125320246
+      },
+      {
+        "hi": 64,
+        "iteration": 1,
+        "lo": 48,
+        "mid": 56,
+        "power": 0.7462168183574617
+      },
+      {
+        "hi": 64,
+        "iteration": 2,
+        "lo": 56,
+        "mid": 60,
+        "power": 0.7752658885126111
+      },
+      {
+        "hi": 64,
+        "iteration": 3,
+        "lo": 60,
+        "mid": 62,
+        "power": 0.788707687618338
+      },
+      {
+        "hi": 64,
+        "iteration": 4,
+        "lo": 62,
+        "mid": 63,
+        "power": 0.7951683381233363
+      }
+    ],
+    "lower": 63,
+    "monotonic_ok": true,
+    "monotonic_samples": [
+      {
+        "n": 57,
+        "power": 0.7537570562246617
+      },
+      {
+        "n": 58,
+        "power": 0.7611100720518525
+      },
+      {
+        "n": 59,
+        "power": 0.7682787144964842
+      },
+      {
+        "n": 60,
+        "power": 0.7752658885126111
+      },
+      {
+        "n": 61,
+        "power": 0.7820745477917701
+      },
+      {
+        "n": 62,
+        "power": 0.788707687618338
+      },
+      {
+        "n": 63,
+        "power": 0.7951683381233363
+      },
+      {
+        "n": 64,
+        "power": 0.8014595579222593
+      },
+      {
+        "n": 65,
+        "power": 0.8075844281216751
+      },
+      {
+        "n": 66,
+        "power": 0.8135460466805262
+      },
+      {
+        "n": 67,
+        "power": 0.8193475231115647
+      },
+      {
+        "n": 68,
+        "power": 0.824991973509396
+      },
+      {
+        "n": 69,
+        "power": 0.8304825158915823
+      },
+      {
+        "n": 70,
+        "power": 0.835822265839443
+      },
+      {
+        "n": 71,
+        "power": 0.8410143324259812
+      }
+    ],
+    "target_power": 0.8,
+    "upper": 64
+  },
+  "conclusion_derived_by_bisection": true,
+  "method_comparison": {
+    "abs_diff_integral_vs_series": 1.716404796070492e-13,
+    "abs_diff_normal_vs_integral": 0.005970861510131598,
+    "abs_diff_normal_vs_series": 0.005970861510303238,
+    "df": 126.0,
+    "exact_series": 0.8014595579222593,
+    "integral": 0.801459557922431,
+    "ncp": 2.8284271247461903,
+    "normal_approx": 0.8074304194325626,
+    "sides": 2,
+    "tcrit": 1.9789706019906017,
+    "zcrit": 1.9599639845400347
+  },
+  "min_n_read_from_result": 64
+}

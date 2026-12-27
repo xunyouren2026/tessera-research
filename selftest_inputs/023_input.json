@@ -1,0 +1,155 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "main_question": "合成综述关注数据前提、测量口径与基线设定对论断稳定性的影响",
+  "documents": [
+    {
+      "doc_id": "D1",
+      "title": "合成文档甲",
+      "passages": [
+        {"page": 3, "paragraph": 2, "text": "我们默认假设训练分布与部署分布一致，并在此前提下报告主结果。"},
+        {"page": 5, "paragraph": 1, "text": "标注者理解一致是默认前提，文中未报告标注者间一致性统计量。"},
+        {"page": 8, "paragraph": 4, "text": "为简便起见固定随机种子，未对种子敏感性做检验。"}
+      ]
+    },
+    {
+      "doc_id": "D2",
+      "title": "合成文档乙",
+      "passages": [
+        {"page": 2, "paragraph": 3, "text": "默认认为基线实现达到论文报告水平，复现时未独立核对超参数。"},
+        {"page": 4, "paragraph": 1, "text": "假定样本之间相互独立，据此推导方差估计。"},
+        {"page": 4, "paragraph": 2, "text": "也有工作默认样本之间存在相关，采用簇稳健标准误。"},
+        {"page": 7, "paragraph": 2, "text": "缺失数据被忽略不计，未报告缺失比例与处理方式。"}
+      ]
+    },
+    {
+      "doc_id": "D3",
+      "title": "合成文档丙",
+      "passages": [
+        {"page": 1, "paragraph": 1, "text": "默认时间窗口内概念不漂移，故合并各年份样本。"},
+        {"page": 6, "paragraph": 2, "text": "默认效应在子群间同质，未做异质性检验。"}
+      ]
+    }
+  ],
+  "claims": [
+    {"cid": "c1", "text": "主结果在该合成数据集上成立"},
+    {"cid": "c2", "text": "基线对比的差值可解释"},
+    {"cid": "c3", "text": "方差估计与显著性判断可靠"}
+  ],
+  "dependency_edges": [
+    {"src": "a01", "dst": "c1", "kind": "supports"},
+    {"src": "a02", "dst": "c1", "kind": "supports"},
+    {"src": "a01", "dst": "a03", "kind": "depends_on"},
+    {"src": "a03", "dst": "c2", "kind": "supports"},
+    {"src": "a07", "dst": "c2", "kind": "supports"},
+    {"src": "a04", "dst": "c3", "kind": "supports"},
+    {"src": "a05", "dst": "c3", "kind": "supports"},
+    {"src": "a08", "dst": "c3", "kind": "supports"},
+    {"src": "a06", "dst": "c3", "kind": "supports"}
+  ],
+  "assumptions": [
+    {
+      "aid": "a01",
+      "assumption": "训练分布与部署分布一致",
+      "accepted_by": "工程惯例默认接受",
+      "evidence_never_tested": "未做分布漂移检验",
+      "related_to_main": true,
+      "category": "distributional",
+      "polarity": "affirm",
+      "subject": "训练与部署分布",
+      "attribute": "一致性",
+      "test_proposal": "对两组样本做分布漂移检验并报告统计量",
+      "source": {"doc_id": "D1", "page": 3, "paragraph": 2, "quote": "我们默认假设训练分布与部署分布一致"}
+    },
+    {
+      "aid": "a02",
+      "assumption": "标注者理解一致",
+      "accepted_by": "标注团队默认接受",
+      "evidence_never_tested": "未计算标注者间一致性",
+      "related_to_main": true,
+      "category": "measurement",
+      "polarity": "affirm",
+      "subject": "标注者判断",
+      "attribute": "一致性",
+      "test_proposal": "抽样重标并计算标注者间一致性系数",
+      "source": {"doc_id": "D1", "page": 5, "paragraph": 1, "quote": "标注者理解一致是默认前提"}
+    },
+    {
+      "aid": "a03",
+      "assumption": "基线实现达到论文报告水平",
+      "accepted_by": "复现工作默认接受",
+      "evidence_never_tested": "未独立验证基线超参",
+      "related_to_main": true,
+      "category": "methodological",
+      "polarity": "affirm",
+      "subject": "基线实现",
+      "attribute": "达到报告水平",
+      "test_proposal": "独立复跑基线并逐项核对超参数与实现版本",
+      "source": {"doc_id": "D2", "page": 2, "paragraph": 3, "quote": "默认认为基线实现达到论文报告水平"}
+    },
+    {
+      "aid": "a04",
+      "assumption": "样本之间相互独立",
+      "accepted_by": "建模惯例默认接受",
+      "evidence_never_tested": "未做相关性诊断",
+      "related_to_main": true,
+      "category": "independence",
+      "polarity": "affirm",
+      "subject": "样本关系",
+      "attribute": "独立性",
+      "test_proposal": "计算组内相关并比较独立与簇稳健方差估计",
+      "source": {"doc_id": "D2", "page": 4, "paragraph": 1, "quote": "假定样本之间相互独立"}
+    },
+    {
+      "aid": "a05",
+      "assumption": "样本之间存在相关",
+      "accepted_by": "稳健估计工作默认接受",
+      "evidence_never_tested": "未做独立性诊断",
+      "related_to_main": true,
+      "category": "independence",
+      "polarity": "negate",
+      "subject": "样本关系",
+      "attribute": "相关性",
+      "test_proposal": "估计组内相关系数并给出相关性结构",
+      "source": {"doc_id": "D2", "page": 4, "paragraph": 2, "quote": "默认样本之间存在相关"}
+    },
+    {
+      "aid": "a06",
+      "assumption": "缺失数据可忽略",
+      "accepted_by": "数据整理流程默认接受",
+      "evidence_never_tested": "未报告缺失比例",
+      "related_to_main": true,
+      "category": "missing_data",
+      "polarity": "affirm",
+      "subject": "缺失数据",
+      "attribute": "可忽略性",
+      "test_proposal": "报告缺失比例并比较完整案例与插补结果"
+    },
+    {
+      "aid": "a07",
+      "assumption": "时间窗口内概念不漂移",
+      "accepted_by": "纵向合并默认接受",
+      "evidence_never_tested": "未做跨期稳定性检验",
+      "related_to_main": true,
+      "category": "temporal",
+      "polarity": "affirm",
+      "subject": "时间窗口",
+      "attribute": "概念稳定性",
+      "test_proposal": "分年份估计核心量并检验跨期差异",
+      "source": {"doc_id": "D3", "page": 1, "paragraph": 1, "quote": "默认时间窗口内概念不漂移"}
+    },
+    {
+      "aid": "a08",
+      "assumption": "效应在子群间同质",
+      "accepted_by": "汇总分析默认接受",
+      "evidence_never_tested": "未做异质性检验",
+      "related_to_main": true,
+      "category": "generalization",
+      "polarity": "affirm",
+      "subject": "子群效应",
+      "attribute": "同质性",
+      "test_proposal": "按子群分层估计并做异质性检验",
+      "source": {"doc_id": "D3", "page": 6, "paragraph": 2, "quote": "默认效应在子群间同质"}
+    }
+  ]
+}

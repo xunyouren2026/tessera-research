@@ -1,0 +1,93 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "version_tag": "v0.1-experiment",
+  "primary_seed": 20261115,
+  "random_seeds": {
+    "global": 20261115,
+    "python_random": 20261115,
+    "numpy": 42,
+    "dataloader": 7,
+    "bootstrap": 2026
+  },
+  "seed_source": "declared_by_researcher_in_input",
+  "key_modules": [
+    "numpy",
+    "pip",
+    "setuptools",
+    "wheel",
+    "requests",
+    "sympy",
+    "jsonschema",
+    "PyYAML",
+    "scipy",
+    "pandas",
+    "typing_extensions"
+  ],
+  "stdlib_probe": [
+    "sys",
+    "os",
+    "platform",
+    "hashlib",
+    "json",
+    "importlib.metadata",
+    "ctypes",
+    "shutil",
+    "struct",
+    "unicodedata"
+  ],
+  "env_whitelist": [
+    "PYTHONHASHSEED",
+    "OMP_NUM_THREADS",
+    "MKL_NUM_THREADS",
+    "OPENBLAS_NUM_THREADS",
+    "NUMEXPR_NUM_THREADS",
+    "CUDA_VISIBLE_DEVICES",
+    "PYTHONPATH",
+    "VIRTUAL_ENV",
+    "CONDA_DEFAULT_ENV",
+    "LANG",
+    "LC_ALL",
+    "TZ",
+    "PYTHONIOENCODING",
+    "RESEARCH_SEED"
+  ],
+  "secret_env_names": [
+    "OPENAI_API_KEY",
+    "HF_TOKEN",
+    "AWS_SECRET_ACCESS_KEY",
+    "GITHUB_TOKEN",
+    "ANTHROPIC_API_KEY",
+    "DATABASE_PASSWORD",
+    "API_SECRET"
+  ],
+  "files_to_hash": [
+    {"path": "research_agent/core.py", "role": "code"},
+    {"path": "research_agent/spec.py", "role": "code"},
+    {"path": "research_agent/io.py", "role": "code"},
+    {"path": "research_agent/registry.py", "role": "code"},
+    {"path": "research_agent/verification.py", "role": "code"},
+    {"path": "steps_data.py", "role": "data"},
+    {"path": "053_environment_snapshot/SKILL.md", "role": "config"},
+    {"path": "tests/check_step.py", "role": "code"},
+    {"path": "selftest_inputs/053_input.json", "role": "config"}
+  ],
+  "result_references": [
+    {
+      "path": "selftest_inputs/053_result_reference.json",
+      "declares_snapshot_id": "esnap-febc65ba5f0af5964de516fe",
+      "declares_version_tag": "v0.1-experiment",
+      "snapshot_id_field": "environment_snapshot_id",
+      "version_tag_field": "version_tag",
+      "artifact_role": "result_declaration"
+    }
+  ],
+  "methodology": {
+    "chunk_size_bytes": 131072,
+    "env_value_max_chars": 256,
+    "min_file_digests": 1,
+    "min_result_references": 1,
+    "upstream_step": 52,
+    "fingerprint_algorithm": "sha256_of_canonical_json"
+  }
+}

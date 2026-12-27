@@ -1,0 +1,98 @@
+{
+  "case": {
+    "adjudicator": "第二标注员（资深，具材料失效分析背景）主持裁决；两人仍无法达成一致时提交研究者（research_agent 代执行，非导师本人）做自审裁决，不冒充真实导师或伦理审批。",
+    "archive_ref": "分歧案例写入 031_ambiguity_cases.json，关联当次协议指纹并标注裁决人、裁决依据与最终标签；示例来源一律为 protocol-illustrative / 031-EX-xx，不引用文献页码或实验记录定位。",
+    "basis": [
+      "标签定义（T01-T04）",
+      "边界规则 B01-B12 与面积口径（60% 主导阈值、40%-60% 混合带）",
+      "教学正反例对照（031-EX-01 至 031-EX-16，illustrative design examples，非真实数据）",
+      "届时真实试片的断口显微图像与能谱原始记录（按 DS01 试片编号归档，本手册不含此类真实记录）",
+      "上一轮分歧裁决记录（031_ambiguity_cases.json 按协议指纹归档）"
+    ],
+    "case_id": "AMB-031-001",
+    "created_at": "2026-12-27T04:37:20+00:00",
+    "current_state": "archived",
+    "evidence_ref": "分歧案例写入 031_ambiguity_cases.json，关联当次协议指纹并标注裁决人、裁决依据与最终标签；示例来源一律为 protocol-illustrative / 031-EX-xx，不引用文献页码或实验记录定位。",
+    "history": [
+      {
+        "actor": "标注者",
+        "basis": [],
+        "evidence_ref": "",
+        "from": "detected",
+        "to": "clarifying",
+        "ts": "2026-12-27T04:37:20+00:00"
+      },
+      {
+        "actor": "第二标注员（资深，具材料失效分析背景）主持裁决；两人仍无法达成一致时提交研究者（research_agent 代执行，非导师本人）做自审裁决，不冒充真实导师或伦理审批。",
+        "basis": [
+          "标签定义（T01-T04）",
+          "边界规则 B01-B12 与面积口径（60% 主导阈值、40%-60% 混合带）",
+          "教学正反例对照（031-EX-01 至 031-EX-16，illustrative design examples，非真实数据）",
+          "届时真实试片的断口显微图像与能谱原始记录（按 DS01 试片编号归档，本手册不含此类真实记录）",
+          "上一轮分歧裁决记录（031_ambiguity_cases.json 按协议指纹归档）"
+        ],
+        "evidence_ref": "",
+        "from": "clarifying",
+        "to": "adjudicating",
+        "ts": "2026-12-27T04:37:20+00:00"
+      },
+      {
+        "actor": "第二标注员（资深，具材料失效分析背景）主持裁决；两人仍无法达成一致时提交研究者（research_agent 代执行，非导师本人）做自审裁决，不冒充真实导师或伦理审批。",
+        "basis": [],
+        "evidence_ref": "分歧案例写入 031_ambiguity_cases.json，关联当次协议指纹并标注裁决人、裁决依据与最终标签；示例来源一律为 protocol-illustrative / 031-EX-xx，不引用文献页码或实验记录定位。",
+        "from": "adjudicating",
+        "to": "archived",
+        "ts": "2026-12-27T04:37:20+00:00"
+      }
+    ],
+    "terminal_state": "archived",
+    "trigger": "两名标注者对同一试片的断口主类判断不一致（如内聚 vs 混合）"
+  },
+  "state_graph": {
+    "adjudicating": [
+      "archived",
+      "clarifying"
+    ],
+    "archived": [],
+    "clarifying": [
+      "adjudicating",
+      "detected"
+    ],
+    "detected": [
+      "clarifying"
+    ]
+  },
+  "terminal_rejected": true,
+  "transitions": [
+    {
+      "actor": "标注者",
+      "basis": [],
+      "evidence_ref": "",
+      "from": "detected",
+      "to": "clarifying",
+      "ts": "2026-12-27T04:37:20+00:00"
+    },
+    {
+      "actor": "第二标注员（资深，具材料失效分析背景）主持裁决；两人仍无法达成一致时提交研究者（research_agent 代执行，非导师本人）做自审裁决，不冒充真实导师或伦理审批。",
+      "basis": [
+        "标签定义（T01-T04）",
+        "边界规则 B01-B12 与面积口径（60% 主导阈值、40%-60% 混合带）",
+        "教学正反例对照（031-EX-01 至 031-EX-16，illustrative design examples，非真实数据）",
+        "届时真实试片的断口显微图像与能谱原始记录（按 DS01 试片编号归档，本手册不含此类真实记录）",
+        "上一轮分歧裁决记录（031_ambiguity_cases.json 按协议指纹归档）"
+      ],
+      "evidence_ref": "",
+      "from": "clarifying",
+      "to": "adjudicating",
+      "ts": "2026-12-27T04:37:20+00:00"
+    },
+    {
+      "actor": "第二标注员（资深，具材料失效分析背景）主持裁决；两人仍无法达成一致时提交研究者（research_agent 代执行，非导师本人）做自审裁决，不冒充真实导师或伦理审批。",
+      "basis": [],
+      "evidence_ref": "分歧案例写入 031_ambiguity_cases.json，关联当次协议指纹并标注裁决人、裁决依据与最终标签；示例来源一律为 protocol-illustrative / 031-EX-xx，不引用文献页码或实验记录定位。",
+      "from": "adjudicating",
+      "to": "archived",
+      "ts": "2026-12-27T04:37:20+00:00"
+    }
+  ]
+}

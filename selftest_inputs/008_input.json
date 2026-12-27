@@ -1,0 +1,109 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可验证流程研究（可行性评估自检材料）",
+  "reference_date": "2026-11-15",
+  "upstream_bindings": ["006_research_question", "007_hypotheses"],
+  "score_thresholds": {"medium": 0.55, "high": 0.75},
+  "risk_thresholds": {"medium": 6, "high": 10, "critical": 15},
+  "sensitivity_delta": 0.05,
+  "dimensions": {
+    "data": {
+      "weight": 0.30,
+      "indicators": [
+        {"key": "sample_availability", "label": "可获取样本量", "raw_value": 1200, "benchmark": 1000, "higher_is_better": true, "method": "benchmark", "weight": 0.40},
+        {"key": "label_coverage", "label": "标注覆盖率", "raw_value": 0.82, "benchmark": 0.90, "higher_is_better": true, "method": "benchmark", "weight": 0.35},
+        {"key": "missing_rate", "label": "字段缺失率", "raw_value": 0.07, "benchmark": 0.10, "higher_is_better": false, "method": "benchmark", "weight": 0.25}
+      ]
+    },
+    "compute": {
+      "weight": 0.25,
+      "indicators": [
+        {"key": "gpu_hours_available", "label": "可用 GPU 小时", "raw_value": 480, "benchmark": 500, "higher_is_better": true, "method": "benchmark", "weight": 0.50},
+        {"key": "throughput_piecewise", "label": "吞吐分段评分", "raw_value": 60, "benchmark": 0, "higher_is_better": true, "method": "piecewise", "breakpoints": [0, 30, 60, 100], "piecewise_scores": [0.2, 0.5, 0.8, 1.0], "weight": 0.30},
+        {"key": "utilization_logistic", "label": "利用率逻辑评分", "raw_value": 0.5, "benchmark": 0, "higher_is_better": true, "method": "logistic", "midpoint": 0.5, "steepness": 4.0, "weight": 0.20}
+      ]
+    },
+    "time": {
+      "weight": 0.20,
+      "indicators": [
+        {"key": "schedule_slack", "label": "进度缓冲比例", "raw_value": 0.75, "benchmark": 1.0, "higher_is_better": true, "method": "benchmark", "weight": 0.50},
+        {"key": "milestone_on_time", "label": "里程碑按期率", "raw_value": 0.90, "benchmark": 0.95, "higher_is_better": true, "method": "benchmark", "weight": 0.50}
+      ]
+    },
+    "ethics": {
+      "weight": 0.25,
+      "indicators": [
+        {"key": "consent_coverage", "label": "知情同意覆盖率", "raw_value": 0.95, "benchmark": 1.0, "higher_is_better": true, "method": "benchmark", "weight": 0.40},
+        {"key": "deid_ratio", "label": "去标识化比例", "raw_value": 0.88, "benchmark": 0.95, "higher_is_better": true, "method": "benchmark", "weight": 0.30},
+        {"key": "review_cycle_days", "label": "伦理审查周期天数", "raw_value": 20, "benchmark": 14, "higher_is_better": false, "method": "benchmark", "weight": 0.30}
+      ]
+    }
+  },
+  "risks": [
+    {"risk_id": "RK1", "description": "人工标注样本招募不足导致评测集规模低于功效需求", "dimension": "data", "likelihood": 4, "impact": 4, "alternative_ids": ["AL1", "AL2"]},
+    {"risk_id": "RK2", "description": "敏感个人信息处理触发额外合规审查，可能延期", "dimension": "ethics", "likelihood": 3, "impact": 5, "alternative_ids": ["AL3"]},
+    {"risk_id": "RK3", "description": "检索库版本漂移造成前后实验结果不可比", "dimension": "data", "likelihood": 3, "impact": 3, "alternative_ids": ["AL4"]},
+    {"risk_id": "RK4", "description": "GPU 资源被并行任务挤占导致训练窗口收缩", "dimension": "compute", "likelihood": 2, "impact": 5, "alternative_ids": ["AL5"]},
+    {"risk_id": "RK5", "description": "预实验失败点记录不完整", "dimension": "time", "likelihood": 2, "impact": 2, "alternative_ids": []},
+    {"risk_id": "RK6", "description": "双标注员一致性低于预期", "dimension": "data", "likelihood": 4, "impact": 2, "alternative_ids": ["AL6"]}
+  ],
+  "alternatives": [
+    {"alternative_id": "AL1", "risk_id": "RK1", "description": "改用分层抽样并引入主动学习优先标注高信息样本", "likelihood_reduction": 0.60, "impact_reduction": 0.50, "note": "降低招募规模需求与影响"},
+    {"alternative_id": "AL2", "risk_id": "RK1", "description": "与协作方共享去标识化后的公开评测子集", "likelihood_reduction": 0.40, "impact_reduction": 0.30, "note": "作为二级补充路径"},
+    {"alternative_id": "AL3", "risk_id": "RK2", "description": "提前提交伦理审查并采用数据最小化与本地化处理", "likelihood_reduction": 0.50, "impact_reduction": 0.60, "note": "缩短审查周期"},
+    {"alternative_id": "AL4", "risk_id": "RK3", "description": "冻结检索库快照并记录内容哈希", "likelihood_reduction": 0.50, "impact_reduction": 0.50, "note": "消除版本漂移"},
+    {"alternative_id": "AL5", "risk_id": "RK4", "description": "切换为小批量梯度累积并预约低峰算力窗口", "likelihood_reduction": 0.50, "impact_reduction": 0.50, "note": "降低算力峰值需求"},
+    {"alternative_id": "AL6", "risk_id": "RK6", "description": "增加第三标注员仲裁并修订标注手册", "likelihood_reduction": 0.40, "impact_reduction": 0.40, "note": "提升一致性"}
+  ],
+  "ethics_flags": {
+    "involves_human_subjects": true,
+    "human_participants": true,
+    "patient_data": false,
+    "involves_animals": false,
+    "animal_model": false,
+    "sensitive_personal_data": true,
+    "pii": true,
+    "phi": false,
+    "health_data": false,
+    "medical_records": false,
+    "minors": false,
+    "vulnerable_group": false,
+    "genetic_data": false,
+    "biometric_data": false,
+    "cross_border_transfer": true,
+    "third_country_transfer": false,
+    "secondary_use": false,
+    "consent_waiver": false,
+    "privacy_sensitive": true,
+    "public_release": false
+  },
+  "compliance_evidence": {
+    "C01-IRB": "irb/approval-2026-0417",
+    "C01-CONSENT": "docs/consent-form-v3",
+    "C01-WITHDRAW": "sop/withdrawal-v1",
+    "C01-DEID": "notes/deidentification-v2",
+    "C03-MINIMIZE": "docs/data-minimization-v1",
+    "C03-ENCRYPT": "infra/encryption-at-rest",
+    "C03-ACCESS": "iam/access-control-matrix",
+    "C03-RETENTION": "policy/retention-v1",
+    "C07-TIA": "legal/transfer-impact-v1",
+    "C07-LOCAL": "infra/data-localization-v1",
+    "C07-CONTRACT": "legal/scc-v2",
+    "C09-NOTICE": "docs/privacy-notice-v2",
+    "C09-DPIA": "legal/dpia-2026-02",
+    "C09-AUDIT": "audit/log-review-v1"
+  },
+  "resources": {
+    "capacities": {"gpu_hours": 480.0, "person_months": 12.0, "budget_k": 60.0, "storage_tb": 8.0},
+    "tasks": [
+      {"task_id": "T1", "label": "主实验全量训练", "value": 50, "consumption": {"gpu_hours": 120, "person_months": 3, "budget_k": 15, "storage_tb": 2}},
+      {"task_id": "T2", "label": "基线系统复现", "value": 45, "consumption": {"gpu_hours": 100, "person_months": 2, "budget_k": 12, "storage_tb": 1}},
+      {"task_id": "T3", "label": "消融实验组", "value": 40, "consumption": {"gpu_hours": 80, "person_months": 4, "budget_k": 10, "storage_tb": 2}},
+      {"task_id": "T4", "label": "扩展数据集评测", "value": 35, "consumption": {"gpu_hours": 150, "person_months": 3, "budget_k": 18, "storage_tb": 3}},
+      {"task_id": "T5", "label": "敏感性分析", "value": 30, "consumption": {"gpu_hours": 60, "person_months": 2, "budget_k": 8, "storage_tb": 1}},
+      {"task_id": "T6", "label": "失败案例库构建", "value": 25, "consumption": {"gpu_hours": 90, "person_months": 2, "budget_k": 9, "storage_tb": 1}},
+      {"task_id": "T7", "label": "环境快照与备份", "value": 20, "consumption": {"gpu_hours": 40, "person_months": 1, "budget_k": 5, "storage_tb": 1}}
+    ]
+  }
+}

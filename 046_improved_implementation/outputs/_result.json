@@ -1,0 +1,259 @@
+{
+  "acceptance_criteria": "差异点逐条列出并对应研究问题；不允许未声明的额外改进混入",
+  "artifacts": [
+    "046_improved/046_coverage.json",
+    "046_improved/046_determinism.json",
+    "046_improved/046_differences.json",
+    "046_improved/046_differences.md",
+    "046_improved/046_independence.json",
+    "046_improved/046_recompute.json",
+    "046_improved/046_undeclared_detection.json",
+    "046_improved/_index.json",
+    "046_improved/improved_model.json",
+    "046_improved/improved_params.json",
+    "046_improved/improved_predictions.csv",
+    "046_improved/improved_predictions.json",
+    "046_improved/improved_predictions.jsonl",
+    "046_improved/improved_predictions.md",
+    "046_improved/improved_program.py",
+    "046_improved/improved_readme.md",
+    "046_improved/improved_samples.json",
+    "046_improved/improved_version_fingerprint.json",
+    "046_report.md",
+    "046_self_test.json",
+    "046_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "目录型产物 046_improved 存在=True",
+      "evidence": "046_improved",
+      "name": "improved_dir_is_directory",
+      "passed": true
+    },
+    {
+      "detail": "目录内真实文件数 18（要求 >= 3）",
+      "evidence": "046_improved/_index.json",
+      "name": "improved_dir_has_multiple_real_files",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 登记 17 个，目录实际 17 个",
+      "evidence": "046_improved/_index.json",
+      "name": "index_lists_every_file",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 中每个 SHA-256 均可由真实文件重算复现",
+      "evidence": "046_improved/_index.json",
+      "name": "index_sha256_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "逐条预测记录 20 条 / 输入样本 20 条",
+      "evidence": "046_improved/improved_predictions.json",
+      "name": "two_phase_records_match_input",
+      "passed": true
+    },
+    {
+      "detail": "每条预测均可从落盘 model.json 独立复算得到一致结果",
+      "evidence": "046_improved/046_recompute.json",
+      "name": "records_recomputed_from_model",
+      "passed": true
+    },
+    {
+      "detail": "全部逐条置信分数落在 [0,1]",
+      "evidence": "046_improved/improved_predictions.json",
+      "name": "scores_within_unit_interval",
+      "passed": true
+    },
+    {
+      "detail": "置信分数不同取值数 7（证明真实计算）",
+      "evidence": "046_improved/improved_predictions.json",
+      "name": "confidence_has_real_variation",
+      "passed": true
+    },
+    {
+      "detail": "声明差异 4 条，研究问题 4 条，绑定完整=True",
+      "evidence": "046_improved/046_differences.json",
+      "name": "differences_bound_to_real_questions",
+      "passed": true
+    },
+    {
+      "detail": "每条声明差异的 before/after 与程序化参数 diff 一致",
+      "evidence": "046_improved/046_differences.json",
+      "name": "declared_before_after_matches_param_diff",
+      "passed": true
+    },
+    {
+      "detail": "实际差异集合全部落在声明集合内，未声明改进被显式拦截机制覆盖",
+      "evidence": "046_improved/046_undeclared_detection.json",
+      "name": "no_undeclared_improvement",
+      "passed": true
+    },
+    {
+      "detail": "未声明改进检测报告状态为无未声明改进（负例在自测中验证拦截）",
+      "evidence": "046_improved/046_undeclared_detection.json",
+      "name": "undeclared_detector_is_real",
+      "passed": true
+    },
+    {
+      "detail": "无悬空研究问题 ID、无前后 diff 不符、无多声明",
+      "evidence": "046_improved/046_differences.json",
+      "name": "no_orphan_or_mismatch_differences",
+      "passed": true
+    },
+    {
+      "detail": "参数 diff 恰好产生 D1-D4 四个差异",
+      "evidence": "046_improved/046_differences.json",
+      "name": "param_diff_has_four_declared_fields",
+      "passed": true
+    },
+    {
+      "detail": "代码路径 diff 文本非空，新增顶层函数 9 个",
+      "evidence": "046_improved/046_differences.md",
+      "name": "code_path_diff_is_real",
+      "passed": true
+    },
+    {
+      "detail": "覆盖度 1.0 且声明数 = 实际数 = 覆盖数（守恒）",
+      "evidence": "046_improved/046_coverage.json",
+      "name": "difference_coverage_and_conservation",
+      "passed": true
+    },
+    {
+      "detail": "内部算法两次与脚本两次运行均字节一致",
+      "evidence": "046_improved/046_determinism.json",
+      "name": "determinism_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "独立脚本 --verify 复现 predictions SHA-256",
+      "evidence": "046_improved/046_determinism.json",
+      "name": "verify_reproduces_prediction_hash",
+      "passed": true
+    },
+    {
+      "detail": "044 产物存在则文件哈希/模块依赖零交叉；缺失则如实记录",
+      "evidence": "046_improved/046_independence.json",
+      "name": "baseline_zero_shared_code",
+      "passed": true
+    },
+    {
+      "detail": "改进程序仅依赖标准库、不引用 044 基线模块",
+      "evidence": "046_improved/046_independence.json",
+      "name": "program_imports_stdlib_only",
+      "passed": true
+    },
+    {
+      "detail": "json / csv / jsonl / md 四种格式产物齐备",
+      "evidence": "046_improved/improved_predictions.json",
+      "name": "standalone_program_produced_all_formats",
+      "passed": true
+    },
+    {
+      "detail": "CSV 20 行 / JSONL 20 行 / 记录 20 条",
+      "evidence": "046_improved/improved_predictions.csv",
+      "name": "multi_format_row_counts_match",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 92/92 通过",
+      "evidence": "046_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "差异记录 dataclass JSON 往返一致",
+      "evidence": "046_improved/046_differences.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "报告逐条渲染全部差异 ID 与其研究问题 ID",
+      "evidence": "046_report.md",
+      "name": "report_renders_all_differences",
+      "passed": true
+    },
+    {
+      "detail": "主产物 046_improved 存在",
+      "evidence": "046_improved_implementation/outputs/046_improved",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 18",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 21 个，实际存在 21 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 25 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:54+00:00",
+  "metrics": {
+    "baseline_available": true,
+    "conservation_ok": true,
+    "correct_rate": 0.9,
+    "coverage_ratio": 1.0,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "046_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/046_input.json",
+        "rows": 1,
+        "sha256": "92bcf475d085d2ded3ece6befb334359e976bc4e651f7150e456f3892d49cef2"
+      }
+    ],
+    "determinism_byte_identical": true,
+    "determinism_sha256": "373a7568be9e52726b32d6e74205e34f0c221861db5649acad111e16426377d4",
+    "independence_status": "checked_zero_overlap",
+    "index_file_count": 17,
+    "mode": "real",
+    "n_actual_differences": 4,
+    "n_correct": 18,
+    "n_declared_differences": 4,
+    "n_research_questions": 4,
+    "n_samples": 20,
+    "n_test": 7,
+    "n_train": 13,
+    "recompute_all_match": true,
+    "self_test_passed": 92,
+    "self_test_total": 92,
+    "shared_hash_count": 0,
+    "undeclared_count": 0,
+    "undeclared_status": "no_undeclared_improvement"
+  },
+  "mode": "real",
+  "note": "改进算法在 046_improved/ 内由独立入口脚本真实两阶段拟合与逐条预测；差异点逐条绑定研究问题，未声明改进由程序化参数/代码路径 diff 显式拦截；与 044 基线文件哈希及模块依赖零交叉（缺失如实记录），确定性重跑字节一致。",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "improved_implementation",
+  "started_at": "2026-12-27T04:37:51+00:00",
+  "step": 46
+}

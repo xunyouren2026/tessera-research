@@ -1,0 +1,173 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 4,
+    "slug": "deep_read_matrix",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "四列内容、页码、引句与原文摘录均来自输入材料；程序只做规范化、可追溯性校验、一致性检查与显式缺失标记，不代写研究内容",
+    "artifacts": [
+      "004_read_matrix.csv",
+      "004_read_matrix.json",
+      "004_traceability.json",
+      "004_missing.json",
+      "004_consistency.json",
+      "004_stats.json",
+      "004_verification.json",
+      "004_self_test.json",
+      "004_read_matrix.md"
+    ],
+    "metrics": {
+      "total_papers": 12,
+      "row_count": 12,
+      "excluded_count": 0,
+      "four_column_complete_count": 12,
+      "limitation_verified_count": 12,
+      "error_flag_count": 0,
+      "trace_score_mean": 1.0,
+      "self_test_passed": 77,
+      "self_test_total": 77,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "004_input",
+          "path": "inputs/004_input.json",
+          "rows": 1,
+          "sha256": "4e3a9630c4b1a3652bab484b73b9eb08a39a75c19f60a58430bd7f7148bdcc41",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "matrix_row_count_ge_min",
+        "passed": true,
+        "detail": "主矩阵 CSV 行数 12，要求 [10,15]",
+        "evidence": "004_read_matrix.csv"
+      },
+      {
+        "name": "four_columns_all_nonempty",
+        "passed": true,
+        "detail": "四列均非空且非占位标记的行 12/12",
+        "evidence": "004_read_matrix.csv"
+      },
+      {
+        "name": "limitation_source_bound_for_all",
+        "passed": true,
+        "detail": "局限来源绑定通过 12/12 行",
+        "evidence": "004_read_matrix.csv"
+      },
+      {
+        "name": "quote_traceable_to_excerpt",
+        "passed": true,
+        "detail": "引句可逐字定位且五组件齐全 12/12 行",
+        "evidence": "004_traceability.json"
+      },
+      {
+        "name": "page_format_valid",
+        "passed": true,
+        "detail": "页码解析失败 0 行",
+        "evidence": "004_read_matrix.csv"
+      },
+      {
+        "name": "literature_ids_normalized_and_unique",
+        "passed": true,
+        "detail": "规范化标识 12/12 唯一",
+        "evidence": "004_read_matrix.csv"
+      },
+      {
+        "name": "no_error_consistency_flags",
+        "passed": true,
+        "detail": "error 级一致性标记 0 条",
+        "evidence": "004_consistency.json"
+      },
+      {
+        "name": "csv_row_count_matches_stats",
+        "passed": true,
+        "detail": "CSV 行数 12，统计记录 12",
+        "evidence": "004_stats.json"
+      },
+      {
+        "name": "excluded_rows_explicitly_documented",
+        "passed": true,
+        "detail": "总论文 12 = 合格 12 + 排除 0；全部排除记录带原因与显式标记",
+        "evidence": "004_missing.json"
+      },
+      {
+        "name": "limitation_quote_overlap_nonnegative",
+        "passed": true,
+        "detail": "局限与原文引句的词元重合度均达到参考下限",
+        "evidence": "004_traceability.json"
+      },
+      {
+        "name": "trace_score_bounded_and_mean_recomputable",
+        "passed": true,
+        "detail": "绑定分均值复算 1.0，产物 1.0",
+        "evidence": "004_stats.json"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 反序列化后与写入内容逐字段一致",
+        "evidence": "004_read_matrix.json"
+      },
+      {
+        "name": "no_blocking_schema_errors",
+        "passed": true,
+        "detail": "schema 错误 0 条",
+        "evidence": "004_verification.json"
+      },
+      {
+        "name": "markdown_contains_all_rows_and_criterion",
+        "passed": true,
+        "detail": "Markdown 报告含全部编号、数据来源与原始验收标准",
+        "evidence": "004_read_matrix.md"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 77/77 通过",
+        "evidence": "004_self_test.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 004_read_matrix.csv 存在",
+        "evidence": "004_deep_read_matrix/outputs/004_read_matrix.csv"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 9 个，实际存在 9 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 15 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:08:47+00:00",
+    "finished_at": "2026-11-17T06:08:48+00:00",
+    "mode": "real"
+  }
+}

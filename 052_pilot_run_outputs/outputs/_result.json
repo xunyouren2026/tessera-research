@@ -1,0 +1,277 @@
+{
+  "acceptance_criteria": "同评估集同环境；原始输出不筛选不修饰；含运行元数据",
+  "artifacts": [
+    "052_run_outputs/README.md",
+    "052_run_outputs/determinism_report.json",
+    "052_run_outputs/environment.json",
+    "052_run_outputs/raw_outputs.csv",
+    "052_run_outputs/raw_outputs.json",
+    "052_run_outputs/raw_outputs.jsonl",
+    "052_run_outputs/report.txt",
+    "052_run_outputs/run_metadata.json",
+    "052_run_outputs/_index.json",
+    "052_self_test.json",
+    "052_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "系统 baseline: 输入 12 / 落盘 12 条",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "conservation_baseline",
+      "passed": true
+    },
+    {
+      "detail": "系统 improved: 输入 12 / 落盘 12 条",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "conservation_improved",
+      "passed": true
+    },
+    {
+      "detail": "raw_outputs.jsonl 24 行 / 应 24 条",
+      "evidence": "052_run_outputs/raw_outputs.jsonl",
+      "name": "jsonl_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "raw_outputs.csv 24 行 / 应 24 条",
+      "evidence": "052_run_outputs/raw_outputs.csv",
+      "name": "csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "raw_outputs.json 24 条 / 应 24 条",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "json_record_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "两次运行评估集指纹均等于 1bf965a7b2bae79f...",
+      "evidence": "052_run_outputs/determinism_report.json",
+      "name": "same_eval_set_fingerprint",
+      "passed": true
+    },
+    {
+      "detail": "两次运行环境指纹均等于 d42382c9146cc2c9...",
+      "evidence": "052_run_outputs/determinism_report.json",
+      "name": "same_environment_fingerprint",
+      "passed": true
+    },
+    {
+      "detail": "同评估集同环境校验：同评估集同环境，校验通过",
+      "evidence": "052_run_outputs/determinism_report.json",
+      "name": "common_basis_not_blocked",
+      "passed": true
+    },
+    {
+      "detail": "系统 baseline 两次运行哈希 d04b1c9ca8202499...",
+      "evidence": "052_run_outputs/determinism_report.json",
+      "name": "determinism_baseline_bytes_identical",
+      "passed": true
+    },
+    {
+      "detail": "系统 improved 两次运行哈希 de97cb25268e276e...",
+      "evidence": "052_run_outputs/determinism_report.json",
+      "name": "determinism_improved_bytes_identical",
+      "passed": true
+    },
+    {
+      "detail": "raw_outputs.json / JSONL / 直接重算三处内容哈希一致",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "content_hash_matches_direct_computation",
+      "passed": true
+    },
+    {
+      "detail": "系统 baseline 直接重算比对 12 条全部一致",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "no_tamper_baseline",
+      "passed": true
+    },
+    {
+      "detail": "系统 improved 直接重算比对 12 条全部一致",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "no_tamper_improved",
+      "passed": true
+    },
+    {
+      "detail": "非正常样本 6 条全部逐条保留且显式计数",
+      "evidence": "052_run_outputs/run_metadata.json",
+      "name": "failure_samples_explicitly_recorded",
+      "passed": true
+    },
+    {
+      "detail": "每系统均覆盖全部 12 个样本 ID",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "all_sample_ids_present",
+      "passed": true
+    },
+    {
+      "detail": "元数据含 Python/平台/种子/评估集 SHA/环境快照/源码指纹/时间戳/参数",
+      "evidence": "052_run_outputs/run_metadata.json",
+      "name": "run_metadata_complete",
+      "passed": true
+    },
+    {
+      "detail": "起 2026-12-27T04:27:24+00:00 / 止 2026-12-27T04:27:24+00:00",
+      "evidence": "052_run_outputs/run_metadata.json",
+      "name": "run_metadata_timestamps_ordered",
+      "passed": true
+    },
+    {
+      "detail": "环境快照引用 052_run_outputs/environment.json 与落盘文件哈希一致",
+      "evidence": "052_run_outputs/environment.json",
+      "name": "environment_snapshot_reference_valid",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 校验 8 个文件 SHA-256",
+      "evidence": "052_run_outputs/_index.json",
+      "name": "dir_index_sha256_valid",
+      "passed": true
+    },
+    {
+      "detail": "JSONL/JSON/CSV/Markdown/TXT 齐全，Markdown 回写指纹与验收标准",
+      "evidence": "052_run_outputs/README.md",
+      "name": "multi_format_artifacts_present",
+      "passed": true
+    },
+    {
+      "detail": "4 条异常/超时记录的原始输出为空且哈希完整",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "raw_output_unmodified_for_failure_samples",
+      "passed": true
+    },
+    {
+      "detail": "落盘记录通过 RawRecord.from_dict/to_dict 往返一致",
+      "evidence": "052_run_outputs/raw_outputs.json",
+      "name": "raw_record_roundtrip_consistent",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 116/116 通过",
+      "evidence": "052_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 052_run_outputs 存在",
+      "evidence": "052_pilot_run_outputs/outputs/052_run_outputs",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 9",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 4 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_044', 'UPSTREAM_STEP_046', 'UPSTREAM_STEP_051']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:24+00:00",
+  "metrics": {
+    "common_basis_blocked": false,
+    "conservation_all_ok": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "052_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/052_input.json",
+        "rows": 1,
+        "sha256": "c0c2eaa4867b95605715257147175a132b049ae23ebf47a91cdd1ccdf3c24e59"
+      },
+      {
+        "name": "upstream_051",
+        "origin": "UPSTREAM_STEP_051",
+        "path": "051_gold_standard/outputs/051_gold.json",
+        "rows": 1,
+        "sha256": "a45cb0b54f07c36d75a68784071d9a9978e8f6e444c70b2a68678955dfee984d"
+      },
+      {
+        "name": "upstream_044",
+        "origin": "UPSTREAM_STEP_044",
+        "path": "044_baseline_implementation/outputs/044_baseline",
+        "rows": 11,
+        "sha256": "fd7177d7219dce44cd427691ff0ef4aef6243b006f0cc37e70dae326f5aa8116"
+      },
+      {
+        "name": "upstream_046",
+        "origin": "UPSTREAM_STEP_046",
+        "path": "046_improved_implementation/outputs/046_improved",
+        "rows": 18,
+        "sha256": "72cb444cc908a45ca75aedc68ae553b7070e736ad45531d19d00459e5c54cb21"
+      }
+    ],
+    "determinism_all_identical": true,
+    "dir_file_count": 8,
+    "env_fingerprint": "d42382c9146cc2c9d17c11b6f4c65ed9196d0472610bdcf05f1af90172d7d056",
+    "eval_set_sha256": "1bf965a7b2bae79f9f810c8056cb27effe1707b98426d37a34b0e476e9a419b0",
+    "failure_samples_explicit_count": 6,
+    "mode": "selftest",
+    "near_duplicate_ids": 41,
+    "no_tamper_all_ok": true,
+    "records_per_system": 12,
+    "sample_count": 12,
+    "seed": 20261115,
+    "self_test_passed": 116,
+    "self_test_total": 116,
+    "source_sha256": "8dd17f9c440e1fd9990edc75995f533807277edefa3449712fe950fe2fab9165",
+    "status_counts": {
+      "baseline": {
+        "error": 1,
+        "failure": 1,
+        "low_score": 1,
+        "ok": 9
+      },
+      "improved": {
+        "error": 1,
+        "failure": 1,
+        "low_score": 1,
+        "ok": 9
+      }
+    },
+    "system_ids": [
+      "baseline",
+      "improved"
+    ],
+    "total_output_records": 24,
+    "upstream_044_available": true,
+    "upstream_044_file_count": 11,
+    "upstream_046_available": true,
+    "upstream_046_file_count": 18,
+    "upstream_051_available": true,
+    "upstream_051_file_count": 1
+  },
+  "mode": "selftest",
+  "note": "评估集、系统参数、环境配置、种子均来自输入材料；程序只做确定性逐条计算、原始输出登记、守恒/未修饰/确定性/同环境校验与运行元数据登记，不筛选不修饰不丢弃样本，不下科研结论",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "pilot_run_outputs",
+  "started_at": "2026-12-27T04:27:24+00:00",
+  "step": 52
+}

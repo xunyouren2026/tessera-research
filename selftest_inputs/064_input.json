@@ -1,0 +1,279 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 64,
+  "dataset_label": "记录完整性复核合成自检集",
+  "four_elements_note": "逐条结果记录必须同时具备输入标识/输出或结果/运行参数或种子/环境引用",
+  "field_map": {
+    "input_ref": "input_id",
+    "output_ref": "result_ref",
+    "run_param": "run_seed",
+    "env_ref": "env_id"
+  },
+  "registry_keys": {
+    "input_ref": "input_registry",
+    "env_ref": "env_registry"
+  },
+  "chain": {
+    "hash_field": "record_hash",
+    "prev_field": "prev_hash",
+    "genesis": "GENESIS"
+  },
+  "input_registry": [
+    {
+      "id": "IN-001",
+      "label": "基线样本 S001 输入快照",
+      "origin_step": "057"
+    },
+    {
+      "id": "IN-002",
+      "label": "基线样本 S002 输入快照",
+      "origin_step": "057"
+    },
+    {
+      "id": "IN-003",
+      "label": "基线样本 S003 输入快照",
+      "origin_step": "057"
+    },
+    {
+      "id": "IN-004",
+      "label": "基线样本 S004 输入快照",
+      "origin_step": "057"
+    },
+    {
+      "id": "IN-005",
+      "label": "改进样本 S005 输入快照",
+      "origin_step": "058"
+    },
+    {
+      "id": "IN-006",
+      "label": "改进样本 S006 输入快照",
+      "origin_step": "058"
+    },
+    {
+      "id": "IN-007",
+      "label": "改进样本 S007 输入快照",
+      "origin_step": "058"
+    },
+    {
+      "id": "IN-008",
+      "label": "改进样本 S008 输入快照",
+      "origin_step": "058"
+    }
+  ],
+  "env_registry": [
+    {
+      "id": "ENV-A",
+      "runtime": "Python 3.13.12",
+      "platform": "win32",
+      "image": "local-runtime-a",
+      "python_digest": "runtime-a-0001"
+    },
+    {
+      "id": "ENV-B",
+      "runtime": "Python 3.13.12",
+      "platform": "linux",
+      "image": "local-runtime-b",
+      "python_digest": "runtime-b-0002"
+    },
+    {
+      "id": "ENV-C",
+      "runtime": "Python 3.13.12",
+      "platform": "win32",
+      "image": "local-runtime-c",
+      "python_digest": "runtime-c-0003"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "R-001",
+      "input_id": "IN-001",
+      "result_ref": "OUT-001:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=1",
+      "env_id": "ENV-A",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "GENESIS",
+      "record_hash": "58cbe84c1ce5ebafd85534861627607fe6d1f5dc4408bf81df26614b380b95d0"
+    },
+    {
+      "record_id": "R-002",
+      "input_id": "IN-002",
+      "result_ref": "OUT-002:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=2",
+      "env_id": "ENV-B",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "58cbe84c1ce5ebafd85534861627607fe6d1f5dc4408bf81df26614b380b95d0",
+      "record_hash": "79157b4ec38d559e3917a521aa13df0f1567566eea9681e6c1c106d676c32b50"
+    },
+    {
+      "record_id": "R-003",
+      "input_id": "IN-003",
+      "result_ref": "OUT-003:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=3",
+      "env_id": "ENV-C",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "79157b4ec38d559e3917a521aa13df0f1567566eea9681e6c1c106d676c32b50",
+      "record_hash": "f4d2b5fba1991f5696281b3250862b38a7ef5ae0f4f7221ed8502bc068808aa6"
+    },
+    {
+      "record_id": "R-004",
+      "input_id": "IN-004",
+      "result_ref": "OUT-004:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=4",
+      "env_id": "ENV-A",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "f4d2b5fba1991f5696281b3250862b38a7ef5ae0f4f7221ed8502bc068808aa6",
+      "record_hash": "713a2e942be2742d86304c81107ea9946a651032dd0f137e89f6b5e277c229c6"
+    },
+    {
+      "record_id": "R-005",
+      "input_id": "IN-005",
+      "result_ref": "OUT-005:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=5",
+      "env_id": "ENV-B",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "713a2e942be2742d86304c81107ea9946a651032dd0f137e89f6b5e277c229c6",
+      "record_hash": "caedff3d1491695624829494627562961ce86e2e4df415ab7dfc1299a758f333"
+    },
+    {
+      "record_id": "R-006",
+      "input_id": "IN-006",
+      "result_ref": "OUT-006:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=6",
+      "env_id": "ENV-C",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "caedff3d1491695624829494627562961ce86e2e4df415ab7dfc1299a758f333",
+      "record_hash": "366de2c837ef0d3a673a33527d91ea8003aadfacacd63fae951d86e47485632e"
+    },
+    {
+      "record_id": "R-007",
+      "input_id": "IN-007",
+      "result_ref": "OUT-007:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=7",
+      "env_id": "ENV-A",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "366de2c837ef0d3a673a33527d91ea8003aadfacacd63fae951d86e47485632e",
+      "record_hash": "c986e2d29c5689d23ab279359245054aa2d2a38d840d46d7bf4bc121ea499e65"
+    },
+    {
+      "record_id": "R-008",
+      "input_id": "IN-008",
+      "result_ref": "OUT-008:primary",
+      "run_seed": "seed=20261115;mode=deterministic;rep=8",
+      "env_id": "ENV-B",
+      "note": "四要素齐全且登记引用合法的完整结果记录",
+      "prev_hash": "c986e2d29c5689d23ab279359245054aa2d2a38d840d46d7bf4bc121ea499e65",
+      "record_hash": "7a6224b718d539a429d4db651f9794228ba038c19ba2305f9ef30aa0071d3869"
+    },
+    {
+      "record_id": "R-101",
+      "input_id": "",
+      "result_ref": "OUT-101",
+      "run_seed": "seed=1",
+      "env_id": "ENV-A",
+      "note": "故意缺输入标识",
+      "prev_hash": "7a6224b718d539a429d4db651f9794228ba038c19ba2305f9ef30aa0071d3869",
+      "record_hash": "463c2bc8d9299b91b33997a5cf69995d1d4ab7456477148ef626758a1385ef10"
+    },
+    {
+      "record_id": "R-102",
+      "input_id": "IN-002",
+      "result_ref": "",
+      "run_seed": "seed=2",
+      "env_id": "ENV-B",
+      "note": "故意缺输出或结果",
+      "prev_hash": "463c2bc8d9299b91b33997a5cf69995d1d4ab7456477148ef626758a1385ef10",
+      "record_hash": "a2dd186dc08b9171d9118d83602336d5f95200f4c4197fd5e4fb1bd286dc5cd2"
+    },
+    {
+      "record_id": "R-103",
+      "input_id": "IN-003",
+      "result_ref": "OUT-103",
+      "run_seed": "",
+      "env_id": "ENV-C",
+      "note": "故意缺运行参数或种子",
+      "prev_hash": "a2dd186dc08b9171d9118d83602336d5f95200f4c4197fd5e4fb1bd286dc5cd2",
+      "record_hash": "8922cf8516dca92b00eeb57025269a162df872ad549e8a3469eb2c37591fd352"
+    },
+    {
+      "record_id": "R-104",
+      "input_id": "IN-004",
+      "result_ref": "OUT-104",
+      "run_seed": "seed=4",
+      "env_id": "",
+      "note": "故意缺环境引用",
+      "prev_hash": "8922cf8516dca92b00eeb57025269a162df872ad549e8a3469eb2c37591fd352",
+      "record_hash": "e918e0d89dc0c32b9b8228a1cc535b1bc29afeca3c83ab18687173c5d12a60f8"
+    },
+    {
+      "record_id": "R-105",
+      "input_id": "",
+      "result_ref": "OUT-105",
+      "run_seed": "",
+      "env_id": "ENV-A",
+      "note": "故意缺输入标识与运行参数",
+      "prev_hash": "e918e0d89dc0c32b9b8228a1cc535b1bc29afeca3c83ab18687173c5d12a60f8",
+      "record_hash": "b9c59e626785b2cd1cff569e6cf6f018be2142fd687c15b506bd11bd21689b3e"
+    },
+    {
+      "record_id": "R-106",
+      "input_id": "IN-006",
+      "result_ref": "",
+      "run_seed": "",
+      "env_id": "",
+      "note": "故意缺输出/运行参数/环境引用三项",
+      "prev_hash": "b9c59e626785b2cd1cff569e6cf6f018be2142fd687c15b506bd11bd21689b3e",
+      "record_hash": "abd4b2479aeb2be2e83124bf9eda456e2a8ae5b47d110581ecbda8b810dbf064"
+    },
+    {
+      "record_id": "R-107",
+      "input_id": "",
+      "result_ref": "",
+      "run_seed": "",
+      "env_id": "",
+      "note": "四要素全部缺失",
+      "prev_hash": "abd4b2479aeb2be2e83124bf9eda456e2a8ae5b47d110581ecbda8b810dbf064",
+      "record_hash": "3f3ae927ca96fd89e55101762bba73a7d52efe3560468f590deac05d8b67565a"
+    },
+    {
+      "record_id": "R-201",
+      "input_id": "IN-001",
+      "result_ref": "OUT-201",
+      "run_seed": "seed=201",
+      "env_id": "ENV-GHOST",
+      "note": "环境引用悬空（登记里不存在）",
+      "prev_hash": "3f3ae927ca96fd89e55101762bba73a7d52efe3560468f590deac05d8b67565a",
+      "record_hash": "63fc5f53b77150e907fced20344516fb5b732277a17e82a5203d27d8f562dd12"
+    },
+    {
+      "record_id": "R-202",
+      "input_id": "IN-GHOST",
+      "result_ref": "OUT-202",
+      "run_seed": "seed=202",
+      "env_id": "ENV-B",
+      "note": "输入 ID 交叉引用悬空（输入登记里不存在）",
+      "prev_hash": "63fc5f53b77150e907fced20344516fb5b732277a17e82a5203d27d8f562dd12",
+      "record_hash": "c3885306216188ee1fe19da6697f7c0343f73494f796f6c7f793a073ff3f7883"
+    },
+    {
+      "record_id": "R-301",
+      "input_id": "IN-001",
+      "result_ref": "OUT-301",
+      "run_seed": "seed=301",
+      "env_id": "ENV-A",
+      "note": "本条声明的记录哈希被篡改，重算不一致",
+      "prev_hash": "c3885306216188ee1fe19da6697f7c0343f73494f796f6c7f793a073ff3f7883",
+      "record_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "record_id": "R-302",
+      "input_id": "IN-002",
+      "result_ref": "OUT-302",
+      "run_seed": "seed=302",
+      "env_id": "ENV-B",
+      "note": "本条 prev_hash 被篡改，链连续性中断（置于链尾）",
+      "prev_hash": "deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+      "record_hash": "80c1dcd87fb26cfe0117e1f94ee994f91900a57fbb8b7ae8cd7f4e41bda39abd"
+    }
+  ]
+}

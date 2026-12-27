@@ -1,0 +1,127 @@
+{
+  "adversarial_hit_total": 0,
+  "all_artifacts_consistent": true,
+  "argument_entry_total": 4,
+  "argument_source_ratio": 1.0,
+  "artifact_count": 7,
+  "artifacts": [
+    {
+      "path": "095_final_audit.csv",
+      "sha256": "e550ade101a2b5d4665b1a3b81433e9860585d5a55af7cac44f2fc058163b1d8",
+      "size_bytes": 836
+    },
+    {
+      "path": "095_commitment_closure.csv",
+      "sha256": "eea883cfb30154176daf16ac970e8f19195d843518a4a545afe43ae273c28f21",
+      "size_bytes": 532
+    },
+    {
+      "path": "095_review_closure.csv",
+      "sha256": "cd3e0dd5408e6c511633301e1d35acb05e7fe44fa8427cedba25e4ad975adea0",
+      "size_bytes": 734
+    },
+    {
+      "path": "095_ledger.jsonl",
+      "sha256": "16d65eee9680c03263a4ae6152c378f86d00d94f1417b9ea7471b9a3d497b2e7",
+      "size_bytes": 2491
+    },
+    {
+      "path": "095_response_final.json",
+      "sha256": "9edcfbcbf795652c20480fa6db6aedfd0c0d832c6509b7dade8028c2f285d087",
+      "size_bytes": 27994
+    },
+    {
+      "path": "095_response_final.md",
+      "sha256": "2709ca2e60b19a14b1b2180dbaab982b4be830f40e6263459ef647b3283acf50",
+      "size_bytes": 12701
+    },
+    {
+      "path": "095_self_test.json",
+      "sha256": "88697022468760a63381e5c30290d2c05cc20fce48b20284d5c335f3ea4ef182",
+      "size_bytes": 38293
+    }
+  ],
+  "blocking_issue_total": 0,
+  "closed_total": 3,
+  "closure_ratio": 1.0,
+  "closure_tag": "COMMITMENT-CLOSURE: EVERY COMMITMENT MUST HAVE AN EXECUTION RECORD OR BE FLAGGED AS OPEN",
+  "commitment_total": 3,
+  "entry_total": 6,
+  "gate_all": true,
+  "gate_commitment": true,
+  "gate_provenance": true,
+  "gate_review": true,
+  "gate_tone": true,
+  "generated_at": "2026-12-27T04:27:36+00:00",
+  "no_fabrication_tag": "NO-FABRICATION: LETTER TEXT IS VERBATIM FROM THE ENTERED ENTRIES; THIS PROGRAM DOES NOT WRITE ACADEMIC CONTENT",
+  "note": "回复信终稿终检只做四道可复算的判定：语气零命中扫描与得分离散度、论证出处登记核对、承诺闭环（失败与未完成同样计为有记录）、导师审阅意见逐条闭环；终稿正文逐字来自录入条目，程序没有代写论证、没有替导师做审阅结论、没有伪造实验读数。",
+  "open_total": 0,
+  "provenance_tag": "PROVENANCE: EVERY ARGUMENT ENTRY MUST CITE A REGISTERED SOURCE",
+  "recomputed": {
+    "blocking_issue_total": 0,
+    "checks": [
+      {
+        "detail": "从产物读回的语气得分与重新计算一致",
+        "name": "tone_scores_match",
+        "ok": true
+      },
+      {
+        "detail": "承诺闭环状态与重新计算一致",
+        "name": "closure_states_match",
+        "ok": true
+      },
+      {
+        "detail": "复算承诺闭环率 1.0，产物记录 1.0",
+        "name": "closure_ratio_matches",
+        "ok": true
+      },
+      {
+        "detail": "复算审阅闭环率 1.0，产物记录 1.0",
+        "name": "review_closure_ratio_matches",
+        "ok": true
+      },
+      {
+        "detail": "台账 6 条，链头 4d748583e1dcff2d，一致=True",
+        "name": "ledger_recomputed",
+        "ok": true
+      },
+      {
+        "detail": "主产物含语气终检标记",
+        "name": "markdown_carries_tone_tag",
+        "ok": true
+      },
+      {
+        "detail": "主产物含承诺闭环标记",
+        "name": "markdown_carries_closure_tag",
+        "ok": true
+      },
+      {
+        "detail": "终检报告 6 行 / 条目 6 条",
+        "name": "audit_csv_row_count",
+        "ok": true
+      },
+      {
+        "detail": "审阅闭环表 6 行 / 审阅记录 6 条",
+        "name": "review_csv_row_count",
+        "ok": true
+      }
+    ],
+    "closure_ratio": 1.0,
+    "consistent": true,
+    "review_closure_ratio": 1.0,
+    "tone_score_mean": 80.0
+  },
+  "requires_human": true,
+  "review_closed_total": 6,
+  "review_closure_ratio": 1.0,
+  "review_tag": "REVIEW-CLOSURE: EVERY SUPERVISOR REVIEW MUST BE PASSED OR REVISED",
+  "review_total": 6,
+  "slug": "response_letter_final",
+  "stale_artifact_total": 0,
+  "stale_artifacts_removed": [],
+  "step": 95,
+  "tone_score_mean": 80.0,
+  "tone_score_stdev": 7.745967,
+  "tone_tag": "TONE-AUDIT: ADVERSARIAL AND EMOTIONAL TERMS MUST NOT APPEAR; ZERO HITS IS A HARD REQUIREMENT",
+  "upstream_tag": "UPSTREAM-AVAILABILITY-RECORDED: MISSING UPSTREAM IS REPORTED AS UNAVAILABLE, NEVER SUBSTITUTED"
+}

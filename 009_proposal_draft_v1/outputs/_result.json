@@ -1,0 +1,219 @@
+{
+  "acceptance_criteria": "五要素齐全；时间线按月分解；贡献声明与 gap 一一对应",
+  "artifacts": [
+    "009_proposal_v1.pdf",
+    "009_proposal_v1.json",
+    "009_timeline.csv",
+    "009_gap_map.csv",
+    "009_pdf_layout.json",
+    "009_verification.json",
+    "009_self_test.json",
+    "009_proposal_v1.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "五要素与交叉引用校验 error 级问题 0 条",
+      "evidence": "009_verification.json",
+      "name": "five_elements_schema_no_errors",
+      "passed": true
+    },
+    {
+      "detail": "结构化产物中五要素均存在且非空",
+      "evidence": "009_proposal_v1.json",
+      "name": "five_elements_all_present",
+      "passed": true
+    },
+    {
+      "detail": "时间线 19 条，均为严格 YYYY-MM",
+      "evidence": "009_timeline.csv",
+      "name": "timeline_months_all_parseable",
+      "passed": true
+    },
+    {
+      "detail": "按月展开期望 19 个月 = 跨度 18 + 1",
+      "evidence": "009_timeline.csv",
+      "name": "timeline_monthly_expansion",
+      "passed": true
+    },
+    {
+      "detail": "缺口 []，重复 []，连续=True",
+      "evidence": "009_verification.json",
+      "name": "timeline_contiguous_no_gaps",
+      "passed": true
+    },
+    {
+      "detail": "跨度 18 与首尾月序号差一致",
+      "evidence": "009_timeline.csv",
+      "name": "timeline_span_matches_recompute",
+      "passed": true
+    },
+    {
+      "detail": "一一对应分量 {'no_orphan_contributions': True, 'no_unknown_gap_refs': True, 'no_duplicate_bindings': True, 'no_uncovered_gaps': True, 'counts_equal': True, 'coverage_is_full': True, 'one_to_one': True}",
+      "evidence": "009_gap_map.csv",
+      "name": "contribution_gap_one_to_one",
+      "passed": true
+    },
+    {
+      "detail": "覆盖率 1.000000，未覆盖 []",
+      "evidence": "009_gap_map.csv",
+      "name": "gap_coverage_complete",
+      "passed": true
+    },
+    {
+      "detail": "孤儿 []，未知引用 0，重复绑定 0",
+      "evidence": "009_gap_map.csv",
+      "name": "no_orphan_or_unknown_bindings",
+      "passed": true
+    },
+    {
+      "detail": "PDF 字节级校验 all_ok=True",
+      "evidence": "009_pdf_layout.json",
+      "name": "pdf_bytes_valid",
+      "passed": true
+    },
+    {
+      "detail": "PDF 含 %PDF- 头、xref 段与 %%EOF 结尾",
+      "evidence": "009_proposal_v1.pdf",
+      "name": "pdf_header_xref_eof",
+      "passed": true
+    },
+    {
+      "detail": "xref 偏移与实际字节位置、Size 一致",
+      "evidence": "009_pdf_layout.json",
+      "name": "pdf_xref_offsets_consistent",
+      "passed": true
+    },
+    {
+      "detail": "含 Catalog/Pages/Page/Contents/Font 对象与内容流",
+      "evidence": "009_pdf_layout.json",
+      "name": "pdf_objects_complete",
+      "passed": true
+    },
+    {
+      "detail": "PDF 页数 7（合法装配且规模受控）",
+      "evidence": "009_pdf_layout.json",
+      "name": "pdf_page_count_plausible",
+      "passed": true
+    },
+    {
+      "detail": "中文全文 .md 含五要素章节",
+      "evidence": "009_proposal_v1.md",
+      "name": "markdown_full_text_has_five_sections",
+      "passed": true
+    },
+    {
+      "detail": "全文声明数据来源 RESEARCHER_INPUT",
+      "evidence": "009_proposal_v1.md",
+      "name": "markdown_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "顶层聚合 JSON 往返一致",
+      "evidence": "009_proposal_v1.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "PDFDocument 布局记录 JSON 往返一致",
+      "evidence": "009_pdf_layout.json",
+      "name": "pdf_document_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "时间线 CSV 行数应等于 19",
+      "evidence": "009_timeline.csv",
+      "name": "timeline_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "映射 CSV 行数应等于 6",
+      "evidence": "009_gap_map.csv",
+      "name": "gapmap_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 118/118 通过",
+      "evidence": "009_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 009_proposal_v1.pdf 存在",
+      "evidence": "009_proposal_draft_v1/outputs/009_proposal_v1.pdf",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 21 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:58:30+00:00",
+  "metrics": {
+    "contribution_count": 6,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "009_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/009_input.json",
+        "rows": 1,
+        "sha256": "cf9c3aaffd940656b3c8f8a01f1e33537efa795f46e568c02655219f511f64e9"
+      }
+    ],
+    "five_elements": [
+      "problem",
+      "hypotheses",
+      "methods",
+      "contributions",
+      "timeline"
+    ],
+    "gap_count": 6,
+    "gap_coverage": 1.0,
+    "gap_one_to_one": true,
+    "hypothesis_count": 3,
+    "method_count": 6,
+    "mode": "real",
+    "pdf_byte_length": 25657,
+    "pdf_object_count": 18,
+    "pdf_page_count": 7,
+    "pdf_validation_all_ok": true,
+    "requires_human": false,
+    "schema_error_count": 0,
+    "self_test_passed": 118,
+    "self_test_total": 118,
+    "timeline_contiguous": true,
+    "timeline_month_count": 19,
+    "timeline_span_months": 18
+  },
+  "mode": "real",
+  "note": "五要素正文来自输入材料；程序只做校验、复算、映射、合法 PDF 渲染与验收，不代写研究内容、不替导师审批",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "proposal_draft_v1",
+  "started_at": "2026-12-27T04:58:30+00:00",
+  "step": 9
+}

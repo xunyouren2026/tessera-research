@@ -1,0 +1,1204 @@
+{
+  "chain_spec": {
+    "applicable": true,
+    "canonicalization": "canonical_json = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':')); 文本按 UTF-8 编码",
+    "chain_broken_count": 2,
+    "chain_not_applicable_count": 0,
+    "chain_ok_count": 17,
+    "formula": "H_i = SHA256( canonical_json(content_i) + '|' + prev_hash_i )",
+    "genesis": "GENESIS",
+    "hash_field": "record_hash",
+    "name": "CHAIN-SHA256-V1",
+    "note": "记录集携带 prev_hash 字段，逐条重算 SHA-256 并校验链连续性；链自洽 17 条，断链 2 条，断链记录一律标记为不可复现。",
+    "prev_field": "prev_hash",
+    "records_checked": 19,
+    "rule": "content_i 为第 i 条记录去掉 hash_field 与 prev_field 后的全部键值对；prev_hash_i 为记录自带的前驱哈希字符串；链连续要求 i>0 时 prev_hash_i 等于上一条的重算哈希 H_{i-1}，i=0 时等于 genesis；声明的 record_hash 必须等于 H_i。"
+  },
+  "data_origin": "064_input(SYNTHETIC_SELFTEST)",
+  "field_map": {
+    "env_ref": "env_id",
+    "input_ref": "input_id",
+    "output_ref": "result_ref",
+    "run_param": "run_seed"
+  },
+  "four_elements": [
+    {
+      "description": "该结果由哪个输入样本、输入快照或输入登记条目产生，用于把结果回溯到具体输入，缺失则无法定位数据来源。",
+      "field_name": "input_id",
+      "label": "输入标识",
+      "rule": "字段值非空，且能在输入登记里解析到（交叉引用一致性）。",
+      "standard_key": "input_ref"
+    },
+    {
+      "description": "该次运行实际产生的输出值、结果引用或结果文件标识，缺失则无法说明运行结果是什么。",
+      "field_name": "result_ref",
+      "label": "输出或结果",
+      "rule": "字段值非空（输出或结果引用明确可定位）。",
+      "standard_key": "output_ref"
+    },
+    {
+      "description": "复现该次运行所需的参数集合、随机种子或配置摘要，缺失则他人无法用相同设置重跑。",
+      "field_name": "run_seed",
+      "label": "运行参数或种子",
+      "rule": "字段值非空（参数或种子显式给出）。",
+      "standard_key": "run_param"
+    },
+    {
+      "description": "运行环境、依赖镜像或环境登记条目的引用，缺失则无法确认软件与硬件上下文。",
+      "field_name": "env_id",
+      "label": "环境引用",
+      "rule": "字段值非空，且能在环境登记里解析到（悬空即标缺失）。",
+      "standard_key": "env_ref"
+    }
+  ],
+  "generated_at": "2026-12-27T04:27:26+00:00",
+  "mode": "selftest",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "records": [
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "58cbe84c1ce5ebafd85534861627607fe6d1f5dc4408bf81df26614b380b95d0",
+        "declared_prev": "GENESIS",
+        "expected_prev": "GENESIS",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "58cbe84c1ce5ebafd85534861627607fe6d1f5dc4408bf81df26614b380b95d0",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-A"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-001"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-001:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=1"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-001",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "79157b4ec38d559e3917a521aa13df0f1567566eea9681e6c1c106d676c32b50",
+        "declared_prev": "58cbe84c1ce5ebafd85534861627607fe6d1f5dc4408bf81df26614b380b95d0",
+        "expected_prev": "58cbe84c1ce5ebafd85534861627607fe6d1f5dc4408bf81df26614b380b95d0",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "79157b4ec38d559e3917a521aa13df0f1567566eea9681e6c1c106d676c32b50",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-B"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-002"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-002:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=2"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-002",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "f4d2b5fba1991f5696281b3250862b38a7ef5ae0f4f7221ed8502bc068808aa6",
+        "declared_prev": "79157b4ec38d559e3917a521aa13df0f1567566eea9681e6c1c106d676c32b50",
+        "expected_prev": "79157b4ec38d559e3917a521aa13df0f1567566eea9681e6c1c106d676c32b50",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "f4d2b5fba1991f5696281b3250862b38a7ef5ae0f4f7221ed8502bc068808aa6",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-C"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-003"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-003:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=3"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-003",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "713a2e942be2742d86304c81107ea9946a651032dd0f137e89f6b5e277c229c6",
+        "declared_prev": "f4d2b5fba1991f5696281b3250862b38a7ef5ae0f4f7221ed8502bc068808aa6",
+        "expected_prev": "f4d2b5fba1991f5696281b3250862b38a7ef5ae0f4f7221ed8502bc068808aa6",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "713a2e942be2742d86304c81107ea9946a651032dd0f137e89f6b5e277c229c6",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-A"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-004"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-004:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=4"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-004",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "caedff3d1491695624829494627562961ce86e2e4df415ab7dfc1299a758f333",
+        "declared_prev": "713a2e942be2742d86304c81107ea9946a651032dd0f137e89f6b5e277c229c6",
+        "expected_prev": "713a2e942be2742d86304c81107ea9946a651032dd0f137e89f6b5e277c229c6",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "caedff3d1491695624829494627562961ce86e2e4df415ab7dfc1299a758f333",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-B"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-005"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-005:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=5"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-005",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "366de2c837ef0d3a673a33527d91ea8003aadfacacd63fae951d86e47485632e",
+        "declared_prev": "caedff3d1491695624829494627562961ce86e2e4df415ab7dfc1299a758f333",
+        "expected_prev": "caedff3d1491695624829494627562961ce86e2e4df415ab7dfc1299a758f333",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "366de2c837ef0d3a673a33527d91ea8003aadfacacd63fae951d86e47485632e",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-C"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-006"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-006:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=6"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-006",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "c986e2d29c5689d23ab279359245054aa2d2a38d840d46d7bf4bc121ea499e65",
+        "declared_prev": "366de2c837ef0d3a673a33527d91ea8003aadfacacd63fae951d86e47485632e",
+        "expected_prev": "366de2c837ef0d3a673a33527d91ea8003aadfacacd63fae951d86e47485632e",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "c986e2d29c5689d23ab279359245054aa2d2a38d840d46d7bf4bc121ea499e65",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-A"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-007"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-007:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=7"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-007",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "7a6224b718d539a429d4db651f9794228ba038c19ba2305f9ef30aa0071d3869",
+        "declared_prev": "c986e2d29c5689d23ab279359245054aa2d2a38d840d46d7bf4bc121ea499e65",
+        "expected_prev": "c986e2d29c5689d23ab279359245054aa2d2a38d840d46d7bf4bc121ea499e65",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "7a6224b718d539a429d4db651f9794228ba038c19ba2305f9ef30aa0071d3869",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-B"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-008"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-008:primary"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=20261115;mode=deterministic;rep=8"
+        }
+      },
+      "field_hints": [],
+      "issues": [],
+      "missing_elements": [],
+      "record_id": "R-008",
+      "status": "reproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "463c2bc8d9299b91b33997a5cf69995d1d4ab7456477148ef626758a1385ef10",
+        "declared_prev": "7a6224b718d539a429d4db651f9794228ba038c19ba2305f9ef30aa0071d3869",
+        "expected_prev": "7a6224b718d539a429d4db651f9794228ba038c19ba2305f9ef30aa0071d3869",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "463c2bc8d9299b91b33997a5cf69995d1d4ab7456477148ef626758a1385ef10",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-A"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": ""
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-101"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=1"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_input_ref"
+      ],
+      "missing_elements": [
+        "input_ref"
+      ],
+      "record_id": "R-101",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "a2dd186dc08b9171d9118d83602336d5f95200f4c4197fd5e4fb1bd286dc5cd2",
+        "declared_prev": "463c2bc8d9299b91b33997a5cf69995d1d4ab7456477148ef626758a1385ef10",
+        "expected_prev": "463c2bc8d9299b91b33997a5cf69995d1d4ab7456477148ef626758a1385ef10",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "a2dd186dc08b9171d9118d83602336d5f95200f4c4197fd5e4fb1bd286dc5cd2",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-B"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-002"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": ""
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=2"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_output_ref"
+      ],
+      "missing_elements": [
+        "output_ref"
+      ],
+      "record_id": "R-102",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "8922cf8516dca92b00eeb57025269a162df872ad549e8a3469eb2c37591fd352",
+        "declared_prev": "a2dd186dc08b9171d9118d83602336d5f95200f4c4197fd5e4fb1bd286dc5cd2",
+        "expected_prev": "a2dd186dc08b9171d9118d83602336d5f95200f4c4197fd5e4fb1bd286dc5cd2",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "8922cf8516dca92b00eeb57025269a162df872ad549e8a3469eb2c37591fd352",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-C"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-003"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-103"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": ""
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_run_param"
+      ],
+      "missing_elements": [
+        "run_param"
+      ],
+      "record_id": "R-103",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "e918e0d89dc0c32b9b8228a1cc535b1bc29afeca3c83ab18687173c5d12a60f8",
+        "declared_prev": "8922cf8516dca92b00eeb57025269a162df872ad549e8a3469eb2c37591fd352",
+        "expected_prev": "8922cf8516dca92b00eeb57025269a162df872ad549e8a3469eb2c37591fd352",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "e918e0d89dc0c32b9b8228a1cc535b1bc29afeca3c83ab18687173c5d12a60f8",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": ""
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-004"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-104"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=4"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_env_ref"
+      ],
+      "missing_elements": [
+        "env_ref"
+      ],
+      "record_id": "R-104",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "b9c59e626785b2cd1cff569e6cf6f018be2142fd687c15b506bd11bd21689b3e",
+        "declared_prev": "e918e0d89dc0c32b9b8228a1cc535b1bc29afeca3c83ab18687173c5d12a60f8",
+        "expected_prev": "e918e0d89dc0c32b9b8228a1cc535b1bc29afeca3c83ab18687173c5d12a60f8",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "b9c59e626785b2cd1cff569e6cf6f018be2142fd687c15b506bd11bd21689b3e",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-A"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": ""
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-105"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": ""
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_input_ref",
+        "missing_run_param"
+      ],
+      "missing_elements": [
+        "input_ref",
+        "run_param"
+      ],
+      "record_id": "R-105",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "abd4b2479aeb2be2e83124bf9eda456e2a8ae5b47d110581ecbda8b810dbf064",
+        "declared_prev": "b9c59e626785b2cd1cff569e6cf6f018be2142fd687c15b506bd11bd21689b3e",
+        "expected_prev": "b9c59e626785b2cd1cff569e6cf6f018be2142fd687c15b506bd11bd21689b3e",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "abd4b2479aeb2be2e83124bf9eda456e2a8ae5b47d110581ecbda8b810dbf064",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": ""
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-006"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": ""
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": ""
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_output_ref",
+        "missing_run_param",
+        "missing_env_ref"
+      ],
+      "missing_elements": [
+        "output_ref",
+        "run_param",
+        "env_ref"
+      ],
+      "record_id": "R-106",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "3f3ae927ca96fd89e55101762bba73a7d52efe3560468f590deac05d8b67565a",
+        "declared_prev": "abd4b2479aeb2be2e83124bf9eda456e2a8ae5b47d110581ecbda8b810dbf064",
+        "expected_prev": "abd4b2479aeb2be2e83124bf9eda456e2a8ae5b47d110581ecbda8b810dbf064",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "3f3ae927ca96fd89e55101762bba73a7d52efe3560468f590deac05d8b67565a",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": ""
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": ""
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": ""
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": false,
+          "present": false,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": ""
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "missing_input_ref",
+        "missing_output_ref",
+        "missing_run_param",
+        "missing_env_ref"
+      ],
+      "missing_elements": [
+        "input_ref",
+        "output_ref",
+        "run_param",
+        "env_ref"
+      ],
+      "record_id": "R-107",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "63fc5f53b77150e907fced20344516fb5b732277a17e82a5203d27d8f562dd12",
+        "declared_prev": "3f3ae927ca96fd89e55101762bba73a7d52efe3560468f590deac05d8b67565a",
+        "expected_prev": "3f3ae927ca96fd89e55101762bba73a7d52efe3560468f590deac05d8b67565a",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "63fc5f53b77150e907fced20344516fb5b732277a17e82a5203d27d8f562dd12",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": false,
+          "present": true,
+          "resolved": false,
+          "standard_key": "env_ref",
+          "value": "ENV-GHOST"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-001"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-201"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=201"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "dangling_env_ref"
+      ],
+      "missing_elements": [
+        "env_ref"
+      ],
+      "record_id": "R-201",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "c3885306216188ee1fe19da6697f7c0343f73494f796f6c7f793a073ff3f7883",
+        "declared_prev": "63fc5f53b77150e907fced20344516fb5b732277a17e82a5203d27d8f562dd12",
+        "expected_prev": "63fc5f53b77150e907fced20344516fb5b732277a17e82a5203d27d8f562dd12",
+        "hash_match": true,
+        "prev_continuous": true,
+        "recomputed_hash": "c3885306216188ee1fe19da6697f7c0343f73494f796f6c7f793a073ff3f7883",
+        "status": "ok"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-B"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": false,
+          "present": true,
+          "resolved": false,
+          "standard_key": "input_ref",
+          "value": "IN-GHOST"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-202"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=202"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "dangling_input_ref"
+      ],
+      "missing_elements": [
+        "input_ref"
+      ],
+      "record_id": "R-202",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "declared_prev": "c3885306216188ee1fe19da6697f7c0343f73494f796f6c7f793a073ff3f7883",
+        "expected_prev": "c3885306216188ee1fe19da6697f7c0343f73494f796f6c7f793a073ff3f7883",
+        "hash_match": false,
+        "prev_continuous": true,
+        "recomputed_hash": "92fb275469766d8d391ebdadcf2aa49dc89e91dbaa0403e6f2bb5dc10b915cc3",
+        "status": "broken"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-A"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-001"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-301"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=301"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "hash_chain_broken"
+      ],
+      "missing_elements": [],
+      "record_id": "R-301",
+      "status": "irreproducible"
+    },
+    {
+      "chain": {
+        "applicable": true,
+        "declared_hash": "80c1dcd87fb26cfe0117e1f94ee994f91900a57fbb8b7ae8cd7f4e41bda39abd",
+        "declared_prev": "deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+        "expected_prev": "92fb275469766d8d391ebdadcf2aa49dc89e91dbaa0403e6f2bb5dc10b915cc3",
+        "hash_match": false,
+        "prev_continuous": false,
+        "recomputed_hash": "ce34eda226be291722e341c326d6b62607e1a4e1559689f12e957d4baa9c04d2",
+        "status": "broken"
+      },
+      "elements": {
+        "env_ref": {
+          "field_name": "env_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "env_ref",
+          "value": "ENV-B"
+        },
+        "input_ref": {
+          "field_name": "input_id",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "input_ref",
+          "value": "IN-002"
+        },
+        "output_ref": {
+          "field_name": "result_ref",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "output_ref",
+          "value": "OUT-302"
+        },
+        "run_param": {
+          "field_name": "run_seed",
+          "ok": true,
+          "present": true,
+          "resolved": true,
+          "standard_key": "run_param",
+          "value": "seed=302"
+        }
+      },
+      "field_hints": [],
+      "issues": [
+        "hash_chain_broken"
+      ],
+      "missing_elements": [],
+      "record_id": "R-302",
+      "status": "irreproducible"
+    }
+  ],
+  "registry_keys": {
+    "env_ref": "env_registry",
+    "input_ref": "input_registry"
+  },
+  "repair_suggestions": [
+    {
+      "advice": "核对环境登记，修正引用到已登记的环境 ID，或把该运行环境补登到环境登记。",
+      "affected_count": 1,
+      "affected_ids": [
+        "R-201"
+      ],
+      "hint": "",
+      "issue_type": "dangling_env_ref",
+      "label": "环境引用悬空（不在环境登记）"
+    },
+    {
+      "advice": "核对输入登记，修正引用到已登记的输入 ID，或把缺失的输入补登到输入登记。",
+      "affected_count": 1,
+      "affected_ids": [
+        "R-202"
+      ],
+      "hint": "",
+      "issue_type": "dangling_input_ref",
+      "label": "输入 ID 交叉引用悬空（不在输入登记）"
+    },
+    {
+      "advice": "依据 CHAIN-SHA256-V1 规范重算记录哈希与前驱链接，恢复链连续；不要直接改写原始结果内容。",
+      "affected_count": 2,
+      "affected_ids": [
+        "R-301",
+        "R-302"
+      ],
+      "hint": "",
+      "issue_type": "hash_chain_broken",
+      "label": "SHA-256 哈希链断链或重算不一致"
+    },
+    {
+      "advice": "补录运行环境或镜像引用，并与环境登记条目对齐。",
+      "affected_count": 3,
+      "affected_ids": [
+        "R-104",
+        "R-106",
+        "R-107"
+      ],
+      "hint": "",
+      "issue_type": "missing_env_ref",
+      "label": "缺环境引用"
+    },
+    {
+      "advice": "补录该结果对应的输入标识或输入快照 ID，并确保其能在输入登记里查到。",
+      "affected_count": 3,
+      "affected_ids": [
+        "R-101",
+        "R-105",
+        "R-107"
+      ],
+      "hint": "",
+      "issue_type": "missing_input_ref",
+      "label": "缺输入标识"
+    },
+    {
+      "advice": "补录该次运行产生的输出值或结果引用，使结果可被定位。",
+      "affected_count": 3,
+      "affected_ids": [
+        "R-102",
+        "R-106",
+        "R-107"
+      ],
+      "hint": "",
+      "issue_type": "missing_output_ref",
+      "label": "缺输出或结果"
+    },
+    {
+      "advice": "补录运行参数、随机种子或配置摘要，使他人可用相同设置重跑。",
+      "affected_count": 4,
+      "affected_ids": [
+        "R-103",
+        "R-105",
+        "R-106",
+        "R-107"
+      ],
+      "hint": "",
+      "issue_type": "missing_run_param",
+      "label": "缺运行参数或种子"
+    }
+  ],
+  "slug": "record_integrity_check",
+  "spec_acceptance": "100% 结果记录四要素齐全；缺一项即标记不可复现",
+  "spec_duty": "检查每条结果是否有输入/输出/环境/时间",
+  "statement": "本步仅对结果记录做四要素齐备性、登记解析、交叉引用与 SHA-256 哈希链的如实复核与登记；不修改任何原始记录，不补齐缺失项，不代研究者声明结果已复核通过。完整率与逐条状态均由输入记录真实计算得出。",
+  "step": 64,
+  "summary": {
+    "chain_applicable": true,
+    "checked_records": 19,
+    "completeness_rate": 0.421053,
+    "conservation_ok": true,
+    "coverage_rate": 1.0,
+    "criterion": "100% 结果记录四要素齐全；缺一项即标记不可复现；逐条 100% 校验，不以总体比例替代逐条判定",
+    "irreproducible_count": 11,
+    "issue_distribution": {
+      "dangling_env_ref": 1,
+      "dangling_input_ref": 1,
+      "hash_chain_broken": 2,
+      "missing_env_ref": 3,
+      "missing_input_ref": 3,
+      "missing_output_ref": 3,
+      "missing_run_param": 4
+    },
+    "missing_count_percentiles": {
+      "max": 4,
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 1.0
+    },
+    "missing_distribution": {
+      "env_ref": 4,
+      "input_ref": 4,
+      "output_ref": 3,
+      "run_param": 4
+    },
+    "reproducible_count": 8,
+    "total_records": 19
+  },
+  "synthetic": true
+}

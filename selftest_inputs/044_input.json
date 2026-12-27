@@ -1,0 +1,43 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "description": "带标签文本样本集，供步骤 044 基线算法完成拟合与逐条预测；全部内容为合成自检材料，非科研证据",
+  "label_noise_note": "末尾 2 条为刻意设置的标注噪声样本（标签与主导词表相反），用于检验基线是否真实计算而非写死全对；其预测结果允许为错",
+  "labels": ["set_a", "set_b"],
+  "baseline_params": {
+    "seed": 4417,
+    "smoothing_alpha": 1.0,
+    "lowercase": true,
+    "remove_stopwords": true,
+    "min_token_len": 2,
+    "train_fraction": 0.7,
+    "max_features": 0,
+    "tie_break": "lexicographic"
+  },
+  "samples": [
+    {"id": "a01", "text": "signal stable clear gain robust the", "label": "set_a"},
+    {"id": "a02", "text": "coherent steady aligned signal a", "label": "set_a"},
+    {"id": "a03", "text": "robust clear stable coherent with", "label": "set_a"},
+    {"id": "a04", "text": "gain steady aligned robust is", "label": "set_a"},
+    {"id": "a05", "text": "signal clear coherent gain the", "label": "set_a"},
+    {"id": "a06", "text": "stable robust aligned steady in", "label": "set_a"},
+    {"id": "a07", "text": "clear gain signal coherent and", "label": "set_a"},
+    {"id": "a08", "text": "robust steady stable aligned of", "label": "set_a"},
+    {"id": "a09", "text": "coherent clear gain robust this", "label": "set_a"},
+    {"id": "a10", "text": "signal aligned steady stable that", "label": "set_a"},
+    {"id": "a11", "text": "stable clear coherent signal robust", "label": "set_a"},
+    {"id": "b01", "text": "noisy drift fuzzy loss fragile the", "label": "set_b"},
+    {"id": "b02", "text": "jitter sparse skewed noisy a", "label": "set_b"},
+    {"id": "b03", "text": "fragile loss drift jitter with", "label": "set_b"},
+    {"id": "b04", "text": "fuzzy sparse skewed fragile is", "label": "set_b"},
+    {"id": "b05", "text": "noisy jitter loss sparse the", "label": "set_b"},
+    {"id": "b06", "text": "drift fragile skewed fuzzy in", "label": "set_b"},
+    {"id": "b07", "text": "skewed loss noisy jitter and", "label": "set_b"},
+    {"id": "b08", "text": "sparse fuzzy drift fragile of", "label": "set_b"},
+    {"id": "b09", "text": "jitter skewed loss noisy this", "label": "set_b"},
+    {"id": "b10", "text": "noisy fuzzy sparse drift that", "label": "set_b"},
+    {"id": "b11", "text": "drift loss fragile jitter skewed", "label": "set_b"},
+    {"id": "x21", "text": "noisy drift fuzzy loss fragile", "label": "set_a"},
+    {"id": "x22", "text": "signal stable clear gain robust", "label": "set_b"}
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "acceptance_criteria": "每个标签有定义+正例+反例+边界规则；歧义处理流程成文",
+  "artifacts": [
+    "031_protocol_v1.json",
+    "031_tags.csv",
+    "031_examples.csv",
+    "031_relations.jsonl",
+    "031_conflicts.json",
+    "031_boundary_coverage.json",
+    "031_ambiguity_cases.json",
+    "031_provenance.json",
+    "031_self_test.json",
+    "031_verification.json",
+    "031_annotation_v1.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "标签数 4，定义字数 [84, 79, 107, 75]",
+      "evidence": "031_protocol_v1.json",
+      "name": "every_tag_has_definition",
+      "passed": true
+    },
+    {
+      "detail": "每个标签均有非空正例",
+      "evidence": "031_protocol_v1.json",
+      "name": "every_tag_has_positive_examples",
+      "passed": true
+    },
+    {
+      "detail": "每个标签均有非空反例",
+      "evidence": "031_protocol_v1.json",
+      "name": "every_tag_has_negative_examples",
+      "passed": true
+    },
+    {
+      "detail": "每个标签均有非空边界规则",
+      "evidence": "031_protocol_v1.json",
+      "name": "every_tag_has_boundary_rules",
+      "passed": true
+    },
+    {
+      "detail": "四要素缺失/非法 0 条（缺任一即不合格）",
+      "evidence": "031_verification.json",
+      "name": "four_elements_complete_no_gap",
+      "passed": true
+    },
+    {
+      "detail": "正例/反例硬冲突 0 条（含规范化与激进规范化比对）",
+      "evidence": "031_conflicts.json",
+      "name": "no_positive_negative_conflict",
+      "passed": true
+    },
+    {
+      "detail": "标签级边界覆盖率 1.0000",
+      "evidence": "031_boundary_coverage.json",
+      "name": "boundary_tag_coverage_full",
+      "passed": true
+    },
+    {
+      "detail": "空边界规则 0 条",
+      "evidence": "031_boundary_coverage.json",
+      "name": "no_empty_boundary_rules",
+      "passed": true
+    },
+    {
+      "detail": "触发条件/裁决人/裁决依据/归档四要素齐全且状态机合法",
+      "evidence": "031_annotation_v1.md",
+      "name": "ambiguity_flow_four_parts_documented",
+      "passed": true
+    },
+    {
+      "detail": "终态 archived 再次推进被拒=True",
+      "evidence": "031_ambiguity_cases.json",
+      "name": "ambiguity_terminal_rejects_action",
+      "passed": true
+    },
+    {
+      "detail": "层级环 0 个",
+      "evidence": "031_relations.jsonl",
+      "name": "relation_graph_no_cycles",
+      "passed": true
+    },
+    {
+      "detail": "互斥不对称 0 条",
+      "evidence": "031_relations.jsonl",
+      "name": "mutual_exclusion_symmetric",
+      "passed": true
+    },
+    {
+      "detail": "祖先-互斥冲突/未知目标/自父节点合计 0",
+      "evidence": "031_relations.jsonl",
+      "name": "no_hierarchy_mutual_conflict",
+      "passed": true
+    },
+    {
+      "detail": "可追溯示例 16/16",
+      "evidence": "031_provenance.json",
+      "name": "example_provenance_traceable",
+      "passed": true
+    },
+    {
+      "detail": "指纹复算一致且为 64 位 sha256 摘要",
+      "evidence": "031_protocol_v1.json",
+      "name": "protocol_fingerprint_consistent",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 含指纹与合法版本号",
+      "evidence": "031_protocol_v1.json",
+      "name": "fingerprint_and_version_in_json",
+      "passed": true
+    },
+    {
+      "detail": "协议及全部 dataclass JSON 往返一致",
+      "evidence": "031_protocol_v1.json",
+      "name": "protocol_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 117/117 通过",
+      "evidence": "031_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "schema 错误 0 条",
+      "evidence": "031_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 手册包含全部标签 ID 与名称",
+      "evidence": "031_annotation_v1.md",
+      "name": "report_contains_all_tags",
+      "passed": true
+    },
+    {
+      "detail": "报告声明协议指纹与数据血缘",
+      "evidence": "031_annotation_v1.md",
+      "name": "report_declares_fingerprint_and_origin",
+      "passed": true
+    },
+    {
+      "detail": "标签 CSV 行数 4 应等于标签数 4",
+      "evidence": "031_tags.csv",
+      "name": "tags_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "示例 CSV 行数 16 应等于示例数 16",
+      "evidence": "031_examples.csv",
+      "name": "examples_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "关系 JSONL 记录 7 条，均可按行解析",
+      "evidence": "031_relations.jsonl",
+      "name": "relations_jsonl_parsable",
+      "passed": true
+    },
+    {
+      "detail": "主产物 031_annotation_v1.md 存在",
+      "evidence": "031_annotation_protocol_v1/outputs/031_annotation_v1.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 24 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_028', 'UPSTREAM_STEP_029']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:20+00:00",
+  "metrics": {
+    "ambiguity_terminal_rejected": true,
+    "ambiguity_transitions": 3,
+    "boundary_category_coverage": 1.0,
+    "boundary_rule_count": 12,
+    "boundary_tag_coverage": 1.0,
+    "completeness": 1.0,
+    "conflict_count": 0,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "031_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/031_input.json",
+        "rows": 1,
+        "sha256": "0c91059336abdfaa067195cc30787b102932556f5d70a3e7c238c168c0a88d5b"
+      },
+      {
+        "name": "upstream_028",
+        "origin": "UPSTREAM_STEP_028",
+        "path": "028_condition_design/outputs/028_conditions.json",
+        "rows": 1,
+        "sha256": "dd7f80fa564ddab73469441f8a91768d30c98cf55aebc46b301eb5f2a314781e"
+      },
+      {
+        "name": "upstream_029",
+        "origin": "UPSTREAM_STEP_029",
+        "path": "029_data_source_design/outputs/029_data_plan.md",
+        "rows": 1,
+        "sha256": "12daf94299a1312652a928424ad3084c52d24c682400131f8dd064fbbf3a9ff4"
+      }
+    ],
+    "empty_boundary_rules": 0,
+    "example_count": 16,
+    "hard_conflict_count": 0,
+    "mode": "real",
+    "protocol_fingerprint": "1c3f708869135ad636efb3fbf3b42d1d1aeb4406687f087bac5135a057c470ea",
+    "provenance_coverage": 1.0,
+    "provenance_missing": 0,
+    "relation_components": 1,
+    "relation_cycles": 0,
+    "relation_hierarchy_edges": 0,
+    "relation_mutual_edges": 6,
+    "schema_errors": 0,
+    "schema_warnings": 0,
+    "self_test_passed": 117,
+    "self_test_total": 117,
+    "tag_count": 4,
+    "upstream_028_available": true,
+    "upstream_029_available": true,
+    "upstream_notes": [
+      "upstream_028: available",
+      "upstream_029: available"
+    ],
+    "version": "v1.0.0"
+  },
+  "mode": "real",
+  "note": "标签定义/正例/反例/边界规则/歧义流程均来自输入材料；程序只做四要素校验、正反例冲突检测、边界覆盖、状态机、冲突图、来源定位、指纹与多格式渲染，不代写研究内容",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "annotation_protocol_v1",
+  "started_at": "2026-12-27T04:37:20+00:00",
+  "step": 31
+}

@@ -1,0 +1,1596 @@
+{
+  "categories": {
+    "exclude": {
+      "BIO_ONLY": 12,
+      "INSUFFICIENT_EVIDENCE": 98,
+      "SEPARATION_CATALYSIS": 1,
+      "TOPIC_ADHESION": 1,
+      "WRONG_PUB_TYPE": 4
+    },
+    "include": {
+      "BIO_ONLY": 2,
+      "TOPIC_ADHESION": 12,
+      "TOPIC_CHIRALITY": 15,
+      "WRONG_PUB_TYPE": 2
+    },
+    "pending": {}
+  },
+  "per_record_reasons": [
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_TYPE。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['racemic'] 权重=1 说明=任一主题词命中：racemic；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review'] 权重=0 说明=任一主题词命中：review； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_TYPE"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_TYPE。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['racemic'] 权重=1 说明=任一主题词命中：racemic；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review'] 权重=0 说明=任一主题词命中：review； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "WRONG_PUB_TYPE",
+      "record_id": "OA:W2345490613"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_CHIRAL。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_CHIRAL"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_CHIRAL。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "OA:W7113035313"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical', 'helix'] 权重=1 说明=任一主题词命中：chiral, chirality, helical, helix；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical', 'helix'] 权重=1 说明=任一主题词命中：chiral, chirality, helical, helix；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "OA:W7125695706"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_CHIRAL。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_ADH",
+        "INC_A_CHIRAL"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_CHIRAL。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "OA:W7126436016"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_CHIRAL, INC_A_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_ADH",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_CHIRAL, INC_A_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "OA:W7116709205"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "OA:W7139968819"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_A_CHIRAL。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_A_CHIRAL"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_A_CHIRAL。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "OA:W7225089298"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[title]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_CHIRAL, INC_T_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality', 'enantioselectivity', 'binaphthyl'] 权重=1 说明=任一主题词命中：chirality, enantioselectivity, binaphthyl；   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[title]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_CHIRAL, INC_T_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality', 'enantioselectivity', 'binaphthyl'] 权重=1 说明=任一主题词命中：chirality, enantioselectivity, binaphthyl；   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1002_adma.73961"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'enantiomer', 'enantioselective'] 权重=1 说明=任一主题词命中：chiral, chirality, enantiomer, enantioselective；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'enantiomer', 'enantioselective'] 权重=1 说明=任一主题词命中：chiral, chirality, enantiomer, enantioselective；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1038_s41467-025-63677-8"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_adhm.202505661"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_adfm.202419610"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_A_CHIRAL。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_A_CHIRAL"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_A_CHIRAL。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.64898_2026.04.04.716462"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical', 'homochiral'] 权重=1 说明=任一主题词命中：chiral, helical, homochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical', 'homochiral'] 权重=1 说明=任一主题词命中：chiral, helical, homochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1021_acsami.4c21021"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'racemic', 'helical'] 权重=1 说明=任一主题词命中：chiral, racemic, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cytotoxicity'] 权重=0 说明=任一主题词命中：cytotoxicity； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cytotoxicity。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'racemic', 'helical'] 权重=1 说明=任一主题词命中：chiral, racemic, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cytotoxicity'] 权重=0 说明=任一主题词命中：cytotoxicity； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cytotoxicity。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1016_j.identj.2025.104712"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_TYPE, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review'] 权重=0 说明=任一主题词命中：review；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_TYPE",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_TYPE, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review'] 权重=0 说明=任一主题词命中：review；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "reason_code": "WRONG_PUB_TYPE",
+      "record_id": "CR:10.1002_sstr.202500793"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'stereochemistry'] 权重=1 说明=任一主题词命中：chiral, stereochemistry；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'stereochemistry'] 权重=1 说明=任一主题词命中：chiral, stereochemistry；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1021_acsabm.5c01528"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_adma.74340"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical'] 权重=1 说明=任一主题词命中：chiral, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical'] 权重=1 说明=任一主题词命中：chiral, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1002_adfm.202503576"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1016_j.mtadv.2026.100809"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[title]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - EXC_BIO(exclusion/contains_any/any) 命中词=['protein adsorption'] 权重=0 说明=任一主题词命中：protein adsorption； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：protein adsorption。 纳入加权分=1，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[title]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - EXC_BIO(exclusion/contains_any/any) 命中词=['protein adsorption'] 权重=0 说明=任一主题词命中：protein adsorption； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：protein adsorption。 纳入加权分=1，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1002_adfm.202509511"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, bonding； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chirality。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, bonding； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chirality。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_adhm.202501668"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'racemic'] 权重=1 说明=任一主题词命中：chiral, chirality, racemic；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'protein adsorption', 'biomaterial'] 权重=0 说明=任一主题词命中：cell adhesion, protein adsorption, biomaterial； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, protein adsorption, biomaterial。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'racemic'] 权重=1 说明=任一主题词命中：chiral, chirality, racemic；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'protein adsorption', 'biomaterial'] 权重=0 说明=任一主题词命中：cell adhesion, protein adsorption, biomaterial； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, protein adsorption, biomaterial。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1021_acs.macromol.5c03147"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_TYPE, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review'] 权重=0 说明=任一主题词命中：review；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_TYPE",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_TYPE, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review'] 权重=0 说明=任一主题词命中：review；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "WRONG_PUB_TYPE",
+      "record_id": "CR:10.1002_adhm.71842"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical'] 权重=1 说明=任一主题词命中：chiral, chirality, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical'] 权重=1 说明=任一主题词命中：chiral, chirality, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1002_ange.202522375"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral', 'helical'] 权重=1 说明=任一主题词命中：chiral, helical；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical'] 权重=1 说明=任一主题词命中：chiral, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['biocompatibility'] 权重=0 说明=任一主题词命中：biocompatibility； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：biocompatibility。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral', 'helical'] 权重=1 说明=任一主题词命中：chiral, helical；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical'] 权重=1 说明=任一主题词命中：chiral, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['biocompatibility'] 权重=0 说明=任一主题词命中：biocompatibility； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：biocompatibility。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1021_acsnano.5c00298"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.3390_polym17192667"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1149_ma2026-019819mtgabs"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical'] 权重=1 说明=任一主题词命中：chiral, chirality, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical'] 权重=1 说明=任一主题词命中：chiral, chirality, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_adma.202520552"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical', 'homochiral', 'heterochiral'] 权重=1 说明=任一主题词命中：chiral, chirality, helical, homochiral, heterochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chirality。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'helical', 'homochiral', 'heterochiral'] 权重=1 说明=任一主题词命中：chiral, chirality, helical, homochiral, heterochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chirality。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1021_acs.langmuir.5c06186"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1063_5.0302523"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'enantioselective'] 权重=1 说明=任一主题词命中：chiral, chirality, enantioselective；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality', 'enantioselective'] 权重=1 说明=任一主题词命中：chiral, chirality, enantioselective；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：chiral。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_adfm.202514852"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_CHIRAL, INC_A_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive', 'lap shear', 'adhesion strength'] 权重=1 说明=任一主题词命中：adhesion, adhesive, lap shear, adhesion strength； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_ADH",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_CHIRAL, INC_A_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive', 'lap shear', 'adhesion strength'] 权重=1 说明=任一主题词命中：adhesion, adhesive, lap shear, adhesion strength； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1021_jacs.6c18274"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['helical'] 权重=1 说明=任一主题词命中：helical；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical', 'homochiral'] 权重=1 说明=任一主题词命中：chiral, helical, homochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'protein adsorption'] 权重=0 说明=任一主题词命中：cell adhesion, protein adsorption； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, protein adsorption。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['helical'] 权重=1 说明=任一主题词命中：helical；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'helical', 'homochiral'] 权重=1 说明=任一主题词命中：chiral, helical, homochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'protein adsorption'] 权重=0 说明=任一主题词命中：cell adhesion, protein adsorption； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, protein adsorption。 纳入加权分=3，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1002_smll.74236"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality', 'homochiral'] 权重=1 说明=任一主题词命中：chirality, homochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding', 'bonded'] 权重=1 说明=任一主题词命中：adhesion, bonding, bonded； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, bonding, bonded。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality', 'homochiral'] 权重=1 说明=任一主题词命中：chirality, homochiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding', 'bonded'] 权重=1 说明=任一主题词命中：adhesion, bonding, bonded； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, bonding, bonded。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1002_ange.202501832"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1149_ma2026-019813mtgabs"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'chirality'] 权重=1 说明=任一主题词命中：chiral, chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.21203_rs.3.rs-9215813_v1"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['cholesteric'] 权重=1 说明=任一主题词命中：cholesteric；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'cholesteric'] 权重=1 说明=任一主题词命中：chiral, cholesteric；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：cholesteric。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['cholesteric'] 权重=1 说明=任一主题词命中：cholesteric；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'cholesteric'] 权重=1 说明=任一主题词命中：chiral, cholesteric；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：cholesteric。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1080_02678292.2025.2452588"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_TYPE。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review', 'perspective'] 权重=0 说明=任一主题词命中：review, perspective； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review, perspective。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_TYPE"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_TYPE。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['review', 'perspective'] 权重=0 说明=任一主题词命中：review, perspective； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：review, perspective。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "reason_code": "WRONG_PUB_TYPE",
+      "record_id": "CR:10.3390_mi16080860"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['cholesteric'] 权重=1 说明=任一主题词命中：cholesteric；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'cholesteric'] 权重=1 说明=任一主题词命中：chiral, cholesteric；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：cholesteric。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_CHIRAL",
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_CHIRAL。 命中规则清单：INC_T_CHIRAL, INC_A_CHIRAL, INC_A_ADH。   - INC_T_CHIRAL(inclusion/contains_any/title) 命中词=['cholesteric'] 权重=1 说明=任一主题词命中：cholesteric；   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral', 'cholesteric'] 权重=1 说明=任一主题词命中：chiral, cholesteric；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_T_CHIRAL 的 reason_code=TOPIC_CHIRALITY，依据：任一主题词命中：cholesteric。 纳入加权分=3，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_CHIRALITY",
+      "record_id": "CR:10.1002_pola.70161"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion'] 权重=0 说明=任一主题词命中：cell adhesion； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1021_jacs.6c05947"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1002_smtd.70810"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'cytotoxicity'] 权重=0 说明=任一主题词命中：cell adhesion, cytotoxicity； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, cytotoxicity。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality'] 权重=1 说明=任一主题词命中：chirality；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'cytotoxicity'] 权重=0 说明=任一主题词命中：cell adhesion, cytotoxicity； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, cytotoxicity。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.64898_2026.06.11.730265"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality', 'stereochemistry'] 权重=1 说明=任一主题词命中：chirality, stereochemistry；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'biomaterial'] 权重=0 说明=任一主题词命中：cell adhesion, biomaterial； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, biomaterial。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality', 'stereochemistry'] 权重=1 说明=任一主题词命中：chirality, stereochemistry；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['cell adhesion', 'biomaterial'] 权重=0 说明=任一主题词命中：cell adhesion, biomaterial； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：cell adhesion, biomaterial。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1002_adhm.71401"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_TYPE。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality', 'helical'] 权重=1 说明=任一主题词命中：chirality, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['perspective'] 权重=0 说明=任一主题词命中：perspective； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：perspective。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_TYPE"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_TYPE。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chirality', 'helical'] 权重=1 说明=任一主题词命中：chirality, helical；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_TYPE(exclusion/contains_any/any) 命中词=['perspective'] 权重=0 说明=任一主题词命中：perspective； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：perspective。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "WRONG_PUB_TYPE",
+      "record_id": "CR:10.1021_acsami.6c10052"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, bonding； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, bonding。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, bonding； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, bonding。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1016_j.smmf.2026.100125"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['biomaterial'] 权重=0 说明=任一主题词命中：biomaterial； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：biomaterial。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_A_CHIRAL, INC_A_ADH, EXC_BIO。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion；   - EXC_BIO(exclusion/contains_any/any) 命中词=['biomaterial'] 权重=0 说明=任一主题词命中：biomaterial； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：biomaterial。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.33540_3678"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion'] 权重=1 说明=任一主题词命中：adhesion； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1007_s42114-025-01359-1"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[title]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：EXC_TYPE。   - EXC_TYPE(exclusion/contains_any/any) 命中词=['editorial'] 权重=0 说明=任一主题词命中：editorial； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：editorial。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "EXC_TYPE"
+      ],
+      "reason": "阶段[title]判定=exclude，决定性规则=EXC_TYPE。 命中规则清单：EXC_TYPE。   - EXC_TYPE(exclusion/contains_any/any) 命中词=['editorial'] 权重=0 说明=任一主题词命中：editorial； 决定性规则 EXC_TYPE 的 reason_code=WRONG_PUB_TYPE，依据：任一主题词命中：editorial。 纳入加权分=0，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=exclude；仲裁依据=未提供。",
+      "reason_code": "WRONG_PUB_TYPE",
+      "record_id": "CR:10.3389_fmats.2025.1656559"
+    },
+    {
+      "decision": "include",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding', 'bond'] 权重=1 说明=任一主题词命中：adhesion, bonding, bond； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, bonding, bond。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_A_CHIRAL",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_A_ADH。 命中规则清单：INC_A_CHIRAL, INC_A_ADH。   - INC_A_CHIRAL(inclusion/contains_any/abstract) 命中词=['chiral'] 权重=1 说明=任一主题词命中：chiral；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'bonding', 'bond'] 权重=1 说明=任一主题词命中：adhesion, bonding, bond； 决定性规则 INC_A_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, bonding, bond。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。 双人标记分歧（筛查员A=exclude/筛查员B=include）；仲裁状态=pending；仲裁员=未指定；动作=无；终裁=include；仲裁依据=未提供。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.23860_diss-4559"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'peel'] 权重=1 说明=任一主题词命中：adhesive, peel； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'peel'] 权重=1 说明=任一主题词命中：adhesive, peel； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.103977"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103888"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.103957"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2671927"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104351"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.103978"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2664165"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2658173"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2757514"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2673212"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=exclude，决定性规则=EXC_SEP。 命中规则清单：INC_T_ADH, INC_A_ADH, EXC_SEP。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesion, adhesive, bond strength, bond；   - EXC_SEP(exclusion/contains_any/any) 命中词=['hplc'] 权重=0 说明=任一主题词命中：hplc； 决定性规则 EXC_SEP 的 reason_code=SEPARATION_CATALYSIS，依据：任一主题词命中：hplc。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_ADH",
+        "INC_A_ADH",
+        "EXC_SEP"
+      ],
+      "reason": "阶段[abstract]判定=exclude，决定性规则=EXC_SEP。 命中规则清单：INC_T_ADH, INC_A_ADH, EXC_SEP。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesion, adhesive, bond strength, bond；   - EXC_SEP(exclusion/contains_any/any) 命中词=['hplc'] 权重=0 说明=任一主题词命中：hplc； 决定性规则 EXC_SEP 的 reason_code=SEPARATION_CATALYSIS，依据：任一主题词命中：hplc。 纳入加权分=2，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "reason_code": "SEPARATION_CATALYSIS",
+      "record_id": "CR:10.64504_big.d.v3i1.326"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104194"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2561821"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104131"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2648010"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2674780"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104226"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2025.2509746"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2532693"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2501131"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.103938"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104195"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104153"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2527840"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104209"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104088"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2675490"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2025.2468341"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2535687"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.cej.2025.159778"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2744295"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2552282"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2636000"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2698086"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2600590"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104286"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104256"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2024.2446866"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2676105"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_19336918.2026.2657675"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2481107"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2641701"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104301"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104138"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2636601"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1007_s35784-026-1345-5"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2581688"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1021_acsaenm.6c00225"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2622475"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2650476"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104107"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103899"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104329"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103923"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104047"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104514"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104368"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, adhesive, bonding； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, adhesive。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "matched_criteria": [
+        "INC_T_ADH",
+        "INC_A_ADH"
+      ],
+      "reason": "阶段[abstract]判定=include，决定性规则=INC_T_ADH。 命中规则清单：INC_T_ADH, INC_A_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive；   - INC_A_ADH(inclusion/contains_any/abstract) 命中词=['adhesion', 'adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesion, adhesive, bonding； 决定性规则 INC_T_ADH 的 reason_code=TOPIC_ADHESION，依据：任一主题词命中：adhesion, adhesive。 纳入加权分=2，纳入阈值=2。 未命中任何排除规则且纳入加权分达到阈值，故本阶段判为纳入。",
+      "reason_code": "TOPIC_ADHESION",
+      "record_id": "CR:10.1002_adma.202500648"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2724513"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104336"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[title]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_ADH, EXC_BIO。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesive, bond strength, bond；   - EXC_BIO(exclusion/contains_any/any) 命中词=['biocompatibility'] 权重=0 说明=任一主题词命中：biocompatibility； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：biocompatibility。 纳入加权分=1，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "matched_criteria": [
+        "INC_T_ADH",
+        "EXC_BIO"
+      ],
+      "reason": "阶段[title]判定=exclude，决定性规则=EXC_BIO。 命中规则清单：INC_T_ADH, EXC_BIO。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesive, bond strength, bond；   - EXC_BIO(exclusion/contains_any/any) 命中词=['biocompatibility'] 权重=0 说明=任一主题词命中：biocompatibility； 决定性规则 EXC_BIO 的 reason_code=BIO_ONLY，依据：任一主题词命中：biocompatibility。 纳入加权分=1，纳入阈值=2。 排除规则优先级高于纳入规则，故本阶段判为排除。",
+      "reason_code": "BIO_ONLY",
+      "record_id": "CR:10.1080_00218464.2026.2623989"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2696494"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104090"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2456857"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2591141"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1007_s35784-026-1335-7"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.identj.2025.105199"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104114"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesion', 'adhesive'] 权重=1 说明=任一主题词命中：adhesion, adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2599413"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2626006"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesive, bond strength, bond； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesive, bond strength, bond； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2595302"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.103960"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2025.2560599"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2461509"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104112"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104066"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2652398"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104158"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104064"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2536680"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103880"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1007_s35784-025-1304-6"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesive, bond strength, bond； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bond strength', 'bond'] 权重=1 说明=任一主题词命中：adhesive, bond strength, bond； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103890"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104115"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2760504"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104401"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'shear strength', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, shear strength, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'shear strength', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, shear strength, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.103963"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1007_s35784-026-1348-2"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2026.2711410"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_00218464.2025.2578445"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104089"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103884"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1080_01694243.2026.2716260"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonding'] 权重=1 说明=任一主题词命中：adhesive, bonding； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104302"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive', 'bonded'] 权重=1 说明=任一主题词命中：adhesive, bonded； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2025.104168"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2026.104319"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1007_s35784-026-1320-1"
+    },
+    {
+      "decision": "exclude",
+      "hit_explain": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。",
+      "matched_criteria": [
+        "INC_T_ADH"
+      ],
+      "reason": "阶段[abstract]判定=maybe，决定性规则=RULE_INSUFFICIENT。 命中规则清单：INC_T_ADH。   - INC_T_ADH(inclusion/contains_any/title) 命中词=['adhesive'] 权重=1 说明=任一主题词命中：adhesive； 纳入加权分=1，纳入阈值=2。 未命中排除规则且纳入证据不足，故判为 maybe（进入下一阶段或待定）。 规则两阶段仍判为待定（证据不足），该篇计入 PRISMA 待定桶，终裁为当前暂定决定，需研究者补充信息后复核。",
+      "reason_code": "INSUFFICIENT_EVIDENCE",
+      "record_id": "CR:10.1016_j.ijadhadh.2024.103874"
+    }
+  ],
+  "reason_code_vocabulary": [
+    "BIO_ONLY",
+    "INSUFFICIENT_EVIDENCE",
+    "SEPARATION_CATALYSIS",
+    "TOPIC_ADHESION",
+    "TOPIC_CHIRALITY",
+    "WRONG_PUB_TYPE"
+  ],
+  "reason_nonempty_violations": [],
+  "step": 16
+}

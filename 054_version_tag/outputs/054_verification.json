@@ -1,0 +1,94 @@
+{
+  "clean_branch": {
+    "clean": true,
+    "extra": [],
+    "file_digests": {
+      "README.md": "692d7d8f061b0a3e63133a5075dea15ee0cc655f5ba054335c490e41d68901f3",
+      "requirements.txt": "56515f5b3cecdebeac9c82fc3ef670be9e8b49ef02dfbcb98a2886581cd9c6c1",
+      "src/config.yaml": "6256bdabe0e0798f4c197b3d948438c00d14ac65738cfbd6baced96c10e1b7f3",
+      "src/evaluate.py": "afb3a7f773f2dd3408f8ca394f5ac45ea4a30188451c04645105a34f6d8776ed",
+      "src/pipeline.py": "b86f8202465bc419e1a99ec1e73330fd626ae73dac1157d403641b8b89880387"
+    },
+    "file_sizes": {
+      "README.md": 48,
+      "requirements.txt": 13,
+      "src/config.yaml": 27,
+      "src/evaluate.py": 42,
+      "src/pipeline.py": 35
+    },
+    "issue_count": 0,
+    "label": "clean",
+    "missing": [],
+    "modified": [],
+    "total_observed": 5,
+    "total_registered": 5
+  },
+  "dangling_snapshot_probe": {
+    "matched_entry": null,
+    "registry_size": 2,
+    "resolved": false,
+    "snapshot_id": "ENV-DANGLING-PROBE",
+    "status": "dangling"
+  },
+  "dirty_branch": {
+    "clean": false,
+    "extra": [
+      "src/untracked.py"
+    ],
+    "file_digests": {
+      "README.md": "692d7d8f061b0a3e63133a5075dea15ee0cc655f5ba054335c490e41d68901f3",
+      "src/pipeline.py": "94df68a065b9749811c25c4e65ab33f096a13c3043f9fcb76baa9aefc6c702b8",
+      "src/untracked.py": "7c612fd8539021d60bbdca3bfa18897e2a078eca676db6a77539502f26cf36f2"
+    },
+    "file_sizes": {
+      "README.md": 48,
+      "src/pipeline.py": 35,
+      "src/untracked.py": 15
+    },
+    "issue_count": 3,
+    "label": "dirty",
+    "missing": [
+      "src/vanished.py"
+    ],
+    "modified": [
+      "src/pipeline.py"
+    ],
+    "total_observed": 3,
+    "total_registered": 3
+  },
+  "dirty_intercepted": true,
+  "dirty_issue_classes": {
+    "extra": 1,
+    "missing": 1,
+    "modified": 1
+  },
+  "duplicate_positive_probe": {
+    "checked_previous": 1,
+    "duplicate": true,
+    "reasons": [
+      "tag_name_duplicate:v0.0.1-init"
+    ]
+  },
+  "dvc_not_applicable_probe": {
+    "applicable": false,
+    "checked": 0,
+    "detail": "输入未声明使用 DVC，按验收要求如实标记为不适用",
+    "mismatches": [],
+    "status": "not_applicable"
+  },
+  "fingerprint_recompute": {
+    "match": true,
+    "recomputed": "dd9fc0125fabd8a24471e230e6ddaba4c528685c6cde719d4465b8cb8f5a897c",
+    "stored": "dd9fc0125fabd8a24471e230e6ddaba4c528685c6cde719d4465b8cb8f5a897c"
+  },
+  "generated_at": "2026-12-27T04:27:25+00:00",
+  "note": "clean 分支通过并生成标签；dirty 分支被 guard_clean_tree 拦截，未生成任何标签",
+  "schema_check": {
+    "field_count": 11,
+    "format_issues": [],
+    "missing": [],
+    "valid": true
+  },
+  "step": 54,
+  "upstream_053_status": "available"
+}

@@ -1,0 +1,29 @@
+{
+  "blocking_error_count": 0,
+  "checks": {
+    "causal_graph_has_cycle": false,
+    "causal_issues": 0,
+    "collinearity_flagged": 5,
+    "dimension_ok": true,
+    "direction_issues": 0,
+    "duplicate_pairs": 0,
+    "id_uniqueness_ok": true,
+    "level_issues": 0,
+    "operational_all_ok": true,
+    "operations_ok": true,
+    "primary_metric_ok": true,
+    "role_conflicts": 0,
+    "role_coverage_ok": true
+  },
+  "counts": {
+    "causal_edges": 4,
+    "confounder_bindings": 2,
+    "declared_operations": 8,
+    "variables": 9
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "notice": "非合成材料，但不是新采集的实验数据：本变量表由研究者（research_agent 代执行）依据本课题 021 共识识别、022 矛盾识别（两条指标错配伪矛盾）、023 隐含假设（a01-a04）与 024/025 综述审阅意见，把核心研究问题操作化为一份可在统一指标下判定的因子设计。四个变量角色、测量定义、控制策略与混杂绑定均为研究者的设计判断，不是文献原文结论；probe 数组是为共线性/结构自检提供的示例读数，不是实验观测数据。血缘披露：SKILL.md 标注本步输入为「007 假设」，但当前 007 产物主题为『检索增强对事实性错误率的影响』，与本课题『手性比例与方向对胶黏剂粘接强度的影响』不一致，故 hypothesis_ref 一律引用本课题真实上游结论编号（021-cxx / 022-Fxx / 023-a0x），不冒充 007 的 RAG 假设。主指标 V04 采用搭接剪切强度，直接回应 022 指出的『宏观粘附力 vs 弹性模量/ tack 能量纲错配』——在同一力学量下重新判定方向效应。",
+  "schema_issues": [],
+  "statement": "字段格式合法不等于变量已可测量；四类齐全/操作性四要素/量纲一致/因果绑定齐全均按输入逐条复算",
+  "step": 26
+}

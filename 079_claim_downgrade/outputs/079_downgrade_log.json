@@ -1,0 +1,1392 @@
+{
+  "append_only_check": {
+    "history_prefix_preserved": true,
+    "log_length": 9,
+    "monotone_drop": true,
+    "ok": true,
+    "problems": [],
+    "replay_grade_match": true,
+    "replay_text_hash_match": true,
+    "seq_ok": true
+  },
+  "artifact_hashes": {
+    "079_before_after.csv": "417f8ec20eea7dbef9a26cf381b70cd8f89baa57f635340d96fafc38f4b974c0",
+    "079_claim_change_log.jsonl": "42c0e44de42d996c402102a1e2426fe93869f15b28ba64e0b903389e3fa68334",
+    "079_claims_after.json": "52d2d36a8ed234e1f58aa2b0f6910498fdedb37b37d71045b81406d3d1856190",
+    "079_revised_manuscript.md": "67328a0131ebfc3419a3988e2c270009130d531f2796cea9b052eb3dda485eed"
+  },
+  "chain_check": {
+    "genesis": "2b7c50c8a1b497b08347232aeca17fca9ed7b1e0af5f6957940fcd4a22f83e38",
+    "head": "a630757bb6b70720768fa90b704953f919ae78f93fd9672c6c7c5ae179e3dd52",
+    "length": 9,
+    "ok": true
+  },
+  "change_log": [
+    {
+      "claim_id": "SC03",
+      "comment_id": "RC01",
+      "entry_hash": "2a4109d215920481bcc553ae4d89b87d5d03ca879be93cbd0f7049c346dd8771",
+      "new_grade": "C",
+      "new_text_sha256": "ccb865cc02bf958214366b9e91fc57388d6fc535420801c2032311a38947a5e4",
+      "prev_grade": "A",
+      "prev_hash": "2b7c50c8a1b497b08347232aeca17fca9ed7b1e0af5f6957940fcd4a22f83e38",
+      "prev_text_sha256": "d28c09e2758ee86d77f5ea413f22d3bd601516a01fe6cf62df2b47c0168b46ed",
+      "reason": "该表述把合成机制外推到全部场景，超出合成子集记录能支持的范围。",
+      "seq": 1,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC02",
+      "comment_id": "RC02",
+      "entry_hash": "a839bf93ff4c692b6c9995c6853c51899bc089e539c61f7785818eb708d70c1a",
+      "new_grade": "D",
+      "new_text_sha256": "60cfa7e343c8477520825a40f8d3a060446618e9882ee32a98a590eb71637869",
+      "prev_grade": "B",
+      "prev_hash": "2a4109d215920481bcc553ae4d89b87d5d03ca879be93cbd0f7049c346dd8771",
+      "prev_text_sha256": "0969f7e3b58bc4ecdca60e56d36fc6d862909fe2b4fe0c3aaa296d2f0d7a3d2b",
+      "reason": "合成干预与结局的证据为观察性记录，因果方向未被设计支持。",
+      "seq": 2,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC06",
+      "comment_id": "RC03",
+      "entry_hash": "4bd946567e7c137ca923419db5eb741b28b15d89c0fea3201ee4177362a75a75",
+      "new_grade": "E",
+      "new_text_sha256": "cd8d44747a5259900eac6f7548fac69b72cc8cd7819a1ed092132e352fbfa660",
+      "prev_grade": "B",
+      "prev_hash": "a839bf93ff4c692b6c9995c6853c51899bc089e539c61f7785818eb708d70c1a",
+      "prev_text_sha256": "8f74227df729bae3bf3c99a062e9931720c23704b643c9f797f17a6d317801ef",
+      "reason": "该断言无已登记证据，按证据不支持处理，只保留观察记录。",
+      "seq": 3,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC01",
+      "comment_id": "RC04",
+      "entry_hash": "233c4ff986b6c3c25544cb96410d0dfd587339941582cfbb61d36fb4c98aa9dd",
+      "new_grade": "D",
+      "new_text_sha256": "f001e0b1572136811c6178b0987a425d78daac382a80a942b4f85c4ed8cb66fb",
+      "prev_grade": "C",
+      "prev_hash": "4bd946567e7c137ca923419db5eb741b28b15d89c0fea3201ee4177362a75a75",
+      "prev_text_sha256": "47c5423b01641d45a22f750bc5987c01eb948fa618b9aa3f69ae462c62dac281",
+      "reason": "合成标记的组间差异未给出方向，关联强度被写成了比较。",
+      "seq": 4,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC04",
+      "comment_id": "RC05",
+      "entry_hash": "2c88c11b7fc6610bf67e9130ebee53034bc1375ad54215064ee99c9ac79eb6f9",
+      "new_grade": "E",
+      "new_text_sha256": "1ad6b7a620e43f73ce5fd004a7fac6d9991f2025f0e998d127b6d412e3c5c349",
+      "prev_grade": "D",
+      "prev_hash": "233c4ff986b6c3c25544cb96410d0dfd587339941582cfbb61d36fb4c98aa9dd",
+      "prev_text_sha256": "82843ce26ffbf9c363ef17c9622616154c3195c2f5e9326c8277ec17d5d2bb1c",
+      "reason": "合成取值差异仅为记录，缺少不确定性与范围限定。",
+      "seq": 5,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC08",
+      "comment_id": "RC07",
+      "entry_hash": "84e9865f3964fed2670c20f444d0afc0cbbf8c2e5f32f32c3856c83d0c05075a",
+      "new_grade": "E",
+      "new_text_sha256": "5b43fb09397ecf452981c4532b8ef5b7e94cc83df80fad4d618dfd5abca79af8",
+      "prev_grade": "A",
+      "prev_hash": "2c88c11b7fc6610bf67e9130ebee53034bc1375ad54215064ee99c9ac79eb6f9",
+      "prev_text_sha256": "1a2e57730caaf0ede761ae00673ba26b066976c5b0077f690af316068cbe879d",
+      "reason": "机制断言只来自同时出现的观察，不能支撑通路归因。",
+      "seq": 6,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC10",
+      "comment_id": "RC08",
+      "entry_hash": "576f9350cc809256b1d1a2eefd2bef48a638f51a728d5aba34a1e6bf2c84e8f7",
+      "new_grade": "C",
+      "new_text_sha256": "93d55aee1fd2617eead8dfd06bbbb707f6e7302e354e8af0b759c97dc1ba061f",
+      "prev_grade": "B",
+      "prev_hash": "84e9865f3964fed2670c20f444d0afc0cbbf8c2e5f32f32c3856c83d0c05075a",
+      "prev_text_sha256": "b5ede84de06f20a5c8c3c8974935e0c92a931c0f74f3f7015ff4316b7cb08f33",
+      "reason": "第一段合成重复仅支持关联，建议先降到关联级。",
+      "seq": 7,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC10",
+      "comment_id": "RC09",
+      "entry_hash": "a0af2d56ab47247ae54401c7ed711530dbfb4fea2dc250eac0dcc54c637f43ae",
+      "new_grade": "D",
+      "new_text_sha256": "2a2ca66bef22a8c6c2a3a0940e0a359c6ade9ab2e29b9f475efade15d75ddf45",
+      "prev_grade": "C",
+      "prev_hash": "576f9350cc809256b1d1a2eefd2bef48a638f51a728d5aba34a1e6bf2c84e8f7",
+      "prev_text_sha256": "93d55aee1fd2617eead8dfd06bbbb707f6e7302e354e8af0b759c97dc1ba061f",
+      "reason": "同一主张复核显示差异可被合成噪声解释，继续降到描述级。",
+      "seq": 8,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC09",
+      "comment_id": "RC10",
+      "entry_hash": "a630757bb6b70720768fa90b704953f919ae78f93fd9672c6c7c5ae179e3dd52",
+      "new_grade": "D",
+      "new_text_sha256": "6990928f2fd0c1b30af035c9362ae4495de08259c3b06bcb1c7b903a0a38c7bf",
+      "prev_grade": "C",
+      "prev_hash": "a0af2d56ab47247ae54401c7ed711530dbfb4fea2dc250eac0dcc54c637f43ae",
+      "prev_text_sha256": "292132bd8825fbaa253740233b14a5827f996bfa31fb6aef723f6cb3b9eadef1",
+      "reason": "合成读数同步变化缺少方向证据，因果措辞过强。",
+      "seq": 9,
+      "ts": "2026-12-27T05:44:01+00:00"
+    }
+  ],
+  "claims_after": [
+    {
+      "claim_id": "SC01",
+      "evidence_ids": [
+        "SE1"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [
+        {
+          "claim_id": "SC01",
+          "kind": "GRADE_CHANGE",
+          "new_grade": "D",
+          "new_text_sha256": "f001e0b1572136811c6178b0987a425d78daac382a80a942b4f85c4ed8cb66fb",
+          "prev_grade": "C",
+          "prev_text_sha256": "47c5423b01641d45a22f750bc5987c01eb948fa618b9aa3f69ae462c62dac281",
+          "reason": "合成标记的组间差异未给出方向，关联强度被写成了比较。",
+          "seq": 4,
+          "source_comment_id": "RC04",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成标记在合成分组中的分布可能不同，差异方向不确定。",
+      "text_length": 26,
+      "text_sha256": "f001e0b1572136811c6178b0987a425d78daac382a80a942b4f85c4ed8cb66fb"
+    },
+    {
+      "claim_id": "SC02",
+      "evidence_ids": [
+        "SE2"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [
+        {
+          "claim_id": "SC02",
+          "kind": "GRADE_CHANGE",
+          "new_grade": "D",
+          "new_text_sha256": "60cfa7e343c8477520825a40f8d3a060446618e9882ee32a98a590eb71637869",
+          "prev_grade": "B",
+          "prev_text_sha256": "0969f7e3b58bc4ecdca60e56d36fc6d862909fe2b4fe0c3aaa296d2f0d7a3d2b",
+          "reason": "合成干预与结局的证据为观察性记录，因果方向未被设计支持。",
+          "seq": 2,
+          "source_comment_id": "RC02",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成干预与合成结局同时出现变化，尚不能判断方向。",
+      "text_length": 24,
+      "text_sha256": "60cfa7e343c8477520825a40f8d3a060446618e9882ee32a98a590eb71637869"
+    },
+    {
+      "claim_id": "SC03",
+      "evidence_ids": [
+        "SE3"
+      ],
+      "grade": "C",
+      "grade_label": "关联级断言",
+      "grade_rank": 3,
+      "history": [
+        {
+          "claim_id": "SC03",
+          "kind": "GRADE_CHANGE",
+          "new_grade": "C",
+          "new_text_sha256": "ccb865cc02bf958214366b9e91fc57388d6fc535420801c2032311a38947a5e4",
+          "prev_grade": "A",
+          "prev_text_sha256": "d28c09e2758ee86d77f5ea413f22d3bd601516a01fe6cf62df2b47c0168b46ed",
+          "reason": "该表述把合成机制外推到全部场景，超出合成子集记录能支持的范围。",
+          "seq": 1,
+          "source_comment_id": "RC01",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "在合成子集内，该合成机制可能与合成结局存在关联。",
+      "text_length": 24,
+      "text_sha256": "ccb865cc02bf958214366b9e91fc57388d6fc535420801c2032311a38947a5e4"
+    },
+    {
+      "claim_id": "SC04",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "grade": "E",
+      "grade_label": "仅记录或不确定表述",
+      "grade_rank": 1,
+      "history": [
+        {
+          "claim_id": "SC04",
+          "kind": "E_GRADE_TRACE",
+          "new_grade": "E",
+          "new_text_sha256": "1ad6b7a620e43f73ce5fd004a7fac6d9991f2025f0e998d127b6d412e3c5c349",
+          "prev_grade": "D",
+          "prev_text_sha256": "82843ce26ffbf9c363ef17c9622616154c3195c2f5e9326c8277ec17d5d2bb1c",
+          "reason": "合成取值差异仅为记录，缺少不确定性与范围限定。",
+          "seq": 5,
+          "source_comment_id": "RC05",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成分组的合成取值与合成对照的差异仅为观察记录，不能据此推断。",
+      "text_length": 31,
+      "text_sha256": "1ad6b7a620e43f73ce5fd004a7fac6d9991f2025f0e998d127b6d412e3c5c349"
+    },
+    {
+      "claim_id": "SC05",
+      "evidence_ids": [
+        "SE5"
+      ],
+      "grade": "C",
+      "grade_label": "关联级断言",
+      "grade_rank": 3,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成评分与合成等级之间呈单调关系。",
+      "text_length": 17,
+      "text_sha256": "a4e9b4a840bddae01c86d70f99d50bb3bcfc6af7fe52a273eaddc8d626cbca92"
+    },
+    {
+      "claim_id": "SC06",
+      "evidence_ids": [],
+      "grade": "E",
+      "grade_label": "仅记录或不确定表述",
+      "grade_rank": 1,
+      "history": [
+        {
+          "claim_id": "SC06",
+          "kind": "E_GRADE_TRACE",
+          "new_grade": "E",
+          "new_text_sha256": "cd8d44747a5259900eac6f7548fac69b72cc8cd7819a1ed092132e352fbfa660",
+          "prev_grade": "B",
+          "prev_text_sha256": "8f74227df729bae3bf3c99a062e9931720c23704b643c9f797f17a6d317801ef",
+          "reason": "该断言无已登记证据，按证据不支持处理，只保留观察记录。",
+          "seq": 3,
+          "source_comment_id": "RC03",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成处理与合成指标的关系目前仅能作为观察记录，尚未验证。",
+      "text_length": 28,
+      "text_sha256": "cd8d44747a5259900eac6f7548fac69b72cc8cd7819a1ed092132e352fbfa660"
+    },
+    {
+      "claim_id": "SC07",
+      "evidence_ids": [
+        "SE7"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成样本中观察到合成副产物。",
+      "text_length": 14,
+      "text_sha256": "21e76a377725a9c190dbee18b7b1d9eca47ded8d849681d11ab93887a4ff4a5f"
+    },
+    {
+      "claim_id": "SC08",
+      "evidence_ids": [
+        "SE8"
+      ],
+      "grade": "E",
+      "grade_label": "仅记录或不确定表述",
+      "grade_rank": 1,
+      "history": [
+        {
+          "claim_id": "SC08",
+          "kind": "E_GRADE_TRACE",
+          "new_grade": "E",
+          "new_text_sha256": "5b43fb09397ecf452981c4532b8ef5b7e94cc83df80fad4d618dfd5abca79af8",
+          "prev_grade": "A",
+          "prev_text_sha256": "1a2e57730caaf0ede761ae00673ba26b066976c5b0077f690af316068cbe879d",
+          "reason": "机制断言只来自同时出现的观察，不能支撑通路归因。",
+          "seq": 6,
+          "source_comment_id": "RC07",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成通路与合成效应可能同时出现，不能排除其他来源，机制尚不能确认。",
+      "text_length": 33,
+      "text_sha256": "5b43fb09397ecf452981c4532b8ef5b7e94cc83df80fad4d618dfd5abca79af8"
+    },
+    {
+      "claim_id": "SC09",
+      "evidence_ids": [
+        "SE9"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [
+        {
+          "claim_id": "SC09",
+          "kind": "GRADE_CHANGE",
+          "new_grade": "D",
+          "new_text_sha256": "6990928f2fd0c1b30af035c9362ae4495de08259c3b06bcb1c7b903a0a38c7bf",
+          "prev_grade": "C",
+          "prev_text_sha256": "292132bd8825fbaa253740233b14a5827f996bfa31fb6aef723f6cb3b9eadef1",
+          "reason": "合成读数同步变化缺少方向证据，因果措辞过强。",
+          "seq": 9,
+          "source_comment_id": "RC10",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成条件改变时合成读数可能同步变化，尚不能确认因果关系。",
+      "text_length": 28,
+      "text_sha256": "6990928f2fd0c1b30af035c9362ae4495de08259c3b06bcb1c7b903a0a38c7bf"
+    },
+    {
+      "claim_id": "SC10",
+      "evidence_ids": [
+        "SE10"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [
+        {
+          "claim_id": "SC10",
+          "kind": "INITIAL_GRADE",
+          "new_grade": "B",
+          "new_text_sha256": "",
+          "prev_grade": "",
+          "prev_text_sha256": "",
+          "reason": "合成自检材料的初始登记",
+          "seq": 0,
+          "source_comment_id": "",
+          "ts": "2020-01-01T00:00:00+00:00"
+        },
+        {
+          "claim_id": "SC10",
+          "kind": "GRADE_CHANGE",
+          "new_grade": "C",
+          "new_text_sha256": "93d55aee1fd2617eead8dfd06bbbb707f6e7302e354e8af0b759c97dc1ba061f",
+          "prev_grade": "B",
+          "prev_text_sha256": "b5ede84de06f20a5c8c3c8974935e0c92a931c0f74f3f7015ff4316b7cb08f33",
+          "reason": "第一段合成重复仅支持关联，建议先降到关联级。",
+          "seq": 7,
+          "source_comment_id": "RC08",
+          "ts": "2026-12-27T05:44:01+00:00"
+        },
+        {
+          "claim_id": "SC10",
+          "kind": "GRADE_CHANGE",
+          "new_grade": "D",
+          "new_text_sha256": "2a2ca66bef22a8c6c2a3a0940e0a359c6ade9ab2e29b9f475efade15d75ddf45",
+          "prev_grade": "C",
+          "prev_text_sha256": "93d55aee1fd2617eead8dfd06bbbb707f6e7302e354e8af0b759c97dc1ba061f",
+          "reason": "同一主张复核显示差异可被合成噪声解释，继续降到描述级。",
+          "seq": 8,
+          "source_comment_id": "RC09",
+          "ts": "2026-12-27T05:44:01+00:00"
+        }
+      ],
+      "history_count": 3,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成重复实验的合成读数差异可能来自合成噪声，有待更多重复。",
+      "text_length": 29,
+      "text_sha256": "2a2ca66bef22a8c6c2a3a0940e0a359c6ade9ab2e29b9f475efade15d75ddf45"
+    }
+  ],
+  "claims_before": [
+    {
+      "claim_id": "SC01",
+      "evidence_ids": [
+        "SE1"
+      ],
+      "grade": "C",
+      "grade_label": "关联级断言",
+      "grade_rank": 3,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成表述一：合成分组与合成标记之间存在关联。",
+      "text_length": 22,
+      "text_sha256": "47c5423b01641d45a22f750bc5987c01eb948fa618b9aa3f69ae462c62dac281"
+    },
+    {
+      "claim_id": "SC02",
+      "evidence_ids": [
+        "SE2"
+      ],
+      "grade": "B",
+      "grade_label": "比较级断言",
+      "grade_rank": 4,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成表述二：合成干预导致合成结局发生变化。",
+      "text_length": 21,
+      "text_sha256": "0969f7e3b58bc4ecdca60e56d36fc6d862909fe2b4fe0c3aaa296d2f0d7a3d2b"
+    },
+    {
+      "claim_id": "SC03",
+      "evidence_ids": [
+        "SE3"
+      ],
+      "grade": "A",
+      "grade_label": "强断言级（因果或普适）",
+      "grade_rank": 5,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成表述三：该合成机制可推广到全部合成场景。",
+      "text_length": 22,
+      "text_sha256": "d28c09e2758ee86d77f5ea413f22d3bd601516a01fe6cf62df2b47c0168b46ed"
+    },
+    {
+      "claim_id": "SC04",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成分组的合成取值高于合成对照。",
+      "text_length": 16,
+      "text_sha256": "82843ce26ffbf9c363ef17c9622616154c3195c2f5e9326c8277ec17d5d2bb1c"
+    },
+    {
+      "claim_id": "SC05",
+      "evidence_ids": [
+        "SE5"
+      ],
+      "grade": "C",
+      "grade_label": "关联级断言",
+      "grade_rank": 3,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成评分与合成等级之间呈单调关系。",
+      "text_length": 17,
+      "text_sha256": "a4e9b4a840bddae01c86d70f99d50bb3bcfc6af7fe52a273eaddc8d626cbca92"
+    },
+    {
+      "claim_id": "SC06",
+      "evidence_ids": [],
+      "grade": "B",
+      "grade_label": "比较级断言",
+      "grade_rank": 4,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成处理使合成指标升高。",
+      "text_length": 12,
+      "text_sha256": "8f74227df729bae3bf3c99a062e9931720c23704b643c9f797f17a6d317801ef"
+    },
+    {
+      "claim_id": "SC07",
+      "evidence_ids": [
+        "SE7"
+      ],
+      "grade": "D",
+      "grade_label": "描述级断言",
+      "grade_rank": 2,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成样本中观察到合成副产物。",
+      "text_length": 14,
+      "text_sha256": "21e76a377725a9c190dbee18b7b1d9eca47ded8d849681d11ab93887a4ff4a5f"
+    },
+    {
+      "claim_id": "SC08",
+      "evidence_ids": [
+        "SE8"
+      ],
+      "grade": "A",
+      "grade_label": "强断言级（因果或普适）",
+      "grade_rank": 5,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成通路是合成效应的唯一原因。",
+      "text_length": 15,
+      "text_sha256": "1a2e57730caaf0ede761ae00673ba26b066976c5b0077f690af316068cbe879d"
+    },
+    {
+      "claim_id": "SC09",
+      "evidence_ids": [
+        "SE9"
+      ],
+      "grade": "C",
+      "grade_label": "关联级断言",
+      "grade_rank": 3,
+      "history": [],
+      "history_count": 0,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成条件改变时合成读数同步变化。",
+      "text_length": 16,
+      "text_sha256": "292132bd8825fbaa253740233b14a5827f996bfa31fb6aef723f6cb3b9eadef1"
+    },
+    {
+      "claim_id": "SC10",
+      "evidence_ids": [
+        "SE10"
+      ],
+      "grade": "B",
+      "grade_label": "比较级断言",
+      "grade_rank": 4,
+      "history": [
+        {
+          "claim_id": "SC10",
+          "kind": "INITIAL_GRADE",
+          "new_grade": "B",
+          "new_text_sha256": "",
+          "prev_grade": "",
+          "prev_text_sha256": "",
+          "reason": "合成自检材料的初始登记",
+          "seq": 0,
+          "source_comment_id": "",
+          "ts": "2020-01-01T00:00:00+00:00"
+        }
+      ],
+      "history_count": 1,
+      "note": "",
+      "source": "合成自检材料",
+      "text": "合成重复实验给出一致的合成读数。",
+      "text_length": 16,
+      "text_sha256": "b5ede84de06f20a5c8c3c8974935e0c92a931c0f74f3f7015ff4316b7cb08f33"
+    }
+  ],
+  "comment_types": [
+    "overstated",
+    "evidence_unsupported",
+    "uncertainty_missing",
+    "extrapolation",
+    "wording"
+  ],
+  "comments": [
+    {
+      "claim_id": "SC03",
+      "comment_id": "RC01",
+      "comment_type": "extrapolation",
+      "comment_type_label": "外推过度",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 1,
+      "original_grade": "A",
+      "reason": "该表述把合成机制外推到全部场景，超出合成子集记录能支持的范围。",
+      "reviewer": "合成审阅人甲",
+      "revised_text": "在合成子集内，该合成机制可能与合成结局存在关联。",
+      "suggested_grade": "C"
+    },
+    {
+      "claim_id": "SC02",
+      "comment_id": "RC02",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 2,
+      "original_grade": "B",
+      "reason": "合成干预与结局的证据为观察性记录，因果方向未被设计支持。",
+      "reviewer": "合成审阅人甲",
+      "revised_text": "合成干预与合成结局同时出现变化，尚不能判断方向。",
+      "suggested_grade": "D"
+    },
+    {
+      "claim_id": "SC06",
+      "comment_id": "RC03",
+      "comment_type": "evidence_unsupported",
+      "comment_type_label": "证据不支持",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 3,
+      "original_grade": "B",
+      "reason": "该断言无已登记证据，按证据不支持处理，只保留观察记录。",
+      "reviewer": "合成审阅人乙",
+      "revised_text": "合成处理与合成指标的关系目前仅能作为观察记录，尚未验证。",
+      "suggested_grade": "E"
+    },
+    {
+      "claim_id": "SC01",
+      "comment_id": "RC04",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 4,
+      "original_grade": "C",
+      "reason": "合成标记的组间差异未给出方向，关联强度被写成了比较。",
+      "reviewer": "合成审阅人乙",
+      "revised_text": "合成标记在合成分组中的分布可能不同，差异方向不确定。",
+      "suggested_grade": "D"
+    },
+    {
+      "claim_id": "SC04",
+      "comment_id": "RC05",
+      "comment_type": "uncertainty_missing",
+      "comment_type_label": "缺不确定性",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 5,
+      "original_grade": "D",
+      "reason": "合成取值差异仅为记录，缺少不确定性与范围限定。",
+      "reviewer": "合成审阅人丙",
+      "revised_text": "合成分组的合成取值与合成对照的差异仅为观察记录，不能据此推断。",
+      "suggested_grade": "E"
+    },
+    {
+      "claim_id": "SC05",
+      "comment_id": "RC06",
+      "comment_type": "wording",
+      "comment_type_label": "措辞绝对化",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 6,
+      "original_grade": "C",
+      "reason": "复核后认为该表述强度与证据匹配，无需降级。",
+      "reviewer": "合成审阅人丙",
+      "revised_text": "",
+      "suggested_grade": "C"
+    },
+    {
+      "claim_id": "SC08",
+      "comment_id": "RC07",
+      "comment_type": "extrapolation",
+      "comment_type_label": "外推过度",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 7,
+      "original_grade": "A",
+      "reason": "机制断言只来自同时出现的观察，不能支撑通路归因。",
+      "reviewer": "合成审阅人甲",
+      "revised_text": "合成通路与合成效应可能同时出现，不能排除其他来源，机制尚不能确认。",
+      "suggested_grade": "E"
+    },
+    {
+      "claim_id": "SC10",
+      "comment_id": "RC08",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 8,
+      "original_grade": "B",
+      "reason": "第一段合成重复仅支持关联，建议先降到关联级。",
+      "reviewer": "合成审阅人乙",
+      "revised_text": "合成重复实验的合成读数可能一致，但仅在合成子集内观察到。",
+      "suggested_grade": "C"
+    },
+    {
+      "claim_id": "SC10",
+      "comment_id": "RC09",
+      "comment_type": "uncertainty_missing",
+      "comment_type_label": "缺不确定性",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 9,
+      "original_grade": "C",
+      "reason": "同一主张复核显示差异可被合成噪声解释，继续降到描述级。",
+      "reviewer": "合成审阅人丙",
+      "revised_text": "合成重复实验的合成读数差异可能来自合成噪声，有待更多重复。",
+      "suggested_grade": "D"
+    },
+    {
+      "claim_id": "SC09",
+      "comment_id": "RC10",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "note": "",
+      "order_index": 10,
+      "original_grade": "C",
+      "reason": "合成读数同步变化缺少方向证据，因果措辞过强。",
+      "reviewer": "合成审阅人甲",
+      "revised_text": "合成条件改变时合成读数可能同步变化，尚不能确认因果关系。",
+      "suggested_grade": "D"
+    }
+  ],
+  "config": {
+    "allow_identical_revised_text": false,
+    "duplicate_comment_jaccard": 0.95,
+    "hedge_required_at_or_below": "C",
+    "max_text_shrink_ratio": 0.5,
+    "min_revised_chars": 6,
+    "require_hedge_marker": true,
+    "strict_original_grade": true
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "079_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/079_input.json",
+      "rows": 1,
+      "sha256": "7d2270c4377380ca35fad7f82eb126ef98fae759490d1c7c0a083153b71d20c6"
+    },
+    {
+      "name": "upstream_078",
+      "origin": "UPSTREAM_STEP_078",
+      "path": "078_red_team_review/outputs/078_redteam.md",
+      "rows": 1,
+      "sha256": "140ec08adac8953d6f03307564a91b173387ba4be8c6874ea4aa6d94d4caaea2"
+    }
+  ],
+  "doc_sections": [
+    "口径与总览",
+    "等级口径与前后分布",
+    "降级前后对照表",
+    "E级留痕清单",
+    "未变更与受阻意见",
+    "降级后修订稿正文",
+    "不确定性与措辞核对",
+    "复核与数据血缘"
+  ],
+  "downgrades": [
+    {
+      "after_grade": "C",
+      "after_grade_label": "关联级断言",
+      "after_text": "在合成子集内，该合成机制可能与合成结局存在关联。",
+      "before_grade": "A",
+      "before_grade_label": "强断言级（因果或普适）",
+      "before_text": "合成表述三：该合成机制可推广到全部合成场景。",
+      "change_seq": 1,
+      "claim_id": "SC03",
+      "comment_id": "RC01",
+      "comment_type": "extrapolation",
+      "comment_type_label": "外推过度",
+      "drop_units": 2,
+      "e_grade_trace": false,
+      "edit_distance": 15,
+      "hedge_added": 1,
+      "hedge_after": [
+        "可能"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.625,
+      "reason": "该表述把合成机制外推到全部场景，超出合成子集记录能支持的范围。",
+      "record_id": "DG-001",
+      "similarity": 0.222222222222,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "D",
+      "after_grade_label": "描述级断言",
+      "after_text": "合成干预与合成结局同时出现变化，尚不能判断方向。",
+      "before_grade": "B",
+      "before_grade_label": "比较级断言",
+      "before_text": "合成表述二：合成干预导致合成结局发生变化。",
+      "change_seq": 2,
+      "claim_id": "SC02",
+      "comment_id": "RC02",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "drop_units": 2,
+      "e_grade_trace": false,
+      "edit_distance": 20,
+      "hedge_added": 1,
+      "hedge_after": [
+        "尚不能"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.833333333333,
+      "reason": "合成干预与结局的证据为观察性记录，因果方向未被设计支持。",
+      "record_id": "DG-002",
+      "similarity": 0.296296296296,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "E",
+      "after_grade_label": "仅记录或不确定表述",
+      "after_text": "合成处理与合成指标的关系目前仅能作为观察记录，尚未验证。",
+      "before_grade": "B",
+      "before_grade_label": "比较级断言",
+      "before_text": "合成处理使合成指标升高。",
+      "change_seq": 3,
+      "claim_id": "SC06",
+      "comment_id": "RC03",
+      "comment_type": "evidence_unsupported",
+      "comment_type_label": "证据不支持",
+      "drop_units": 3,
+      "e_grade_trace": true,
+      "edit_distance": 19,
+      "hedge_added": 3,
+      "hedge_after": [
+        "尚未",
+        "仅能",
+        "未验证"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.678571428571,
+      "reason": "该断言无已登记证据，按证据不支持处理，只保留观察记录。",
+      "record_id": "DG-003",
+      "similarity": 0.222222222222,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "D",
+      "after_grade_label": "描述级断言",
+      "after_text": "合成标记在合成分组中的分布可能不同，差异方向不确定。",
+      "before_grade": "C",
+      "before_grade_label": "关联级断言",
+      "before_text": "合成表述一：合成分组与合成标记之间存在关联。",
+      "change_seq": 4,
+      "claim_id": "SC01",
+      "comment_id": "RC04",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "drop_units": 1,
+      "e_grade_trace": false,
+      "edit_distance": 20,
+      "hedge_added": 2,
+      "hedge_after": [
+        "可能",
+        "不确定"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.769230769231,
+      "reason": "合成标记的组间差异未给出方向，关联强度被写成了比较。",
+      "record_id": "DG-004",
+      "similarity": 0.241379310345,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "E",
+      "after_grade_label": "仅记录或不确定表述",
+      "after_text": "合成分组的合成取值与合成对照的差异仅为观察记录，不能据此推断。",
+      "before_grade": "D",
+      "before_grade_label": "描述级断言",
+      "before_text": "合成分组的合成取值高于合成对照。",
+      "change_seq": 5,
+      "claim_id": "SC04",
+      "comment_id": "RC05",
+      "comment_type": "uncertainty_missing",
+      "comment_type_label": "缺不确定性",
+      "drop_units": 1,
+      "e_grade_trace": true,
+      "edit_distance": 18,
+      "hedge_added": 1,
+      "hedge_after": [
+        "不能据此"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.58064516129,
+      "reason": "合成取值差异仅为记录，缺少不确定性与范围限定。",
+      "record_id": "DG-005",
+      "similarity": 0.346153846154,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "E",
+      "after_grade_label": "仅记录或不确定表述",
+      "after_text": "合成通路与合成效应可能同时出现，不能排除其他来源，机制尚不能确认。",
+      "before_grade": "A",
+      "before_grade_label": "强断言级（因果或普适）",
+      "before_text": "合成通路是合成效应的唯一原因。",
+      "change_seq": 6,
+      "claim_id": "SC08",
+      "comment_id": "RC07",
+      "comment_type": "extrapolation",
+      "comment_type_label": "外推过度",
+      "drop_units": 4,
+      "e_grade_trace": true,
+      "edit_distance": 24,
+      "hedge_added": 3,
+      "hedge_after": [
+        "可能",
+        "尚不能",
+        "不能排除"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.727272727273,
+      "reason": "机制断言只来自同时出现的观察，不能支撑通路归因。",
+      "record_id": "DG-006",
+      "similarity": 0.193548387097,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "C",
+      "after_grade_label": "关联级断言",
+      "after_text": "合成重复实验的合成读数可能一致，但仅在合成子集内观察到。",
+      "before_grade": "B",
+      "before_grade_label": "比较级断言",
+      "before_text": "合成重复实验给出一致的合成读数。",
+      "change_seq": 7,
+      "claim_id": "SC10",
+      "comment_id": "RC08",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "drop_units": 1,
+      "e_grade_trace": false,
+      "edit_distance": 17,
+      "hedge_added": 1,
+      "hedge_after": [
+        "可能"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.607142857143,
+      "reason": "第一段合成重复仅支持关联，建议先降到关联级。",
+      "record_id": "DG-007",
+      "similarity": 0.458333333333,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "D",
+      "after_grade_label": "描述级断言",
+      "after_text": "合成重复实验的合成读数差异可能来自合成噪声，有待更多重复。",
+      "before_grade": "C",
+      "before_grade_label": "关联级断言",
+      "before_text": "合成重复实验的合成读数可能一致，但仅在合成子集内观察到。",
+      "change_seq": 8,
+      "claim_id": "SC10",
+      "comment_id": "RC09",
+      "comment_type": "uncertainty_missing",
+      "comment_type_label": "缺不确定性",
+      "drop_units": 1,
+      "e_grade_trace": false,
+      "edit_distance": 16,
+      "hedge_added": 1,
+      "hedge_after": [
+        "可能",
+        "有待"
+      ],
+      "hedge_before": [
+        "可能"
+      ],
+      "normalized_edit_distance": 0.551724137931,
+      "reason": "同一主张复核显示差异可被合成噪声解释，继续降到描述级。",
+      "record_id": "DG-008",
+      "similarity": 0.34375,
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "after_grade": "D",
+      "after_grade_label": "描述级断言",
+      "after_text": "合成条件改变时合成读数可能同步变化，尚不能确认因果关系。",
+      "before_grade": "C",
+      "before_grade_label": "关联级断言",
+      "before_text": "合成条件改变时合成读数同步变化。",
+      "change_seq": 9,
+      "claim_id": "SC09",
+      "comment_id": "RC10",
+      "comment_type": "overstated",
+      "comment_type_label": "表述过强",
+      "drop_units": 1,
+      "e_grade_trace": false,
+      "edit_distance": 12,
+      "hedge_added": 2,
+      "hedge_after": [
+        "可能",
+        "尚不能"
+      ],
+      "hedge_before": [],
+      "normalized_edit_distance": 0.428571428571,
+      "reason": "合成读数同步变化缺少方向证据，因果措辞过强。",
+      "record_id": "DG-009",
+      "similarity": 0.545454545455,
+      "ts": "2026-12-27T05:44:01+00:00"
+    }
+  ],
+  "e_grade_traces": [
+    {
+      "claim_id": "SC06",
+      "history_index": 0,
+      "matched_record": true,
+      "new_grade": "E",
+      "prev_grade": "B",
+      "reason": "该断言无已登记证据，按证据不支持处理，只保留观察记录。",
+      "record_id": "DG-003",
+      "seq": 3,
+      "source_comment_id": "RC03",
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC04",
+      "history_index": 0,
+      "matched_record": true,
+      "new_grade": "E",
+      "prev_grade": "D",
+      "reason": "合成取值差异仅为记录，缺少不确定性与范围限定。",
+      "record_id": "DG-005",
+      "seq": 5,
+      "source_comment_id": "RC05",
+      "ts": "2026-12-27T05:44:01+00:00"
+    },
+    {
+      "claim_id": "SC08",
+      "history_index": 0,
+      "matched_record": true,
+      "new_grade": "E",
+      "prev_grade": "A",
+      "reason": "机制断言只来自同时出现的观察，不能支撑通路归因。",
+      "record_id": "DG-006",
+      "seq": 6,
+      "source_comment_id": "RC07",
+      "ts": "2026-12-27T05:44:01+00:00"
+    }
+  ],
+  "generated_at": "2026-12-27T05:44:01+00:00",
+  "grade_scale": {
+    "labels": {
+      "A": "强断言级（因果或普适）",
+      "B": "比较级断言",
+      "C": "关联级断言",
+      "D": "描述级断言",
+      "E": "仅记录或不确定表述"
+    },
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "policy": "降级只允许同级或更弱；跨到 E 级必须在 Claim 记录中留痕",
+    "rank": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "strongest": "A",
+    "weakest": "E"
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "outcome_statuses": [
+    "applied",
+    "no_change",
+    "blocked_upgrade",
+    "blocked_invalid"
+  ],
+  "outcomes": [
+    {
+      "after_grade": "C",
+      "before_grade": "A",
+      "claim_id": "SC03",
+      "code": "",
+      "comment_id": "RC01",
+      "detail": "已按意见 RC01 把主张 SC03 从 A 级降到 C 级（降 2 档）",
+      "drop_units": 2,
+      "record_id": "DG-001",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "D",
+      "before_grade": "B",
+      "claim_id": "SC02",
+      "code": "",
+      "comment_id": "RC02",
+      "detail": "已按意见 RC02 把主张 SC02 从 B 级降到 D 级（降 2 档）",
+      "drop_units": 2,
+      "record_id": "DG-002",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "E",
+      "before_grade": "B",
+      "claim_id": "SC06",
+      "code": "",
+      "comment_id": "RC03",
+      "detail": "已按意见 RC03 把主张 SC06 从 B 级降到 E 级（降 3 档）",
+      "drop_units": 3,
+      "record_id": "DG-003",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "D",
+      "before_grade": "C",
+      "claim_id": "SC01",
+      "code": "",
+      "comment_id": "RC04",
+      "detail": "已按意见 RC04 把主张 SC01 从 C 级降到 D 级（降 1 档）",
+      "drop_units": 1,
+      "record_id": "DG-004",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "E",
+      "before_grade": "D",
+      "claim_id": "SC04",
+      "code": "",
+      "comment_id": "RC05",
+      "detail": "已按意见 RC05 把主张 SC04 从 D 级降到 E 级（降 1 档）",
+      "drop_units": 1,
+      "record_id": "DG-005",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "C",
+      "before_grade": "C",
+      "claim_id": "SC05",
+      "code": "",
+      "comment_id": "RC06",
+      "detail": "意见 RC06 的建议级别 C 与当前级别相同，无需降级；本次不改动表述",
+      "drop_units": 0,
+      "record_id": "",
+      "status": "no_change",
+      "status_label": "级别未变"
+    },
+    {
+      "after_grade": "E",
+      "before_grade": "A",
+      "claim_id": "SC08",
+      "code": "",
+      "comment_id": "RC07",
+      "detail": "已按意见 RC07 把主张 SC08 从 A 级降到 E 级（降 4 档）",
+      "drop_units": 4,
+      "record_id": "DG-006",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "C",
+      "before_grade": "B",
+      "claim_id": "SC10",
+      "code": "",
+      "comment_id": "RC08",
+      "detail": "已按意见 RC08 把主张 SC10 从 B 级降到 C 级（降 1 档）",
+      "drop_units": 1,
+      "record_id": "DG-007",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "D",
+      "before_grade": "C",
+      "claim_id": "SC10",
+      "code": "",
+      "comment_id": "RC09",
+      "detail": "已按意见 RC09 把主张 SC10 从 C 级降到 D 级（降 1 档）",
+      "drop_units": 1,
+      "record_id": "DG-008",
+      "status": "applied",
+      "status_label": "已执行降级"
+    },
+    {
+      "after_grade": "D",
+      "before_grade": "C",
+      "claim_id": "SC09",
+      "code": "",
+      "comment_id": "RC10",
+      "detail": "已按意见 RC10 把主张 SC09 从 C 级降到 D 级（降 1 档）",
+      "drop_units": 1,
+      "record_id": "DG-009",
+      "status": "applied",
+      "status_label": "已执行降级"
+    }
+  ],
+  "recompute_check": {
+    "checked_claims": 10,
+    "checked_log_entries": 9,
+    "checked_outcomes": 10,
+    "checked_records": 9,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "a630757bb6b70720768fa90b704953f919ae78f93fd9672c6c7c5ae179e3dd52"
+  },
+  "run_ts": "2026-12-27T05:44:01+00:00",
+  "slug": "claim_downgrade",
+  "spec": {
+    "acceptance": "每条降级有前后对照；E 级变化在 Claim 记录中留痕",
+    "artifact": "outputs/079_downgrade_log.json",
+    "duty": "按红队意见降级过强主张，补不确定性",
+    "inputs": "078",
+    "number": "079",
+    "outputs": "修订稿 + 降级记录",
+    "rk": "A7/K9"
+  },
+  "step": 79,
+  "summary": {
+    "accounted": true,
+    "applied_total": 9,
+    "blocked_invalid_total": 0,
+    "blocked_total": 0,
+    "blocked_upgrade_total": 0,
+    "blocking_count": 0,
+    "change_log_length": 9,
+    "claim_total": 10,
+    "claims_changed": 8,
+    "claims_unchanged": 2,
+    "comment_total": 10,
+    "coverage_claims": 9,
+    "coverage_ratio": 0.9,
+    "e_reaching_total": 3,
+    "e_trace_total": 3,
+    "grade_counts_after": {
+      "A": 0,
+      "B": 0,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    },
+    "grade_counts_before": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "E": 0
+    },
+    "hedge_added_records": 9,
+    "hedge_coverage": 1.0,
+    "hedge_records": 9,
+    "max_drop": 4,
+    "mean_drop": 1.777777777778,
+    "mean_normalized_edit": 0.644610204816,
+    "mean_overall_drop": 1.6,
+    "mean_rank_after": 1.9,
+    "mean_rank_before": 3.5,
+    "mean_similarity": 0.318817795903,
+    "no_change_total": 1,
+    "outcome_total": 10,
+    "text_changed_total": 9,
+    "total_drop_units": 16,
+    "transition_counts": {
+      "A->C": 1,
+      "A->E": 1,
+      "B->C": 1,
+      "B->D": 1,
+      "B->E": 1,
+      "C->D": 3,
+      "D->E": 1
+    },
+    "warning_count": 1,
+    "weakest_after_total": 3
+  },
+  "synthetic": true,
+  "trace_fields": [
+    "kind",
+    "seq",
+    "claim_id",
+    "source_comment_id",
+    "prev_grade",
+    "new_grade",
+    "reason",
+    "ts",
+    "prev_text_sha256",
+    "new_text_sha256"
+  ],
+  "upstream": {
+    "artifact": "078_red_team_review/outputs/078_redteam.md",
+    "available": true,
+    "comment_reference_ratio": 0.5,
+    "cross_checked": true,
+    "files": [
+      "078_redteam.md"
+    ],
+    "issue_claim_ids": [
+      "SC03",
+      "SC04",
+      "SC05",
+      "SC06",
+      "SC10"
+    ],
+    "issue_count": 5,
+    "issue_ids": [
+      "RT-001",
+      "RT-002",
+      "RT-003",
+      "RT-004",
+      "RT-005"
+    ],
+    "matched_claim_ids": [
+      "SC03",
+      "SC04",
+      "SC05",
+      "SC06",
+      "SC10"
+    ],
+    "reason": "上游 078 意见明细可用，已按其主张编号做交叉核对",
+    "step": 78
+  },
+  "upstream_check": {
+    "artifact": "078_red_team_review/outputs/078_redteam.md",
+    "available": true,
+    "comment_reference_ratio": 0.5,
+    "cross_checked": true,
+    "files": [
+      "078_redteam.md"
+    ],
+    "issue_claim_ids": [
+      "SC03",
+      "SC04",
+      "SC05",
+      "SC06",
+      "SC10"
+    ],
+    "issue_count": 5,
+    "issue_ids": [
+      "RT-001",
+      "RT-002",
+      "RT-003",
+      "RT-004",
+      "RT-005"
+    ],
+    "matched_claim_ids": [
+      "SC03",
+      "SC04",
+      "SC05",
+      "SC06",
+      "SC10"
+    ],
+    "reason": "上游 078 意见明细可用，已按其主张编号做交叉核对",
+    "step": 78
+  },
+  "violations": [
+    {
+      "code": "CLAIM_UNUSED",
+      "detail": "主张 SC07 未被任何红队意见触及，需确认是判定为匹配还是漏审",
+      "severity": "warning",
+      "subject_id": "SC07"
+    }
+  ]
+}

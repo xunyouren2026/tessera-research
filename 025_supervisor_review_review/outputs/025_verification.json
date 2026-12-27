@@ -1,0 +1,176 @@
+{
+  "agenda_conservation": {
+    "conserved": true,
+    "covered_count": 1,
+    "dedup_removed": 0,
+    "expected_count": 1,
+    "extra": [],
+    "missing": [],
+    "produced_item_count": 1,
+    "target_step": 75
+  },
+  "agenda_dedup_removed": [],
+  "confirmation_statuses": [
+    {
+      "complete": true,
+      "confirmed": true,
+      "confirmed_at": "2026-11-14",
+      "confirmed_by": "研究者自审（research_agent 代执行，非导师本人）",
+      "contradiction_id": "chirality-vs-adhesion-strength::f01::f02::elastic-modulus|macroscale-adhesion",
+      "reasons": [],
+      "root_id": "CR-001"
+    },
+    {
+      "complete": false,
+      "confirmed": false,
+      "confirmed_at": "",
+      "confirmed_by": "",
+      "contradiction_id": "orientation-vs-adhesion-anisotropy::f03::f04::adhesion-force|tack-energy",
+      "reasons": [
+        "confirmed 布尔为假",
+        "确认人为空",
+        "确认日期为空"
+      ],
+      "root_id": "CR-002"
+    }
+  ],
+  "data_origin": "RESEARCHER_INPUT",
+  "notice": "非合成材料，但不是导师本人审阅记录：本文件记录的是研究智能体依 025 验收标准，对 024 四段式综述稿进行的一次结构化自审（self-review）。全部评审意见、矛盾根源描述、理解确认标记均由研究者（经 research_agent 代执行）依 021 共识判定、022 矛盾判定、023 隐含假设与 024 综述稿的真实结论整理录入；审阅人/确认人字段一律如实写明「研究者自审（非导师本人）」，不含任何真人导师姓名。confirmed=true 仅表示研究者自审确认已理解该矛盾根源，不代表导师本人确认。025 为人工闸门步骤（requires_human=true），导师本人对矛盾根源理解的确认尚未取得，本记录不得视为已通过导师审阅；未解决的矛盾根源已按验收要求映射进 075 讨论议程。",
+  "reference_date": "2026-11-15",
+  "requires_human": true,
+  "schema_error_count": 0,
+  "schema_issues": [],
+  "severity_load": 0.866821,
+  "state_replay_consistent": true,
+  "state_replays": [
+    {
+      "comment_id": "RC-001",
+      "consistent": true,
+      "declared_status": "resolved",
+      "error": "",
+      "log": [
+        {
+          "action": "acknowledge",
+          "from": "pending",
+          "seq": 1,
+          "to": "acknowledged"
+        },
+        {
+          "action": "resolve",
+          "from": "acknowledged",
+          "seq": 2,
+          "to": "resolved"
+        }
+      ],
+      "replayed_final": "resolved",
+      "start": "pending",
+      "terminal_reached": true,
+      "transitions": [
+        "acknowledge",
+        "resolve"
+      ]
+    },
+    {
+      "comment_id": "RC-002",
+      "consistent": true,
+      "declared_status": "acknowledged",
+      "error": "",
+      "log": [
+        {
+          "action": "acknowledge",
+          "from": "pending",
+          "seq": 1,
+          "to": "acknowledged"
+        }
+      ],
+      "replayed_final": "acknowledged",
+      "start": "pending",
+      "terminal_reached": false,
+      "transitions": [
+        "acknowledge"
+      ]
+    },
+    {
+      "comment_id": "RC-003",
+      "consistent": true,
+      "declared_status": "resolved",
+      "error": "",
+      "log": [
+        {
+          "action": "acknowledge",
+          "from": "pending",
+          "seq": 1,
+          "to": "acknowledged"
+        },
+        {
+          "action": "resolve",
+          "from": "acknowledged",
+          "seq": 2,
+          "to": "resolved"
+        }
+      ],
+      "replayed_final": "resolved",
+      "start": "pending",
+      "terminal_reached": true,
+      "transitions": [
+        "acknowledge",
+        "resolve"
+      ]
+    },
+    {
+      "comment_id": "RC-004",
+      "consistent": true,
+      "declared_status": "pending",
+      "error": "",
+      "log": [],
+      "replayed_final": "pending",
+      "start": "pending",
+      "terminal_reached": false,
+      "transitions": []
+    },
+    {
+      "comment_id": "RC-005",
+      "consistent": true,
+      "declared_status": "pending",
+      "error": "",
+      "log": [],
+      "replayed_final": "pending",
+      "start": "pending",
+      "terminal_reached": false,
+      "transitions": []
+    }
+  ],
+  "statement": "程序仅做记录与校验；导师评审与矛盾根源理解确认由人工给出，确认标记缺失即未闭环，未解决矛盾进入 075 讨论议程",
+  "statistics": {
+    "agenda_count": 1,
+    "by_severity": {
+      "blocker": 1,
+      "major": 2,
+      "minor": 1,
+      "suggestion": 1
+    },
+    "by_status": {
+      "acknowledged": 1,
+      "pending": 2,
+      "resolved": 2
+    },
+    "comment_count": 5,
+    "completeness_score": 0.45,
+    "confirmed_ratio": 0.5,
+    "confirmed_root_count": 1,
+    "resolved_ratio": 0.4,
+    "root_count": 2,
+    "unclosed_comment_count": 3,
+    "unresolved_root_count": 1
+  },
+  "step": 25,
+  "synthetic": false,
+  "upstream_steps_present": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ]
+}

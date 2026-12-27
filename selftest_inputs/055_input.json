@@ -1,0 +1,165 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "chapter_title": "系统实现与方法",
+  "chapter_version": "v0.1-experiment",
+  "reference_date": "2026-11-15",
+  "config_overrides": {
+    "required_section_count": 8,
+    "min_parameters": 1,
+    "min_source_refs": 1,
+    "min_commands": 1,
+    "min_command_length": 6,
+    "allow_percent_in_body": false
+  },
+  "parameters": {
+    "learning_rate": "1e-3",
+    "batch_size": "32",
+    "epochs": "50",
+    "weight_decay": "1e-4",
+    "optimizer": "adamw",
+    "dropout": "0.1",
+    "seed": "20261115"
+  },
+  "tags_registry": [
+    {"key": "tag:v0.1-experiment", "name": "v0.1-experiment", "commit": "9f2c1a7b4e", "created_at": "2026-11-15", "snapshot_key": "snap:env-2026-11-15", "message": "锁定实现章节对应的代码与数据版本"},
+    {"key": "tag:v0.0-setup", "name": "v0.0-setup", "commit": "1a0b2c3d5f", "created_at": "2026-11-01", "snapshot_key": "snap:env-2026-11-01", "message": "冻结初始数据切分脚本"}
+  ],
+  "snapshots_registry": [
+    {"key": "snap:env-2026-11-15", "python": "3.13.14", "os": "Windows 10 Education", "hardware": "x86_64 / 16 GiB", "seed": 20261115, "dependencies": {"numpy": "2.1.3", "pip": "24.2"}, "captured_at": "2026-11-15"},
+    {"key": "snap:env-2026-11-01", "python": "3.13.14", "os": "Windows 10 Education", "hardware": "x86_64 / 16 GiB", "seed": 20261101, "dependencies": {"numpy": "2.1.3"}, "captured_at": "2026-11-01"}
+  ],
+  "reproduction_commands": [
+    {"id": "cmd:checkout", "command": "git checkout v0.1-experiment", "description": "检出实现版本标签"},
+    {"id": "cmd:env", "command": "conda env create -f environment.yml", "description": "重建运行环境"},
+    {"id": "cmd:data", "command": "dvc pull", "description": "同步受版本控制的数据"},
+    {"id": "cmd:preprocess", "command": "python -m preprocess run --config configs/preprocess.yaml", "description": "执行预处理"},
+    {"id": "cmd:train", "command": "python -m train fit --config configs/train.yaml --seed 20261115", "description": "执行训练"},
+    {"id": "cmd:evaluate", "command": "python -m eval run --config configs/eval.yaml", "description": "执行评估协议"},
+    {"id": "cmd:verify", "command": "python -m pipeline validate --stage all", "description": "回归校验"}
+  ],
+  "glossary": [
+    {"term": "架构", "definition": "系统的分层结构与层间接口约定", "aliases": ["architecture"]},
+    {"term": "数据", "definition": "原始语料、切分清单及其产物登记", "aliases": ["data"]},
+    {"term": "数据血缘", "definition": "产物可追溯到输入文件与上游步骤的来源记录", "aliases": ["provenance"]},
+    {"term": "预处理", "definition": "编码规范化、缺失值标记与特征对齐阶段", "aliases": ["preprocessing"]},
+    {"term": "参数赋值", "definition": "以 name=value 形式登记的可操作配置值", "aliases": ["parameter assignment"]},
+    {"term": "模型或算法", "definition": "确定性计算图与算子、超参的定义", "aliases": ["model", "algorithm"]},
+    {"term": "训练与参数", "definition": "训练入口、超参与检查点的登记", "aliases": ["training"]},
+    {"term": "评估协议", "definition": "冻结检查点与固定测试清单上的评价口径约定", "aliases": ["evaluation protocol"]},
+    {"term": "复现步骤", "definition": "按固定顺序执行的复现流程", "aliases": ["reproduction steps"]},
+    {"term": "复现命令", "definition": "可执行的 shell 命令及其登记标识", "aliases": ["reproduction command"]},
+    {"term": "依赖与环境", "definition": "解释器、操作系统、硬件与依赖版本登记", "aliases": ["dependencies"]},
+    {"term": "环境快照", "definition": "某一版本下解释器、系统、硬件、种子与依赖的冻结记录", "aliases": ["environment snapshot"]},
+    {"term": "版本指纹", "definition": "由章节正文、参数与登记共同计算的完整性摘要", "aliases": ["version fingerprint"]},
+    {"term": "Git 标签", "definition": "标记特定提交的版本标签", "aliases": ["git tag"]},
+    {"term": "结论型数字", "definition": "结果类的读数，例如评价读数、概率读数、规模读数与差异读数", "aliases": ["result number"]},
+    {"term": "实现章节", "definition": "描述系统实现与方法、供他人复现的章节稿", "aliases": ["implementation chapter"]}
+  ],
+  "sections": [
+    {
+      "number": "1",
+      "key": "architecture",
+      "title": "架构",
+      "body": "## 1. 架构\n\n本章节描述系统的分层 «架构»：数据层、预处理层、计算层与评估层依次通过显式接口连接，层间仅传递带模式标注的中间产物。整体编排见 `src/pipeline/registry.py`，版本基线锁定于 [tag:v0.1-experiment]，运行环境基线见 [snap:env-2026-11-15]。各层的调用顺序在图 1 与表 1 登记，复现时按第 7 节顺序执行。\n\n```python\nfrom pipeline import Registry, Stage\nregistry = Registry(config='configs/pipeline.yaml')\nregistry.register(Stage('preprocess'), Stage('train'), Stage('evaluate'))\n```\n\n```bash\npython -m pipeline run --config configs/pipeline.yaml --seed 20261115\n```",
+      "parameters": [
+        {"name": "pipeline_config", "value": "configs/pipeline.yaml", "unit": "path", "note": "编排配置路径"},
+        {"name": "layer_count", "value": "4", "unit": "count", "note": "分层数量"}
+      ],
+      "source_refs": ["src/pipeline/registry.py", "configs/pipeline.yaml", "outputs/055_impl_chapter.md"],
+      "commands": ["python -m pipeline run --config configs/pipeline.yaml --seed 20261115", "git checkout v0.1-experiment"]
+    },
+    {
+      "number": "2",
+      "key": "data",
+      "title": "数据",
+      "body": "## 2. 数据\n\n数据层登记原始语料、切分清单与 «数据血缘» 记录。原始文件通过 DVC 追踪，清单见 `data/manifest.csv`；切分依据 [tag:v0.0-setup] 冻结的划分脚本 `src/data/split.py`。划分比例作为可操作参数登记于本节参数清单，改动须同步更新 [snap:env-2026-11-01]。第 2 节与第 3 节之间的数据交接在表 1 登记，切分随机性由固定种子控制。\n\n```python\nfrom data.split import frozen_split\ntrain_ids, valid_ids, test_ids = frozen_split(manifest='data/manifest.csv', seed=20261115)\n```\n\n```bash\ndvc pull && python -m data split --manifest data/manifest.csv --seed 20261115\n```",
+      "parameters": [
+        {"name": "manifest", "value": "data/manifest.csv", "unit": "path", "note": "数据清单"},
+        {"name": "split_seed", "value": "20261115", "unit": "int", "note": "切分随机种子"},
+        {"name": "split_tag", "value": "v0.0-setup", "unit": "tag", "note": "划分脚本冻结标签"}
+      ],
+      "source_refs": ["data/manifest.csv", "src/data/split.py"],
+      "commands": ["dvc pull", "python -m data split --manifest data/manifest.csv --seed 20261115"]
+    },
+    {
+      "number": "3",
+      "key": "preprocessing",
+      "title": "预处理",
+      "body": "## 3. 预处理\n\n«预处理» 阶段执行编码规范化、缺失值标记与特征对齐，全部步骤由 `src/preprocess/normalize.py` 实现，输入输出的模式约束见 `schema/preprocess.json`。规范化阈值作为 «参数赋值» 登记，例如 lowercase=true、max_len=512；缺失值以固定哨兵串标注，不引入统计量。预处理产物写入 `outputs/preprocessed/`，其版本随 [tag:v0.1-experiment] 提交，复现顺序见第 7 节。\n\n```python\nfrom preprocess.normalize import Normalizer\nnorm = Normalizer(lowercase=True, max_len=512)\nnorm.apply('data/raw/', out='outputs/preprocessed/')\n```\n\n```bash\npython -m preprocess run --config configs/preprocess.yaml --seed 20261115\n```",
+      "parameters": [
+        {"name": "lowercase", "value": "true", "unit": "bool", "note": "是否小写化"},
+        {"name": "max_len", "value": "512", "unit": "tokens", "note": "最大序列长度"},
+        {"name": "missing_sentinel", "value": "__MISSING__", "unit": "str", "note": "缺失值哨兵串"}
+      ],
+      "source_refs": ["src/preprocess/normalize.py", "schema/preprocess.json"],
+      "commands": ["python -m preprocess run --config configs/preprocess.yaml --seed 20261115", "python -m pipeline validate --stage preprocess"]
+    },
+    {
+      "number": "4",
+      "key": "model_or_algorithm",
+      "title": "模型或算法",
+      "body": "## 4. 模型或算法\n\n«模型或算法» 采用确定性前向计算，算子与超参全部由 `src/model/core.py` 与 `configs/model.yaml` 定义，算法结构在图 2 登记。可操作参数见本节参数清单（layers=12、hidden=768、activation=gelu）；随机性由固定种子控制，种子值与环境快照 [snap:env-2026-11-15] 一致。实现仅登记可复算的计算图与参数，评价口径见第 6 节与术语表 «评估协议»。\n\n```python\nfrom model.core import build_graph\ngraph = build_graph(config='configs/model.yaml', seed=20261115)\n```\n\n```bash\npython -m model build --config configs/model.yaml --seed 20261115\n```",
+      "parameters": [
+        {"name": "layers", "value": "12", "unit": "count", "note": "层数"},
+        {"name": "hidden", "value": "768", "unit": "dim", "note": "隐藏维度"},
+        {"name": "activation", "value": "gelu", "unit": "str", "note": "激活函数"}
+      ],
+      "source_refs": ["src/model/core.py", "configs/model.yaml"],
+      "commands": ["python -m model build --config configs/model.yaml --seed 20261115", "python -m pipeline validate --stage model"]
+    },
+    {
+      "number": "5",
+      "key": "training_and_params",
+      "title": "训练与参数",
+      "body": "## 5. 训练与参数\n\n«参数赋值» 在本节集中登记：learning_rate=1e-3、batch_size=32、epochs=50、weight_decay=1e-4、optimizer=adamw。训练入口为 `src/train/runner.py`，配置 `configs/train.yaml`，检查点写入 `outputs/checkpoints/`，命名包含标签 [tag:v0.1-experiment]。复现时须使用 [snap:env-2026-11-15] 登记的解释器与依赖版本，步骤顺序见第 7 节，检查点目录结构在表 2 登记。\n\n```python\nfrom train.runner import Trainer\ntrainer = Trainer(config='configs/train.yaml', seed=20261115)\ntrainer.fit(epochs=50, checkpoint_dir='outputs/checkpoints/')\n```\n\n```bash\npython -m train fit --config configs/train.yaml --seed 20261115 --epochs 50\n```",
+      "parameters": [
+        {"name": "learning_rate", "value": "1e-3", "unit": "float", "note": "学习率"},
+        {"name": "batch_size", "value": "32", "unit": "int", "note": "批大小"},
+        {"name": "epochs", "value": "50", "unit": "int", "note": "训练轮次"},
+        {"name": "weight_decay", "value": "1e-4", "unit": "float", "note": "权重衰减"}
+      ],
+      "source_refs": ["src/train/runner.py", "configs/train.yaml"],
+      "commands": ["python -m train fit --config configs/train.yaml --seed 20261115 --epochs 50", "python -m pipeline validate --stage train"]
+    },
+    {
+      "number": "6",
+      "key": "evaluation_protocol",
+      "title": "评估协议",
+      "body": "## 6. 评估协议\n\n«评估协议» 规定复现者应在冻结检查点与固定测试清单上运行评估脚本 `src/eval/run.py`，评价口径与阈值参数在本节登记：accuracy_threshold=0.5、decision_mode=argmax、metric_set=frozen。评估流程只产出可复算的判定记录，判定口径的定义见术语表，不在本章写入任何读数；阈值参数为合规 «参数赋值»，与判定读数分别管理。评估入口与 [snap:env-2026-11-15] 及 [tag:v0.1-experiment] 绑定，运行顺序见第 7 节。\n\n```python\nfrom eval.run import evaluate\nrecords = evaluate(checkpoint='outputs/checkpoints/', config='configs/eval.yaml', seed=20261115)\n```\n\n```bash\npython -m eval run --config configs/eval.yaml --checkpoint outputs/checkpoints/ --seed 20261115\n```",
+      "parameters": [
+        {"name": "accuracy_threshold", "value": "0.5", "unit": "float", "note": "判定阈值参数，属于合规参数值"},
+        {"name": "decision_mode", "value": "argmax", "unit": "str", "note": "判定方式"},
+        {"name": "metric_set", "value": "frozen", "unit": "str", "note": "冻结的评价口径集合"}
+      ],
+      "source_refs": ["src/eval/run.py", "configs/eval.yaml"],
+      "commands": ["python -m eval run --config configs/eval.yaml --checkpoint outputs/checkpoints/ --seed 20261115", "python -m pipeline validate --stage eval"]
+    },
+    {
+      "number": "7",
+      "key": "reproduction_steps",
+      "title": "复现步骤",
+      "body": "## 7. 复现步骤\n\n«复现命令» 按下列顺序执行：步骤 1 检出 [tag:v0.1-experiment]；步骤 2 依据 [snap:env-2026-11-15] 重建环境；步骤 3 同步数据；步骤 4 执行第 3 节预处理；步骤 5 执行第 5 节训练；步骤 6 运行第 6 节评估协议；步骤 7 执行回归校验。全部命令登记于 `scripts/reproduce.sh`，逐条命令的标识符见引用解析附表，«版本指纹» 用于核对检出版本，环境口径见第 8 节。\n\n```bash\nbash scripts/reproduce.sh --tag v0.1-experiment --snapshot snap:env-2026-11-15 --seed 20261115\n```",
+      "parameters": [
+        {"name": "reproduce_script", "value": "scripts/reproduce.sh", "unit": "path", "note": "复现入口脚本"},
+        {"name": "target_tag", "value": "v0.1-experiment", "unit": "tag", "note": "检出版本标签"},
+        {"name": "step_count", "value": "7", "unit": "count", "note": "复现步骤数"}
+      ],
+      "source_refs": ["scripts/reproduce.sh", "outputs/055_reference_resolution.csv"],
+      "commands": ["bash scripts/reproduce.sh --tag v0.1-experiment --snapshot snap:env-2026-11-15 --seed 20261115", "git status --porcelain"]
+    },
+    {
+      "number": "8",
+      "key": "dependencies_and_env",
+      "title": "依赖与环境",
+      "body": "## 8. 依赖与环境\n\n«环境快照» [snap:env-2026-11-15] 登记解释器 Python 3.13.14、操作系统 Windows 10 Education、硬件架构 x86_64、随机种子 seed=20261115 与关键依赖（numpy 2.1.3）。依赖清单见 `environment.yml` 与 `requirements.lock`，与产物文件同版本提交于 [tag:v0.1-experiment]。«版本指纹» 由章节正文、参数与两份登记共同计算，用于核对复现环境一致性；硬件与依赖的口径见术语表，复现前置条件见第 7 节。\n\n```bash\nconda env create -f environment.yml && python -m pip check\n```\n\n```python\nimport sys\nprint(sys.version)\n```",
+      "parameters": [
+        {"name": "python_version", "value": "3.13.14", "unit": "version", "note": "解释器版本"},
+        {"name": "numpy_version", "value": "2.1.3", "unit": "version", "note": "关键依赖版本"},
+        {"name": "global_seed", "value": "20261115", "unit": "int", "note": "全局随机种子"}
+      ],
+      "source_refs": ["environment.yml", "requirements.lock"],
+      "commands": ["conda env create -f environment.yml", "python -m pip check"]
+    }
+  ]
+}

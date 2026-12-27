@@ -1,0 +1,305 @@
+{
+  "synthetic": false,
+  "data_origin": "RESEARCHER_INPUT",
+  "notice": "非合成材料，但不是已采集的真实观测数据，也不是真人标注团队的共识裁决：本标注手册 v2 由研究者（research_agent 代执行，非真人标注团队）依据 032 演练试点的逐标签 kappa（cohen≈0.6226<0.7；cohesive_failure≈0.5532、interfacial_failure≈0.6429、mixed_failure≈0.5000 三标签低于阈值，substrate_failure≈0.8929 达标）与真实分歧 item（F027-F036）做规则修订；所有『裁决』都是研究者基于 032 产物（032_kappa.json、032_disagreements.jsonl、032_input.json 的 revision_plan R1/R2/R3）的分析性修订，不是真人标注团队共识，不伪造任何真人签字/日期/审批。版本变更记录（changelog）仅用于留痕，不构成真实的人工审批或导师确认；修订效果尚未经真人复标验证，须在后续 DS01 自建实验的真实标注中检验。synthetic=false：本文件是研究者录入的规划性修订材料，不是 selftest_inputs 中情感分类的合成自检语料，也不得按合成材料对待或冒充真实观测。上游血缘一律引用本课题真实编号：承接 031 标注手册 v1.0.0（协议指纹 1c3f708869135ad636efb3fbf3b42d1d1aeb4406687f087bac5135a057c470ea，四标签 cohesive/interfacial/mixed/substrate 断口失效模式）与 032 双人演练标注（PILOT-032-DRYRUN-20261118，role_a/role_b 为矩阵角色标签，非真人标注员）；更早为 026 变量操作化、027 预注册冻结（M01=tau_homo/tau_rac，变量表交叉核验为 LOCAL_REGISTRY_FALLBACK）、028 条件设计、029 数据源设计（DS01 自建实验）、030 功效分析（d=0.5 假设 n=64/组，如实记录 028 的 24 例/条件功效不足）。诚信披露：026-032 的 SKILL.md 曾标注上游『007 假设』，但 007 产物实际主题是『检索增强/RAG 事实性错误率』，与本课题无关，一律引用 021-032 真实编号，不冒充 007。任何确认/审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批。032 演练矩阵算得的 kappa 数值不构成真实评分者间信度证据，真实 kappa 须两名真人对真实试片独立标注后重新测量。本步程序只做 LCS diff、分歧到规则双向绑定覆盖率、变更记录、版本与指纹、冲突重复守恒四要素的可复算校验，不替人批准，也不把格式通过说成标注质量达标。",
+  "step": 33,
+  "title": "胶原基粘接材料搭接剪切断口失效模式标注手册 v2（研究者分析性修订稿）",
+  "annotation_target": "搭接剪切试片断口失效模式的单标签人工显微判读：把试片断口判为 cohesive_failure(内聚) / interfacial_failure(界面) / mixed_failure(混合) / substrate_failure(基材) 之一（承接 031 四标签）",
+  "v1_version": "1.0.0",
+  "v2_version": "2.0.0",
+  "base_timestamp": "2026-11-18T05:05:00+00:00",
+  "v1_manual_lines": [
+    "# 标注手册 v1.0.0：胶原基粘接材料搭接剪切断口失效模式",
+    "标签 cohesive_failure：主平面在胶层内部且两侧残胶可见",
+    "标签 interfacial_failure：断口沿胶-基底界面且一侧露出洁净基底",
+    "标签 mixed_failure：内聚与界面形貌面积相当各约 40%-60%",
+    "标签 substrate_failure：断口主平面在基底本体且胶层完整",
+    "边界 B01：判内聚须两侧残胶可见",
+    "边界 B02：内聚与界面并存时胶层内撕裂面积大于 60% 且连续者归内聚",
+    "边界 B04：判界面须一侧露出无残胶洁净区，薄层均匀残胶不视为界面分离",
+    "边界 B05：界面与内聚并存时界面洁净面积大于 60% 归界面，与 B02 同一面积口径",
+    "边界 B07：仅当内聚与界面面积均处 40%-60% 且无主导时归混合",
+    "边界 B09：制样缺陷造成的混合形貌标记缺陷并进入歧义流程",
+    "歧义流程归档：写入 031_ambiguity_cases.json",
+    "歧义处理：面积临界带存疑时进入 031 歧义流程由第二标注员裁决",
+    "临时条款：面积接近各半时由标注员凭经验二选一",
+    "协作者：research_agent 代执行，非真人标注团队",
+    "参考 upstream：031 标注手册 v1.0.0",
+    "版本：1.0.0"
+  ],
+  "v2_manual_lines": [
+    "# 标注手册 v2.0.0：胶原基粘接材料搭接剪切断口失效模式",
+    "标签 cohesive_failure：主平面在胶层内部且两侧残胶可见",
+    "标签 interfacial_failure：断口沿胶-基底界面且一侧露出洁净基底",
+    "标签 mixed_failure：内聚与界面形貌面积相当各约 40%-60%",
+    "标签 substrate_failure：断口主平面在基底本体且胶层完整",
+    "边界 B01：判内聚须两侧残胶可见",
+    "边界 B02：内聚与界面并存时采用 10x10 网格面积估读，胶层内撕裂面积>=60%（四舍五入取整）且连续者归内聚；40%-60% 临界带进入歧义流程",
+    "边界 B04：判界面须一侧露出无残胶洁净区；连续残胶厚度或覆盖比例超上限视为薄层覆盖，不视为界面分离，须能谱佐证",
+    "边界 B05：界面与内聚并存时沿用 B02 的 10x10 网格口径，界面洁净面积>60% 归界面，禁止重复计数",
+    "边界 B07：收紧为内聚与界面两形貌面积均落入 40%-60% 且无任何一类主导时才归混合，临界附近按网格估读并进入歧义流程",
+    "边界 B09：制样缺陷（气泡、污染、涂布不匀）造成的混合形貌先标记缺陷并进入歧义流程，不直接归混合",
+    "歧义流程归档：写入 031_ambiguity_cases.json",
+    "歧义处理：面积临界带存疑时进入 031 歧义流程由第二标注员裁决",
+    "协作者：research_agent 代执行，非真人标注团队",
+    "新增边界 B13：两侧残胶面积估读统一采用 10x10 网格与四舍五入取整规则，取样区为断口有效面积中心区",
+    "新增边界 B14：疑为制样缺陷断口须先按 B09 标记并留存显微证据，禁止直接归入任一失效类",
+    "参考 upstream：031 标注手册 v1.0.0",
+    "版本：2.0.0"
+  ],
+  "v1_rules": [
+    {"rule_id": "V1-R1", "location": "tags/cohesive_failure/definition", "text": "断裂主平面位于胶层内部、两侧残胶可见"},
+    {"rule_id": "V1-R2", "location": "tags/interfacial_failure/definition", "text": "断口沿胶-基底界面、一侧露出洁净基底"},
+    {"rule_id": "V1-R3", "location": "tags/mixed_failure/definition", "text": "内聚与界面形貌面积相当各约 40%-60%"},
+    {"rule_id": "V1-R4", "location": "boundary_rules/B02", "text": "内聚与界面并存时胶层内撕裂面积大于 60% 且连续者归内聚"},
+    {"rule_id": "V1-R5", "location": "boundary_rules/B04", "text": "判界面须一侧露出无残胶洁净区，薄层均匀残胶不视为界面分离"},
+    {"rule_id": "V1-R6", "location": "boundary_rules/B07", "text": "仅当内聚与界面面积均处 40%-60% 且无主导时归混合"},
+    {"rule_id": "V1-R7", "location": "boundary_rules/B09", "text": "制样缺陷造成的混合形貌标记缺陷并进入歧义流程"},
+    {"rule_id": "V1-R8", "location": "rules/temp_clause", "text": "面积接近各半时由标注员凭经验二选一"},
+    {"rule_id": "V1-R9", "location": "ambiguity_flow/escalation", "text": "面积临界带存疑时进入 031 歧义流程由第二标注员裁决"}
+  ],
+  "tags": [
+    {
+      "name": "cohesive_failure",
+      "definition": "断裂主平面位于胶原基胶层内部，断口两侧均残留可见胶层、基底表面不可裸见；胶层本体强度为主控环节，tau 主要反映胶层内聚强度。",
+      "positive_examples": [
+        {"text": "断口两侧均见乳白色胶原胶层残留，胶层被撕裂成纤维状，基底沟槽被胶填满不可见", "note": "031-EX-01 教学示例：两侧残胶"},
+        {"text": "显微下断口呈胶层本体拉丝与孔洞，两侧表面胶原特征峰强度相当", "note": "031-EX-02 教学示例：残胶量相当"}
+      ],
+      "negative_examples": [
+        {"text": "一侧基底露出抛光金属光泽、对侧为完整胶膜，界面分离清晰可辨", "note": "031-EX-03 教学示例：界面分离"},
+        {"text": "断裂面贯穿基底本体，胶层仍粘附于两片基底表面且保持完整", "note": "031-EX-04 教学示例：基材断裂"}
+      ],
+      "boundary_rules": [
+        "B01 判内聚须断口主平面在胶层内部且两侧基底均残留可见胶层；仅单侧见残胶、对侧露出洁净基底者不归本类",
+        "B02 内聚与界面并存时按 10x10 网格估读，胶层内撕裂面积>=60% 且连续者归本类，40%-60% 临界带进入歧义流程",
+        "B03 基底本体先断裂导致胶层被整体剥离者，即使胶层表面粗糙也不归本类，应判 substrate_failure"
+      ]
+    },
+    {
+      "name": "interfacial_failure",
+      "definition": "断裂主平面位于胶原基胶层与基底的界面，一侧基底露出无残胶洁净区域、对侧胶膜基本完整；界面结合为薄弱点，tau 反映界面粘附而非胶层本体强度。",
+      "positive_examples": [
+        {"text": "一侧基底露出均匀抛光纹路且无残胶，对侧附着完整胶膜，界面分界线平直", "note": "031-EX-05 教学示例：界面洁净分离"},
+        {"text": "断口能谱显示基底元素峰在一侧突增、胶原峰仅见于对侧，界面两侧成分截然分开", "note": "031-EX-06 教学示例：界面成分突变"}
+      ],
+      "negative_examples": [
+        {"text": "两侧基底均覆盖等量撕裂胶层，胶本体呈纤维状拉丝", "note": "031-EX-07 教学示例：内聚主导"},
+        {"text": "胶层仍完好粘附两侧，裂纹扩展进入基底本体使其一分为二", "note": "031-EX-08 教学示例：基材断裂"}
+      ],
+      "boundary_rules": [
+        "B04 判界面须断口沿胶-基底界面扩展且至少一侧露出无残胶洁净区；薄层均匀残胶覆盖不视为界面分离，须能谱佐证",
+        "B05 界面与内聚并存时沿用 B02 网格口径，界面洁净面积>60% 归本类，接近各半归 mixed_failure，禁止重复计数",
+        "B06 加载初期边缘脱粘但最终断口主平面在胶层内部者，按最终断口判 cohesive_failure"
+      ]
+    },
+    {
+      "name": "mixed_failure",
+      "definition": "同一断口上胶层内聚撕裂与胶-基底界面分离并存且面积相当（各约 40% 至 60%），无法以单一主平面归类；为单标签协议下的折中类别，tau 解读须同时保留内聚与界面两种可能。",
+      "positive_examples": [
+        {"text": "断口约一半区域为胶层纤维状撕裂、另一半为露出基底的洁净界面，两种形貌连续交错各占近半", "note": "031-EX-09 教学示例：两形貌各半"},
+        {"text": "同一试片不同象限分别呈现内聚残胶与界面洁净区，面积比约 55 比 45，无单一形貌过半", "note": "031-EX-10 教学示例：面积相当"}
+      ],
+      "negative_examples": [
+        {"text": "断口九成以上为胶层内部撕裂，仅边缘少量界面分离", "note": "031-EX-11 教学示例：内聚主导"},
+        {"text": "断口几乎全部沿界面分离，仅零星少量胶层残留", "note": "031-EX-12 教学示例：界面主导"}
+      ],
+      "boundary_rules": [
+        "B07 只有内聚与界面形貌面积均处于 40% 至 60% 且无明显主导时才归本类；任一类明显过半（大于 60%）应归对应纯类",
+        "B08 本类与内聚、界面两类互斥，须先用 T01/T02 面积规则排除主导类再落入本类，避免同一断口被重复计数",
+        "B09 若混合形貌由制样缺陷（气泡、污染、涂布不匀）造成而非正常断裂扩展，先标记缺陷并进入歧义流程，不直接归本类"
+      ]
+    },
+    {
+      "name": "substrate_failure",
+      "definition": "断裂主平面位于基底材料内部，胶层本身保持完整并粘附在断裂后的两片基底上；tau 受基底本体强度限制，不能解读为胶层内聚强度或界面粘附强度。",
+      "positive_examples": [
+        {"text": "基底沿沟槽根部断裂成两半，两断面上胶层连续完整未撕裂，破坏发生在基底本体", "note": "031-EX-13 教学示例：基底贯穿断裂"},
+        {"text": "断口可见基底晶粒或纤维拔出形貌，胶层作为完整薄膜覆盖其上且无内聚撕裂痕迹", "note": "031-EX-14 教学示例：基底本体形貌"}
+      ],
+      "negative_examples": [
+        {"text": "基底表面洁净露出、对侧为完整胶膜，断裂沿胶-基底界面发生", "note": "031-EX-15 教学示例：界面失效"},
+        {"text": "两侧基底均残留撕裂胶层，基底本体完好未断", "note": "031-EX-16 教学示例：内聚失效"}
+      ],
+      "boundary_rules": [
+        "B10 判基材失效须见基底本体贯穿断裂痕迹且胶层完整；胶层整片剥离而基底未断者不归本类",
+        "B11 基底断裂与胶层内聚同时可见时以基底是否贯穿断裂为准，贯穿断裂归本类，仅表面浅层损伤仍按胶层形貌归类",
+        "B12 剥离过程中基底先出现浅表裂纹但最终主断口在胶层内者按最终主断口归 cohesive_failure"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "case_id": "D-COH-01",
+      "text": "演练单元 F027（role_a=cohesive_failure, role_b=mixed_failure）：断口约半数为胶层内纤维状撕裂残胶、半数为露出基底的洁净界面，两形貌面积落入 40%-60% 临界带；同类分歧还有 F029 内聚 vs 混合、F034 内聚 vs 界面。该 item 为 032 演练真实分歧单元（非真人标注、非真实观测）。",
+      "annotator_a_label": "cohesive_failure",
+      "annotator_b_label": "mixed_failure",
+      "dispute_point": "内聚失效与混合失效在 40%-60% 残胶面积临界带的归属不一致；v1 的 60% 主导阈值与面积口径未给出可量化的网格测量流程，两名角色判定相左（R1 修订动作）",
+      "adjudication": "研究者分析性修订（非真人团队共识）：把 B02 的 60% 主导阈值改为 10x10 网格面积估读与四舍五入取整规则，新增边界 B13 统一取样区与取整口径，40%-60% 临界带一律进入 031 歧义流程；仍存疑由第二标注员裁决，不由个人改判。",
+      "resolved_by": ["R-V2-01", "R-V2-02"]
+    },
+    {
+      "case_id": "D-INT-01",
+      "text": "演练单元 F035（role_a=interfacial_failure, role_b=cohesive_failure）：一侧基底露出洁净区但可见薄层均匀残胶，薄层残胶是否算界面分离存疑；同类分歧还有 F031/F033 界面 vs 混合。该 item 为 032 演练真实分歧单元（非真人标注、非真实观测）。",
+      "annotator_a_label": "interfacial_failure",
+      "annotator_b_label": "cohesive_failure",
+      "dispute_point": "界面失效与内聚失效对薄层均匀残胶是否构成界面分离的判定不一致；v1 的 B04 仅写『薄层均匀残胶不视为界面分离』，无厚度/覆盖比例上限与能谱佐证，难以操作（R2 修订动作）",
+      "adjudication": "研究者分析性修订（非真人团队共识）：为 B04 增加薄层残胶的判定上限与能谱佐证条目，明确『薄层覆盖不视为界面分离』与『洁净区露出』的可操作判据，并新增边界 B14 规定与 B05 共用 B02 面积口径以避免重复计数。",
+      "resolved_by": ["R-V2-03", "R-V2-04"]
+    },
+    {
+      "case_id": "D-MIX-01",
+      "text": "演练单元 F032（role_a=mixed_failure, role_b=interfacial_failure）：混合形貌与界面洁净区难以区分、40%-60% 判定阈值不一致；同类分歧还有 F027/F028 混合 vs 内聚。该 item 为 032 演练真实分歧单元（非真人标注、非真实观测）。",
+      "annotator_a_label": "mixed_failure",
+      "annotator_b_label": "interfacial_failure",
+      "dispute_point": "混合失效同时与界面失效、内聚失效混淆；v1 的 B07 阈值口径宽泛，且疑为制样缺陷（气泡、污染、涂布不匀）的混合形貌易被直接归入本类（R3 修订动作）",
+      "adjudication": "研究者分析性修订（非真人团队共识）：收紧 B07 使 mixed_failure 仅在两形貌面积均落入 40%-60% 且无主导时才落入，按网格估读；B09 对疑为制样缺陷者先标记缺陷并进入歧义流程，不直接归本类；废止凭经验二选一的临时条款。",
+      "resolved_by": ["R-V2-05", "R-V2-06", "R-V2-08"]
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "R-V2-01",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "boundary_rules/B02",
+      "before_text": "内聚与界面并存时胶层内撕裂面积大于 60% 且连续者归内聚",
+      "after_text": "内聚与界面并存时按 10x10 网格估读，胶层内撕裂面积>=60%（四舍五入取整）且连续者归内聚；40%-60% 临界带进入歧义流程",
+      "text": "R1：把 B02 的 60% 主导阈值改为可量化网格面积测量流程，规定取样网格与取整规则，临界带强制进入歧义流程",
+      "reason": "D-COH-01 分析性裁决：032 演练 F027/F029/F034 在内聚-混合-界面边界判定不一致，cohesive_failure 逐标签 kappa≈0.5532，须量化面积口径消除歧义；非真人团队共识",
+      "addresses": ["D-COH-01"],
+      "v1_ref": "V1-R4",
+      "tag": "cohesive_failure"
+    },
+    {
+      "rule_id": "R-V2-02",
+      "change_type": "added",
+      "decision": "add_boundary",
+      "location": "boundary_rules/B13",
+      "before_text": "",
+      "after_text": "两侧残胶面积估读统一采用 10x10 网格与四舍五入取整规则，取样区为断口有效面积中心区",
+      "text": "R1：新增边界 B13，统一两侧残胶面积估读的网格规格、取整规则与取样区，为 B02/B05/B07 提供共用面积口径",
+      "reason": "D-COH-01 分析性裁决：补齐 v1 缺失的可操作面积测量口径，使 40%-60% 临界带判定可复算；非真人团队共识",
+      "addresses": ["D-COH-01"],
+      "v1_ref": "",
+      "tag": "cohesive_failure"
+    },
+    {
+      "rule_id": "R-V2-03",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "boundary_rules/B04",
+      "before_text": "判界面须一侧露出无残胶洁净区，薄层均匀残胶不视为界面分离",
+      "after_text": "判界面须一侧露出无残胶洁净区；连续残胶厚度或覆盖比例超上限视为薄层覆盖，不视为界面分离，须能谱佐证",
+      "text": "R2：为 B04 增加薄层均匀残胶的厚度/覆盖比例判定上限与能谱佐证条目，明确薄层覆盖与洁净区露出的可操作判据",
+      "reason": "D-INT-01 分析性裁决：032 演练 F031/F033/F035 在薄层残胶是否算界面分离上不一致，interfacial_failure 逐标签 kappa≈0.6429；非真人团队共识",
+      "addresses": ["D-INT-01"],
+      "v1_ref": "V1-R5",
+      "tag": "interfacial_failure"
+    },
+    {
+      "rule_id": "R-V2-04",
+      "change_type": "added",
+      "decision": "add_boundary",
+      "location": "boundary_rules/B14",
+      "before_text": "",
+      "after_text": "疑为制样缺陷断口须先按 B09 标记并留存显微证据，禁止直接归入任一失效类",
+      "text": "R2：新增边界 B14，规定与 B05 共用 B02 的同一面积口径以避免薄层覆盖与界面洁净区重复计数，并要求缺陷存疑时留证",
+      "reason": "D-INT-01 分析性裁决：避免薄层残胶与界面洁净区在同一断口被重复计数，固化 B04/B05 共用口径；非真人团队共识",
+      "addresses": ["D-INT-01"],
+      "v1_ref": "",
+      "tag": "interfacial_failure"
+    },
+    {
+      "rule_id": "R-V2-05",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "boundary_rules/B07",
+      "before_text": "仅当内聚与界面面积均处 40%-60% 且无主导时归混合",
+      "after_text": "收紧为内聚与界面两形貌面积均落入 40%-60% 且无任何一类主导时才归混合，临界附近按网格估读并进入歧义流程",
+      "text": "R3：收紧 B07，使 mixed_failure 仅在两形貌面积均落入 40%-60% 且无主导时才落入，补充各象限面积估读的一致口径",
+      "reason": "D-MIX-01 分析性裁决：032 演练 F027/F028 与内聚互判、F031/F032 与界面互判，mixed_failure 逐标签 kappa≈0.5000 为四标签最低；非真人团队共识",
+      "addresses": ["D-MIX-01"],
+      "v1_ref": "V1-R6",
+      "tag": "mixed_failure"
+    },
+    {
+      "rule_id": "R-V2-06",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "boundary_rules/B09",
+      "before_text": "制样缺陷造成的混合形貌标记缺陷并进入歧义流程",
+      "after_text": "制样缺陷（气泡、污染、涂布不匀）造成的混合形貌先标记缺陷并进入歧义流程，不直接归本类",
+      "text": "R3：收紧 B09，对疑为制样缺陷（气泡、污染、涂布不匀）的混合形貌先标记缺陷并进入歧义流程，不直接归 mixed_failure",
+      "reason": "D-MIX-01 分析性裁决：区分混合形貌与制样缺陷，避免把非正常断裂扩展误归本类；非真人团队共识",
+      "addresses": ["D-MIX-01"],
+      "v1_ref": "V1-R7",
+      "tag": "mixed_failure"
+    },
+    {
+      "rule_id": "R-V2-07",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "ambiguity_flow/escalation",
+      "before_text": "面积临界带存疑时进入 031 歧义流程由第二标注员裁决",
+      "after_text": "面积临界带存疑时进入 031 歧义流程由第二标注员裁决，逐条写入 decision_log",
+      "text": "R1/R2/R3 共性留痕：歧义裁决须逐条写入 decision_log，使本轮修订可追溯，避免同类分歧复发",
+      "reason": "三条低一致标签的修订均依赖歧义流程兜底；研究者自审留痕要求（非真人团队审批），裁决效果待真人复标验证",
+      "addresses": [],
+      "v1_ref": "V1-R9",
+      "tag": "mixed_failure"
+    },
+    {
+      "rule_id": "R-V2-08",
+      "change_type": "deleted",
+      "decision": "remove_clause",
+      "location": "rules/temp_clause",
+      "before_text": "面积接近各半时由标注员凭经验二选一",
+      "after_text": "",
+      "text": "R3：废止 v1 中『凭经验二选一』的临时条款，该条款是面积临界带判定不一致的直接来源之一",
+      "reason": "D-MIX-01 分析性裁决：临时条款纵容主观二选一，与网格量化口径冲突，予以删除；非真人团队共识",
+      "addresses": ["D-MIX-01"],
+      "v1_ref": "V1-R8",
+      "tag": "mixed_failure"
+    },
+    {
+      "rule_id": "R-V2-09",
+      "change_type": "kept",
+      "decision": "keep",
+      "location": "tags/cohesive_failure/definition",
+      "before_text": "断裂主平面位于胶层内部、两侧残胶可见",
+      "after_text": "断裂主平面位于胶层内部、两侧残胶可见",
+      "text": "保留 v1 的内聚失效定义，032 演练未对该定义本身产生分歧，按守恒原则保留",
+      "reason": "cohesive_failure 的分歧在面积临界带边界（B02/B13），定义本体无需改动",
+      "addresses": [],
+      "v1_ref": "V1-R1",
+      "tag": "cohesive_failure"
+    },
+    {
+      "rule_id": "R-V2-10",
+      "change_type": "kept",
+      "decision": "keep",
+      "location": "tags/interfacial_failure/definition",
+      "before_text": "断口沿胶-基底界面、一侧露出洁净基底",
+      "after_text": "断口沿胶-基底界面、一侧露出洁净基底",
+      "text": "保留 v1 的界面失效定义，032 演练未对该定义本身产生分歧，按守恒原则保留",
+      "reason": "interfacial_failure 的分歧在薄层残胶判定边界（B04/B14），定义本体无需改动",
+      "addresses": [],
+      "v1_ref": "V1-R2",
+      "tag": "interfacial_failure"
+    },
+    {
+      "rule_id": "R-V2-11",
+      "change_type": "kept",
+      "decision": "keep",
+      "location": "tags/mixed_failure/definition",
+      "before_text": "内聚与界面形貌面积相当各约 40%-60%",
+      "after_text": "内聚与界面形貌面积相当各约 40%-60%",
+      "text": "保留 v1 的混合失效定义，032 演练未对该定义本身产生分歧，按守恒原则保留",
+      "reason": "mixed_failure 的分歧在阈值口径与缺陷区分（B07/B09），定义本体无需改动",
+      "addresses": [],
+      "v1_ref": "V1-R3",
+      "tag": "mixed_failure"
+    }
+  ]
+}

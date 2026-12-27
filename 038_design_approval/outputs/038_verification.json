@@ -1,0 +1,42 @@
+{
+  "branch_coverage": {
+    "all_confirmed_open": true,
+    "all_confirmed_state": "OPEN",
+    "note": "反事实分支自检：仅验证门禁 OPEN 逻辑，不是真实门禁判定",
+    "probe_mandatory_total": 8
+  },
+  "config": {
+    "allowed_roles": [
+      "advisor",
+      "co_advisor",
+      "committee_chair",
+      "principal_investigator"
+    ],
+    "default_task_owner": "研究生（待导师指派）",
+    "min_opinion_chars": 4,
+    "opinion_duplicate_threshold": 0.92,
+    "reference_date": "2026-11-15"
+  },
+  "date_format": "YYYY-MM-DD（严格日历有效性）",
+  "date_issues": [
+    "DR-038-01: 确认日期无效 ''",
+    "DR-038-02: 确认日期无效 ''",
+    "DR-038-03: 确认日期无效 ''",
+    "DR-038-04: 确认日期无效 ''",
+    "DR-038-05: 确认日期无效 ''",
+    "DR-038-06: 确认日期无效 ''",
+    "DR-038-07: 确认日期无效 ''",
+    "DR-038-08: 确认日期无效 ''",
+    "DR-038-09: 确认日期无效 ''"
+  ],
+  "duplicate_opinions": [],
+  "identity_issues": [
+    "工号 '' 格式不合规",
+    "邮箱 '' 格式不合规",
+    "审批人单位为空"
+  ],
+  "identity_ok": false,
+  "normal_cdf_note": "risk_percentile_approx 采用 Abramowitz-Stegun erf 近似，仅为数值校准，不代替导师判断",
+  "upstream_037_available": true,
+  "upstream_037_origin": "UPSTREAM_STEP_037:037_method_chapter.md"
+}

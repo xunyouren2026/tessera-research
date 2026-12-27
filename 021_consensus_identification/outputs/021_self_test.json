@@ -1,0 +1,1338 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "consensus_identification",
+      "expected": "consensus_identification",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "021_consensus.md",
+      "expected": "021_consensus.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "default_min_support",
+      "passed": true
+    },
+    {
+      "actual": [
+        "all",
+        "decisive"
+      ],
+      "expected": [
+        "all",
+        "decisive"
+      ],
+      "name": "valid_denominators",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "strasse",
+      "expected": "strasse",
+      "name": "fold_unicode_case",
+      "passed": true
+    },
+    {
+      "actual": "data scale",
+      "expected": "data scale",
+      "name": "normalize_statement_stopwords",
+      "passed": true
+    },
+    {
+      "actual": [
+        "deep",
+        "learning",
+        "model"
+      ],
+      "expected": [
+        "deep",
+        "learning",
+        "model"
+      ],
+      "name": "tokenize_english",
+      "passed": true
+    },
+    {
+      "actual": [
+        "数据规模"
+      ],
+      "expected": [
+        "数据规模"
+      ],
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_len64",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_hex",
+      "passed": true
+    },
+    {
+      "actual": "b74a84fac5357c11e6b3560c1561880f71933d01bfff84e8880fb39c0810403f",
+      "expected": "b74a84fac5357c11e6b3560c1561880f71933d01bfff84e8880fb39c0810403f",
+      "name": "fingerprint_ignores_case_punct",
+      "passed": true
+    },
+    {
+      "actual": "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d",
+      "expected": "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d",
+      "name": "fingerprint_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_distinct",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "levenshtein_flaw_lawn",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "name": "normalized_similarity_symmetric",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "token_jaccard_partial",
+      "passed": true
+    },
+    {
+      "actual": 0.9999999999999998,
+      "expected": 1.0,
+      "name": "cosine_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cosine_orthogonal",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 2,
+        "b": 1
+      },
+      "expected": {
+        "a": 2,
+        "b": 1
+      },
+      "name": "term_frequency_counts",
+      "passed": true
+    },
+    {
+      "actual": 0.961,
+      "expected": 0.961,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": "support",
+      "expected": "support",
+      "name": "stance_exact_support",
+      "passed": true
+    },
+    {
+      "actual": "support",
+      "expected": "support",
+      "name": "stance_agree",
+      "passed": true
+    },
+    {
+      "actual": "oppose",
+      "expected": "oppose",
+      "name": "stance_cn_oppose",
+      "passed": true
+    },
+    {
+      "actual": "oppose",
+      "expected": "oppose",
+      "name": "stance_against",
+      "passed": true
+    },
+    {
+      "actual": "neutral",
+      "expected": "neutral",
+      "name": "stance_mixed",
+      "passed": true
+    },
+    {
+      "actual": "neutral",
+      "expected": "neutral",
+      "name": "stance_inconclusive",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "stance_fallback_confidence",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "stance_exact_confidence",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "polarity_support",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "polarity_oppose",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "polarity_neutral",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "polarity_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "high",
+        0.9,
+        "rct"
+      ],
+      "expected": [
+        "high",
+        0.9,
+        "rct"
+      ],
+      "name": "grade_rct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "low",
+        0.3,
+        "case_report"
+      ],
+      "expected": [
+        "low",
+        0.3,
+        "case_report"
+      ],
+      "name": "grade_case_report",
+      "passed": true
+    },
+    {
+      "actual": [
+        "moderate",
+        0.5,
+        "unspecified"
+      ],
+      "expected": [
+        "moderate",
+        0.5,
+        "unspecified"
+      ],
+      "name": "grade_unspecified",
+      "passed": true
+    },
+    {
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "support_ratio_decisive",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "support_ratio_all",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "support_ratio_no_decisive",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "counterexample_ratio",
+      "passed": true
+    },
+    {
+      "actual": "agreement",
+      "expected": "agreement",
+      "name": "strength_agreement",
+      "passed": true
+    },
+    {
+      "actual": "majority",
+      "expected": "majority",
+      "name": "strength_majority",
+      "passed": true
+    },
+    {
+      "actual": "minority",
+      "expected": "minority",
+      "name": "strength_minority",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "strength_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shannon_entropy_half",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "shannon_entropy_quarter",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shannon_entropy_pure",
+      "passed": true
+    },
+    {
+      "actual": 2.3219280948873626,
+      "expected": 2.321928094887362,
+      "name": "shannon_entropy_log5",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shannon_entropy_counts_autonormalize",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_entropy_uniform",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "normalized_entropy_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "disagreement_unanimous",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "disagreement_split",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "sufficiency_weak_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sufficiency_ok_true",
+      "passed": true
+    },
+    {
+      "actual": "consensus",
+      "expected": "consensus",
+      "name": "state_consensus",
+      "passed": true
+    },
+    {
+      "actual": "insufficient_evidence",
+      "expected": "insufficient_evidence",
+      "name": "state_insufficient_high_ratio",
+      "passed": true
+    },
+    {
+      "actual": "non_consensus",
+      "expected": "non_consensus",
+      "name": "state_contested",
+      "passed": true
+    },
+    {
+      "actual": "consensus",
+      "expected": "consensus",
+      "name": "state_consensus_with_counterexample",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "weighted_support_equal_weights",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "find_counterexamples_count",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "find_counterexamples_empty",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedup_unique_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_removed_count",
+      "passed": true
+    },
+    {
+      "actual": "oppose",
+      "expected": "oppose",
+      "name": "dedup_keeps_higher_weight",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "graph_edge_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "graph_node_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "name": "connected_components",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "t1",
+          "t2"
+        ]
+      ],
+      "expected": [
+        [
+          "t1",
+          "t2"
+        ]
+      ],
+      "name": "cluster_similarity_one_cluster",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_claims_fingerprint_dedup",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "build_claims_merged_refs",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_claims_duplicate_record",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_claims_non_list_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_claims_empty_statement_raises",
+      "passed": true
+    },
+    {
+      "actual": {
+        "grade": "high",
+        "note": "样本支撑证据",
+        "stance": "support",
+        "stance_confidence": 1.0,
+        "stance_rule": "exact",
+        "study_id": "S_TEST_01",
+        "study_type": "rct",
+        "weight": 0.9
+      },
+      "expected": {
+        "grade": "high",
+        "note": "样本支撑证据",
+        "stance": "support",
+        "stance_confidence": 1.0,
+        "stance_rule": "exact",
+        "study_id": "S_TEST_01",
+        "study_type": "rct",
+        "weight": 0.9
+      },
+      "name": "evidence_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cid": "cX",
+        "grade": "low",
+        "note": "反例",
+        "study_id": "B",
+        "study_type": "unspecified",
+        "weight": 0.3
+      },
+      "expected": {
+        "cid": "cX",
+        "grade": "low",
+        "note": "反例",
+        "study_id": "B",
+        "study_type": "unspecified",
+        "weight": 0.3
+      },
+      "name": "counterexample_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cid": "cX",
+        "fingerprint": "bc54621f12e55539f314d6821768cd8bd2f350db9375abf3780f2913c8b9dad7",
+        "normalized_statement": "预训练模型在下游任务上表现稳定",
+        "note": "",
+        "refs": [
+          {
+            "grade": "moderate",
+            "note": "",
+            "stance": "support",
+            "stance_confidence": 1.0,
+            "stance_rule": "exact",
+            "study_id": "A",
+            "study_type": "unspecified",
+            "weight": 0.5
+          },
+          {
+            "grade": "moderate",
+            "note": "",
+            "stance": "oppose",
+            "stance_confidence": 1.0,
+            "stance_rule": "exact",
+            "study_id": "B",
+            "study_type": "unspecified",
+            "weight": 0.5
+          },
+          {
+            "grade": "moderate",
+            "note": "",
+            "stance": "neutral",
+            "stance_confidence": 1.0,
+            "stance_rule": "exact",
+            "study_id": "C",
+            "study_type": "unspecified",
+            "weight": 0.5
+          }
+        ],
+        "source_topic": "transfer",
+        "statement": "预训练模型在下游任务上表现稳定"
+      },
+      "expected": {
+        "cid": "cX",
+        "fingerprint": "bc54621f12e55539f314d6821768cd8bd2f350db9375abf3780f2913c8b9dad7",
+        "normalized_statement": "预训练模型在下游任务上表现稳定",
+        "note": "",
+        "refs": [
+          {
+            "grade": "moderate",
+            "note": "",
+            "stance": "support",
+            "stance_confidence": 1.0,
+            "stance_rule": "exact",
+            "study_id": "A",
+            "study_type": "unspecified",
+            "weight": 0.5
+          },
+          {
+            "grade": "moderate",
+            "note": "",
+            "stance": "oppose",
+            "stance_confidence": 1.0,
+            "stance_rule": "exact",
+            "study_id": "B",
+            "study_type": "unspecified",
+            "weight": 0.5
+          },
+          {
+            "grade": "moderate",
+            "note": "",
+            "stance": "neutral",
+            "stance_confidence": 1.0,
+            "stance_rule": "exact",
+            "study_id": "C",
+            "study_type": "unspecified",
+            "weight": 0.5
+          }
+        ],
+        "source_topic": "transfer",
+        "statement": "预训练模型在下游任务上表现稳定"
+      },
+      "name": "claim_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cid": "cX",
+        "consensus_state": "insufficient_evidence",
+        "counterexample_count": 1,
+        "counterexample_ratio": 0.5,
+        "counterexamples": [
+          {
+            "cid": "cX",
+            "grade": "moderate",
+            "note": "",
+            "study_id": "B",
+            "study_type": "unspecified",
+            "weight": 0.5
+          }
+        ],
+        "decisive_count": 2,
+        "disagreement": 1.0,
+        "evidence_sufficient": false,
+        "low_confidence_ratio": 0.0,
+        "mean_evidence_weight": 0.5,
+        "neutral_count": 1,
+        "normalized_entropy": 1.0,
+        "oppose_count": 1,
+        "shannon_entropy": 1.584963,
+        "strength": "majority",
+        "sufficiency_reasons": [
+          "独立支撑文献 1 少于门槛 2"
+        ],
+        "support_count": 1,
+        "support_ratio": 0.5,
+        "total_studies": 3,
+        "unique_studies": 3,
+        "weighted_support_ratio": 0.333333
+      },
+      "expected": {
+        "cid": "cX",
+        "consensus_state": "insufficient_evidence",
+        "counterexample_count": 1,
+        "counterexample_ratio": 0.5,
+        "counterexamples": [
+          {
+            "cid": "cX",
+            "grade": "moderate",
+            "note": "",
+            "study_id": "B",
+            "study_type": "unspecified",
+            "weight": 0.5
+          }
+        ],
+        "decisive_count": 2,
+        "disagreement": 1.0,
+        "evidence_sufficient": false,
+        "low_confidence_ratio": 0.0,
+        "mean_evidence_weight": 0.5,
+        "neutral_count": 1,
+        "normalized_entropy": 1.0,
+        "oppose_count": 1,
+        "shannon_entropy": 1.584963,
+        "strength": "majority",
+        "sufficiency_reasons": [
+          "独立支撑文献 1 少于门槛 2"
+        ],
+        "support_count": 1,
+        "support_ratio": 0.5,
+        "total_studies": 3,
+        "unique_studies": 3,
+        "weighted_support_ratio": 0.333333
+      },
+      "name": "claim_metrics_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claim_adjacency": {
+          "cX": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "claim_nodes": [
+          "cX"
+        ],
+        "edges": [
+          {
+            "claim": "cX",
+            "grade": "moderate",
+            "polarity": 1,
+            "stance": "support",
+            "study": "A",
+            "weight": 0.5
+          },
+          {
+            "claim": "cX",
+            "grade": "moderate",
+            "polarity": -1,
+            "stance": "oppose",
+            "study": "B",
+            "weight": 0.5
+          },
+          {
+            "claim": "cX",
+            "grade": "moderate",
+            "polarity": 0,
+            "stance": "neutral",
+            "study": "C",
+            "weight": 0.5
+          }
+        ],
+        "stats": {
+          "claim_node_count": 1,
+          "cross_claim_studies": [],
+          "cross_claim_study_count": 0,
+          "edge_count": 3,
+          "mean_claim_degree": 3.0,
+          "mean_study_degree": 1.0,
+          "study_node_count": 3
+        },
+        "study_adjacency": {
+          "A": [
+            "cX"
+          ],
+          "B": [
+            "cX"
+          ],
+          "C": [
+            "cX"
+          ]
+        },
+        "study_nodes": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "expected": {
+        "claim_adjacency": {
+          "cX": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "claim_nodes": [
+          "cX"
+        ],
+        "edges": [
+          {
+            "claim": "cX",
+            "grade": "moderate",
+            "polarity": 1,
+            "stance": "support",
+            "study": "A",
+            "weight": 0.5
+          },
+          {
+            "claim": "cX",
+            "grade": "moderate",
+            "polarity": -1,
+            "stance": "oppose",
+            "study": "B",
+            "weight": 0.5
+          },
+          {
+            "claim": "cX",
+            "grade": "moderate",
+            "polarity": 0,
+            "stance": "neutral",
+            "study": "C",
+            "weight": 0.5
+          }
+        ],
+        "stats": {
+          "claim_node_count": 1,
+          "cross_claim_studies": [],
+          "cross_claim_study_count": 0,
+          "edge_count": 3,
+          "mean_claim_degree": 3.0,
+          "mean_study_degree": 1.0,
+          "study_node_count": 3
+        },
+        "study_adjacency": {
+          "A": [
+            "cX"
+          ],
+          "B": [
+            "cX"
+          ],
+          "C": [
+            "cX"
+          ]
+        },
+        "study_nodes": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "name": "bipartite_graph_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claim_count": 1,
+        "claims": [
+          {
+            "cid": "cX",
+            "fingerprint": "bc54621f12e55539f314d6821768cd8bd2f350db9375abf3780f2913c8b9dad7",
+            "normalized_statement": "预训练模型在下游任务上表现稳定",
+            "note": "",
+            "refs": [
+              {
+                "grade": "moderate",
+                "note": "",
+                "stance": "support",
+                "stance_confidence": 1.0,
+                "stance_rule": "exact",
+                "study_id": "A",
+                "study_type": "unspecified",
+                "weight": 0.5
+              },
+              {
+                "grade": "moderate",
+                "note": "",
+                "stance": "oppose",
+                "stance_confidence": 1.0,
+                "stance_rule": "exact",
+                "study_id": "B",
+                "study_type": "unspecified",
+                "weight": 0.5
+              },
+              {
+                "grade": "moderate",
+                "note": "",
+                "stance": "neutral",
+                "stance_confidence": 1.0,
+                "stance_rule": "exact",
+                "study_id": "C",
+                "study_type": "unspecified",
+                "weight": 0.5
+              }
+            ],
+            "source_topic": "transfer",
+            "statement": "预训练模型在下游任务上表现稳定"
+          }
+        ],
+        "consensus_count": 0,
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "duplicates_removed": [],
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "graph": {
+          "claim_adjacency": {
+            "cX": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "claim_nodes": [
+            "cX"
+          ],
+          "edges": [
+            {
+              "claim": "cX",
+              "grade": "moderate",
+              "polarity": 1,
+              "stance": "support",
+              "study": "A",
+              "weight": 0.5
+            },
+            {
+              "claim": "cX",
+              "grade": "moderate",
+              "polarity": -1,
+              "stance": "oppose",
+              "study": "B",
+              "weight": 0.5
+            },
+            {
+              "claim": "cX",
+              "grade": "moderate",
+              "polarity": 0,
+              "stance": "neutral",
+              "study": "C",
+              "weight": 0.5
+            }
+          ],
+          "stats": {
+            "claim_node_count": 1,
+            "cross_claim_studies": [],
+            "cross_claim_study_count": 0,
+            "edge_count": 3,
+            "mean_claim_degree": 3.0,
+            "mean_study_degree": 1.0,
+            "study_node_count": 3
+          },
+          "study_adjacency": {
+            "A": [
+              "cX"
+            ],
+            "B": [
+              "cX"
+            ],
+            "C": [
+              "cX"
+            ]
+          },
+          "study_nodes": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "metrics": [
+          {
+            "cid": "cX",
+            "consensus_state": "insufficient_evidence",
+            "counterexample_count": 1,
+            "counterexample_ratio": 0.5,
+            "counterexamples": [
+              {
+                "cid": "cX",
+                "grade": "moderate",
+                "note": "",
+                "study_id": "B",
+                "study_type": "unspecified",
+                "weight": 0.5
+              }
+            ],
+            "decisive_count": 2,
+            "disagreement": 1.0,
+            "evidence_sufficient": false,
+            "low_confidence_ratio": 0.0,
+            "mean_evidence_weight": 0.5,
+            "neutral_count": 1,
+            "normalized_entropy": 1.0,
+            "oppose_count": 1,
+            "shannon_entropy": 1.584963,
+            "strength": "majority",
+            "sufficiency_reasons": [
+              "独立支撑文献 1 少于门槛 2"
+            ],
+            "support_count": 1,
+            "support_ratio": 0.5,
+            "total_studies": 3,
+            "unique_studies": 3,
+            "weighted_support_ratio": 0.333333
+          }
+        ],
+        "near_duplicate_clusters": [],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "params": {
+          "agreement_threshold": 0.8,
+          "consensus_threshold": 0.6,
+          "denominator": "decisive",
+          "majority_threshold": 0.5,
+          "max_counterexample_ratio": 0.5,
+          "min_decisive": 1,
+          "min_support": 2,
+          "min_total_studies": 2,
+          "polarity_low_confidence_max": 0.5,
+          "similarity_threshold": 0.85
+        },
+        "slug": "consensus_identification",
+        "step": 21,
+        "tristate_summary": {
+          "consensus": 0,
+          "insufficient_evidence": 1,
+          "non_consensus": 0
+        }
+      },
+      "expected": {
+        "claim_count": 1,
+        "claims": [
+          {
+            "cid": "cX",
+            "fingerprint": "bc54621f12e55539f314d6821768cd8bd2f350db9375abf3780f2913c8b9dad7",
+            "normalized_statement": "预训练模型在下游任务上表现稳定",
+            "note": "",
+            "refs": [
+              {
+                "grade": "moderate",
+                "note": "",
+                "stance": "support",
+                "stance_confidence": 1.0,
+                "stance_rule": "exact",
+                "study_id": "A",
+                "study_type": "unspecified",
+                "weight": 0.5
+              },
+              {
+                "grade": "moderate",
+                "note": "",
+                "stance": "oppose",
+                "stance_confidence": 1.0,
+                "stance_rule": "exact",
+                "study_id": "B",
+                "study_type": "unspecified",
+                "weight": 0.5
+              },
+              {
+                "grade": "moderate",
+                "note": "",
+                "stance": "neutral",
+                "stance_confidence": 1.0,
+                "stance_rule": "exact",
+                "study_id": "C",
+                "study_type": "unspecified",
+                "weight": 0.5
+              }
+            ],
+            "source_topic": "transfer",
+            "statement": "预训练模型在下游任务上表现稳定"
+          }
+        ],
+        "consensus_count": 0,
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "duplicates_removed": [],
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "graph": {
+          "claim_adjacency": {
+            "cX": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "claim_nodes": [
+            "cX"
+          ],
+          "edges": [
+            {
+              "claim": "cX",
+              "grade": "moderate",
+              "polarity": 1,
+              "stance": "support",
+              "study": "A",
+              "weight": 0.5
+            },
+            {
+              "claim": "cX",
+              "grade": "moderate",
+              "polarity": -1,
+              "stance": "oppose",
+              "study": "B",
+              "weight": 0.5
+            },
+            {
+              "claim": "cX",
+              "grade": "moderate",
+              "polarity": 0,
+              "stance": "neutral",
+              "study": "C",
+              "weight": 0.5
+            }
+          ],
+          "stats": {
+            "claim_node_count": 1,
+            "cross_claim_studies": [],
+            "cross_claim_study_count": 0,
+            "edge_count": 3,
+            "mean_claim_degree": 3.0,
+            "mean_study_degree": 1.0,
+            "study_node_count": 3
+          },
+          "study_adjacency": {
+            "A": [
+              "cX"
+            ],
+            "B": [
+              "cX"
+            ],
+            "C": [
+              "cX"
+            ]
+          },
+          "study_nodes": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "metrics": [
+          {
+            "cid": "cX",
+            "consensus_state": "insufficient_evidence",
+            "counterexample_count": 1,
+            "counterexample_ratio": 0.5,
+            "counterexamples": [
+              {
+                "cid": "cX",
+                "grade": "moderate",
+                "note": "",
+                "study_id": "B",
+                "study_type": "unspecified",
+                "weight": 0.5
+              }
+            ],
+            "decisive_count": 2,
+            "disagreement": 1.0,
+            "evidence_sufficient": false,
+            "low_confidence_ratio": 0.0,
+            "mean_evidence_weight": 0.5,
+            "neutral_count": 1,
+            "normalized_entropy": 1.0,
+            "oppose_count": 1,
+            "shannon_entropy": 1.584963,
+            "strength": "majority",
+            "sufficiency_reasons": [
+              "独立支撑文献 1 少于门槛 2"
+            ],
+            "support_count": 1,
+            "support_ratio": 0.5,
+            "total_studies": 3,
+            "unique_studies": 3,
+            "weighted_support_ratio": 0.333333
+          }
+        ],
+        "near_duplicate_clusters": [],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "params": {
+          "agreement_threshold": 0.8,
+          "consensus_threshold": 0.6,
+          "denominator": "decisive",
+          "majority_threshold": 0.5,
+          "max_counterexample_ratio": 0.5,
+          "min_decisive": 1,
+          "min_support": 2,
+          "min_total_studies": 2,
+          "polarity_low_confidence_max": 0.5,
+          "similarity_threshold": 0.85
+        },
+        "slug": "consensus_identification",
+        "step": 21,
+        "tristate_summary": {
+          "consensus": 0,
+          "insufficient_evidence": 1,
+          "non_consensus": 0
+        }
+      },
+      "name": "consensus_report_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_report_single_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_report_metrics_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_state_table",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_dot_valid_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_text_summary_contains_step",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_support_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_verification_invariant",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_self_test_payload_shape",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metrics_counterexample_count_matches",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 102,
+  "total": 102
+}

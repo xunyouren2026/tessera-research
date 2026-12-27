@@ -1,0 +1,101 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "manuscript": {
+    "title": "合成自检稿：分割流程全文整合",
+    "version": "v1",
+    "language": "zh"
+  },
+  "sections": [
+    {
+      "id": "abstract",
+      "title": "摘要",
+      "order": 1,
+      "body": "本稿整合一条分割流程（合成自检材料）。显著性水平取 α，阈值参数取 θ，两者均在方法章节定义。"
+    },
+    {
+      "id": "intro",
+      "title": "引言",
+      "order": 2,
+      "body": "本文统一使用规范表述，早期稿件写作医学图像分割。相关工作见 a2020，对照设置见 Fig1。"
+    },
+    {
+      "id": "methods",
+      "title": "方法",
+      "order": 3,
+      "body": "整体流程使用 DL 框架，输入特征记作 x_i。结构见 Fig1，超参数见 Tab1，对照采用 baseline model。"
+    },
+    {
+      "id": "results",
+      "title": "结果",
+      "order": 4,
+      "body": "定量明细见 Tab2，曲线见 Fig2，口径与 b2021 对齐。"
+    },
+    {
+      "id": "discussion",
+      "title": "讨论",
+      "order": 5,
+      "body": "深度学习 (DL) 流程的取舍与 a2020 一致，θ 的取值影响稳定性。"
+    },
+    {
+      "id": "limitations",
+      "title": "局限",
+      "order": 6,
+      "body": "本稿只整合结构，未覆盖外部验证；早期稿件也写作影像分割。相关限制见 b2021。"
+    }
+  ],
+  "term_table": [
+    {
+      "canonical": "深度学习",
+      "variants": ["DL", "深度学习 (DL)"],
+      "definition": "多层表示学习方法的统称",
+      "scope": ["methods", "discussion"]
+    },
+    {
+      "canonical": "医学影像分割",
+      "variants": ["医学图像分割", "影像分割"],
+      "definition": "对医学影像逐像素归类",
+      "scope": ["intro", "limitations"]
+    },
+    {
+      "canonical": "基线模型",
+      "variants": ["baseline model"],
+      "definition": "对照用的参照方法",
+      "scope": ["methods"]
+    }
+  ],
+  "symbol_table": [
+    {"symbol": "α", "meaning": "显著性水平", "unit": "无量纲", "scope": "全局"},
+    {"symbol": "θ", "meaning": "阈值参数", "unit": "无量纲", "scope": "methods"},
+    {"symbol": "x_i", "meaning": "第 i 个样本特征", "unit": "无量纲", "scope": "methods"}
+  ],
+  "figures": [
+    {"id": "Fig1", "caption": "流程结构示意（合成）", "section_id": "methods", "declared_number": 1},
+    {"id": "Fig2", "caption": "口径对齐曲线（合成）", "section_id": "results", "declared_number": 2}
+  ],
+  "tables": [
+    {
+      "id": "Tab1",
+      "caption": "超参数清单（合成）",
+      "section_id": "methods",
+      "declared_number": 1,
+      "headers": ["参数", "取值"],
+      "rows": [["θ", "由输入给定"], ["轮数", "由输入给定"]]
+    },
+    {
+      "id": "Tab2",
+      "caption": "结果口径（合成）",
+      "section_id": "results",
+      "declared_number": 2,
+      "headers": ["指标", "来源"],
+      "rows": [["分割一致性", "b2021 口径"]]
+    }
+  ],
+  "citation_keys": ["a2020", "b2021"],
+  "references": [
+    {"key": "a2020", "title": "影像分割综述（合成）", "doi": "10.1000/seg2020", "year": 2020},
+    {"key": "b2021", "title": "分割评测口径（合成）", "doi": "10.1000/eval2021", "year": 2021}
+  ],
+  "numbering": {"figure_prefix": "Figure", "table_prefix": "Table", "start": 1},
+  "thresholds": {"near_variant_similarity": 0.75, "near_variant_limit": 12}
+}

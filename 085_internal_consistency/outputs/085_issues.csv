@@ -1,0 +1,8 @@
+issue_id,metric_key,metric_label,code,severity,layer,location,value_raw,reference_display,rel_error,repairable,resolved,detail,action,evidence
+M04-01,processing_time,单例处理耗时,value_deviation,critical,body,正文 results 节 第4段,0.95,820,0.158536585,1,1,与参考值相差 0.130000，相对误差 0.158537,按参考值改正该处数值；若怀疑参考值本身有误，改用表格原始数据后重跑,085_issues.csv
+M06-02,specificity_index,特异度指标,within_layer_conflict,critical,body,正文 results 节 第5段；正文 results 节 第6段,76.8 / 77.4,76.8,,1,1,"正文层内 ['r23', 'r24'] 相距 0.006000，超过互相容差",同一层内两处数值互相矛盾：确认哪一个正确后统一,085_issues.csv
+M02-01,sensitivity_index,灵敏度指标,value_deviation,minor,body,正文 results 节 第3段,91.4%,91.2,0.002192982,1,1,与参考值相差 0.002000，相对误差 0.002193,按参考值改正该处数值；若怀疑参考值本身有误，改用表格原始数据后重跑,085_issues.csv
+M06-01,specificity_index,特异度指标,value_deviation,minor,body,正文 results 节 第6段,77.4%,76.8,0.0078125,1,1,与参考值相差 0.006000，相对误差 0.007812,按参考值改正该处数值；若怀疑参考值本身有误，改用表格原始数据后重跑,085_issues.csv
+M03-01,case_count,纳入例数,unit_variant,info,,,,,,0,1,"同指标出现多种同量纲单位：['count', 'thousand']（已按倍率换算）",同指标存在多种同量纲单位：本步已换算，建议在稿件中统一单位,085_issues.csv
+M05-01,dose_level,给药剂量,unit_variant,info,,,,,,0,1,"同指标出现多种同量纲单位：['mg', 'ug']（已按倍率换算）",同指标存在多种同量纲单位：本步已换算，建议在稿件中统一单位,085_issues.csv
+M04-02,processing_time,单例处理耗时,unit_variant,info,,,,,,0,1,"同指标出现多种同量纲单位：['ms', 's']（已按倍率换算）",同指标存在多种同量纲单位：本步已换算，建议在稿件中统一单位,085_issues.csv

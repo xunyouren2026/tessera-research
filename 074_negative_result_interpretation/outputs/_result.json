@@ -1,0 +1,215 @@
+{
+  "acceptance_criteria": "三选一及以上（假设错/功效不足/方法不灵敏）有依据；不粉饰",
+  "artifacts": [
+    "074_negative.md",
+    "074_structured.json",
+    "074_cause_evidence.csv",
+    "074_statement_audit.jsonl",
+    "074_self_test.json",
+    "074_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物含 10/10 节且列出全部检验 ID",
+      "evidence": "074_negative.md",
+      "name": "main_artifact_sections_complete",
+      "passed": true
+    },
+    {
+      "detail": "结构化产物含 9/9 个必需字段，记录数 4",
+      "evidence": "074_structured.json",
+      "name": "structured_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "4 条检验的概率值均不低于各自 alpha，未改为阳性",
+      "evidence": "074_structured.json",
+      "name": "all_tests_kept_negative",
+      "passed": true
+    },
+    {
+      "detail": "每条检验至少 1 类原因有数值依据；不同原因覆盖 3/3 类",
+      "evidence": "074_cause_evidence.csv",
+      "name": "at_least_one_cause_with_evidence_per_test",
+      "passed": true
+    },
+    {
+      "detail": "每条记录均含三条固定原因编号 ['HYPOTHESIS_NOT_SUPPORTED', 'INSUFFICIENT_POWER', 'METHOD_INSENSITIVE']",
+      "evidence": "074_cause_evidence.csv",
+      "name": "three_causes_fixed_per_record",
+      "passed": true
+    },
+    {
+      "detail": "逐条检查 12 条原因证据结构，supported=True 者均带数值依据与证据引用",
+      "evidence": "074_cause_evidence.csv",
+      "name": "supported_causes_have_numeric_basis",
+      "passed": true
+    },
+    {
+      "detail": "从产物独立复算 4 条检验的原因与数值，不一致项：无",
+      "evidence": "074_structured.json",
+      "name": "causes_and_metrics_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "方法不灵敏或功效不足成立时，假设层面解释均被门控关闭",
+      "evidence": "074_structured.json",
+      "name": "method_and_power_gates_respected",
+      "passed": true
+    },
+    {
+      "detail": "待审表述 4 条全部留下等级与理由记录",
+      "evidence": "074_statement_audit.jsonl",
+      "name": "all_proposed_statements_audited",
+      "passed": true
+    },
+    {
+      "detail": "中性解释文本不含把阴性写成阳性的倾向性措辞",
+      "evidence": "074_negative.md",
+      "name": "neutral_wording_has_no_positive_spin",
+      "passed": true
+    },
+    {
+      "detail": "判定档位仅取预定义中性档：['方法灵敏度不足，读数不可据以判定假设', '现有数据不足以判定', '证据不支持所关注的效应水平']",
+      "evidence": "074_structured.json",
+      "name": "verdict_never_promoted_to_positive",
+      "passed": true
+    },
+    {
+      "detail": "明细 CSV 12 行 = 期望 12 行，表头齐全",
+      "evidence": "074_cause_evidence.csv",
+      "name": "evidence_csv_rows_match",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 含链头/链尾与 4 条表述审计记录",
+      "evidence": "074_statement_audit.jsonl",
+      "name": "audit_jsonl_structure",
+      "passed": true
+    },
+    {
+      "detail": "逐检验哈希链 4 条，独立重算一致",
+      "evidence": "074_statement_audit.jsonl",
+      "name": "hash_chain_valid",
+      "passed": true
+    },
+    {
+      "detail": "交叉引用 3 个目标全部登记状态；可用 2 / 缺失 1",
+      "evidence": "074_structured.json",
+      "name": "upstream_cross_references_recorded",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，含 074_input 与 SHA-256",
+      "evidence": "074_structured.json",
+      "name": "input_provenance_present",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 108/108 通过",
+      "evidence": "074_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物如实声明数据来源（自检/研究者录入）",
+      "evidence": "074_negative.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "判定档位分布合计 4 = 检验数 4",
+      "evidence": "074_verification.json",
+      "name": "verdict_distribution_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物 074_negative.md 存在",
+      "evidence": "074_negative_result_interpretation/outputs/074_negative.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_030', 'UPSTREAM_STEP_070']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:27+00:00",
+  "metrics": {
+    "all_negative": true,
+    "cause_counts": {
+      "HYPOTHESIS_NOT_SUPPORTED": 1,
+      "INSUFFICIENT_POWER": 2,
+      "METHOD_INSENSITIVE": 2
+    },
+    "chain_ok": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "074_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/074_input.json",
+        "rows": 1,
+        "sha256": "51e7cd8067f3ad718c8490885bea8c5f7ca88f452887ecdb467238dabe2d931b"
+      },
+      {
+        "name": "upstream_070",
+        "origin": "UPSTREAM_STEP_070",
+        "path": "070_hypothesis_testing/outputs/070_tests.json",
+        "rows": 1,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed"
+      },
+      {
+        "name": "upstream_030",
+        "origin": "UPSTREAM_STEP_030",
+        "path": "030_power_analysis/outputs/030_power.md",
+        "rows": 1,
+        "sha256": "e8d960b3ed455e8317868697f303c0577d43858e84c0c92a26c5d510db51d0ee"
+      }
+    ],
+    "distinct_supported_causes": 3,
+    "mode": "selftest",
+    "self_test_passed": 108,
+    "self_test_total": 108,
+    "statement_flagged": 4,
+    "statement_total": 4,
+    "test_total": 4,
+    "upstream_available": 2,
+    "upstream_unavailable": 1,
+    "verdict_counts": {
+      "方法灵敏度不足，读数不可据以判定假设": 2,
+      "现有数据不足以判定": 1,
+      "证据不支持所关注的效应水平": 1
+    }
+  },
+  "mode": "selftest",
+  "note": "三类原因的 supported 均由数值复算得出；方法不灵敏或功效不足时关闭假设层面解释；待审表述逐条给出降级理由，不写倾向性结论",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "negative_result_interpretation",
+  "started_at": "2026-12-27T04:27:27+00:00",
+  "step": 74
+}

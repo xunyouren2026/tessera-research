@@ -1,0 +1,273 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可信度自检课题",
+  "reference_date": "2026-01-15",
+  "data_origin_note": "本清单为自检合成材料，来源名称、许可证与审批号均为示例性录入，不是真实科研证据",
+  "variables_026": [
+    {
+      "variable_id": "V01",
+      "name": "检索命中量",
+      "role": "DV",
+      "data_type": "int",
+      "unit": "条",
+      "value_range": {"min": 0, "max": 1000000},
+      "allowed_values": [],
+      "measurement": "单库单次检索返回的记录计数",
+      "description": "用于衡量检索入口的冷热，作为因变量之一"
+    },
+    {
+      "variable_id": "V02",
+      "name": "判定准确率",
+      "role": "DV",
+      "data_type": "float",
+      "unit": "%",
+      "value_range": {"min": 0, "max": 100},
+      "allowed_values": [],
+      "measurement": "正确判定数除以总判定数再乘以 100",
+      "description": "主评估指标之一，取值范围为百分比"
+    },
+    {
+      "variable_id": "V03",
+      "name": "模型版本",
+      "role": "IV",
+      "data_type": "enum",
+      "unit": "",
+      "value_range": {},
+      "allowed_values": ["baseline", "improved"],
+      "measurement": "按运行配置标签区分基线版与改进版",
+      "description": "自变量，用于对比不同版本"
+    },
+    {
+      "variable_id": "V04",
+      "name": "标注者经验年限",
+      "role": "control",
+      "data_type": "float",
+      "unit": "年",
+      "value_range": {"min": 0, "max": 50},
+      "allowed_values": [],
+      "measurement": "自报从业年限，保留一位小数",
+      "description": "控制变量，涉及个人数据需脱敏"
+    },
+    {
+      "variable_id": "V05",
+      "name": "任务难度",
+      "role": "confounder",
+      "data_type": "enum",
+      "unit": "",
+      "value_range": {},
+      "allowed_values": ["easy", "medium", "hard"],
+      "measurement": "由独立标定库给出的三档难度",
+      "description": "混杂变量，需在对照条件中分层"
+    },
+    {
+      "variable_id": "V06",
+      "name": "采集时间戳",
+      "role": "control",
+      "data_type": "datetime",
+      "unit": "UTC",
+      "value_range": {},
+      "allowed_values": [],
+      "measurement": "ISO-8601 UTC 格式的采集时刻",
+      "description": "控制变量，用于对齐多源采集时点"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "DS01",
+      "name": "公开文献元数据仓库",
+      "type": "public_dataset",
+      "provider": "OpenAlex",
+      "license_id": "CC-BY-4.0",
+      "ethics_approval_no": "",
+      "acquisition_method": "REST API",
+      "verifiable_ref": "https://docs.openalex.org/",
+      "update_frequency": "weekly",
+      "retention_period": "P5Y",
+      "contains_human_subjects": false,
+      "contains_animal_data": false,
+      "contains_sensitive_data": false,
+      "privacy_basis": "none",
+      "sampling_plan": {
+        "method": "full_census",
+        "fraction": 1.0,
+        "seed": 20261115,
+        "strata": [],
+        "note": "全量拉取时间窗内的元数据快照"
+      },
+      "desensitization_plan": {
+        "method": "not-required",
+        "fields": [],
+        "note": "公开元数据不含个人数据"
+      },
+      "fields": [
+        {
+          "field_id": "F01",
+          "name": "命中记录数",
+          "maps_to": "V01",
+          "data_type": "int",
+          "unit": "条",
+          "value_range": {"min": 0, "max": 1000000},
+          "allowed_values": [],
+          "nullable": false,
+          "pii_flag": false,
+          "description": "单次查询返回的记录条数"
+        },
+        {
+          "field_id": "F02",
+          "name": "抓取时刻",
+          "maps_to": "V06",
+          "data_type": "datetime",
+          "unit": "UTC",
+          "value_range": {},
+          "allowed_values": [],
+          "nullable": false,
+          "pii_flag": false,
+          "description": "接口响应的 UTC 时间戳"
+        }
+      ],
+      "notes": "公开许可来源，无人类受试与敏感数据"
+    },
+    {
+      "id": "DS02",
+      "name": "模型评测基准集",
+      "type": "benchmark",
+      "provider": "研究组内部",
+      "license_id": "internal-approved",
+      "ethics_approval_no": "IRB-2025-017",
+      "acquisition_method": "database_query",
+      "verifiable_ref": "https://example.org/registry/bench-029",
+      "update_frequency": "monthly",
+      "retention_period": "P3Y",
+      "contains_human_subjects": true,
+      "contains_animal_data": false,
+      "contains_sensitive_data": false,
+      "privacy_basis": "consent",
+      "sampling_plan": {
+        "method": "stratified",
+        "fraction": 0.5,
+        "seed": 20261116,
+        "strata": ["model_version"],
+        "note": "按模型版本分层抽样以平衡两组"
+      },
+      "desensitization_plan": {
+        "method": "pseudonymization",
+        "fields": ["annotator_id"],
+        "note": "标注者标识替换为假名后再进入分析集"
+      },
+      "fields": [
+        {
+          "field_id": "F03",
+          "name": "正确判定比例",
+          "maps_to": "V02",
+          "data_type": "float",
+          "unit": "%",
+          "value_range": {"min": 0, "max": 100},
+          "allowed_values": [],
+          "nullable": false,
+          "pii_flag": false,
+          "description": "评测集上的判定准确率百分数"
+        },
+        {
+          "field_id": "F04",
+          "name": "运行版本标签",
+          "maps_to": "V03",
+          "data_type": "enum",
+          "unit": "",
+          "value_range": {},
+          "allowed_values": ["baseline", "improved"],
+          "nullable": false,
+          "pii_flag": false,
+          "description": "基线版或改进版标签"
+        }
+      ],
+      "notes": "含人工标注参与者，已登记伦理审批号与脱敏方案"
+    },
+    {
+      "id": "DS03",
+      "name": "标注者登记表",
+      "type": "survey",
+      "provider": "研究组内部",
+      "license_id": "internal-approved",
+      "ethics_approval_no": "IRB-2025-021",
+      "acquisition_method": "survey_collection",
+      "verifiable_ref": "https://example.org/registry/survey-029",
+      "update_frequency": "static",
+      "retention_period": "P2Y",
+      "contains_human_subjects": true,
+      "contains_animal_data": false,
+      "contains_sensitive_data": true,
+      "privacy_basis": "consent",
+      "sampling_plan": {
+        "method": "full_census",
+        "fraction": 1.0,
+        "seed": 20261117,
+        "strata": [],
+        "note": "全部在册标注者一次性登记"
+      },
+      "desensitization_plan": {
+        "method": "hashing",
+        "fields": ["name", "contact"],
+        "note": "姓名与联系方式以加盐哈希替换"
+      },
+      "fields": [
+        {
+          "field_id": "F05",
+          "name": "从业年限",
+          "maps_to": "V04",
+          "data_type": "float",
+          "unit": "年",
+          "value_range": {"min": 0, "max": 50},
+          "allowed_values": [],
+          "nullable": true,
+          "pii_flag": true,
+          "description": "自报从业年限，属个人数据"
+        }
+      ],
+      "notes": "含人类受试与敏感个人数据，触发伦理审查并要求脱敏"
+    },
+    {
+      "id": "DS04",
+      "name": "任务难度标定库",
+      "type": "registry",
+      "provider": "合作机构",
+      "license_id": "CC-BY-SA-4.0",
+      "ethics_approval_no": "",
+      "acquisition_method": "bulk_download",
+      "verifiable_ref": "https://example.org/registry/difficulty-029",
+      "update_frequency": "on_demand",
+      "retention_period": "P10Y",
+      "contains_human_subjects": false,
+      "contains_animal_data": false,
+      "contains_sensitive_data": false,
+      "privacy_basis": "none",
+      "sampling_plan": {
+        "method": "full_census",
+        "fraction": 1.0,
+        "seed": 20261118,
+        "strata": [],
+        "note": "随版本发布批量导出全量难度标签"
+      },
+      "desensitization_plan": {
+        "method": "not-required",
+        "fields": [],
+        "note": "仅含任务级难度标签，不含个人数据"
+      },
+      "fields": [
+        {
+          "field_id": "F06",
+          "name": "难度档位",
+          "maps_to": "V05",
+          "data_type": "enum",
+          "unit": "",
+          "value_range": {},
+          "allowed_values": ["easy", "medium", "hard"],
+          "nullable": false,
+          "pii_flag": false,
+          "description": "三档任务难度标签"
+        }
+      ],
+      "notes": "开放共享许可的标定库，用于分层分析"
+    }
+  ]
+}

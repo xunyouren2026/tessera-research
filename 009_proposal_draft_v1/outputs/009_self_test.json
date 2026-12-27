@@ -1,0 +1,1214 @@
+{
+  "cases": [
+    {
+      "actual": "proposal_draft_v1",
+      "expected": "proposal_draft_v1",
+      "name": "spec_slug",
+      "passed": true
+    },
+    {
+      "actual": "009_proposal_v1.pdf",
+      "expected": "009_proposal_v1.pdf",
+      "name": "spec_artifact",
+      "passed": true
+    },
+    {
+      "actual": "009_proposal_v1.pdf",
+      "expected": "009_proposal_v1.pdf",
+      "name": "artifact_main_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": [
+        "problem",
+        "hypotheses",
+        "methods",
+        "contributions",
+        "timeline"
+      ],
+      "expected": [
+        "problem",
+        "hypotheses",
+        "methods",
+        "contributions",
+        "timeline"
+      ],
+      "name": "five_elements_tuple",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "tokenize",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_similarity_both_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "b5d4045c3f46",
+      "expected": "b5d4045c3f46",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "[U+4E2D]A",
+      "expected": "[U+4E2D]A",
+      "name": "ascii_transliterate_cjk",
+      "passed": true
+    },
+    {
+      "actual": "[U+0001F600]",
+      "expected": "[U+0001F600]",
+      "name": "ascii_transliterate_emoji",
+      "passed": true
+    },
+    {
+      "actual": "中文A😀(x)",
+      "expected": "中文A😀(x)",
+      "name": "ascii_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)\\\\c",
+      "expected": "a\\(b\\)\\\\c",
+      "name": "pdf_escape_parens",
+      "passed": true
+    },
+    {
+      "actual": "[U+4E2D]",
+      "expected": "[U+4E2D]",
+      "name": "pdf_escape_cjk",
+      "passed": true
+    },
+    {
+      "actual": "\\(a",
+      "expected": "\\(a",
+      "name": "pdf_escape_ascii_idempotent_fragment",
+      "passed": true
+    },
+    {
+      "actual": [
+        "abc",
+        "def"
+      ],
+      "expected": [
+        "abc",
+        "def"
+      ],
+      "name": "wrap_for_pdf_exact",
+      "passed": true
+    },
+    {
+      "actual": [
+        ""
+      ],
+      "expected": [
+        ""
+      ],
+      "name": "wrap_for_pdf_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wrap_for_pdf_no_break_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wrap_bad_width_raises",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "parse_date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_cn",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-01",
+      "expected": "2025-03-01",
+      "name": "parse_date_month",
+      "passed": true
+    },
+    {
+      "actual": "2025-01-01",
+      "expected": "2025-01-01",
+      "name": "parse_date_year",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_datetime",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        2026,
+        1
+      ],
+      "expected": [
+        2026,
+        1
+      ],
+      "name": "parse_month_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_month_bad_month_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_month_bad_format_raises",
+      "passed": true
+    },
+    {
+      "actual": 24312,
+      "expected": 24312,
+      "name": "month_index_jan",
+      "passed": true
+    },
+    {
+      "actual": 24313,
+      "expected": 24313,
+      "name": "month_index_feb",
+      "passed": true
+    },
+    {
+      "actual": "2026-05",
+      "expected": "2026-05",
+      "name": "month_label_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "months_between",
+      "passed": true
+    },
+    {
+      "actual": [
+        "2026-01",
+        "2026-02",
+        "2026-03"
+      ],
+      "expected": [
+        "2026-01",
+        "2026-02",
+        "2026-03"
+      ],
+      "name": "expand_month_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "expand_reverse_raises",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "timeline_span",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "timeline_month_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "timeline_expected_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_contiguous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_ordered",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "timeline_no_gaps",
+      "passed": true
+    },
+    {
+      "actual": "2026-01",
+      "expected": "2026-01",
+      "name": "timeline_first",
+      "passed": true
+    },
+    {
+      "actual": "2026-03",
+      "expected": "2026-03",
+      "name": "timeline_last",
+      "passed": true
+    },
+    {
+      "actual": [
+        "2026-02"
+      ],
+      "expected": [
+        "2026-02"
+      ],
+      "name": "timeline_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "timeline_gap_not_contiguous",
+      "passed": true
+    },
+    {
+      "actual": [
+        "2026-01"
+      ],
+      "expected": [
+        "2026-01"
+      ],
+      "name": "timeline_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "timeline_span_helper",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "schema_no_errors",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "schema_no_issues",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_detects_missing_statement",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "gap_map_coverage",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gap_map_one_to_one",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "gap_map_mapped_size",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "gap_map_uncovered",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "gap_map_orphans",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "gap_map_rows",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "gap_map_helper",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gap_map_scores_bounded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "one_to_one_all_components",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "gap_map_partial_coverage",
+      "passed": true
+    },
+    {
+      "actual": [
+        "G2"
+      ],
+      "expected": [
+        "G2"
+      ],
+      "name": "gap_map_partial_uncovered",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "gap_map_partial_not_one_to_one",
+      "passed": true
+    },
+    {
+      "actual": [
+        "G2"
+      ],
+      "expected": [
+        "G2"
+      ],
+      "name": "detect_uncovered_gaps",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C2"
+      ],
+      "expected": [
+        "C2"
+      ],
+      "name": "detect_orphan_contributions",
+      "passed": true
+    },
+    {
+      "actual": {
+        "id": "H1",
+        "linked_methods": [
+          "M1"
+        ],
+        "rationale": "字段层可检测",
+        "statement": "显式绑定可让对应关系被完整枚举",
+        "testable": true
+      },
+      "expected": {
+        "id": "H1",
+        "linked_methods": [
+          "M1"
+        ],
+        "rationale": "字段层可检测",
+        "statement": "显式绑定可让对应关系被完整枚举",
+        "testable": true
+      },
+      "name": "roundtrip_hypothesis",
+      "passed": true
+    },
+    {
+      "actual": {
+        "data_source": "输入材料",
+        "id": "M1",
+        "linked_hypotheses": [
+          "H1"
+        ],
+        "name": "映射计算",
+        "procedure": "以空白编号为主键建立一对一映射"
+      },
+      "expected": {
+        "data_source": "输入材料",
+        "id": "M1",
+        "linked_hypotheses": [
+          "H1"
+        ],
+        "name": "映射计算",
+        "procedure": "以空白编号为主键建立一对一映射"
+      },
+      "name": "roundtrip_method",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "缺少空白与贡献的绑定约定",
+        "id": "G1",
+        "source": "材料整理记录"
+      },
+      "expected": {
+        "description": "缺少空白与贡献的绑定约定",
+        "id": "G1",
+        "source": "材料整理记录"
+      },
+      "name": "roundtrip_gap",
+      "passed": true
+    },
+    {
+      "actual": {
+        "evidence": "映射表",
+        "gap_id": "G1",
+        "id": "C1",
+        "statement": "提出一对一绑定结构"
+      },
+      "expected": {
+        "evidence": "映射表",
+        "gap_id": "G1",
+        "id": "C1",
+        "statement": "提出一对一绑定结构"
+      },
+      "name": "roundtrip_contribution",
+      "passed": true
+    },
+    {
+      "actual": {
+        "deliverable": "字段文档",
+        "milestone": "字段表定稿",
+        "month": "2026-01",
+        "task": "确定字段"
+      },
+      "expected": {
+        "deliverable": "字段文档",
+        "milestone": "字段表定稿",
+        "month": "2026-01",
+        "task": "确定字段"
+      },
+      "name": "roundtrip_timeline_entry",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "m",
+        "path": "p",
+        "severity": "warning"
+      },
+      "expected": {
+        "message": "m",
+        "path": "p",
+        "severity": "warning"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {},
+        "contributions": [
+          {
+            "evidence": "映射表",
+            "gap_id": "G1",
+            "id": "C1",
+            "statement": "提出一对一绑定结构"
+          },
+          {
+            "evidence": "跨度记录",
+            "gap_id": "G2",
+            "id": "C2",
+            "statement": "给出按月跨度复算算法"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "draft_date": "2026-01-15",
+        "gaps": [
+          {
+            "description": "缺少空白与贡献的绑定约定",
+            "id": "G1",
+            "source": "材料整理记录"
+          },
+          {
+            "description": "缺少按月跨度复算",
+            "id": "G2",
+            "source": "材料整理记录"
+          }
+        ],
+        "hypotheses": [
+          {
+            "id": "H1",
+            "linked_methods": [
+              "M1"
+            ],
+            "rationale": "字段层可检测",
+            "statement": "显式绑定可让对应关系被完整枚举",
+            "testable": true
+          },
+          {
+            "id": "H2",
+            "linked_methods": [
+              "M2"
+            ],
+            "rationale": "年月映射为整数",
+            "statement": "按月登记可让跨度用整数算术复算",
+            "testable": true
+          }
+        ],
+        "methods": [
+          {
+            "data_source": "输入材料",
+            "id": "M1",
+            "linked_hypotheses": [
+              "H1"
+            ],
+            "name": "映射计算",
+            "procedure": "以空白编号为主键建立一对一映射"
+          },
+          {
+            "data_source": "输入材料",
+            "id": "M2",
+            "linked_hypotheses": [
+              "H2"
+            ],
+            "name": "时间线复算",
+            "procedure": "把年月解析为绝对月序号并求跨度"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "problem": {
+          "background": "前期材料口径不一，需要统一字段约定",
+          "keywords": [
+            "结构化",
+            "可追溯"
+          ],
+          "scope": "限定在流程与数据结构层面，不涉及实测样本",
+          "statement": "如何以可机读方式把研究空白与贡献声明对齐"
+        },
+        "project_title": "自检课题",
+        "timeline": [
+          {
+            "deliverable": "字段文档",
+            "milestone": "字段表定稿",
+            "month": "2026-01",
+            "task": "确定字段"
+          },
+          {
+            "deliverable": "校验脚本",
+            "milestone": "校验器可运行",
+            "month": "2026-02",
+            "task": "实现校验"
+          },
+          {
+            "deliverable": "复算记录",
+            "milestone": "跨度通过",
+            "month": "2026-03",
+            "task": "复算跨度"
+          }
+        ],
+        "version": "v1"
+      },
+      "expected": {
+        "config": {},
+        "contributions": [
+          {
+            "evidence": "映射表",
+            "gap_id": "G1",
+            "id": "C1",
+            "statement": "提出一对一绑定结构"
+          },
+          {
+            "evidence": "跨度记录",
+            "gap_id": "G2",
+            "id": "C2",
+            "statement": "给出按月跨度复算算法"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "draft_date": "2026-01-15",
+        "gaps": [
+          {
+            "description": "缺少空白与贡献的绑定约定",
+            "id": "G1",
+            "source": "材料整理记录"
+          },
+          {
+            "description": "缺少按月跨度复算",
+            "id": "G2",
+            "source": "材料整理记录"
+          }
+        ],
+        "hypotheses": [
+          {
+            "id": "H1",
+            "linked_methods": [
+              "M1"
+            ],
+            "rationale": "字段层可检测",
+            "statement": "显式绑定可让对应关系被完整枚举",
+            "testable": true
+          },
+          {
+            "id": "H2",
+            "linked_methods": [
+              "M2"
+            ],
+            "rationale": "年月映射为整数",
+            "statement": "按月登记可让跨度用整数算术复算",
+            "testable": true
+          }
+        ],
+        "methods": [
+          {
+            "data_source": "输入材料",
+            "id": "M1",
+            "linked_hypotheses": [
+              "H1"
+            ],
+            "name": "映射计算",
+            "procedure": "以空白编号为主键建立一对一映射"
+          },
+          {
+            "data_source": "输入材料",
+            "id": "M2",
+            "linked_hypotheses": [
+              "H2"
+            ],
+            "name": "时间线复算",
+            "procedure": "把年月解析为绝对月序号并求跨度"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "problem": {
+          "background": "前期材料口径不一，需要统一字段约定",
+          "keywords": [
+            "结构化",
+            "可追溯"
+          ],
+          "scope": "限定在流程与数据结构层面，不涉及实测样本",
+          "statement": "如何以可机读方式把研究空白与贡献声明对齐"
+        },
+        "project_title": "自检课题",
+        "timeline": [
+          {
+            "deliverable": "字段文档",
+            "milestone": "字段表定稿",
+            "month": "2026-01",
+            "task": "确定字段"
+          },
+          {
+            "deliverable": "校验脚本",
+            "milestone": "校验器可运行",
+            "month": "2026-02",
+            "task": "实现校验"
+          },
+          {
+            "deliverable": "复算记录",
+            "milestone": "跨度通过",
+            "month": "2026-03",
+            "task": "复算跨度"
+          }
+        ],
+        "version": "v1"
+      },
+      "name": "roundtrip_proposal",
+      "passed": true
+    },
+    {
+      "actual": {
+        "contiguous": true,
+        "duplicates": [],
+        "expected_month_count": 3,
+        "first_month": "2026-01",
+        "gaps": [],
+        "invalid_months": [],
+        "last_month": "2026-03",
+        "month_count": 3,
+        "months": [
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "ordered": true,
+        "sorted_months": [
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "span_months": 2
+      },
+      "expected": {
+        "contiguous": true,
+        "duplicates": [],
+        "expected_month_count": 3,
+        "first_month": "2026-01",
+        "gaps": [],
+        "invalid_months": [],
+        "last_month": "2026-03",
+        "month_count": 3,
+        "months": [
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "ordered": true,
+        "sorted_months": [
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "span_months": 2
+      },
+      "name": "roundtrip_timeline_result",
+      "passed": true
+    },
+    {
+      "actual": {
+        "contribution_count": 2,
+        "coverage": 1.0,
+        "duplicate_bindings": [],
+        "gap_count": 2,
+        "mapped": {
+          "G1": "C1",
+          "G2": "C2"
+        },
+        "one_to_one": true,
+        "orphan_contributions": [],
+        "rows": [
+          {
+            "contribution_id": "C1",
+            "evidence": "映射表",
+            "gap_description": "缺少空白与贡献的绑定约定",
+            "gap_id": "G1",
+            "mapping_status": "mapped",
+            "statement": "提出一对一绑定结构"
+          },
+          {
+            "contribution_id": "C2",
+            "evidence": "跨度记录",
+            "gap_description": "缺少按月跨度复算",
+            "gap_id": "G2",
+            "mapping_status": "mapped",
+            "statement": "给出按月跨度复算算法"
+          }
+        ],
+        "uncovered_gaps": [],
+        "unknown_gap_refs": []
+      },
+      "expected": {
+        "contribution_count": 2,
+        "coverage": 1.0,
+        "duplicate_bindings": [],
+        "gap_count": 2,
+        "mapped": {
+          "G1": "C1",
+          "G2": "C2"
+        },
+        "one_to_one": true,
+        "orphan_contributions": [],
+        "rows": [
+          {
+            "contribution_id": "C1",
+            "evidence": "映射表",
+            "gap_description": "缺少空白与贡献的绑定约定",
+            "gap_id": "G1",
+            "mapping_status": "mapped",
+            "statement": "提出一对一绑定结构"
+          },
+          {
+            "contribution_id": "C2",
+            "evidence": "跨度记录",
+            "gap_description": "缺少按月跨度复算",
+            "gap_id": "G2",
+            "mapping_status": "mapped",
+            "statement": "给出按月跨度复算算法"
+          }
+        ],
+        "uncovered_gaps": [],
+        "unknown_gap_refs": []
+      },
+      "name": "roundtrip_gap_map_result",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "logical_lines_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "logical_lines_have_five_sections",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        4,
+        2
+      ],
+      "expected": [
+        4,
+        4,
+        2
+      ],
+      "name": "paginate_lines",
+      "passed": true
+    },
+    {
+      "actual": [
+        []
+      ],
+      "expected": [
+        []
+      ],
+      "name": "paginate_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "paginate_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_starts_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ends_eof",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_catalog",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_pages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_font",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_content_stream",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_trailing_ascii",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_positive",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "pdf_object_count_formula",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "pdf_size_formula",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_xref_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_offsets_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_size_match",
+      "passed": true
+    },
+    {
+      "actual": 4824,
+      "expected": 4824,
+      "name": "pdf_validation_startxref_value",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 74,
+        "2": 123,
+        "3": 186,
+        "4": 283,
+        "5": 409,
+        "6": 535,
+        "7": 3279,
+        "8": 4687
+      },
+      "expected": {
+        "1": 74,
+        "2": 123,
+        "3": 186,
+        "4": 283,
+        "5": 409,
+        "6": 535,
+        "7": 3279,
+        "8": 4687
+      },
+      "name": "pdf_object_offsets_equals_recorded",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_startxref",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_object_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_pdf_document_payload",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_pdf_document_fields",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "pdf_layout_page_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 74,
+        "2": 123,
+        "3": 186,
+        "4": 283,
+        "5": 409,
+        "6": 535,
+        "7": 3279,
+        "8": 4687
+      },
+      "expected": {
+        "1": 74,
+        "2": 123,
+        "3": 186,
+        "4": 283,
+        "5": 409,
+        "6": 535,
+        "7": 3279,
+        "8": 4687
+      },
+      "name": "pdf_layout_offsets",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "timeline_rows_count",
+      "passed": true
+    },
+    {
+      "actual": "2026-01",
+      "expected": "2026-01",
+      "name": "timeline_rows_first_month",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "gap_map_rows_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "structure_has_five_elements",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_five_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "actual": "local_structural_only",
+      "expected": "local_structural_only",
+      "name": "verification_payload_level",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    }
+  ],
+  "passed": 118,
+  "total": 118
+}

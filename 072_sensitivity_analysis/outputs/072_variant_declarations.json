@@ -1,0 +1,55 @@
+{
+  "count": 6,
+  "declarations": [
+    {
+      "declared_at": "2026-11-14T08:00:00+00:00",
+      "dimension": "metric",
+      "fingerprint": "d784014658ab26b9d36d46bd04e7fa8dd491bd78e28298adc144968fbb66bd96",
+      "value": "mean",
+      "variant_id": "V01"
+    },
+    {
+      "declared_at": "2026-11-14T08:05:00+00:00",
+      "dimension": "metric",
+      "fingerprint": "5ab0807ac826f2cd53401d2cbd51d9c3852b9a82da2ce9597d53ef19daac69eb",
+      "value": "median",
+      "variant_id": "V02"
+    },
+    {
+      "declared_at": "2026-11-14T08:10:00+00:00",
+      "dimension": "subset",
+      "fingerprint": "17c4e04ec41e31b99f3884f6a078888fc90e45cdcacf725052ce922b84af6778",
+      "value": "stratum:A",
+      "variant_id": "V03"
+    },
+    {
+      "declared_at": "2026-11-14T08:15:00+00:00",
+      "dimension": "subset",
+      "fingerprint": "c18185c527883b520558d3133dc96236514e65e8d070555c779986f264a3b812",
+      "value": "stratum:B",
+      "variant_id": "V04"
+    },
+    {
+      "declared_at": "2026-11-14T08:20:00+00:00",
+      "dimension": "perturbation",
+      "fingerprint": "14957f6e7fac6a9cb416fb20189b3f9597e6a8110dd6bb5fb4a7441acf12b001",
+      "value": "scale:0.2",
+      "variant_id": "V05"
+    },
+    {
+      "declared_at": "2026-11-14T08:25:00+00:00",
+      "dimension": "seed",
+      "fingerprint": "75dadb86a343a98301d5334926143c37155ade5fce0961fbf480a06c3f261192",
+      "value": "seed:7777",
+      "variant_id": "V06"
+    }
+  ],
+  "freeze_rule": "声明内容 SHA-256 冻结，运行期守卫仅放行清单内变体",
+  "frozen_at": "2026-11-15T09:00:00+00:00",
+  "manifest_fingerprint": "943d85c2f015f495e442b4c72c6f30dfec835bf0d86e5444dd16f341243df363",
+  "manifest_fingerprint_recheck_ok": true,
+  "policy": "declared_before_run_timestamp;sha256_frozen",
+  "pre_declaration_rule": "每条 declared_at 严格早于 run_timestamp",
+  "run_timestamp": "2026-11-15T09:00:00+00:00",
+  "step": 72
+}

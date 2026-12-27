@@ -1,0 +1,30 @@
+{
+  "purpose": "辅助脚本与正文代码物理分离；步骤代码一律由智能体逐个编写",
+  "project_root": "E:\\research_project",
+  "main_code": {
+    "framework": "research_agent/",
+    "step_implementation": "NNN_<slug>/sNNN_<slug>.py",
+    "step_document": "NNN_<slug>/SKILL.md + IMPLEMENTATION.md",
+    "step_artifacts": "NNN_<slug>/outputs/",
+    "spec_data_source": "steps_data.py（留在根目录，框架依赖）"
+  },
+  "scripts": {
+    "project_level": "scripts/（仅整理与验证，不生成步骤代码）",
+    "agent_contract": "scripts/AGENT_CONTRACT.md",
+    "legacy_tools": [
+      "scripts/legacy/build_steps.py",
+      "scripts/legacy/audit_steps.py",
+      "scripts/legacy/final_verify.py",
+      "scripts/legacy/run_step.py"
+    ]
+  },
+  "step_code_generation": "由智能体群逐文件编写，禁止脚本批量套模板生成",
+  "cleaned_temp_files": [
+    "_probe.py",
+    "_check001.py",
+    "_migrate001.py",
+    "_probe.json",
+    "_check001.json",
+    "_migrate001.json"
+  ]
+}

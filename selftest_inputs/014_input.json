@@ -1,0 +1,65 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "protocol_id": "PROT-013-SELFTEST",
+  "protocol_ref": "013_protocol/selftest_reference",
+  "execution_date": "2026-01-10",
+  "protocol_expected_databases": [
+    "PubMed",
+    "IEEE Xplore",
+    "ACM Digital Library",
+    "CNKI",
+    "Scopus",
+    "Web of Science"
+  ],
+  "databases": [
+    {
+      "batch_id": "B01",
+      "database": "PubMed",
+      "query": "(\"large language model\" OR LLM) AND (\"named entity recognition\" OR NER) AND 2015-2024[PY]",
+      "export_format": "csv",
+      "declared_hits": 6,
+      "raw_export": "record_id,title,authors,year,venue,doi\nPM-0001,Synthetic record alpha on retrieval logging,Author A and Author B,2021,Venue-S,10.1000/syn.alpha\nPM-0002,Synthetic record beta on export integrity,Author C,2020,Venue-S,10.1000/syn.beta\nPM-0003,Synthetic record gamma on batch registry,Author D,2019,Venue-S,10.1000/syn.gamma\nPM-0004,Synthetic record delta on hash manifests,Author E,2022,Venue-S,10.1000/syn.delta\nPM-0005,Synthetic record epsilon on state machines,Author F,2023,Venue-S,10.1000/syn.epsilon\nPM-0006,Synthetic record zeta on identifier folding,Author G,2018,Venue-S,10.1000/syn.zeta"
+    },
+    {
+      "batch_id": "B02",
+      "database": "IEEE Xplore",
+      "query": "(\"domain adaptation\" AND \"low resource\") AND 2015-2024[PY]",
+      "export_format": "json",
+      "declared_hits": 5,
+      "raw_export": "[{\"record_id\":\"IE-0001\",\"title\":\"Synthetic record alpha on retrieval logging\",\"authors\":[\"Author A\",\"Author B\"],\"year\":2021,\"venue\":\"Venue-T\",\"doi\":\"10.1000/syn.alpha\"},{\"record_id\":\"IE-0002\",\"title\":\"Synthetic record eta on parser coverage\",\"authors\":[\"Author H\"],\"year\":2020,\"venue\":\"Venue-T\",\"doi\":\"10.1000/syn.eta\"},{\"record_id\":\"IE-0003\",\"title\":\"Synthetic record theta on field mapping\",\"authors\":[\"Author I\"],\"year\":2022,\"venue\":\"Venue-T\",\"doi\":\"10.1000/syn.theta\"},{\"record_id\":\"IE-0004\",\"title\":\"Synthetic record iota on provenance\",\"authors\":[\"Author J\"],\"year\":2019,\"venue\":\"Venue-T\",\"doi\":\"10.1000/syn.iota\"},{\"record_id\":\"IE-0005\",\"title\":\"Synthetic record kappa on checksum chains\",\"authors\":[\"Author K\"],\"year\":2023,\"venue\":\"Venue-T\",\"doi\":\"10.1000/syn.kappa\"}]"
+    },
+    {
+      "batch_id": "B03",
+      "database": "ACM DL",
+      "query": "(\"prompt tuning\" AND Chinese) AND 2015-2024[PY]",
+      "export_format": "ris",
+      "declared_hits": 4,
+      "raw_export": "TY  - JOUR\nID  - AC-0001\nTI  - Synthetic record lambda on RIS tag folding\nAU  - Author L\nAU  - Author M\nPY  - 2021\nDO  - 10.1000/syn.lambda\nJO  - Venue-U\nER  -\n\nTY  - JOUR\nID  - AC-0002\nTI  - Synthetic record beta on export integrity\nAU  - Author C\nPY  - 2020\nDO  - 10.1000/syn.beta\nJO  - Venue-U\nER  -\n\nTY  - JOUR\nID  - AC-0003\nTI  - Synthetic record mu on continuation lines\nAU  - Author N\nPY  - 2022\nDO  - 10.1000/syn.mu\nJO  - Venue-U\nER  -\n\nTY  - JOUR\nID  - AC-0004\nTI  - Synthetic record nu on reference boundaries\nAU  - Author O\nPY  - 2018\nDO  - 10.1000/syn.nu\nJO  - Venue-U\nER  -"
+    },
+    {
+      "batch_id": "B04",
+      "database": "CNKI",
+      "query": "大语言模型 AND 命名实体识别 AND 2015-2024",
+      "export_format": "bibtex",
+      "declared_hits": 4,
+      "raw_export": "@article{CN-0001,\n  title   = {Synthetic record beta on export integrity},\n  author  = {Author C and Author P},\n  year    = {2020},\n  doi     = {10.1000/syn.beta},\n  journal = {Venue-V}\n}\n\n@article{CN-0002,\n  title   = {Synthetic record xi on brace parsing},\n  author  = {Author Q},\n  year    = {2023},\n  doi     = {10.1000/syn.xi},\n  journal = {Venue-V}\n}\n\n@article{CN-0003,\n  title   = {Synthetic record omicron on entry keys},\n  author  = {Author R},\n  year    = {2019},\n  doi     = {10.1000/syn.omicron},\n  journal = {Venue-V}\n}\n\n@article{CN-0004,\n  title   = {Synthetic record pi on field coercion},\n  author  = {Author S},\n  year    = {2021},\n  doi     = {10.1000/syn.pi},\n  journal = {Venue-V}\n}"
+    },
+    {
+      "batch_id": "B05",
+      "database": "Scopus",
+      "query": "(\"retrieval augmentation\" OR RAG) AND 2018-2024[PY]",
+      "export_format": "csv",
+      "declared_hits": 3,
+      "raw_export": "record_id,title,authors,year,venue,doi\nSC-0001,Synthetic record rho on duplicate export detection,Author T,2022,Venue-W,10.1000/syn.rho\nSC-0002,Synthetic record sigma on fingerprint grouping,Author U,2020,Venue-W,10.1000/syn.sigma\nSC-0003,Synthetic record tau on lifecycle audit,Author V,2021,Venue-W,10.1000/syn.tau"
+    },
+    {
+      "batch_id": "B06",
+      "database": "Scopus",
+      "query": "(\"retrieval augmentation\" OR RAG) AND 2018-2024[PY]",
+      "export_format": "csv",
+      "declared_hits": 3,
+      "raw_export": "record_id,title,authors,year,venue,doi\nSC-0001,Synthetic record rho on duplicate export detection,Author T,2022,Venue-W,10.1000/syn.rho\nSC-0002,Synthetic record sigma on fingerprint grouping,Author U,2020,Venue-W,10.1000/syn.sigma\nSC-0003,Synthetic record tau on lifecycle audit,Author V,2021,Venue-W,10.1000/syn.tau"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "acceptance_criteria": "基线独立成仓/目录；可一键运行；与改进实现无共享代码",
+  "artifacts": [
+    "044_baseline/_index.json",
+    "044_baseline/baseline_cli.py",
+    "044_baseline/model.json",
+    "044_baseline/params.json",
+    "044_baseline/predictions.csv",
+    "044_baseline/predictions.json",
+    "044_baseline/predictions.jsonl",
+    "044_baseline/predictions.md",
+    "044_baseline/README.md",
+    "044_baseline/samples.json",
+    "044_baseline/version_fingerprint.json",
+    "044_report.md",
+    "044_self_test.json",
+    "044_verification.json",
+    "044_independence.json",
+    "044_determinism.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "独立目录 044_baseline 存在=True",
+      "evidence": "044_baseline",
+      "name": "baseline_dir_is_independent_directory",
+      "passed": true
+    },
+    {
+      "detail": "目录内真实文件 11 个：['README.md', '_index.json', 'baseline_cli.py', 'model.json', 'params.json', 'predictions.csv']",
+      "evidence": "044_baseline/_index.json",
+      "name": "baseline_dir_has_multiple_real_files",
+      "passed": true
+    },
+    {
+      "detail": "独立入口脚本 baseline_cli.py 存在",
+      "evidence": "044_baseline/baseline_cli.py",
+      "name": "baseline_dir_has_entry_script",
+      "passed": true
+    },
+    {
+      "detail": "独立参数与逐条预测输出均在目录内",
+      "evidence": "044_baseline/predictions.json",
+      "name": "baseline_dir_has_params_and_output",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 登记 10 个文件，重算哈希一致=True",
+      "evidence": "044_baseline/_index.json",
+      "name": "index_json_hashes_recompute_correctly",
+      "passed": true
+    },
+    {
+      "detail": "清单覆盖 10 个文件 / 实际 10 个，含 _index.json=True",
+      "evidence": "044_baseline/_index.json",
+      "name": "index_json_lists_all_directory_files",
+      "passed": true
+    },
+    {
+      "detail": "逐条预测 20 条 / 输入样本 20 条",
+      "evidence": "044_baseline/predictions.json",
+      "name": "predictions_record_count_matches_input",
+      "passed": true
+    },
+    {
+      "detail": "每条记录含 id/期望/预测/是否正确/分数/间隔/log分数/词项/划分",
+      "evidence": "044_baseline/predictions.json",
+      "name": "every_prediction_has_full_fields",
+      "passed": true
+    },
+    {
+      "detail": "correct 字段与 expected==predicted 一致",
+      "evidence": "044_baseline/predictions.json",
+      "name": "correct_flag_matches_expected_vs_predicted",
+      "passed": true
+    },
+    {
+      "detail": "全部预测类别在允许标签集合内",
+      "evidence": "044_baseline/params.json",
+      "name": "predicted_labels_within_allowed_set",
+      "passed": true
+    },
+    {
+      "detail": "逐条置信分数均在 [0,1]",
+      "evidence": "044_baseline/predictions.json",
+      "name": "prediction_scores_bounded",
+      "passed": true
+    },
+    {
+      "detail": "由 model.json 独立复算的预测/分数/间隔/log分数与落盘逐条一致",
+      "evidence": "044_baseline/model.json",
+      "name": "predictions_recompute_from_fitted_model",
+      "passed": true
+    },
+    {
+      "detail": "词表排序、log 概率键、类别集合自洽",
+      "evidence": "044_baseline/model.json",
+      "name": "fitted_model_structure_consistent",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 20 / 记录 20",
+      "evidence": "044_baseline/predictions.csv",
+      "name": "csv_render_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 解析记录 20 条",
+      "evidence": "044_baseline/predictions.jsonl",
+      "name": "jsonl_render_parseable",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 渲染包含全部记录 id",
+      "evidence": "044_baseline/predictions.md",
+      "name": "markdown_render_contains_all_ids",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹登记算法/版本/种子及代码 SHA-256，且代码哈希可复算",
+      "evidence": "044_baseline/version_fingerprint.json",
+      "name": "version_fingerprint_code_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "版本指纹的 predictions_sha256 与确定性复跑哈希一致",
+      "evidence": "044_baseline/version_fingerprint.json",
+      "name": "version_fingerprint_predictions_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "两次运行 SHA-256 一致=True",
+      "evidence": "044_determinism.json",
+      "name": "determinism_rerun_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "--verify rc=0 且回报哈希一致",
+      "evidence": "044_determinism.json",
+      "name": "single_command_verify_returncode_zero",
+      "passed": true
+    },
+    {
+      "detail": "046 存在=True，状态=checked_no_overlap，哈希交叉=0，非标准库依赖=0",
+      "evidence": "044_independence.json",
+      "name": "no_shared_code_with_improved_implementation",
+      "passed": true
+    },
+    {
+      "detail": "独立入口脚本仅依赖标准库且不含改进实现引用",
+      "evidence": "044_baseline/baseline_cli.py",
+      "name": "entry_script_dependencies_stdlib_only",
+      "passed": true
+    },
+    {
+      "detail": "存在 046 产物时文件哈希集合无交叉；缺失时如实记录未检出",
+      "evidence": "044_independence.json",
+      "name": "baseline_dir_disjoint_from_046_by_hash",
+      "passed": true
+    },
+    {
+      "detail": "独立入口脚本源码可被 compile() 接受",
+      "evidence": "044_baseline/baseline_cli.py",
+      "name": "entry_script_is_valid_python",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 69/69 通过",
+      "evidence": "044_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 044_baseline 存在",
+      "evidence": "044_baseline_implementation/outputs/044_baseline",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 11",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 16 个，实际存在 16 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 25 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_028']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:50+00:00",
+  "metrics": {
+    "correct_rate": 0.9,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "044_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/044_input.json",
+        "rows": 1,
+        "sha256": "c9f7bf3dde0cfd3d629ca0bbc5de34043d46bfc5c852ba2114e14c0802c38373"
+      },
+      {
+        "name": "upstream_028",
+        "origin": "UPSTREAM_STEP_028",
+        "path": "028_condition_design/outputs/028_conditions.json",
+        "rows": 1,
+        "sha256": "dd7f80fa564ddab73469441f8a91768d30c98cf55aebc46b301eb5f2a314781e"
+      }
+    ],
+    "determinism_byte_identical": true,
+    "determinism_sha256": "3a1a0e1cadf360510d223fe472020ddf1a3b5c8d85ddbdabca147f016de37de0",
+    "improved_046_exists": true,
+    "independence_status": "checked_no_overlap",
+    "mode": "real",
+    "n_correct": 18,
+    "n_samples": 20,
+    "n_test": 7,
+    "n_train": 13,
+    "self_test_passed": 69,
+    "self_test_total": 69,
+    "shared_hash_count": 0,
+    "upstream_028_available": true
+  },
+  "mode": "real",
+  "note": "基线算法在 044_baseline/ 内由独立入口脚本真实拟合与逐条预测；程序化校验确定性复跑字节一致、目录 _index.json 哈希一致、与 046 改进实现无共享代码（缺失如实记录）。",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "baseline_implementation",
+  "started_at": "2026-12-27T04:37:50+00:00",
+  "step": 44
+}

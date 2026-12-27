@@ -1,0 +1,243 @@
+{
+  "acceptance_criteria": "每条过度推断有位置与改法；区分「证据不支持」与「表述过强」",
+  "artifacts": [
+    "078_redteam.md",
+    "078_strength_matrix.json",
+    "078_issues.jsonl",
+    "078_claim_verdicts.csv",
+    "078_self_test.json",
+    "078_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "矩阵含 14/14 个必需字段，表述 10 条、判定 10 条、意见 5 条",
+      "evidence": "078_strength_matrix.json",
+      "name": "strength_matrix_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "意见清单含 8/8 个规定章节",
+      "evidence": "078_redteam.md",
+      "name": "redteam_document_sections_complete",
+      "passed": true
+    },
+    {
+      "detail": "公开主张等级 [1, 2, 3, 4]、支撑等级 [0, 1, 2, 3, 4]",
+      "evidence": "078_strength_matrix.json",
+      "name": "strength_scale_declared",
+      "passed": true
+    },
+    {
+      "detail": "从产物重算 10 条判定，与存储判定一致",
+      "evidence": "078_strength_matrix.json",
+      "name": "classification_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "证据不支持 2 条、表述过强 3 条，与总账字段一致；两章独立存在",
+      "evidence": "078_redteam.md",
+      "name": "issue_classes_counted_separately",
+      "passed": true
+    },
+    {
+      "detail": "5 条意见全部带章节+段落+够长引句，且位置串出现在意见清单正文",
+      "evidence": "078_redteam.md",
+      "name": "every_issue_has_location_anchor",
+      "passed": true
+    },
+    {
+      "detail": "5 条意见的改法指令均出现在正文，复算可交付改法 5 条",
+      "evidence": "078_redteam.md",
+      "name": "every_issue_has_actionable_fix",
+      "passed": true
+    },
+    {
+      "detail": "3 条表述过强意见的降级目标全部等于证据上限且低于主张强度=True",
+      "evidence": "078_issues.jsonl",
+      "name": "overstated_targets_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "2 条证据不支持意见均为补证据或删除类改法=True",
+      "evidence": "078_issues.jsonl",
+      "name": "unsupported_actions_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "矩阵 24 格复算一致=True，总账复算一致=True，格计数 10",
+      "evidence": "078_strength_matrix.json",
+      "name": "matrix_and_summary_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "意见链 5 条，链头一致",
+      "evidence": "078_issues.jsonl",
+      "name": "issue_chain_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "独立重算 10 条表述、5 条意见、24 格矩阵，差异 0 项",
+      "evidence": "078_strength_matrix.json",
+      "name": "independent_recompute_passed",
+      "passed": true
+    },
+    {
+      "detail": "5/5 个探针触发预期阻断代码",
+      "evidence": "078_verification.json",
+      "name": "detector_probes_all_fired",
+      "passed": true
+    },
+    {
+      "detail": "上游 2 个目标登记可用 2 / 不可用 0",
+      "evidence": "078_strength_matrix.json",
+      "name": "upstream_references_recorded",
+      "passed": true
+    },
+    {
+      "detail": "局限交叉核对状态 checked=True，未知编号 0 个",
+      "evidence": "078_strength_matrix.json",
+      "name": "limitation_linkage_declared",
+      "passed": true
+    },
+    {
+      "detail": "阻断级缺陷 0 条，提醒级 2 条，违规计数一致=True",
+      "evidence": "078_verification.json",
+      "name": "no_blocking_defects_remain",
+      "passed": true
+    },
+    {
+      "detail": "判定明细 10 行，与 JSON 判定逐条一致=True",
+      "evidence": "078_claim_verdicts.csv",
+      "name": "claim_verdict_csv_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "意见清单逐条列出 10 条待审表述编号",
+      "evidence": "078_redteam.md",
+      "name": "document_lists_every_claim",
+      "passed": true
+    },
+    {
+      "detail": "证据库 9 条全部出现在清单，其中未引用 1 条",
+      "evidence": "078_redteam.md",
+      "name": "evidence_registry_disclosed",
+      "passed": true
+    },
+    {
+      "detail": "清单与 JSON 一致声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "078_redteam.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 150/150 通过",
+      "evidence": "078_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 078_redteam.md 存在",
+      "evidence": "078_red_team_review/outputs/078_redteam.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 21 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_076', 'UPSTREAM_STEP_077']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:27+00:00",
+  "metrics": {
+    "blocking_count": 0,
+    "chain_length": 5,
+    "chain_ok": true,
+    "claim_cleared": 5,
+    "claim_invalid": 0,
+    "claim_overstated": 3,
+    "claim_total": 10,
+    "claim_unsupported": 2,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "078_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/078_input.json",
+        "rows": 1,
+        "sha256": "bf0744e65e8110340a22887297bd791d44405d010a277be3f342738e90ce6d4a"
+      },
+      {
+        "name": "upstream_076",
+        "origin": "UPSTREAM_STEP_076",
+        "path": "076_discussion_chapter/outputs/076_discussion.md",
+        "rows": 1,
+        "sha256": "6077c70feee52f375e0becccd939a274966434faaa685d184b3015228572b9a0"
+      },
+      {
+        "name": "upstream_077",
+        "origin": "UPSTREAM_STEP_077",
+        "path": "077_limitations_section/outputs/077_limitations.md",
+        "rows": 1,
+        "sha256": "1a4b8b21f6bc168e21495d1d13611e6a52c3da59d2fbc3881b3dd2272360e6f4"
+      }
+    ],
+    "detector_probes_fired": true,
+    "evidence_orphan": 1,
+    "evidence_total": 9,
+    "fix_ratio": 1.0,
+    "issue_high": 3,
+    "issue_medium": 2,
+    "issue_overstated": 3,
+    "issue_total": 5,
+    "issue_unsupported": 2,
+    "limitation_link_checked": true,
+    "location_ratio": 1.0,
+    "match_rate": 0.5,
+    "matrix_cells": 24,
+    "matrix_claims": 10,
+    "max_gap": 2,
+    "mean_gap": 1.333333,
+    "mode": "selftest",
+    "overstatement_rate": 0.3,
+    "probe_count": 5,
+    "recompute_ok": true,
+    "requires_human_review": true,
+    "self_test_passed": 150,
+    "self_test_total": 150,
+    "unsupported_rate": 0.2,
+    "upstream_available": 2,
+    "upstream_unavailable": 0,
+    "warning_count": 2,
+    "weighted_kappa": 0.214286,
+    "weighted_severity": 13
+  },
+  "mode": "selftest",
+  "note": "每条问题意见都带位置锚点与改法；「证据不支持」与「表述过强」分章分计数；改写与意见关闭仍需作者完成，程序不代写句子",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "red_team_review",
+  "started_at": "2026-12-27T04:27:27+00:00",
+  "step": 78
+}

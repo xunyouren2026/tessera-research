@@ -1,0 +1,128 @@
+{
+  "artifact_count": 7,
+  "artifacts": [
+    {
+      "path": "097_thesis_draft.pdf",
+      "sha256": "5b73681c39bdad1cb5c8d21155155508776249090bfdd619da1eb7858cd29160",
+      "size_bytes": 10344
+    },
+    {
+      "path": "097_thesis_draft.md",
+      "sha256": "e86125ceb9f78a4f0752d8b26e26151773afaa5a36a760a10a2c55e79cc71ae9",
+      "size_bytes": 6744
+    },
+    {
+      "path": "097_thesis_integration.json",
+      "sha256": "d48bcb9cbecd5fe6db5e6f6b12857999acabed4cf17e7796bf41eeaef14bacc6",
+      "size_bytes": 15736
+    },
+    {
+      "path": "097_narrative_chain.json",
+      "sha256": "263a18b476bb38e71f77726d13cd5cb757de50610cabd581848e8d410ab13c3e",
+      "size_bytes": 3180
+    },
+    {
+      "path": "097_chapter_reference_table.csv",
+      "sha256": "b7ce5aea2e274eee29567c421bdb4ea80f8b1ccae1adcab056dc999c77453d61",
+      "size_bytes": 706
+    },
+    {
+      "path": "097_duplicate_findings.csv",
+      "sha256": "baf2ba9d1b1829cfa1ff805160f0df9f46f3aadd111a4ba047e53622f1afc729",
+      "size_bytes": 88
+    },
+    {
+      "path": "097_self_test.json",
+      "sha256": "8fe2481d8e9785afdda1e3935ecd621ab90865eafd7e52b559c6740905f6d37b",
+      "size_bytes": 58343
+    }
+  ],
+  "error_issue_total": 0,
+  "human_gate_state": "confirmed",
+  "narrative_score": 1.0,
+  "note": "本步只做学位论文的结构层整合核对：回指核心问题、叙事承接链、跨章重复、未发表标注与致谢要素齐备性全部由输入与上游产物复算得到；程序不评价学术贡献、不代写结论、不代签致谢。",
+  "offline": true,
+  "overall_state": "integrated",
+  "recomputed": {
+    "checks": [
+      {
+        "detail": "读回 097_thesis_integration.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "从磁盘材料重新计算的整合结论与内存结果一致",
+        "name": "integration_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "断链数 0，链完整度 1.0",
+        "name": "chain_metrics_match",
+        "ok": true
+      },
+      {
+        "detail": "磁盘上的 PDF 字节结构校验 all_ok=True",
+        "name": "pdf_bytes_valid_on_disk",
+        "ok": true
+      },
+      {
+        "detail": "中文全文含全部机器可检索核对标记",
+        "name": "markdown_carries_declarations",
+        "ok": true
+      },
+      {
+        "detail": "回指表 4 行 / 绑定 4 条",
+        "name": "reference_csv_row_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "重复明细 0 行 / 命中 0 条",
+        "name": "duplicate_csv_row_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "叙事链图 JSON 的边数与重新计算一致",
+        "name": "chain_json_adjacency_matches",
+        "ok": true
+      }
+    ],
+    "consistent": true,
+    "overall_state": "integrated",
+    "pdf_validation": {
+      "all_ok": true,
+      "ascii_decodable": true,
+      "catalog_ok": true,
+      "comment_ok": true,
+      "content_operators_ok": true,
+      "declared_size": 14,
+      "endobj_count": 13,
+      "endobj_count_matches": true,
+      "eof_ok": true,
+      "font_bold_ok": true,
+      "font_ok": true,
+      "header_ok": true,
+      "length_fields_consistent": true,
+      "nonempty": true,
+      "object_count": 13,
+      "object_offsets_valid": true,
+      "page_count_declared": 4,
+      "page_count_matches_streams": true,
+      "page_ok": true,
+      "pages_ok": true,
+      "size_matches": true,
+      "startxref_keyword_ok": true,
+      "startxref_offset_valid": true,
+      "startxref_value": 9986,
+      "stream_count": 4,
+      "stream_ok": true,
+      "text_operator_ok": true,
+      "trailer_ok": true,
+      "xref_entries_valid": true,
+      "xref_keyword_ok": true
+    }
+  },
+  "requires_human": true,
+  "slug": "thesis_integration",
+  "step": 97,
+  "warning_issue_total": 0
+}

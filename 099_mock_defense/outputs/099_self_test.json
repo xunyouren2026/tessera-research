@@ -1,0 +1,3405 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_right",
+      "passed": true
+    },
+    {
+      "actual": 0.944444,
+      "expected": 0.944444,
+      "name": "jaro_known",
+      "passed": true
+    },
+    {
+      "actual": 0.961111,
+      "expected": 0.961111,
+      "name": "jaro_winkler_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "token_jaccard_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shingle_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shingle_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "cosine_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cosine_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "q01合成",
+      "expected": "q01合成",
+      "name": "normalize_key_strips_punctuation",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "normalize_space_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_true_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_default",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "as_int_from_text",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "as_int_bad_text",
+      "passed": true
+    },
+    {
+      "actual": 1.5,
+      "expected": 1.5,
+      "name": "as_float_from_text",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "as_float_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "as_text_list_from_string",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "mean_known",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.1381,
+      "expected": 2.1381,
+      "name": "sample_std_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "sample_std_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "speech_units_latin",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "speech_units_cjk",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "speech_units_mixed",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "speech_units_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "estimate_minutes_known",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "estimate_minutes_half",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "estimate_minutes_rejects_zero_speed",
+      "passed": true
+    },
+    {
+      "actual": 1.5,
+      "expected": 1.5,
+      "name": "timing_tolerance_uses_max",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "timing_tolerance_absolute_floor",
+      "passed": true
+    },
+    {
+      "actual": "stumped",
+      "expected": "stumped",
+      "name": "verdict_alias_cn",
+      "passed": true
+    },
+    {
+      "actual": "passed",
+      "expected": "passed",
+      "name": "verdict_alias_passed",
+      "passed": true
+    },
+    {
+      "actual": "stumped",
+      "expected": "stumped",
+      "name": "verdict_alias_en",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "verdict_empty_is_unknown",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "verdict_unrecognized",
+      "passed": true
+    },
+    {
+      "actual": "hard",
+      "expected": "hard",
+      "name": "difficulty_alias_cn",
+      "passed": true
+    },
+    {
+      "actual": "unspecified",
+      "expected": "unspecified",
+      "name": "difficulty_unknown_is_unspecified",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "difficulty_weight_known",
+      "passed": true
+    },
+    {
+      "actual": "中",
+      "expected": "中",
+      "name": "difficulty_label_known",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "plan_missing_parts_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alternative_evidence",
+        "planned_action"
+      ],
+      "expected": [
+        "alternative_evidence",
+        "planned_action"
+      ],
+      "name": "plan_missing_parts_detects_gap",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "plan_is_complete_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "plan_is_complete_false",
+      "passed": true
+    },
+    {
+      "actual": [
+        "limitation"
+      ],
+      "expected": [
+        "limitation"
+      ],
+      "name": "normalize_plan_maps_alias",
+      "passed": true
+    },
+    {
+      "actual": "improved",
+      "expected": "improved",
+      "name": "classify_transition_improved",
+      "passed": true
+    },
+    {
+      "actual": "persisted",
+      "expected": "persisted",
+      "name": "classify_transition_persisted",
+      "passed": true
+    },
+    {
+      "actual": "regressed",
+      "expected": "regressed",
+      "name": "classify_transition_regressed",
+      "passed": true
+    },
+    {
+      "actual": "unchanged",
+      "expected": "unchanged",
+      "name": "classify_transition_unchanged",
+      "passed": true
+    },
+    {
+      "actual": {
+        "index": 1,
+        "script_text": "",
+        "script_words": 120,
+        "section": "question",
+        "slide_id": "S01",
+        "source": "",
+        "title": "Synthetic scope page"
+      },
+      "expected": {
+        "index": 1,
+        "script_text": "",
+        "script_words": 120,
+        "section": "question",
+        "slide_id": "S01",
+        "source": "",
+        "title": "Synthetic scope page"
+      },
+      "name": "slide_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answer_kind": "admit_unknown",
+        "answer_kind_label": "承认不知道",
+        "answer_point_total": 1,
+        "answer_points": [
+          "合成回答要点：以同期对照读数界定比较口径。"
+        ],
+        "difficulty": "hard",
+        "difficulty_label": "高",
+        "difficulty_recognized": true,
+        "difficulty_weight": 3,
+        "fallback_plan": {
+          "alternative_evidence": "合成替代证据：以同期读数作为参照。",
+          "limitation": "合成受限因素：对照臂受限于登记范围。",
+          "planned_action": "合成计划补做：按脚本重跑对照臂登记。"
+        },
+        "plan_complete": true,
+        "plan_missing_parts": [],
+        "question_id": "Q-01",
+        "text": "合成问题：缺少对照臂时比较如何成立",
+        "weakness_ids": [
+          "W-01"
+        ]
+      },
+      "expected": {
+        "answer_kind": "admit_unknown",
+        "answer_kind_label": "承认不知道",
+        "answer_point_total": 1,
+        "answer_points": [
+          "合成回答要点：以同期对照读数界定比较口径。"
+        ],
+        "difficulty": "hard",
+        "difficulty_label": "高",
+        "difficulty_recognized": true,
+        "difficulty_weight": 3,
+        "fallback_plan": {
+          "alternative_evidence": "合成替代证据：以同期读数作为参照。",
+          "limitation": "合成受限因素：对照臂受限于登记范围。",
+          "planned_action": "合成计划补做：按脚本重跑对照臂登记。"
+        },
+        "plan_complete": true,
+        "plan_missing_parts": [],
+        "question_id": "Q-01",
+        "text": "合成问题：缺少对照臂时比较如何成立",
+        "weakness_ids": [
+          "W-01"
+        ]
+      },
+      "name": "qa_item_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "elapsed_seconds": 50,
+        "follow_up_total": 1,
+        "follow_ups": [
+          {
+            "elapsed_seconds": 20,
+            "text": "合成评委追问：替代证据具体是什么",
+            "verdict": "stumped",
+            "verdict_label": "被问住",
+            "verdict_recognized": true
+          }
+        ],
+        "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+        "question_id": "Q-02",
+        "verdict": "stumped",
+        "verdict_label": "被问住",
+        "verdict_recognized": true
+      },
+      "expected": {
+        "elapsed_seconds": 50,
+        "follow_up_total": 1,
+        "follow_ups": [
+          {
+            "elapsed_seconds": 20,
+            "text": "合成评委追问：替代证据具体是什么",
+            "verdict": "stumped",
+            "verdict_label": "被问住",
+            "verdict_recognized": true
+          }
+        ],
+        "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+        "question_id": "Q-02",
+        "verdict": "stumped",
+        "verdict_label": "被问住",
+        "verdict_recognized": true
+      },
+      "name": "question_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "elapsed_seconds": 20,
+        "text": "合成评委追问：替代证据具体是什么",
+        "verdict": "stumped",
+        "verdict_label": "被问住",
+        "verdict_recognized": true
+      },
+      "expected": {
+        "elapsed_seconds": 20,
+        "text": "合成评委追问：替代证据具体是什么",
+        "verdict": "stumped",
+        "verdict_label": "被问住",
+        "verdict_recognized": true
+      },
+      "name": "followup_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "author": "",
+        "content": "合成补答：针对提问本身的补答文本。",
+        "content_length": 17,
+        "created_at": "",
+        "follow_up_index": 0,
+        "follow_up_scope": "提问",
+        "question_id": "Q-02",
+        "supplement_id": "SUP-R1-01"
+      },
+      "expected": {
+        "author": "",
+        "content": "合成补答：针对提问本身的补答文本。",
+        "content_length": 17,
+        "created_at": "",
+        "follow_up_index": 0,
+        "follow_up_scope": "提问",
+        "question_id": "Q-02",
+        "supplement_id": "SUP-R1-01"
+      },
+      "name": "supplement_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "date": "2026-11-16T09:00:00+00:00",
+        "declared_total_minutes": 4.8,
+        "panel": "Synthetic Panel Alpha",
+        "question_total": 4,
+        "questions": [
+          {
+            "elapsed_seconds": 45,
+            "follow_up_total": 0,
+            "follow_ups": [],
+            "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+            "question_id": "Q-01",
+            "verdict": "stumped",
+            "verdict_label": "被问住",
+            "verdict_recognized": true
+          },
+          {
+            "elapsed_seconds": 50,
+            "follow_up_total": 1,
+            "follow_ups": [
+              {
+                "elapsed_seconds": 20,
+                "text": "合成评委追问：替代证据具体是什么",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              }
+            ],
+            "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+            "question_id": "Q-02",
+            "verdict": "stumped",
+            "verdict_label": "被问住",
+            "verdict_recognized": true
+          },
+          {
+            "elapsed_seconds": 30,
+            "follow_up_total": 0,
+            "follow_ups": [],
+            "judge_question": "合成评委提问：子集样本规模受限如何处理",
+            "question_id": "Q-03",
+            "verdict": "passed",
+            "verdict_label": "答上",
+            "verdict_recognized": true
+          },
+          {
+            "elapsed_seconds": 25,
+            "follow_up_total": 0,
+            "follow_ups": [],
+            "judge_question": "合成评委提问：结论范围宽于材料覆盖",
+            "question_id": "Q-04",
+            "verdict": "passed",
+            "verdict_label": "答上",
+            "verdict_recognized": true
+          }
+        ],
+        "round_no": 1,
+        "supplement_total": 2,
+        "supplements": [
+          {
+            "author": "",
+            "content": "合成补答：针对提问本身的补答文本。",
+            "content_length": 17,
+            "created_at": "",
+            "follow_up_index": 0,
+            "follow_up_scope": "提问",
+            "question_id": "Q-02",
+            "supplement_id": "SUP-R1-01"
+          },
+          {
+            "author": "",
+            "content": "合成补答：针对第一次追问的补答文本。",
+            "content_length": 18,
+            "created_at": "",
+            "follow_up_index": 1,
+            "follow_up_scope": "追问1",
+            "question_id": "Q-02",
+            "supplement_id": "SUP-R1-02"
+          }
+        ],
+        "timing_total": 4,
+        "timings": [
+          {
+            "minutes": 1.1,
+            "slide_id": "S01"
+          },
+          {
+            "minutes": 1.6,
+            "slide_id": "S02"
+          },
+          {
+            "minutes": 1.3,
+            "slide_id": "S03"
+          },
+          {
+            "minutes": 0.8,
+            "slide_id": "S04"
+          }
+        ]
+      },
+      "expected": {
+        "date": "2026-11-16T09:00:00+00:00",
+        "declared_total_minutes": 4.8,
+        "panel": "Synthetic Panel Alpha",
+        "question_total": 4,
+        "questions": [
+          {
+            "elapsed_seconds": 45,
+            "follow_up_total": 0,
+            "follow_ups": [],
+            "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+            "question_id": "Q-01",
+            "verdict": "stumped",
+            "verdict_label": "被问住",
+            "verdict_recognized": true
+          },
+          {
+            "elapsed_seconds": 50,
+            "follow_up_total": 1,
+            "follow_ups": [
+              {
+                "elapsed_seconds": 20,
+                "text": "合成评委追问：替代证据具体是什么",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              }
+            ],
+            "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+            "question_id": "Q-02",
+            "verdict": "stumped",
+            "verdict_label": "被问住",
+            "verdict_recognized": true
+          },
+          {
+            "elapsed_seconds": 30,
+            "follow_up_total": 0,
+            "follow_ups": [],
+            "judge_question": "合成评委提问：子集样本规模受限如何处理",
+            "question_id": "Q-03",
+            "verdict": "passed",
+            "verdict_label": "答上",
+            "verdict_recognized": true
+          },
+          {
+            "elapsed_seconds": 25,
+            "follow_up_total": 0,
+            "follow_ups": [],
+            "judge_question": "合成评委提问：结论范围宽于材料覆盖",
+            "question_id": "Q-04",
+            "verdict": "passed",
+            "verdict_label": "答上",
+            "verdict_recognized": true
+          }
+        ],
+        "round_no": 1,
+        "supplement_total": 2,
+        "supplements": [
+          {
+            "author": "",
+            "content": "合成补答：针对提问本身的补答文本。",
+            "content_length": 17,
+            "created_at": "",
+            "follow_up_index": 0,
+            "follow_up_scope": "提问",
+            "question_id": "Q-02",
+            "supplement_id": "SUP-R1-01"
+          },
+          {
+            "author": "",
+            "content": "合成补答：针对第一次追问的补答文本。",
+            "content_length": 18,
+            "created_at": "",
+            "follow_up_index": 1,
+            "follow_up_scope": "追问1",
+            "question_id": "Q-02",
+            "supplement_id": "SUP-R1-02"
+          }
+        ],
+        "timing_total": 4,
+        "timings": [
+          {
+            "minutes": 1.1,
+            "slide_id": "S01"
+          },
+          {
+            "minutes": 1.6,
+            "slide_id": "S02"
+          },
+          {
+            "minutes": 1.3,
+            "slide_id": "S03"
+          },
+          {
+            "minutes": 0.8,
+            "slide_id": "S04"
+          }
+        ]
+      },
+      "name": "round_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cumulative_estimated_minutes": 0.0,
+        "cumulative_recorded_minutes": 0.0,
+        "deviation_minutes": 0.1,
+        "deviation_ratio": 0.0,
+        "estimated_minutes": 1.0,
+        "recorded_minutes": 1.1,
+        "round_no": 1,
+        "script_words": 120,
+        "slide_id": "S01",
+        "slide_index": 1,
+        "within_tolerance": true,
+        "words_per_minute": 130
+      },
+      "expected": {
+        "cumulative_estimated_minutes": 0.0,
+        "cumulative_recorded_minutes": 0.0,
+        "deviation_minutes": 0.1,
+        "deviation_ratio": 0.0,
+        "estimated_minutes": 1.0,
+        "recorded_minutes": 1.1,
+        "round_no": 1,
+        "script_words": 120,
+        "slide_id": "S01",
+        "slide_index": 1,
+        "within_tolerance": true,
+        "words_per_minute": 130
+      },
+      "name": "roundtiming_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "closed": true,
+        "closure_mode": "supplement",
+        "closure_mode_label": "补答",
+        "elapsed_seconds": 0,
+        "follow_up_index": 1,
+        "judge_question": "",
+        "kind": "follow_up",
+        "kind_label": "追问",
+        "note": "",
+        "plan_reference": "",
+        "plan_source": "",
+        "question_id": "Q-01",
+        "round_no": 1,
+        "supplement_ids": []
+      },
+      "expected": {
+        "closed": true,
+        "closure_mode": "supplement",
+        "closure_mode_label": "补答",
+        "elapsed_seconds": 0,
+        "follow_up_index": 1,
+        "judge_question": "",
+        "kind": "follow_up",
+        "kind_label": "追问",
+        "note": "",
+        "plan_reference": "",
+        "plan_source": "",
+        "question_id": "Q-01",
+        "round_no": 1,
+        "supplement_ids": []
+      },
+      "name": "obligation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "elapsed_delta_seconds": 0,
+        "match_method": "id",
+        "match_method_label": "题号相同",
+        "round1_elapsed_seconds": 0,
+        "round1_question_id": "Q-01",
+        "round1_verdict": "unknown",
+        "round1_verdict_label": "未判定",
+        "round2_elapsed_seconds": 0,
+        "round2_question_id": "Q-01",
+        "round2_verdict": "unknown",
+        "round2_verdict_label": "未判定",
+        "text_similarity": 0.0,
+        "transition": "improved",
+        "transition_label": "改善"
+      },
+      "expected": {
+        "elapsed_delta_seconds": 0,
+        "match_method": "id",
+        "match_method_label": "题号相同",
+        "round1_elapsed_seconds": 0,
+        "round1_question_id": "Q-01",
+        "round1_verdict": "unknown",
+        "round1_verdict_label": "未判定",
+        "round2_elapsed_seconds": 0,
+        "round2_question_id": "Q-01",
+        "round2_verdict": "unknown",
+        "round2_verdict_label": "未判定",
+        "text_similarity": 0.0,
+        "transition": "improved",
+        "transition_label": "改善"
+      },
+      "name": "comparison_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "closed_total": 0,
+        "closure_ratio": 0.0,
+        "declared_total_minutes": 0.0,
+        "deviation_minutes": 0.0,
+        "deviation_ratio": 0.0,
+        "elapsed_seconds_total": 0,
+        "estimated_total_minutes": 0.0,
+        "follow_up_total": 0,
+        "missing_page_total": 0,
+        "obligation_total": 0,
+        "qa_minutes_total": 0.0,
+        "question_total": 3,
+        "recorded_total_minutes": 0.0,
+        "round_no": 1,
+        "stumped_follow_up_total": 0,
+        "stumped_question_total": 2,
+        "stumped_rate": 0.0,
+        "supplement_total": 0,
+        "timed_page_total": 0,
+        "timing_complete": false,
+        "unclosed_total": 0
+      },
+      "expected": {
+        "closed_total": 0,
+        "closure_ratio": 0.0,
+        "declared_total_minutes": 0.0,
+        "deviation_minutes": 0.0,
+        "deviation_ratio": 0.0,
+        "elapsed_seconds_total": 0,
+        "estimated_total_minutes": 0.0,
+        "follow_up_total": 0,
+        "missing_page_total": 0,
+        "obligation_total": 0,
+        "qa_minutes_total": 0.0,
+        "question_total": 3,
+        "recorded_total_minutes": 0.0,
+        "round_no": 1,
+        "stumped_follow_up_total": 0,
+        "stumped_question_total": 2,
+        "stumped_rate": 0.0,
+        "supplement_total": 0,
+        "timed_page_total": 0,
+        "timing_complete": false,
+        "unclosed_total": 0
+      },
+      "name": "roundmetrics_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "MISSING_PAGE_TIMING",
+        "detail": "",
+        "evidence": "",
+        "scope": "",
+        "severity": "error",
+        "subject": "S04"
+      },
+      "expected": {
+        "code": "MISSING_PAGE_TIMING",
+        "detail": "",
+        "evidence": "",
+        "scope": "",
+        "severity": "error",
+        "subject": "S04"
+      },
+      "name": "finding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_slide_total",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_qa_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_round_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": 120,
+      "expected": 120,
+      "name": "parse_words_per_minute",
+      "passed": true
+    },
+    {
+      "actual": "Synthetic Simulated Defense Session",
+      "expected": "Synthetic Simulated Defense Session",
+      "name": "parse_defense_title",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "parse_signoff_status",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_round_question_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_round_timing_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_round_supplement_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_followup_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_plan_complete_count",
+      "passed": true
+    },
+    {
+      "actual": "MockDefenseSchemaError",
+      "expected": "MockDefenseSchemaError",
+      "name": "parse_non_object_raises",
+      "passed": true
+    },
+    {
+      "actual": "RoundStructureError",
+      "expected": "RoundStructureError",
+      "name": "parse_single_round_raises",
+      "passed": true
+    },
+    {
+      "actual": "RoundStructureError",
+      "expected": "RoundStructureError",
+      "name": "parse_three_rounds_raises",
+      "passed": true
+    },
+    {
+      "actual": "RoundStructureError",
+      "expected": "RoundStructureError",
+      "name": "parse_duplicate_round_raises",
+      "passed": true
+    },
+    {
+      "actual": "SlideStructureError",
+      "expected": "SlideStructureError",
+      "name": "parse_duplicate_slide_raises",
+      "passed": true
+    },
+    {
+      "actual": "SlideStructureError",
+      "expected": "SlideStructureError",
+      "name": "parse_missing_slide_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "SlideStructureError",
+      "expected": "SlideStructureError",
+      "name": "parse_missing_slide_title_raises",
+      "passed": true
+    },
+    {
+      "actual": "SlideStructureError",
+      "expected": "SlideStructureError",
+      "name": "parse_empty_slides_raises",
+      "passed": true
+    },
+    {
+      "actual": "QaBankStructureError",
+      "expected": "QaBankStructureError",
+      "name": "parse_empty_qa_raises",
+      "passed": true
+    },
+    {
+      "actual": "QaBankStructureError",
+      "expected": "QaBankStructureError",
+      "name": "parse_duplicate_qa_raises",
+      "passed": true
+    },
+    {
+      "actual": "QaBankStructureError",
+      "expected": "QaBankStructureError",
+      "name": "parse_missing_qa_text_raises",
+      "passed": true
+    },
+    {
+      "actual": "TimingRecordError",
+      "expected": "TimingRecordError",
+      "name": "parse_negative_minutes_raises",
+      "passed": true
+    },
+    {
+      "actual": "TimingRecordError",
+      "expected": "TimingRecordError",
+      "name": "parse_missing_timing_slide_raises",
+      "passed": true
+    },
+    {
+      "actual": "RoundStructureError",
+      "expected": "RoundStructureError",
+      "name": "parse_missing_supplement_content_raises",
+      "passed": true
+    },
+    {
+      "actual": "RoundStructureError",
+      "expected": "RoundStructureError",
+      "name": "parse_missing_supplement_question_raises",
+      "passed": true
+    },
+    {
+      "actual": "RoundStructureError",
+      "expected": "RoundStructureError",
+      "name": "parse_empty_round_questions_raises",
+      "passed": true
+    },
+    {
+      "actual": "TimingRecordError",
+      "expected": "TimingRecordError",
+      "name": "parse_zero_speed_raises",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "bundle_no_error_finding",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_round_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_slide_total",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "bundle_timing_row_total",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_obligation_total",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_closed_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_unclosed_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_closure_ratio",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_followup_obligation_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_stumped_followup_total",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bundle_closure_by_supplement",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_closure_by_plan",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_closure_by_plan_upstream",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_timing_complete_all",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_missing_page_total",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "bundle_timed_page_total",
+      "passed": true
+    },
+    {
+      "actual": 4.8,
+      "expected": 4.8,
+      "name": "bundle_round1_recorded_minutes",
+      "passed": true
+    },
+    {
+      "actual": 4.5,
+      "expected": 4.5,
+      "name": "bundle_round2_recorded_minutes",
+      "passed": true
+    },
+    {
+      "actual": 4.5,
+      "expected": 4.5,
+      "name": "bundle_round1_estimated_minutes",
+      "passed": true
+    },
+    {
+      "actual": 0.3,
+      "expected": 0.3,
+      "name": "bundle_round1_deviation",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "bundle_round2_deviation",
+      "passed": true
+    },
+    {
+      "actual": "ready_for_final_defense",
+      "expected": "ready_for_final_defense",
+      "name": "bundle_overall_ready",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "bundle_human_gate_confirmed",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": {
+        "closure_ratio": 1.0,
+        "comparable_question_total": 3,
+        "comparisons": [
+          {
+            "elapsed_delta_seconds": -5,
+            "match_method": "id",
+            "match_method_label": "题号相同",
+            "round1_elapsed_seconds": 45,
+            "round1_question_id": "Q-01",
+            "round1_verdict": "stumped",
+            "round1_verdict_label": "被问住",
+            "round2_elapsed_seconds": 40,
+            "round2_question_id": "Q-01",
+            "round2_verdict": "passed",
+            "round2_verdict_label": "答上",
+            "text_similarity": 1.0,
+            "transition": "improved",
+            "transition_label": "改善"
+          },
+          {
+            "elapsed_delta_seconds": -20,
+            "match_method": "text",
+            "match_method_label": "问题文本相似",
+            "round1_elapsed_seconds": 50,
+            "round1_question_id": "Q-02",
+            "round1_verdict": "stumped",
+            "round1_verdict_label": "被问住",
+            "round2_elapsed_seconds": 30,
+            "round2_question_id": "Q-02R",
+            "round2_verdict": "stumped",
+            "round2_verdict_label": "被问住",
+            "text_similarity": 1.0,
+            "transition": "persisted",
+            "transition_label": "未改善"
+          },
+          {
+            "elapsed_delta_seconds": 25,
+            "match_method": "id",
+            "match_method_label": "题号相同",
+            "round1_elapsed_seconds": 30,
+            "round1_question_id": "Q-03",
+            "round1_verdict": "passed",
+            "round1_verdict_label": "答上",
+            "round2_elapsed_seconds": 55,
+            "round2_question_id": "Q-03",
+            "round2_verdict": "stumped",
+            "round2_verdict_label": "被问住",
+            "text_similarity": 1.0,
+            "transition": "regressed",
+            "transition_label": "退步"
+          },
+          {
+            "elapsed_delta_seconds": -25,
+            "match_method": "round1_only",
+            "match_method_label": "仅第一轮",
+            "round1_elapsed_seconds": 25,
+            "round1_question_id": "Q-04",
+            "round1_verdict": "passed",
+            "round1_verdict_label": "答上",
+            "round2_elapsed_seconds": 0,
+            "round2_question_id": "",
+            "round2_verdict": "unknown",
+            "round2_verdict_label": "未判定",
+            "text_similarity": 0.75,
+            "transition": "unchanged",
+            "transition_label": "保持"
+          },
+          {
+            "elapsed_delta_seconds": 35,
+            "match_method": "round2_only",
+            "match_method_label": "仅第二轮",
+            "round1_elapsed_seconds": 0,
+            "round1_question_id": "",
+            "round1_verdict": "unknown",
+            "round1_verdict_label": "未判定",
+            "round2_elapsed_seconds": 35,
+            "round2_question_id": "Q-05",
+            "round2_verdict": "passed",
+            "round2_verdict_label": "答上",
+            "text_similarity": 0.0,
+            "transition": "unchanged",
+            "transition_label": "保持"
+          }
+        ],
+        "counts": {
+          "closed_obligation_total": 6,
+          "comparison_row_total": 5,
+          "obligation_total": 6,
+          "qa_item_total": 6,
+          "round_total": 2,
+          "slide_total": 4,
+          "stumped_follow_up_total": 2,
+          "stumped_question_total": 4,
+          "timing_row_total": 8,
+          "unclosed_obligation_total": 0
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "defense": {
+          "date": "2026-11-16",
+          "occasion": "Synthetic Review Panel",
+          "presenter": "Synthetic Candidate",
+          "title": "Synthetic Simulated Defense Session"
+        },
+        "findings": [
+          {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "detail": "upstream_098 不可用：x；本次未据此推断任何上游内容",
+            "evidence": "099_mock_defense.json",
+            "scope": "upstream",
+            "severity": "warning",
+            "subject": "upstream_098"
+          },
+          {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "detail": "upstream_091 不可用：y；本次未据此推断任何上游内容",
+            "evidence": "099_mock_defense.json",
+            "scope": "upstream",
+            "severity": "warning",
+            "subject": "upstream_091"
+          },
+          {
+            "code": "NEAR_DUPLICATE_ACROSS_ROUNDS",
+            "detail": "两轮中的 Q-02~Q-02R 问的是几乎同一件事，请确认是否需要合并准备或改用不同角度作答",
+            "evidence": "099_round_comparison.csv",
+            "scope": "comparison",
+            "severity": "warning",
+            "subject": "Q-02~Q-02R"
+          }
+        ],
+        "fingerprint": "687b988410d1740e9549a7677b3a1ca31543caf7d6732370c26273f5d9e02eec",
+        "generated_at": "2026-11-16T10:00:00+00:00",
+        "human_confirmed_at": "2026-11-16T15:00:00+00:00",
+        "human_confirmed_by": "Synthetic Candidate",
+        "human_gate_state": "confirmed",
+        "improvement_rate": 0.333333,
+        "mode": "selftest",
+        "obligations": [
+          {
+            "closed": true,
+            "closure_mode": "plan",
+            "closure_mode_label": "预案",
+            "elapsed_seconds": 45,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该题在 QA 库中已成文的预案关闭（受限因素 / 替代证据 / 计划补做 三要素齐全）",
+            "plan_reference": "Q-01",
+            "plan_source": "qa_bank",
+            "question_id": "Q-01",
+            "round_no": 1,
+            "supplement_ids": []
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 50,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该轮补答 SUP-R1-01 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-02",
+            "round_no": 1,
+            "supplement_ids": [
+              "SUP-R1-01"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 20,
+            "follow_up_index": 1,
+            "judge_question": "合成评委追问：替代证据具体是什么",
+            "kind": "follow_up",
+            "kind_label": "追问",
+            "note": "由该轮补答 SUP-R1-02 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-02",
+            "round_no": 1,
+            "supplement_ids": [
+              "SUP-R1-02"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 55,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：子集样本规模受限如何处理",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该轮补答 SUP-R2-01 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-03",
+            "round_no": 2,
+            "supplement_ids": [
+              "SUP-R2-01"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 25,
+            "follow_up_index": 1,
+            "judge_question": "合成评委追问：受限范围如何写进修订稿",
+            "kind": "follow_up",
+            "kind_label": "追问",
+            "note": "由该轮补答 SUP-R2-02 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-03",
+            "round_no": 2,
+            "supplement_ids": [
+              "SUP-R2-02"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 30,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该轮补答 SUP-R2-03 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-02R",
+            "round_no": 2,
+            "supplement_ids": [
+              "SUP-R2-03"
+            ]
+          }
+        ],
+        "overall_state": "ready_for_final_defense",
+        "qa_items": [
+          {
+            "answer_kind": "admit_unknown",
+            "answer_kind_label": "承认不知道",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：以同期对照读数界定比较口径。"
+            ],
+            "difficulty": "hard",
+            "difficulty_label": "高",
+            "difficulty_recognized": true,
+            "difficulty_weight": 3,
+            "fallback_plan": {
+              "alternative_evidence": "合成替代证据：以同期读数作为参照。",
+              "limitation": "合成受限因素：对照臂受限于登记范围。",
+              "planned_action": "合成计划补做：按脚本重跑对照臂登记。"
+            },
+            "plan_complete": true,
+            "plan_missing_parts": [],
+            "question_id": "Q-01",
+            "text": "合成问题：缺少对照臂时比较如何成立",
+            "weakness_ids": [
+              "W-01"
+            ]
+          },
+          {
+            "answer_kind": "admit_unknown",
+            "answer_kind_label": "承认不知道",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：读数方向尚未登记。"
+            ],
+            "difficulty": "medium",
+            "difficulty_label": "中",
+            "difficulty_recognized": true,
+            "difficulty_weight": 2,
+            "fallback_plan": {
+              "alternative_evidence": "合成替代证据：以区间完整覆盖替代。",
+              "limitation": "合成受限因素：受限于数据留存口径。",
+              "planned_action": "合成计划补做：补跑检验并写入修订稿。"
+            },
+            "plan_complete": true,
+            "plan_missing_parts": [],
+            "question_id": "Q-02",
+            "text": "合成问题：方向性读数缺失时如何解释",
+            "weakness_ids": [
+              "W-02"
+            ]
+          },
+          {
+            "answer_kind": "evidence_based",
+            "answer_kind_label": "有据可答",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：受限范围已写明。"
+            ],
+            "difficulty": "hard",
+            "difficulty_label": "高",
+            "difficulty_recognized": true,
+            "difficulty_weight": 3,
+            "fallback_plan": {},
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "limitation",
+              "alternative_evidence",
+              "planned_action"
+            ],
+            "question_id": "Q-03",
+            "text": "合成问题：子集样本规模受限如何处理",
+            "weakness_ids": [
+              "W-03"
+            ]
+          },
+          {
+            "answer_kind": "admit_unknown",
+            "answer_kind_label": "承认不知道",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：表述范围待收窄。"
+            ],
+            "difficulty": "easy",
+            "difficulty_label": "低",
+            "difficulty_recognized": true,
+            "difficulty_weight": 1,
+            "fallback_plan": {
+              "alternative_evidence": "合成替代证据：以已覆盖层级结果替代。",
+              "limitation": "合成受限因素：外推边界受限于已覆盖层级。"
+            },
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "planned_action"
+            ],
+            "question_id": "Q-04",
+            "text": "合成问题：结论范围宽于材料覆盖",
+            "weakness_ids": [
+              "W-04"
+            ]
+          },
+          {
+            "answer_kind": "evidence_based",
+            "answer_kind_label": "有据可答",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：复算脚本与主分析同配置。"
+            ],
+            "difficulty": "medium",
+            "difficulty_label": "中",
+            "difficulty_recognized": true,
+            "difficulty_weight": 2,
+            "fallback_plan": {},
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "limitation",
+              "alternative_evidence",
+              "planned_action"
+            ],
+            "question_id": "Q-05",
+            "text": "合成问题：中间量未复算如何补救",
+            "weakness_ids": [
+              "W-05"
+            ]
+          },
+          {
+            "answer_kind": "evidence_based",
+            "answer_kind_label": "有据可答",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：同一条缺口的另一种问法。"
+            ],
+            "difficulty": "medium",
+            "difficulty_label": "中",
+            "difficulty_recognized": true,
+            "difficulty_weight": 2,
+            "fallback_plan": {},
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "limitation",
+              "alternative_evidence",
+              "planned_action"
+            ],
+            "question_id": "Q-02R",
+            "text": "合成问题：方向性读数缺失时如何解释",
+            "weakness_ids": [
+              "W-02"
+            ]
+          }
+        ],
+        "round_metrics": [
+          {
+            "closed_total": 3,
+            "closure_ratio": 1.0,
+            "declared_total_minutes": 4.8,
+            "deviation_minutes": 0.3,
+            "deviation_ratio": 0.066667,
+            "elapsed_seconds_total": 170,
+            "estimated_total_minutes": 4.5,
+            "follow_up_total": 1,
+            "missing_page_total": 0,
+            "obligation_total": 3,
+            "qa_minutes_total": 2.8333,
+            "question_total": 4,
+            "recorded_total_minutes": 4.8,
+            "round_no": 1,
+            "stumped_follow_up_total": 1,
+            "stumped_question_total": 2,
+            "stumped_rate": 0.5,
+            "supplement_total": 2,
+            "timed_page_total": 4,
+            "timing_complete": true,
+            "unclosed_total": 0
+          },
+          {
+            "closed_total": 3,
+            "closure_ratio": 1.0,
+            "declared_total_minutes": 4.5,
+            "deviation_minutes": 0.0,
+            "deviation_ratio": 0.0,
+            "elapsed_seconds_total": 185,
+            "estimated_total_minutes": 4.5,
+            "follow_up_total": 1,
+            "missing_page_total": 0,
+            "obligation_total": 3,
+            "qa_minutes_total": 3.0833,
+            "question_total": 4,
+            "recorded_total_minutes": 4.5,
+            "round_no": 2,
+            "stumped_follow_up_total": 1,
+            "stumped_question_total": 2,
+            "stumped_rate": 0.5,
+            "supplement_total": 3,
+            "timed_page_total": 4,
+            "timing_complete": true,
+            "unclosed_total": 0
+          }
+        ],
+        "rounds": [
+          {
+            "date": "2026-11-16T09:00:00+00:00",
+            "declared_total_minutes": 4.8,
+            "panel": "Synthetic Panel Alpha",
+            "question_total": 4,
+            "questions": [
+              {
+                "elapsed_seconds": 45,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+                "question_id": "Q-01",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 50,
+                "follow_up_total": 1,
+                "follow_ups": [
+                  {
+                    "elapsed_seconds": 20,
+                    "text": "合成评委追问：替代证据具体是什么",
+                    "verdict": "stumped",
+                    "verdict_label": "被问住",
+                    "verdict_recognized": true
+                  }
+                ],
+                "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+                "question_id": "Q-02",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 30,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：子集样本规模受限如何处理",
+                "question_id": "Q-03",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 25,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：结论范围宽于材料覆盖",
+                "question_id": "Q-04",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              }
+            ],
+            "round_no": 1,
+            "supplement_total": 2,
+            "supplements": [
+              {
+                "author": "",
+                "content": "合成补答：针对提问本身的补答文本。",
+                "content_length": 17,
+                "created_at": "",
+                "follow_up_index": 0,
+                "follow_up_scope": "提问",
+                "question_id": "Q-02",
+                "supplement_id": "SUP-R1-01"
+              },
+              {
+                "author": "",
+                "content": "合成补答：针对第一次追问的补答文本。",
+                "content_length": 18,
+                "created_at": "",
+                "follow_up_index": 1,
+                "follow_up_scope": "追问1",
+                "question_id": "Q-02",
+                "supplement_id": "SUP-R1-02"
+              }
+            ],
+            "timing_total": 4,
+            "timings": [
+              {
+                "minutes": 1.1,
+                "slide_id": "S01"
+              },
+              {
+                "minutes": 1.6,
+                "slide_id": "S02"
+              },
+              {
+                "minutes": 1.3,
+                "slide_id": "S03"
+              },
+              {
+                "minutes": 0.8,
+                "slide_id": "S04"
+              }
+            ]
+          },
+          {
+            "date": "2026-11-16T14:00:00+00:00",
+            "declared_total_minutes": 4.5,
+            "panel": "Synthetic Panel Beta",
+            "question_total": 4,
+            "questions": [
+              {
+                "elapsed_seconds": 40,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+                "question_id": "Q-01",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 55,
+                "follow_up_total": 1,
+                "follow_ups": [
+                  {
+                    "elapsed_seconds": 25,
+                    "text": "合成评委追问：受限范围如何写进修订稿",
+                    "verdict": "stumped",
+                    "verdict_label": "被问住",
+                    "verdict_recognized": true
+                  }
+                ],
+                "judge_question": "合成评委提问：子集样本规模受限如何处理",
+                "question_id": "Q-03",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 30,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+                "question_id": "Q-02R",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 35,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：中间量未复算如何补救",
+                "question_id": "Q-05",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              }
+            ],
+            "round_no": 2,
+            "supplement_total": 3,
+            "supplements": [
+              {
+                "author": "",
+                "content": "合成补答：第二轮针对提问本身的补答文本。",
+                "content_length": 20,
+                "created_at": "",
+                "follow_up_index": 0,
+                "follow_up_scope": "提问",
+                "question_id": "Q-03",
+                "supplement_id": "SUP-R2-01"
+              },
+              {
+                "author": "",
+                "content": "合成补答：第二轮针对追问的补答文本。",
+                "content_length": 18,
+                "created_at": "",
+                "follow_up_index": 1,
+                "follow_up_scope": "追问1",
+                "question_id": "Q-03",
+                "supplement_id": "SUP-R2-02"
+              },
+              {
+                "author": "",
+                "content": "合成补答：第二轮针对另一种问法的补答文本。",
+                "content_length": 21,
+                "created_at": "",
+                "follow_up_index": 0,
+                "follow_up_scope": "提问",
+                "question_id": "Q-02R",
+                "supplement_id": "SUP-R2-03"
+              }
+            ],
+            "timing_total": 4,
+            "timings": [
+              {
+                "minutes": 1.0,
+                "slide_id": "S01"
+              },
+              {
+                "minutes": 1.5,
+                "slide_id": "S02"
+              },
+              {
+                "minutes": 1.2,
+                "slide_id": "S03"
+              },
+              {
+                "minutes": 0.8,
+                "slide_id": "S04"
+              }
+            ]
+          }
+        ],
+        "signoff": {
+          "note": "合成签署记录：仅用于验证记录路径。",
+          "signed_at": "2026-11-16T15:00:00+00:00",
+          "signed_by": "Synthetic Candidate",
+          "status": "confirmed"
+        },
+        "slides": [
+          {
+            "index": 1,
+            "script_text": "",
+            "script_words": 120,
+            "section": "question",
+            "slide_id": "S01",
+            "source": "",
+            "title": "Synthetic scope page"
+          },
+          {
+            "index": 2,
+            "script_text": "",
+            "script_words": 180,
+            "section": "method",
+            "slide_id": "S02",
+            "source": "",
+            "title": "Synthetic method page"
+          },
+          {
+            "index": 3,
+            "script_text": "",
+            "script_words": 150,
+            "section": "contribution",
+            "slide_id": "S03",
+            "source": "",
+            "title": "Synthetic evidence page"
+          },
+          {
+            "index": 4,
+            "script_text": "",
+            "script_words": 90,
+            "section": "limitation",
+            "slide_id": "S04",
+            "source": "",
+            "title": "Synthetic boundary page"
+          }
+        ],
+        "slug": "mock_defense",
+        "spec_acceptance": "两轮完整计时；被问住问题 100% 有补答或预案",
+        "spec_duty": "2 次模拟答辩，记录被问住的问题并补答案",
+        "spec_inputs": "098 + 091 QA 库",
+        "spec_outputs": "模拟答辩记录 + 补答",
+        "step": 99,
+        "timing_relative_tolerance": 0.15,
+        "timing_tolerance_minutes": 1.0,
+        "timings": [
+          {
+            "cumulative_estimated_minutes": 1.0,
+            "cumulative_recorded_minutes": 1.1,
+            "deviation_minutes": 0.1,
+            "deviation_ratio": 0.1,
+            "estimated_minutes": 1.0,
+            "recorded_minutes": 1.1,
+            "round_no": 1,
+            "script_words": 120,
+            "slide_id": "S01",
+            "slide_index": 1,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 2.5,
+            "cumulative_recorded_minutes": 2.7,
+            "deviation_minutes": 0.1,
+            "deviation_ratio": 0.066667,
+            "estimated_minutes": 1.5,
+            "recorded_minutes": 1.6,
+            "round_no": 1,
+            "script_words": 180,
+            "slide_id": "S02",
+            "slide_index": 2,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 3.75,
+            "cumulative_recorded_minutes": 4.0,
+            "deviation_minutes": 0.05,
+            "deviation_ratio": 0.04,
+            "estimated_minutes": 1.25,
+            "recorded_minutes": 1.3,
+            "round_no": 1,
+            "script_words": 150,
+            "slide_id": "S03",
+            "slide_index": 3,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 4.5,
+            "cumulative_recorded_minutes": 4.8,
+            "deviation_minutes": 0.05,
+            "deviation_ratio": 0.066667,
+            "estimated_minutes": 0.75,
+            "recorded_minutes": 0.8,
+            "round_no": 1,
+            "script_words": 90,
+            "slide_id": "S04",
+            "slide_index": 4,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 1.0,
+            "cumulative_recorded_minutes": 1.0,
+            "deviation_minutes": 0.0,
+            "deviation_ratio": 0.0,
+            "estimated_minutes": 1.0,
+            "recorded_minutes": 1.0,
+            "round_no": 2,
+            "script_words": 120,
+            "slide_id": "S01",
+            "slide_index": 1,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 2.5,
+            "cumulative_recorded_minutes": 2.5,
+            "deviation_minutes": 0.0,
+            "deviation_ratio": 0.0,
+            "estimated_minutes": 1.5,
+            "recorded_minutes": 1.5,
+            "round_no": 2,
+            "script_words": 180,
+            "slide_id": "S02",
+            "slide_index": 2,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 3.75,
+            "cumulative_recorded_minutes": 3.7,
+            "deviation_minutes": -0.05,
+            "deviation_ratio": -0.04,
+            "estimated_minutes": 1.25,
+            "recorded_minutes": 1.2,
+            "round_no": 2,
+            "script_words": 150,
+            "slide_id": "S03",
+            "slide_index": 3,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 4.5,
+            "cumulative_recorded_minutes": 4.5,
+            "deviation_minutes": 0.05,
+            "deviation_ratio": 0.066667,
+            "estimated_minutes": 0.75,
+            "recorded_minutes": 0.8,
+            "round_no": 2,
+            "script_words": 90,
+            "slide_id": "S04",
+            "slide_index": 4,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          }
+        ],
+        "upstream": {
+          "cross_check": {
+            "detail": "上游 098 不可用，未做页数对照（不据此判定缺失）",
+            "local_qa_total": 6,
+            "local_slide_total": 4,
+            "plan_agreement_ratio": 0.0,
+            "plan_agreement_total": 0,
+            "qa_available": false,
+            "qa_question_total": 0,
+            "shared_question_ids": [],
+            "shared_question_total": 0,
+            "slide_count_matches": false,
+            "slides_available": false,
+            "slides_page_total": 0
+          },
+          "upstream_091": {
+            "available": false,
+            "reason": "y"
+          },
+          "upstream_098": {
+            "available": false,
+            "reason": "x"
+          }
+        },
+        "words_per_minute": 120
+      },
+      "expected": {
+        "closure_ratio": 1.0,
+        "comparable_question_total": 3,
+        "comparisons": [
+          {
+            "elapsed_delta_seconds": -5,
+            "match_method": "id",
+            "match_method_label": "题号相同",
+            "round1_elapsed_seconds": 45,
+            "round1_question_id": "Q-01",
+            "round1_verdict": "stumped",
+            "round1_verdict_label": "被问住",
+            "round2_elapsed_seconds": 40,
+            "round2_question_id": "Q-01",
+            "round2_verdict": "passed",
+            "round2_verdict_label": "答上",
+            "text_similarity": 1.0,
+            "transition": "improved",
+            "transition_label": "改善"
+          },
+          {
+            "elapsed_delta_seconds": -20,
+            "match_method": "text",
+            "match_method_label": "问题文本相似",
+            "round1_elapsed_seconds": 50,
+            "round1_question_id": "Q-02",
+            "round1_verdict": "stumped",
+            "round1_verdict_label": "被问住",
+            "round2_elapsed_seconds": 30,
+            "round2_question_id": "Q-02R",
+            "round2_verdict": "stumped",
+            "round2_verdict_label": "被问住",
+            "text_similarity": 1.0,
+            "transition": "persisted",
+            "transition_label": "未改善"
+          },
+          {
+            "elapsed_delta_seconds": 25,
+            "match_method": "id",
+            "match_method_label": "题号相同",
+            "round1_elapsed_seconds": 30,
+            "round1_question_id": "Q-03",
+            "round1_verdict": "passed",
+            "round1_verdict_label": "答上",
+            "round2_elapsed_seconds": 55,
+            "round2_question_id": "Q-03",
+            "round2_verdict": "stumped",
+            "round2_verdict_label": "被问住",
+            "text_similarity": 1.0,
+            "transition": "regressed",
+            "transition_label": "退步"
+          },
+          {
+            "elapsed_delta_seconds": -25,
+            "match_method": "round1_only",
+            "match_method_label": "仅第一轮",
+            "round1_elapsed_seconds": 25,
+            "round1_question_id": "Q-04",
+            "round1_verdict": "passed",
+            "round1_verdict_label": "答上",
+            "round2_elapsed_seconds": 0,
+            "round2_question_id": "",
+            "round2_verdict": "unknown",
+            "round2_verdict_label": "未判定",
+            "text_similarity": 0.75,
+            "transition": "unchanged",
+            "transition_label": "保持"
+          },
+          {
+            "elapsed_delta_seconds": 35,
+            "match_method": "round2_only",
+            "match_method_label": "仅第二轮",
+            "round1_elapsed_seconds": 0,
+            "round1_question_id": "",
+            "round1_verdict": "unknown",
+            "round1_verdict_label": "未判定",
+            "round2_elapsed_seconds": 35,
+            "round2_question_id": "Q-05",
+            "round2_verdict": "passed",
+            "round2_verdict_label": "答上",
+            "text_similarity": 0.0,
+            "transition": "unchanged",
+            "transition_label": "保持"
+          }
+        ],
+        "counts": {
+          "closed_obligation_total": 6,
+          "comparison_row_total": 5,
+          "obligation_total": 6,
+          "qa_item_total": 6,
+          "round_total": 2,
+          "slide_total": 4,
+          "stumped_follow_up_total": 2,
+          "stumped_question_total": 4,
+          "timing_row_total": 8,
+          "unclosed_obligation_total": 0
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "defense": {
+          "date": "2026-11-16",
+          "occasion": "Synthetic Review Panel",
+          "presenter": "Synthetic Candidate",
+          "title": "Synthetic Simulated Defense Session"
+        },
+        "findings": [
+          {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "detail": "upstream_098 不可用：x；本次未据此推断任何上游内容",
+            "evidence": "099_mock_defense.json",
+            "scope": "upstream",
+            "severity": "warning",
+            "subject": "upstream_098"
+          },
+          {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "detail": "upstream_091 不可用：y；本次未据此推断任何上游内容",
+            "evidence": "099_mock_defense.json",
+            "scope": "upstream",
+            "severity": "warning",
+            "subject": "upstream_091"
+          },
+          {
+            "code": "NEAR_DUPLICATE_ACROSS_ROUNDS",
+            "detail": "两轮中的 Q-02~Q-02R 问的是几乎同一件事，请确认是否需要合并准备或改用不同角度作答",
+            "evidence": "099_round_comparison.csv",
+            "scope": "comparison",
+            "severity": "warning",
+            "subject": "Q-02~Q-02R"
+          }
+        ],
+        "fingerprint": "687b988410d1740e9549a7677b3a1ca31543caf7d6732370c26273f5d9e02eec",
+        "generated_at": "2026-11-16T10:00:00+00:00",
+        "human_confirmed_at": "2026-11-16T15:00:00+00:00",
+        "human_confirmed_by": "Synthetic Candidate",
+        "human_gate_state": "confirmed",
+        "improvement_rate": 0.333333,
+        "mode": "selftest",
+        "obligations": [
+          {
+            "closed": true,
+            "closure_mode": "plan",
+            "closure_mode_label": "预案",
+            "elapsed_seconds": 45,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该题在 QA 库中已成文的预案关闭（受限因素 / 替代证据 / 计划补做 三要素齐全）",
+            "plan_reference": "Q-01",
+            "plan_source": "qa_bank",
+            "question_id": "Q-01",
+            "round_no": 1,
+            "supplement_ids": []
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 50,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该轮补答 SUP-R1-01 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-02",
+            "round_no": 1,
+            "supplement_ids": [
+              "SUP-R1-01"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 20,
+            "follow_up_index": 1,
+            "judge_question": "合成评委追问：替代证据具体是什么",
+            "kind": "follow_up",
+            "kind_label": "追问",
+            "note": "由该轮补答 SUP-R1-02 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-02",
+            "round_no": 1,
+            "supplement_ids": [
+              "SUP-R1-02"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 55,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：子集样本规模受限如何处理",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该轮补答 SUP-R2-01 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-03",
+            "round_no": 2,
+            "supplement_ids": [
+              "SUP-R2-01"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 25,
+            "follow_up_index": 1,
+            "judge_question": "合成评委追问：受限范围如何写进修订稿",
+            "kind": "follow_up",
+            "kind_label": "追问",
+            "note": "由该轮补答 SUP-R2-02 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-03",
+            "round_no": 2,
+            "supplement_ids": [
+              "SUP-R2-02"
+            ]
+          },
+          {
+            "closed": true,
+            "closure_mode": "supplement",
+            "closure_mode_label": "补答",
+            "elapsed_seconds": 30,
+            "follow_up_index": 0,
+            "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+            "kind": "question",
+            "kind_label": "提问",
+            "note": "由该轮补答 SUP-R2-03 关闭",
+            "plan_reference": "",
+            "plan_source": "",
+            "question_id": "Q-02R",
+            "round_no": 2,
+            "supplement_ids": [
+              "SUP-R2-03"
+            ]
+          }
+        ],
+        "overall_state": "ready_for_final_defense",
+        "qa_items": [
+          {
+            "answer_kind": "admit_unknown",
+            "answer_kind_label": "承认不知道",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：以同期对照读数界定比较口径。"
+            ],
+            "difficulty": "hard",
+            "difficulty_label": "高",
+            "difficulty_recognized": true,
+            "difficulty_weight": 3,
+            "fallback_plan": {
+              "alternative_evidence": "合成替代证据：以同期读数作为参照。",
+              "limitation": "合成受限因素：对照臂受限于登记范围。",
+              "planned_action": "合成计划补做：按脚本重跑对照臂登记。"
+            },
+            "plan_complete": true,
+            "plan_missing_parts": [],
+            "question_id": "Q-01",
+            "text": "合成问题：缺少对照臂时比较如何成立",
+            "weakness_ids": [
+              "W-01"
+            ]
+          },
+          {
+            "answer_kind": "admit_unknown",
+            "answer_kind_label": "承认不知道",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：读数方向尚未登记。"
+            ],
+            "difficulty": "medium",
+            "difficulty_label": "中",
+            "difficulty_recognized": true,
+            "difficulty_weight": 2,
+            "fallback_plan": {
+              "alternative_evidence": "合成替代证据：以区间完整覆盖替代。",
+              "limitation": "合成受限因素：受限于数据留存口径。",
+              "planned_action": "合成计划补做：补跑检验并写入修订稿。"
+            },
+            "plan_complete": true,
+            "plan_missing_parts": [],
+            "question_id": "Q-02",
+            "text": "合成问题：方向性读数缺失时如何解释",
+            "weakness_ids": [
+              "W-02"
+            ]
+          },
+          {
+            "answer_kind": "evidence_based",
+            "answer_kind_label": "有据可答",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：受限范围已写明。"
+            ],
+            "difficulty": "hard",
+            "difficulty_label": "高",
+            "difficulty_recognized": true,
+            "difficulty_weight": 3,
+            "fallback_plan": {},
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "limitation",
+              "alternative_evidence",
+              "planned_action"
+            ],
+            "question_id": "Q-03",
+            "text": "合成问题：子集样本规模受限如何处理",
+            "weakness_ids": [
+              "W-03"
+            ]
+          },
+          {
+            "answer_kind": "admit_unknown",
+            "answer_kind_label": "承认不知道",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：表述范围待收窄。"
+            ],
+            "difficulty": "easy",
+            "difficulty_label": "低",
+            "difficulty_recognized": true,
+            "difficulty_weight": 1,
+            "fallback_plan": {
+              "alternative_evidence": "合成替代证据：以已覆盖层级结果替代。",
+              "limitation": "合成受限因素：外推边界受限于已覆盖层级。"
+            },
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "planned_action"
+            ],
+            "question_id": "Q-04",
+            "text": "合成问题：结论范围宽于材料覆盖",
+            "weakness_ids": [
+              "W-04"
+            ]
+          },
+          {
+            "answer_kind": "evidence_based",
+            "answer_kind_label": "有据可答",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：复算脚本与主分析同配置。"
+            ],
+            "difficulty": "medium",
+            "difficulty_label": "中",
+            "difficulty_recognized": true,
+            "difficulty_weight": 2,
+            "fallback_plan": {},
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "limitation",
+              "alternative_evidence",
+              "planned_action"
+            ],
+            "question_id": "Q-05",
+            "text": "合成问题：中间量未复算如何补救",
+            "weakness_ids": [
+              "W-05"
+            ]
+          },
+          {
+            "answer_kind": "evidence_based",
+            "answer_kind_label": "有据可答",
+            "answer_point_total": 1,
+            "answer_points": [
+              "合成回答要点：同一条缺口的另一种问法。"
+            ],
+            "difficulty": "medium",
+            "difficulty_label": "中",
+            "difficulty_recognized": true,
+            "difficulty_weight": 2,
+            "fallback_plan": {},
+            "plan_complete": false,
+            "plan_missing_parts": [
+              "limitation",
+              "alternative_evidence",
+              "planned_action"
+            ],
+            "question_id": "Q-02R",
+            "text": "合成问题：方向性读数缺失时如何解释",
+            "weakness_ids": [
+              "W-02"
+            ]
+          }
+        ],
+        "round_metrics": [
+          {
+            "closed_total": 3,
+            "closure_ratio": 1.0,
+            "declared_total_minutes": 4.8,
+            "deviation_minutes": 0.3,
+            "deviation_ratio": 0.066667,
+            "elapsed_seconds_total": 170,
+            "estimated_total_minutes": 4.5,
+            "follow_up_total": 1,
+            "missing_page_total": 0,
+            "obligation_total": 3,
+            "qa_minutes_total": 2.8333,
+            "question_total": 4,
+            "recorded_total_minutes": 4.8,
+            "round_no": 1,
+            "stumped_follow_up_total": 1,
+            "stumped_question_total": 2,
+            "stumped_rate": 0.5,
+            "supplement_total": 2,
+            "timed_page_total": 4,
+            "timing_complete": true,
+            "unclosed_total": 0
+          },
+          {
+            "closed_total": 3,
+            "closure_ratio": 1.0,
+            "declared_total_minutes": 4.5,
+            "deviation_minutes": 0.0,
+            "deviation_ratio": 0.0,
+            "elapsed_seconds_total": 185,
+            "estimated_total_minutes": 4.5,
+            "follow_up_total": 1,
+            "missing_page_total": 0,
+            "obligation_total": 3,
+            "qa_minutes_total": 3.0833,
+            "question_total": 4,
+            "recorded_total_minutes": 4.5,
+            "round_no": 2,
+            "stumped_follow_up_total": 1,
+            "stumped_question_total": 2,
+            "stumped_rate": 0.5,
+            "supplement_total": 3,
+            "timed_page_total": 4,
+            "timing_complete": true,
+            "unclosed_total": 0
+          }
+        ],
+        "rounds": [
+          {
+            "date": "2026-11-16T09:00:00+00:00",
+            "declared_total_minutes": 4.8,
+            "panel": "Synthetic Panel Alpha",
+            "question_total": 4,
+            "questions": [
+              {
+                "elapsed_seconds": 45,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+                "question_id": "Q-01",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 50,
+                "follow_up_total": 1,
+                "follow_ups": [
+                  {
+                    "elapsed_seconds": 20,
+                    "text": "合成评委追问：替代证据具体是什么",
+                    "verdict": "stumped",
+                    "verdict_label": "被问住",
+                    "verdict_recognized": true
+                  }
+                ],
+                "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+                "question_id": "Q-02",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 30,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：子集样本规模受限如何处理",
+                "question_id": "Q-03",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 25,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：结论范围宽于材料覆盖",
+                "question_id": "Q-04",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              }
+            ],
+            "round_no": 1,
+            "supplement_total": 2,
+            "supplements": [
+              {
+                "author": "",
+                "content": "合成补答：针对提问本身的补答文本。",
+                "content_length": 17,
+                "created_at": "",
+                "follow_up_index": 0,
+                "follow_up_scope": "提问",
+                "question_id": "Q-02",
+                "supplement_id": "SUP-R1-01"
+              },
+              {
+                "author": "",
+                "content": "合成补答：针对第一次追问的补答文本。",
+                "content_length": 18,
+                "created_at": "",
+                "follow_up_index": 1,
+                "follow_up_scope": "追问1",
+                "question_id": "Q-02",
+                "supplement_id": "SUP-R1-02"
+              }
+            ],
+            "timing_total": 4,
+            "timings": [
+              {
+                "minutes": 1.1,
+                "slide_id": "S01"
+              },
+              {
+                "minutes": 1.6,
+                "slide_id": "S02"
+              },
+              {
+                "minutes": 1.3,
+                "slide_id": "S03"
+              },
+              {
+                "minutes": 0.8,
+                "slide_id": "S04"
+              }
+            ]
+          },
+          {
+            "date": "2026-11-16T14:00:00+00:00",
+            "declared_total_minutes": 4.5,
+            "panel": "Synthetic Panel Beta",
+            "question_total": 4,
+            "questions": [
+              {
+                "elapsed_seconds": 40,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：缺少对照臂时比较如何成立",
+                "question_id": "Q-01",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 55,
+                "follow_up_total": 1,
+                "follow_ups": [
+                  {
+                    "elapsed_seconds": 25,
+                    "text": "合成评委追问：受限范围如何写进修订稿",
+                    "verdict": "stumped",
+                    "verdict_label": "被问住",
+                    "verdict_recognized": true
+                  }
+                ],
+                "judge_question": "合成评委提问：子集样本规模受限如何处理",
+                "question_id": "Q-03",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 30,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：方向性读数缺失时如何解释",
+                "question_id": "Q-02R",
+                "verdict": "stumped",
+                "verdict_label": "被问住",
+                "verdict_recognized": true
+              },
+              {
+                "elapsed_seconds": 35,
+                "follow_up_total": 0,
+                "follow_ups": [],
+                "judge_question": "合成评委提问：中间量未复算如何补救",
+                "question_id": "Q-05",
+                "verdict": "passed",
+                "verdict_label": "答上",
+                "verdict_recognized": true
+              }
+            ],
+            "round_no": 2,
+            "supplement_total": 3,
+            "supplements": [
+              {
+                "author": "",
+                "content": "合成补答：第二轮针对提问本身的补答文本。",
+                "content_length": 20,
+                "created_at": "",
+                "follow_up_index": 0,
+                "follow_up_scope": "提问",
+                "question_id": "Q-03",
+                "supplement_id": "SUP-R2-01"
+              },
+              {
+                "author": "",
+                "content": "合成补答：第二轮针对追问的补答文本。",
+                "content_length": 18,
+                "created_at": "",
+                "follow_up_index": 1,
+                "follow_up_scope": "追问1",
+                "question_id": "Q-03",
+                "supplement_id": "SUP-R2-02"
+              },
+              {
+                "author": "",
+                "content": "合成补答：第二轮针对另一种问法的补答文本。",
+                "content_length": 21,
+                "created_at": "",
+                "follow_up_index": 0,
+                "follow_up_scope": "提问",
+                "question_id": "Q-02R",
+                "supplement_id": "SUP-R2-03"
+              }
+            ],
+            "timing_total": 4,
+            "timings": [
+              {
+                "minutes": 1.0,
+                "slide_id": "S01"
+              },
+              {
+                "minutes": 1.5,
+                "slide_id": "S02"
+              },
+              {
+                "minutes": 1.2,
+                "slide_id": "S03"
+              },
+              {
+                "minutes": 0.8,
+                "slide_id": "S04"
+              }
+            ]
+          }
+        ],
+        "signoff": {
+          "note": "合成签署记录：仅用于验证记录路径。",
+          "signed_at": "2026-11-16T15:00:00+00:00",
+          "signed_by": "Synthetic Candidate",
+          "status": "confirmed"
+        },
+        "slides": [
+          {
+            "index": 1,
+            "script_text": "",
+            "script_words": 120,
+            "section": "question",
+            "slide_id": "S01",
+            "source": "",
+            "title": "Synthetic scope page"
+          },
+          {
+            "index": 2,
+            "script_text": "",
+            "script_words": 180,
+            "section": "method",
+            "slide_id": "S02",
+            "source": "",
+            "title": "Synthetic method page"
+          },
+          {
+            "index": 3,
+            "script_text": "",
+            "script_words": 150,
+            "section": "contribution",
+            "slide_id": "S03",
+            "source": "",
+            "title": "Synthetic evidence page"
+          },
+          {
+            "index": 4,
+            "script_text": "",
+            "script_words": 90,
+            "section": "limitation",
+            "slide_id": "S04",
+            "source": "",
+            "title": "Synthetic boundary page"
+          }
+        ],
+        "slug": "mock_defense",
+        "spec_acceptance": "两轮完整计时；被问住问题 100% 有补答或预案",
+        "spec_duty": "2 次模拟答辩，记录被问住的问题并补答案",
+        "spec_inputs": "098 + 091 QA 库",
+        "spec_outputs": "模拟答辩记录 + 补答",
+        "step": 99,
+        "timing_relative_tolerance": 0.15,
+        "timing_tolerance_minutes": 1.0,
+        "timings": [
+          {
+            "cumulative_estimated_minutes": 1.0,
+            "cumulative_recorded_minutes": 1.1,
+            "deviation_minutes": 0.1,
+            "deviation_ratio": 0.1,
+            "estimated_minutes": 1.0,
+            "recorded_minutes": 1.1,
+            "round_no": 1,
+            "script_words": 120,
+            "slide_id": "S01",
+            "slide_index": 1,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 2.5,
+            "cumulative_recorded_minutes": 2.7,
+            "deviation_minutes": 0.1,
+            "deviation_ratio": 0.066667,
+            "estimated_minutes": 1.5,
+            "recorded_minutes": 1.6,
+            "round_no": 1,
+            "script_words": 180,
+            "slide_id": "S02",
+            "slide_index": 2,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 3.75,
+            "cumulative_recorded_minutes": 4.0,
+            "deviation_minutes": 0.05,
+            "deviation_ratio": 0.04,
+            "estimated_minutes": 1.25,
+            "recorded_minutes": 1.3,
+            "round_no": 1,
+            "script_words": 150,
+            "slide_id": "S03",
+            "slide_index": 3,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 4.5,
+            "cumulative_recorded_minutes": 4.8,
+            "deviation_minutes": 0.05,
+            "deviation_ratio": 0.066667,
+            "estimated_minutes": 0.75,
+            "recorded_minutes": 0.8,
+            "round_no": 1,
+            "script_words": 90,
+            "slide_id": "S04",
+            "slide_index": 4,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 1.0,
+            "cumulative_recorded_minutes": 1.0,
+            "deviation_minutes": 0.0,
+            "deviation_ratio": 0.0,
+            "estimated_minutes": 1.0,
+            "recorded_minutes": 1.0,
+            "round_no": 2,
+            "script_words": 120,
+            "slide_id": "S01",
+            "slide_index": 1,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 2.5,
+            "cumulative_recorded_minutes": 2.5,
+            "deviation_minutes": 0.0,
+            "deviation_ratio": 0.0,
+            "estimated_minutes": 1.5,
+            "recorded_minutes": 1.5,
+            "round_no": 2,
+            "script_words": 180,
+            "slide_id": "S02",
+            "slide_index": 2,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 3.75,
+            "cumulative_recorded_minutes": 3.7,
+            "deviation_minutes": -0.05,
+            "deviation_ratio": -0.04,
+            "estimated_minutes": 1.25,
+            "recorded_minutes": 1.2,
+            "round_no": 2,
+            "script_words": 150,
+            "slide_id": "S03",
+            "slide_index": 3,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          },
+          {
+            "cumulative_estimated_minutes": 4.5,
+            "cumulative_recorded_minutes": 4.5,
+            "deviation_minutes": 0.05,
+            "deviation_ratio": 0.066667,
+            "estimated_minutes": 0.75,
+            "recorded_minutes": 0.8,
+            "round_no": 2,
+            "script_words": 90,
+            "slide_id": "S04",
+            "slide_index": 4,
+            "within_tolerance": true,
+            "words_per_minute": 120
+          }
+        ],
+        "upstream": {
+          "cross_check": {
+            "detail": "上游 098 不可用，未做页数对照（不据此判定缺失）",
+            "local_qa_total": 6,
+            "local_slide_total": 4,
+            "plan_agreement_ratio": 0.0,
+            "plan_agreement_total": 0,
+            "qa_available": false,
+            "qa_question_total": 0,
+            "shared_question_ids": [],
+            "shared_question_total": 0,
+            "slide_count_matches": false,
+            "slides_available": false,
+            "slides_page_total": 0
+          },
+          "upstream_091": {
+            "available": false,
+            "reason": "y"
+          },
+          "upstream_098": {
+            "available": false,
+            "reason": "x"
+          }
+        },
+        "words_per_minute": 120
+      },
+      "name": "bundle_bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "预案 1、补答 5",
+      "expected": "预案 1、补答 5",
+      "name": "bundle_closure_mode_distribution",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "comparison_row_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "comparison_improved_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "comparison_persisted_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "comparison_regressed_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "comparison_only_first_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "comparison_only_second_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "comparison_by_text_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "comparison_by_id_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "comparison_unchanged_total",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "comparison_improvement_rate",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "comparison_comparable_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "comparison_text_match_similarity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q-02R"
+      ],
+      "expected": [
+        "Q-02R"
+      ],
+      "name": "comparison_text_match_pairs_q02",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_single_round_code",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_single_round_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_missing_timing_code",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "branch_missing_timing_metric",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_missing_timing_complete",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_missing_timing_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_missing_timing_subject",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_duplicate_timing_code",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_duplicate_timing_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_total_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_total_mismatch_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unclosed_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unclosed_followup_code",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "branch_unclosed_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unclosed_closure_ratio_below_one",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_unclosed_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_followup_unclosed_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_followup_unclosed_count",
+      "passed": true
+    },
+    {
+      "actual": "follow_up",
+      "expected": "follow_up",
+      "name": "branch_followup_obligation_kind",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_incomplete_plan_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_incomplete_plan_unclosed",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_incomplete_plan_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unknown_verdict_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unknown_verdict_treated_as_stumped",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unknown_question_id_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_unknown_question_id_unclosed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_dangling_supplement_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_upstream_plan_closes_obligation",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "branch_upstream_plan_round",
+      "passed": true
+    },
+    {
+      "actual": "Q-02R",
+      "expected": "Q-02R",
+      "name": "branch_upstream_plan_question",
+      "passed": true
+    },
+    {
+      "actual": "upstream_091",
+      "expected": "upstream_091",
+      "name": "branch_upstream_plan_source",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_script_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_empty_script_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_qa_time_exceeds_code",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "branch_partial_match_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "branch_partial_only_first",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "branch_partial_only_second",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_partial_comparable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_two_round_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_closure_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_comparison_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_human_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_scope_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_free_of_unfilled_markers",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "markdown_round_heading_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_question_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_supplement_ids",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "timing_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timing_rows_within_tolerance",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "name": "timing_rows_round_coverage",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "closure_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_rows_all_closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "plan",
+        "supplement"
+      ],
+      "expected": [
+        "plan",
+        "supplement"
+      ],
+      "name": "closure_rows_have_two_modes",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "comparison_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "comparison_rows_have_transitions",
+      "passed": true
+    },
+    {
+      "actual": "ready_for_final_defense",
+      "expected": "ready_for_final_defense",
+      "name": "json_payload_state",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "json_payload_unclosed_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "json_payload_counts_round_total",
+      "passed": true
+    },
+    {
+      "actual": 99,
+      "expected": 99,
+      "name": "json_payload_has_spec",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_payload_requires_human",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "verification_payload_closure_ratio",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 202,
+  "slug": "mock_defense",
+  "step": 99,
+  "total": 202
+}

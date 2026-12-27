@@ -1,0 +1,57 @@
+{
+  "canonical_lines": [
+    "R-BASE-ALL|v1|true|identity|chirality_pair|orientation_deg|catechol_molpct|lap_shear_kpa|interface_energy_jm2|substrate_ra_um|cure_temp_c|ambient_humidity_pct|dry_film_um|040_structuring_script/outputs/040_structured/records.jsonl|{}",
+    "R-FILL-CHIRAL|v2|field == 'chirality_pair' AND is_blank(value)|set_default|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{\"value\": \"rac\"}",
+    "R-FILL-LAPSHEAR|v2|field == 'lap_shear_kpa' AND is_blank(value)|set_default|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{\"value\": 124.3}"
+  ],
+  "rule_count": 3,
+  "rules": [
+    {
+      "action": "identity",
+      "applies_to": [
+        "chirality_pair",
+        "orientation_deg",
+        "catechol_molpct",
+        "lap_shear_kpa",
+        "interface_energy_jm2",
+        "substrate_ra_um",
+        "cure_temp_c",
+        "ambient_humidity_pct",
+        "dry_film_um"
+      ],
+      "condition": "true",
+      "evidence_ref": "040_structuring_script/outputs/040_structured/records.jsonl",
+      "params": {},
+      "rule_id": "R-BASE-ALL",
+      "version": "v1"
+    },
+    {
+      "action": "set_default",
+      "applies_to": [
+        "chirality_pair"
+      ],
+      "condition": "field == 'chirality_pair' AND is_blank(value)",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01",
+      "params": {
+        "value": "rac"
+      },
+      "rule_id": "R-FILL-CHIRAL",
+      "version": "v2"
+    },
+    {
+      "action": "set_default",
+      "applies_to": [
+        "lap_shear_kpa"
+      ],
+      "condition": "field == 'lap_shear_kpa' AND is_blank(value)",
+      "evidence_ref": "041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02",
+      "params": {
+        "value": 124.3
+      },
+      "rule_id": "R-FILL-LAPSHEAR",
+      "version": "v2"
+    }
+  ],
+  "version": "v2",
+  "version_fingerprint": "374b22b85bc97dc6caf6f02433a6c3b79e87f160c5e020357b56ff112c570be3"
+}

@@ -1,0 +1,2382 @@
+{
+  "cases": [
+    {
+      "actual": "feasibility_assessment",
+      "expected": "feasibility_assessment",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "008_feasibility.md",
+      "expected": "008_feasibility.md",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "project_root_contains_module",
+      "passed": true
+    },
+    {
+      "actual": "gpu_hours",
+      "expected": "gpu_hours",
+      "name": "normalize_key_basic",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_whitespace_folds",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_same",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clamp_upper",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "clamp_lower",
+      "passed": true
+    },
+    {
+      "actual": 0.42,
+      "expected": 0.42,
+      "name": "clamp_middle",
+      "passed": true
+    },
+    {
+      "actual": 9.0,
+      "expected": 9.0,
+      "name": "safe_div_zero",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "safe_div_normal",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "bench_high_half",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bench_high_cap",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "bench_low_half",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bench_low_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bench_bad_benchmark",
+      "passed": true
+    },
+    {
+      "actual": 0.65,
+      "expected": 0.65,
+      "name": "piecewise_mid",
+      "passed": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "piecewise_left_clamp",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "piecewise_right_clamp",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "piecewise_bad_breakpoints",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "logistic_midpoint",
+      "passed": true
+    },
+    {
+      "actual": 0.9820137900379085,
+      "expected": 0.9820137900379085,
+      "name": "logistic_high",
+      "passed": true
+    },
+    {
+      "actual": 1.8,
+      "expected": 1.8,
+      "name": "weighted_mean_basic",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "weighted_mean_normalizes",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "weighted_geometric_mean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_weights_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_weights_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_weights_negative",
+      "passed": true
+    },
+    {
+      "actual": "above_high_reference",
+      "expected": "above_high_reference",
+      "name": "classify_feasibility_high",
+      "passed": true
+    },
+    {
+      "actual": "between_references",
+      "expected": "between_references",
+      "name": "classify_feasibility_mid",
+      "passed": true
+    },
+    {
+      "actual": "below_medium_reference",
+      "expected": "below_medium_reference",
+      "name": "classify_feasibility_low",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "risk_score_basic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "risk_score_domain",
+      "passed": true
+    },
+    {
+      "actual": "low",
+      "expected": "low",
+      "name": "risk_level_low",
+      "passed": true
+    },
+    {
+      "actual": "medium",
+      "expected": "medium",
+      "name": "risk_level_medium",
+      "passed": true
+    },
+    {
+      "actual": "high",
+      "expected": "high",
+      "name": "risk_level_high",
+      "passed": true
+    },
+    {
+      "actual": "critical",
+      "expected": "critical",
+      "name": "risk_level_critical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "gini_uniform",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "gini_concentrated",
+      "passed": true
+    },
+    {
+      "actual": 25,
+      "expected": 25,
+      "name": "matrix_cell_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "matrix_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "matrix_cell_sum",
+      "passed": true
+    },
+    {
+      "actual": 25,
+      "expected": 25,
+      "name": "matrix_max_product",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        2,
+        4
+      ],
+      "expected": [
+        2,
+        2,
+        4
+      ],
+      "name": "apply_mitigation_residual",
+      "passed": true
+    },
+    {
+      "actual": [
+        "E01",
+        "E03",
+        "E09"
+      ],
+      "expected": [
+        "E01",
+        "E03",
+        "E09"
+      ],
+      "name": "ethics_fired_ids",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "ethics_fired_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ethics_no_false_animal",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "checklist_count_matches_fired",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "checklist_status_domain",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "checklist_recorded_one",
+      "passed": true
+    },
+    {
+      "actual": 10.0,
+      "expected": 10.0,
+      "name": "fractional_bound_single",
+      "passed": true
+    },
+    {
+      "actual": 10.0,
+      "expected": 10.0,
+      "name": "exact_value_single",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A"
+      ],
+      "expected": [
+        "A"
+      ],
+      "name": "exact_selected_single",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "greedy_le_exact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_feasible_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_feasible_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "exact_ge_greedy_multi",
+      "passed": true
+    },
+    {
+      "actual": {
+        "benchmark": 10.0,
+        "breakpoints": [],
+        "higher_is_better": true,
+        "key": "k",
+        "label": "K",
+        "method": "benchmark",
+        "midpoint": 0.0,
+        "normalized": 0.5,
+        "piecewise_scores": [],
+        "raw_value": 5.0,
+        "steepness": 1.0,
+        "weight": 0.5
+      },
+      "expected": {
+        "benchmark": 10.0,
+        "breakpoints": [],
+        "higher_is_better": true,
+        "key": "k",
+        "label": "K",
+        "method": "benchmark",
+        "midpoint": 0.0,
+        "normalized": 0.5,
+        "piecewise_scores": [],
+        "raw_value": 5.0,
+        "steepness": 1.0,
+        "weight": 0.5
+      },
+      "name": "indicator_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dimension": "data",
+        "indicators": [
+          {
+            "benchmark": 10.0,
+            "breakpoints": [],
+            "higher_is_better": true,
+            "key": "k",
+            "label": "K",
+            "method": "benchmark",
+            "midpoint": 0.0,
+            "normalized": 0.5,
+            "piecewise_scores": [],
+            "raw_value": 5.0,
+            "steepness": 1.0,
+            "weight": 0.5
+          }
+        ],
+        "verdict": "between_references",
+        "weight": 0.3,
+        "weighted_score": 0.5
+      },
+      "expected": {
+        "dimension": "data",
+        "indicators": [
+          {
+            "benchmark": 10.0,
+            "breakpoints": [],
+            "higher_is_better": true,
+            "key": "k",
+            "label": "K",
+            "method": "benchmark",
+            "midpoint": 0.0,
+            "normalized": 0.5,
+            "piecewise_scores": [],
+            "raw_value": 5.0,
+            "steepness": 1.0,
+            "weight": 0.5
+          }
+        ],
+        "verdict": "between_references",
+        "weight": 0.3,
+        "weighted_score": 0.5
+      },
+      "name": "dimension_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternative_ids": [],
+        "description": "",
+        "dimension": "data",
+        "impact": 2,
+        "level": "low",
+        "likelihood": 2,
+        "risk_id": "R1",
+        "score": 4
+      },
+      "expected": {
+        "alternative_ids": [],
+        "description": "",
+        "dimension": "data",
+        "impact": 2,
+        "level": "low",
+        "likelihood": 2,
+        "risk_id": "R1",
+        "score": 4
+      },
+      "name": "risk_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternative_id": "AL1",
+        "closes": true,
+        "description": "d",
+        "impact_reduction": 0.5,
+        "likelihood_reduction": 0.5,
+        "note": "n",
+        "residual_impact": 2,
+        "residual_likelihood": 2,
+        "residual_score": 4,
+        "risk_id": "R2"
+      },
+      "expected": {
+        "alternative_id": "AL1",
+        "closes": true,
+        "description": "d",
+        "impact_reduction": 0.5,
+        "likelihood_reduction": 0.5,
+        "note": "n",
+        "residual_impact": 2,
+        "residual_likelihood": 2,
+        "residual_score": 4,
+        "risk_id": "R2"
+      },
+      "name": "alternative_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_flags": [],
+        "any_flags": [
+          "involves_human_subjects",
+          "human_participants",
+          "patient_data"
+        ],
+        "checklist_spec": [
+          {
+            "evidence_expected": "irb_approval_ref",
+            "item_id": "C01-IRB",
+            "mandatory": true,
+            "requirement": "伦理审查委员会审批编号"
+          },
+          {
+            "evidence_expected": "consent_form_ref",
+            "item_id": "C01-CONSENT",
+            "mandatory": true,
+            "requirement": "知情同意书模板与签署记录"
+          },
+          {
+            "evidence_expected": "withdrawal_sop_ref",
+            "item_id": "C01-WITHDRAW",
+            "mandatory": true,
+            "requirement": "受试退出与数据删除流程"
+          },
+          {
+            "evidence_expected": "deid_note_ref",
+            "item_id": "C01-DEID",
+            "mandatory": false,
+            "requirement": "去标识化处理说明"
+          }
+        ],
+        "fired": true,
+        "label": "人类受试者",
+        "matched_flags": [
+          "involves_human_subjects"
+        ],
+        "trigger_id": "E01"
+      },
+      "expected": {
+        "all_flags": [],
+        "any_flags": [
+          "involves_human_subjects",
+          "human_participants",
+          "patient_data"
+        ],
+        "checklist_spec": [
+          {
+            "evidence_expected": "irb_approval_ref",
+            "item_id": "C01-IRB",
+            "mandatory": true,
+            "requirement": "伦理审查委员会审批编号"
+          },
+          {
+            "evidence_expected": "consent_form_ref",
+            "item_id": "C01-CONSENT",
+            "mandatory": true,
+            "requirement": "知情同意书模板与签署记录"
+          },
+          {
+            "evidence_expected": "withdrawal_sop_ref",
+            "item_id": "C01-WITHDRAW",
+            "mandatory": true,
+            "requirement": "受试退出与数据删除流程"
+          },
+          {
+            "evidence_expected": "deid_note_ref",
+            "item_id": "C01-DEID",
+            "mandatory": false,
+            "requirement": "去标识化处理说明"
+          }
+        ],
+        "fired": true,
+        "label": "人类受试者",
+        "matched_flags": [
+          "involves_human_subjects"
+        ],
+        "trigger_id": "E01"
+      },
+      "name": "trigger_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "evidence_expected": "irb_approval_ref",
+        "evidence_ref": "irb/1",
+        "item_id": "C01-IRB",
+        "mandatory": true,
+        "requirement": "伦理审查委员会审批编号",
+        "status": "evidence_recorded",
+        "trigger_id": "E01"
+      },
+      "expected": {
+        "evidence_expected": "irb_approval_ref",
+        "evidence_ref": "irb/1",
+        "item_id": "C01-IRB",
+        "mandatory": true,
+        "requirement": "伦理审查委员会审批编号",
+        "status": "evidence_recorded",
+        "trigger_id": "E01"
+      },
+      "name": "compliance_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "consumption": {
+          "r": 5.0
+        },
+        "label": "A",
+        "task_id": "A",
+        "value": 10.0
+      },
+      "expected": {
+        "consumption": {
+          "r": 5.0
+        },
+        "label": "A",
+        "task_id": "A",
+        "value": 10.0
+      },
+      "name": "task_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "capacities": {
+          "r": 5.0
+        },
+        "consumption": {
+          "r": 5.0
+        },
+        "feasible": true,
+        "gap": 0.0,
+        "method": "exact_subset_enumeration",
+        "selected_ids": [
+          "A"
+        ],
+        "task_count": 1,
+        "total_value": 10.0,
+        "upper_bound": 10.0
+      },
+      "expected": {
+        "capacities": {
+          "r": 5.0
+        },
+        "consumption": {
+          "r": 5.0
+        },
+        "feasible": true,
+        "gap": 0.0,
+        "method": "exact_subset_enumeration",
+        "selected_ids": [
+          "A"
+        ],
+        "task_count": 1,
+        "total_value": 10.0,
+        "upper_bound": 10.0
+      },
+      "name": "solution_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternative_ids": [
+          "AL1"
+        ],
+        "best_residual_score": 4,
+        "closed": true,
+        "level": "critical",
+        "original_score": 25,
+        "risk_id": "R2"
+      },
+      "expected": {
+        "alternative_ids": [
+          "AL1"
+        ],
+        "best_residual_score": 4,
+        "closed": true,
+        "level": "critical",
+        "original_score": 25,
+        "risk_id": "R2"
+      },
+      "name": "closure_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_closes_high_risk",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "e2e_dimension_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_overall_in_range",
+      "passed": true
+    },
+    {
+      "actual": 0.59,
+      "expected": 0.59,
+      "name": "e2e_weighted_recompute",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_high_risk_closed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_trigger_fired",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_checklist_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_exact_feasible",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "e2e_exact_le_bound",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "e2e_sensitivity_records",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "alternative_id": "AL1",
+            "closes": true,
+            "description": "a1",
+            "impact_reduction": 0.5,
+            "likelihood_reduction": 0.6,
+            "note": "",
+            "residual_impact": 2,
+            "residual_likelihood": 2,
+            "residual_score": 4,
+            "risk_id": "RK1"
+          }
+        ],
+        "capacities": {
+          "r": 5.0
+        },
+        "closures": [
+          {
+            "alternative_ids": [
+              "AL1"
+            ],
+            "best_residual_score": 4,
+            "closed": true,
+            "level": "critical",
+            "original_score": 16,
+            "risk_id": "RK1"
+          }
+        ],
+        "compliance_items": [
+          {
+            "evidence_expected": "irb_approval_ref",
+            "evidence_ref": "irb/e2e",
+            "item_id": "C01-IRB",
+            "mandatory": true,
+            "requirement": "伦理审查委员会审批编号",
+            "status": "evidence_recorded",
+            "trigger_id": "E01"
+          },
+          {
+            "evidence_expected": "consent_form_ref",
+            "evidence_ref": "",
+            "item_id": "C01-CONSENT",
+            "mandatory": true,
+            "requirement": "知情同意书模板与签署记录",
+            "status": "pending",
+            "trigger_id": "E01"
+          },
+          {
+            "evidence_expected": "withdrawal_sop_ref",
+            "evidence_ref": "",
+            "item_id": "C01-WITHDRAW",
+            "mandatory": true,
+            "requirement": "受试退出与数据删除流程",
+            "status": "pending",
+            "trigger_id": "E01"
+          },
+          {
+            "evidence_expected": "deid_note_ref",
+            "evidence_ref": "",
+            "item_id": "C01-DEID",
+            "mandatory": false,
+            "requirement": "去标识化处理说明",
+            "status": "pending",
+            "trigger_id": "E01"
+          }
+        ],
+        "config": {
+          "max_exact_items": 20,
+          "risk_thresholds": {
+            "critical": 15,
+            "high": 10,
+            "medium": 6
+          },
+          "score_thresholds": {
+            "high": 0.75,
+            "medium": 0.55
+          },
+          "sensitivity_delta": 0.05,
+          "weight_tolerance": 1e-06
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "dimension_order": [
+          "data",
+          "compute",
+          "time",
+          "ethics"
+        ],
+        "dimension_scores": [
+          {
+            "dimension": "data",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "a",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.5,
+                "piecewise_scores": [],
+                "raw_value": 5.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "below_medium_reference",
+            "weight": 0.4,
+            "weighted_score": 0.5
+          },
+          {
+            "dimension": "compute",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "b",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.8,
+                "piecewise_scores": [],
+                "raw_value": 8.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "above_high_reference",
+            "weight": 0.3,
+            "weighted_score": 0.8
+          },
+          {
+            "dimension": "time",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "c",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.5,
+                "piecewise_scores": [],
+                "raw_value": 5.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "below_medium_reference",
+            "weight": 0.2,
+            "weighted_score": 0.5
+          },
+          {
+            "dimension": "ethics",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "d",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.5,
+                "piecewise_scores": [],
+                "raw_value": 5.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "below_medium_reference",
+            "weight": 0.1,
+            "weighted_score": 0.5
+          }
+        ],
+        "ethics_flags": {
+          "involves_human_subjects": true
+        },
+        "ethics_triggers": [
+          {
+            "all_flags": [],
+            "any_flags": [
+              "involves_human_subjects",
+              "human_participants",
+              "patient_data"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "irb_approval_ref",
+                "item_id": "C01-IRB",
+                "mandatory": true,
+                "requirement": "伦理审查委员会审批编号"
+              },
+              {
+                "evidence_expected": "consent_form_ref",
+                "item_id": "C01-CONSENT",
+                "mandatory": true,
+                "requirement": "知情同意书模板与签署记录"
+              },
+              {
+                "evidence_expected": "withdrawal_sop_ref",
+                "item_id": "C01-WITHDRAW",
+                "mandatory": true,
+                "requirement": "受试退出与数据删除流程"
+              },
+              {
+                "evidence_expected": "deid_note_ref",
+                "item_id": "C01-DEID",
+                "mandatory": false,
+                "requirement": "去标识化处理说明"
+              }
+            ],
+            "fired": true,
+            "label": "人类受试者",
+            "matched_flags": [
+              "involves_human_subjects"
+            ],
+            "trigger_id": "E01"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "involves_animals",
+              "animal_model"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "iacuc_ref",
+                "item_id": "C02-IACUC",
+                "mandatory": true,
+                "requirement": "实验动物伦理委员会审批"
+              },
+              {
+                "evidence_expected": "three_r_ref",
+                "item_id": "C02-3R",
+                "mandatory": true,
+                "requirement": "3R 原则落实说明"
+              },
+              {
+                "evidence_expected": "welfare_ref",
+                "item_id": "C02-WELFARE",
+                "mandatory": false,
+                "requirement": "动物福利与终点 humane 说明"
+              }
+            ],
+            "fired": false,
+            "label": "动物实验",
+            "matched_flags": [],
+            "trigger_id": "E02"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "sensitive_personal_data",
+              "pii",
+              "phi"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "minimization_ref",
+                "item_id": "C03-MINIMIZE",
+                "mandatory": true,
+                "requirement": "数据最小化与目的限定说明"
+              },
+              {
+                "evidence_expected": "encryption_ref",
+                "item_id": "C03-ENCRYPT",
+                "mandatory": true,
+                "requirement": "静态与传输加密配置"
+              },
+              {
+                "evidence_expected": "access_ref",
+                "item_id": "C03-ACCESS",
+                "mandatory": true,
+                "requirement": "访问控制矩阵与权限审计"
+              },
+              {
+                "evidence_expected": "retention_ref",
+                "item_id": "C03-RETENTION",
+                "mandatory": false,
+                "requirement": "数据留存与销毁策略"
+              }
+            ],
+            "fired": false,
+            "label": "敏感个人数据",
+            "matched_flags": [],
+            "trigger_id": "E03"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "health_data",
+              "medical_records"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "legal_basis_ref",
+                "item_id": "C04-LEGALBASIS",
+                "mandatory": true,
+                "requirement": "敏感健康数据处理的法律依据"
+              },
+              {
+                "evidence_expected": "segregation_ref",
+                "item_id": "C04-SEGREGATE",
+                "mandatory": true,
+                "requirement": "健康数据隔离存储方案"
+              },
+              {
+                "evidence_expected": "breach_ref",
+                "item_id": "C04-BREACH",
+                "mandatory": false,
+                "requirement": "数据泄露应急响应预案"
+              }
+            ],
+            "fired": false,
+            "label": "健康医疗数据",
+            "matched_flags": [],
+            "trigger_id": "E04"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "minors",
+              "vulnerable_group"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "guardian_ref",
+                "item_id": "C05-GUARDIAN",
+                "mandatory": true,
+                "requirement": "监护人同意与本人 assent 记录"
+              },
+              {
+                "evidence_expected": "protection_ref",
+                "item_id": "C05-PROTECT",
+                "mandatory": true,
+                "requirement": "额外保护措施说明"
+              }
+            ],
+            "fired": false,
+            "label": "未成年人或弱势群体",
+            "matched_flags": [],
+            "trigger_id": "E05"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "genetic_data",
+              "biometric_data"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "special_category_ref",
+                "item_id": "C06-SPECIAL",
+                "mandatory": true,
+                "requirement": "特殊类别数据专项评估"
+              },
+              {
+                "evidence_expected": "no_reid_ref",
+                "item_id": "C06-NOREID",
+                "mandatory": true,
+                "requirement": "禁止再识别承诺与控制"
+              }
+            ],
+            "fired": false,
+            "label": "遗传或生物识别数据",
+            "matched_flags": [],
+            "trigger_id": "E06"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "cross_border_transfer",
+              "third_country_transfer"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "tia_ref",
+                "item_id": "C07-TIA",
+                "mandatory": true,
+                "requirement": "传输影响评估（TIA）"
+              },
+              {
+                "evidence_expected": "localization_ref",
+                "item_id": "C07-LOCAL",
+                "mandatory": true,
+                "requirement": "数据本地化或等效保护方案"
+              },
+              {
+                "evidence_expected": "contract_ref",
+                "item_id": "C07-CONTRACT",
+                "mandatory": false,
+                "requirement": "标准合同条款或约束性公司规则"
+              }
+            ],
+            "fired": false,
+            "label": "跨境数据传输",
+            "matched_flags": [],
+            "trigger_id": "E07"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "secondary_use",
+              "consent_waiver"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "scope_ref",
+                "item_id": "C08-SCOPE",
+                "mandatory": true,
+                "requirement": "原始同意范围与再利用相容性核验"
+              },
+              {
+                "evidence_expected": "waiver_ref",
+                "item_id": "C08-WAIVER",
+                "mandatory": true,
+                "requirement": "同意豁免审批与记录"
+              }
+            ],
+            "fired": false,
+            "label": "二次利用或同意豁免",
+            "matched_flags": [],
+            "trigger_id": "E08"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "privacy_sensitive",
+              "public_release"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "privacy_notice_ref",
+                "item_id": "C09-NOTICE",
+                "mandatory": true,
+                "requirement": "隐私告知与主体权利响应渠道"
+              },
+              {
+                "evidence_expected": "dpia_ref",
+                "item_id": "C09-DPIA",
+                "mandatory": true,
+                "requirement": "数据保护影响评估（DPIA）"
+              },
+              {
+                "evidence_expected": "audit_ref",
+                "item_id": "C09-AUDIT",
+                "mandatory": false,
+                "requirement": "处理活动记录与定期审计"
+              }
+            ],
+            "fired": false,
+            "label": "隐私影响",
+            "matched_flags": [],
+            "trigger_id": "E09"
+          }
+        ],
+        "exact_solution": {
+          "capacities": {
+            "r": 5.0
+          },
+          "consumption": {
+            "r": 5.0
+          },
+          "feasible": true,
+          "gap": 0.0,
+          "method": "exact_subset_enumeration",
+          "selected_ids": [
+            "A"
+          ],
+          "task_count": 1,
+          "total_value": 10.0,
+          "upper_bound": 10.0
+        },
+        "greedy_solution": {
+          "capacities": {
+            "r": 5.0
+          },
+          "consumption": {
+            "r": 5.0
+          },
+          "feasible": true,
+          "gap": 0.0,
+          "method": "greedy_ratio",
+          "selected_ids": [
+            "A"
+          ],
+          "task_count": 1,
+          "total_value": 10.0,
+          "upper_bound": 10.0
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "overall_score": 0.59,
+        "overall_verdict": "between_references",
+        "project_title": "端到端自检",
+        "reference_date": "",
+        "resource_tasks": [
+          {
+            "consumption": {
+              "r": 5.0
+            },
+            "label": "A",
+            "task_id": "A",
+            "value": 10.0
+          },
+          {
+            "consumption": {
+              "r": 5.0
+            },
+            "label": "B",
+            "task_id": "B",
+            "value": 6.0
+          }
+        ],
+        "risk_matrix": {
+          "by_level": {
+            "critical": 1,
+            "high": 0,
+            "low": 0,
+            "medium": 0
+          },
+          "cell_count": 25,
+          "cells": [
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 1,
+              "product": 1
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 1,
+              "product": 2
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 1,
+              "product": 3
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 1,
+              "product": 4
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 1,
+              "product": 5
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 2,
+              "product": 2
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 2,
+              "product": 4
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 2,
+              "product": 6
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 2,
+              "product": 8
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 2,
+              "product": 10
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 3,
+              "product": 3
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 3,
+              "product": 6
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 3,
+              "product": 9
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 3,
+              "product": 12
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 3,
+              "product": 15
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 4,
+              "product": 4
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 4,
+              "product": 8
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 4,
+              "product": 12
+            },
+            {
+              "count": 1,
+              "impact": 4,
+              "likelihood": 4,
+              "product": 16
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 4,
+              "product": 20
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 5,
+              "product": 5
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 5,
+              "product": 10
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 5,
+              "product": 15
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 5,
+              "product": 20
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 5,
+              "product": 25
+            }
+          ],
+          "expected_product": 16.0,
+          "max_product": 16,
+          "total_risks": 1
+        },
+        "risks": [
+          {
+            "alternative_ids": [
+              "AL1"
+            ],
+            "description": "r1",
+            "dimension": "data",
+            "impact": 4,
+            "level": "critical",
+            "likelihood": 4,
+            "risk_id": "RK1",
+            "score": 16
+          }
+        ],
+        "sensitivity": {
+          "baseline_score": 0.59,
+          "baseline_verdict": "between_references",
+          "delta": 0.05,
+          "flip_count": 0,
+          "record_count": 8,
+          "records": [
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "compute",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.25,
+              "recomputed_score": 0.578947,
+              "renormalized_weight": 0.263158
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "compute",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.35,
+              "recomputed_score": 0.6,
+              "renormalized_weight": 0.333333
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "data",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.35,
+              "recomputed_score": 0.594737,
+              "renormalized_weight": 0.368421
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "data",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.45,
+              "recomputed_score": 0.585714,
+              "renormalized_weight": 0.428571
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "ethics",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.05,
+              "recomputed_score": 0.594737,
+              "renormalized_weight": 0.052632
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "ethics",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.15,
+              "recomputed_score": 0.585714,
+              "renormalized_weight": 0.142857
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "time",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.15,
+              "recomputed_score": 0.594737,
+              "renormalized_weight": 0.157895
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "time",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.25,
+              "recomputed_score": 0.585714,
+              "renormalized_weight": 0.238095
+            }
+          ]
+        },
+        "source_file": "008_input",
+        "summary": {
+          "checklist_count": 4,
+          "closed_high_risk_count": 1,
+          "dimension_count": 4,
+          "exact_value": 10.0,
+          "fired_trigger_count": 1,
+          "greedy_value": 10.0,
+          "high_risk_count": 1,
+          "indicator_count": 4,
+          "mandatory_recorded": 1,
+          "overall_score": 0.59,
+          "overall_verdict": "between_references",
+          "risk_concentration": 0.0,
+          "risk_count": 1,
+          "sensitivity_flip_count": 0,
+          "upper_bound": 10.0
+        },
+        "synthetic": false,
+        "upstream_bindings": []
+      },
+      "expected": {
+        "alternatives": [
+          {
+            "alternative_id": "AL1",
+            "closes": true,
+            "description": "a1",
+            "impact_reduction": 0.5,
+            "likelihood_reduction": 0.6,
+            "note": "",
+            "residual_impact": 2,
+            "residual_likelihood": 2,
+            "residual_score": 4,
+            "risk_id": "RK1"
+          }
+        ],
+        "capacities": {
+          "r": 5.0
+        },
+        "closures": [
+          {
+            "alternative_ids": [
+              "AL1"
+            ],
+            "best_residual_score": 4,
+            "closed": true,
+            "level": "critical",
+            "original_score": 16,
+            "risk_id": "RK1"
+          }
+        ],
+        "compliance_items": [
+          {
+            "evidence_expected": "irb_approval_ref",
+            "evidence_ref": "irb/e2e",
+            "item_id": "C01-IRB",
+            "mandatory": true,
+            "requirement": "伦理审查委员会审批编号",
+            "status": "evidence_recorded",
+            "trigger_id": "E01"
+          },
+          {
+            "evidence_expected": "consent_form_ref",
+            "evidence_ref": "",
+            "item_id": "C01-CONSENT",
+            "mandatory": true,
+            "requirement": "知情同意书模板与签署记录",
+            "status": "pending",
+            "trigger_id": "E01"
+          },
+          {
+            "evidence_expected": "withdrawal_sop_ref",
+            "evidence_ref": "",
+            "item_id": "C01-WITHDRAW",
+            "mandatory": true,
+            "requirement": "受试退出与数据删除流程",
+            "status": "pending",
+            "trigger_id": "E01"
+          },
+          {
+            "evidence_expected": "deid_note_ref",
+            "evidence_ref": "",
+            "item_id": "C01-DEID",
+            "mandatory": false,
+            "requirement": "去标识化处理说明",
+            "status": "pending",
+            "trigger_id": "E01"
+          }
+        ],
+        "config": {
+          "max_exact_items": 20,
+          "risk_thresholds": {
+            "critical": 15,
+            "high": 10,
+            "medium": 6
+          },
+          "score_thresholds": {
+            "high": 0.75,
+            "medium": 0.55
+          },
+          "sensitivity_delta": 0.05,
+          "weight_tolerance": 1e-06
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "dimension_order": [
+          "data",
+          "compute",
+          "time",
+          "ethics"
+        ],
+        "dimension_scores": [
+          {
+            "dimension": "data",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "a",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.5,
+                "piecewise_scores": [],
+                "raw_value": 5.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "below_medium_reference",
+            "weight": 0.4,
+            "weighted_score": 0.5
+          },
+          {
+            "dimension": "compute",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "b",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.8,
+                "piecewise_scores": [],
+                "raw_value": 8.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "above_high_reference",
+            "weight": 0.3,
+            "weighted_score": 0.8
+          },
+          {
+            "dimension": "time",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "c",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.5,
+                "piecewise_scores": [],
+                "raw_value": 5.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "below_medium_reference",
+            "weight": 0.2,
+            "weighted_score": 0.5
+          },
+          {
+            "dimension": "ethics",
+            "indicators": [
+              {
+                "benchmark": 10.0,
+                "breakpoints": [],
+                "higher_is_better": true,
+                "key": "d",
+                "label": "",
+                "method": "benchmark",
+                "midpoint": 0.0,
+                "normalized": 0.5,
+                "piecewise_scores": [],
+                "raw_value": 5.0,
+                "steepness": 1.0,
+                "weight": 1.0
+              }
+            ],
+            "verdict": "below_medium_reference",
+            "weight": 0.1,
+            "weighted_score": 0.5
+          }
+        ],
+        "ethics_flags": {
+          "involves_human_subjects": true
+        },
+        "ethics_triggers": [
+          {
+            "all_flags": [],
+            "any_flags": [
+              "involves_human_subjects",
+              "human_participants",
+              "patient_data"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "irb_approval_ref",
+                "item_id": "C01-IRB",
+                "mandatory": true,
+                "requirement": "伦理审查委员会审批编号"
+              },
+              {
+                "evidence_expected": "consent_form_ref",
+                "item_id": "C01-CONSENT",
+                "mandatory": true,
+                "requirement": "知情同意书模板与签署记录"
+              },
+              {
+                "evidence_expected": "withdrawal_sop_ref",
+                "item_id": "C01-WITHDRAW",
+                "mandatory": true,
+                "requirement": "受试退出与数据删除流程"
+              },
+              {
+                "evidence_expected": "deid_note_ref",
+                "item_id": "C01-DEID",
+                "mandatory": false,
+                "requirement": "去标识化处理说明"
+              }
+            ],
+            "fired": true,
+            "label": "人类受试者",
+            "matched_flags": [
+              "involves_human_subjects"
+            ],
+            "trigger_id": "E01"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "involves_animals",
+              "animal_model"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "iacuc_ref",
+                "item_id": "C02-IACUC",
+                "mandatory": true,
+                "requirement": "实验动物伦理委员会审批"
+              },
+              {
+                "evidence_expected": "three_r_ref",
+                "item_id": "C02-3R",
+                "mandatory": true,
+                "requirement": "3R 原则落实说明"
+              },
+              {
+                "evidence_expected": "welfare_ref",
+                "item_id": "C02-WELFARE",
+                "mandatory": false,
+                "requirement": "动物福利与终点 humane 说明"
+              }
+            ],
+            "fired": false,
+            "label": "动物实验",
+            "matched_flags": [],
+            "trigger_id": "E02"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "sensitive_personal_data",
+              "pii",
+              "phi"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "minimization_ref",
+                "item_id": "C03-MINIMIZE",
+                "mandatory": true,
+                "requirement": "数据最小化与目的限定说明"
+              },
+              {
+                "evidence_expected": "encryption_ref",
+                "item_id": "C03-ENCRYPT",
+                "mandatory": true,
+                "requirement": "静态与传输加密配置"
+              },
+              {
+                "evidence_expected": "access_ref",
+                "item_id": "C03-ACCESS",
+                "mandatory": true,
+                "requirement": "访问控制矩阵与权限审计"
+              },
+              {
+                "evidence_expected": "retention_ref",
+                "item_id": "C03-RETENTION",
+                "mandatory": false,
+                "requirement": "数据留存与销毁策略"
+              }
+            ],
+            "fired": false,
+            "label": "敏感个人数据",
+            "matched_flags": [],
+            "trigger_id": "E03"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "health_data",
+              "medical_records"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "legal_basis_ref",
+                "item_id": "C04-LEGALBASIS",
+                "mandatory": true,
+                "requirement": "敏感健康数据处理的法律依据"
+              },
+              {
+                "evidence_expected": "segregation_ref",
+                "item_id": "C04-SEGREGATE",
+                "mandatory": true,
+                "requirement": "健康数据隔离存储方案"
+              },
+              {
+                "evidence_expected": "breach_ref",
+                "item_id": "C04-BREACH",
+                "mandatory": false,
+                "requirement": "数据泄露应急响应预案"
+              }
+            ],
+            "fired": false,
+            "label": "健康医疗数据",
+            "matched_flags": [],
+            "trigger_id": "E04"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "minors",
+              "vulnerable_group"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "guardian_ref",
+                "item_id": "C05-GUARDIAN",
+                "mandatory": true,
+                "requirement": "监护人同意与本人 assent 记录"
+              },
+              {
+                "evidence_expected": "protection_ref",
+                "item_id": "C05-PROTECT",
+                "mandatory": true,
+                "requirement": "额外保护措施说明"
+              }
+            ],
+            "fired": false,
+            "label": "未成年人或弱势群体",
+            "matched_flags": [],
+            "trigger_id": "E05"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "genetic_data",
+              "biometric_data"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "special_category_ref",
+                "item_id": "C06-SPECIAL",
+                "mandatory": true,
+                "requirement": "特殊类别数据专项评估"
+              },
+              {
+                "evidence_expected": "no_reid_ref",
+                "item_id": "C06-NOREID",
+                "mandatory": true,
+                "requirement": "禁止再识别承诺与控制"
+              }
+            ],
+            "fired": false,
+            "label": "遗传或生物识别数据",
+            "matched_flags": [],
+            "trigger_id": "E06"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "cross_border_transfer",
+              "third_country_transfer"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "tia_ref",
+                "item_id": "C07-TIA",
+                "mandatory": true,
+                "requirement": "传输影响评估（TIA）"
+              },
+              {
+                "evidence_expected": "localization_ref",
+                "item_id": "C07-LOCAL",
+                "mandatory": true,
+                "requirement": "数据本地化或等效保护方案"
+              },
+              {
+                "evidence_expected": "contract_ref",
+                "item_id": "C07-CONTRACT",
+                "mandatory": false,
+                "requirement": "标准合同条款或约束性公司规则"
+              }
+            ],
+            "fired": false,
+            "label": "跨境数据传输",
+            "matched_flags": [],
+            "trigger_id": "E07"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "secondary_use",
+              "consent_waiver"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "scope_ref",
+                "item_id": "C08-SCOPE",
+                "mandatory": true,
+                "requirement": "原始同意范围与再利用相容性核验"
+              },
+              {
+                "evidence_expected": "waiver_ref",
+                "item_id": "C08-WAIVER",
+                "mandatory": true,
+                "requirement": "同意豁免审批与记录"
+              }
+            ],
+            "fired": false,
+            "label": "二次利用或同意豁免",
+            "matched_flags": [],
+            "trigger_id": "E08"
+          },
+          {
+            "all_flags": [],
+            "any_flags": [
+              "privacy_sensitive",
+              "public_release"
+            ],
+            "checklist_spec": [
+              {
+                "evidence_expected": "privacy_notice_ref",
+                "item_id": "C09-NOTICE",
+                "mandatory": true,
+                "requirement": "隐私告知与主体权利响应渠道"
+              },
+              {
+                "evidence_expected": "dpia_ref",
+                "item_id": "C09-DPIA",
+                "mandatory": true,
+                "requirement": "数据保护影响评估（DPIA）"
+              },
+              {
+                "evidence_expected": "audit_ref",
+                "item_id": "C09-AUDIT",
+                "mandatory": false,
+                "requirement": "处理活动记录与定期审计"
+              }
+            ],
+            "fired": false,
+            "label": "隐私影响",
+            "matched_flags": [],
+            "trigger_id": "E09"
+          }
+        ],
+        "exact_solution": {
+          "capacities": {
+            "r": 5.0
+          },
+          "consumption": {
+            "r": 5.0
+          },
+          "feasible": true,
+          "gap": 0.0,
+          "method": "exact_subset_enumeration",
+          "selected_ids": [
+            "A"
+          ],
+          "task_count": 1,
+          "total_value": 10.0,
+          "upper_bound": 10.0
+        },
+        "greedy_solution": {
+          "capacities": {
+            "r": 5.0
+          },
+          "consumption": {
+            "r": 5.0
+          },
+          "feasible": true,
+          "gap": 0.0,
+          "method": "greedy_ratio",
+          "selected_ids": [
+            "A"
+          ],
+          "task_count": 1,
+          "total_value": 10.0,
+          "upper_bound": 10.0
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "overall_score": 0.59,
+        "overall_verdict": "between_references",
+        "project_title": "端到端自检",
+        "reference_date": "",
+        "resource_tasks": [
+          {
+            "consumption": {
+              "r": 5.0
+            },
+            "label": "A",
+            "task_id": "A",
+            "value": 10.0
+          },
+          {
+            "consumption": {
+              "r": 5.0
+            },
+            "label": "B",
+            "task_id": "B",
+            "value": 6.0
+          }
+        ],
+        "risk_matrix": {
+          "by_level": {
+            "critical": 1,
+            "high": 0,
+            "low": 0,
+            "medium": 0
+          },
+          "cell_count": 25,
+          "cells": [
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 1,
+              "product": 1
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 1,
+              "product": 2
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 1,
+              "product": 3
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 1,
+              "product": 4
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 1,
+              "product": 5
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 2,
+              "product": 2
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 2,
+              "product": 4
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 2,
+              "product": 6
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 2,
+              "product": 8
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 2,
+              "product": 10
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 3,
+              "product": 3
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 3,
+              "product": 6
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 3,
+              "product": 9
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 3,
+              "product": 12
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 3,
+              "product": 15
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 4,
+              "product": 4
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 4,
+              "product": 8
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 4,
+              "product": 12
+            },
+            {
+              "count": 1,
+              "impact": 4,
+              "likelihood": 4,
+              "product": 16
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 4,
+              "product": 20
+            },
+            {
+              "count": 0,
+              "impact": 1,
+              "likelihood": 5,
+              "product": 5
+            },
+            {
+              "count": 0,
+              "impact": 2,
+              "likelihood": 5,
+              "product": 10
+            },
+            {
+              "count": 0,
+              "impact": 3,
+              "likelihood": 5,
+              "product": 15
+            },
+            {
+              "count": 0,
+              "impact": 4,
+              "likelihood": 5,
+              "product": 20
+            },
+            {
+              "count": 0,
+              "impact": 5,
+              "likelihood": 5,
+              "product": 25
+            }
+          ],
+          "expected_product": 16.0,
+          "max_product": 16,
+          "total_risks": 1
+        },
+        "risks": [
+          {
+            "alternative_ids": [
+              "AL1"
+            ],
+            "description": "r1",
+            "dimension": "data",
+            "impact": 4,
+            "level": "critical",
+            "likelihood": 4,
+            "risk_id": "RK1",
+            "score": 16
+          }
+        ],
+        "sensitivity": {
+          "baseline_score": 0.59,
+          "baseline_verdict": "between_references",
+          "delta": 0.05,
+          "flip_count": 0,
+          "record_count": 8,
+          "records": [
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "compute",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.25,
+              "recomputed_score": 0.578947,
+              "renormalized_weight": 0.263158
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "compute",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.35,
+              "recomputed_score": 0.6,
+              "renormalized_weight": 0.333333
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "data",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.35,
+              "recomputed_score": 0.594737,
+              "renormalized_weight": 0.368421
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "data",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.45,
+              "recomputed_score": 0.585714,
+              "renormalized_weight": 0.428571
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "ethics",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.05,
+              "recomputed_score": 0.594737,
+              "renormalized_weight": 0.052632
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "ethics",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.15,
+              "recomputed_score": 0.585714,
+              "renormalized_weight": 0.142857
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "time",
+              "direction": "minus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.15,
+              "recomputed_score": 0.594737,
+              "renormalized_weight": 0.157895
+            },
+            {
+              "baseline_verdict": "between_references",
+              "dimension": "time",
+              "direction": "plus",
+              "flip": false,
+              "perturbed_verdict": "between_references",
+              "perturbed_weight": 0.25,
+              "recomputed_score": 0.585714,
+              "renormalized_weight": 0.238095
+            }
+          ]
+        },
+        "source_file": "008_input",
+        "summary": {
+          "checklist_count": 4,
+          "closed_high_risk_count": 1,
+          "dimension_count": 4,
+          "exact_value": 10.0,
+          "fired_trigger_count": 1,
+          "greedy_value": 10.0,
+          "high_risk_count": 1,
+          "indicator_count": 4,
+          "mandatory_recorded": 1,
+          "overall_score": 0.59,
+          "overall_verdict": "between_references",
+          "risk_concentration": 0.0,
+          "risk_count": 1,
+          "sensitivity_flip_count": 0,
+          "upper_bound": 10.0
+        },
+        "synthetic": false,
+        "upstream_bindings": []
+      },
+      "name": "e2e_dataset_roundtrip",
+      "passed": true
+    }
+  ],
+  "passed": 80,
+  "total": 80
+}

@@ -1,0 +1,267 @@
+{
+  "append_only_check": {
+    "history_prefix_preserved": true,
+    "log_length": 9,
+    "monotone_drop": true,
+    "ok": true,
+    "problems": [],
+    "replay_grade_match": true,
+    "replay_text_hash_match": true,
+    "seq_ok": true
+  },
+  "applied_total": 9,
+  "artifact_hashes": {
+    "079_before_after.csv": "417f8ec20eea7dbef9a26cf381b70cd8f89baa57f635340d96fafc38f4b974c0",
+    "079_claim_change_log.jsonl": "42c0e44de42d996c402102a1e2426fe93869f15b28ba64e0b903389e3fa68334",
+    "079_claims_after.json": "52d2d36a8ed234e1f58aa2b0f6910498fdedb37b37d71045b81406d3d1856190",
+    "079_downgrade_log.json": "579864c53fa728a2f97ca8c2447cd7456a0abcd8d99cc033bd78f9153ece102f",
+    "079_revised_manuscript.md": "67328a0131ebfc3419a3988e2c270009130d531f2796cea9b052eb3dda485eed",
+    "079_self_test.json": "7537ffb7cd2070a851840a47e906f3ddf60f9fe838a96084f5303657e7beaf27"
+  },
+  "blocking_count": 0,
+  "chain_check": {
+    "genesis": "2b7c50c8a1b497b08347232aeca17fca9ed7b1e0af5f6957940fcd4a22f83e38",
+    "head": "a630757bb6b70720768fa90b704953f919ae78f93fd9672c6c7c5ae179e3dd52",
+    "length": 9,
+    "ok": true
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "detector_probes": {
+    "all_fired": true,
+    "fired_count": 9,
+    "probe_count": 9,
+    "probes": [
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "UPGRADE_BLOCKED"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "UPGRADE_BLOCKED"
+        ],
+        "expected_code": "UPGRADE_BLOCKED",
+        "fired": true,
+        "outcome_codes": [
+          "UPGRADE_BLOCKED"
+        ],
+        "probe": "upgrade_attempt",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "REASON_MISSING"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "REASON_MISSING"
+        ],
+        "expected_code": "REASON_MISSING",
+        "fired": true,
+        "outcome_codes": [
+          "REASON_MISSING"
+        ],
+        "probe": "missing_reason",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "GRADE_DRIFT"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "GRADE_DRIFT"
+        ],
+        "expected_code": "GRADE_DRIFT",
+        "fired": true,
+        "outcome_codes": [
+          "GRADE_DRIFT"
+        ],
+        "probe": "grade_drift",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "REVISED_TEXT_IDENTICAL"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "REVISED_TEXT_IDENTICAL"
+        ],
+        "expected_code": "REVISED_TEXT_IDENTICAL",
+        "fired": true,
+        "outcome_codes": [
+          "REVISED_TEXT_IDENTICAL"
+        ],
+        "probe": "identical_revised_text",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "REVISED_TEXT_MISSING"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "REVISED_TEXT_MISSING"
+        ],
+        "expected_code": "REVISED_TEXT_MISSING",
+        "fired": true,
+        "outcome_codes": [
+          "REVISED_TEXT_MISSING"
+        ],
+        "probe": "missing_revised_text",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "COMMENT_CLAIM_UNKNOWN"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "COMMENT_CLAIM_UNKNOWN"
+        ],
+        "expected_code": "COMMENT_CLAIM_UNKNOWN",
+        "fired": true,
+        "outcome_codes": [
+          "COMMENT_CLAIM_UNKNOWN"
+        ],
+        "probe": "unknown_claim",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "COMMENT_GRADE_INVALID"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "COMMENT_GRADE_INVALID"
+        ],
+        "expected_code": "COMMENT_GRADE_INVALID",
+        "fired": true,
+        "outcome_codes": [
+          "COMMENT_GRADE_INVALID"
+        ],
+        "probe": "invalid_grade",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      },
+      {
+        "applied_count": 9,
+        "blocking_codes": [],
+        "blocking_count": 0,
+        "codes": [
+          "CLAIM_UNUSED",
+          "POLICY_UNSUPPORTED_ABOVE_E"
+        ],
+        "expected_code": "POLICY_UNSUPPORTED_ABOVE_E",
+        "fired": true,
+        "outcome_codes": [],
+        "probe": "unsupported_above_e",
+        "warning_codes": [
+          "CLAIM_UNUSED",
+          "POLICY_UNSUPPORTED_ABOVE_E"
+        ]
+      },
+      {
+        "applied_count": 8,
+        "blocking_codes": [
+          "REVISED_TEXT_TOO_SHORT"
+        ],
+        "blocking_count": 1,
+        "codes": [
+          "CLAIM_UNUSED",
+          "REVISED_TEXT_TOO_SHORT"
+        ],
+        "expected_code": "REVISED_TEXT_TOO_SHORT",
+        "fired": true,
+        "outcome_codes": [
+          "REVISED_TEXT_TOO_SHORT"
+        ],
+        "probe": "short_revised_text",
+        "warning_codes": [
+          "CLAIM_UNUSED"
+        ]
+      }
+    ]
+  },
+  "e_trace_total": 3,
+  "recompute_check": {
+    "checked_claims": 10,
+    "checked_log_entries": 9,
+    "checked_outcomes": 10,
+    "checked_records": 9,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "a630757bb6b70720768fa90b704953f919ae78f93fd9672c6c7c5ae179e3dd52"
+  },
+  "run_ts": "2026-12-27T05:44:01+00:00",
+  "self_test": {
+    "passed": 122,
+    "total": 122
+  },
+  "slug": "claim_downgrade",
+  "step": 79,
+  "upstream": {
+    "artifact": "078_red_team_review/outputs/078_redteam.md",
+    "available": true,
+    "comment_reference_ratio": 0.5,
+    "cross_checked": true,
+    "files": [
+      "078_redteam.md"
+    ],
+    "issue_claim_ids": [
+      "SC03",
+      "SC04",
+      "SC05",
+      "SC06",
+      "SC10"
+    ],
+    "issue_count": 5,
+    "issue_ids": [
+      "RT-001",
+      "RT-002",
+      "RT-003",
+      "RT-004",
+      "RT-005"
+    ],
+    "matched_claim_ids": [
+      "SC03",
+      "SC04",
+      "SC05",
+      "SC06",
+      "SC10"
+    ],
+    "reason": "上游 078 意见明细可用，已按其主张编号做交叉核对",
+    "step": 78
+  },
+  "violation_codes": {
+    "CLAIM_UNUSED": 1
+  },
+  "warning_count": 1
+}

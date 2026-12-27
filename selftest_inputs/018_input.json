@@ -1,0 +1,153 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "全文资格筛查与 PRISMA 衔接自检课题",
+  "reference_date": "2026-11-15",
+  "source_label": "017 全文库（自检合成副本）",
+  "prisma_upstream": {
+    "records_identified": 240,
+    "duplicates_removed": 36,
+    "records_screened_ta": 204,
+    "records_excluded_ta": 168,
+    "records_sought_fulltext": 36
+  },
+  "criteria": [
+    {"criterion_id": "C1", "field": "study_design", "operator": "in", "expected": ["rct", "controlled"], "required": true, "reason_code": "WRONG_STUDY_DESIGN", "description": "研究设计须为随机对照或对照试验"},
+    {"criterion_id": "C2", "field": "sample_size", "operator": "gte", "expected": 30, "required": true, "reason_code": "INSUFFICIENT_DATA", "description": "样本量下限"},
+    {"criterion_id": "C3", "field": "reports_outcome", "operator": "eq", "expected": true, "required": true, "reason_code": "WRONG_OUTCOME", "description": "须报告预设结局"},
+    {"criterion_id": "C4", "field": "peer_reviewed", "operator": "eq", "expected": true, "required": true, "reason_code": "NOT_PEER_REVIEWED", "description": "须为同行评审文献"},
+    {"criterion_id": "C5", "field": "language", "operator": "in", "expected": ["en", "zh"], "required": true, "reason_code": "LANGUAGE", "description": "语种须在纳入范围内"}
+  ],
+  "records": [
+    {
+      "record_id": "FT001",
+      "title": "Deterministic registration of retrieved documents",
+      "criteria_values": {"study_design": "rct", "sample_size": 64, "reports_outcome": true, "peer_reviewed": true, "language": "en"},
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {"section": "Methods", "locator": "p.3 para1", "quote": "Participants were randomly allocated to the two arms."},
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "",
+      "note": "两人一致纳入"
+    },
+    {
+      "record_id": "FT002",
+      "title": "Integrity manifests for archived full texts",
+      "criteria_values": {"study_design": "controlled", "sample_size": 48, "reports_outcome": true, "peer_reviewed": true, "language": "en"},
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {"section": "Methods", "locator": "p.2 para3", "quote": "A controlled comparison was prespecified before extraction."},
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "",
+      "note": "全部条件命中"
+    },
+    {
+      "record_id": "FT003",
+      "title": "Observational cohort of repository usage",
+      "criteria_values": {"study_design": "cohort", "sample_size": 220, "reports_outcome": true, "peer_reviewed": true, "language": "en"},
+      "human_decision": "exclude",
+      "reason_code": "WRONG_STUDY_DESIGN",
+      "reason_detail": "为观察性队列，不满足预设的对照试验设计条件。",
+      "paragraph_evidence": {"section": "Methods", "locator": "p.4 para2", "quote": "We followed a prospective cohort without any randomized allocation."},
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "设计不符"
+    },
+    {
+      "record_id": "FT004",
+      "title": "Small pilot of a screening checklist",
+      "criteria_values": {"study_design": "rct", "sample_size": 18, "reports_outcome": true, "peer_reviewed": true, "language": "en"},
+      "human_decision": "exclude",
+      "reason_code": "INSUFFICIENT_DATA",
+      "reason_detail": "样本量低于规则设定的下限，按数据不足排除。",
+      "paragraph_evidence": {"section": "Methods", "locator": "p.2 para1", "quote": "Eighteen volunteers were enrolled in the pilot phase."},
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "样本量不足"
+    },
+    {
+      "record_id": "FT005",
+      "title": "Protocol description without outcome reporting",
+      "criteria_values": {"study_design": "rct", "sample_size": 90, "reports_outcome": false, "peer_reviewed": true, "language": "en"},
+      "human_decision": "exclude",
+      "reason_code": "WRONG_OUTCOME",
+      "reason_detail": "全文未报告预设结局，仅有方案描述。",
+      "paragraph_evidence": {"section": "Results", "locator": "p.5 para1", "quote": "Outcome data will be reported in a subsequent publication."},
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "结局缺失"
+    },
+    {
+      "record_id": "FT006",
+      "title": "Preprint of a registry audit without peer review",
+      "criteria_values": {"study_design": "controlled", "sample_size": 52, "reports_outcome": true, "peer_reviewed": false, "language": "en"},
+      "human_decision": "exclude",
+      "reason_code": "NOT_PEER_REVIEWED",
+      "reason_detail": "为未经同行评审的预印本，不满足纳入条件。",
+      "paragraph_evidence": {"section": "Header", "locator": "p.1 footnote", "quote": "This preprint has not been peer reviewed."},
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "非同行评审"
+    },
+    {
+      "record_id": "FT007",
+      "title": "Trial report published outside the language scope",
+      "criteria_values": {"study_design": "rct", "sample_size": 76, "reports_outcome": true, "peer_reviewed": true, "language": "fr"},
+      "human_decision": "exclude",
+      "reason_code": "LANGUAGE",
+      "reason_detail": "全文语种不在纳入范围内且无授权译本。",
+      "paragraph_evidence": {"section": "Cover", "locator": "p.1 title", "quote": "Rapport d'essai clinique, texte integral en langue francaise."},
+      "reviewer_a": "exclude",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "语种限制"
+    },
+    {
+      "record_id": "FT008",
+      "title": "Hashing pipeline described outside the review scope",
+      "criteria_values": {"study_design": "rct", "sample_size": 40, "reports_outcome": true, "peer_reviewed": true, "language": "en"},
+      "human_decision": "exclude",
+      "reason_code": "OUT_OF_SCOPE",
+      "reason_detail": "规则引擎全部条件命中，但研究者判定主题超出综述范围，需复核该分歧。",
+      "paragraph_evidence": {"section": "Introduction", "locator": "p.1 para2", "quote": "The work concerns storage engineering rather than the review question."},
+      "reviewer_a": "include",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "人工与规则不一致，进入复核队列"
+    },
+    {
+      "record_id": "FT009",
+      "title": "Eligible controlled trial with a conflicting earlier decision",
+      "criteria_values": {"study_design": "controlled", "sample_size": 58, "reports_outcome": true, "peer_reviewed": true, "language": "zh"},
+      "human_decision": "include",
+      "reason_code": "",
+      "reason_detail": "",
+      "paragraph_evidence": {"section": "Methods", "locator": "p.3 para2", "quote": "受试者按预设方案分配至对照组与试验组。"},
+      "reviewer_a": "include",
+      "reviewer_b": "include",
+      "prior_016_decision": "exclude",
+      "note": "与 016 结论冲突，单独复核"
+    },
+    {
+      "record_id": "FT010",
+      "title": "Underpowered trial with split reviewer labels",
+      "criteria_values": {"study_design": "rct", "sample_size": 25, "reports_outcome": true, "peer_reviewed": true, "language": "en"},
+      "human_decision": "exclude",
+      "reason_code": "INSUFFICIENT_DATA",
+      "reason_detail": "样本量低于下限；两位标记员标签不一致，记录分歧待复核。",
+      "paragraph_evidence": {"section": "Methods", "locator": "p.2 para4", "quote": "Twenty-five participants completed the protocol."},
+      "reviewer_a": "include",
+      "reviewer_b": "exclude",
+      "prior_016_decision": "",
+      "note": "双人分歧篇目"
+    }
+  ]
+}

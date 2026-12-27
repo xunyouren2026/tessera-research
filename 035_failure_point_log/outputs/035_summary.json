@@ -1,0 +1,92 @@
+{
+  "append_audit": {
+    "append_mode": "a",
+    "appended_count": 0,
+    "chain_length": 7,
+    "chain_tail_hash": "dae1dab48eb5e03e6eb1aba0a53dcbc9f411a2ec116969bc33b60354758a4489",
+    "chain_valid": true,
+    "duplicate_count": 1,
+    "final_lines": 7,
+    "history_content_hash_unchanged": true,
+    "history_count_monotonic": true,
+    "initial_lines": 7,
+    "prefix_line_matches": true,
+    "prefix_sha256_after": "904c3de3977f4d8ea6f2a29ea35399f322c8339b0b29300d8f45a4e5b44e5be4",
+    "prefix_sha256_before": "904c3de3977f4d8ea6f2a29ea35399f322c8339b0b29300d8f45a4e5b44e5be4",
+    "record_hash_algorithm": "sha256(prev_hash + canonical_json(record_without_record_hash))"
+  },
+  "chain_tail_hash": "dae1dab48eb5e03e6eb1aba0a53dcbc9f411a2ec116969bc33b60354758a4489",
+  "data_origin": "RESEARCHER_INPUT",
+  "distribution": {
+    "by_cause_category": {
+      "calibration": 1,
+      "data_loss": 1,
+      "encoding": 1,
+      "environment": 1,
+      "instrument": 1,
+      "protocol_deviation": 1,
+      "software": 1
+    },
+    "by_impact": {
+      "data_integrity": 2,
+      "operational": 1,
+      "resource": 1,
+      "safety": 1,
+      "schedule": 1,
+      "scientific_validity": 1
+    },
+    "by_phase": {
+      "pilot_analysis": 1,
+      "pilot_report": 1,
+      "pilot_review": 0,
+      "pilot_run": 4,
+      "pilot_setup": 1
+    },
+    "by_severity": {
+      "critical": 1,
+      "high": 3,
+      "low": 1,
+      "medium": 2
+    },
+    "by_status": {
+      "acknowledged": 0,
+      "open": 7,
+      "resolved": 0
+    },
+    "severity_percentiles": {
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 3.0
+    },
+    "total": 7
+  },
+  "duplicates": [
+    {
+      "cause_category": "protocol_deviation",
+      "fingerprint": "0cc26868f31b2141d1ef4a964d6eabde2312f14784726c0d37c3ec4eda02d7f9",
+      "impact": "data_integrity",
+      "incoming_id": "FP-0001",
+      "matched_id": "FP-0001"
+    }
+  ],
+  "generated_at": "2026-12-27T04:37:39+00:00",
+  "slug": "failure_point_log",
+  "spec_acceptance": "每个失败点有时间/原因/影响面；只追加不删除",
+  "spec_duty": "记录预实验失败点",
+  "status_events": [
+    {
+      "accepted": true,
+      "event_index": 1,
+      "from_status": "open",
+      "reason": "",
+      "target_id": "FP-0001",
+      "to_status": "acknowledged"
+    }
+  ],
+  "step": 35,
+  "total": 7,
+  "upstream_034_available": true,
+  "upstream_034_evidence_refs": [
+    "034_run_log.jsonl"
+  ]
+}

@@ -1,0 +1,4 @@
+# SYNTHETIC CODE SAMPLE - NOT RESEARCH EVIDENCE
+PIPELINE_VERSION = "1.0.0"
+def run(seed):
+    return seed + 1

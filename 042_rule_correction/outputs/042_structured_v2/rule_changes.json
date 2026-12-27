@@ -1,0 +1,60 @@
+{
+  "diff_block_binding": {
+    "diff_block_bound": 2,
+    "diff_block_coverage": 1.0,
+    "diff_block_total": 2
+  },
+  "diff_blocks": [
+    {
+      "after_line": "R-FILL-CHIRAL|v2|field == 'chirality_pair' AND is_blank(value)|set_default|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{\"value\": \"rac\"}",
+      "before_line": "R-FILL-CHIRAL|v1|field == 'chirality_pair' AND is_blank(value)|identity|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{}",
+      "case_id": "EC-042-01",
+      "change_type": "modified",
+      "rule_id": "R-FILL-CHIRAL"
+    },
+    {
+      "after_line": "R-FILL-LAPSHEAR|v2|field == 'lap_shear_kpa' AND is_blank(value)|set_default|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{\"value\": 124.3}",
+      "before_line": "R-FILL-LAPSHEAR|v1|field == 'lap_shear_kpa' AND is_blank(value)|identity|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{}",
+      "case_id": "EC-042-02",
+      "change_type": "modified",
+      "rule_id": "R-FILL-LAPSHEAR"
+    }
+  ],
+  "error_cases": [
+    {
+      "case_id": "EC-042-01",
+      "error_type": "missing_field",
+      "observed": "",
+      "record_id": "SRC-DRYRUN-01-L3",
+      "rule_id": "R-FILL-CHIRAL"
+    },
+    {
+      "case_id": "EC-042-02",
+      "error_type": "missing_field",
+      "observed": "",
+      "record_id": "SRC-DRYRUN-01-L3",
+      "rule_id": "R-FILL-LAPSHEAR"
+    }
+  ],
+  "revisions": [
+    {
+      "change_type": "modified",
+      "detail": "因 041 抽检在 SRC-DRYRUN-01-L3 发现 missing_field 错误（演练注入整行缺失探针，本步折算为 chirality_pair 空值）而修订：将 identity 基础规则改为 set_default 默认值填充，默认值 rac 取自 040 演练记录该字段 values；非真实数据修复，须由真人在真实数据上验证。",
+      "revision_id": "RV-042-01",
+      "rule_id": "R-FILL-CHIRAL",
+      "trigger_case_id": "EC-042-01"
+    },
+    {
+      "change_type": "modified",
+      "detail": "因 041 抽检在 SRC-DRYRUN-01-L3 发现 missing_field 错误（演练注入整行缺失探针，本步折算为 lap_shear_kpa 空值）而据 040 数据据实增补修订：将 identity 基础规则改为 set_default 默认值填充，默认值 124.3 取自 040 演练记录该字段 values；非真实数据修复，须由真人在真实数据上验证。",
+      "revision_id": "RV-042-02",
+      "rule_id": "R-FILL-LAPSHEAR",
+      "trigger_case_id": "EC-042-02"
+    }
+  ],
+  "rule_count_v1": 3,
+  "rule_count_v2": 3,
+  "unified_diff": "--- v1\n+++ v2\n@@ -1,3 +1,3 @@\n R-BASE-ALL|v1|true|identity|chirality_pair|orientation_deg|catechol_molpct|lap_shear_kpa|interface_energy_jm2|substrate_ra_um|cure_temp_c|ambient_humidity_pct|dry_film_um|040_structuring_script/outputs/040_structured/records.jsonl|{}\n-R-FILL-CHIRAL|v1|field == 'chirality_pair' AND is_blank(value)|identity|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{}\n-R-FILL-LAPSHEAR|v1|field == 'lap_shear_kpa' AND is_blank(value)|identity|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{}\n+R-FILL-CHIRAL|v2|field == 'chirality_pair' AND is_blank(value)|set_default|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{\"value\": \"rac\"}\n+R-FILL-LAPSHEAR|v2|field == 'lap_shear_kpa' AND is_blank(value)|set_default|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{\"value\": 124.3}\n",
+  "version_fingerprint_v1": "b2349812ab0f2ce7816a21d1962a4ab4b0db524b3c36d47d3be1a731b4275a90",
+  "version_fingerprint_v2": "374b22b85bc97dc6caf6f02433a6c3b79e87f160c5e020357b56ff112c570be3"
+}

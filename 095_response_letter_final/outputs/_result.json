@@ -1,0 +1,244 @@
+{
+  "acceptance_criteria": "语气专业不对抗；每条论证有出处；承诺事项全部闭环",
+  "artifacts": [
+    "095_final_audit.csv",
+    "095_commitment_closure.csv",
+    "095_review_closure.csv",
+    "095_ledger.jsonl",
+    "095_response_final.json",
+    "095_response_final.md",
+    "095_self_test.json",
+    "095_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 095_response_final.md 存在，字节数 12701",
+      "evidence": "095_response_final.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "回复信条目 6 条，未逐字出现在终稿中的 []",
+      "evidence": "095_response_final.md",
+      "name": "letter_body_verbatim_from_entries",
+      "passed": true
+    },
+    {
+      "detail": "对抗性措辞命中：产物记录 0 次，复算 0 次（要求零命中）",
+      "evidence": "095_final_audit.csv",
+      "name": "tone_zero_adversarial_hits",
+      "passed": true
+    },
+    {
+      "detail": "复算离散度 stdev=7.745967、cv=0.096825，产物记录 stdev=7.745967、cv=0.096825",
+      "evidence": "095_response_final.json",
+      "name": "tone_dispersion_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "最低语气得分 65，离散度 7.745967，下限 60、上限 12",
+      "evidence": "095_response_final.json",
+      "name": "tone_scores_within_thresholds",
+      "passed": true
+    },
+    {
+      "detail": "论证条目 4 条，缺已登记出处的 []；覆盖率 1.0000",
+      "evidence": "095_final_audit.csv",
+      "name": "every_argument_has_registered_source",
+      "passed": true
+    },
+    {
+      "detail": "正文悬空引用所在条目 []",
+      "evidence": "095_final_audit.csv",
+      "name": "no_dangling_citations",
+      "passed": true
+    },
+    {
+      "detail": "承诺 3 条，闭环表登记 3 条，未闭环 []",
+      "evidence": "095_commitment_closure.csv",
+      "name": "every_commitment_closed_with_record",
+      "passed": true
+    },
+    {
+      "detail": "复算承诺闭环率 1.000000，产物记录 1.0",
+      "evidence": "095_commitment_closure.csv",
+      "name": "commitment_closure_ratio_is_full",
+      "passed": true
+    },
+    {
+      "detail": "含失败/未完成执行的承诺 2 条，全部出现在终稿中=True",
+      "evidence": "095_commitment_closure.csv",
+      "name": "failed_and_incomplete_kept_in_closure",
+      "passed": true
+    },
+    {
+      "detail": "审阅记录 6 条，闭环表登记 6 条，未闭环 []",
+      "evidence": "095_review_closure.csv",
+      "name": "every_supervisor_review_closed",
+      "passed": true
+    },
+    {
+      "detail": "复算审阅闭环率 1.000000，产物记录 1.0",
+      "evidence": "095_review_closure.csv",
+      "name": "review_closure_ratio_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "语气终检=通过；论证出处终检=通过；承诺闭环终检=通过；审阅意见闭环终检=通过",
+      "evidence": "095_response_final.md",
+      "name": "all_four_final_gates_passed",
+      "passed": true
+    },
+    {
+      "detail": "台账 6 条 / 回复信条目 6 条，链校验=True",
+      "evidence": "095_response_final.json",
+      "name": "letter_ledger_hash_chain_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "终检报告 6 行 / 条目 6 条；行序一致=True",
+      "evidence": "095_final_audit.csv",
+      "name": "audit_csv_matches_entries",
+      "passed": true
+    },
+    {
+      "detail": "终检报告中语气得分与复算不一致的条目 []",
+      "evidence": "095_final_audit.csv",
+      "name": "audit_csv_scores_match_recomputation",
+      "passed": true
+    },
+    {
+      "detail": "upstream_093 可用=True；upstream_094 可用=True；不可用时均写明原因，且与磁盘事实一致",
+      "evidence": "095_response_final.json",
+      "name": "upstream_availability_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "数据来源标记 SYNTHETIC_SELFTEST，主产物同步声明=True",
+      "evidence": "095_response_final.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 231/231 通过",
+      "evidence": "095_self_test.json",
+      "name": "selftest_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "磁盘复算 9 项，一致=True",
+      "evidence": "095_verification.json",
+      "name": "artifacts_recomputed_from_disk_consistent",
+      "passed": true
+    },
+    {
+      "detail": "独立重算条目 6 条、承诺 3 条、审阅 6 条，一致=True；不一致项 []",
+      "evidence": "095_verification.json",
+      "name": "independent_recomputation_consistent",
+      "passed": true
+    },
+    {
+      "detail": "承诺闭环表 3 行、审阅闭环表 6 行、台账 6 条",
+      "evidence": "095_commitment_closure.csv",
+      "name": "closure_and_review_tables_written",
+      "passed": true
+    },
+    {
+      "detail": "主产物 095_response_final.md 存在",
+      "evidence": "095_response_letter_final/outputs/095_response_final.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_093', 'UPSTREAM_STEP_094']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:37+00:00",
+  "metrics": {
+    "adversarial_hit_total": 0,
+    "argument_entry_total": 4,
+    "argument_source_ratio": 1.0,
+    "blocking_issue_total": 0,
+    "closed_total": 3,
+    "closure_ratio": 1.0,
+    "commitment_total": 3,
+    "courtesy_ratio": 1.0,
+    "data_origins": [
+      {
+        "name": "095_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/095_input.json",
+        "rows": 1,
+        "sha256": "17e867e242ec406af11fc95cc5ee612ff28ccb52fa6fbc690031f275ed8f0cd4"
+      },
+      {
+        "name": "upstream_093",
+        "origin": "UPSTREAM_STEP_093",
+        "path": "093_response_letter_v1/outputs/093_response_v1.md",
+        "rows": 1,
+        "sha256": "2dddbcd76631d84f00476739cfb870fc0a28656365431a4f504981fab8154343"
+      },
+      {
+        "name": "upstream_094",
+        "origin": "UPSTREAM_STEP_094",
+        "path": "094_supplementary_experiments/outputs/094_supplementary",
+        "rows": 8,
+        "sha256": "b67e46c74bfb0a42c0521516ab60e1daa980ed34a9eeb2df178fb2345f876351"
+      }
+    ],
+    "entry_total": 6,
+    "fingerprint": "08e0b433e1ce766f6d5ad03ed37fb66df5a49c741366076c36fda604da3beea0",
+    "gate_all": true,
+    "gate_commitment": true,
+    "gate_provenance": true,
+    "gate_review": true,
+    "gate_tone": true,
+    "ledger_length": 6,
+    "mode": "selftest",
+    "open_total": 0,
+    "record_total": 3,
+    "review_closed_total": 6,
+    "review_closure_ratio": 1.0,
+    "review_total": 6,
+    "self_test_passed": 231,
+    "self_test_total": 231,
+    "source_chi2_p_value": 0.778801,
+    "tone_score_mean": 80.0,
+    "tone_score_range": 20.0,
+    "tone_score_stdev": 7.745967,
+    "upstream_letter_available": true,
+    "upstream_supplementary_available": true,
+    "warning_issue_total": 0
+  },
+  "mode": "selftest",
+  "note": "回复信终稿终检只做四道可复算的判定：语气零命中扫描与得分离散度、论证出处登记核对、承诺闭环（失败与未完成同样计为有记录）、导师审阅意见逐条闭环；终稿正文逐字来自录入条目，程序没有代写论证、没有替导师做审阅结论、没有伪造实验读数。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "response_letter_final",
+  "started_at": "2026-12-27T04:27:36+00:00",
+  "step": 95
+}

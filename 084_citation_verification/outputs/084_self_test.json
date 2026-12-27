@@ -1,0 +1,5371 @@
+{
+  "cases": [
+    {
+      "actual": "citation_verification",
+      "expected": "citation_verification",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "084_citation_check.json",
+      "expected": "084_citation_check.json",
+      "name": "artifact_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "existence_verdict_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "support_verdict_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "error",
+        "warning",
+        "info"
+      ],
+      "expected": [
+        "error",
+        "warning",
+        "info"
+      ],
+      "name": "severity_order_error_first",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "ABC123",
+      "expected": "ABC123",
+      "name": "fold_width_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "sequence_ratio_one_edit",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "lcs_length_known",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "lcs_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "lcs_ratio_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": [
+        "分割",
+        "割一",
+        "一致",
+        "致性"
+      ],
+      "expected": [
+        "分割",
+        "割一",
+        "一致",
+        "致性"
+      ],
+      "name": "tokenize_cjk_bigrams",
+      "passed": true
+    },
+    {
+      "actual": [
+        "dice",
+        "score"
+      ],
+      "expected": [
+        "dice",
+        "score"
+      ],
+      "name": "tokenize_latin_stopwords",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "text_metrics_effective_known",
+      "passed": true
+    },
+    {
+      "actual": [
+        "b",
+        "a",
+        "c"
+      ],
+      "expected": [
+        "b",
+        "a",
+        "c"
+      ],
+      "name": "unique_preserving_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_valid_short",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_valid_dotted",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_invalid_no_slash",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_invalid_registrant",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_invalid_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_invalid_cjk",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_invalid_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/abc",
+      "expected": "10.1000/abc",
+      "name": "normalize_doi_strips_url",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/xyz",
+      "expected": "10.1000/xyz",
+      "name": "normalize_doi_strips_label",
+      "passed": true
+    },
+    {
+      "actual": [
+        "doi_missing"
+      ],
+      "expected": [
+        "doi_missing"
+      ],
+      "name": "doi_diagnostics_missing_codes",
+      "passed": true
+    },
+    {
+      "actual": "1000",
+      "expected": "1000",
+      "name": "doi_diagnostics_registrant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_diagnostics_wellformed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Li M",
+        "Zhao Q"
+      ],
+      "expected": [
+        "Li M",
+        "Zhao Q"
+      ],
+      "name": "parse_authors_string",
+      "passed": true
+    },
+    {
+      "actual": "list",
+      "expected": "list",
+      "name": "parse_authors_list_source",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_authors_et_al_flag",
+      "passed": true
+    },
+    {
+      "actual": "initials",
+      "expected": "initials",
+      "name": "author_style_initials",
+      "passed": true
+    },
+    {
+      "actual": "comma_initials",
+      "expected": "comma_initials",
+      "name": "author_style_comma_initials",
+      "passed": true
+    },
+    {
+      "actual": "cjk",
+      "expected": "cjk",
+      "name": "author_style_cjk",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "author_style_unknown",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "author_summary_count",
+      "passed": true
+    },
+    {
+      "actual": 2021,
+      "expected": 2021,
+      "name": "year_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "year_future"
+      ],
+      "expected": [
+        "year_future"
+      ],
+      "name": "year_future_code",
+      "passed": true
+    },
+    {
+      "actual": [
+        "year_below_range"
+      ],
+      "expected": [
+        "year_below_range"
+      ],
+      "name": "year_below_code",
+      "passed": true
+    },
+    {
+      "actual": 2021,
+      "expected": 2021,
+      "name": "year_string_parsed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "year_type"
+      ],
+      "expected": [
+        "year_type"
+      ],
+      "name": "year_text_code",
+      "passed": true
+    },
+    {
+      "actual": [
+        "year_missing"
+      ],
+      "expected": [
+        "year_missing"
+      ],
+      "name": "year_missing_code",
+      "passed": true
+    },
+    {
+      "actual": 18,
+      "expected": 18,
+      "name": "pages_range_span",
+      "passed": true
+    },
+    {
+      "actual": 55,
+      "expected": 55,
+      "name": "pages_dash_low",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pages_single_span",
+      "passed": true
+    },
+    {
+      "actual": [
+        "page_order"
+      ],
+      "expected": [
+        "page_order"
+      ],
+      "name": "pages_order_code",
+      "passed": true
+    },
+    {
+      "actual": "article_number",
+      "expected": "article_number",
+      "name": "pages_article_kind",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "field_order_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "field_order_violation",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "idf_document_total",
+      "passed": true
+    },
+    {
+      "actual": 2.098612,
+      "expected": 2.098612,
+      "name": "idf_default_value",
+      "passed": true
+    },
+    {
+      "actual": 1.405465,
+      "expected": 1.405465,
+      "name": "idf_rare_token",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "idf_common_token",
+      "passed": true
+    },
+    {
+      "actual": 0.401,
+      "expected": 0.401,
+      "name": "weighted_coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": [
+        "x"
+      ],
+      "expected": [
+        "x"
+      ],
+      "name": "weighted_coverage_unmatched",
+      "passed": true
+    },
+    {
+      "actual": "supports",
+      "expected": "supports",
+      "name": "support_strong_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "support_strong_above_threshold",
+      "passed": true
+    },
+    {
+      "actual": "weak_support",
+      "expected": "weak_support",
+      "name": "support_weak_verdict",
+      "passed": true
+    },
+    {
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "name": "support_unsupported_verdict",
+      "passed": true
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "name": "support_undetermined_claim",
+      "passed": true
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "name": "support_undetermined_evidence",
+      "passed": true
+    },
+    {
+      "actual": "contradicts",
+      "expected": "contradicts",
+      "name": "support_contradicts_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "support_contradicts_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "support_contradicts_anchors_at_least_two",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "support_polarity_divergence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "support_polarity_caps_supports",
+      "passed": true
+    },
+    {
+      "actual": 0.916923,
+      "expected": 0.916923,
+      "name": "support_score_repeatable",
+      "passed": true
+    },
+    {
+      "actual": "weak_support",
+      "expected": "weak_support",
+      "name": "aggregate_support_weakest",
+      "passed": true
+    },
+    {
+      "actual": "not_cited",
+      "expected": "not_cited",
+      "name": "aggregate_support_empty",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract": "合成摘要",
+        "authors": [
+          "Li M"
+        ],
+        "doi_normalized": "10.1000/k1",
+        "doi_raw": "10.1000/k1",
+        "fields_order": [
+          "authors",
+          "year"
+        ],
+        "index": 1,
+        "journal": "合成刊",
+        "key": "k1",
+        "keywords": [
+          "合成"
+        ],
+        "pages": "1-9",
+        "ref_type": "journal",
+        "title": "合成题录",
+        "volume": "1",
+        "year_raw": 2021
+      },
+      "expected": {
+        "abstract": "合成摘要",
+        "authors": [
+          "Li M"
+        ],
+        "doi_normalized": "10.1000/k1",
+        "doi_raw": "10.1000/k1",
+        "fields_order": [
+          "authors",
+          "year"
+        ],
+        "index": 1,
+        "journal": "合成刊",
+        "key": "k1",
+        "keywords": [
+          "合成"
+        ],
+        "pages": "1-9",
+        "ref_type": "journal",
+        "title": "合成题录",
+        "volume": "1",
+        "year_raw": 2021
+      },
+      "name": "reference_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "citation_id": "c01",
+        "claim": "合成声称",
+        "key": "k1",
+        "marker_present": true,
+        "order": 1,
+        "section": "引言",
+        "sentence": "合成句子 [k1]。"
+      },
+      "expected": {
+        "citation_id": "c01",
+        "claim": "合成声称",
+        "key": "k1",
+        "marker_present": true,
+        "order": 1,
+        "section": "引言",
+        "sentence": "合成句子 [k1]。"
+      },
+      "name": "citation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "citation_marker_present",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action": "按 10.<4-9 位注册码>/<后缀> 形式重抄 DOI",
+        "code": "doi_malformed",
+        "detail": "合成问题",
+        "evidence": "084_revision_list.csv",
+        "field": "doi",
+        "issue_id": "I01",
+        "severity": "error",
+        "target_key": "k1",
+        "target_type": "reference"
+      },
+      "expected": {
+        "action": "按 10.<4-9 位注册码>/<后缀> 形式重抄 DOI",
+        "code": "doi_malformed",
+        "detail": "合成问题",
+        "evidence": "084_revision_list.csv",
+        "field": "doi",
+        "issue_id": "I01",
+        "severity": "error",
+        "target_key": "k1",
+        "target_type": "reference"
+      },
+      "name": "issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action": "合成动作",
+        "detail": "合成说明",
+        "evidence": "084_revision_list.csv",
+        "field": "doi",
+        "issue_code": "doi_malformed",
+        "revision_id": "V001",
+        "severity": "error",
+        "target_key": "k1",
+        "target_type": "reference"
+      },
+      "expected": {
+        "action": "合成动作",
+        "detail": "合成说明",
+        "evidence": "084_revision_list.csv",
+        "field": "doi",
+        "issue_code": "doi_malformed",
+        "revision_id": "V001",
+        "severity": "error",
+        "target_key": "k1",
+        "target_type": "reference"
+      },
+      "name": "revision_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchors": [
+          "一致",
+          "伪标",
+          "保持",
+          "分割",
+          "割一",
+          "性正",
+          "持分",
+          "标签",
+          "筛选",
+          "签筛",
+          "致性"
+        ],
+        "coverage": 1.0,
+        "detail": {
+          "anchor_sample": [
+            "一致",
+            "伪标",
+            "保持",
+            "分割",
+            "割一",
+            "性正",
+            "持分",
+            "标签",
+            "筛选",
+            "签筛",
+            "致性"
+          ],
+          "claim_chars": 20,
+          "claim_token_count": 11,
+          "direction_claim_net": 0,
+          "direction_evidence_net": 0,
+          "evidence_chars": 48,
+          "evidence_containment": 0.407407,
+          "evidence_token_count": 27,
+          "matched_token_sample": [
+            "一致",
+            "伪标",
+            "保持",
+            "分割",
+            "割一",
+            "性正",
+            "持分",
+            "标签",
+            "筛选",
+            "签筛",
+            "致性"
+          ],
+          "negation_claim": 0,
+          "negation_evidence": 0
+        },
+        "direction_claim": 0,
+        "direction_evidence": 0,
+        "label": "支持",
+        "lcs_ratio": 0.584615,
+        "matched_tokens": [
+          "一致",
+          "伪标",
+          "保持",
+          "分割",
+          "割一",
+          "性正",
+          "持分",
+          "标签",
+          "筛选",
+          "签筛",
+          "致性"
+        ],
+        "out_of_context": false,
+        "polarity_divergence": false,
+        "reason": "综合分 0.917 达到支持阈值 0.620",
+        "score": 0.916923,
+        "verdict": "supports",
+        "weighted_coverage": 1.0
+      },
+      "expected": {
+        "anchors": [
+          "一致",
+          "伪标",
+          "保持",
+          "分割",
+          "割一",
+          "性正",
+          "持分",
+          "标签",
+          "筛选",
+          "签筛",
+          "致性"
+        ],
+        "coverage": 1.0,
+        "detail": {
+          "anchor_sample": [
+            "一致",
+            "伪标",
+            "保持",
+            "分割",
+            "割一",
+            "性正",
+            "持分",
+            "标签",
+            "筛选",
+            "签筛",
+            "致性"
+          ],
+          "claim_chars": 20,
+          "claim_token_count": 11,
+          "direction_claim_net": 0,
+          "direction_evidence_net": 0,
+          "evidence_chars": 48,
+          "evidence_containment": 0.407407,
+          "evidence_token_count": 27,
+          "matched_token_sample": [
+            "一致",
+            "伪标",
+            "保持",
+            "分割",
+            "割一",
+            "性正",
+            "持分",
+            "标签",
+            "筛选",
+            "签筛",
+            "致性"
+          ],
+          "negation_claim": 0,
+          "negation_evidence": 0
+        },
+        "direction_claim": 0,
+        "direction_evidence": 0,
+        "label": "支持",
+        "lcs_ratio": 0.584615,
+        "matched_tokens": [
+          "一致",
+          "伪标",
+          "保持",
+          "分割",
+          "割一",
+          "性正",
+          "持分",
+          "标签",
+          "筛选",
+          "签筛",
+          "致性"
+        ],
+        "out_of_context": false,
+        "polarity_divergence": false,
+        "reason": "综合分 0.917 达到支持阈值 0.620",
+        "score": 0.916923,
+        "verdict": "supports",
+        "weighted_coverage": 1.0
+      },
+      "name": "support_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "codes": [
+          "doi_malformed"
+        ],
+        "doi_normalized": "10.1000/k1",
+        "doi_present": true,
+        "doi_wellformed": true,
+        "label": "标识符格式错误",
+        "network_checked": false,
+        "statement": "DOI 结构不符合 10.<注册码>/<后缀> 约定，无法据此检索；须改正后重新核查",
+        "verdict": "identifier_malformed",
+        "year_value": 2021
+      },
+      "expected": {
+        "codes": [
+          "doi_malformed"
+        ],
+        "doi_normalized": "10.1000/k1",
+        "doi_present": true,
+        "doi_wellformed": true,
+        "label": "标识符格式错误",
+        "network_checked": false,
+        "statement": "DOI 结构不符合 10.<注册码>/<后缀> 约定，无法据此检索；须改正后重新核查",
+        "verdict": "identifier_malformed",
+        "year_value": 2021
+      },
+      "name": "existence_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor_overlap_min": 2,
+        "max_dangling": 0,
+        "max_error_issues": 0,
+        "max_out_of_context": 0,
+        "max_revision_items": 40,
+        "max_uncited": 0,
+        "max_unsupported_rate": 0.0,
+        "max_warning_issues": 12,
+        "min_doi_valid_rate": 1.0,
+        "min_existence_consistent_rate": 1.0,
+        "min_references": 1,
+        "min_support_classified_rate": 1.0,
+        "require_doi": true,
+        "require_journal": true,
+        "support_threshold": 0.62,
+        "weak_threshold": 0.3,
+        "weight_coverage": 0.25,
+        "weight_lcs": 0.2,
+        "weight_sum": 1.0,
+        "weight_weighted": 0.55,
+        "year_max": 2026,
+        "year_min": 1900
+      },
+      "expected": {
+        "anchor_overlap_min": 2,
+        "max_dangling": 0,
+        "max_error_issues": 0,
+        "max_out_of_context": 0,
+        "max_revision_items": 40,
+        "max_uncited": 0,
+        "max_unsupported_rate": 0.0,
+        "max_warning_issues": 12,
+        "min_doi_valid_rate": 1.0,
+        "min_existence_consistent_rate": 1.0,
+        "min_references": 1,
+        "min_support_classified_rate": 1.0,
+        "require_doi": true,
+        "require_journal": true,
+        "support_threshold": 0.62,
+        "weak_threshold": 0.3,
+        "weight_coverage": 0.25,
+        "weight_lcs": 0.2,
+        "weight_sum": 1.0,
+        "weight_weighted": 0.55,
+        "year_max": 2026,
+        "year_min": 1900
+      },
+      "name": "policy_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "citations": [
+          {
+            "citation_id": "c01",
+            "claim": "一致性正则与伪标签筛选可以保持分割一致性",
+            "key": "syn2021seg",
+            "marker_present": true,
+            "order": 1,
+            "section": "引言",
+            "sentence": "在标注稀缺条件下，一致性正则与伪标签筛选可以保持分割一致性 [syn2021seg]。"
+          },
+          {
+            "citation_id": "c02",
+            "claim": "伪标签噪声会累积并影响训练稳定性",
+            "key": "syn2021seg",
+            "marker_present": true,
+            "order": 2,
+            "section": "讨论",
+            "sentence": "伪标签噪声会累积并影响训练稳定性 [syn2021seg]。"
+          },
+          {
+            "citation_id": "c03",
+            "claim": "评测口径差异会放大跨中心比较的方差",
+            "key": "syn2022eval",
+            "marker_present": true,
+            "order": 3,
+            "section": "方法",
+            "sentence": "评测口径差异会放大跨中心比较的方差 [syn2022eval]。"
+          },
+          {
+            "citation_id": "c04",
+            "claim": "综述比较全监督与半监督分割路线",
+            "key": "syn2020survey",
+            "marker_present": true,
+            "order": 4,
+            "section": "引言",
+            "sentence": "综述比较全监督与半监督分割路线 [syn2020survey]。"
+          },
+          {
+            "citation_id": "c05",
+            "claim": "不确定性估计筛选伪标签可降低噪声累积",
+            "key": "syn2023unc",
+            "marker_present": true,
+            "order": 5,
+            "section": "方法",
+            "sentence": "不确定性估计筛选伪标签可降低噪声累积 [syn2023unc]。"
+          },
+          {
+            "citation_id": "c06",
+            "claim": "全监督分割依赖大规模像素级标注",
+            "key": "syn2019base",
+            "marker_present": true,
+            "order": 6,
+            "section": "引言",
+            "sentence": "全监督分割依赖大规模像素级标注 [syn2019base]。"
+          },
+          {
+            "citation_id": "c07",
+            "claim": "跨中心验证显示分割一致性随中心差异变化",
+            "key": "syn2024robust",
+            "marker_present": true,
+            "order": 7,
+            "section": "结果",
+            "sentence": "跨中心验证显示分割一致性随中心差异变化 [syn2024robust]。"
+          },
+          {
+            "citation_id": "c08",
+            "claim": "标注预算下降时指标波动上升",
+            "key": "syn2022eval",
+            "marker_present": true,
+            "order": 8,
+            "section": "结果",
+            "sentence": "标注预算下降时指标波动上升 [syn2022eval]。"
+          },
+          {
+            "citation_id": "c09",
+            "claim": "需要同时报告标注预算",
+            "key": "syn2024robust",
+            "marker_present": true,
+            "order": 9,
+            "section": "讨论",
+            "sentence": "跨中心比较需要同时报告标注预算 [syn2024robust]。"
+          }
+        ],
+        "manuscript": {
+          "language": "zh",
+          "title": "合成自检：引用核查输入",
+          "venue": "自检用虚拟刊物",
+          "version": "v1"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "policy": {
+          "anchor_overlap_min": 2,
+          "max_dangling": 0,
+          "max_error_issues": 0,
+          "max_out_of_context": 0,
+          "max_revision_items": 40,
+          "max_uncited": 0,
+          "max_unsupported_rate": 0.0,
+          "max_warning_issues": 12,
+          "min_doi_valid_rate": 1.0,
+          "min_existence_consistent_rate": 1.0,
+          "min_references": 1,
+          "min_support_classified_rate": 1.0,
+          "require_doi": true,
+          "require_journal": true,
+          "support_threshold": 0.62,
+          "weak_threshold": 0.3,
+          "weight_coverage": 0.25,
+          "weight_lcs": 0.2,
+          "weight_sum": 1.0,
+          "weight_weighted": 0.55,
+          "year_max": 2026,
+          "year_min": 1900
+        },
+        "references": [
+          {
+            "abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "authors": [
+              "Li M",
+              "Zhao Q"
+            ],
+            "doi_normalized": "10.1000/syn.2021.0001",
+            "doi_raw": "10.1000/syn.2021.0001",
+            "fields_order": [],
+            "index": 1,
+            "journal": "合成期刊甲",
+            "key": "syn2021seg",
+            "keywords": [],
+            "pages": "101-118",
+            "ref_type": "journal",
+            "title": "半监督分割的一致性正则训练流程",
+            "volume": "12",
+            "year_raw": 2021
+          },
+          {
+            "abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "authors": [
+              "Chen R"
+            ],
+            "doi_normalized": "10.1000/syn.2022.0002",
+            "doi_raw": "10.1000/syn.2022.0002",
+            "fields_order": [],
+            "index": 2,
+            "journal": "合成期刊乙",
+            "key": "syn2022eval",
+            "keywords": [],
+            "pages": "55-70",
+            "ref_type": "journal",
+            "title": "分割评测口径与标注预算的对照观察",
+            "volume": "8",
+            "year_raw": 2022
+          },
+          {
+            "abstract": "综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。",
+            "authors": [
+              "Wang H",
+              "Xu J",
+              "Lin Y"
+            ],
+            "doi_normalized": "10.1000/syn.2020.0003",
+            "doi_raw": "10.1000/syn.2020.0003",
+            "fields_order": [],
+            "index": 3,
+            "journal": "合成综述刊",
+            "key": "syn2020survey",
+            "keywords": [],
+            "pages": "1-40",
+            "ref_type": "journal",
+            "title": "医学影像分割方法综述",
+            "volume": "",
+            "year_raw": 2020
+          },
+          {
+            "abstract": "以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。",
+            "authors": [
+              "Zhang"
+            ],
+            "doi_normalized": "10.1000/syn.2023.0004",
+            "doi_raw": "10.1000/syn.2023.0004",
+            "fields_order": [],
+            "index": 4,
+            "journal": "合成期刊丙",
+            "key": "syn2023unc",
+            "keywords": [],
+            "pages": "210-225",
+            "ref_type": "journal",
+            "title": "不确定性估计在伪标签筛选中的作用",
+            "volume": "5",
+            "year_raw": 2023
+          },
+          {
+            "abstract": "全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。",
+            "authors": [
+              "Gao L",
+              "He Y"
+            ],
+            "doi_normalized": "10.1000/syn.2019.0005",
+            "doi_raw": "10.1000/syn.2019.0005",
+            "fields_order": [],
+            "index": 5,
+            "journal": "合成期刊丁",
+            "key": "syn2019base",
+            "keywords": [],
+            "pages": "12-29",
+            "ref_type": "journal",
+            "title": "全监督分割的基线配置与复现要点",
+            "volume": "3",
+            "year_raw": 2019
+          },
+          {
+            "abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "authors": [
+              "Zhou K"
+            ],
+            "doi_normalized": "10.1000/syn.2024.0006",
+            "doi_raw": "10.1000/syn.2024.0006",
+            "fields_order": [],
+            "index": 6,
+            "journal": "合成期刊戊",
+            "key": "syn2024robust",
+            "keywords": [],
+            "pages": "77-93",
+            "ref_type": "journal",
+            "title": "跨中心验证的分割鲁棒性观察.",
+            "volume": "9",
+            "year_raw": 2024
+          }
+        ],
+        "synthetic": true
+      },
+      "expected": {
+        "citations": [
+          {
+            "citation_id": "c01",
+            "claim": "一致性正则与伪标签筛选可以保持分割一致性",
+            "key": "syn2021seg",
+            "marker_present": true,
+            "order": 1,
+            "section": "引言",
+            "sentence": "在标注稀缺条件下，一致性正则与伪标签筛选可以保持分割一致性 [syn2021seg]。"
+          },
+          {
+            "citation_id": "c02",
+            "claim": "伪标签噪声会累积并影响训练稳定性",
+            "key": "syn2021seg",
+            "marker_present": true,
+            "order": 2,
+            "section": "讨论",
+            "sentence": "伪标签噪声会累积并影响训练稳定性 [syn2021seg]。"
+          },
+          {
+            "citation_id": "c03",
+            "claim": "评测口径差异会放大跨中心比较的方差",
+            "key": "syn2022eval",
+            "marker_present": true,
+            "order": 3,
+            "section": "方法",
+            "sentence": "评测口径差异会放大跨中心比较的方差 [syn2022eval]。"
+          },
+          {
+            "citation_id": "c04",
+            "claim": "综述比较全监督与半监督分割路线",
+            "key": "syn2020survey",
+            "marker_present": true,
+            "order": 4,
+            "section": "引言",
+            "sentence": "综述比较全监督与半监督分割路线 [syn2020survey]。"
+          },
+          {
+            "citation_id": "c05",
+            "claim": "不确定性估计筛选伪标签可降低噪声累积",
+            "key": "syn2023unc",
+            "marker_present": true,
+            "order": 5,
+            "section": "方法",
+            "sentence": "不确定性估计筛选伪标签可降低噪声累积 [syn2023unc]。"
+          },
+          {
+            "citation_id": "c06",
+            "claim": "全监督分割依赖大规模像素级标注",
+            "key": "syn2019base",
+            "marker_present": true,
+            "order": 6,
+            "section": "引言",
+            "sentence": "全监督分割依赖大规模像素级标注 [syn2019base]。"
+          },
+          {
+            "citation_id": "c07",
+            "claim": "跨中心验证显示分割一致性随中心差异变化",
+            "key": "syn2024robust",
+            "marker_present": true,
+            "order": 7,
+            "section": "结果",
+            "sentence": "跨中心验证显示分割一致性随中心差异变化 [syn2024robust]。"
+          },
+          {
+            "citation_id": "c08",
+            "claim": "标注预算下降时指标波动上升",
+            "key": "syn2022eval",
+            "marker_present": true,
+            "order": 8,
+            "section": "结果",
+            "sentence": "标注预算下降时指标波动上升 [syn2022eval]。"
+          },
+          {
+            "citation_id": "c09",
+            "claim": "需要同时报告标注预算",
+            "key": "syn2024robust",
+            "marker_present": true,
+            "order": 9,
+            "section": "讨论",
+            "sentence": "跨中心比较需要同时报告标注预算 [syn2024robust]。"
+          }
+        ],
+        "manuscript": {
+          "language": "zh",
+          "title": "合成自检：引用核查输入",
+          "venue": "自检用虚拟刊物",
+          "version": "v1"
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "policy": {
+          "anchor_overlap_min": 2,
+          "max_dangling": 0,
+          "max_error_issues": 0,
+          "max_out_of_context": 0,
+          "max_revision_items": 40,
+          "max_uncited": 0,
+          "max_unsupported_rate": 0.0,
+          "max_warning_issues": 12,
+          "min_doi_valid_rate": 1.0,
+          "min_existence_consistent_rate": 1.0,
+          "min_references": 1,
+          "min_support_classified_rate": 1.0,
+          "require_doi": true,
+          "require_journal": true,
+          "support_threshold": 0.62,
+          "weak_threshold": 0.3,
+          "weight_coverage": 0.25,
+          "weight_lcs": 0.2,
+          "weight_sum": 1.0,
+          "weight_weighted": 0.55,
+          "year_max": 2026,
+          "year_min": 1900
+        },
+        "references": [
+          {
+            "abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "authors": [
+              "Li M",
+              "Zhao Q"
+            ],
+            "doi_normalized": "10.1000/syn.2021.0001",
+            "doi_raw": "10.1000/syn.2021.0001",
+            "fields_order": [],
+            "index": 1,
+            "journal": "合成期刊甲",
+            "key": "syn2021seg",
+            "keywords": [],
+            "pages": "101-118",
+            "ref_type": "journal",
+            "title": "半监督分割的一致性正则训练流程",
+            "volume": "12",
+            "year_raw": 2021
+          },
+          {
+            "abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "authors": [
+              "Chen R"
+            ],
+            "doi_normalized": "10.1000/syn.2022.0002",
+            "doi_raw": "10.1000/syn.2022.0002",
+            "fields_order": [],
+            "index": 2,
+            "journal": "合成期刊乙",
+            "key": "syn2022eval",
+            "keywords": [],
+            "pages": "55-70",
+            "ref_type": "journal",
+            "title": "分割评测口径与标注预算的对照观察",
+            "volume": "8",
+            "year_raw": 2022
+          },
+          {
+            "abstract": "综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。",
+            "authors": [
+              "Wang H",
+              "Xu J",
+              "Lin Y"
+            ],
+            "doi_normalized": "10.1000/syn.2020.0003",
+            "doi_raw": "10.1000/syn.2020.0003",
+            "fields_order": [],
+            "index": 3,
+            "journal": "合成综述刊",
+            "key": "syn2020survey",
+            "keywords": [],
+            "pages": "1-40",
+            "ref_type": "journal",
+            "title": "医学影像分割方法综述",
+            "volume": "",
+            "year_raw": 2020
+          },
+          {
+            "abstract": "以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。",
+            "authors": [
+              "Zhang"
+            ],
+            "doi_normalized": "10.1000/syn.2023.0004",
+            "doi_raw": "10.1000/syn.2023.0004",
+            "fields_order": [],
+            "index": 4,
+            "journal": "合成期刊丙",
+            "key": "syn2023unc",
+            "keywords": [],
+            "pages": "210-225",
+            "ref_type": "journal",
+            "title": "不确定性估计在伪标签筛选中的作用",
+            "volume": "5",
+            "year_raw": 2023
+          },
+          {
+            "abstract": "全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。",
+            "authors": [
+              "Gao L",
+              "He Y"
+            ],
+            "doi_normalized": "10.1000/syn.2019.0005",
+            "doi_raw": "10.1000/syn.2019.0005",
+            "fields_order": [],
+            "index": 5,
+            "journal": "合成期刊丁",
+            "key": "syn2019base",
+            "keywords": [],
+            "pages": "12-29",
+            "ref_type": "journal",
+            "title": "全监督分割的基线配置与复现要点",
+            "volume": "3",
+            "year_raw": 2019
+          },
+          {
+            "abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "authors": [
+              "Zhou K"
+            ],
+            "doi_normalized": "10.1000/syn.2024.0006",
+            "doi_raw": "10.1000/syn.2024.0006",
+            "fields_order": [],
+            "index": 6,
+            "journal": "合成期刊戊",
+            "key": "syn2024robust",
+            "keywords": [],
+            "pages": "77-93",
+            "ref_type": "journal",
+            "title": "跨中心验证的分割鲁棒性观察.",
+            "volume": "9",
+            "year_raw": 2024
+          }
+        ],
+        "synthetic": true
+      },
+      "name": "parsed_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_reference_count",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "parse_citation_count",
+      "passed": true
+    },
+    {
+      "actual": 2026,
+      "expected": 2026,
+      "name": "parse_policy_year_max",
+      "passed": true
+    },
+    {
+      "actual": "CitationSchemaError",
+      "expected": "CitationSchemaError",
+      "name": "raises_CitationSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "CitationSchemaError",
+      "expected": "CitationSchemaError",
+      "name": "raises_CitationSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "CitationSchemaError",
+      "expected": "CitationSchemaError",
+      "name": "raises_CitationSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "CitationSchemaError",
+      "expected": "CitationSchemaError",
+      "name": "raises_CitationSchemaError_parse_input",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": "PolicyError",
+      "expected": "PolicyError",
+      "name": "raises_PolicyError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_reference_count",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "bundle_citation_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_all_existence_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_all_supports",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_reference_support_all_supports",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_error_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_dangling_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_uncited_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_doi_valid_rate",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_support_classified_rate",
+      "passed": true
+    },
+    {
+      "actual": [
+        "author_style",
+        "title_style",
+        "upstream_reference_missing",
+        "volume_missing"
+      ],
+      "expected": [
+        "author_style",
+        "title_style",
+        "upstream_reference_missing",
+        "volume_missing"
+      ],
+      "name": "bundle_revision_codes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_no_network_issue_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_constraints_all_ok",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "bundle_constraint_row_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_upstream_matched_keys",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_stats_existence_sum",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "bundle_stats_support_sum",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "bundle_status_sum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "undetermined"
+      ],
+      "expected": [
+        "undetermined"
+      ],
+      "name": "dangling_verdict_undetermined",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_has_existence_conclusion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "marker_absent_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "uncited_detected",
+      "passed": true
+    },
+    {
+      "actual": "not_cited",
+      "expected": "not_cited",
+      "name": "uncited_reference_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_citation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unsupported_branch_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unsupported_rate_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "out_of_context_branch_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "out_of_context_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "weak_branch_detected",
+      "passed": true
+    },
+    {
+      "actual": "weak_support",
+      "expected": "weak_support",
+      "name": "weak_reference_aggregate",
+      "passed": true
+    },
+    {
+      "actual": "identifier_malformed",
+      "expected": "identifier_malformed",
+      "name": "doi_malformed_branch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_malformed_issue_code",
+      "passed": true
+    },
+    {
+      "actual": "identifier_absent",
+      "expected": "identifier_absent",
+      "name": "doi_absent_branch",
+      "passed": true
+    },
+    {
+      "actual": "local_metadata_incomplete",
+      "expected": "local_metadata_incomplete",
+      "name": "incomplete_branch",
+      "passed": true
+    },
+    {
+      "actual": "record_conflict",
+      "expected": "record_conflict",
+      "name": "record_conflict_branch",
+      "passed": true
+    },
+    {
+      "actual": "year_implausible",
+      "expected": "year_implausible",
+      "name": "year_implausible_branch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "page_order_branch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "field_order_branch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_scope_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_existence_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_support_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_revision_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_existence_block_has_first_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_support_block_has_citation",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "detail_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "reference_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "revision_rows_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "issue_rows_sorted",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        1,
+        1
+      ],
+      "expected": [
+        2,
+        1,
+        1
+      ],
+      "name": "self_test_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": "1b9179d8e4b4e779804360d49255a3764c06ac857d8e456d26624ec0229256e2",
+      "expected": "1b9179d8e4b4e779804360d49255a3764c06ac857d8e456d26624ec0229256e2",
+      "name": "fingerprint_reproducible",
+      "passed": true
+    },
+    {
+      "actual": "1b9179d8e4b4e779804360d49255a3764c06ac857d8e456d26624ec0229256e2",
+      "expected": "1b9179d8e4b4e779804360d49255a3764c06ac857d8e456d26624ec0229256e2",
+      "name": "fingerprint_matches_payload",
+      "passed": true
+    },
+    {
+      "actual": {
+        "citations": [
+          {
+            "citation_id": "c01",
+            "claim": "一致性正则与伪标签筛选可以保持分割一致性",
+            "evidence_abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_text": "半监督分割的一致性正则训练流程。在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_title": "半监督分割的一致性正则训练流程",
+            "existence_statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）",
+            "issue_codes": [],
+            "key": "syn2021seg",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 1,
+            "reference_index": 1,
+            "resolved": true,
+            "section": "引言",
+            "sentence": "在标注稀缺条件下，一致性正则与伪标签筛选可以保持分割一致性 [syn2021seg]。",
+            "sentence_sha256_12": "c399b6ca2c99",
+            "statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）；支持度：支持（综合分 0.895）",
+            "support": {
+              "anchors": [
+                "一致",
+                "伪标",
+                "保持",
+                "分割",
+                "割一",
+                "性正",
+                "持分",
+                "标签",
+                "筛选",
+                "签筛",
+                "致性"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "一致",
+                  "伪标",
+                  "保持",
+                  "分割",
+                  "割一",
+                  "性正",
+                  "持分",
+                  "标签",
+                  "筛选",
+                  "签筛",
+                  "致性"
+                ],
+                "claim_chars": 20,
+                "claim_token_count": 11,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 64,
+                "evidence_containment": 0.34375,
+                "evidence_token_count": 32,
+                "matched_token_sample": [
+                  "一致",
+                  "伪标",
+                  "保持",
+                  "分割",
+                  "割一",
+                  "性正",
+                  "持分",
+                  "标签",
+                  "筛选",
+                  "签筛",
+                  "致性"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.475,
+              "matched_tokens": [
+                "一致",
+                "伪标",
+                "保持",
+                "分割",
+                "割一",
+                "性正",
+                "持分",
+                "标签",
+                "筛选",
+                "签筛",
+                "致性"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.895 达到支持阈值 0.620",
+              "score": 0.895,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c02",
+            "claim": "伪标签噪声会累积并影响训练稳定性",
+            "evidence_abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_text": "半监督分割的一致性正则训练流程。在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_title": "半监督分割的一致性正则训练流程",
+            "existence_statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）",
+            "issue_codes": [],
+            "key": "syn2021seg",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 2,
+            "reference_index": 1,
+            "resolved": true,
+            "section": "讨论",
+            "sentence": "伪标签噪声会累积并影响训练稳定性 [syn2021seg]。",
+            "sentence_sha256_12": "5a1602efcc8d",
+            "statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）；支持度：支持（综合分 0.884）",
+            "support": {
+              "anchors": [
+                "伪标",
+                "响训",
+                "噪声",
+                "定性",
+                "影响",
+                "标签",
+                "稳定",
+                "签噪",
+                "累积",
+                "练稳",
+                "训练"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "伪标",
+                  "响训",
+                  "噪声",
+                  "定性",
+                  "影响",
+                  "标签",
+                  "稳定",
+                  "签噪",
+                  "累积",
+                  "练稳",
+                  "训练"
+                ],
+                "claim_chars": 16,
+                "claim_token_count": 11,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 64,
+                "evidence_containment": 0.34375,
+                "evidence_token_count": 32,
+                "matched_token_sample": [
+                  "伪标",
+                  "响训",
+                  "噪声",
+                  "定性",
+                  "影响",
+                  "标签",
+                  "稳定",
+                  "签噪",
+                  "累积",
+                  "练稳",
+                  "训练"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.421053,
+              "matched_tokens": [
+                "伪标",
+                "响训",
+                "噪声",
+                "定性",
+                "影响",
+                "标签",
+                "稳定",
+                "签噪",
+                "累积",
+                "练稳",
+                "训练"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.884 达到支持阈值 0.620",
+              "score": 0.884211,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c03",
+            "claim": "评测口径差异会放大跨中心比较的方差",
+            "evidence_abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_text": "分割评测口径与标注预算的对照观察。评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_title": "分割评测口径与标注预算的对照观察",
+            "existence_statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）",
+            "issue_codes": [],
+            "key": "syn2022eval",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 3,
+            "reference_index": 2,
+            "resolved": true,
+            "section": "方法",
+            "sentence": "评测口径差异会放大跨中心比较的方差 [syn2022eval]。",
+            "sentence_sha256_12": "9fdf99e9a40a",
+            "statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）；支持度：支持（综合分 0.908）",
+            "support": {
+              "anchors": [
+                "口径",
+                "大跨",
+                "差异",
+                "径差",
+                "心比",
+                "方差",
+                "测口",
+                "评测"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "口径",
+                  "大跨",
+                  "差异",
+                  "径差",
+                  "心比",
+                  "方差",
+                  "测口",
+                  "评测"
+                ],
+                "claim_chars": 17,
+                "claim_token_count": 9,
+                "direction_claim_net": 1,
+                "direction_evidence_net": 1,
+                "evidence_chars": 49,
+                "evidence_containment": 0.428571,
+                "evidence_token_count": 21,
+                "matched_token_sample": [
+                  "口径",
+                  "大跨",
+                  "差异",
+                  "径差",
+                  "心比",
+                  "放大",
+                  "方差",
+                  "测口",
+                  "评测"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 1,
+              "direction_evidence": 1,
+              "label": "支持",
+              "lcs_ratio": 0.539683,
+              "matched_tokens": [
+                "口径",
+                "大跨",
+                "差异",
+                "径差",
+                "心比",
+                "放大",
+                "方差",
+                "测口",
+                "评测"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.908 达到支持阈值 0.620",
+              "score": 0.907937,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c04",
+            "claim": "综述比较全监督与半监督分割路线",
+            "evidence_abstract": "综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。",
+            "evidence_text": "医学影像分割方法综述。综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。",
+            "evidence_title": "医学影像分割方法综述",
+            "existence_statement": "存在性：题录 syn2020survey 见逐条结论（题录序号 3）",
+            "issue_codes": [],
+            "key": "syn2020survey",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 4,
+            "reference_index": 3,
+            "resolved": true,
+            "section": "引言",
+            "sentence": "综述比较全监督与半监督分割路线 [syn2020survey]。",
+            "sentence_sha256_12": "6b19eef05a35",
+            "statement": "存在性：题录 syn2020survey 见逐条结论（题录序号 3）；支持度：支持（综合分 0.913）",
+            "support": {
+              "anchors": [
+                "全监",
+                "分割",
+                "割路",
+                "半监",
+                "监督",
+                "督分",
+                "综述",
+                "路线",
+                "述比"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "全监",
+                  "分割",
+                  "割路",
+                  "半监",
+                  "监督",
+                  "督分",
+                  "综述",
+                  "路线",
+                  "述比"
+                ],
+                "claim_chars": 15,
+                "claim_token_count": 9,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 41,
+                "evidence_containment": 0.36,
+                "evidence_token_count": 25,
+                "matched_token_sample": [
+                  "全监",
+                  "分割",
+                  "割路",
+                  "半监",
+                  "监督",
+                  "督分",
+                  "综述",
+                  "路线",
+                  "述比"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.566038,
+              "matched_tokens": [
+                "全监",
+                "分割",
+                "割路",
+                "半监",
+                "监督",
+                "督分",
+                "综述",
+                "路线",
+                "述比"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.913 达到支持阈值 0.620",
+              "score": 0.913208,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c05",
+            "claim": "不确定性估计筛选伪标签可降低噪声累积",
+            "evidence_abstract": "以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。",
+            "evidence_text": "不确定性估计在伪标签筛选中的作用。以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。",
+            "evidence_title": "不确定性估计在伪标签筛选中的作用",
+            "existence_statement": "存在性：题录 syn2023unc 见逐条结论（题录序号 4）",
+            "issue_codes": [],
+            "key": "syn2023unc",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 5,
+            "reference_index": 4,
+            "resolved": true,
+            "section": "方法",
+            "sentence": "不确定性估计筛选伪标签可降低噪声累积 [syn2023unc]。",
+            "sentence_sha256_12": "433e6317a12b",
+            "statement": "存在性：题录 syn2023unc 见逐条结论（题录序号 4）；支持度：支持（综合分 0.909）",
+            "support": {
+              "anchors": [
+                "不确",
+                "伪标",
+                "估计",
+                "低噪",
+                "噪声",
+                "声累",
+                "定性",
+                "性估",
+                "标签",
+                "确定",
+                "筛选",
+                "累积",
+                "计筛",
+                "选伪"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "不确",
+                  "伪标",
+                  "估计",
+                  "低噪",
+                  "噪声",
+                  "声累",
+                  "定性",
+                  "性估",
+                  "标签",
+                  "确定",
+                  "筛选",
+                  "累积"
+                ],
+                "claim_chars": 18,
+                "claim_token_count": 15,
+                "direction_claim_net": -1,
+                "direction_evidence_net": -1,
+                "evidence_chars": 51,
+                "evidence_containment": 0.576923,
+                "evidence_token_count": 26,
+                "matched_token_sample": [
+                  "不确",
+                  "伪标",
+                  "估计",
+                  "低噪",
+                  "噪声",
+                  "声累",
+                  "定性",
+                  "性估",
+                  "标签",
+                  "确定",
+                  "筛选",
+                  "累积"
+                ],
+                "negation_claim": 1,
+                "negation_evidence": 2
+              },
+              "direction_claim": -1,
+              "direction_evidence": -1,
+              "label": "支持",
+              "lcs_ratio": 0.545455,
+              "matched_tokens": [
+                "不确",
+                "伪标",
+                "估计",
+                "低噪",
+                "噪声",
+                "声累",
+                "定性",
+                "性估",
+                "标签",
+                "确定",
+                "筛选",
+                "累积",
+                "计筛",
+                "选伪",
+                "降低"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.909 达到支持阈值 0.620",
+              "score": 0.909091,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c06",
+            "claim": "全监督分割依赖大规模像素级标注",
+            "evidence_abstract": "全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。",
+            "evidence_text": "全监督分割的基线配置与复现要点。全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。",
+            "evidence_title": "全监督分割的基线配置与复现要点",
+            "existence_statement": "存在性：题录 syn2019base 见逐条结论（题录序号 5）",
+            "issue_codes": [],
+            "key": "syn2019base",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 6,
+            "reference_index": 5,
+            "resolved": true,
+            "section": "引言",
+            "sentence": "全监督分割依赖大规模像素级标注 [syn2019base]。",
+            "sentence_sha256_12": "514a9d68dab4",
+            "statement": "存在性：题录 syn2019base 见逐条结论（题录序号 5）；支持度：支持（综合分 0.898）",
+            "support": {
+              "anchors": [
+                "依赖",
+                "像素",
+                "全监",
+                "分割",
+                "割依",
+                "大规",
+                "标注",
+                "模像",
+                "监督",
+                "督分",
+                "素级",
+                "级标",
+                "规模",
+                "赖大"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "依赖",
+                  "像素",
+                  "全监",
+                  "分割",
+                  "割依",
+                  "大规",
+                  "标注",
+                  "模像",
+                  "监督",
+                  "督分",
+                  "素级",
+                  "级标"
+                ],
+                "claim_chars": 15,
+                "claim_token_count": 14,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 50,
+                "evidence_containment": 0.5,
+                "evidence_token_count": 28,
+                "matched_token_sample": [
+                  "依赖",
+                  "像素",
+                  "全监",
+                  "分割",
+                  "割依",
+                  "大规",
+                  "标注",
+                  "模像",
+                  "监督",
+                  "督分",
+                  "素级",
+                  "级标"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.491803,
+              "matched_tokens": [
+                "依赖",
+                "像素",
+                "全监",
+                "分割",
+                "割依",
+                "大规",
+                "标注",
+                "模像",
+                "监督",
+                "督分",
+                "素级",
+                "级标",
+                "规模",
+                "赖大"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.898 达到支持阈值 0.620",
+              "score": 0.898361,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c07",
+            "claim": "跨中心验证显示分割一致性随中心差异变化",
+            "evidence_abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_text": "跨中心验证的分割鲁棒性观察.。跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_title": "跨中心验证的分割鲁棒性观察.",
+            "existence_statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）",
+            "issue_codes": [],
+            "key": "syn2024robust",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 7,
+            "reference_index": 6,
+            "resolved": true,
+            "section": "结果",
+            "sentence": "跨中心验证显示分割一致性随中心差异变化 [syn2024robust]。",
+            "sentence_sha256_12": "acd4f62ffa1b",
+            "statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）；支持度：支持（综合分 0.923）",
+            "support": {
+              "anchors": [
+                "一致",
+                "分割",
+                "割一",
+                "变化",
+                "差异",
+                "异变",
+                "心差",
+                "心验",
+                "性随",
+                "显示",
+                "示分",
+                "致性",
+                "证显",
+                "跨",
+                "验证"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "一致",
+                  "分割",
+                  "割一",
+                  "变化",
+                  "差异",
+                  "异变",
+                  "心差",
+                  "心验",
+                  "性随",
+                  "显示",
+                  "示分",
+                  "致性"
+                ],
+                "claim_chars": 19,
+                "claim_token_count": 15,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 46,
+                "evidence_containment": 0.555556,
+                "evidence_token_count": 27,
+                "matched_token_sample": [
+                  "一致",
+                  "分割",
+                  "割一",
+                  "变化",
+                  "差异",
+                  "异变",
+                  "心差",
+                  "心验",
+                  "性随",
+                  "显示",
+                  "示分",
+                  "致性"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.612903,
+              "matched_tokens": [
+                "一致",
+                "分割",
+                "割一",
+                "变化",
+                "差异",
+                "异变",
+                "心差",
+                "心验",
+                "性随",
+                "显示",
+                "示分",
+                "致性",
+                "证显",
+                "跨",
+                "验证"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.923 达到支持阈值 0.620",
+              "score": 0.922581,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c08",
+            "claim": "标注预算下降时指标波动上升",
+            "evidence_abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_text": "分割评测口径与标注预算的对照观察。评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_title": "分割评测口径与标注预算的对照观察",
+            "existence_statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）",
+            "issue_codes": [],
+            "key": "syn2022eval",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 8,
+            "reference_index": 2,
+            "resolved": true,
+            "section": "结果",
+            "sentence": "标注预算下降时指标波动上升 [syn2022eval]。",
+            "sentence_sha256_12": "c9900c3d0708",
+            "statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）；支持度：支持（综合分 0.888）",
+            "support": {
+              "anchors": [
+                "升",
+                "指标",
+                "标波",
+                "标注",
+                "波动",
+                "注预",
+                "降",
+                "预算"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "升",
+                  "指标",
+                  "标波",
+                  "标注",
+                  "波动",
+                  "注预",
+                  "降",
+                  "预算"
+                ],
+                "claim_chars": 13,
+                "claim_token_count": 8,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 1,
+                "evidence_chars": 49,
+                "evidence_containment": 0.380952,
+                "evidence_token_count": 21,
+                "matched_token_sample": [
+                  "升",
+                  "指标",
+                  "标波",
+                  "标注",
+                  "波动",
+                  "注预",
+                  "降",
+                  "预算"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 1,
+              "label": "支持",
+              "lcs_ratio": 0.440678,
+              "matched_tokens": [
+                "升",
+                "指标",
+                "标波",
+                "标注",
+                "波动",
+                "注预",
+                "降",
+                "预算"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.888 达到支持阈值 0.620",
+              "score": 0.888136,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c09",
+            "claim": "需要同时报告标注预算",
+            "evidence_abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_text": "跨中心验证的分割鲁棒性观察.。跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_title": "跨中心验证的分割鲁棒性观察.",
+            "existence_statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）",
+            "issue_codes": [],
+            "key": "syn2024robust",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 9,
+            "reference_index": 6,
+            "resolved": true,
+            "section": "讨论",
+            "sentence": "跨中心比较需要同时报告标注预算 [syn2024robust]。",
+            "sentence_sha256_12": "d2f2c121c533",
+            "statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）；支持度：支持（综合分 0.875）",
+            "support": {
+              "anchors": [
+                "告标",
+                "报告",
+                "标注",
+                "注预",
+                "要同",
+                "需要",
+                "预算"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "告标",
+                  "报告",
+                  "标注",
+                  "注预",
+                  "要同",
+                  "需要",
+                  "预算"
+                ],
+                "claim_chars": 10,
+                "claim_token_count": 7,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 46,
+                "evidence_containment": 0.259259,
+                "evidence_token_count": 27,
+                "matched_token_sample": [
+                  "告标",
+                  "报告",
+                  "标注",
+                  "注预",
+                  "要同",
+                  "需要",
+                  "预算"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.377358,
+              "matched_tokens": [
+                "告标",
+                "报告",
+                "标注",
+                "注预",
+                "要同",
+                "需要",
+                "预算"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.875 达到支持阈值 0.620",
+              "score": 0.875472,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          }
+        ],
+        "constraint_rows": [
+          {
+            "constraint": "reference_total",
+            "lower": 1.0,
+            "measured": 6.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "citation_total",
+            "lower": 1.0,
+            "measured": 9.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "doi_valid_rate",
+            "lower": 1.0,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "existence_consistent_rate",
+            "lower": 1.0,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "support_classified_rate",
+            "lower": 1.0,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "unsupported_rate",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "out_of_context_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "dangling_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "uncited_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "error_issue_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "issues",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "warning_issue_total",
+            "lower": 0.0,
+            "measured": 3.0,
+            "ok": true,
+            "scope": "issues",
+            "status": "ok",
+            "upper": 12.0
+          },
+          {
+            "constraint": "revision_total",
+            "lower": 0.0,
+            "measured": 4.0,
+            "ok": true,
+            "scope": "issues",
+            "status": "ok",
+            "upper": 40.0
+          }
+        ],
+        "fingerprint": "1b9179d8e4b4e779804360d49255a3764c06ac857d8e456d26624ec0229256e2",
+        "fingerprint_payload": {
+          "citations": [
+            {
+              "citation_id": "c01",
+              "key": "syn2021seg",
+              "score": 0.895,
+              "sentence_sha256_12": "c399b6ca2c99",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c02",
+              "key": "syn2021seg",
+              "score": 0.884211,
+              "sentence_sha256_12": "5a1602efcc8d",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c03",
+              "key": "syn2022eval",
+              "score": 0.907937,
+              "sentence_sha256_12": "9fdf99e9a40a",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c04",
+              "key": "syn2020survey",
+              "score": 0.913208,
+              "sentence_sha256_12": "6b19eef05a35",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c05",
+              "key": "syn2023unc",
+              "score": 0.909091,
+              "sentence_sha256_12": "433e6317a12b",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c06",
+              "key": "syn2019base",
+              "score": 0.898361,
+              "sentence_sha256_12": "514a9d68dab4",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c07",
+              "key": "syn2024robust",
+              "score": 0.922581,
+              "sentence_sha256_12": "acd4f62ffa1b",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c08",
+              "key": "syn2022eval",
+              "score": 0.888136,
+              "sentence_sha256_12": "c9900c3d0708",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c09",
+              "key": "syn2024robust",
+              "score": 0.875472,
+              "sentence_sha256_12": "d2f2c121c533",
+              "verdict": "supports"
+            }
+          ],
+          "idf_digest": "de548decfeae593a84c1394d90f83d257863fd0a4b8b9bb5620ac546b2cfd11c",
+          "issues": [
+            {
+              "code": "author_style",
+              "issue_id": "R04-01",
+              "severity": "warning"
+            },
+            {
+              "code": "title_style",
+              "issue_id": "R06-01",
+              "severity": "warning"
+            },
+            {
+              "code": "upstream_reference_missing",
+              "issue_id": "U02-missing",
+              "severity": "warning"
+            },
+            {
+              "code": "no_network_verification",
+              "issue_id": "G01-network",
+              "severity": "info"
+            },
+            {
+              "code": "volume_missing",
+              "issue_id": "R03-01",
+              "severity": "info"
+            }
+          ],
+          "manuscript": {
+            "language": "zh",
+            "title": "合成自检：引用核查输入",
+            "venue": "自检用虚拟刊物",
+            "version": "v1"
+          },
+          "network_checked": false,
+          "policy": {
+            "anchor_overlap_min": 2,
+            "max_dangling": 0,
+            "max_error_issues": 0,
+            "max_out_of_context": 0,
+            "max_revision_items": 40,
+            "max_uncited": 0,
+            "max_unsupported_rate": 0.0,
+            "max_warning_issues": 12,
+            "min_doi_valid_rate": 1.0,
+            "min_existence_consistent_rate": 1.0,
+            "min_references": 1,
+            "min_support_classified_rate": 1.0,
+            "require_doi": true,
+            "require_journal": true,
+            "support_threshold": 0.62,
+            "weak_threshold": 0.3,
+            "weight_coverage": 0.25,
+            "weight_lcs": 0.2,
+            "weight_sum": 1.0,
+            "weight_weighted": 0.55,
+            "year_max": 2026,
+            "year_min": 1900
+          },
+          "references": [
+            {
+              "doi": "10.1000/syn.2021.0001",
+              "existence": "local_metadata_consistent",
+              "key": "syn2021seg",
+              "sha256_12": "c831ee659480",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2022.0002",
+              "existence": "local_metadata_consistent",
+              "key": "syn2022eval",
+              "sha256_12": "039effd87470",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2020.0003",
+              "existence": "local_metadata_consistent",
+              "key": "syn2020survey",
+              "sha256_12": "709ea5a86738",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2023.0004",
+              "existence": "local_metadata_consistent",
+              "key": "syn2023unc",
+              "sha256_12": "289ed1fc479a",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2019.0005",
+              "existence": "local_metadata_consistent",
+              "key": "syn2019base",
+              "sha256_12": "eb48eed82702",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2024.0006",
+              "existence": "local_metadata_consistent",
+              "key": "syn2024robust",
+              "sha256_12": "75f879fb2b23",
+              "support": "supports"
+            }
+          ],
+          "revisions": [
+            "V001",
+            "V002",
+            "V003",
+            "V004"
+          ],
+          "stats": {
+            "author_recognized_rate": 0.9,
+            "author_total": 10,
+            "author_unrecognized_total": 1,
+            "citation_key_total": 6,
+            "citation_total": 9,
+            "constraint_failed": 0,
+            "constraint_total": 12,
+            "dangling_total": 0,
+            "doi_invalid_count": 0,
+            "doi_missing_count": 0,
+            "doi_present_count": 6,
+            "doi_valid_count": 6,
+            "doi_valid_rate": 1.0,
+            "duplicate_citation_total": 0,
+            "error_total": 0,
+            "existence_consistent_count": 6,
+            "existence_consistent_rate": 1.0,
+            "existence_counts": {
+              "identifier_absent": 0,
+              "identifier_malformed": 0,
+              "local_metadata_consistent": 6,
+              "local_metadata_incomplete": 0,
+              "record_conflict": 0,
+              "year_implausible": 0
+            },
+            "idf_default": 2.94591,
+            "idf_document_total": 6,
+            "idf_vocabulary": 130,
+            "info_total": 2,
+            "issue_total": 5,
+            "marker_absent_total": 0,
+            "needs_revision_total": 2,
+            "network_checked": false,
+            "out_of_context_total": 0,
+            "reference_support_counts": {
+              "contradicts": 0,
+              "not_cited": 0,
+              "supports": 6,
+              "undetermined": 0,
+              "unsupported": 0,
+              "weak_support": 0
+            },
+            "reference_total": 6,
+            "revision_total": 4,
+            "score_max": 0.922581,
+            "score_mean": 0.899333,
+            "score_min": 0.875472,
+            "support_classified_rate": 1.0,
+            "support_counts": {
+              "contradicts": 0,
+              "supports": 9,
+              "undetermined": 0,
+              "unsupported": 0,
+              "weak_support": 0
+            },
+            "uncited_total": 0,
+            "unsupported_rate": 0.0,
+            "upstream_available": true,
+            "upstream_doi_mismatch": 0,
+            "upstream_matched_keys": 0,
+            "upstream_missing_keys": 6,
+            "verification_scope": "offline_metadata_rules_only",
+            "warning_total": 3
+          },
+          "upstream_available": true,
+          "upstream_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "verification_scope": "offline_metadata_rules_only"
+        },
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "idf": {
+          "default_idf": 2.94591,
+          "document_total": 6,
+          "table": {
+            "一致": 1.847298,
+            "不确": 2.252763,
+            "伪标": 1.847298,
+            "估计": 2.252763,
+            "但": 2.252763,
+            "低噪": 2.252763,
+            "作用": 2.252763,
+            "依赖": 2.252763,
+            "保持": 2.252763,
+            "像分": 2.252763,
+            "像素": 2.252763,
+            "入一": 2.252763,
+            "全监": 1.847298,
+            "出跨": 2.252763,
+            "分割": 1.154151,
+            "割一": 1.847298,
+            "割依": 2.252763,
+            "割方": 2.252763,
+            "割评": 2.252763,
+            "割路": 2.252763,
+            "割鲁": 2.252763,
+            "医学": 2.252763,
+            "升": 2.252763,
+            "半监": 1.847298,
+            "变化": 2.252763,
+            "口径": 2.252763,
+            "告标": 2.252763,
+            "响复": 2.252763,
+            "响训": 2.252763,
+            "噪声": 1.847298,
+            "基线": 2.252763,
+            "声累": 2.252763,
+            "复现": 2.252763,
+            "大规": 2.252763,
+            "大跨": 2.252763,
+            "学影": 2.252763,
+            "定性": 1.847298,
+            "少系": 2.252763,
+            "差异": 1.847298,
+            "异变": 2.252763,
+            "引入": 2.252763,
+            "影像": 2.252763,
+            "影响": 1.847298,
+            "径差": 2.252763,
+            "心差": 2.252763,
+            "心比": 2.252763,
+            "心迁": 2.252763,
+            "心验": 2.252763,
+            "性估": 2.252763,
+            "性正": 2.252763,
+            "性观": 2.252763,
+            "性随": 2.252763,
+            "成本": 2.252763,
+            "报告": 2.252763,
+            "持分": 2.252763,
+            "指出": 2.252763,
+            "指标": 2.252763,
+            "收益": 2.252763,
+            "放大": 2.252763,
+            "方差": 2.252763,
+            "方法": 2.252763,
+            "显示": 2.252763,
+            "有限": 2.252763,
+            "条件": 2.252763,
+            "极端": 2.252763,
+            "标波": 2.252763,
+            "标注": 1.154151,
+            "标签": 1.847298,
+            "棒性": 2.252763,
+            "模像": 2.252763,
+            "比例": 2.252763,
+            "法综": 2.252763,
+            "波动": 2.252763,
+            "注成": 2.252763,
+            "注比": 2.252763,
+            "注稀": 2.252763,
+            "注预": 1.847298,
+            "流程": 2.252763,
+            "测口": 2.252763,
+            "照观": 2.252763,
+            "现结": 2.252763,
+            "现要": 2.252763,
+            "益有": 2.252763,
+            "监督": 1.559616,
+            "督分": 1.559616,
+            "确定": 2.252763,
+            "示分": 2.252763,
+            "移缺": 2.252763,
+            "稀缺": 2.252763,
+            "稳定": 2.252763,
+            "端标": 2.252763,
+            "筛选": 1.847298,
+            "签噪": 2.252763,
+            "签筛": 1.847298,
+            "系统": 2.252763,
+            "素级": 2.252763,
+            "累积": 1.847298,
+            "级标": 2.252763,
+            "线配": 2.252763,
+            "练流": 2.252763,
+            "练稳": 2.252763,
+            "结果": 2.252763,
+            "统比": 2.252763,
+            "综述": 2.252763,
+            "缺少": 2.252763,
+            "缺条": 2.252763,
+            "置影": 2.252763,
+            "致性": 1.847298,
+            "要同": 2.252763,
+            "要点": 2.252763,
+            "观察": 1.847298,
+            "规模": 2.252763,
+            "计筛": 2.252763,
+            "训练": 2.252763,
+            "证显": 2.252763,
+            "评测": 2.252763,
+            "赖大": 2.252763,
+            "跨": 2.252763,
+            "路线": 2.252763,
+            "迁移": 2.252763,
+            "述比": 2.252763,
+            "选伪": 2.252763,
+            "配置": 2.252763,
+            "降": 2.252763,
+            "降低": 2.252763,
+            "需要": 2.252763,
+            "预算": 1.847298,
+            "验证": 2.252763,
+            "高": 2.252763,
+            "鲁棒": 2.252763
+          },
+          "vocabulary": 130
+        },
+        "issues": [
+          {
+            "action": "把作者统一为“姓 + 首字母”或完整中文姓名，去掉 et al",
+            "code": "author_style",
+            "detail": "作者书写需规范：['Zhang']",
+            "evidence": "084_revision_list.csv",
+            "field": "authors",
+            "issue_id": "R04-01",
+            "severity": "warning",
+            "target_key": "syn2023unc",
+            "target_type": "reference"
+          },
+          {
+            "action": "去掉标题末尾句点，并核对大小写",
+            "code": "title_style",
+            "detail": "标题以句点结尾",
+            "evidence": "084_revision_list.csv",
+            "field": "title",
+            "issue_id": "R06-01",
+            "severity": "warning",
+            "target_key": "syn2024robust",
+            "target_type": "reference"
+          },
+          {
+            "action": "该键未出现在 082 参考文献表中：核对两处题录",
+            "code": "upstream_reference_missing",
+            "detail": "6 个引用键未出现在 082 参考文献表：['syn2019base', 'syn2020survey', 'syn2021seg', 'syn2022eval', 'syn2023unc', 'syn2024robust']",
+            "evidence": "084_revision_list.csv",
+            "field": "key",
+            "issue_id": "U02-missing",
+            "severity": "warning",
+            "target_key": "step:082",
+            "target_type": "global"
+          },
+          {
+            "action": "若需外部确认文献存在，须在联网环境另行核验",
+            "code": "no_network_verification",
+            "detail": "未联网核验：环境无网络，本报告只用本地规则检查 DOI 格式、字段完整性与正文—题录一致性；不构成文献存在性的外部确认",
+            "evidence": "084_revision_list.csv",
+            "field": "network",
+            "issue_id": "G01-network",
+            "severity": "info",
+            "target_key": "verification_scope",
+            "target_type": "global"
+          },
+          {
+            "action": "补卷号（若该刊有卷号）",
+            "code": "volume_missing",
+            "detail": "题录没有卷号",
+            "evidence": "084_revision_list.csv",
+            "field": "volume",
+            "issue_id": "R03-01",
+            "severity": "info",
+            "target_key": "syn2020survey",
+            "target_type": "reference"
+          }
+        ],
+        "manuscript": {
+          "language": "zh",
+          "title": "合成自检：引用核查输入",
+          "venue": "自检用虚拟刊物",
+          "version": "v1"
+        },
+        "mode": "selftest",
+        "policy": {
+          "anchor_overlap_min": 2,
+          "max_dangling": 0,
+          "max_error_issues": 0,
+          "max_out_of_context": 0,
+          "max_revision_items": 40,
+          "max_uncited": 0,
+          "max_unsupported_rate": 0.0,
+          "max_warning_issues": 12,
+          "min_doi_valid_rate": 1.0,
+          "min_existence_consistent_rate": 1.0,
+          "min_references": 1,
+          "min_support_classified_rate": 1.0,
+          "require_doi": true,
+          "require_journal": true,
+          "support_threshold": 0.62,
+          "weak_threshold": 0.3,
+          "weight_coverage": 0.25,
+          "weight_lcs": 0.2,
+          "weight_sum": 1.0,
+          "weight_weighted": 0.55,
+          "year_max": 2026,
+          "year_min": 1900
+        },
+        "references": [
+          {
+            "author_count": 2,
+            "best_score": 0.895,
+            "cited_count": 2,
+            "doi": "10.1000/syn.2021.0001",
+            "doi_normalized": "10.1000/syn.2021.0001",
+            "existence": {
+              "codes": [],
+              "doi_normalized": "10.1000/syn.2021.0001",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2021
+            },
+            "index": 1,
+            "issue_codes": [],
+            "key": "syn2021seg",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "c831ee659480",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（2 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.895,
+              0.884211
+            ],
+            "support_verdict": "supports",
+            "title": "半监督分割的一致性正则训练流程",
+            "worst_score": 0.884211,
+            "year": 2021
+          },
+          {
+            "author_count": 1,
+            "best_score": 0.907937,
+            "cited_count": 2,
+            "doi": "10.1000/syn.2022.0002",
+            "doi_normalized": "10.1000/syn.2022.0002",
+            "existence": {
+              "codes": [],
+              "doi_normalized": "10.1000/syn.2022.0002",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2022
+            },
+            "index": 2,
+            "issue_codes": [],
+            "key": "syn2022eval",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "039effd87470",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（2 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.907937,
+              0.888136
+            ],
+            "support_verdict": "supports",
+            "title": "分割评测口径与标注预算的对照观察",
+            "worst_score": 0.888136,
+            "year": 2022
+          },
+          {
+            "author_count": 3,
+            "best_score": 0.913208,
+            "cited_count": 1,
+            "doi": "10.1000/syn.2020.0003",
+            "doi_normalized": "10.1000/syn.2020.0003",
+            "existence": {
+              "codes": [
+                "volume_missing"
+              ],
+              "doi_normalized": "10.1000/syn.2020.0003",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2020
+            },
+            "index": 3,
+            "issue_codes": [
+              "volume_missing"
+            ],
+            "key": "syn2020survey",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "709ea5a86738",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（1 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.913208
+            ],
+            "support_verdict": "supports",
+            "title": "医学影像分割方法综述",
+            "worst_score": 0.913208,
+            "year": 2020
+          },
+          {
+            "author_count": 1,
+            "best_score": 0.909091,
+            "cited_count": 1,
+            "doi": "10.1000/syn.2023.0004",
+            "doi_normalized": "10.1000/syn.2023.0004",
+            "existence": {
+              "codes": [
+                "author_style"
+              ],
+              "doi_normalized": "10.1000/syn.2023.0004",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2023
+            },
+            "index": 4,
+            "issue_codes": [
+              "author_style"
+            ],
+            "key": "syn2023unc",
+            "needs_revision": true,
+            "ref_type": "journal",
+            "sha256_12": "289ed1fc479a",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（1 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.909091
+            ],
+            "support_verdict": "supports",
+            "title": "不确定性估计在伪标签筛选中的作用",
+            "worst_score": 0.909091,
+            "year": 2023
+          },
+          {
+            "author_count": 2,
+            "best_score": 0.898361,
+            "cited_count": 1,
+            "doi": "10.1000/syn.2019.0005",
+            "doi_normalized": "10.1000/syn.2019.0005",
+            "existence": {
+              "codes": [],
+              "doi_normalized": "10.1000/syn.2019.0005",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2019
+            },
+            "index": 5,
+            "issue_codes": [],
+            "key": "syn2019base",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "eb48eed82702",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（1 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.898361
+            ],
+            "support_verdict": "supports",
+            "title": "全监督分割的基线配置与复现要点",
+            "worst_score": 0.898361,
+            "year": 2019
+          },
+          {
+            "author_count": 1,
+            "best_score": 0.922581,
+            "cited_count": 2,
+            "doi": "10.1000/syn.2024.0006",
+            "doi_normalized": "10.1000/syn.2024.0006",
+            "existence": {
+              "codes": [
+                "title_style"
+              ],
+              "doi_normalized": "10.1000/syn.2024.0006",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2024
+            },
+            "index": 6,
+            "issue_codes": [
+              "title_style"
+            ],
+            "key": "syn2024robust",
+            "needs_revision": true,
+            "ref_type": "journal",
+            "sha256_12": "75f879fb2b23",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（2 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.922581,
+              0.875472
+            ],
+            "support_verdict": "supports",
+            "title": "跨中心验证的分割鲁棒性观察.",
+            "worst_score": 0.875472,
+            "year": 2024
+          }
+        ],
+        "revision_list": [
+          {
+            "action": "把作者统一为“姓 + 首字母”或完整中文姓名，去掉 et al",
+            "detail": "作者书写需规范：['Zhang']",
+            "evidence": "084_revision_list.csv",
+            "field": "authors",
+            "issue_code": "author_style",
+            "revision_id": "V001",
+            "severity": "warning",
+            "target_key": "syn2023unc",
+            "target_type": "reference"
+          },
+          {
+            "action": "去掉标题末尾句点，并核对大小写",
+            "detail": "标题以句点结尾",
+            "evidence": "084_revision_list.csv",
+            "field": "title",
+            "issue_code": "title_style",
+            "revision_id": "V002",
+            "severity": "warning",
+            "target_key": "syn2024robust",
+            "target_type": "reference"
+          },
+          {
+            "action": "该键未出现在 082 参考文献表中：核对两处题录",
+            "detail": "6 个引用键未出现在 082 参考文献表：['syn2019base', 'syn2020survey', 'syn2021seg', 'syn2022eval', 'syn2023unc', 'syn2024robust']",
+            "evidence": "084_revision_list.csv",
+            "field": "key",
+            "issue_code": "upstream_reference_missing",
+            "revision_id": "V003",
+            "severity": "warning",
+            "target_key": "step:082",
+            "target_type": "global"
+          },
+          {
+            "action": "补卷号（若该刊有卷号）",
+            "detail": "题录没有卷号",
+            "evidence": "084_revision_list.csv",
+            "field": "volume",
+            "issue_code": "volume_missing",
+            "revision_id": "V004",
+            "severity": "info",
+            "target_key": "syn2020survey",
+            "target_type": "reference"
+          }
+        ],
+        "scope": {
+          "existence_semantics": "存在性结论只表示本地元数据自洽程度，不表示已在现实世界核实文献存在",
+          "network_checked": false,
+          "network_statement": "未联网核验：环境无网络，本报告只用本地规则检查 DOI 格式、字段完整性与正文—题录一致性；不构成文献存在性的外部确认",
+          "support_semantics": "支持度是声称与题录证据文本的规则化重合度判定，属于筛查，不替代同行评议",
+          "verification_scope": "offline_metadata_rules_only"
+        },
+        "slug": "citation_verification",
+        "stats": {
+          "author_recognized_rate": 0.9,
+          "author_total": 10,
+          "author_unrecognized_total": 1,
+          "citation_key_total": 6,
+          "citation_total": 9,
+          "constraint_failed": 0,
+          "constraint_total": 12,
+          "dangling_total": 0,
+          "doi_invalid_count": 0,
+          "doi_missing_count": 0,
+          "doi_present_count": 6,
+          "doi_valid_count": 6,
+          "doi_valid_rate": 1.0,
+          "duplicate_citation_total": 0,
+          "error_total": 0,
+          "existence_consistent_count": 6,
+          "existence_consistent_rate": 1.0,
+          "existence_counts": {
+            "identifier_absent": 0,
+            "identifier_malformed": 0,
+            "local_metadata_consistent": 6,
+            "local_metadata_incomplete": 0,
+            "record_conflict": 0,
+            "year_implausible": 0
+          },
+          "idf_default": 2.94591,
+          "idf_document_total": 6,
+          "idf_vocabulary": 130,
+          "info_total": 2,
+          "issue_total": 5,
+          "marker_absent_total": 0,
+          "needs_revision_total": 2,
+          "network_checked": false,
+          "out_of_context_total": 0,
+          "reference_support_counts": {
+            "contradicts": 0,
+            "not_cited": 0,
+            "supports": 6,
+            "undetermined": 0,
+            "unsupported": 0,
+            "weak_support": 0
+          },
+          "reference_total": 6,
+          "revision_total": 4,
+          "score_max": 0.922581,
+          "score_mean": 0.899333,
+          "score_min": 0.875472,
+          "support_classified_rate": 1.0,
+          "support_counts": {
+            "contradicts": 0,
+            "supports": 9,
+            "undetermined": 0,
+            "unsupported": 0,
+            "weak_support": 0
+          },
+          "uncited_total": 0,
+          "unsupported_rate": 0.0,
+          "upstream_available": true,
+          "upstream_doi_mismatch": 0,
+          "upstream_matched_keys": 0,
+          "upstream_missing_keys": 6,
+          "verification_scope": "offline_metadata_rules_only",
+          "warning_total": 3
+        },
+        "step": 84,
+        "upstream": {
+          "comparison": {
+            "available": true,
+            "doi_mismatch": [],
+            "extra_in_upstream": [
+              "a2020",
+              "b2021"
+            ],
+            "matched_keys": [],
+            "missing_in_upstream": [
+              "syn2019base",
+              "syn2020survey",
+              "syn2021seg",
+              "syn2022eval",
+              "syn2023unc",
+              "syn2024robust"
+            ],
+            "reference_total": 6,
+            "upstream_total": 2
+          },
+          "state": {
+            "available": true,
+            "dois": {
+              "a2020": "10.1000/syn2021.0001",
+              "b2021": "10.1000/syn2022.0002"
+            },
+            "keys": [
+              "a2020",
+              "b2021"
+            ],
+            "label": "full_draft_v1",
+            "main_artifact": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+            "path": "082_full_draft_v1/outputs/082_references.csv",
+            "reason": "自测合成上游状态",
+            "rows": 2,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 82
+          }
+        }
+      },
+      "expected": {
+        "citations": [
+          {
+            "citation_id": "c01",
+            "claim": "一致性正则与伪标签筛选可以保持分割一致性",
+            "evidence_abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_text": "半监督分割的一致性正则训练流程。在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_title": "半监督分割的一致性正则训练流程",
+            "existence_statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）",
+            "issue_codes": [],
+            "key": "syn2021seg",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 1,
+            "reference_index": 1,
+            "resolved": true,
+            "section": "引言",
+            "sentence": "在标注稀缺条件下，一致性正则与伪标签筛选可以保持分割一致性 [syn2021seg]。",
+            "sentence_sha256_12": "c399b6ca2c99",
+            "statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）；支持度：支持（综合分 0.895）",
+            "support": {
+              "anchors": [
+                "一致",
+                "伪标",
+                "保持",
+                "分割",
+                "割一",
+                "性正",
+                "持分",
+                "标签",
+                "筛选",
+                "签筛",
+                "致性"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "一致",
+                  "伪标",
+                  "保持",
+                  "分割",
+                  "割一",
+                  "性正",
+                  "持分",
+                  "标签",
+                  "筛选",
+                  "签筛",
+                  "致性"
+                ],
+                "claim_chars": 20,
+                "claim_token_count": 11,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 64,
+                "evidence_containment": 0.34375,
+                "evidence_token_count": 32,
+                "matched_token_sample": [
+                  "一致",
+                  "伪标",
+                  "保持",
+                  "分割",
+                  "割一",
+                  "性正",
+                  "持分",
+                  "标签",
+                  "筛选",
+                  "签筛",
+                  "致性"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.475,
+              "matched_tokens": [
+                "一致",
+                "伪标",
+                "保持",
+                "分割",
+                "割一",
+                "性正",
+                "持分",
+                "标签",
+                "筛选",
+                "签筛",
+                "致性"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.895 达到支持阈值 0.620",
+              "score": 0.895,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c02",
+            "claim": "伪标签噪声会累积并影响训练稳定性",
+            "evidence_abstract": "在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_text": "半监督分割的一致性正则训练流程。在标注稀缺条件下引入一致性正则与伪标签筛选，可保持分割一致性；伪标签噪声会累积并影响训练稳定性。",
+            "evidence_title": "半监督分割的一致性正则训练流程",
+            "existence_statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）",
+            "issue_codes": [],
+            "key": "syn2021seg",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 2,
+            "reference_index": 1,
+            "resolved": true,
+            "section": "讨论",
+            "sentence": "伪标签噪声会累积并影响训练稳定性 [syn2021seg]。",
+            "sentence_sha256_12": "5a1602efcc8d",
+            "statement": "存在性：题录 syn2021seg 见逐条结论（题录序号 1）；支持度：支持（综合分 0.884）",
+            "support": {
+              "anchors": [
+                "伪标",
+                "响训",
+                "噪声",
+                "定性",
+                "影响",
+                "标签",
+                "稳定",
+                "签噪",
+                "累积",
+                "练稳",
+                "训练"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "伪标",
+                  "响训",
+                  "噪声",
+                  "定性",
+                  "影响",
+                  "标签",
+                  "稳定",
+                  "签噪",
+                  "累积",
+                  "练稳",
+                  "训练"
+                ],
+                "claim_chars": 16,
+                "claim_token_count": 11,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 64,
+                "evidence_containment": 0.34375,
+                "evidence_token_count": 32,
+                "matched_token_sample": [
+                  "伪标",
+                  "响训",
+                  "噪声",
+                  "定性",
+                  "影响",
+                  "标签",
+                  "稳定",
+                  "签噪",
+                  "累积",
+                  "练稳",
+                  "训练"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.421053,
+              "matched_tokens": [
+                "伪标",
+                "响训",
+                "噪声",
+                "定性",
+                "影响",
+                "标签",
+                "稳定",
+                "签噪",
+                "累积",
+                "练稳",
+                "训练"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.884 达到支持阈值 0.620",
+              "score": 0.884211,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c03",
+            "claim": "评测口径差异会放大跨中心比较的方差",
+            "evidence_abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_text": "分割评测口径与标注预算的对照观察。评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_title": "分割评测口径与标注预算的对照观察",
+            "existence_statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）",
+            "issue_codes": [],
+            "key": "syn2022eval",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 3,
+            "reference_index": 2,
+            "resolved": true,
+            "section": "方法",
+            "sentence": "评测口径差异会放大跨中心比较的方差 [syn2022eval]。",
+            "sentence_sha256_12": "9fdf99e9a40a",
+            "statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）；支持度：支持（综合分 0.908）",
+            "support": {
+              "anchors": [
+                "口径",
+                "大跨",
+                "差异",
+                "径差",
+                "心比",
+                "方差",
+                "测口",
+                "评测"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "口径",
+                  "大跨",
+                  "差异",
+                  "径差",
+                  "心比",
+                  "方差",
+                  "测口",
+                  "评测"
+                ],
+                "claim_chars": 17,
+                "claim_token_count": 9,
+                "direction_claim_net": 1,
+                "direction_evidence_net": 1,
+                "evidence_chars": 49,
+                "evidence_containment": 0.428571,
+                "evidence_token_count": 21,
+                "matched_token_sample": [
+                  "口径",
+                  "大跨",
+                  "差异",
+                  "径差",
+                  "心比",
+                  "放大",
+                  "方差",
+                  "测口",
+                  "评测"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 1,
+              "direction_evidence": 1,
+              "label": "支持",
+              "lcs_ratio": 0.539683,
+              "matched_tokens": [
+                "口径",
+                "大跨",
+                "差异",
+                "径差",
+                "心比",
+                "放大",
+                "方差",
+                "测口",
+                "评测"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.908 达到支持阈值 0.620",
+              "score": 0.907937,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c04",
+            "claim": "综述比较全监督与半监督分割路线",
+            "evidence_abstract": "综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。",
+            "evidence_text": "医学影像分割方法综述。综述比较全监督与半监督分割路线，指出跨中心迁移缺少系统比较。",
+            "evidence_title": "医学影像分割方法综述",
+            "existence_statement": "存在性：题录 syn2020survey 见逐条结论（题录序号 3）",
+            "issue_codes": [],
+            "key": "syn2020survey",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 4,
+            "reference_index": 3,
+            "resolved": true,
+            "section": "引言",
+            "sentence": "综述比较全监督与半监督分割路线 [syn2020survey]。",
+            "sentence_sha256_12": "6b19eef05a35",
+            "statement": "存在性：题录 syn2020survey 见逐条结论（题录序号 3）；支持度：支持（综合分 0.913）",
+            "support": {
+              "anchors": [
+                "全监",
+                "分割",
+                "割路",
+                "半监",
+                "监督",
+                "督分",
+                "综述",
+                "路线",
+                "述比"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "全监",
+                  "分割",
+                  "割路",
+                  "半监",
+                  "监督",
+                  "督分",
+                  "综述",
+                  "路线",
+                  "述比"
+                ],
+                "claim_chars": 15,
+                "claim_token_count": 9,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 41,
+                "evidence_containment": 0.36,
+                "evidence_token_count": 25,
+                "matched_token_sample": [
+                  "全监",
+                  "分割",
+                  "割路",
+                  "半监",
+                  "监督",
+                  "督分",
+                  "综述",
+                  "路线",
+                  "述比"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.566038,
+              "matched_tokens": [
+                "全监",
+                "分割",
+                "割路",
+                "半监",
+                "监督",
+                "督分",
+                "综述",
+                "路线",
+                "述比"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.913 达到支持阈值 0.620",
+              "score": 0.913208,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c05",
+            "claim": "不确定性估计筛选伪标签可降低噪声累积",
+            "evidence_abstract": "以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。",
+            "evidence_text": "不确定性估计在伪标签筛选中的作用。以不确定性估计筛选伪标签可降低噪声累积，但在极端标注比例下收益有限。",
+            "evidence_title": "不确定性估计在伪标签筛选中的作用",
+            "existence_statement": "存在性：题录 syn2023unc 见逐条结论（题录序号 4）",
+            "issue_codes": [],
+            "key": "syn2023unc",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 5,
+            "reference_index": 4,
+            "resolved": true,
+            "section": "方法",
+            "sentence": "不确定性估计筛选伪标签可降低噪声累积 [syn2023unc]。",
+            "sentence_sha256_12": "433e6317a12b",
+            "statement": "存在性：题录 syn2023unc 见逐条结论（题录序号 4）；支持度：支持（综合分 0.909）",
+            "support": {
+              "anchors": [
+                "不确",
+                "伪标",
+                "估计",
+                "低噪",
+                "噪声",
+                "声累",
+                "定性",
+                "性估",
+                "标签",
+                "确定",
+                "筛选",
+                "累积",
+                "计筛",
+                "选伪"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "不确",
+                  "伪标",
+                  "估计",
+                  "低噪",
+                  "噪声",
+                  "声累",
+                  "定性",
+                  "性估",
+                  "标签",
+                  "确定",
+                  "筛选",
+                  "累积"
+                ],
+                "claim_chars": 18,
+                "claim_token_count": 15,
+                "direction_claim_net": -1,
+                "direction_evidence_net": -1,
+                "evidence_chars": 51,
+                "evidence_containment": 0.576923,
+                "evidence_token_count": 26,
+                "matched_token_sample": [
+                  "不确",
+                  "伪标",
+                  "估计",
+                  "低噪",
+                  "噪声",
+                  "声累",
+                  "定性",
+                  "性估",
+                  "标签",
+                  "确定",
+                  "筛选",
+                  "累积"
+                ],
+                "negation_claim": 1,
+                "negation_evidence": 2
+              },
+              "direction_claim": -1,
+              "direction_evidence": -1,
+              "label": "支持",
+              "lcs_ratio": 0.545455,
+              "matched_tokens": [
+                "不确",
+                "伪标",
+                "估计",
+                "低噪",
+                "噪声",
+                "声累",
+                "定性",
+                "性估",
+                "标签",
+                "确定",
+                "筛选",
+                "累积",
+                "计筛",
+                "选伪",
+                "降低"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.909 达到支持阈值 0.620",
+              "score": 0.909091,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c06",
+            "claim": "全监督分割依赖大规模像素级标注",
+            "evidence_abstract": "全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。",
+            "evidence_text": "全监督分割的基线配置与复现要点。全监督分割依赖大规模像素级标注，标注成本较高；基线配置影响复现结果。",
+            "evidence_title": "全监督分割的基线配置与复现要点",
+            "existence_statement": "存在性：题录 syn2019base 见逐条结论（题录序号 5）",
+            "issue_codes": [],
+            "key": "syn2019base",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 6,
+            "reference_index": 5,
+            "resolved": true,
+            "section": "引言",
+            "sentence": "全监督分割依赖大规模像素级标注 [syn2019base]。",
+            "sentence_sha256_12": "514a9d68dab4",
+            "statement": "存在性：题录 syn2019base 见逐条结论（题录序号 5）；支持度：支持（综合分 0.898）",
+            "support": {
+              "anchors": [
+                "依赖",
+                "像素",
+                "全监",
+                "分割",
+                "割依",
+                "大规",
+                "标注",
+                "模像",
+                "监督",
+                "督分",
+                "素级",
+                "级标",
+                "规模",
+                "赖大"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "依赖",
+                  "像素",
+                  "全监",
+                  "分割",
+                  "割依",
+                  "大规",
+                  "标注",
+                  "模像",
+                  "监督",
+                  "督分",
+                  "素级",
+                  "级标"
+                ],
+                "claim_chars": 15,
+                "claim_token_count": 14,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 50,
+                "evidence_containment": 0.5,
+                "evidence_token_count": 28,
+                "matched_token_sample": [
+                  "依赖",
+                  "像素",
+                  "全监",
+                  "分割",
+                  "割依",
+                  "大规",
+                  "标注",
+                  "模像",
+                  "监督",
+                  "督分",
+                  "素级",
+                  "级标"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.491803,
+              "matched_tokens": [
+                "依赖",
+                "像素",
+                "全监",
+                "分割",
+                "割依",
+                "大规",
+                "标注",
+                "模像",
+                "监督",
+                "督分",
+                "素级",
+                "级标",
+                "规模",
+                "赖大"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.898 达到支持阈值 0.620",
+              "score": 0.898361,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c07",
+            "claim": "跨中心验证显示分割一致性随中心差异变化",
+            "evidence_abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_text": "跨中心验证的分割鲁棒性观察.。跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_title": "跨中心验证的分割鲁棒性观察.",
+            "existence_statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）",
+            "issue_codes": [],
+            "key": "syn2024robust",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 7,
+            "reference_index": 6,
+            "resolved": true,
+            "section": "结果",
+            "sentence": "跨中心验证显示分割一致性随中心差异变化 [syn2024robust]。",
+            "sentence_sha256_12": "acd4f62ffa1b",
+            "statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）；支持度：支持（综合分 0.923）",
+            "support": {
+              "anchors": [
+                "一致",
+                "分割",
+                "割一",
+                "变化",
+                "差异",
+                "异变",
+                "心差",
+                "心验",
+                "性随",
+                "显示",
+                "示分",
+                "致性",
+                "证显",
+                "跨",
+                "验证"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "一致",
+                  "分割",
+                  "割一",
+                  "变化",
+                  "差异",
+                  "异变",
+                  "心差",
+                  "心验",
+                  "性随",
+                  "显示",
+                  "示分",
+                  "致性"
+                ],
+                "claim_chars": 19,
+                "claim_token_count": 15,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 46,
+                "evidence_containment": 0.555556,
+                "evidence_token_count": 27,
+                "matched_token_sample": [
+                  "一致",
+                  "分割",
+                  "割一",
+                  "变化",
+                  "差异",
+                  "异变",
+                  "心差",
+                  "心验",
+                  "性随",
+                  "显示",
+                  "示分",
+                  "致性"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.612903,
+              "matched_tokens": [
+                "一致",
+                "分割",
+                "割一",
+                "变化",
+                "差异",
+                "异变",
+                "心差",
+                "心验",
+                "性随",
+                "显示",
+                "示分",
+                "致性",
+                "证显",
+                "跨",
+                "验证"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.923 达到支持阈值 0.620",
+              "score": 0.922581,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c08",
+            "claim": "标注预算下降时指标波动上升",
+            "evidence_abstract": "评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_text": "分割评测口径与标注预算的对照观察。评测口径差异会放大跨中心比较的方差；标注预算下降时指标波动上升。",
+            "evidence_title": "分割评测口径与标注预算的对照观察",
+            "existence_statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）",
+            "issue_codes": [],
+            "key": "syn2022eval",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 8,
+            "reference_index": 2,
+            "resolved": true,
+            "section": "结果",
+            "sentence": "标注预算下降时指标波动上升 [syn2022eval]。",
+            "sentence_sha256_12": "c9900c3d0708",
+            "statement": "存在性：题录 syn2022eval 见逐条结论（题录序号 2）；支持度：支持（综合分 0.888）",
+            "support": {
+              "anchors": [
+                "升",
+                "指标",
+                "标波",
+                "标注",
+                "波动",
+                "注预",
+                "降",
+                "预算"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "升",
+                  "指标",
+                  "标波",
+                  "标注",
+                  "波动",
+                  "注预",
+                  "降",
+                  "预算"
+                ],
+                "claim_chars": 13,
+                "claim_token_count": 8,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 1,
+                "evidence_chars": 49,
+                "evidence_containment": 0.380952,
+                "evidence_token_count": 21,
+                "matched_token_sample": [
+                  "升",
+                  "指标",
+                  "标波",
+                  "标注",
+                  "波动",
+                  "注预",
+                  "降",
+                  "预算"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 1,
+              "label": "支持",
+              "lcs_ratio": 0.440678,
+              "matched_tokens": [
+                "升",
+                "指标",
+                "标波",
+                "标注",
+                "波动",
+                "注预",
+                "降",
+                "预算"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.888 达到支持阈值 0.620",
+              "score": 0.888136,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          },
+          {
+            "citation_id": "c09",
+            "claim": "需要同时报告标注预算",
+            "evidence_abstract": "跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_text": "跨中心验证的分割鲁棒性观察.。跨中心验证显示分割一致性随中心差异变化，需要同时报告标注预算。",
+            "evidence_title": "跨中心验证的分割鲁棒性观察.",
+            "existence_statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）",
+            "issue_codes": [],
+            "key": "syn2024robust",
+            "marker_present": true,
+            "needs_revision": false,
+            "order": 9,
+            "reference_index": 6,
+            "resolved": true,
+            "section": "讨论",
+            "sentence": "跨中心比较需要同时报告标注预算 [syn2024robust]。",
+            "sentence_sha256_12": "d2f2c121c533",
+            "statement": "存在性：题录 syn2024robust 见逐条结论（题录序号 6）；支持度：支持（综合分 0.875）",
+            "support": {
+              "anchors": [
+                "告标",
+                "报告",
+                "标注",
+                "注预",
+                "要同",
+                "需要",
+                "预算"
+              ],
+              "coverage": 1.0,
+              "detail": {
+                "anchor_sample": [
+                  "告标",
+                  "报告",
+                  "标注",
+                  "注预",
+                  "要同",
+                  "需要",
+                  "预算"
+                ],
+                "claim_chars": 10,
+                "claim_token_count": 7,
+                "direction_claim_net": 0,
+                "direction_evidence_net": 0,
+                "evidence_chars": 46,
+                "evidence_containment": 0.259259,
+                "evidence_token_count": 27,
+                "matched_token_sample": [
+                  "告标",
+                  "报告",
+                  "标注",
+                  "注预",
+                  "要同",
+                  "需要",
+                  "预算"
+                ],
+                "negation_claim": 0,
+                "negation_evidence": 0
+              },
+              "direction_claim": 0,
+              "direction_evidence": 0,
+              "label": "支持",
+              "lcs_ratio": 0.377358,
+              "matched_tokens": [
+                "告标",
+                "报告",
+                "标注",
+                "注预",
+                "要同",
+                "需要",
+                "预算"
+              ],
+              "out_of_context": false,
+              "polarity_divergence": false,
+              "reason": "综合分 0.875 达到支持阈值 0.620",
+              "score": 0.875472,
+              "verdict": "supports",
+              "weighted_coverage": 1.0
+            }
+          }
+        ],
+        "constraint_rows": [
+          {
+            "constraint": "reference_total",
+            "lower": 1.0,
+            "measured": 6.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "citation_total",
+            "lower": 1.0,
+            "measured": 9.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "doi_valid_rate",
+            "lower": 1.0,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "existence_consistent_rate",
+            "lower": 1.0,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "support_classified_rate",
+            "lower": 1.0,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "unsupported_rate",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "out_of_context_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "dangling_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "citations",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "uncited_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "references",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "error_issue_total",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "issues",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "warning_issue_total",
+            "lower": 0.0,
+            "measured": 3.0,
+            "ok": true,
+            "scope": "issues",
+            "status": "ok",
+            "upper": 12.0
+          },
+          {
+            "constraint": "revision_total",
+            "lower": 0.0,
+            "measured": 4.0,
+            "ok": true,
+            "scope": "issues",
+            "status": "ok",
+            "upper": 40.0
+          }
+        ],
+        "fingerprint": "1b9179d8e4b4e779804360d49255a3764c06ac857d8e456d26624ec0229256e2",
+        "fingerprint_payload": {
+          "citations": [
+            {
+              "citation_id": "c01",
+              "key": "syn2021seg",
+              "score": 0.895,
+              "sentence_sha256_12": "c399b6ca2c99",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c02",
+              "key": "syn2021seg",
+              "score": 0.884211,
+              "sentence_sha256_12": "5a1602efcc8d",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c03",
+              "key": "syn2022eval",
+              "score": 0.907937,
+              "sentence_sha256_12": "9fdf99e9a40a",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c04",
+              "key": "syn2020survey",
+              "score": 0.913208,
+              "sentence_sha256_12": "6b19eef05a35",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c05",
+              "key": "syn2023unc",
+              "score": 0.909091,
+              "sentence_sha256_12": "433e6317a12b",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c06",
+              "key": "syn2019base",
+              "score": 0.898361,
+              "sentence_sha256_12": "514a9d68dab4",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c07",
+              "key": "syn2024robust",
+              "score": 0.922581,
+              "sentence_sha256_12": "acd4f62ffa1b",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c08",
+              "key": "syn2022eval",
+              "score": 0.888136,
+              "sentence_sha256_12": "c9900c3d0708",
+              "verdict": "supports"
+            },
+            {
+              "citation_id": "c09",
+              "key": "syn2024robust",
+              "score": 0.875472,
+              "sentence_sha256_12": "d2f2c121c533",
+              "verdict": "supports"
+            }
+          ],
+          "idf_digest": "de548decfeae593a84c1394d90f83d257863fd0a4b8b9bb5620ac546b2cfd11c",
+          "issues": [
+            {
+              "code": "author_style",
+              "issue_id": "R04-01",
+              "severity": "warning"
+            },
+            {
+              "code": "title_style",
+              "issue_id": "R06-01",
+              "severity": "warning"
+            },
+            {
+              "code": "upstream_reference_missing",
+              "issue_id": "U02-missing",
+              "severity": "warning"
+            },
+            {
+              "code": "no_network_verification",
+              "issue_id": "G01-network",
+              "severity": "info"
+            },
+            {
+              "code": "volume_missing",
+              "issue_id": "R03-01",
+              "severity": "info"
+            }
+          ],
+          "manuscript": {
+            "language": "zh",
+            "title": "合成自检：引用核查输入",
+            "venue": "自检用虚拟刊物",
+            "version": "v1"
+          },
+          "network_checked": false,
+          "policy": {
+            "anchor_overlap_min": 2,
+            "max_dangling": 0,
+            "max_error_issues": 0,
+            "max_out_of_context": 0,
+            "max_revision_items": 40,
+            "max_uncited": 0,
+            "max_unsupported_rate": 0.0,
+            "max_warning_issues": 12,
+            "min_doi_valid_rate": 1.0,
+            "min_existence_consistent_rate": 1.0,
+            "min_references": 1,
+            "min_support_classified_rate": 1.0,
+            "require_doi": true,
+            "require_journal": true,
+            "support_threshold": 0.62,
+            "weak_threshold": 0.3,
+            "weight_coverage": 0.25,
+            "weight_lcs": 0.2,
+            "weight_sum": 1.0,
+            "weight_weighted": 0.55,
+            "year_max": 2026,
+            "year_min": 1900
+          },
+          "references": [
+            {
+              "doi": "10.1000/syn.2021.0001",
+              "existence": "local_metadata_consistent",
+              "key": "syn2021seg",
+              "sha256_12": "c831ee659480",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2022.0002",
+              "existence": "local_metadata_consistent",
+              "key": "syn2022eval",
+              "sha256_12": "039effd87470",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2020.0003",
+              "existence": "local_metadata_consistent",
+              "key": "syn2020survey",
+              "sha256_12": "709ea5a86738",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2023.0004",
+              "existence": "local_metadata_consistent",
+              "key": "syn2023unc",
+              "sha256_12": "289ed1fc479a",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2019.0005",
+              "existence": "local_metadata_consistent",
+              "key": "syn2019base",
+              "sha256_12": "eb48eed82702",
+              "support": "supports"
+            },
+            {
+              "doi": "10.1000/syn.2024.0006",
+              "existence": "local_metadata_consistent",
+              "key": "syn2024robust",
+              "sha256_12": "75f879fb2b23",
+              "support": "supports"
+            }
+          ],
+          "revisions": [
+            "V001",
+            "V002",
+            "V003",
+            "V004"
+          ],
+          "stats": {
+            "author_recognized_rate": 0.9,
+            "author_total": 10,
+            "author_unrecognized_total": 1,
+            "citation_key_total": 6,
+            "citation_total": 9,
+            "constraint_failed": 0,
+            "constraint_total": 12,
+            "dangling_total": 0,
+            "doi_invalid_count": 0,
+            "doi_missing_count": 0,
+            "doi_present_count": 6,
+            "doi_valid_count": 6,
+            "doi_valid_rate": 1.0,
+            "duplicate_citation_total": 0,
+            "error_total": 0,
+            "existence_consistent_count": 6,
+            "existence_consistent_rate": 1.0,
+            "existence_counts": {
+              "identifier_absent": 0,
+              "identifier_malformed": 0,
+              "local_metadata_consistent": 6,
+              "local_metadata_incomplete": 0,
+              "record_conflict": 0,
+              "year_implausible": 0
+            },
+            "idf_default": 2.94591,
+            "idf_document_total": 6,
+            "idf_vocabulary": 130,
+            "info_total": 2,
+            "issue_total": 5,
+            "marker_absent_total": 0,
+            "needs_revision_total": 2,
+            "network_checked": false,
+            "out_of_context_total": 0,
+            "reference_support_counts": {
+              "contradicts": 0,
+              "not_cited": 0,
+              "supports": 6,
+              "undetermined": 0,
+              "unsupported": 0,
+              "weak_support": 0
+            },
+            "reference_total": 6,
+            "revision_total": 4,
+            "score_max": 0.922581,
+            "score_mean": 0.899333,
+            "score_min": 0.875472,
+            "support_classified_rate": 1.0,
+            "support_counts": {
+              "contradicts": 0,
+              "supports": 9,
+              "undetermined": 0,
+              "unsupported": 0,
+              "weak_support": 0
+            },
+            "uncited_total": 0,
+            "unsupported_rate": 0.0,
+            "upstream_available": true,
+            "upstream_doi_mismatch": 0,
+            "upstream_matched_keys": 0,
+            "upstream_missing_keys": 6,
+            "verification_scope": "offline_metadata_rules_only",
+            "warning_total": 3
+          },
+          "upstream_available": true,
+          "upstream_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "verification_scope": "offline_metadata_rules_only"
+        },
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "idf": {
+          "default_idf": 2.94591,
+          "document_total": 6,
+          "table": {
+            "一致": 1.847298,
+            "不确": 2.252763,
+            "伪标": 1.847298,
+            "估计": 2.252763,
+            "但": 2.252763,
+            "低噪": 2.252763,
+            "作用": 2.252763,
+            "依赖": 2.252763,
+            "保持": 2.252763,
+            "像分": 2.252763,
+            "像素": 2.252763,
+            "入一": 2.252763,
+            "全监": 1.847298,
+            "出跨": 2.252763,
+            "分割": 1.154151,
+            "割一": 1.847298,
+            "割依": 2.252763,
+            "割方": 2.252763,
+            "割评": 2.252763,
+            "割路": 2.252763,
+            "割鲁": 2.252763,
+            "医学": 2.252763,
+            "升": 2.252763,
+            "半监": 1.847298,
+            "变化": 2.252763,
+            "口径": 2.252763,
+            "告标": 2.252763,
+            "响复": 2.252763,
+            "响训": 2.252763,
+            "噪声": 1.847298,
+            "基线": 2.252763,
+            "声累": 2.252763,
+            "复现": 2.252763,
+            "大规": 2.252763,
+            "大跨": 2.252763,
+            "学影": 2.252763,
+            "定性": 1.847298,
+            "少系": 2.252763,
+            "差异": 1.847298,
+            "异变": 2.252763,
+            "引入": 2.252763,
+            "影像": 2.252763,
+            "影响": 1.847298,
+            "径差": 2.252763,
+            "心差": 2.252763,
+            "心比": 2.252763,
+            "心迁": 2.252763,
+            "心验": 2.252763,
+            "性估": 2.252763,
+            "性正": 2.252763,
+            "性观": 2.252763,
+            "性随": 2.252763,
+            "成本": 2.252763,
+            "报告": 2.252763,
+            "持分": 2.252763,
+            "指出": 2.252763,
+            "指标": 2.252763,
+            "收益": 2.252763,
+            "放大": 2.252763,
+            "方差": 2.252763,
+            "方法": 2.252763,
+            "显示": 2.252763,
+            "有限": 2.252763,
+            "条件": 2.252763,
+            "极端": 2.252763,
+            "标波": 2.252763,
+            "标注": 1.154151,
+            "标签": 1.847298,
+            "棒性": 2.252763,
+            "模像": 2.252763,
+            "比例": 2.252763,
+            "法综": 2.252763,
+            "波动": 2.252763,
+            "注成": 2.252763,
+            "注比": 2.252763,
+            "注稀": 2.252763,
+            "注预": 1.847298,
+            "流程": 2.252763,
+            "测口": 2.252763,
+            "照观": 2.252763,
+            "现结": 2.252763,
+            "现要": 2.252763,
+            "益有": 2.252763,
+            "监督": 1.559616,
+            "督分": 1.559616,
+            "确定": 2.252763,
+            "示分": 2.252763,
+            "移缺": 2.252763,
+            "稀缺": 2.252763,
+            "稳定": 2.252763,
+            "端标": 2.252763,
+            "筛选": 1.847298,
+            "签噪": 2.252763,
+            "签筛": 1.847298,
+            "系统": 2.252763,
+            "素级": 2.252763,
+            "累积": 1.847298,
+            "级标": 2.252763,
+            "线配": 2.252763,
+            "练流": 2.252763,
+            "练稳": 2.252763,
+            "结果": 2.252763,
+            "统比": 2.252763,
+            "综述": 2.252763,
+            "缺少": 2.252763,
+            "缺条": 2.252763,
+            "置影": 2.252763,
+            "致性": 1.847298,
+            "要同": 2.252763,
+            "要点": 2.252763,
+            "观察": 1.847298,
+            "规模": 2.252763,
+            "计筛": 2.252763,
+            "训练": 2.252763,
+            "证显": 2.252763,
+            "评测": 2.252763,
+            "赖大": 2.252763,
+            "跨": 2.252763,
+            "路线": 2.252763,
+            "迁移": 2.252763,
+            "述比": 2.252763,
+            "选伪": 2.252763,
+            "配置": 2.252763,
+            "降": 2.252763,
+            "降低": 2.252763,
+            "需要": 2.252763,
+            "预算": 1.847298,
+            "验证": 2.252763,
+            "高": 2.252763,
+            "鲁棒": 2.252763
+          },
+          "vocabulary": 130
+        },
+        "issues": [
+          {
+            "action": "把作者统一为“姓 + 首字母”或完整中文姓名，去掉 et al",
+            "code": "author_style",
+            "detail": "作者书写需规范：['Zhang']",
+            "evidence": "084_revision_list.csv",
+            "field": "authors",
+            "issue_id": "R04-01",
+            "severity": "warning",
+            "target_key": "syn2023unc",
+            "target_type": "reference"
+          },
+          {
+            "action": "去掉标题末尾句点，并核对大小写",
+            "code": "title_style",
+            "detail": "标题以句点结尾",
+            "evidence": "084_revision_list.csv",
+            "field": "title",
+            "issue_id": "R06-01",
+            "severity": "warning",
+            "target_key": "syn2024robust",
+            "target_type": "reference"
+          },
+          {
+            "action": "该键未出现在 082 参考文献表中：核对两处题录",
+            "code": "upstream_reference_missing",
+            "detail": "6 个引用键未出现在 082 参考文献表：['syn2019base', 'syn2020survey', 'syn2021seg', 'syn2022eval', 'syn2023unc', 'syn2024robust']",
+            "evidence": "084_revision_list.csv",
+            "field": "key",
+            "issue_id": "U02-missing",
+            "severity": "warning",
+            "target_key": "step:082",
+            "target_type": "global"
+          },
+          {
+            "action": "若需外部确认文献存在，须在联网环境另行核验",
+            "code": "no_network_verification",
+            "detail": "未联网核验：环境无网络，本报告只用本地规则检查 DOI 格式、字段完整性与正文—题录一致性；不构成文献存在性的外部确认",
+            "evidence": "084_revision_list.csv",
+            "field": "network",
+            "issue_id": "G01-network",
+            "severity": "info",
+            "target_key": "verification_scope",
+            "target_type": "global"
+          },
+          {
+            "action": "补卷号（若该刊有卷号）",
+            "code": "volume_missing",
+            "detail": "题录没有卷号",
+            "evidence": "084_revision_list.csv",
+            "field": "volume",
+            "issue_id": "R03-01",
+            "severity": "info",
+            "target_key": "syn2020survey",
+            "target_type": "reference"
+          }
+        ],
+        "manuscript": {
+          "language": "zh",
+          "title": "合成自检：引用核查输入",
+          "venue": "自检用虚拟刊物",
+          "version": "v1"
+        },
+        "mode": "selftest",
+        "policy": {
+          "anchor_overlap_min": 2,
+          "max_dangling": 0,
+          "max_error_issues": 0,
+          "max_out_of_context": 0,
+          "max_revision_items": 40,
+          "max_uncited": 0,
+          "max_unsupported_rate": 0.0,
+          "max_warning_issues": 12,
+          "min_doi_valid_rate": 1.0,
+          "min_existence_consistent_rate": 1.0,
+          "min_references": 1,
+          "min_support_classified_rate": 1.0,
+          "require_doi": true,
+          "require_journal": true,
+          "support_threshold": 0.62,
+          "weak_threshold": 0.3,
+          "weight_coverage": 0.25,
+          "weight_lcs": 0.2,
+          "weight_sum": 1.0,
+          "weight_weighted": 0.55,
+          "year_max": 2026,
+          "year_min": 1900
+        },
+        "references": [
+          {
+            "author_count": 2,
+            "best_score": 0.895,
+            "cited_count": 2,
+            "doi": "10.1000/syn.2021.0001",
+            "doi_normalized": "10.1000/syn.2021.0001",
+            "existence": {
+              "codes": [],
+              "doi_normalized": "10.1000/syn.2021.0001",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2021
+            },
+            "index": 1,
+            "issue_codes": [],
+            "key": "syn2021seg",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "c831ee659480",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（2 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.895,
+              0.884211
+            ],
+            "support_verdict": "supports",
+            "title": "半监督分割的一致性正则训练流程",
+            "worst_score": 0.884211,
+            "year": 2021
+          },
+          {
+            "author_count": 1,
+            "best_score": 0.907937,
+            "cited_count": 2,
+            "doi": "10.1000/syn.2022.0002",
+            "doi_normalized": "10.1000/syn.2022.0002",
+            "existence": {
+              "codes": [],
+              "doi_normalized": "10.1000/syn.2022.0002",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2022
+            },
+            "index": 2,
+            "issue_codes": [],
+            "key": "syn2022eval",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "039effd87470",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（2 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.907937,
+              0.888136
+            ],
+            "support_verdict": "supports",
+            "title": "分割评测口径与标注预算的对照观察",
+            "worst_score": 0.888136,
+            "year": 2022
+          },
+          {
+            "author_count": 3,
+            "best_score": 0.913208,
+            "cited_count": 1,
+            "doi": "10.1000/syn.2020.0003",
+            "doi_normalized": "10.1000/syn.2020.0003",
+            "existence": {
+              "codes": [
+                "volume_missing"
+              ],
+              "doi_normalized": "10.1000/syn.2020.0003",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2020
+            },
+            "index": 3,
+            "issue_codes": [
+              "volume_missing"
+            ],
+            "key": "syn2020survey",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "709ea5a86738",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（1 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.913208
+            ],
+            "support_verdict": "supports",
+            "title": "医学影像分割方法综述",
+            "worst_score": 0.913208,
+            "year": 2020
+          },
+          {
+            "author_count": 1,
+            "best_score": 0.909091,
+            "cited_count": 1,
+            "doi": "10.1000/syn.2023.0004",
+            "doi_normalized": "10.1000/syn.2023.0004",
+            "existence": {
+              "codes": [
+                "author_style"
+              ],
+              "doi_normalized": "10.1000/syn.2023.0004",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2023
+            },
+            "index": 4,
+            "issue_codes": [
+              "author_style"
+            ],
+            "key": "syn2023unc",
+            "needs_revision": true,
+            "ref_type": "journal",
+            "sha256_12": "289ed1fc479a",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（1 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.909091
+            ],
+            "support_verdict": "supports",
+            "title": "不确定性估计在伪标签筛选中的作用",
+            "worst_score": 0.909091,
+            "year": 2023
+          },
+          {
+            "author_count": 2,
+            "best_score": 0.898361,
+            "cited_count": 1,
+            "doi": "10.1000/syn.2019.0005",
+            "doi_normalized": "10.1000/syn.2019.0005",
+            "existence": {
+              "codes": [],
+              "doi_normalized": "10.1000/syn.2019.0005",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2019
+            },
+            "index": 5,
+            "issue_codes": [],
+            "key": "syn2019base",
+            "needs_revision": false,
+            "ref_type": "journal",
+            "sha256_12": "eb48eed82702",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（1 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.898361
+            ],
+            "support_verdict": "supports",
+            "title": "全监督分割的基线配置与复现要点",
+            "worst_score": 0.898361,
+            "year": 2019
+          },
+          {
+            "author_count": 1,
+            "best_score": 0.922581,
+            "cited_count": 2,
+            "doi": "10.1000/syn.2024.0006",
+            "doi_normalized": "10.1000/syn.2024.0006",
+            "existence": {
+              "codes": [
+                "title_style"
+              ],
+              "doi_normalized": "10.1000/syn.2024.0006",
+              "doi_present": true,
+              "doi_wellformed": true,
+              "label": "本地元数据自洽（未联网核验）",
+              "network_checked": false,
+              "statement": "本地元数据自洽：DOI 格式、必填字段、年份区间均通过；未联网核验，故不声明该文献已在现实世界存在",
+              "verdict": "local_metadata_consistent",
+              "year_value": 2024
+            },
+            "index": 6,
+            "issue_codes": [
+              "title_style"
+            ],
+            "key": "syn2024robust",
+            "needs_revision": true,
+            "ref_type": "journal",
+            "sha256_12": "75f879fb2b23",
+            "statement": "存在性：本地元数据自洽（未联网核验）；支持度：支持（2 处引用）",
+            "support_label": "支持",
+            "support_scores": [
+              0.922581,
+              0.875472
+            ],
+            "support_verdict": "supports",
+            "title": "跨中心验证的分割鲁棒性观察.",
+            "worst_score": 0.875472,
+            "year": 2024
+          }
+        ],
+        "revision_list": [
+          {
+            "action": "把作者统一为“姓 + 首字母”或完整中文姓名，去掉 et al",
+            "detail": "作者书写需规范：['Zhang']",
+            "evidence": "084_revision_list.csv",
+            "field": "authors",
+            "issue_code": "author_style",
+            "revision_id": "V001",
+            "severity": "warning",
+            "target_key": "syn2023unc",
+            "target_type": "reference"
+          },
+          {
+            "action": "去掉标题末尾句点，并核对大小写",
+            "detail": "标题以句点结尾",
+            "evidence": "084_revision_list.csv",
+            "field": "title",
+            "issue_code": "title_style",
+            "revision_id": "V002",
+            "severity": "warning",
+            "target_key": "syn2024robust",
+            "target_type": "reference"
+          },
+          {
+            "action": "该键未出现在 082 参考文献表中：核对两处题录",
+            "detail": "6 个引用键未出现在 082 参考文献表：['syn2019base', 'syn2020survey', 'syn2021seg', 'syn2022eval', 'syn2023unc', 'syn2024robust']",
+            "evidence": "084_revision_list.csv",
+            "field": "key",
+            "issue_code": "upstream_reference_missing",
+            "revision_id": "V003",
+            "severity": "warning",
+            "target_key": "step:082",
+            "target_type": "global"
+          },
+          {
+            "action": "补卷号（若该刊有卷号）",
+            "detail": "题录没有卷号",
+            "evidence": "084_revision_list.csv",
+            "field": "volume",
+            "issue_code": "volume_missing",
+            "revision_id": "V004",
+            "severity": "info",
+            "target_key": "syn2020survey",
+            "target_type": "reference"
+          }
+        ],
+        "scope": {
+          "existence_semantics": "存在性结论只表示本地元数据自洽程度，不表示已在现实世界核实文献存在",
+          "network_checked": false,
+          "network_statement": "未联网核验：环境无网络，本报告只用本地规则检查 DOI 格式、字段完整性与正文—题录一致性；不构成文献存在性的外部确认",
+          "support_semantics": "支持度是声称与题录证据文本的规则化重合度判定，属于筛查，不替代同行评议",
+          "verification_scope": "offline_metadata_rules_only"
+        },
+        "slug": "citation_verification",
+        "stats": {
+          "author_recognized_rate": 0.9,
+          "author_total": 10,
+          "author_unrecognized_total": 1,
+          "citation_key_total": 6,
+          "citation_total": 9,
+          "constraint_failed": 0,
+          "constraint_total": 12,
+          "dangling_total": 0,
+          "doi_invalid_count": 0,
+          "doi_missing_count": 0,
+          "doi_present_count": 6,
+          "doi_valid_count": 6,
+          "doi_valid_rate": 1.0,
+          "duplicate_citation_total": 0,
+          "error_total": 0,
+          "existence_consistent_count": 6,
+          "existence_consistent_rate": 1.0,
+          "existence_counts": {
+            "identifier_absent": 0,
+            "identifier_malformed": 0,
+            "local_metadata_consistent": 6,
+            "local_metadata_incomplete": 0,
+            "record_conflict": 0,
+            "year_implausible": 0
+          },
+          "idf_default": 2.94591,
+          "idf_document_total": 6,
+          "idf_vocabulary": 130,
+          "info_total": 2,
+          "issue_total": 5,
+          "marker_absent_total": 0,
+          "needs_revision_total": 2,
+          "network_checked": false,
+          "out_of_context_total": 0,
+          "reference_support_counts": {
+            "contradicts": 0,
+            "not_cited": 0,
+            "supports": 6,
+            "undetermined": 0,
+            "unsupported": 0,
+            "weak_support": 0
+          },
+          "reference_total": 6,
+          "revision_total": 4,
+          "score_max": 0.922581,
+          "score_mean": 0.899333,
+          "score_min": 0.875472,
+          "support_classified_rate": 1.0,
+          "support_counts": {
+            "contradicts": 0,
+            "supports": 9,
+            "undetermined": 0,
+            "unsupported": 0,
+            "weak_support": 0
+          },
+          "uncited_total": 0,
+          "unsupported_rate": 0.0,
+          "upstream_available": true,
+          "upstream_doi_mismatch": 0,
+          "upstream_matched_keys": 0,
+          "upstream_missing_keys": 6,
+          "verification_scope": "offline_metadata_rules_only",
+          "warning_total": 3
+        },
+        "step": 84,
+        "upstream": {
+          "comparison": {
+            "available": true,
+            "doi_mismatch": [],
+            "extra_in_upstream": [
+              "a2020",
+              "b2021"
+            ],
+            "matched_keys": [],
+            "missing_in_upstream": [
+              "syn2019base",
+              "syn2020survey",
+              "syn2021seg",
+              "syn2022eval",
+              "syn2023unc",
+              "syn2024robust"
+            ],
+            "reference_total": 6,
+            "upstream_total": 2
+          },
+          "state": {
+            "available": true,
+            "dois": {
+              "a2020": "10.1000/syn2021.0001",
+              "b2021": "10.1000/syn2022.0002"
+            },
+            "keys": [
+              "a2020",
+              "b2021"
+            ],
+            "label": "full_draft_v1",
+            "main_artifact": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+            "path": "082_full_draft_v1/outputs/082_references.csv",
+            "reason": "自测合成上游状态",
+            "rows": 2,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "step": 82
+          }
+        }
+      },
+      "name": "bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_json_serializable",
+      "passed": true
+    },
+    {
+      "actual": "identifier_malformed",
+      "expected": "identifier_malformed",
+      "name": "verdict_from_codes_malformed",
+      "passed": true
+    },
+    {
+      "actual": "local_metadata_consistent",
+      "expected": "local_metadata_consistent",
+      "name": "verdict_from_codes_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        "ok"
+      ],
+      "expected": [
+        true,
+        "ok"
+      ],
+      "name": "recompute_constraint_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        false,
+        "above_upper"
+      ],
+      "expected": [
+        false,
+        "above_upper"
+      ],
+      "name": "recompute_constraint_above",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 149,
+  "slug": "citation_verification",
+  "step": 84,
+  "total": 149
+}

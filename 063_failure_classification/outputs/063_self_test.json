@@ -1,0 +1,1128 @@
+{
+  "cases": [
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_text_basic",
+      "passed": true
+    },
+    {
+      "actual": "abc123",
+      "expected": "abc123",
+      "name": "normalize_text_nfkc",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "normalize_text_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta"
+      ],
+      "expected": [
+        "alpha",
+        "beta"
+      ],
+      "name": "tokenize_english",
+      "passed": true
+    },
+    {
+      "actual": [
+        "推",
+        "理"
+      ],
+      "expected": [
+        "推",
+        "理"
+      ],
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "推",
+        "理",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "推",
+        "理",
+        "b"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14T10:00:00+00:00",
+      "expected": "2025-03-14T10:00:00+00:00",
+      "name": "timestamp_iso_z",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14T00:00:00+00:00",
+      "expected": "2025-03-14T00:00:00+00:00",
+      "name": "timestamp_date_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_strict_before_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "timestamp_strict_before_equal_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_key_order_stable",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_known_abc",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": {
+        "boundary": "边界",
+        "category_id": "L_X",
+        "decision_rule": {
+          "case_sensitive": false,
+          "fields": [
+            "description"
+          ],
+          "match_mode": "substring",
+          "operator": "any",
+          "terms": [
+            "x"
+          ]
+        },
+        "defined_at": "2025-01-01T00:00:00Z",
+        "is_leaf": true,
+        "name": "名称",
+        "parent_id": "P_A",
+        "priority": 7
+      },
+      "expected": {
+        "boundary": "边界",
+        "category_id": "L_X",
+        "decision_rule": {
+          "case_sensitive": false,
+          "fields": [
+            "description"
+          ],
+          "match_mode": "substring",
+          "operator": "any",
+          "terms": [
+            "x"
+          ]
+        },
+        "defined_at": "2025-01-01T00:00:00Z",
+        "is_leaf": true,
+        "name": "名称",
+        "parent_id": "P_A",
+        "priority": 7
+      },
+      "name": "category_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "categories": [
+          {
+            "boundary": "聚合层",
+            "category_id": "P_A",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": []
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": false,
+            "name": "大类A",
+            "parent_id": "",
+            "priority": 0
+          },
+          {
+            "boundary": "聚合层",
+            "category_id": "P_B",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": []
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": false,
+            "name": "大类B",
+            "parent_id": "",
+            "priority": 0
+          },
+          {
+            "boundary": "推理链路边界",
+            "category_id": "L_R",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [
+                "description"
+              ],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": [
+                "reasoning",
+                "推理"
+              ]
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": true,
+            "name": "推理",
+            "parent_id": "P_A",
+            "priority": 10
+          },
+          {
+            "boundary": "时延边界",
+            "category_id": "L_T",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [
+                "description"
+              ],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": [
+                "timeout",
+                "超时"
+              ]
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": true,
+            "name": "超时",
+            "parent_id": "P_B",
+            "priority": 20
+          },
+          {
+            "boundary": "格式边界",
+            "category_id": "L_F",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [
+                "description"
+              ],
+              "match_mode": "substring",
+              "operator": "all",
+              "terms": [
+                "format",
+                "schema"
+              ]
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": true,
+            "name": "格式",
+            "parent_id": "P_B",
+            "priority": 30
+          }
+        ],
+        "defined_at": "2025-01-01T00:00:00Z",
+        "frozen_fingerprint": "",
+        "note": "自测用体系，先定义后归类",
+        "version": "TAX-DEMO"
+      },
+      "expected": {
+        "categories": [
+          {
+            "boundary": "聚合层",
+            "category_id": "P_A",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": []
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": false,
+            "name": "大类A",
+            "parent_id": "",
+            "priority": 0
+          },
+          {
+            "boundary": "聚合层",
+            "category_id": "P_B",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": []
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": false,
+            "name": "大类B",
+            "parent_id": "",
+            "priority": 0
+          },
+          {
+            "boundary": "推理链路边界",
+            "category_id": "L_R",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [
+                "description"
+              ],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": [
+                "reasoning",
+                "推理"
+              ]
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": true,
+            "name": "推理",
+            "parent_id": "P_A",
+            "priority": 10
+          },
+          {
+            "boundary": "时延边界",
+            "category_id": "L_T",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [
+                "description"
+              ],
+              "match_mode": "substring",
+              "operator": "any",
+              "terms": [
+                "timeout",
+                "超时"
+              ]
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": true,
+            "name": "超时",
+            "parent_id": "P_B",
+            "priority": 20
+          },
+          {
+            "boundary": "格式边界",
+            "category_id": "L_F",
+            "decision_rule": {
+              "case_sensitive": false,
+              "fields": [
+                "description"
+              ],
+              "match_mode": "substring",
+              "operator": "all",
+              "terms": [
+                "format",
+                "schema"
+              ]
+            },
+            "defined_at": "2025-01-01T00:00:00Z",
+            "is_leaf": true,
+            "name": "格式",
+            "parent_id": "P_B",
+            "priority": 30
+          }
+        ],
+        "defined_at": "2025-01-01T00:00:00Z",
+        "frozen_fingerprint": "",
+        "note": "自测用体系，先定义后归类",
+        "version": "TAX-DEMO"
+      },
+      "name": "taxonomy_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actual": "err",
+        "case_id": "F1",
+        "claimed_category_id": "",
+        "description": "模型推理 reasoning 出错",
+        "env_ref": "env1",
+        "expected": "ok",
+        "input": "q1",
+        "observed_at": "2025-03-01T00:00:00Z",
+        "severity": "high"
+      },
+      "expected": {
+        "actual": "err",
+        "case_id": "F1",
+        "claimed_category_id": "",
+        "description": "模型推理 reasoning 出错",
+        "env_ref": "env1",
+        "expected": "ok",
+        "input": "q1",
+        "observed_at": "2025-03-01T00:00:00Z",
+        "severity": "high"
+      },
+      "name": "failurecase_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "assigned_category_id": "L_R",
+        "case_id": "F1",
+        "classified_at": "2025-03-01T00:00:00Z",
+        "hit_evidence": [
+          {
+            "field": "description",
+            "mode": "substring",
+            "snippet": "推理",
+            "term": "推理"
+          }
+        ],
+        "matched_ids": [
+          "L_R"
+        ],
+        "multi_match": false,
+        "reason": "理由",
+        "scheme_fingerprint": "fp",
+        "zero_match": false
+      },
+      "expected": {
+        "assigned_category_id": "L_R",
+        "case_id": "F1",
+        "classified_at": "2025-03-01T00:00:00Z",
+        "hit_evidence": [
+          {
+            "field": "description",
+            "mode": "substring",
+            "snippet": "推理",
+            "term": "推理"
+          }
+        ],
+        "matched_ids": [
+          "L_R"
+        ],
+        "multi_match": false,
+        "reason": "理由",
+        "scheme_fingerprint": "fp",
+        "zero_match": false
+      },
+      "name": "classificationrecord_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category_id": "L_R",
+        "count": 3,
+        "entropy_contribution": 0.5,
+        "name": "推理",
+        "parent_id": "P_A",
+        "proportion": 0.5,
+        "representative_case_id": "F2",
+        "representative_rule": "most_severe"
+      },
+      "expected": {
+        "category_id": "L_R",
+        "count": 3,
+        "entropy_contribution": 0.5,
+        "name": "推理",
+        "parent_id": "P_A",
+        "proportion": 0.5,
+        "representative_case_id": "F2",
+        "representative_rule": "most_severe"
+      },
+      "name": "categorystat_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category_count": 3,
+        "classified_cases": 6,
+        "empty_category_count": 0,
+        "gini": 0.22222222222222232,
+        "herfindahl_index": 0.3888888888888889,
+        "normalized_entropy": 0.9206198357143051,
+        "representative_strategy": "most_severe",
+        "shannon_entropy": 1.4591479170272448,
+        "stats": [
+          {
+            "category_id": "L_R",
+            "count": 3,
+            "entropy_contribution": 0.5,
+            "name": "推理",
+            "parent_id": "P_A",
+            "proportion": 0.5,
+            "representative_case_id": "F2",
+            "representative_rule": "most_severe"
+          },
+          {
+            "category_id": "L_T",
+            "count": 2,
+            "entropy_contribution": 0.5283208335737187,
+            "name": "超时",
+            "parent_id": "P_B",
+            "proportion": 0.3333333333333333,
+            "representative_case_id": "F4",
+            "representative_rule": "most_severe"
+          },
+          {
+            "category_id": "L_F",
+            "count": 1,
+            "entropy_contribution": 0.430827083453526,
+            "name": "格式",
+            "parent_id": "P_B",
+            "proportion": 0.16666666666666666,
+            "representative_case_id": "F6",
+            "representative_rule": "most_severe"
+          }
+        ],
+        "top1_share": 0.5,
+        "total_cases": 6
+      },
+      "expected": {
+        "category_count": 3,
+        "classified_cases": 6,
+        "empty_category_count": 0,
+        "gini": 0.22222222222222232,
+        "herfindahl_index": 0.3888888888888889,
+        "normalized_entropy": 0.9206198357143051,
+        "representative_strategy": "most_severe",
+        "shannon_entropy": 1.4591479170272448,
+        "stats": [
+          {
+            "category_id": "L_R",
+            "count": 3,
+            "entropy_contribution": 0.5,
+            "name": "推理",
+            "parent_id": "P_A",
+            "proportion": 0.5,
+            "representative_case_id": "F2",
+            "representative_rule": "most_severe"
+          },
+          {
+            "category_id": "L_T",
+            "count": 2,
+            "entropy_contribution": 0.5283208335737187,
+            "name": "超时",
+            "parent_id": "P_B",
+            "proportion": 0.3333333333333333,
+            "representative_case_id": "F4",
+            "representative_rule": "most_severe"
+          },
+          {
+            "category_id": "L_F",
+            "count": 1,
+            "entropy_contribution": 0.430827083453526,
+            "name": "格式",
+            "parent_id": "P_B",
+            "proportion": 0.16666666666666666,
+            "representative_case_id": "F6",
+            "representative_rule": "most_severe"
+          }
+        ],
+        "top1_share": 0.5,
+        "total_cases": 6
+      },
+      "name": "distribution_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "category_missing_id_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "case_missing_fields_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "case_bad_severity_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_taxonomy_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "L_R",
+        "L_T",
+        "L_F"
+      ],
+      "expected": [
+        "L_R",
+        "L_T",
+        "L_F"
+      ],
+      "name": "taxonomy_leaf_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_category_ids_raise",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_parent_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "empty_leaf_rule_raises",
+      "passed": true
+    },
+    {
+      "actual": "d28cd0596f20bacfa35b9f23b2e600de40cba0655e42e87f0920d9de437bd405",
+      "expected": "d28cd0596f20bacfa35b9f23b2e600de40cba0655e42e87f0920d9de437bd405",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "frozen_verify_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_sensitive_to_change",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tampered_fingerprint_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chronology_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chronology_violation_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "match_rule_single_hit",
+      "passed": true
+    },
+    {
+      "actual": "description",
+      "expected": "description",
+      "name": "match_rule_hit_field",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "match_rule_no_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "match_rule_all_operator_hit",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "match_rule_all_operator_reject",
+      "passed": true
+    },
+    {
+      "actual": [
+        "L_R",
+        "L_T"
+      ],
+      "expected": [
+        "L_R",
+        "L_T"
+      ],
+      "name": "evaluate_case_multi_match_ids",
+      "passed": true
+    },
+    {
+      "actual": "L_R",
+      "expected": "L_R",
+      "name": "resolve_assignment_priority",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "resolve_assignment_empty",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "classify_all_record_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_all_exactly_one_each",
+      "passed": true
+    },
+    {
+      "actual": [
+        "F3"
+      ],
+      "expected": [
+        "F3"
+      ],
+      "name": "classify_all_multi_listed",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "classify_all_zero_listed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_all_fingerprint_bound",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_all_reason_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_all_evidence_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_no_dangling_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_assigned_id_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_claimed_id_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unclassified_rejected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "full_classification_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_balanced",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "conservation_sum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_violation_raises",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "shannon_uniform_4",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shannon_single_class",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shannon_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_entropy_uniform_4",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "hhi_uniform_4",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "hhi_single_class",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "gini_uniform_4",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "gini_max_4",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "top1_share_skewed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "L_R",
+        "L_T",
+        "L_F"
+      ],
+      "expected": [
+        "L_R",
+        "L_T",
+        "L_F"
+      ],
+      "name": "distribution_covers_all_leaf",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "distribution_count_sum",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "distribution_proportion_sum",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "distribution_empty_class_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "empty_class_explicit_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "empty_class_rep_is_blank",
+      "passed": true
+    },
+    {
+      "actual": "F2",
+      "expected": "F2",
+      "name": "representative_most_severe",
+      "passed": true
+    },
+    {
+      "actual": "F1",
+      "expected": "F1",
+      "name": "representative_earliest",
+      "passed": true
+    },
+    {
+      "actual": "F3",
+      "expected": "F3",
+      "name": "representative_highest_information",
+      "passed": true
+    },
+    {
+      "actual": "F2",
+      "expected": "F2",
+      "name": "representative_deterministic_repeat",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "representative_empty_members",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "representative_unknown_strategy_raises",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parent_aggregation_conserves",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parent_aggregation_two_parents",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_rows_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "category_id",
+        "name",
+        "parent_id",
+        "count",
+        "proportion",
+        "representative_case_id",
+        "representative_rule",
+        "entropy_contribution"
+      ],
+      "expected": [
+        "category_id",
+        "name",
+        "parent_id",
+        "count",
+        "proportion",
+        "representative_case_id",
+        "representative_rule",
+        "entropy_contribution"
+      ],
+      "name": "render_rows_fieldnames",
+      "passed": true
+    },
+    {
+      "actual": "category_id,name,parent_id,count,proportion,representative_case_id,representative_rule,entropy_contribution",
+      "expected": "category_id,name,parent_id,count,proportion,representative_case_id,representative_rule,entropy_contribution",
+      "name": "csv_text_header",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "csv_readback_rows",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "csv_readback_conservation",
+      "passed": true
+    },
+    {
+      "actual": [
+        "assigned_category_id",
+        "case_id",
+        "classified_at",
+        "hit_evidence",
+        "matched_ids",
+        "multi_match",
+        "reason",
+        "scheme_fingerprint",
+        "zero_match"
+      ],
+      "expected": [
+        "assigned_category_id",
+        "case_id",
+        "classified_at",
+        "hit_evidence",
+        "matched_ids",
+        "multi_match",
+        "reason",
+        "scheme_fingerprint",
+        "zero_match"
+      ],
+      "name": "detail_record_keys",
+      "passed": true
+    },
+    {
+      "actual": {
+        "assigned_category_id": "L_R",
+        "case_id": "F1",
+        "classified_at": "2025-03-01T00:00:00Z",
+        "hit_evidence": [
+          {
+            "field": "description",
+            "mode": "substring",
+            "snippet": "reasoning 出错",
+            "term": "reasoning"
+          },
+          {
+            "field": "description",
+            "mode": "substring",
+            "snippet": "推理 reasoni",
+            "term": "推理"
+          }
+        ],
+        "matched_ids": [
+          "L_R"
+        ],
+        "multi_match": false,
+        "reason": "案例 F1 唯一命中叶子类 L_R（priority=10）；命中证据 description:reasoning、description:推理",
+        "scheme_fingerprint": "FP-DEMO",
+        "zero_match": false
+      },
+      "expected": {
+        "assigned_category_id": "L_R",
+        "case_id": "F1",
+        "classified_at": "2025-03-01T00:00:00Z",
+        "hit_evidence": [
+          {
+            "field": "description",
+            "mode": "substring",
+            "snippet": "reasoning 出错",
+            "term": "reasoning"
+          },
+          {
+            "field": "description",
+            "mode": "substring",
+            "snippet": "推理 reasoni",
+            "term": "推理"
+          }
+        ],
+        "matched_ids": [
+          "L_R"
+        ],
+        "multi_match": false,
+        "reason": "案例 F1 唯一命中叶子类 L_R（priority=10）；命中证据 description:reasoning、description:推理",
+        "scheme_fingerprint": "FP-DEMO",
+        "zero_match": false
+      },
+      "name": "detail_json_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_leaf_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_states_acceptance",
+      "passed": true
+    },
+    {
+      "actual": "d28cd0596f20bacfa35b9f23b2e600de40cba0655e42e87f0920d9de437bd405",
+      "expected": "d28cd0596f20bacfa35b9f23b2e600de40cba0655e42e87f0920d9de437bd405",
+      "name": "taxonomy_payload_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        1
+      ],
+      "name": "self_test_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": "failure_classification",
+      "expected": "failure_classification",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "063_failure_distribution.csv",
+      "expected": "063_failure_distribution.csv",
+      "name": "artifact_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "case_field_count",
+      "passed": true
+    }
+  ],
+  "passed": 96,
+  "total": 96
+}

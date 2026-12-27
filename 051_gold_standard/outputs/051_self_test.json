@@ -1,0 +1,1902 @@
+{
+  "cases": [
+    {
+      "actual": "gold_standard",
+      "expected": "gold_standard",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": 51,
+      "expected": 51,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "051_gold.json",
+      "expected": "051_gold.json",
+      "name": "artifact_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "relations_enum_complete",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "version_bumps_enum",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_collapse",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "normalize_label_trim",
+      "passed": true
+    },
+    {
+      "actual": "relevant-1",
+      "expected": "relevant-1",
+      "name": "validate_label_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_label_rejects_space",
+      "passed": true
+    },
+    {
+      "actual": "S-001.2",
+      "expected": "S-001.2",
+      "name": "validate_sample_id_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_sample_id_rejects_space",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "levenshtein_insert",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "nearest_enum_label",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "nearest_enum_label_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": {
+        "major": 2,
+        "minor": 3,
+        "patch": 4
+      },
+      "expected": {
+        "major": 2,
+        "minor": 3,
+        "patch": 4
+      },
+      "name": "semver_parse",
+      "passed": true
+    },
+    {
+      "actual": "1.0.0",
+      "expected": "1.0.0",
+      "name": "semver_str",
+      "passed": true
+    },
+    {
+      "actual": "1.2.4",
+      "expected": "1.2.4",
+      "name": "semver_bump_patch",
+      "passed": true
+    },
+    {
+      "actual": "1.3.0",
+      "expected": "1.3.0",
+      "name": "semver_bump_minor",
+      "passed": true
+    },
+    {
+      "actual": "2.0.0",
+      "expected": "2.0.0",
+      "name": "semver_bump_major",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "semver_bad_format_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "semver_bad_level_raises",
+      "passed": true
+    },
+    {
+      "actual": "3.4.5",
+      "expected": "3.4.5",
+      "name": "semver_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-15",
+      "expected": "2026-11-15",
+      "name": "date_parse_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_parse_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_validate_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_validate_bad_format",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_validate_bad_calendar",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_validate_too_old",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_validate_future",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reason_long_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reason_empty_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reason_short_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reason_repeated_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reason_trivial_marker_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reason_length_recorded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rule_refs_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R-GHOST"
+      ],
+      "expected": [
+        "R-GHOST"
+      ],
+      "name": "rule_refs_missing",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "rule_refs_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "rule_refs_missing_not_ok",
+      "passed": true
+    },
+    {
+      "actual": "agreement",
+      "expected": "agreement",
+      "name": "relation_agreement",
+      "passed": true
+    },
+    {
+      "actual": "adopt_a",
+      "expected": "adopt_a",
+      "name": "relation_adopt_a",
+      "passed": true
+    },
+    {
+      "actual": "adopt_b",
+      "expected": "adopt_b",
+      "name": "relation_adopt_b",
+      "passed": true
+    },
+    {
+      "actual": "third_label",
+      "expected": "third_label",
+      "name": "relation_third",
+      "passed": true
+    },
+    {
+      "actual": "third_label",
+      "expected": "third_label",
+      "name": "relation_agreement_mismatch_third",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 2,
+        "b": 1
+      },
+      "expected": {
+        "a": 2,
+        "b": 1
+      },
+      "name": "majority_counts",
+      "passed": true
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "name": "majority_winner",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "majority_not_tie",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "majority_tie_no_winner",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "majority_tie_flag",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "name": "majority_tie_labels",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "majority_empty",
+      "passed": true
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "name": "weighted_winner",
+      "passed": true
+    },
+    {
+      "actual": 1.8,
+      "expected": 1.8,
+      "name": "weighted_top",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 1.8,
+        "b": 1.0
+      },
+      "expected": {
+        "a": 1.8,
+        "b": 1.0
+      },
+      "name": "weighted_totals",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "weighted_differs_from_majority_case",
+      "passed": true
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "name": "weighted_differs_expected",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "weighted_default_for_missing",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "weighted_tie_no_winner",
+      "passed": true
+    },
+    {
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "percent_agreement_value",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percent_agreement_empty",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_hex",
+      "passed": true
+    },
+    {
+      "actual": "d4d883f49b31a6de1d228bc9e240943d6819f9c3dd63247796633a7ddb290c51",
+      "expected": "d4d883f49b31a6de1d228bc9e240943d6819f9c3dd63247796633a7ddb290c51",
+      "name": "fingerprint_order_independent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_content_sensitive",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "detect_no_violation_on_unchanged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_violation_on_edited",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_violation_on_drop",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_violation_on_add",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "probe_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_mutations_all_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "probe_control_not_detected",
+      "passed": true
+    },
+    {
+      "actual": "1.0.0",
+      "expected": "1.0.0",
+      "name": "version_initial",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "changelog_initial_len",
+      "passed": true
+    },
+    {
+      "actual": "initial_freeze",
+      "expected": "initial_freeze",
+      "name": "changelog_initial_type",
+      "passed": true
+    },
+    {
+      "actual": "1.2.4",
+      "expected": "1.2.4",
+      "name": "version_bumped",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "changelog_appended",
+      "passed": true
+    },
+    {
+      "actual": "content_revision",
+      "expected": "content_revision",
+      "name": "changelog_revision_type",
+      "passed": true
+    },
+    {
+      "actual": "1.2.3",
+      "expected": "1.2.3",
+      "name": "version_noop_unchanged",
+      "passed": true
+    },
+    {
+      "actual": "no_content_change",
+      "expected": "no_content_change",
+      "name": "changelog_noop_type",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adjudication_good_complete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adjudication_good_hard_four",
+      "passed": true
+    },
+    {
+      "actual": "closed",
+      "expected": "closed",
+      "name": "adjudication_good_status",
+      "passed": true
+    },
+    {
+      "actual": "adopt_a",
+      "expected": "adopt_a",
+      "name": "adjudication_good_relation",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_missing_reason_rejected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adjudication_missing_reason_issue",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_missing_rule_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_ghost_rule_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_missing_adjudicator_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_bad_date_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_bad_label_enum_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adjudication_missing_evidence_rejected",
+      "passed": true
+    },
+    {
+      "actual": {
+        "annotator": "A",
+        "label": "a",
+        "weight": 0.7
+      },
+      "expected": {
+        "annotator": "A",
+        "label": "a",
+        "weight": 0.7
+      },
+      "name": "roundtrip_annotation_vote",
+      "passed": true
+    },
+    {
+      "actual": {
+        "rule_id": "R1",
+        "statement": "text"
+      },
+      "expected": {
+        "rule_id": "R1",
+        "statement": "text"
+      },
+      "name": "roundtrip_rule",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudicated_label": "relevant",
+        "adjudication_date": "2026-11-12",
+        "adjudicator": "reviewer_one",
+        "evidence_refs": [
+          "evidence/doc.md#sec3"
+        ],
+        "label_a": "relevant",
+        "label_b": "irrelevant",
+        "reason": "依据 R-INCLUSION-01 复核原文，纳入要素齐备，故采纳 relevant。",
+        "rule_ids": [
+          "R-INCLUSION-01"
+        ],
+        "sample_id": "D1"
+      },
+      "expected": {
+        "adjudicated_label": "relevant",
+        "adjudication_date": "2026-11-12",
+        "adjudicator": "reviewer_one",
+        "evidence_refs": [
+          "evidence/doc.md#sec3"
+        ],
+        "label_a": "relevant",
+        "label_b": "irrelevant",
+        "reason": "依据 R-INCLUSION-01 复核原文，纳入要素齐备，故采纳 relevant。",
+        "rule_ids": [
+          "R-INCLUSION-01"
+        ],
+        "sample_id": "D1"
+      },
+      "name": "roundtrip_adjudication",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudication": {
+          "adjudicated_label": "relevant",
+          "adjudication_date": "2026-11-12",
+          "adjudicator": "reviewer_one",
+          "evidence_refs": [
+            "evidence/doc.md#sec3"
+          ],
+          "label_a": "relevant",
+          "label_b": "irrelevant",
+          "reason": "依据 R-INCLUSION-01 复核原文，纳入要素齐备，故采纳 relevant。",
+          "rule_ids": [
+            "R-INCLUSION-01"
+          ],
+          "sample_id": "D1"
+        },
+        "label_a": "a",
+        "label_b": "b",
+        "sample_id": "D1",
+        "votes": [
+          {
+            "annotator": "A",
+            "label": "a",
+            "weight": 1.0
+          },
+          {
+            "annotator": "B",
+            "label": "b",
+            "weight": 1.0
+          }
+        ]
+      },
+      "expected": {
+        "adjudication": {
+          "adjudicated_label": "relevant",
+          "adjudication_date": "2026-11-12",
+          "adjudicator": "reviewer_one",
+          "evidence_refs": [
+            "evidence/doc.md#sec3"
+          ],
+          "label_a": "relevant",
+          "label_b": "irrelevant",
+          "reason": "依据 R-INCLUSION-01 复核原文，纳入要素齐备，故采纳 relevant。",
+          "rule_ids": [
+            "R-INCLUSION-01"
+          ],
+          "sample_id": "D1"
+        },
+        "label_a": "a",
+        "label_b": "b",
+        "sample_id": "D1",
+        "votes": [
+          {
+            "annotator": "A",
+            "label": "a",
+            "weight": 1.0
+          },
+          {
+            "annotator": "B",
+            "label": "b",
+            "weight": 1.0
+          }
+        ]
+      },
+      "name": "roundtrip_gold_sample",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudicator_ok": true,
+        "date_normalized": "2026-11-12",
+        "date_ok": true,
+        "distinct_chars": 31,
+        "evidence_ok": true,
+        "hard_four_ok": true,
+        "info_chars": 35,
+        "is_complete": true,
+        "issues": [],
+        "label_enum_ok": true,
+        "missing_rule_ids": [],
+        "reason_length": 43,
+        "reason_ok": true,
+        "relation": "adopt_a",
+        "rule_ok": true,
+        "sample_id": "D1",
+        "status": "closed"
+      },
+      "expected": {
+        "adjudicator_ok": true,
+        "date_normalized": "2026-11-12",
+        "date_ok": true,
+        "distinct_chars": 31,
+        "evidence_ok": true,
+        "hard_four_ok": true,
+        "info_chars": 35,
+        "is_complete": true,
+        "issues": [],
+        "label_enum_ok": true,
+        "missing_rule_ids": [],
+        "reason_length": 43,
+        "reason_ok": true,
+        "relation": "adopt_a",
+        "rule_ok": true,
+        "sample_id": "D1",
+        "status": "closed"
+      },
+      "name": "roundtrip_adjudication_quality",
+      "passed": true
+    },
+    {
+      "actual": {
+        "gold_label": "a",
+        "majority_is_tie": false,
+        "majority_label": "a",
+        "majority_matches_gold": true,
+        "sample_id": "S1",
+        "weighted_is_tie": false,
+        "weighted_label": "a",
+        "weighted_matches_gold": true
+      },
+      "expected": {
+        "gold_label": "a",
+        "majority_is_tie": false,
+        "majority_label": "a",
+        "majority_matches_gold": true,
+        "sample_id": "S1",
+        "weighted_is_tie": false,
+        "weighted_label": "a",
+        "weighted_matches_gold": true
+      },
+      "name": "roundtrip_vote_comparison",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudication_ref": "",
+        "gold_label": "a",
+        "label_a": "a",
+        "label_b": "a",
+        "majority_is_tie": false,
+        "majority_label": "a",
+        "n_votes": 2,
+        "relation": "agreement",
+        "sample_id": "S1",
+        "source": "agreement",
+        "weighted_is_tie": false,
+        "weighted_label": "a"
+      },
+      "expected": {
+        "adjudication_ref": "",
+        "gold_label": "a",
+        "label_a": "a",
+        "label_b": "a",
+        "majority_is_tie": false,
+        "majority_label": "a",
+        "n_votes": 2,
+        "relation": "agreement",
+        "sample_id": "S1",
+        "source": "agreement",
+        "weighted_is_tie": false,
+        "weighted_label": "a"
+      },
+      "name": "roundtrip_gold_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "date_min": "2000-01-01",
+          "default_weight": 1.0,
+          "future_tolerance_days": 1,
+          "min_evidence_refs": 1,
+          "min_reason_chars": 12,
+          "version_bump": "patch",
+          "version_start": "1.0.0"
+        },
+        "data_origin": "UNIT_TEST",
+        "label_enum": [
+          "relevant",
+          "irrelevant",
+          "partial",
+          "undecidable"
+        ],
+        "previous_freeze": null,
+        "reference_date": "2026-11-15",
+        "rules": [
+          {
+            "rule_id": "R-INCLUSION-01",
+            "statement": "明确满足纳入标准时标注 relevant"
+          },
+          {
+            "rule_id": "R-EXCLUSION-02",
+            "statement": "明确不符时标注 irrelevant"
+          },
+          {
+            "rule_id": "R-PARTIAL-03",
+            "statement": "证据不足时标注 partial"
+          },
+          {
+            "rule_id": "R-TIE-04",
+            "statement": "平局时由裁决人复核裁定"
+          },
+          {
+            "rule_id": "R-AMBIG-05",
+            "statement": "歧义无法消解时标注 undecidable"
+          }
+        ],
+        "samples": [
+          {
+            "adjudication": null,
+            "label_a": "relevant",
+            "label_b": "relevant",
+            "sample_id": "A1",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "relevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "relevant",
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "adjudication": null,
+            "label_a": "partial",
+            "label_b": "partial",
+            "sample_id": "A2",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "partial",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "partial",
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "adjudication": {
+              "adjudicated_label": "relevant",
+              "adjudication_date": "2026-11-12",
+              "adjudicator": "reviewer_one",
+              "evidence_refs": [
+                "evidence/doc.md#sec3"
+              ],
+              "label_a": "relevant",
+              "label_b": "irrelevant",
+              "reason": "依据 R-INCLUSION-01 与 R-TIE-04 复核原文，纳入要素齐备，故采纳 relevant 并驳回 irrelevant。",
+              "rule_ids": [
+                "R-INCLUSION-01",
+                "R-TIE-04"
+              ],
+              "sample_id": "D1"
+            },
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "sample_id": "D1",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "relevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "irrelevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "C",
+                "label": "relevant",
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "adjudication": {
+              "adjudicated_label": "undecidable",
+              "adjudication_date": "2026-11-11",
+              "adjudicator": "reviewer_two",
+              "evidence_refs": [
+                "evidence/ambiguity.md#entry1"
+              ],
+              "label_a": "relevant",
+              "label_b": "irrelevant",
+              "reason": "依据 R-AMBIG-05 复核原文，指代歧义无法消解，采用 undecidable 第三标签。",
+              "rule_ids": [
+                "R-AMBIG-05"
+              ],
+              "sample_id": "D2"
+            },
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "sample_id": "D2",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "relevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "irrelevant",
+                "weight": 1.0
+              }
+            ]
+          }
+        ],
+        "weights": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 0.8,
+          "D": 0.6,
+          "E": 1.2
+        }
+      },
+      "expected": {
+        "config": {
+          "date_min": "2000-01-01",
+          "default_weight": 1.0,
+          "future_tolerance_days": 1,
+          "min_evidence_refs": 1,
+          "min_reason_chars": 12,
+          "version_bump": "patch",
+          "version_start": "1.0.0"
+        },
+        "data_origin": "UNIT_TEST",
+        "label_enum": [
+          "relevant",
+          "irrelevant",
+          "partial",
+          "undecidable"
+        ],
+        "previous_freeze": null,
+        "reference_date": "2026-11-15",
+        "rules": [
+          {
+            "rule_id": "R-INCLUSION-01",
+            "statement": "明确满足纳入标准时标注 relevant"
+          },
+          {
+            "rule_id": "R-EXCLUSION-02",
+            "statement": "明确不符时标注 irrelevant"
+          },
+          {
+            "rule_id": "R-PARTIAL-03",
+            "statement": "证据不足时标注 partial"
+          },
+          {
+            "rule_id": "R-TIE-04",
+            "statement": "平局时由裁决人复核裁定"
+          },
+          {
+            "rule_id": "R-AMBIG-05",
+            "statement": "歧义无法消解时标注 undecidable"
+          }
+        ],
+        "samples": [
+          {
+            "adjudication": null,
+            "label_a": "relevant",
+            "label_b": "relevant",
+            "sample_id": "A1",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "relevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "relevant",
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "adjudication": null,
+            "label_a": "partial",
+            "label_b": "partial",
+            "sample_id": "A2",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "partial",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "partial",
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "adjudication": {
+              "adjudicated_label": "relevant",
+              "adjudication_date": "2026-11-12",
+              "adjudicator": "reviewer_one",
+              "evidence_refs": [
+                "evidence/doc.md#sec3"
+              ],
+              "label_a": "relevant",
+              "label_b": "irrelevant",
+              "reason": "依据 R-INCLUSION-01 与 R-TIE-04 复核原文，纳入要素齐备，故采纳 relevant 并驳回 irrelevant。",
+              "rule_ids": [
+                "R-INCLUSION-01",
+                "R-TIE-04"
+              ],
+              "sample_id": "D1"
+            },
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "sample_id": "D1",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "relevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "irrelevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "C",
+                "label": "relevant",
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "adjudication": {
+              "adjudicated_label": "undecidable",
+              "adjudication_date": "2026-11-11",
+              "adjudicator": "reviewer_two",
+              "evidence_refs": [
+                "evidence/ambiguity.md#entry1"
+              ],
+              "label_a": "relevant",
+              "label_b": "irrelevant",
+              "reason": "依据 R-AMBIG-05 复核原文，指代歧义无法消解，采用 undecidable 第三标签。",
+              "rule_ids": [
+                "R-AMBIG-05"
+              ],
+              "sample_id": "D2"
+            },
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "sample_id": "D2",
+            "votes": [
+              {
+                "annotator": "A",
+                "label": "relevant",
+                "weight": 1.0
+              },
+              {
+                "annotator": "B",
+                "label": "irrelevant",
+                "weight": 1.0
+              }
+            ]
+          }
+        ],
+        "weights": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 0.8,
+          "D": 0.6,
+          "E": 1.2
+        }
+      },
+      "name": "roundtrip_gold_input",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "build_gold_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_coverage_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_ids_identical",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "build_disputes_count",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "build_resolution_rate",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "build_agreement_label",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "build_dispute_uses_adjudication",
+      "passed": true
+    },
+    {
+      "actual": "third_label",
+      "expected": "third_label",
+      "name": "build_third_label",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "build_fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": "gold-standard-1.0.0",
+      "expected": "gold-standard-1.0.0",
+      "name": "build_version_id",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "build_changelog_len",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudications": [
+          {
+            "adjudicated_label": "relevant",
+            "adjudication_date": "2026-11-12",
+            "adjudicator": "reviewer_one",
+            "evidence_refs": [
+              "evidence/doc.md#sec3"
+            ],
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "reason": "依据 R-INCLUSION-01 与 R-TIE-04 复核原文，纳入要素齐备，故采纳 relevant 并驳回 irrelevant。",
+            "rule_ids": [
+              "R-INCLUSION-01",
+              "R-TIE-04"
+            ],
+            "sample_id": "D1"
+          },
+          {
+            "adjudicated_label": "undecidable",
+            "adjudication_date": "2026-11-11",
+            "adjudicator": "reviewer_two",
+            "evidence_refs": [
+              "evidence/ambiguity.md#entry1"
+            ],
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "reason": "依据 R-AMBIG-05 复核原文，指代歧义无法消解，采用 undecidable 第三标签。",
+            "rule_ids": [
+              "R-AMBIG-05"
+            ],
+            "sample_id": "D2"
+          }
+        ],
+        "changelog": [
+          {
+            "change_type": "initial_freeze",
+            "new_fingerprint": "55976bed0581615527630c80e1714872567aa0aa297e54bf548f2af16df642f2",
+            "note": "首轮金标准冻结，登记内容指纹与语义化版本",
+            "previous_fingerprint": "",
+            "seq": 1,
+            "timestamp": "2026-11-15T00:00:00+00:00",
+            "version": "1.0.0"
+          }
+        ],
+        "config_snapshot": {
+          "date_min": "2000-01-01",
+          "default_weight": 1.0,
+          "future_tolerance_days": 1,
+          "min_evidence_refs": 1,
+          "min_reason_chars": 12,
+          "version_bump": "patch",
+          "version_start": "1.0.0"
+        },
+        "coverage": {
+          "counts_equal": true,
+          "coverage_ratio": 1.0,
+          "extra_ids": [],
+          "ids_identical": true,
+          "missing_ids": [],
+          "n_gold_items": 4,
+          "n_input_samples": 4,
+          "unique_gold_ids": true,
+          "unique_input_ids": true
+        },
+        "data_origin": "UNIT_TEST",
+        "fingerprint_algorithm": "sha256/canonical-json/gold-records",
+        "frozen_at": "2026-11-15T00:00:00+00:00",
+        "frozen_fingerprint": "55976bed0581615527630c80e1714872567aa0aa297e54bf548f2af16df642f2",
+        "gold_records": [
+          {
+            "adjudication_ref": "",
+            "gold_label": "relevant",
+            "label_a": "relevant",
+            "label_b": "relevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "n_votes": 2,
+            "relation": "agreement",
+            "sample_id": "A1",
+            "source": "agreement",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant"
+          },
+          {
+            "adjudication_ref": "",
+            "gold_label": "partial",
+            "label_a": "partial",
+            "label_b": "partial",
+            "majority_is_tie": false,
+            "majority_label": "partial",
+            "n_votes": 2,
+            "relation": "agreement",
+            "sample_id": "A2",
+            "source": "agreement",
+            "weighted_is_tie": false,
+            "weighted_label": "partial"
+          },
+          {
+            "adjudication_ref": "D1",
+            "gold_label": "relevant",
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "n_votes": 3,
+            "relation": "adopt_a",
+            "sample_id": "D1",
+            "source": "adjudication",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant"
+          },
+          {
+            "adjudication_ref": "D2",
+            "gold_label": "undecidable",
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "majority_is_tie": true,
+            "majority_label": "",
+            "n_votes": 2,
+            "relation": "third_label",
+            "sample_id": "D2",
+            "source": "adjudication",
+            "weighted_is_tie": true,
+            "weighted_label": ""
+          }
+        ],
+        "label_enum": [
+          "relevant",
+          "irrelevant",
+          "partial",
+          "undecidable"
+        ],
+        "qualities": [
+          {
+            "adjudicator_ok": true,
+            "date_normalized": "2026-11-12",
+            "date_ok": true,
+            "distinct_chars": 39,
+            "evidence_ok": true,
+            "hard_four_ok": true,
+            "info_chars": 55,
+            "is_complete": true,
+            "issues": [],
+            "label_enum_ok": true,
+            "missing_rule_ids": [],
+            "reason_length": 69,
+            "reason_ok": true,
+            "relation": "adopt_a",
+            "rule_ok": true,
+            "sample_id": "D1",
+            "status": "closed"
+          },
+          {
+            "adjudicator_ok": true,
+            "date_normalized": "2026-11-11",
+            "date_ok": true,
+            "distinct_chars": 37,
+            "evidence_ok": true,
+            "hard_four_ok": true,
+            "info_chars": 39,
+            "is_complete": true,
+            "issues": [],
+            "label_enum_ok": true,
+            "missing_rule_ids": [],
+            "reason_length": 48,
+            "reason_ok": true,
+            "relation": "third_label",
+            "rule_ok": true,
+            "sample_id": "D2",
+            "status": "closed"
+          }
+        ],
+        "rules": [
+          {
+            "rule_id": "R-INCLUSION-01",
+            "statement": "明确满足纳入标准时标注 relevant"
+          },
+          {
+            "rule_id": "R-EXCLUSION-02",
+            "statement": "明确不符时标注 irrelevant"
+          },
+          {
+            "rule_id": "R-PARTIAL-03",
+            "statement": "证据不足时标注 partial"
+          },
+          {
+            "rule_id": "R-TIE-04",
+            "statement": "平局时由裁决人复核裁定"
+          },
+          {
+            "rule_id": "R-AMBIG-05",
+            "statement": "歧义无法消解时标注 undecidable"
+          }
+        ],
+        "samples_count": 4,
+        "statistics": {
+          "agreement_rate": 0.5,
+          "majority_decisive_count": 3,
+          "majority_matches_gold": 3,
+          "missing_rule_usage": {},
+          "n_agreement_samples": 2,
+          "n_dispute_samples": 2,
+          "n_gold_items": 4,
+          "n_input_samples": 4,
+          "n_resolved_disputes": 2,
+          "reason_length_max": 69,
+          "reason_length_min": 48,
+          "reason_length_p50": 58.5,
+          "reason_length_p90": 66.9,
+          "relation_counts": {
+            "adopt_a": 1,
+            "agreement": 2,
+            "third_label": 1
+          },
+          "resolution_rate": 1.0,
+          "source_counts": {
+            "adjudication": 2,
+            "agreement": 2
+          },
+          "vote_match_rate": 0.75,
+          "weighted_decisive_count": 3,
+          "weighted_matches_gold": 3
+        },
+        "version": "1.0.0",
+        "version_id": "gold-standard-1.0.0",
+        "vote_comparison": [
+          {
+            "gold_label": "relevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "majority_matches_gold": true,
+            "sample_id": "A1",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant",
+            "weighted_matches_gold": true
+          },
+          {
+            "gold_label": "partial",
+            "majority_is_tie": false,
+            "majority_label": "partial",
+            "majority_matches_gold": true,
+            "sample_id": "A2",
+            "weighted_is_tie": false,
+            "weighted_label": "partial",
+            "weighted_matches_gold": true
+          },
+          {
+            "gold_label": "relevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "majority_matches_gold": true,
+            "sample_id": "D1",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant",
+            "weighted_matches_gold": true
+          },
+          {
+            "gold_label": "undecidable",
+            "majority_is_tie": true,
+            "majority_label": "",
+            "majority_matches_gold": false,
+            "sample_id": "D2",
+            "weighted_is_tie": true,
+            "weighted_label": "",
+            "weighted_matches_gold": false
+          }
+        ]
+      },
+      "expected": {
+        "adjudications": [
+          {
+            "adjudicated_label": "relevant",
+            "adjudication_date": "2026-11-12",
+            "adjudicator": "reviewer_one",
+            "evidence_refs": [
+              "evidence/doc.md#sec3"
+            ],
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "reason": "依据 R-INCLUSION-01 与 R-TIE-04 复核原文，纳入要素齐备，故采纳 relevant 并驳回 irrelevant。",
+            "rule_ids": [
+              "R-INCLUSION-01",
+              "R-TIE-04"
+            ],
+            "sample_id": "D1"
+          },
+          {
+            "adjudicated_label": "undecidable",
+            "adjudication_date": "2026-11-11",
+            "adjudicator": "reviewer_two",
+            "evidence_refs": [
+              "evidence/ambiguity.md#entry1"
+            ],
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "reason": "依据 R-AMBIG-05 复核原文，指代歧义无法消解，采用 undecidable 第三标签。",
+            "rule_ids": [
+              "R-AMBIG-05"
+            ],
+            "sample_id": "D2"
+          }
+        ],
+        "changelog": [
+          {
+            "change_type": "initial_freeze",
+            "new_fingerprint": "55976bed0581615527630c80e1714872567aa0aa297e54bf548f2af16df642f2",
+            "note": "首轮金标准冻结，登记内容指纹与语义化版本",
+            "previous_fingerprint": "",
+            "seq": 1,
+            "timestamp": "2026-11-15T00:00:00+00:00",
+            "version": "1.0.0"
+          }
+        ],
+        "config_snapshot": {
+          "date_min": "2000-01-01",
+          "default_weight": 1.0,
+          "future_tolerance_days": 1,
+          "min_evidence_refs": 1,
+          "min_reason_chars": 12,
+          "version_bump": "patch",
+          "version_start": "1.0.0"
+        },
+        "coverage": {
+          "counts_equal": true,
+          "coverage_ratio": 1.0,
+          "extra_ids": [],
+          "ids_identical": true,
+          "missing_ids": [],
+          "n_gold_items": 4,
+          "n_input_samples": 4,
+          "unique_gold_ids": true,
+          "unique_input_ids": true
+        },
+        "data_origin": "UNIT_TEST",
+        "fingerprint_algorithm": "sha256/canonical-json/gold-records",
+        "frozen_at": "2026-11-15T00:00:00+00:00",
+        "frozen_fingerprint": "55976bed0581615527630c80e1714872567aa0aa297e54bf548f2af16df642f2",
+        "gold_records": [
+          {
+            "adjudication_ref": "",
+            "gold_label": "relevant",
+            "label_a": "relevant",
+            "label_b": "relevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "n_votes": 2,
+            "relation": "agreement",
+            "sample_id": "A1",
+            "source": "agreement",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant"
+          },
+          {
+            "adjudication_ref": "",
+            "gold_label": "partial",
+            "label_a": "partial",
+            "label_b": "partial",
+            "majority_is_tie": false,
+            "majority_label": "partial",
+            "n_votes": 2,
+            "relation": "agreement",
+            "sample_id": "A2",
+            "source": "agreement",
+            "weighted_is_tie": false,
+            "weighted_label": "partial"
+          },
+          {
+            "adjudication_ref": "D1",
+            "gold_label": "relevant",
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "n_votes": 3,
+            "relation": "adopt_a",
+            "sample_id": "D1",
+            "source": "adjudication",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant"
+          },
+          {
+            "adjudication_ref": "D2",
+            "gold_label": "undecidable",
+            "label_a": "relevant",
+            "label_b": "irrelevant",
+            "majority_is_tie": true,
+            "majority_label": "",
+            "n_votes": 2,
+            "relation": "third_label",
+            "sample_id": "D2",
+            "source": "adjudication",
+            "weighted_is_tie": true,
+            "weighted_label": ""
+          }
+        ],
+        "label_enum": [
+          "relevant",
+          "irrelevant",
+          "partial",
+          "undecidable"
+        ],
+        "qualities": [
+          {
+            "adjudicator_ok": true,
+            "date_normalized": "2026-11-12",
+            "date_ok": true,
+            "distinct_chars": 39,
+            "evidence_ok": true,
+            "hard_four_ok": true,
+            "info_chars": 55,
+            "is_complete": true,
+            "issues": [],
+            "label_enum_ok": true,
+            "missing_rule_ids": [],
+            "reason_length": 69,
+            "reason_ok": true,
+            "relation": "adopt_a",
+            "rule_ok": true,
+            "sample_id": "D1",
+            "status": "closed"
+          },
+          {
+            "adjudicator_ok": true,
+            "date_normalized": "2026-11-11",
+            "date_ok": true,
+            "distinct_chars": 37,
+            "evidence_ok": true,
+            "hard_four_ok": true,
+            "info_chars": 39,
+            "is_complete": true,
+            "issues": [],
+            "label_enum_ok": true,
+            "missing_rule_ids": [],
+            "reason_length": 48,
+            "reason_ok": true,
+            "relation": "third_label",
+            "rule_ok": true,
+            "sample_id": "D2",
+            "status": "closed"
+          }
+        ],
+        "rules": [
+          {
+            "rule_id": "R-INCLUSION-01",
+            "statement": "明确满足纳入标准时标注 relevant"
+          },
+          {
+            "rule_id": "R-EXCLUSION-02",
+            "statement": "明确不符时标注 irrelevant"
+          },
+          {
+            "rule_id": "R-PARTIAL-03",
+            "statement": "证据不足时标注 partial"
+          },
+          {
+            "rule_id": "R-TIE-04",
+            "statement": "平局时由裁决人复核裁定"
+          },
+          {
+            "rule_id": "R-AMBIG-05",
+            "statement": "歧义无法消解时标注 undecidable"
+          }
+        ],
+        "samples_count": 4,
+        "statistics": {
+          "agreement_rate": 0.5,
+          "majority_decisive_count": 3,
+          "majority_matches_gold": 3,
+          "missing_rule_usage": {},
+          "n_agreement_samples": 2,
+          "n_dispute_samples": 2,
+          "n_gold_items": 4,
+          "n_input_samples": 4,
+          "n_resolved_disputes": 2,
+          "reason_length_max": 69,
+          "reason_length_min": 48,
+          "reason_length_p50": 58.5,
+          "reason_length_p90": 66.9,
+          "relation_counts": {
+            "adopt_a": 1,
+            "agreement": 2,
+            "third_label": 1
+          },
+          "resolution_rate": 1.0,
+          "source_counts": {
+            "adjudication": 2,
+            "agreement": 2
+          },
+          "vote_match_rate": 0.75,
+          "weighted_decisive_count": 3,
+          "weighted_matches_gold": 3
+        },
+        "version": "1.0.0",
+        "version_id": "gold-standard-1.0.0",
+        "vote_comparison": [
+          {
+            "gold_label": "relevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "majority_matches_gold": true,
+            "sample_id": "A1",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant",
+            "weighted_matches_gold": true
+          },
+          {
+            "gold_label": "partial",
+            "majority_is_tie": false,
+            "majority_label": "partial",
+            "majority_matches_gold": true,
+            "sample_id": "A2",
+            "weighted_is_tie": false,
+            "weighted_label": "partial",
+            "weighted_matches_gold": true
+          },
+          {
+            "gold_label": "relevant",
+            "majority_is_tie": false,
+            "majority_label": "relevant",
+            "majority_matches_gold": true,
+            "sample_id": "D1",
+            "weighted_is_tie": false,
+            "weighted_label": "relevant",
+            "weighted_matches_gold": true
+          },
+          {
+            "gold_label": "undecidable",
+            "majority_is_tie": true,
+            "majority_label": "",
+            "majority_matches_gold": false,
+            "sample_id": "D2",
+            "weighted_is_tie": true,
+            "weighted_label": "",
+            "weighted_matches_gold": false
+          }
+        ]
+      },
+      "name": "roundtrip_gold_standard",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_dispute_without_adjudication_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_bad_adjudication_raises",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "csv_header_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "A1",
+      "expected": "A1",
+      "name": "csv_first_id",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "jsonl_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jsonl_each_has_quality",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "vote_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_version",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_origin",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "verification_closure_count",
+      "passed": true
+    },
+    {
+      "actual": "1.0.0",
+      "expected": "1.0.0",
+      "name": "freeze_record_version",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "freeze_record_item_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "selftest_payload_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_passed",
+      "passed": true
+    }
+  ],
+  "passed": 139,
+  "total": 139
+}

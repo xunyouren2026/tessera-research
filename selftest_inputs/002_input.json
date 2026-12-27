@@ -1,0 +1,65 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可信度自检课题",
+  "reference_date": "2026-01-15",
+  "keyword_groups": [
+    {
+      "group_id": "G01",
+      "keywords": ["research agent", "hallucination detection"],
+      "query": "(\"research agent\" AND \"hallucination detection\") NOT survey",
+      "field_scope": "all",
+      "operator": "AND",
+      "time_window": "2020-2026",
+      "hits": [
+        {"database": "Semantic Scholar", "hit_count": 1240, "retrieved_at": "2026-01-10"},
+        {"database": "OpenAlex", "hit_count": 1580, "retrieved_at": "2026-01-10"},
+        {"database": "arXiv", "hit_count": 92, "retrieved_at": "2026-01-11"}
+      ],
+      "note": "第一组：核心概念组合"
+    },
+    {
+      "group_id": "G02",
+      "keywords": ["citation graph", "claim verification"],
+      "query": "title:\"citation graph\" AND (abstract:verification OR abstract:audit) NOT review",
+      "field_scope": "title,abstract",
+      "operator": "AND",
+      "time_window": "2018-2025",
+      "hits": [
+        {"database": "OpenAlex", "hit_count": 640, "retrieved_at": "2026-01-12"},
+        {"database": "Scopus", "hit_count": 512, "retrieved_at": "2026-01-12"},
+        {"database": "Web of Science", "hit_count": 388, "retrieved_at": "2026-01-12"}
+      ],
+      "note": "第二组：字段限定与排除项"
+    },
+    {
+      "group_id": "G03",
+      "keywords": ["systematic review", "evidence synthesis", "automated screening"],
+      "query": "\"systematic review\" OR \"evidence synthesis\" OR \"automated screening\"",
+      "field_scope": "all",
+      "operator": "OR",
+      "time_window": "2016-2024",
+      "hits": [
+        {"database": "PubMed", "hit_count": 2100, "retrieved_at": "2026-01-13"},
+        {"database": "Crossref", "hit_count": 905, "retrieved_at": "2026-01-13"},
+        {"database": "dblp", "hit_count": 47, "retrieved_at": "2026-01-13"}
+      ],
+      "note": "第三组：宽口径并集"
+    },
+    {
+      "group_id": "G04",
+      "keywords": ["large language model", "fact checking"],
+      "query": "title:\"large language model\" AND abstract:\"fact checking\" NOT (survey OR review)",
+      "field_scope": "title,abstract",
+      "operator": "AND",
+      "time_window": "2022/01-2026/06",
+      "hits": [
+        {"database": "Semantic Scholar", "hit_count": 2330, "retrieved_at": "2026-01-14"},
+        {"database": "OpenAlex", "hit_count": 2450, "retrieved_at": "2026-01-14"},
+        {"database": "arXiv", "hit_count": 310, "retrieved_at": "2026-01-14"},
+        {"database": "ACM Digital Library", "hit_count": 176, "retrieved_at": "2026-01-14"}
+      ],
+      "note": "第四组：近期主题含排除项"
+    }
+  ]
+}

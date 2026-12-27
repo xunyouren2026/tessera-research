@@ -1,0 +1,232 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "submission_ref": "SYN-SUB-0094",
+  "review_round": "SYN-ROUND-1",
+  "thresholds": {
+    "min_data_points_for_sd": 2,
+    "significance_level": 0.05,
+    "confidence_level": 0.95
+  },
+  "commitments": [
+    {
+      "commitment_id": "CM-01",
+      "comment_id": "C-01",
+      "statement": "合成承诺一：按冻结协议补做受限条件下的对照实验，并按同一指标口径回报读数。",
+      "requested_experiment": "合成对照实验甲",
+      "protocol_ref": "056",
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "high"
+    },
+    {
+      "commitment_id": "CM-02",
+      "comment_id": "C-02",
+      "statement": "合成承诺二：补做敏感度扫描，并说明与主实验的读数差异。",
+      "requested_experiment": "合成敏感度扫描乙",
+      "protocol_ref": "056",
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "high"
+    },
+    {
+      "commitment_id": "CM-03",
+      "comment_id": "C-03",
+      "statement": "合成承诺三：补做第三组消融，并核对结果的稳定性。",
+      "requested_experiment": "合成消融实验丙",
+      "protocol_ref": "056",
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "medium"
+    },
+    {
+      "commitment_id": "CM-04",
+      "comment_id": "C-04",
+      "statement": "合成承诺四：补做长时程重复实验，用于核对跨轮次的稳定性。",
+      "requested_experiment": "合成重复实验丁",
+      "protocol_ref": "056",
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "medium"
+    }
+  ],
+  "main_experiment": {
+    "experiment_id": "SYN-MAIN-01",
+    "protocol": {
+      "protocol_ref": "056",
+      "parameters": {
+        "rounds": 3,
+        "seed": 20261115,
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ]
+      }
+    },
+    "environment": {
+      "env_id": "SYN-ENV-MAIN",
+      "components": {
+        "device_class": "合成-A",
+        "framework": "合成框架-1",
+        "os": "合成系统-1"
+      }
+    },
+    "metrics": {
+      "合成主指标": [
+        0.71,
+        0.73,
+        0.72,
+        0.74,
+        0.7
+      ],
+      "合成次指标": [
+        1.2,
+        1.4,
+        1.3,
+        1.5,
+        1.1
+      ]
+    }
+  },
+  "supplementary_environment": {
+    "env_id": "SYN-ENV-SUPP",
+    "components": {
+      "device_class": "合成-A",
+      "framework": "合成框架-1",
+      "os": "合成系统-1"
+    }
+  },
+  "executions": [
+    {
+      "execution_id": "SE-01",
+      "commitment_ids": [
+        "CM-01"
+      ],
+      "experiment_name": "合成对照实验甲",
+      "protocol_ref": "056",
+      "protocol_params": {
+        "rounds": 3,
+        "seed": 20261115,
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ]
+      },
+      "environment_id": "SYN-ENV-SUPP",
+      "status": "success",
+      "metrics": {
+        "合成主指标": [
+          0.76,
+          0.78,
+          0.77
+        ]
+      },
+      "started_at": "2026-02-10T09:00:00+00:00",
+      "finished_at": "2026-02-10T10:00:00+00:00",
+      "operator": "synthetic-operator",
+      "note": "合成执行记录：按冻结协议完整跑完。"
+    },
+    {
+      "execution_id": "SE-02",
+      "commitment_ids": [
+        "CM-02"
+      ],
+      "experiment_name": "合成敏感度扫描乙",
+      "protocol_ref": "056",
+      "protocol_params": {
+        "rounds": 3,
+        "seed": 20261115,
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ]
+      },
+      "environment_id": "SYN-ENV-SUPP",
+      "status": "success",
+      "metrics": {
+        "合成主指标": [
+          0.75,
+          0.79,
+          0.77,
+          0.78
+        ]
+      },
+      "started_at": "2026-02-11T09:00:00+00:00",
+      "finished_at": "2026-02-11T10:30:00+00:00",
+      "operator": "synthetic-operator",
+      "note": "合成执行记录：敏感度扫描完成。"
+    },
+    {
+      "execution_id": "SE-03",
+      "commitment_ids": [
+        "CM-03"
+      ],
+      "experiment_name": "合成消融实验丙",
+      "protocol_ref": "056",
+      "protocol_params": {
+        "rounds": 3,
+        "seed": 20261115,
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ]
+      },
+      "environment_id": "SYN-ENV-SUPP",
+      "status": "failed",
+      "failure_reason": "合成失败原因：第二轮在受限条件下超出显存配额，进程被终止。",
+      "metrics": {
+        "合成主指标": [
+          0.55
+        ]
+      },
+      "started_at": "2026-02-12T09:00:00+00:00",
+      "finished_at": "2026-02-12T09:20:00+00:00",
+      "operator": "synthetic-operator",
+      "note": "合成执行记录：失败实验同样登记，保留已获得的读数。"
+    },
+    {
+      "execution_id": "SE-04",
+      "commitment_ids": [
+        "CM-04"
+      ],
+      "experiment_name": "合成重复实验丁",
+      "protocol_ref": "056",
+      "protocol_params": {
+        "rounds": 2,
+        "seed": 20261115,
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ]
+      },
+      "environment_id": "SYN-ENV-SUPP",
+      "declared_protocol_diffs": [
+        {
+          "key": "rounds",
+          "reason": "合成声明：长时程重复实验按缩减轮次执行，其余参数与主实验一致。"
+        }
+      ],
+      "status": "incomplete",
+      "failure_reason": "合成未完成说明：受排期限制只完成了前一轮，第二轮未排到机时。",
+      "metrics": {
+        "合成主指标": [
+          0.68,
+          0.69
+        ]
+      },
+      "started_at": "2026-02-13T09:00:00+00:00",
+      "finished_at": "2026-02-13T11:00:00+00:00",
+      "operator": "synthetic-operator",
+      "note": "合成执行记录：未完成的实验同样登记，并声明了轮次差异。"
+    }
+  ]
+}

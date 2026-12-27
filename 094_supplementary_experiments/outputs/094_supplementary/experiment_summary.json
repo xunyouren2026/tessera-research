@@ -1,0 +1,735 @@
+{
+  "closure": [
+    {
+      "closure_label": "已闭环（执行成功）",
+      "closure_state": "closed_success",
+      "comment_id": "C-01",
+      "commitment_id": "CM-01",
+      "failed_total": 0,
+      "incomplete_total": 0,
+      "issue_codes": [],
+      "linked_execution_ids": [
+        "SE-01"
+      ],
+      "linked_execution_total": 1,
+      "priority": "high",
+      "protocol_ref": "056",
+      "requested_experiment": "合成对照实验甲",
+      "success_total": 1
+    },
+    {
+      "closure_label": "已闭环（执行成功）",
+      "closure_state": "closed_success",
+      "comment_id": "C-02",
+      "commitment_id": "CM-02",
+      "failed_total": 0,
+      "incomplete_total": 0,
+      "issue_codes": [],
+      "linked_execution_ids": [
+        "SE-02"
+      ],
+      "linked_execution_total": 1,
+      "priority": "high",
+      "protocol_ref": "056",
+      "requested_experiment": "合成敏感度扫描乙",
+      "success_total": 1
+    },
+    {
+      "closure_label": "已闭环（存在失败执行，已如实登记）",
+      "closure_state": "closed_with_failure",
+      "comment_id": "C-03",
+      "commitment_id": "CM-03",
+      "failed_total": 1,
+      "incomplete_total": 0,
+      "issue_codes": [],
+      "linked_execution_ids": [
+        "SE-03"
+      ],
+      "linked_execution_total": 1,
+      "priority": "medium",
+      "protocol_ref": "056",
+      "requested_experiment": "合成消融实验丙",
+      "success_total": 0
+    },
+    {
+      "closure_label": "已闭环（存在未完成执行，已如实登记）",
+      "closure_state": "closed_with_incomplete",
+      "comment_id": "C-04",
+      "commitment_id": "CM-04",
+      "failed_total": 0,
+      "incomplete_total": 1,
+      "issue_codes": [],
+      "linked_execution_ids": [
+        "SE-04"
+      ],
+      "linked_execution_total": 1,
+      "priority": "medium",
+      "protocol_ref": "056",
+      "requested_experiment": "合成重复实验丁",
+      "success_total": 0
+    }
+  ],
+  "closure_order": [
+    "closed_success",
+    "closed_with_failure",
+    "closed_with_incomplete",
+    "open_no_execution"
+  ],
+  "commitments": [
+    {
+      "comment_id": "C-01",
+      "commitment_id": "CM-01",
+      "environment_requirement_count": 1,
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "high",
+      "protocol_ref": "056",
+      "requested_experiment": "合成对照实验甲",
+      "statement": "合成承诺一：按冻结协议补做受限条件下的对照实验，并按同一指标口径回报读数。",
+      "statement_chars": 37,
+      "statement_sha256": "44eae39d564540aa2e52844fbb5d2adc887e397237e9b42d7d3ee4626ff268ea"
+    },
+    {
+      "comment_id": "C-02",
+      "commitment_id": "CM-02",
+      "environment_requirement_count": 1,
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "high",
+      "protocol_ref": "056",
+      "requested_experiment": "合成敏感度扫描乙",
+      "statement": "合成承诺二：补做敏感度扫描，并说明与主实验的读数差异。",
+      "statement_chars": 27,
+      "statement_sha256": "3afc539529daad02e147613b2f36e2010e41c7092c70accd7262a7e2d8d6ca29"
+    },
+    {
+      "comment_id": "C-03",
+      "commitment_id": "CM-03",
+      "environment_requirement_count": 1,
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "medium",
+      "protocol_ref": "056",
+      "requested_experiment": "合成消融实验丙",
+      "statement": "合成承诺三：补做第三组消融，并核对结果的稳定性。",
+      "statement_chars": 24,
+      "statement_sha256": "bfd80aed175493e6cd2aaed58c9615ef1e2a5ab66ff268acf5e6252674708581"
+    },
+    {
+      "comment_id": "C-04",
+      "commitment_id": "CM-04",
+      "environment_requirement_count": 1,
+      "environment_requirements": {
+        "device_class": "合成-A"
+      },
+      "priority": "medium",
+      "protocol_ref": "056",
+      "requested_experiment": "合成重复实验丁",
+      "statement": "合成承诺四：补做长时程重复实验，用于核对跨轮次的稳定性。",
+      "statement_chars": 28,
+      "statement_sha256": "f662a303b4a2c0ef9babe26f4ad0438a38d5448508e08948d10a3e61542611a4"
+    }
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "disclaimers": [
+    "本程序不代跑补充实验，所有实验读数逐字来自录入的执行记录。",
+    "失败与未完成的实验和成功实验同等登记、同等统计，不做任何过滤。",
+    "协议与环境一致性只核验引用与差异声明，不判断实验设计合理性。",
+    "承诺未闭环会被明确列出，程序不替研究者补做实验。",
+    "上游 093 / 056 不可用时如实标注，不以任何方式推断其内容。",
+    "自检产物携带 SYNTHETIC 声明，不是科研证据。"
+  ],
+  "execution_status_order": [
+    "success",
+    "failed",
+    "incomplete"
+  ],
+  "executions": [
+    {
+      "commitment_ids": [
+        "CM-01"
+      ],
+      "data_point_total": 3,
+      "declared_environment_diffs": [],
+      "declared_protocol_diffs": [],
+      "environment_components": {},
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "environment_id": "SYN-ENV-SUPP",
+      "execution_id": "SE-01",
+      "experiment_name": "合成对照实验甲",
+      "failure_reason": "",
+      "finished_at": "2026-02-10T10:00:00+00:00",
+      "metric_names": [
+        "合成主指标"
+      ],
+      "metrics": {
+        "合成主指标": [
+          0.76,
+          0.78,
+          0.77
+        ]
+      },
+      "note": "合成执行记录：按冻结协议完整跑完。",
+      "operator": "synthetic-operator",
+      "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+      "protocol_params": {
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ],
+        "rounds": 3,
+        "seed": 20261115
+      },
+      "protocol_ref": "056",
+      "started_at": "2026-02-10T09:00:00+00:00",
+      "status": "success",
+      "status_label": "执行成功"
+    },
+    {
+      "commitment_ids": [
+        "CM-02"
+      ],
+      "data_point_total": 4,
+      "declared_environment_diffs": [],
+      "declared_protocol_diffs": [],
+      "environment_components": {},
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "environment_id": "SYN-ENV-SUPP",
+      "execution_id": "SE-02",
+      "experiment_name": "合成敏感度扫描乙",
+      "failure_reason": "",
+      "finished_at": "2026-02-11T10:30:00+00:00",
+      "metric_names": [
+        "合成主指标"
+      ],
+      "metrics": {
+        "合成主指标": [
+          0.75,
+          0.79,
+          0.77,
+          0.78
+        ]
+      },
+      "note": "合成执行记录：敏感度扫描完成。",
+      "operator": "synthetic-operator",
+      "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+      "protocol_params": {
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ],
+        "rounds": 3,
+        "seed": 20261115
+      },
+      "protocol_ref": "056",
+      "started_at": "2026-02-11T09:00:00+00:00",
+      "status": "success",
+      "status_label": "执行成功"
+    },
+    {
+      "commitment_ids": [
+        "CM-03"
+      ],
+      "data_point_total": 1,
+      "declared_environment_diffs": [],
+      "declared_protocol_diffs": [],
+      "environment_components": {},
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "environment_id": "SYN-ENV-SUPP",
+      "execution_id": "SE-03",
+      "experiment_name": "合成消融实验丙",
+      "failure_reason": "合成失败原因：第二轮在受限条件下超出显存配额，进程被终止。",
+      "finished_at": "2026-02-12T09:20:00+00:00",
+      "metric_names": [
+        "合成主指标"
+      ],
+      "metrics": {
+        "合成主指标": [
+          0.55
+        ]
+      },
+      "note": "合成执行记录：失败实验同样登记，保留已获得的读数。",
+      "operator": "synthetic-operator",
+      "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+      "protocol_params": {
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ],
+        "rounds": 3,
+        "seed": 20261115
+      },
+      "protocol_ref": "056",
+      "started_at": "2026-02-12T09:00:00+00:00",
+      "status": "failed",
+      "status_label": "执行失败"
+    },
+    {
+      "commitment_ids": [
+        "CM-04"
+      ],
+      "data_point_total": 2,
+      "declared_environment_diffs": [],
+      "declared_protocol_diffs": [
+        {
+          "key": "rounds",
+          "reason": "合成声明：长时程重复实验按缩减轮次执行，其余参数与主实验一致。"
+        }
+      ],
+      "environment_components": {},
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "environment_id": "SYN-ENV-SUPP",
+      "execution_id": "SE-04",
+      "experiment_name": "合成重复实验丁",
+      "failure_reason": "合成未完成说明：受排期限制只完成了前一轮，第二轮未排到机时。",
+      "finished_at": "2026-02-13T11:00:00+00:00",
+      "metric_names": [
+        "合成主指标"
+      ],
+      "metrics": {
+        "合成主指标": [
+          0.68,
+          0.69
+        ]
+      },
+      "note": "合成执行记录：未完成的实验同样登记，并声明了轮次差异。",
+      "operator": "synthetic-operator",
+      "protocol_fingerprint": "1a5996c962f98202fa833967e2a13d40156aa388bab8dd7c69be75aa9fd15de5",
+      "protocol_params": {
+        "batch_size": 32,
+        "conditions": [
+          "合成条件一",
+          "合成条件二"
+        ],
+        "rounds": 2,
+        "seed": 20261115
+      },
+      "protocol_ref": "056",
+      "started_at": "2026-02-13T09:00:00+00:00",
+      "status": "incomplete",
+      "status_label": "未完成"
+    }
+  ],
+  "fingerprint": "1374c6da76a2c0b679adea0ed89d6decf80b5ec8d5619ef7766fbd3beff4eaac",
+  "generated_at": "2026-12-27T04:27:33+00:00",
+  "issues": [
+    {
+      "code": "METRIC_SAMPLE_TOO_SMALL",
+      "detail": "指标数据点少于可估计离散度的下限",
+      "scope": "execution",
+      "severity": "warning",
+      "subject": "SE-03"
+    },
+    {
+      "code": "PROTOCOL_PARAMETER_DIFFERENCE",
+      "detail": "执行记录与主实验的协议参数存在差异",
+      "scope": "execution",
+      "severity": "warning",
+      "subject": "SE-04"
+    }
+  ],
+  "ledger": [
+    {
+      "entry_hash": "d6482768a87830f5f792016a324fe302ee55d2a0c02d3e7d3d57173254e289ba",
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "execution_id": "SE-01",
+      "prev_hash": "",
+      "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+      "protocol_ref": "056",
+      "record_sha256": "55a08d5be609bfb305e29d4f39903ac483d5d229edde7dcd6c60043b3ff18348",
+      "seq": 1,
+      "status": "success"
+    },
+    {
+      "entry_hash": "3f877e1f82d8fc473017ce8d1e6ac19fe86895ce1b603d562eed38947eed0228",
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "execution_id": "SE-02",
+      "prev_hash": "d6482768a87830f5f792016a324fe302ee55d2a0c02d3e7d3d57173254e289ba",
+      "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+      "protocol_ref": "056",
+      "record_sha256": "990557d8d685197364c3c3b9b9ec16fe6c241a0d140b8d2bd924cfff935fb2b6",
+      "seq": 2,
+      "status": "success"
+    },
+    {
+      "entry_hash": "603db5894a6d4a064fc6542b6c42c759be482719c98047f162739db96e1bcbc7",
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "execution_id": "SE-03",
+      "prev_hash": "3f877e1f82d8fc473017ce8d1e6ac19fe86895ce1b603d562eed38947eed0228",
+      "protocol_fingerprint": "79b0097831bcf5f78d945b16d4ecdda1a12ea5592add195b206e836bb071a71e",
+      "protocol_ref": "056",
+      "record_sha256": "28fbad7f1c35fe5827e2ff37ac3d2cc01c85be72d1f645732482f9bb5a1f72f4",
+      "seq": 3,
+      "status": "failed"
+    },
+    {
+      "entry_hash": "3132647aa3c8476581f3b90e0805d3fe052a9f5b944ce586b4d840ad582cdf42",
+      "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "execution_id": "SE-04",
+      "prev_hash": "603db5894a6d4a064fc6542b6c42c759be482719c98047f162739db96e1bcbc7",
+      "protocol_fingerprint": "1a5996c962f98202fa833967e2a13d40156aa388bab8dd7c69be75aa9fd15de5",
+      "protocol_ref": "056",
+      "record_sha256": "5f20eb434113855210e0fc8e2258f3801d47c5f31d54728a9d1cdc0245073430",
+      "seq": 4,
+      "status": "incomplete"
+    }
+  ],
+  "ledger_check": {
+    "head": "3132647aa3c8476581f3b90e0805d3fe052a9f5b944ce586b4d840ad582cdf42",
+    "length": 4,
+    "mismatches": [],
+    "ok": true
+  },
+  "main_environment": {
+    "component_count": 3,
+    "components": {
+      "device_class": "合成-A",
+      "framework": "合成框架-1",
+      "os": "合成系统-1"
+    },
+    "declared_differences": [],
+    "env_id": "SYN-ENV-MAIN",
+    "fingerprint": "19d33724000cd7e81aea8923b83a89ab654a9943502f788d83389d7f759a4db2"
+  },
+  "main_protocol": {
+    "declared_differences": [],
+    "fingerprint": "",
+    "parameter_count": 4,
+    "parameters": {
+      "batch_size": 32,
+      "conditions": [
+        "合成条件一",
+        "合成条件二"
+      ],
+      "rounds": 3,
+      "seed": 20261115
+    },
+    "protocol_ref": "056"
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "outcomes": [
+    {
+      "commitment_ids": [
+        "CM-01"
+      ],
+      "data_point_total": 3,
+      "environment_consistent": true,
+      "environment_differences": [],
+      "environment_differences_declared": [],
+      "environment_fingerprint_matches": true,
+      "environment_undeclared_differences": [],
+      "execution_id": "SE-01",
+      "experiment_name": "合成对照实验甲",
+      "failure_reason": "",
+      "issue_codes": [],
+      "protocol_consistent": true,
+      "protocol_differences": [],
+      "protocol_differences_declared": [],
+      "protocol_ref_matches": true,
+      "protocol_undeclared_differences": [],
+      "statistics": [
+        {
+          "baseline_available": true,
+          "baseline_mean": 0.72,
+          "ci_lower": 0.76,
+          "ci_upper": 0.78,
+          "cohens_d": 3.535534,
+          "comparison_available": true,
+          "degrees_freedom": 5.882353,
+          "difference_from_baseline": 0.05,
+          "hedges_g": 3.074377,
+          "maximum": 0.78,
+          "mean": 0.77,
+          "median": 0.77,
+          "metric_name": "合成主指标",
+          "minimum": 0.76,
+          "p_value_two_sided": 0.001547,
+          "point_count": 3,
+          "relative_difference": 0.069444,
+          "standard_error": 0.005774,
+          "stdev": 0.01,
+          "t_interval_lower": 0.745159,
+          "t_interval_upper": 0.794841,
+          "t_statistic": 5.477226
+        }
+      ],
+      "status": "success",
+      "status_label": "执行成功"
+    },
+    {
+      "commitment_ids": [
+        "CM-02"
+      ],
+      "data_point_total": 4,
+      "environment_consistent": true,
+      "environment_differences": [],
+      "environment_differences_declared": [],
+      "environment_fingerprint_matches": true,
+      "environment_undeclared_differences": [],
+      "execution_id": "SE-02",
+      "experiment_name": "合成敏感度扫描乙",
+      "failure_reason": "",
+      "issue_codes": [],
+      "protocol_consistent": true,
+      "protocol_differences": [],
+      "protocol_differences_declared": [],
+      "protocol_ref_matches": true,
+      "protocol_undeclared_differences": [],
+      "statistics": [
+        {
+          "baseline_available": true,
+          "baseline_mean": 0.72,
+          "ci_lower": 0.7575,
+          "ci_upper": 0.785,
+          "cohens_d": 3.207803,
+          "comparison_available": true,
+          "degrees_freedom": 6.302354,
+          "difference_from_baseline": 0.0525,
+          "hedges_g": 2.85138,
+          "maximum": 0.79,
+          "mean": 0.7725,
+          "median": 0.775,
+          "metric_name": "合成主指标",
+          "minimum": 0.75,
+          "p_value_two_sided": 0.003207,
+          "point_count": 4,
+          "relative_difference": 0.072917,
+          "standard_error": 0.008539,
+          "stdev": 0.017078,
+          "t_interval_lower": 0.745325,
+          "t_interval_upper": 0.799675,
+          "t_statistic": 4.73537
+        }
+      ],
+      "status": "success",
+      "status_label": "执行成功"
+    },
+    {
+      "commitment_ids": [
+        "CM-03"
+      ],
+      "data_point_total": 1,
+      "environment_consistent": true,
+      "environment_differences": [],
+      "environment_differences_declared": [],
+      "environment_fingerprint_matches": true,
+      "environment_undeclared_differences": [],
+      "execution_id": "SE-03",
+      "experiment_name": "合成消融实验丙",
+      "failure_reason": "合成失败原因：第二轮在受限条件下超出显存配额，进程被终止。",
+      "issue_codes": [
+        "METRIC_SAMPLE_TOO_SMALL"
+      ],
+      "protocol_consistent": true,
+      "protocol_differences": [],
+      "protocol_differences_declared": [],
+      "protocol_ref_matches": true,
+      "protocol_undeclared_differences": [],
+      "statistics": [
+        {
+          "baseline_available": true,
+          "baseline_mean": 0.72,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0,
+          "cohens_d": 0.0,
+          "comparison_available": false,
+          "degrees_freedom": 0.0,
+          "difference_from_baseline": -0.17,
+          "hedges_g": 0.0,
+          "maximum": 0.55,
+          "mean": 0.55,
+          "median": 0.55,
+          "metric_name": "合成主指标",
+          "minimum": 0.55,
+          "p_value_two_sided": 0.0,
+          "point_count": 1,
+          "relative_difference": -0.236111,
+          "standard_error": 0.0,
+          "stdev": 0.0,
+          "t_interval_lower": 0.0,
+          "t_interval_upper": 0.0,
+          "t_statistic": 0.0
+        }
+      ],
+      "status": "failed",
+      "status_label": "执行失败"
+    },
+    {
+      "commitment_ids": [
+        "CM-04"
+      ],
+      "data_point_total": 2,
+      "environment_consistent": true,
+      "environment_differences": [],
+      "environment_differences_declared": [],
+      "environment_fingerprint_matches": true,
+      "environment_undeclared_differences": [],
+      "execution_id": "SE-04",
+      "experiment_name": "合成重复实验丁",
+      "failure_reason": "合成未完成说明：受排期限制只完成了前一轮，第二轮未排到机时。",
+      "issue_codes": [
+        "PROTOCOL_PARAMETER_DIFFERENCE"
+      ],
+      "protocol_consistent": true,
+      "protocol_differences": [
+        {
+          "key": "rounds",
+          "kind": "value_mismatch",
+          "main_value": 3,
+          "other_value": 2
+        }
+      ],
+      "protocol_differences_declared": [
+        {
+          "key": "rounds",
+          "kind": "value_mismatch",
+          "main_value": 3,
+          "other_value": 2,
+          "reason": "合成声明：长时程重复实验按缩减轮次执行，其余参数与主实验一致。"
+        }
+      ],
+      "protocol_ref_matches": true,
+      "protocol_undeclared_differences": [],
+      "statistics": [
+        {
+          "baseline_available": true,
+          "baseline_mean": 0.72,
+          "ci_lower": 0.68,
+          "ci_upper": 0.69,
+          "cohens_d": -2.415229,
+          "comparison_available": true,
+          "degrees_freedom": 4.5,
+          "difference_from_baseline": -0.035,
+          "hedges_g": -2.033877,
+          "maximum": 0.69,
+          "mean": 0.685,
+          "median": 0.685,
+          "metric_name": "合成主指标",
+          "minimum": 0.68,
+          "p_value_two_sided": 0.009909,
+          "point_count": 2,
+          "relative_difference": -0.048611,
+          "standard_error": 0.005,
+          "stdev": 0.007071,
+          "t_interval_lower": 0.621469,
+          "t_interval_upper": 0.748531,
+          "t_statistic": -4.041452
+        }
+      ],
+      "status": "incomplete",
+      "status_label": "未完成"
+    }
+  ],
+  "reference_protocol_step": 56,
+  "review_round": "SYN-ROUND-1",
+  "slug": "supplementary_experiments",
+  "spec_acceptance": "补充实验同协议（056）；环境与主实验一致或声明差异；失败同样报告",
+  "spec_duty": "补做审稿人要求的额外实验/分析",
+  "spec_inputs": "093 承诺清单",
+  "spec_outputs": "补充实验结果",
+  "spec_rk": "E1/F",
+  "step": 94,
+  "submission_ref": "SYN-SUB-0094",
+  "summary": {
+    "aggregated_metrics": {
+      "合成主指标": {
+        "baseline_available": true,
+        "baseline_mean": 0.72,
+        "difference_from_baseline": 0.012,
+        "maximum": 0.79,
+        "mean": 0.732,
+        "median": 0.765,
+        "metric_name": "合成主指标",
+        "minimum": 0.55,
+        "point_count": 10,
+        "standard_error": 0.023466,
+        "stdev": 0.074207
+      }
+    },
+    "blocking_issue_total": 0,
+    "closed_total": 4,
+    "closure_counts": {
+      "closed_success": 2,
+      "closed_with_failure": 1,
+      "closed_with_incomplete": 1,
+      "open_no_execution": 0
+    },
+    "closure_interval_center": 0.75505,
+    "closure_interval_lower": 0.5101,
+    "closure_interval_upper": 1.0,
+    "closure_ratio": 1.0,
+    "commitment_total": 4,
+    "data_point_total": 10,
+    "environment_consistency_ratio": 1.0,
+    "environment_consistent_total": 4,
+    "environment_declared_difference_total": 0,
+    "execution_total": 4,
+    "failed_total": 1,
+    "failure_interval_lower": 0.045586,
+    "failure_interval_upper": 0.699364,
+    "failure_ratio": 0.25,
+    "incomplete_total": 1,
+    "open_total": 0,
+    "protocol_consistency_ratio": 1.0,
+    "protocol_consistent_total": 4,
+    "protocol_declared_difference_total": 1,
+    "status_counts": {
+      "failed": 1,
+      "incomplete": 1,
+      "success": 2
+    },
+    "success_total": 2,
+    "warning_issue_total": 2
+  },
+  "supplementary_environment": {
+    "component_count": 3,
+    "components": {
+      "device_class": "合成-A",
+      "framework": "合成框架-1",
+      "os": "合成系统-1"
+    },
+    "declared_differences": [],
+    "env_id": "SYN-ENV-SUPP",
+    "fingerprint": "19d33724000cd7e81aea8923b83a89ab654a9943502f788d83389d7f759a4db2"
+  },
+  "synthetic": true,
+  "upstream": {
+    "cross_check": {
+      "commitment_total": 4,
+      "commitment_upstream_available": true,
+      "detail": "已登记上游 093 与 056 的产物可用性、字节数与 SHA-256，可用于人工对照",
+      "protocol_upstream_available": true,
+      "verifiable": true
+    },
+    "upstream_056": {
+      "artifact": "056_protocol.md",
+      "available": true,
+      "detail": "按字符计 6805 个字符",
+      "heading_total": 12,
+      "label": "056 实验协议产物",
+      "path": "056_experiment_protocol/outputs/056_protocol.md",
+      "reason": "",
+      "sha256": "ccebd0da51b8641bdb7899459a37948cc548068a65b01d653f340c53cd0edae6",
+      "size_bytes": 9640,
+      "step": 56
+    },
+    "upstream_093": {
+      "artifact": "093_response_v1.md",
+      "available": true,
+      "detail": "按字符计 6415 个字符",
+      "heading_total": 22,
+      "label": "093 承诺清单产物",
+      "path": "093_response_letter_v1/outputs/093_response_v1.md",
+      "reason": "",
+      "sha256": "b754bc6f41e6a421d7fc767da313e19ada001d00ae0975168643131040697c1a",
+      "size_bytes": 12993,
+      "step": 93
+    }
+  }
+}

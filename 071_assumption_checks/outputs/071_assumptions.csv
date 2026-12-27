@@ -1,0 +1,10 @@
+name,target,test,statistic,p_value,conclusion,recommended_method,detail
+normality_residuals,residuals,jarque_bera,0.40285308493662214,0.8175636315607353,satisfied,无（满足正态性）,"残差正态性检验 JB=0.4029, p=0.8176"
+normality_control,control,jarque_bera,0.38229827863179305,0.826009388489342,satisfied,无,"分组 control 正态性 JB=0.3823, p=0.8260"
+normality_treatment,treatment,jarque_bera,0.5393031861339648,0.7636455073829073,satisfied,无,"分组 treatment 正态性 JB=0.5393, p=0.7636"
+variance_homogeneity,all_groups,levene_median,0.486395196096829,0.7660341533678421,satisfied,无,"Levene W=0.4864, p=0.7660, k=2, N=16"
+independence_residuals,residuals,runs_test,10,0.06927988322120227,satisfied,无,游程 R=10(期望7.00) z=1.817 p=0.0693
+autocorrelation_dw,residuals,durbin_watson,2.7711678832116786,,caution,考虑序列相关结构,Durbin-Watson=2.7712（理想 ~2）
+outliers_residuals,residuals,modified_z_mad,0.0,,satisfied,无,检出离群点 0 个（MAD 修正 z>3.5）
+multiple_comparison,reported_pvalues,holm,5.0,,satisfied,已用 Holm 校正,Holm 校正 5 个 p 值，显著 2 个
+sample_size_adequacy,all_groups,power_based_n,96.0,,violated,增加样本量 / 接受更低功效 / 用更灵敏设计,每组最少 48，达到目标功效所需每组约 52；不足，需补样本或降低功效目标

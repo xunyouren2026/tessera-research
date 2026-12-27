@@ -1,0 +1,209 @@
+{
+  "archive": {
+    "duplicate_numbers": [],
+    "highest_prior_version": "1.1",
+    "issues": [],
+    "not_before_defense": true,
+    "not_before_finalization": true,
+    "number_present": true,
+    "number_status": "ok",
+    "number_unique": true,
+    "pending_fields": [],
+    "status": "ok",
+    "submitted_at_present": true,
+    "system_present": true,
+    "system_ref_present": true,
+    "version": "2",
+    "version_monotonic": true,
+    "version_raw": "v2.0"
+  },
+  "artifact_count": 6,
+  "artifacts": [
+    {
+      "path": "100_final_thesis.pdf",
+      "sha256": "723e9be02115d7b05b520ed06f2d2174dc48a4244c3a6e8f90b80349fdd99a71",
+      "size_bytes": 23411
+    },
+    {
+      "path": "100_final_thesis.md",
+      "sha256": "3a3e025ca842e589b83b7de02223e57d55c4268d8d2096975d80c39faadae879",
+      "size_bytes": 8318
+    },
+    {
+      "path": "100_defense_receipt.md",
+      "sha256": "e403ffc99c96a9bdf04307f1cd972608fc92184e38e71ce3e6853b6da15df620",
+      "size_bytes": 4232
+    },
+    {
+      "path": "100_defense_record.csv",
+      "sha256": "de13c3308a7a69f89ab2bab87fffd02b70c22c030fc5fbc0c2eebc0bc7e2b4a0",
+      "size_bytes": 1012
+    },
+    {
+      "path": "100_revision_closure.csv",
+      "sha256": "69a51e0b0791f710279fabdea1e73a71d4601c09a4c9ec887dd84c2f76b8d50f",
+      "size_bytes": 810
+    },
+    {
+      "path": "100_leftover_closure.csv",
+      "sha256": "5bb278c5d257fb0075a55264b63e5a9ac03adeb84ef8661f20c053b6416a7371",
+      "size_bytes": 861
+    }
+  ],
+  "chain_verification": {
+    "consistent": true,
+    "detail": "链长 3 条，链头摘要 38afa2b08c8cf2ff…，不一致条目 0 条",
+    "head_sha256": "38afa2b08c8cf2ff1b46f4103dcc79e73cbc1ca43f70955f09950a7f5eeb98c0",
+    "length": 3,
+    "mismatched_seqs": []
+  },
+  "coverage": {
+    "closed_total": 3,
+    "closure_ratio": 1.0,
+    "consistent": true,
+    "detail": "会议纪要登记 3 问，本步记录 3 问，其中已闭环 3 问，差集 0 条",
+    "difference_ids": [],
+    "difference_total": 0,
+    "extra_total": 0,
+    "invalid_total": 0,
+    "minutes_total": 3,
+    "missing_total": 0,
+    "pending_total": 0,
+    "recorded_total": 3
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "human_gate_state": "confirmed",
+  "issues": [],
+  "manifest_checks": [
+    {
+      "declared_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "declared_size": 469,
+      "issues": [],
+      "name": "100_final_thesis_body.md",
+      "recomputed_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "recomputed_size": 469,
+      "required_role": true,
+      "role": "final_thesis_body",
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "declared_sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "declared_size": 143,
+      "issues": [],
+      "name": "100_defense_minutes.md",
+      "recomputed_sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "recomputed_size": 143,
+      "required_role": false,
+      "role": "defense_minutes",
+      "sha256_match": true,
+      "size_match": true
+    }
+  ],
+  "mode": "selftest",
+  "overall_state": "archived",
+  "pdf_validation": {
+    "all_ok": true,
+    "ascii_decodable": true,
+    "catalog_ok": true,
+    "comment_ok": true,
+    "content_operators_ok": true,
+    "declared_size": 22,
+    "endobj_count": 21,
+    "endobj_count_matches": true,
+    "eof_ok": true,
+    "font_bold_ok": true,
+    "font_ok": true,
+    "header_ok": true,
+    "length_fields_consistent": true,
+    "nonempty": true,
+    "object_count": 21,
+    "object_offsets_valid": true,
+    "offsets_match_scan": true,
+    "page_count_declared": 8,
+    "page_count_matches_streams": true,
+    "page_ok": true,
+    "pages_ok": true,
+    "scanned_object_total": 21,
+    "size_matches": true,
+    "startxref_keyword_ok": true,
+    "startxref_offset_valid": true,
+    "startxref_value": 22892,
+    "stream_count": 8,
+    "stream_ok": true,
+    "text_operator_ok": true,
+    "trailer_ok": true,
+    "xref_entries_valid": true,
+    "xref_keyword_ok": true
+  },
+  "recomputed_from_disk": {
+    "check_total": 12,
+    "checks": [
+      {
+        "detail": "磁盘复算 PDF 校验 all_ok=True",
+        "name": "pdf_revalidated_from_disk",
+        "passed": true
+      },
+      {
+        "detail": "磁盘复算 xref 偏移与独立扫描的对象位置一致",
+        "name": "pdf_offsets_match_scan",
+        "passed": true
+      },
+      {
+        "detail": "同名 .md 中六个机器标记齐备",
+        "name": "markdown_has_tags",
+        "passed": true
+      },
+      {
+        "detail": "同名 .md 中边界声明齐备",
+        "name": "markdown_has_scope_statements",
+        "passed": true
+      },
+      {
+        "detail": "PDF 内容流缺少 0 条逻辑行",
+        "name": "pdf_content_matches_logical_lines",
+        "passed": true
+      },
+      {
+        "detail": "答辩记录表 3 行 / 记录 3 行",
+        "name": "defense_csv_rows_match_ledger",
+        "passed": true
+      },
+      {
+        "detail": "修订闭环表 2 行",
+        "name": "revision_csv_rows_match",
+        "passed": true
+      },
+      {
+        "detail": "遗留项处置表 2 行",
+        "name": "leftover_csv_rows_match",
+        "passed": true
+      },
+      {
+        "detail": "归档 JSON 中哈希链复算一致=True",
+        "name": "archive_chain_reverified",
+        "passed": true
+      },
+      {
+        "detail": "登记摘要与磁盘不一致的文件 0 个",
+        "name": "recorded_digests_match_disk",
+        "passed": true
+      },
+      {
+        "detail": "结构化 JSON 中的答辩记录行数与内存计算一致",
+        "name": "final_json_has_ledger",
+        "passed": true
+      },
+      {
+        "detail": "结构化 JSON 中的总体状态与内存计算一致",
+        "name": "final_json_has_state",
+        "passed": true
+      }
+    ],
+    "consistent": true,
+    "failed_total": 0
+  },
+  "slug": "final_defense",
+  "step": 100
+}

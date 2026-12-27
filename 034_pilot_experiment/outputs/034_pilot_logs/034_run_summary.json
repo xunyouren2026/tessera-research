@@ -1,0 +1,101 @@
+{
+  "base_time": "2026-01-01T09:00:00+00:00",
+  "data_origin": "RESEARCHER_INPUT",
+  "generated_at": "2026-12-27T04:37:29+00:00",
+  "genesis": "e7f518f5bbe6bb0ce51cb01275989d5932d4e4e22e9d25059b49bea303e8bbda",
+  "pilot_id": "PILOT-034-DRYRUN-20261118",
+  "seed": 20261118,
+  "slug": "pilot_experiment",
+  "stage_outcomes": [
+    {
+      "degraded": false,
+      "digest": "3ebc9038c0d45321c9ac0a4dd3a596c9e683af404c78afbc5e1c4f7fe8bffb3e",
+      "field_count": 4,
+      "record_count": 11,
+      "stage_id": "load",
+      "status": "success"
+    },
+    {
+      "degraded": true,
+      "digest": "468facc810675e9d838bd424458e2725a2d0fa4912eda9390f115b61e5a7890e",
+      "field_count": 6,
+      "record_count": 10,
+      "stage_id": "validate",
+      "status": "failed"
+    },
+    {
+      "degraded": false,
+      "digest": "e20c013ad62d8f2a9154ee6101fe111c72c37d8dccd2371bed27dc4e89845306",
+      "field_count": 5,
+      "record_count": 10,
+      "stage_id": "structure",
+      "status": "success"
+    },
+    {
+      "degraded": false,
+      "digest": "47196933d1dba57e6ff193f22058f5738f59382405b0f44c9471dc6c9172f274",
+      "field_count": 4,
+      "record_count": 0,
+      "stage_id": "annotate",
+      "status": "success"
+    },
+    {
+      "degraded": false,
+      "digest": "2bb0be3281e8fb92c7e6952a04d402bfd25e71481506053af08127c514e9ad86",
+      "field_count": 4,
+      "record_count": 0,
+      "stage_id": "review",
+      "status": "success"
+    },
+    {
+      "degraded": false,
+      "digest": "48704b18e85faa2fa14904a1a01fef9ad4a6dabebdb5e7a2ae05defbff7d9a39",
+      "field_count": 2,
+      "record_count": 0,
+      "stage_id": "aggregate",
+      "status": "success"
+    }
+  ],
+  "step": 34,
+  "summary": {
+    "chain_head": "24a5427f5e4659ba5b447ab85a9fba02845f2b1e449c725bb9e6362791ae5a35",
+    "chain_intact": true,
+    "conservation_balanced": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "end_to_end_reached": true,
+    "executed_stages": 6,
+    "failed_logs": 1,
+    "failure_count": 1,
+    "genesis": "e7f518f5bbe6bb0ce51cb01275989d5932d4e4e22e9d25059b49bea303e8bbda",
+    "logged_stages": 6,
+    "resumed_from_breakpoint": false,
+    "success_logs": 5,
+    "total_elapsed_ms": 80.75,
+    "total_stages": 6,
+    "total_wall_ms": 4.9611,
+    "upstream_sources": {
+      "29": {
+        "available": true,
+        "files": 1,
+        "names": [
+          "029_data_plan.md"
+        ]
+      },
+      "33": {
+        "available": true,
+        "files": 1,
+        "names": [
+          "033_annotation_v2.md"
+        ]
+      }
+    }
+  },
+  "topological_order": [
+    "load",
+    "validate",
+    "structure",
+    "annotate",
+    "review",
+    "aggregate"
+  ]
+}

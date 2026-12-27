@@ -1,0 +1,176 @@
+{
+  "adjudication_closure": [
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S005",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S006",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S007",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S008",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S009",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S010",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S011",
+      "status": "closed"
+    },
+    {
+      "hard_four_ok": true,
+      "is_complete": true,
+      "issues": [],
+      "sample_id": "S012",
+      "status": "closed"
+    }
+  ],
+  "config_snapshot": {
+    "date_min": "2000-01-01",
+    "default_weight": 1.0,
+    "future_tolerance_days": 1,
+    "min_evidence_refs": 1,
+    "min_reason_chars": 12,
+    "version_bump": "patch",
+    "version_start": "1.0.0"
+  },
+  "coverage": {
+    "counts_equal": true,
+    "coverage_ratio": 1.0,
+    "extra_ids": [],
+    "ids_identical": true,
+    "missing_ids": [],
+    "n_gold_items": 12,
+    "n_input_samples": 12,
+    "unique_gold_ids": true,
+    "unique_input_ids": true
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "freeze_integrity": {
+    "control_not_detected": true,
+    "current_set_match": true,
+    "current_set_violation": false,
+    "frozen_equals_recomputed": true,
+    "probes_all_mutations_detected": true,
+    "recomputed_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633",
+    "registered_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633"
+  },
+  "label_enum": [
+    "relevant",
+    "irrelevant",
+    "partial",
+    "undecidable"
+  ],
+  "rule_registry": [
+    {
+      "rule_id": "R-INCLUSION-01",
+      "statement": "标题或摘要明确满足纳入标准时标注 relevant"
+    },
+    {
+      "rule_id": "R-EXCLUSION-02",
+      "statement": "研究对象或评价指标明确不符时标注 irrelevant"
+    },
+    {
+      "rule_id": "R-PARTIAL-03",
+      "statement": "证据不足或仅部分符合纳入条件时标注 partial"
+    },
+    {
+      "rule_id": "R-TIE-04",
+      "statement": "两方分歧且投票平局时由裁决人依据原文复核裁定"
+    },
+    {
+      "rule_id": "R-AMBIG-05",
+      "statement": "文本本身存在无法消解的歧义时标注 undecidable"
+    }
+  ],
+  "slug": "gold_standard",
+  "spec_acceptance": "每条分歧有裁决理由；金标准冻结并打版本",
+  "statistics": {
+    "agreement_rate": 0.3333333333333333,
+    "majority_decisive_count": 9,
+    "majority_matches_gold": 8,
+    "missing_rule_usage": {},
+    "n_agreement_samples": 4,
+    "n_dispute_samples": 8,
+    "n_gold_items": 12,
+    "n_input_samples": 12,
+    "n_resolved_disputes": 8,
+    "reason_length_max": 109,
+    "reason_length_min": 78,
+    "reason_length_p50": 89.5,
+    "reason_length_p90": 108.3,
+    "relation_counts": {
+      "adopt_a": 2,
+      "adopt_b": 4,
+      "agreement": 4,
+      "third_label": 2
+    },
+    "resolution_rate": 1.0,
+    "source_counts": {
+      "adjudication": 8,
+      "agreement": 4
+    },
+    "vote_match_rate": 0.6666666666666666,
+    "weighted_decisive_count": 11,
+    "weighted_matches_gold": 9
+  },
+  "step": 51,
+  "tamper_probes": [
+    {
+      "detected": true,
+      "fingerprint_changed": true,
+      "mutation": "label_edit"
+    },
+    {
+      "detected": true,
+      "fingerprint_changed": true,
+      "mutation": "record_drop"
+    },
+    {
+      "detected": true,
+      "fingerprint_changed": true,
+      "mutation": "record_add"
+    },
+    {
+      "detected": false,
+      "fingerprint_changed": false,
+      "mutation": "unchanged_control"
+    }
+  ],
+  "upstream_availability": {
+    "upstream_049_available": true,
+    "upstream_050_available": true
+  }
+}

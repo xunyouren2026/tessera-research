@@ -1,0 +1,39 @@
+ALIASES={'record_id': ('record_id', 'id', 'uid', 'accession', 'an', 'key', 'identifier', 'entry_key'), 'title': ('title', 'ti', 't1', 'article_title', 'name', 'primary_title'), 'authors': ('authors', 'author', 'au', 'a1', 'creator', 'creators'), 'year': ('year', 'py', 'y1', 'date', 'publication_year', 'issued'), 'doi': ('doi', 'do', 'digital_object_identifier'), 'venue': ('venue', 'journal', 'jo', 'jf', 't2', 'container', 'source', 'publication', 'booktitle', 'publisher')}
+=== parse_csv_records ===
+def parse_csv_records(text: str) -> list[dict[str, Any]]:
+    """用标准库 csv.DictReader 真实解析 CSV 文本（含引号/逗号字段）。"""
+    reader = _csv.DictReader(_stdlib_io.StringIO(text))
+    if reader.fieldnames is None:
+        raise RecordParseError("CSV 原始导出缺少表头行")
+    rows: list[dict[str, Any]] = []
+    for row in reader:
+        cleaned = {str(k).strip(): ("" if v is None else str(v))
+                   for k, v in row.items() if k is not None}
+        if any(str(v).strip() for v in cleaned.values()):
+            rows.append(cleaned)
+    if not rows:
+        raise RecordParseError("CSV 原始导出未解析到任何记录行")
+    return rows
+
+=== coerce_record ===
+def coerce_record(raw: Mapping[str, Any], *, database: str, batch_id: str,
+                  ordinal: int, duplicate_export: bool = False) -> RawRecord:
+    """把异构解析结果收敛为统一 RawRecord，并计算跨库标识键。"""
+    record_id = str(pick_field(raw, RECORD_FIELD_ALIASES["record_id"])).strip()
+    title = normalize_whitespace(pick_field(raw, RECORD_FIELD_ALIASES["title"]))
+    authors_value = pick_field(raw, RECORD_FIELD_ALIASES["authors"])
+    if isinstance(authors_value, (list, tuple)):
+        authors = "; ".join(str(x).strip() for x in authors_value
+                            if str(x).strip())
+    else:
+        authors = normalize_whitespace(authors_value)
+    year = parse_year(pick_field(raw, RECORD_FIELD_ALIASES["year"]))
+    doi = normalize_doi(pick_field(raw, RECORD_FIELD_ALIASES["doi"]))
+    venue = normalize_whitespace(pick_field(raw, RECORD_FIELD_ALIASES["venue"]))
+    norm_key = record_identity_key(title, doi)
+    stable_id = record_id or f"{batch_id}-{ordinal:04d}"
+    return RawRecord(
+        record_id=stable_id, batch_id=batch_id, database=database,
+        ordinal=ordinal, title=title, authors=authors, year=year, doi=doi,
+        venue=venue, norm_key=norm_key, duplicate_export=duplicate_export,
+    )

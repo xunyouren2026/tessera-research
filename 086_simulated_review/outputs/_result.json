@@ -1,0 +1,241 @@
+{
+  "acceptance_criteria": "按目标 venue 标准；major 意见逐条可执行；不写空泛意见",
+  "artifacts": [
+    "086_rubric_scores.csv",
+    "086_issues.jsonl",
+    "086_review.json",
+    "086_sim_review.md",
+    "086_self_test.json",
+    "086_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 18540 字符，必需章节 4/4 齐备",
+      "evidence": "086_sim_review.md",
+      "name": "main_report_complete",
+      "passed": true
+    },
+    {
+      "detail": "5 个维度，权重和 1.0，容差 1e-06",
+      "evidence": "086_review.json",
+      "name": "rubric_weights_sum_to_one",
+      "passed": true
+    },
+    {
+      "detail": "评分 5 项 / 标准 5 项，维度集合一致=True",
+      "evidence": "086_rubric_scores.csv",
+      "name": "every_dimension_scored_once",
+      "passed": true
+    },
+    {
+      "detail": "重算 5 个维度分，不一致 无",
+      "evidence": "086_rubric_scores.csv",
+      "name": "dimension_scores_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "重算加权分 1.61 vs 记录 1.61",
+      "evidence": "086_rubric_scores.csv",
+      "name": "weighted_score_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "记录 reject / 重算 reject",
+      "evidence": "086_review.json",
+      "name": "decision_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "major 12 条，三要素重算不合格 无",
+      "evidence": "086_issues.jsonl",
+      "name": "major_three_elements_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "major 12 条，标记可执行 12，统计不可执行 0",
+      "evidence": "086_issues.jsonl",
+      "name": "major_all_actionable",
+      "passed": true
+    },
+    {
+      "detail": "空泛 major 0 条（统计 0）",
+      "evidence": "086_sim_review.md",
+      "name": "no_vague_major_opinion",
+      "passed": true
+    },
+    {
+      "detail": "23 条意见，唯一=True，未知章节 无",
+      "evidence": "086_issues.jsonl",
+      "name": "issue_ids_unique_and_sections_valid",
+      "passed": true
+    },
+    {
+      "detail": "分项和 23 / 意见 23 / 统计 23",
+      "evidence": "086_review.json",
+      "name": "severity_distribution_consistent",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 23 行 / JSON 23 项，逐条一致=True",
+      "evidence": "086_issues.jsonl",
+      "name": "issues_jsonl_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "CSV 5 行 / JSON 5 项，逐行一致=True",
+      "evidence": "086_rubric_scores.csv",
+      "name": "scores_csv_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "major 段含编号 12/12，含动作 12/12",
+      "evidence": "086_sim_review.md",
+      "name": "report_lists_every_major_with_action",
+      "passed": true
+    },
+    {
+      "detail": "上游 4 个，异常 无，可用 4 个",
+      "evidence": "086_review.json",
+      "name": "upstream_snapshots_truthful",
+      "passed": true
+    },
+    {
+      "detail": "约束 13 行，必备项齐备=True，逐行可复算=True，未通过 0 项",
+      "evidence": "086_review.json",
+      "name": "constraint_table_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "重算 fb880764ab15576c… vs 记录 fb880764ab15576c…",
+      "evidence": "086_review.json",
+      "name": "fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 134/134 通过，要求 >= 40 且全过",
+      "evidence": "086_self_test.json",
+      "name": "module_self_test_sufficient",
+      "passed": true
+    },
+    {
+      "detail": "模式 selftest，合成声明=存在",
+      "evidence": "086_sim_review.md",
+      "name": "mode_notice_consistent",
+      "passed": true
+    },
+    {
+      "detail": "requires_human=True 且报告含两条人工复核声明",
+      "evidence": "086_sim_review.md",
+      "name": "human_review_disclaimer_present",
+      "passed": true
+    },
+    {
+      "detail": "主产物 086_sim_review.md 存在",
+      "evidence": "086_simulated_review/outputs/086_sim_review.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 5 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_082', 'UPSTREAM_STEP_083', 'UPSTREAM_STEP_084', 'UPSTREAM_STEP_085']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:30+00:00",
+  "metrics": {
+    "constraint_failed": 0,
+    "constraint_total": 13,
+    "data_origins": [
+      {
+        "name": "086_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/086_input.json",
+        "rows": 1,
+        "sha256": "53fe434f5518a1b610206826517c4be58430d9f44b87bb7742f4732e85167517"
+      },
+      {
+        "name": "upstream_082",
+        "origin": "UPSTREAM_STEP_082",
+        "path": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+        "rows": 1,
+        "sha256": "b2c875caccf57f59a8807901e0ea8859cb67dcff8f920e5e1a85a0337f21fdaa"
+      },
+      {
+        "name": "upstream_083",
+        "origin": "UPSTREAM_STEP_083",
+        "path": "083_abstract_intro/outputs/083_abstract_intro.md",
+        "rows": 1,
+        "sha256": "a72247dece2aef9af9471cafe0b29aa66bd28c7fbbe15dd3d3df20d5227f7823"
+      },
+      {
+        "name": "upstream_084",
+        "origin": "UPSTREAM_STEP_084",
+        "path": "084_citation_verification/outputs/084_citation_check.json",
+        "rows": 1,
+        "sha256": "ce6769d873dc501d9dd0980403377de50c3f7ef54f3a1d569cf3e8c95f0dd6e5"
+      },
+      {
+        "name": "upstream_085",
+        "origin": "UPSTREAM_STEP_085",
+        "path": "085_internal_consistency/outputs/085_consistency.json",
+        "rows": 1,
+        "sha256": "a859cdd46451cdd6b77bbb0a185cbfb3a473a54723e9974e48f87f7b8e49828d"
+      }
+    ],
+    "decision": "reject",
+    "decision_label": "拒稿（reject）",
+    "dimension_total": 5,
+    "duplicates_dropped": 0,
+    "fingerprint": "fb880764ab15576c16c3bc5a3e77487d17ab16b290237dce31f9993c31835338",
+    "info_total": 2,
+    "issue_total": 23,
+    "major_actionable": 12,
+    "major_not_actionable": 0,
+    "major_total": 12,
+    "min_dimension_score": 0.0,
+    "minor_total": 9,
+    "mode": "selftest",
+    "required_signal_total": 10,
+    "requires_human_review": true,
+    "satisfied_signal_total": 5,
+    "section_total": 5,
+    "self_test_passed": 134,
+    "self_test_total": 134,
+    "signal_coverage": 0.5,
+    "upstream_available": 4,
+    "upstream_blockers": 1,
+    "upstream_issues": 7,
+    "vague_major": 0,
+    "weighted_score": 1.61,
+    "words_total": 373
+  },
+  "mode": "selftest",
+  "note": "模拟审稿意见由规则库与 venue 标准计算生成；major 意见均带位置/理由/动作三要素，但结论仍须作者与导师人工研判，程序不替人评审、不代表期刊决定",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "simulated_review",
+  "started_at": "2026-12-27T04:27:29+00:00",
+  "step": 86
+}

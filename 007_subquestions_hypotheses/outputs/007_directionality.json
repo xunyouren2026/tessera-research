@@ -1,0 +1,74 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "complementarity_ok": true,
+      "direction": "one_sided_less",
+      "h0_operator": "≥",
+      "h1_operator": "<",
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": [],
+      "sidedness": "one_sided",
+      "subquestion_id": "SQ1",
+      "symbolic_h0_has_operator": true,
+      "symbolic_h1_has_operator": true
+    },
+    {
+      "complementarity_ok": true,
+      "direction": "one_sided_greater",
+      "h0_operator": "≤",
+      "h1_operator": ">",
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": [],
+      "sidedness": "one_sided",
+      "subquestion_id": "SQ2",
+      "symbolic_h0_has_operator": true,
+      "symbolic_h1_has_operator": true
+    },
+    {
+      "complementarity_ok": true,
+      "direction": "noninferiority",
+      "h0_operator": "≤",
+      "h1_operator": ">",
+      "margin_ok": true,
+      "one_sided_uses_strict_inequality": true,
+      "passed": true,
+      "reasons": [],
+      "sidedness": "one_sided",
+      "subquestion_id": "SQ3",
+      "symbolic_h0_has_operator": true,
+      "symbolic_h1_has_operator": true
+    }
+  ],
+  "operator_table": {
+    "equivalence": {
+      "h0": "≥",
+      "h1": "<",
+      "sidedness": "two_sided"
+    },
+    "noninferiority": {
+      "h0": "≤",
+      "h1": ">",
+      "sidedness": "one_sided"
+    },
+    "one_sided_greater": {
+      "h0": "≤",
+      "h1": ">",
+      "sidedness": "one_sided"
+    },
+    "one_sided_less": {
+      "h0": "≥",
+      "h1": "<",
+      "sidedness": "one_sided"
+    },
+    "two_sided": {
+      "h0": "=",
+      "h1": "≠",
+      "sidedness": "two_sided"
+    }
+  }
+}

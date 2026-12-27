@@ -1,0 +1,2167 @@
+{
+  "cases": [
+    {
+      "actual": "limitations_section",
+      "expected": "limitations_section",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "077_limitations.md",
+      "expected": "077_limitations.md",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": 77,
+      "expected": 77,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "four_categories",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "category_labels_cover_all",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "three_severities",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "nine_document_sections",
+      "passed": true
+    },
+    {
+      "actual": [
+        "样本局限",
+        "范围局限",
+        "主观性局限",
+        "版本依赖局限"
+      ],
+      "expected": [
+        "样本局限",
+        "范围局限",
+        "主观性局限",
+        "版本依赖局限"
+      ],
+      "name": "required_category_sections",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_key_order",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_known_abc",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_text_collapses_space",
+      "passed": true
+    },
+    {
+      "actual": "f01x",
+      "expected": "f01x",
+      "name": "normalize_token_strips_separators",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "jaccard_known_value",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.125,
+      "expected": 0.125,
+      "name": "parse_number_percent",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_number_invalid",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "text_length_ignores_space",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "safe_ratio_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "severity_weight_high",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "severity_weight_unknown",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "version_token_found",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "version_token_absent",
+      "passed": true
+    },
+    {
+      "actual": [
+        "样本",
+        "纳入"
+      ],
+      "expected": [
+        "样本",
+        "纳入"
+      ],
+      "name": "category_marker_found",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "category_marker_absent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_sha256_hex_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_sha256_hex_false",
+      "passed": true
+    },
+    {
+      "actual": {
+        "x": 0.3
+      },
+      "expected": {
+        "x": 0.3
+      },
+      "name": "round_floats_removes_noise",
+      "passed": true
+    },
+    {
+      "actual": "SE1",
+      "expected": "SE1",
+      "name": "nearest_identifier_hint",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "nearest_identifier_far",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dsu_component_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "name": "dsu_component_sizes",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dsu_union_idempotent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dsu_after_merge",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dsu_merged_component_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "config_defaults",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "config_answer_floor",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_min_per_category_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_completeness_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_jaccard_raises",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "parse_evidence_count",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "parse_limitation_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_flag_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_question_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_limitation_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_identifier_raises",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "normal_blocking_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_warning_codes_include_unused",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "normal_category_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "normal_categories_covered",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normal_category_ratio",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "normal_limitation_complete",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normal_limitation_ratio",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "normal_question_answered",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "normal_flag_active",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "normal_flag_absorbed",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normal_flag_ratio",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "normal_evidence_total",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "normal_evidence_used",
+      "passed": true
+    },
+    {
+      "actual": 0.888889,
+      "expected": 0.888889,
+      "name": "normal_evidence_utilization",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "normal_citation_total",
+      "passed": true
+    },
+    {
+      "actual": 1.125,
+      "expected": 1.125,
+      "name": "normal_evidence_density",
+      "passed": true
+    },
+    {
+      "actual": 18,
+      "expected": 18,
+      "name": "normal_weighted_severity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normal_completeness",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_meets_target",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "normal_sample_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "normal_version_weight",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "normal_chain_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_chain_head_is_sha256",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_recompute_ok",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "normal_recompute_checked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normal_chain_verifies",
+      "passed": true
+    },
+    {
+      "actual": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77",
+      "expected": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77",
+      "name": "normal_chain_head_matches",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tampered_chain_detected",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "合成稳健性记录一",
+        "evidence_id": "SE1",
+        "kind": "robustness",
+        "locator": "table:syn-72-01/row:02",
+        "source_step": 72
+      },
+      "expected": {
+        "description": "合成稳健性记录一",
+        "evidence_id": "SE1",
+        "kind": "robustness",
+        "locator": "table:syn-72-01/row:02",
+        "source_step": 72
+      },
+      "name": "evidence_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "sample",
+        "category_label": "样本局限",
+        "evidence_ids": [
+          "SE1",
+          "SE3"
+        ],
+        "flag_ids": [
+          "SFL1"
+        ],
+        "impact": "合成样本层面的差异会限制合成结果的适用范围。",
+        "limitation_id": "SL1",
+        "mitigation": "在合成敏感性分析中重复合成筛选口径。",
+        "note": "",
+        "residual_risk": "合成残余风险一。",
+        "severity": "high",
+        "severity_label": "高",
+        "source_step": 74,
+        "statement": "合成样本局限一：合成样本的纳入范围受合成筛选口径限制。"
+      },
+      "expected": {
+        "category": "sample",
+        "category_label": "样本局限",
+        "evidence_ids": [
+          "SE1",
+          "SE3"
+        ],
+        "flag_ids": [
+          "SFL1"
+        ],
+        "impact": "合成样本层面的差异会限制合成结果的适用范围。",
+        "limitation_id": "SL1",
+        "mitigation": "在合成敏感性分析中重复合成筛选口径。",
+        "note": "",
+        "residual_risk": "合成残余风险一。",
+        "severity": "high",
+        "severity_label": "高",
+        "source_step": 74,
+        "statement": "合成样本局限一：合成样本的纳入范围受合成筛选口径限制。"
+      },
+      "name": "limitation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "active": true,
+        "category": "sample",
+        "category_label": "样本局限",
+        "evidence_ids": [
+          "SE3"
+        ],
+        "flag_id": "SFL1",
+        "note": "",
+        "severity": "high",
+        "severity_label": "高",
+        "source_step": 74,
+        "statement": "合成 flag 一"
+      },
+      "expected": {
+        "active": true,
+        "category": "sample",
+        "category_label": "样本局限",
+        "evidence_ids": [
+          "SE3"
+        ],
+        "flag_id": "SFL1",
+        "note": "",
+        "severity": "high",
+        "severity_label": "高",
+        "source_step": 74,
+        "statement": "合成 flag 一"
+      },
+      "name": "flag_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answer": "合成样本的纳入范围受合成筛选口径限制，只能在合成子集内解释。",
+        "evidence_ids": [
+          "SE1",
+          "SE3"
+        ],
+        "limitation_ids": [
+          "SL1",
+          "SL2"
+        ],
+        "note": "",
+        "priority": "high",
+        "question": "合成必问项一：合成样本能否代表总体？",
+        "question_id": "SQ1"
+      },
+      "expected": {
+        "answer": "合成样本的纳入范围受合成筛选口径限制，只能在合成子集内解释。",
+        "evidence_ids": [
+          "SE1",
+          "SE3"
+        ],
+        "limitation_ids": [
+          "SL1",
+          "SL2"
+        ],
+        "note": "",
+        "priority": "high",
+        "question": "合成必问项一：合成样本能否代表总体？",
+        "question_id": "SQ1"
+      },
+      "name": "question_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "sample",
+        "category_label": "样本局限",
+        "citation_count": 3,
+        "covered": true,
+        "limitation_count": 2,
+        "limitation_ids": [
+          "SL1",
+          "SL2"
+        ],
+        "target": 1,
+        "weighted_severity": 5
+      },
+      "expected": {
+        "category": "sample",
+        "category_label": "样本局限",
+        "citation_count": 3,
+        "covered": true,
+        "limitation_count": 2,
+        "limitation_ids": [
+          "SL1",
+          "SL2"
+        ],
+        "target": 1,
+        "weighted_severity": 5
+      },
+      "name": "category_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "categories_covered": 4,
+        "category_ratio": 1.0,
+        "category_total": 4,
+        "citation_total": 9,
+        "completeness_ratio": 1.0,
+        "evidence_density": 1.125,
+        "evidence_total": 9,
+        "evidence_used": 8,
+        "evidence_utilization": 0.8888888888888888,
+        "flag_absorbed": 5,
+        "flag_active": 5,
+        "flag_ratio": 1.0,
+        "flag_total": 6,
+        "limitation_complete": 8,
+        "limitation_ratio": 1.0,
+        "limitation_total": 8,
+        "meets_target": true,
+        "min_per_category": 1,
+        "question_answered": 6,
+        "question_ratio": 1.0,
+        "question_total": 6,
+        "target_ratio": 1.0,
+        "weighted_severity": 18
+      },
+      "expected": {
+        "categories_covered": 4,
+        "category_ratio": 1.0,
+        "category_total": 4,
+        "citation_total": 9,
+        "completeness_ratio": 1.0,
+        "evidence_density": 1.125,
+        "evidence_total": 9,
+        "evidence_used": 8,
+        "evidence_utilization": 0.8888888888888888,
+        "flag_absorbed": 5,
+        "flag_active": 5,
+        "flag_ratio": 1.0,
+        "flag_total": 6,
+        "limitation_complete": 8,
+        "limitation_ratio": 1.0,
+        "limitation_total": 8,
+        "meets_target": true,
+        "min_per_category": 1,
+        "question_answered": 6,
+        "question_ratio": 1.0,
+        "question_total": 6,
+        "target_ratio": 1.0,
+        "weighted_severity": 18
+      },
+      "name": "coverage_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "EVIDENCE_UNUSED",
+        "detail": "证据 SE9 未被任何局限或必问项引用，需确认是否漏写或多余登记",
+        "severity": "warning",
+        "subject_id": "SE9"
+      },
+      "expected": {
+        "code": "EVIDENCE_UNUSED",
+        "detail": "证据 SE9 未被任何局限或必问项引用，需确认是否漏写或多余登记",
+        "severity": "warning",
+        "subject_id": "SE9"
+      },
+      "name": "violation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "categories": [
+          {
+            "category": "sample",
+            "category_label": "样本局限",
+            "citation_count": 3,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL1",
+              "SL2"
+            ],
+            "target": 1,
+            "weighted_severity": 5
+          },
+          {
+            "category": "scope",
+            "category_label": "范围局限",
+            "citation_count": 2,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL3",
+              "SL4"
+            ],
+            "target": 1,
+            "weighted_severity": 5
+          },
+          {
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "citation_count": 2,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL5",
+              "SL6"
+            ],
+            "target": 1,
+            "weighted_severity": 3
+          },
+          {
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "citation_count": 2,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL7",
+              "SL8"
+            ],
+            "target": 1,
+            "weighted_severity": 5
+          }
+        ],
+        "chain_check": {
+          "genesis": "7898f7d16530e40b1e9dd6875c7fc424d2b782358cd9291f855e4421f4086a15",
+          "head": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77",
+          "length": 8,
+          "ok": true,
+          "records": [
+            {
+              "limitation_id": "SL1",
+              "prev_hash": "7898f7d16530e40b1e9dd6875c7fc424d2b782358cd9291f855e4421f4086a15",
+              "record_hash": "94a03c661e9538dc940fbd83fbc2543d1788440b67cbd5954a76ae4723d360c5"
+            },
+            {
+              "limitation_id": "SL2",
+              "prev_hash": "94a03c661e9538dc940fbd83fbc2543d1788440b67cbd5954a76ae4723d360c5",
+              "record_hash": "b9068d7b9be23b219344d086b4b5b5ff52e200ce17ccafad2a35db8287b4998e"
+            },
+            {
+              "limitation_id": "SL3",
+              "prev_hash": "b9068d7b9be23b219344d086b4b5b5ff52e200ce17ccafad2a35db8287b4998e",
+              "record_hash": "0b2fedd50ef20a47fa9cb1a47e017a88606c01e2de71d0e7458226f2bfe62828"
+            },
+            {
+              "limitation_id": "SL4",
+              "prev_hash": "0b2fedd50ef20a47fa9cb1a47e017a88606c01e2de71d0e7458226f2bfe62828",
+              "record_hash": "6a4c67fb05bc801b855615fd0e2af5885f96dce820c83e70e3f059c8c267b2a3"
+            },
+            {
+              "limitation_id": "SL5",
+              "prev_hash": "6a4c67fb05bc801b855615fd0e2af5885f96dce820c83e70e3f059c8c267b2a3",
+              "record_hash": "ea82fee565a452a950c3e31e1e7c736c9bc0759d345052aac13cc72a76d6249f"
+            },
+            {
+              "limitation_id": "SL6",
+              "prev_hash": "ea82fee565a452a950c3e31e1e7c736c9bc0759d345052aac13cc72a76d6249f",
+              "record_hash": "8f668640604efc2f93e18a6c08ebcc8891801670dfc3652161f7fe2d4f411af1"
+            },
+            {
+              "limitation_id": "SL7",
+              "prev_hash": "8f668640604efc2f93e18a6c08ebcc8891801670dfc3652161f7fe2d4f411af1",
+              "record_hash": "a05aceb5b2811e3b951fd19f3f97f8b51050fc64e91bbd0aedfe28ab5514d317"
+            },
+            {
+              "limitation_id": "SL8",
+              "prev_hash": "a05aceb5b2811e3b951fd19f3f97f8b51050fc64e91bbd0aedfe28ab5514d317",
+              "record_hash": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77"
+            }
+          ]
+        },
+        "config": {
+          "duplicate_statement_jaccard": 0.9,
+          "min_answer_chars": 12,
+          "min_completeness_ratio": 1.0,
+          "min_evidence_per_limitation": 1,
+          "min_impact_chars": 4,
+          "min_limitations_per_category": 1,
+          "min_statement_chars": 6
+        },
+        "coverage": {
+          "categories_covered": 4,
+          "category_ratio": 1.0,
+          "category_total": 4,
+          "citation_total": 9,
+          "completeness_ratio": 1.0,
+          "evidence_density": 1.125,
+          "evidence_total": 9,
+          "evidence_used": 8,
+          "evidence_utilization": 0.8888888888888888,
+          "flag_absorbed": 5,
+          "flag_active": 5,
+          "flag_ratio": 1.0,
+          "flag_total": 6,
+          "limitation_complete": 8,
+          "limitation_ratio": 1.0,
+          "limitation_total": 8,
+          "meets_target": true,
+          "min_per_category": 1,
+          "question_answered": 6,
+          "question_ratio": 1.0,
+          "question_total": 6,
+          "target_ratio": 1.0,
+          "weighted_severity": 18
+        },
+        "evidence": [
+          {
+            "description": "合成稳健性记录一",
+            "evidence_id": "SE1",
+            "kind": "robustness",
+            "locator": "table:syn-72-01/row:02",
+            "source_step": 72
+          },
+          {
+            "description": "合成稳健性记录二",
+            "evidence_id": "SE2",
+            "kind": "robustness",
+            "locator": "table:syn-72-01/row:05",
+            "source_step": 72
+          },
+          {
+            "description": "合成敏感性记录一",
+            "evidence_id": "SE3",
+            "kind": "sensitivity",
+            "locator": "table:syn-74-02/row:01",
+            "source_step": 74
+          },
+          {
+            "description": "合成敏感性记录二",
+            "evidence_id": "SE4",
+            "kind": "sensitivity",
+            "locator": "section:syn-74-03",
+            "source_step": 74
+          },
+          {
+            "description": "合成标注记录一",
+            "evidence_id": "SE5",
+            "kind": "annotation",
+            "locator": "table:syn-75-01/row:03",
+            "source_step": 75
+          },
+          {
+            "description": "合成标注记录二",
+            "evidence_id": "SE6",
+            "kind": "annotation",
+            "locator": "table:syn-75-02/row:02",
+            "source_step": 75
+          },
+          {
+            "description": "合成环境记录一",
+            "evidence_id": "SE7",
+            "kind": "environment",
+            "locator": "section:syn-71-env",
+            "source_step": 71
+          },
+          {
+            "description": "合成环境记录二",
+            "evidence_id": "SE8",
+            "kind": "environment",
+            "locator": "section:syn-71-lock",
+            "source_step": 71
+          },
+          {
+            "description": "合成描述记录，故意不被引用",
+            "evidence_id": "SE9",
+            "kind": "descriptive",
+            "locator": "table:syn-73-04/row:07",
+            "source_step": 73
+          }
+        ],
+        "flags": [
+          {
+            "active": true,
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE3"
+            ],
+            "flag_id": "SFL1",
+            "note": "",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成 flag 一"
+          },
+          {
+            "active": true,
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE1"
+            ],
+            "flag_id": "SFL2",
+            "note": "",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 72,
+            "statement": "合成 flag 二"
+          },
+          {
+            "active": true,
+            "category": "scope",
+            "category_label": "范围局限",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "flag_id": "SFL3",
+            "note": "",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成 flag 三"
+          },
+          {
+            "active": true,
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "evidence_ids": [
+              "SE5"
+            ],
+            "flag_id": "SFL4",
+            "note": "",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 75,
+            "statement": "合成 flag 四"
+          },
+          {
+            "active": true,
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE7"
+            ],
+            "flag_id": "SFL5",
+            "note": "",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 71,
+            "statement": "合成 flag 五"
+          },
+          {
+            "active": false,
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE8"
+            ],
+            "flag_id": "SFL6",
+            "note": "",
+            "severity": "low",
+            "severity_label": "低",
+            "source_step": 71,
+            "statement": "合成 flag 六（已关闭）"
+          }
+        ],
+        "limitations": [
+          {
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE1",
+              "SE3"
+            ],
+            "flag_ids": [
+              "SFL1"
+            ],
+            "impact": "合成样本层面的差异会限制合成结果的适用范围。",
+            "limitation_id": "SL1",
+            "mitigation": "在合成敏感性分析中重复合成筛选口径。",
+            "note": "",
+            "residual_risk": "合成残余风险一。",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成样本局限一：合成样本的纳入范围受合成筛选口径限制。"
+          },
+          {
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE2"
+            ],
+            "flag_ids": [
+              "SFL2"
+            ],
+            "impact": "合成样本的稳定性使合成区间难以收窄。",
+            "limitation_id": "SL2",
+            "mitigation": "并列给出留一法的合成结果。",
+            "note": "",
+            "residual_risk": "合成残余风险二。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 72,
+            "statement": "合成样本局限二：合成子集在留一法下出现方向变化。"
+          },
+          {
+            "category": "scope",
+            "category_label": "范围局限",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "flag_ids": [
+              "SFL3"
+            ],
+            "impact": "合成范围的外推边界受合成条件约束。",
+            "limitation_id": "SL3",
+            "mitigation": "显式写出合成条件的适用边界。",
+            "note": "",
+            "residual_risk": "合成残余风险三。",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成范围局限一：合成结论只在合成条件层级内成立。"
+          },
+          {
+            "category": "scope",
+            "category_label": "范围局限",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "flag_ids": [
+              "SFL3"
+            ],
+            "impact": "合成范围的收窄使其他合成测量方式未覆盖。",
+            "limitation_id": "SL4",
+            "mitigation": "在合成附录列出测量口径清单。",
+            "note": "",
+            "residual_risk": "合成残余风险四。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 74,
+            "statement": "合成范围局限二：合成指标只覆盖一种合成测量口径。"
+          },
+          {
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "evidence_ids": [
+              "SE5"
+            ],
+            "flag_ids": [
+              "SFL4"
+            ],
+            "impact": "合成编码者的判断影响合成分类的稳定性。",
+            "limitation_id": "SL5",
+            "mitigation": "保留合成分歧条目清单并逐条复核。",
+            "note": "",
+            "residual_risk": "合成残余风险五。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 75,
+            "statement": "合成主观性局限一：合成编码判定依赖合成编码者的判断。"
+          },
+          {
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "evidence_ids": [
+              "SE6"
+            ],
+            "flag_ids": [
+              "SFL4"
+            ],
+            "impact": "合成解释口径差异使边界条目不稳定。",
+            "limitation_id": "SL6",
+            "mitigation": "补充边界条目的合成判定规则。",
+            "note": "",
+            "residual_risk": "合成残余风险六。",
+            "severity": "low",
+            "severity_label": "低",
+            "source_step": 75,
+            "statement": "合成主观性局限二：合成编码手册的解释空间影响一致性。"
+          },
+          {
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE7"
+            ],
+            "flag_ids": [
+              "SFL5"
+            ],
+            "impact": "合成版本差异使结果难以逐字节复现。",
+            "limitation_id": "SL7",
+            "mitigation": "记录合成依赖版本与运行参数快照。",
+            "note": "",
+            "residual_risk": "合成残余风险七。",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 71,
+            "statement": "合成版本依赖局限一：合成流程依赖合成工具链的特定版本。"
+          },
+          {
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE8"
+            ],
+            "flag_ids": [
+              "SFL5"
+            ],
+            "impact": "合成间接依赖的版本漂移影响可复现性。",
+            "limitation_id": "SL8",
+            "mitigation": "在合成锁定清单中补登间接依赖。",
+            "note": "",
+            "residual_risk": "合成残余风险八。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 71,
+            "statement": "合成版本依赖局限二：合成锁定清单只覆盖主依赖。"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "questions": [
+          {
+            "answer": "合成样本的纳入范围受合成筛选口径限制，只能在合成子集内解释。",
+            "evidence_ids": [
+              "SE1",
+              "SE3"
+            ],
+            "limitation_ids": [
+              "SL1",
+              "SL2"
+            ],
+            "note": "",
+            "priority": "high",
+            "question": "合成必问项一：合成样本能否代表总体？",
+            "question_id": "SQ1"
+          },
+          {
+            "answer": "合成结论只在合成条件层级内成立，跨层外推需要额外合成验证。",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "limitation_ids": [
+              "SL3"
+            ],
+            "note": "",
+            "priority": "high",
+            "question": "合成必问项二：合成结论能否外推？",
+            "question_id": "SQ2"
+          },
+          {
+            "answer": "合成编码判定带有合成编码者的判断成分，分歧条目已登记。",
+            "evidence_ids": [
+              "SE5"
+            ],
+            "limitation_ids": [
+              "SL5"
+            ],
+            "note": "",
+            "priority": "high",
+            "question": "合成必问项三：合成编码是否主观？",
+            "question_id": "SQ3"
+          },
+          {
+            "answer": "合成流程依赖特定合成版本，换版本后需要重新跑合成回归。",
+            "evidence_ids": [
+              "SE7",
+              "SE8"
+            ],
+            "limitation_ids": [
+              "SL7",
+              "SL8"
+            ],
+            "note": "",
+            "priority": "medium",
+            "question": "合成必问项四：换版本是否改变结果？",
+            "question_id": "SQ4"
+          },
+          {
+            "answer": "合成指标只覆盖一种合成测量口径，其他构念未被测量。",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "limitation_ids": [
+              "SL4"
+            ],
+            "note": "",
+            "priority": "medium",
+            "question": "合成必问项五：是否还有未测构念？",
+            "question_id": "SQ5"
+          },
+          {
+            "answer": "每条合成局限都登记了合成缓解措施与合成残余风险。",
+            "evidence_ids": [
+              "SE1",
+              "SE4",
+              "SE5",
+              "SE7"
+            ],
+            "limitation_ids": [
+              "SL1",
+              "SL3",
+              "SL5",
+              "SL7"
+            ],
+            "note": "",
+            "priority": "low",
+            "question": "合成必问项六：局限是否有缓解？",
+            "question_id": "SQ6"
+          }
+        ],
+        "recompute_check": {
+          "checked_limitations": 8,
+          "checked_questions": 6,
+          "mismatches": [],
+          "ok": true,
+          "recomputed_head": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77"
+        },
+        "synthetic": true,
+        "violations": [
+          {
+            "code": "EVIDENCE_UNUSED",
+            "detail": "证据 SE9 未被任何局限或必问项引用，需确认是否漏写或多余登记",
+            "severity": "warning",
+            "subject_id": "SE9"
+          }
+        ]
+      },
+      "expected": {
+        "categories": [
+          {
+            "category": "sample",
+            "category_label": "样本局限",
+            "citation_count": 3,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL1",
+              "SL2"
+            ],
+            "target": 1,
+            "weighted_severity": 5
+          },
+          {
+            "category": "scope",
+            "category_label": "范围局限",
+            "citation_count": 2,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL3",
+              "SL4"
+            ],
+            "target": 1,
+            "weighted_severity": 5
+          },
+          {
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "citation_count": 2,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL5",
+              "SL6"
+            ],
+            "target": 1,
+            "weighted_severity": 3
+          },
+          {
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "citation_count": 2,
+            "covered": true,
+            "limitation_count": 2,
+            "limitation_ids": [
+              "SL7",
+              "SL8"
+            ],
+            "target": 1,
+            "weighted_severity": 5
+          }
+        ],
+        "chain_check": {
+          "genesis": "7898f7d16530e40b1e9dd6875c7fc424d2b782358cd9291f855e4421f4086a15",
+          "head": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77",
+          "length": 8,
+          "ok": true,
+          "records": [
+            {
+              "limitation_id": "SL1",
+              "prev_hash": "7898f7d16530e40b1e9dd6875c7fc424d2b782358cd9291f855e4421f4086a15",
+              "record_hash": "94a03c661e9538dc940fbd83fbc2543d1788440b67cbd5954a76ae4723d360c5"
+            },
+            {
+              "limitation_id": "SL2",
+              "prev_hash": "94a03c661e9538dc940fbd83fbc2543d1788440b67cbd5954a76ae4723d360c5",
+              "record_hash": "b9068d7b9be23b219344d086b4b5b5ff52e200ce17ccafad2a35db8287b4998e"
+            },
+            {
+              "limitation_id": "SL3",
+              "prev_hash": "b9068d7b9be23b219344d086b4b5b5ff52e200ce17ccafad2a35db8287b4998e",
+              "record_hash": "0b2fedd50ef20a47fa9cb1a47e017a88606c01e2de71d0e7458226f2bfe62828"
+            },
+            {
+              "limitation_id": "SL4",
+              "prev_hash": "0b2fedd50ef20a47fa9cb1a47e017a88606c01e2de71d0e7458226f2bfe62828",
+              "record_hash": "6a4c67fb05bc801b855615fd0e2af5885f96dce820c83e70e3f059c8c267b2a3"
+            },
+            {
+              "limitation_id": "SL5",
+              "prev_hash": "6a4c67fb05bc801b855615fd0e2af5885f96dce820c83e70e3f059c8c267b2a3",
+              "record_hash": "ea82fee565a452a950c3e31e1e7c736c9bc0759d345052aac13cc72a76d6249f"
+            },
+            {
+              "limitation_id": "SL6",
+              "prev_hash": "ea82fee565a452a950c3e31e1e7c736c9bc0759d345052aac13cc72a76d6249f",
+              "record_hash": "8f668640604efc2f93e18a6c08ebcc8891801670dfc3652161f7fe2d4f411af1"
+            },
+            {
+              "limitation_id": "SL7",
+              "prev_hash": "8f668640604efc2f93e18a6c08ebcc8891801670dfc3652161f7fe2d4f411af1",
+              "record_hash": "a05aceb5b2811e3b951fd19f3f97f8b51050fc64e91bbd0aedfe28ab5514d317"
+            },
+            {
+              "limitation_id": "SL8",
+              "prev_hash": "a05aceb5b2811e3b951fd19f3f97f8b51050fc64e91bbd0aedfe28ab5514d317",
+              "record_hash": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77"
+            }
+          ]
+        },
+        "config": {
+          "duplicate_statement_jaccard": 0.9,
+          "min_answer_chars": 12,
+          "min_completeness_ratio": 1.0,
+          "min_evidence_per_limitation": 1,
+          "min_impact_chars": 4,
+          "min_limitations_per_category": 1,
+          "min_statement_chars": 6
+        },
+        "coverage": {
+          "categories_covered": 4,
+          "category_ratio": 1.0,
+          "category_total": 4,
+          "citation_total": 9,
+          "completeness_ratio": 1.0,
+          "evidence_density": 1.125,
+          "evidence_total": 9,
+          "evidence_used": 8,
+          "evidence_utilization": 0.8888888888888888,
+          "flag_absorbed": 5,
+          "flag_active": 5,
+          "flag_ratio": 1.0,
+          "flag_total": 6,
+          "limitation_complete": 8,
+          "limitation_ratio": 1.0,
+          "limitation_total": 8,
+          "meets_target": true,
+          "min_per_category": 1,
+          "question_answered": 6,
+          "question_ratio": 1.0,
+          "question_total": 6,
+          "target_ratio": 1.0,
+          "weighted_severity": 18
+        },
+        "evidence": [
+          {
+            "description": "合成稳健性记录一",
+            "evidence_id": "SE1",
+            "kind": "robustness",
+            "locator": "table:syn-72-01/row:02",
+            "source_step": 72
+          },
+          {
+            "description": "合成稳健性记录二",
+            "evidence_id": "SE2",
+            "kind": "robustness",
+            "locator": "table:syn-72-01/row:05",
+            "source_step": 72
+          },
+          {
+            "description": "合成敏感性记录一",
+            "evidence_id": "SE3",
+            "kind": "sensitivity",
+            "locator": "table:syn-74-02/row:01",
+            "source_step": 74
+          },
+          {
+            "description": "合成敏感性记录二",
+            "evidence_id": "SE4",
+            "kind": "sensitivity",
+            "locator": "section:syn-74-03",
+            "source_step": 74
+          },
+          {
+            "description": "合成标注记录一",
+            "evidence_id": "SE5",
+            "kind": "annotation",
+            "locator": "table:syn-75-01/row:03",
+            "source_step": 75
+          },
+          {
+            "description": "合成标注记录二",
+            "evidence_id": "SE6",
+            "kind": "annotation",
+            "locator": "table:syn-75-02/row:02",
+            "source_step": 75
+          },
+          {
+            "description": "合成环境记录一",
+            "evidence_id": "SE7",
+            "kind": "environment",
+            "locator": "section:syn-71-env",
+            "source_step": 71
+          },
+          {
+            "description": "合成环境记录二",
+            "evidence_id": "SE8",
+            "kind": "environment",
+            "locator": "section:syn-71-lock",
+            "source_step": 71
+          },
+          {
+            "description": "合成描述记录，故意不被引用",
+            "evidence_id": "SE9",
+            "kind": "descriptive",
+            "locator": "table:syn-73-04/row:07",
+            "source_step": 73
+          }
+        ],
+        "flags": [
+          {
+            "active": true,
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE3"
+            ],
+            "flag_id": "SFL1",
+            "note": "",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成 flag 一"
+          },
+          {
+            "active": true,
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE1"
+            ],
+            "flag_id": "SFL2",
+            "note": "",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 72,
+            "statement": "合成 flag 二"
+          },
+          {
+            "active": true,
+            "category": "scope",
+            "category_label": "范围局限",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "flag_id": "SFL3",
+            "note": "",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成 flag 三"
+          },
+          {
+            "active": true,
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "evidence_ids": [
+              "SE5"
+            ],
+            "flag_id": "SFL4",
+            "note": "",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 75,
+            "statement": "合成 flag 四"
+          },
+          {
+            "active": true,
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE7"
+            ],
+            "flag_id": "SFL5",
+            "note": "",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 71,
+            "statement": "合成 flag 五"
+          },
+          {
+            "active": false,
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE8"
+            ],
+            "flag_id": "SFL6",
+            "note": "",
+            "severity": "low",
+            "severity_label": "低",
+            "source_step": 71,
+            "statement": "合成 flag 六（已关闭）"
+          }
+        ],
+        "limitations": [
+          {
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE1",
+              "SE3"
+            ],
+            "flag_ids": [
+              "SFL1"
+            ],
+            "impact": "合成样本层面的差异会限制合成结果的适用范围。",
+            "limitation_id": "SL1",
+            "mitigation": "在合成敏感性分析中重复合成筛选口径。",
+            "note": "",
+            "residual_risk": "合成残余风险一。",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成样本局限一：合成样本的纳入范围受合成筛选口径限制。"
+          },
+          {
+            "category": "sample",
+            "category_label": "样本局限",
+            "evidence_ids": [
+              "SE2"
+            ],
+            "flag_ids": [
+              "SFL2"
+            ],
+            "impact": "合成样本的稳定性使合成区间难以收窄。",
+            "limitation_id": "SL2",
+            "mitigation": "并列给出留一法的合成结果。",
+            "note": "",
+            "residual_risk": "合成残余风险二。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 72,
+            "statement": "合成样本局限二：合成子集在留一法下出现方向变化。"
+          },
+          {
+            "category": "scope",
+            "category_label": "范围局限",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "flag_ids": [
+              "SFL3"
+            ],
+            "impact": "合成范围的外推边界受合成条件约束。",
+            "limitation_id": "SL3",
+            "mitigation": "显式写出合成条件的适用边界。",
+            "note": "",
+            "residual_risk": "合成残余风险三。",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 74,
+            "statement": "合成范围局限一：合成结论只在合成条件层级内成立。"
+          },
+          {
+            "category": "scope",
+            "category_label": "范围局限",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "flag_ids": [
+              "SFL3"
+            ],
+            "impact": "合成范围的收窄使其他合成测量方式未覆盖。",
+            "limitation_id": "SL4",
+            "mitigation": "在合成附录列出测量口径清单。",
+            "note": "",
+            "residual_risk": "合成残余风险四。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 74,
+            "statement": "合成范围局限二：合成指标只覆盖一种合成测量口径。"
+          },
+          {
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "evidence_ids": [
+              "SE5"
+            ],
+            "flag_ids": [
+              "SFL4"
+            ],
+            "impact": "合成编码者的判断影响合成分类的稳定性。",
+            "limitation_id": "SL5",
+            "mitigation": "保留合成分歧条目清单并逐条复核。",
+            "note": "",
+            "residual_risk": "合成残余风险五。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 75,
+            "statement": "合成主观性局限一：合成编码判定依赖合成编码者的判断。"
+          },
+          {
+            "category": "subjectivity",
+            "category_label": "主观性局限",
+            "evidence_ids": [
+              "SE6"
+            ],
+            "flag_ids": [
+              "SFL4"
+            ],
+            "impact": "合成解释口径差异使边界条目不稳定。",
+            "limitation_id": "SL6",
+            "mitigation": "补充边界条目的合成判定规则。",
+            "note": "",
+            "residual_risk": "合成残余风险六。",
+            "severity": "low",
+            "severity_label": "低",
+            "source_step": 75,
+            "statement": "合成主观性局限二：合成编码手册的解释空间影响一致性。"
+          },
+          {
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE7"
+            ],
+            "flag_ids": [
+              "SFL5"
+            ],
+            "impact": "合成版本差异使结果难以逐字节复现。",
+            "limitation_id": "SL7",
+            "mitigation": "记录合成依赖版本与运行参数快照。",
+            "note": "",
+            "residual_risk": "合成残余风险七。",
+            "severity": "high",
+            "severity_label": "高",
+            "source_step": 71,
+            "statement": "合成版本依赖局限一：合成流程依赖合成工具链的特定版本。"
+          },
+          {
+            "category": "version_dependency",
+            "category_label": "版本依赖局限",
+            "evidence_ids": [
+              "SE8"
+            ],
+            "flag_ids": [
+              "SFL5"
+            ],
+            "impact": "合成间接依赖的版本漂移影响可复现性。",
+            "limitation_id": "SL8",
+            "mitigation": "在合成锁定清单中补登间接依赖。",
+            "note": "",
+            "residual_risk": "合成残余风险八。",
+            "severity": "medium",
+            "severity_label": "中",
+            "source_step": 71,
+            "statement": "合成版本依赖局限二：合成锁定清单只覆盖主依赖。"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "questions": [
+          {
+            "answer": "合成样本的纳入范围受合成筛选口径限制，只能在合成子集内解释。",
+            "evidence_ids": [
+              "SE1",
+              "SE3"
+            ],
+            "limitation_ids": [
+              "SL1",
+              "SL2"
+            ],
+            "note": "",
+            "priority": "high",
+            "question": "合成必问项一：合成样本能否代表总体？",
+            "question_id": "SQ1"
+          },
+          {
+            "answer": "合成结论只在合成条件层级内成立，跨层外推需要额外合成验证。",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "limitation_ids": [
+              "SL3"
+            ],
+            "note": "",
+            "priority": "high",
+            "question": "合成必问项二：合成结论能否外推？",
+            "question_id": "SQ2"
+          },
+          {
+            "answer": "合成编码判定带有合成编码者的判断成分，分歧条目已登记。",
+            "evidence_ids": [
+              "SE5"
+            ],
+            "limitation_ids": [
+              "SL5"
+            ],
+            "note": "",
+            "priority": "high",
+            "question": "合成必问项三：合成编码是否主观？",
+            "question_id": "SQ3"
+          },
+          {
+            "answer": "合成流程依赖特定合成版本，换版本后需要重新跑合成回归。",
+            "evidence_ids": [
+              "SE7",
+              "SE8"
+            ],
+            "limitation_ids": [
+              "SL7",
+              "SL8"
+            ],
+            "note": "",
+            "priority": "medium",
+            "question": "合成必问项四：换版本是否改变结果？",
+            "question_id": "SQ4"
+          },
+          {
+            "answer": "合成指标只覆盖一种合成测量口径，其他构念未被测量。",
+            "evidence_ids": [
+              "SE4"
+            ],
+            "limitation_ids": [
+              "SL4"
+            ],
+            "note": "",
+            "priority": "medium",
+            "question": "合成必问项五：是否还有未测构念？",
+            "question_id": "SQ5"
+          },
+          {
+            "answer": "每条合成局限都登记了合成缓解措施与合成残余风险。",
+            "evidence_ids": [
+              "SE1",
+              "SE4",
+              "SE5",
+              "SE7"
+            ],
+            "limitation_ids": [
+              "SL1",
+              "SL3",
+              "SL5",
+              "SL7"
+            ],
+            "note": "",
+            "priority": "low",
+            "question": "合成必问项六：局限是否有缓解？",
+            "question_id": "SQ6"
+          }
+        ],
+        "recompute_check": {
+          "checked_limitations": 8,
+          "checked_questions": 6,
+          "mismatches": [],
+          "ok": true,
+          "recomputed_head": "aa9efd88af4fed8358fdbf3b355136daced783f606525f8412f29813a4131e77"
+        },
+        "synthetic": true,
+        "violations": [
+          {
+            "code": "EVIDENCE_UNUSED",
+            "detail": "证据 SE9 未被任何局限或必问项引用，需确认是否漏写或多余登记",
+            "severity": "warning",
+            "subject_id": "SE9"
+          }
+        ]
+      },
+      "name": "bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_category_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_category_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_evidence_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_evidence_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_evidence_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "blank_answer_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "blank_answer_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "short_answer_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_question_limitation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unabsorbed_flag_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unabsorbed_flag_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_flag_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_category_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_severity_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "no_limitations_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "no_questions_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "category_marker_warning",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "category_marker_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "flag_category_mismatch_warning",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_limitation_warning",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_all_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_required_categories",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_lists_every_limitation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_lists_every_question",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_states_data_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_has_binding_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_flags_listed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "matrix_required_keys",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "matrix_category_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "categories_covered": 4,
+        "category_ratio": 1.0,
+        "category_total": 4,
+        "citation_total": 9,
+        "completeness_ratio": 1.0,
+        "evidence_density": 1.125,
+        "evidence_total": 9,
+        "evidence_used": 8,
+        "evidence_utilization": 0.8888888888888888,
+        "flag_absorbed": 5,
+        "flag_active": 5,
+        "flag_ratio": 1.0,
+        "flag_total": 6,
+        "limitation_complete": 8,
+        "limitation_ratio": 1.0,
+        "limitation_total": 8,
+        "meets_target": true,
+        "min_per_category": 1,
+        "question_answered": 6,
+        "question_ratio": 1.0,
+        "question_total": 6,
+        "target_ratio": 1.0,
+        "weighted_severity": 18
+      },
+      "expected": {
+        "categories_covered": 4,
+        "category_ratio": 1.0,
+        "category_total": 4,
+        "citation_total": 9,
+        "completeness_ratio": 1.0,
+        "evidence_density": 1.125,
+        "evidence_total": 9,
+        "evidence_used": 8,
+        "evidence_utilization": 0.8888888888888888,
+        "flag_absorbed": 5,
+        "flag_active": 5,
+        "flag_ratio": 1.0,
+        "flag_total": 6,
+        "limitation_complete": 8,
+        "limitation_ratio": 1.0,
+        "limitation_total": 8,
+        "meets_target": true,
+        "min_per_category": 1,
+        "question_answered": 6,
+        "question_ratio": 1.0,
+        "question_total": 6,
+        "target_ratio": 1.0,
+        "weighted_severity": 18
+      },
+      "name": "matrix_coverage_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "sample",
+        "scope",
+        "subjectivity",
+        "version_dependency"
+      ],
+      "expected": [
+        "sample",
+        "scope",
+        "subjectivity",
+        "version_dependency"
+      ],
+      "name": "matrix_category_order",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "binding_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "binding_fields_complete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "binding_every_limitation_covered",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "qa_records_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "qa_all_answered",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "qa_chain_verifies",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "qa_chain_length",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "qa_chain_tamper_detected",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "probe_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probes_all_fired",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CATEGORY_MISSING",
+        "EVIDENCE_MISSING",
+        "QUESTION_UNANSWERED",
+        "FLAG_UNABSORBED"
+      ],
+      "expected": [
+        "CATEGORY_MISSING",
+        "EVIDENCE_MISSING",
+        "QUESTION_UNANSWERED",
+        "FLAG_UNABSORBED"
+      ],
+      "name": "probe_expected_codes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "selftest_count_ge_40",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "selftest_payload_consistent",
+      "passed": true
+    }
+  ],
+  "passed": 130,
+  "step": 77,
+  "total": 130
+}

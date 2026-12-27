@@ -1,0 +1,215 @@
+{
+  "defense": {
+    "defended_at": "2026-11-16T14:00:00+08:00",
+    "minutes_total": 3,
+    "panel": [
+      {
+        "judge_id": "J1",
+        "name": "合成评委甲",
+        "role": "主席"
+      },
+      {
+        "judge_id": "J2",
+        "name": "合成评委乙",
+        "role": "委员"
+      },
+      {
+        "judge_id": "J3",
+        "name": "合成评委丙",
+        "role": "委员"
+      }
+    ],
+    "questions": [
+      {
+        "answer": "合成答复一：登记口径已按冻结协议固化",
+        "asked_at": "2026-11-16T14:10:00+08:00",
+        "decision": "revise",
+        "judge_id": "J1",
+        "opinion_type": "methodology",
+        "question_id": "Q-01",
+        "related_chapters": [
+          "C1"
+        ],
+        "requirement": "在第一章补充登记口径的可复算说明",
+        "text": "合成提问一：登记口径如何复算？"
+      },
+      {
+        "answer": "合成答复二：受限因素已在第二章说明",
+        "asked_at": "2026-11-16T14:25:00+08:00",
+        "decision": "revise",
+        "judge_id": "J2",
+        "opinion_type": "data",
+        "question_id": "Q-02",
+        "related_chapters": [
+          "C2"
+        ],
+        "requirement": "在第二章补充受限条件下的对照说明",
+        "text": "合成提问二：对照设置如何成立？"
+      },
+      {
+        "answer": "合成答复三：编号已在校样阶段统一",
+        "asked_at": "2026-11-16T14:40:00+08:00",
+        "decision": "not_revise",
+        "judge_id": "J1",
+        "not_revise_reason": "合成理由：该事项已在 096 校样阶段完成",
+        "opinion_type": "writing",
+        "question_id": "Q-03",
+        "related_chapters": [
+          "C3"
+        ],
+        "requirement": "",
+        "text": "合成提问三：编号是否已经统一？"
+      }
+    ],
+    "venue": "合成答辩室"
+  },
+  "evidence_origin": "SYNTHETIC_SELFTEST",
+  "file_manifest": [
+    {
+      "content": "1 合成第一章 登记口径\n本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。\n\n2 合成第二章 对照设置\n本章说明合成研究的对照设置与偏差控制。受限因素已在第二章说明，替代证据一并登记。\n\n3 合成第三章 适用范围\n本章说明合成研究的适用范围与局限。方向相反读数已逐条登记方向性读数及其处理方式。",
+      "name": "100_final_thesis_body.md",
+      "role": "final_thesis_body",
+      "sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "size_bytes": 469
+    },
+    {
+      "content": "合成答辩会议纪要：会议时间 2026-11-16T14:00:00+08:00，评委三人，共提问三问，均已逐条记录并给出处理意见。",
+      "name": "100_defense_minutes.md",
+      "role": "defense_minutes",
+      "sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "size_bytes": 143
+    }
+  ],
+  "human_confirmation": {
+    "confirmed_at": "2026-11-16T22:00:00+08:00",
+    "confirmed_by": "合成指导教师",
+    "note": "合成确认：答辩记录与终稿版本已由指导教师核对",
+    "status": "confirmed"
+  },
+  "mock_defense_leftovers": [
+    {
+      "anchor": "登记口径已按冻结协议固化",
+      "disposition": "absorbed",
+      "leftover_id": "L-01",
+      "note": "合成处置一：并入第一章登记口径说明",
+      "section_id": "C1",
+      "source": "099_mock_defense",
+      "source_question_id": "Q-01",
+      "summary": "合成遗留一：登记口径的复算示例需补齐"
+    },
+    {
+      "anchor": "替代证据一并登记",
+      "disposition": "transferred",
+      "leftover_id": "L-02",
+      "note": "合成处置二：转入第二章受限条件段落",
+      "section_id": "C2",
+      "source": "099_mock_defense",
+      "source_question_id": "Q-02",
+      "summary": "合成遗留二：受限条件下的替代证据需补齐"
+    }
+  ],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "prior_submissions": [
+    {
+      "manuscript_number": "SYNTH-THESIS-0000",
+      "note": "合成历史提交一：初稿",
+      "submitted_at": "2026-06-15T10:00:00+08:00",
+      "version": "v1.0"
+    },
+    {
+      "manuscript_number": "SYNTH-THESIS-0000-R1",
+      "note": "合成历史提交二：校样稿",
+      "submitted_at": "2026-09-20T10:00:00+08:00",
+      "version": "v1.1"
+    }
+  ],
+  "revisions": [
+    {
+      "anchor": "登记口径已按冻结协议固化",
+      "change_summary": "合成修改一：在第一章补入登记口径说明",
+      "question_id": "Q-01",
+      "requirement": "在第一章补充登记口径的可复算说明",
+      "revised_at": "2026-11-16T16:00:00+08:00",
+      "revision_id": "R-01",
+      "section_id": "C1"
+    },
+    {
+      "anchor": "受限因素已在第二章说明",
+      "change_summary": "合成修改二：在第二章补入受限条件段落",
+      "question_id": "Q-02",
+      "requirement": "在第二章补充受限条件下的对照说明",
+      "revised_at": "2026-11-16T16:20:00+08:00",
+      "revision_id": "R-02",
+      "section_id": "C2"
+    }
+  ],
+  "submission": {
+    "manuscript_number": "SYNTH-THESIS-0001",
+    "operator": "合成提交人",
+    "receipt_note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+    "status": "submitted",
+    "submitted_at": "2026-11-16T21:00:00+08:00",
+    "system": "合成学位系统",
+    "system_ref": "SYNTH-SYS-0001",
+    "version": "v2.0"
+  },
+  "synthetic": true,
+  "thesis": {
+    "candidate": "合成作者 B",
+    "chapters": [
+      {
+        "addresses_question_ids": [
+          "Q1"
+        ],
+        "body": "本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。",
+        "number": "1",
+        "section_id": "C1",
+        "title": "合成第一章 登记口径"
+      },
+      {
+        "addresses_question_ids": [
+          "Q2"
+        ],
+        "body": "本章说明合成研究的对照设置与偏差控制。受限因素已在第二章说明，替代证据一并登记。",
+        "number": "2",
+        "section_id": "C2",
+        "title": "合成第二章 对照设置"
+      },
+      {
+        "addresses_question_ids": [
+          "Q3"
+        ],
+        "body": "本章说明合成研究的适用范围与局限。方向相反读数已逐条登记方向性读数及其处理方式。",
+        "number": "3",
+        "section_id": "C3",
+        "title": "合成第三章 适用范围"
+      }
+    ],
+    "core_question_refs": [
+      {
+        "chapters": [
+          "C1"
+        ],
+        "question_id": "Q1",
+        "statement": "合成核心问题一：登记口径"
+      },
+      {
+        "chapters": [
+          "C2"
+        ],
+        "question_id": "Q2",
+        "statement": "合成核心问题二：对照设置"
+      },
+      {
+        "chapters": [
+          "C3"
+        ],
+        "question_id": "Q3",
+        "statement": "合成核心问题三：适用范围"
+      }
+    ],
+    "finalized_at": "2026-11-16T20:30:00+08:00",
+    "title": "合成终稿题目：可复算流程的登记与归档",
+    "version": "v2.0"
+  }
+}

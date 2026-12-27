@@ -1,0 +1,2074 @@
+{
+  "chapter_schema": {
+    "expected_keys": [
+      "architecture",
+      "data",
+      "preprocessing",
+      "model_or_algorithm",
+      "training_and_params",
+      "evaluation_protocol",
+      "reproduction_steps",
+      "dependencies_and_env"
+    ],
+    "issues": [],
+    "keys": [
+      "architecture",
+      "data",
+      "preprocessing",
+      "model_or_algorithm",
+      "training_and_params",
+      "evaluation_protocol",
+      "reproduction_steps",
+      "dependencies_and_env"
+    ],
+    "passed": true,
+    "required_count": 8,
+    "section_count": 8
+  },
+  "dataset": {
+    "config": {
+      "allow_percent_in_body": false,
+      "min_body_chars": 40,
+      "min_command_length": 6,
+      "min_commands": 1,
+      "min_parameters": 1,
+      "min_source_refs": 1,
+      "required_section_count": 8
+    },
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "glossary": [
+      {
+        "aliases": [
+          "architecture"
+        ],
+        "definition": "系统的分层结构与层间接口约定",
+        "term": "架构"
+      },
+      {
+        "aliases": [
+          "data"
+        ],
+        "definition": "原始语料、切分清单及其产物登记",
+        "term": "数据"
+      },
+      {
+        "aliases": [
+          "provenance"
+        ],
+        "definition": "产物可追溯到输入文件与上游步骤的来源记录",
+        "term": "数据血缘"
+      },
+      {
+        "aliases": [
+          "preprocessing"
+        ],
+        "definition": "编码规范化、缺失值标记与特征对齐阶段",
+        "term": "预处理"
+      },
+      {
+        "aliases": [
+          "parameter assignment"
+        ],
+        "definition": "以 name=value 形式登记的可操作配置值",
+        "term": "参数赋值"
+      },
+      {
+        "aliases": [
+          "model",
+          "algorithm"
+        ],
+        "definition": "确定性计算图与算子、超参的定义",
+        "term": "模型或算法"
+      },
+      {
+        "aliases": [
+          "training"
+        ],
+        "definition": "训练入口、超参与检查点的登记",
+        "term": "训练与参数"
+      },
+      {
+        "aliases": [
+          "evaluation protocol"
+        ],
+        "definition": "冻结检查点与固定测试清单上的评价口径约定",
+        "term": "评估协议"
+      },
+      {
+        "aliases": [
+          "reproduction steps"
+        ],
+        "definition": "按固定顺序执行的复现流程",
+        "term": "复现步骤"
+      },
+      {
+        "aliases": [
+          "reproduction command"
+        ],
+        "definition": "可执行的 shell 命令及其登记标识",
+        "term": "复现命令"
+      },
+      {
+        "aliases": [
+          "dependencies"
+        ],
+        "definition": "解释器、操作系统、硬件与依赖版本登记",
+        "term": "依赖与环境"
+      },
+      {
+        "aliases": [
+          "environment snapshot"
+        ],
+        "definition": "某一版本下解释器、系统、硬件、种子与依赖的冻结记录",
+        "term": "环境快照"
+      },
+      {
+        "aliases": [
+          "version fingerprint"
+        ],
+        "definition": "由章节正文、参数与登记共同计算的完整性摘要",
+        "term": "版本指纹"
+      },
+      {
+        "aliases": [
+          "git tag"
+        ],
+        "definition": "标记特定提交的版本标签",
+        "term": "Git 标签"
+      },
+      {
+        "aliases": [
+          "result number"
+        ],
+        "definition": "结果类的读数，例如评价读数、概率读数、规模读数与差异读数",
+        "term": "结论型数字"
+      },
+      {
+        "aliases": [
+          "implementation chapter"
+        ],
+        "definition": "描述系统实现与方法、供他人复现的章节稿",
+        "term": "实现章节"
+      }
+    ],
+    "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+    "parameters": {
+      "batch_size": "32",
+      "dropout": "0.1",
+      "epochs": "50",
+      "learning_rate": "1e-3",
+      "optimizer": "adamw",
+      "seed": "20261115",
+      "weight_decay": "1e-4"
+    },
+    "reference_date": "2026-11-15",
+    "reproduction_commands": [
+      {
+        "command": "git checkout v0.1-experiment",
+        "description": "检出实现版本标签",
+        "id": "cmd:checkout"
+      },
+      {
+        "command": "conda env create -f environment.yml",
+        "description": "重建运行环境",
+        "id": "cmd:env"
+      },
+      {
+        "command": "dvc pull",
+        "description": "同步受版本控制的数据",
+        "id": "cmd:data"
+      },
+      {
+        "command": "python -m preprocess run --config configs/preprocess.yaml",
+        "description": "执行预处理",
+        "id": "cmd:preprocess"
+      },
+      {
+        "command": "python -m train fit --config configs/train.yaml --seed 20261115",
+        "description": "执行训练",
+        "id": "cmd:train"
+      },
+      {
+        "command": "python -m eval run --config configs/eval.yaml",
+        "description": "执行评估协议",
+        "id": "cmd:evaluate"
+      },
+      {
+        "command": "python -m pipeline validate --stage all",
+        "description": "回归校验",
+        "id": "cmd:verify"
+      }
+    ],
+    "sections": [
+      {
+        "body": "## 1. 架构\n\n本章节描述系统的分层 «架构»：数据层、预处理层、计算层与评估层依次通过显式接口连接，层间仅传递带模式标注的中间产物。整体编排见 `src/pipeline/registry.py`，版本基线锁定于 [tag:v0.1-experiment]，运行环境基线见 [snap:env-2026-11-15]。各层的调用顺序在图 1 与表 1 登记，复现时按第 7 节顺序执行。\n\n```python\nfrom pipeline import Registry, Stage\nregistry = Registry(config='configs/pipeline.yaml')\nregistry.register(Stage('preprocess'), Stage('train'), Stage('evaluate'))\n```\n\n```bash\npython -m pipeline run --config configs/pipeline.yaml --seed 20261115\n```",
+        "commands": [
+          "python -m pipeline run --config configs/pipeline.yaml --seed 20261115",
+          "git checkout v0.1-experiment"
+        ],
+        "key": "architecture",
+        "number": "1",
+        "parameters": [
+          {
+            "name": "pipeline_config",
+            "note": "编排配置路径",
+            "unit": "path",
+            "value": "configs/pipeline.yaml"
+          },
+          {
+            "name": "layer_count",
+            "note": "分层数量",
+            "unit": "count",
+            "value": "4"
+          }
+        ],
+        "source_refs": [
+          "src/pipeline/registry.py",
+          "configs/pipeline.yaml",
+          "outputs/055_impl_chapter.md"
+        ],
+        "title": "架构"
+      },
+      {
+        "body": "## 2. 数据\n\n数据层登记原始语料、切分清单与 «数据血缘» 记录。原始文件通过 DVC 追踪，清单见 `data/manifest.csv`；切分依据 [tag:v0.0-setup] 冻结的划分脚本 `src/data/split.py`。划分比例作为可操作参数登记于本节参数清单，改动须同步更新 [snap:env-2026-11-01]。第 2 节与第 3 节之间的数据交接在表 1 登记，切分随机性由固定种子控制。\n\n```python\nfrom data.split import frozen_split\ntrain_ids, valid_ids, test_ids = frozen_split(manifest='data/manifest.csv', seed=20261115)\n```\n\n```bash\ndvc pull && python -m data split --manifest data/manifest.csv --seed 20261115\n```",
+        "commands": [
+          "dvc pull",
+          "python -m data split --manifest data/manifest.csv --seed 20261115"
+        ],
+        "key": "data",
+        "number": "2",
+        "parameters": [
+          {
+            "name": "manifest",
+            "note": "数据清单",
+            "unit": "path",
+            "value": "data/manifest.csv"
+          },
+          {
+            "name": "split_seed",
+            "note": "切分随机种子",
+            "unit": "int",
+            "value": "20261115"
+          },
+          {
+            "name": "split_tag",
+            "note": "划分脚本冻结标签",
+            "unit": "tag",
+            "value": "v0.0-setup"
+          }
+        ],
+        "source_refs": [
+          "data/manifest.csv",
+          "src/data/split.py"
+        ],
+        "title": "数据"
+      },
+      {
+        "body": "## 3. 预处理\n\n«预处理» 阶段执行编码规范化、缺失值标记与特征对齐，全部步骤由 `src/preprocess/normalize.py` 实现，输入输出的模式约束见 `schema/preprocess.json`。规范化阈值作为 «参数赋值» 登记，例如 lowercase=true、max_len=512；缺失值以固定哨兵串标注，不引入统计量。预处理产物写入 `outputs/preprocessed/`，其版本随 [tag:v0.1-experiment] 提交，复现顺序见第 7 节。\n\n```python\nfrom preprocess.normalize import Normalizer\nnorm = Normalizer(lowercase=True, max_len=512)\nnorm.apply('data/raw/', out='outputs/preprocessed/')\n```\n\n```bash\npython -m preprocess run --config configs/preprocess.yaml --seed 20261115\n```",
+        "commands": [
+          "python -m preprocess run --config configs/preprocess.yaml --seed 20261115",
+          "python -m pipeline validate --stage preprocess"
+        ],
+        "key": "preprocessing",
+        "number": "3",
+        "parameters": [
+          {
+            "name": "lowercase",
+            "note": "是否小写化",
+            "unit": "bool",
+            "value": "true"
+          },
+          {
+            "name": "max_len",
+            "note": "最大序列长度",
+            "unit": "tokens",
+            "value": "512"
+          },
+          {
+            "name": "missing_sentinel",
+            "note": "缺失值哨兵串",
+            "unit": "str",
+            "value": "__MISSING__"
+          }
+        ],
+        "source_refs": [
+          "src/preprocess/normalize.py",
+          "schema/preprocess.json"
+        ],
+        "title": "预处理"
+      },
+      {
+        "body": "## 4. 模型或算法\n\n«模型或算法» 采用确定性前向计算，算子与超参全部由 `src/model/core.py` 与 `configs/model.yaml` 定义，算法结构在图 2 登记。可操作参数见本节参数清单（layers=12、hidden=768、activation=gelu）；随机性由固定种子控制，种子值与环境快照 [snap:env-2026-11-15] 一致。实现仅登记可复算的计算图与参数，评价口径见第 6 节与术语表 «评估协议»。\n\n```python\nfrom model.core import build_graph\ngraph = build_graph(config='configs/model.yaml', seed=20261115)\n```\n\n```bash\npython -m model build --config configs/model.yaml --seed 20261115\n```",
+        "commands": [
+          "python -m model build --config configs/model.yaml --seed 20261115",
+          "python -m pipeline validate --stage model"
+        ],
+        "key": "model_or_algorithm",
+        "number": "4",
+        "parameters": [
+          {
+            "name": "layers",
+            "note": "层数",
+            "unit": "count",
+            "value": "12"
+          },
+          {
+            "name": "hidden",
+            "note": "隐藏维度",
+            "unit": "dim",
+            "value": "768"
+          },
+          {
+            "name": "activation",
+            "note": "激活函数",
+            "unit": "str",
+            "value": "gelu"
+          }
+        ],
+        "source_refs": [
+          "src/model/core.py",
+          "configs/model.yaml"
+        ],
+        "title": "模型或算法"
+      },
+      {
+        "body": "## 5. 训练与参数\n\n«参数赋值» 在本节集中登记：learning_rate=1e-3、batch_size=32、epochs=50、weight_decay=1e-4、optimizer=adamw。训练入口为 `src/train/runner.py`，配置 `configs/train.yaml`，检查点写入 `outputs/checkpoints/`，命名包含标签 [tag:v0.1-experiment]。复现时须使用 [snap:env-2026-11-15] 登记的解释器与依赖版本，步骤顺序见第 7 节，检查点目录结构在表 2 登记。\n\n```python\nfrom train.runner import Trainer\ntrainer = Trainer(config='configs/train.yaml', seed=20261115)\ntrainer.fit(epochs=50, checkpoint_dir='outputs/checkpoints/')\n```\n\n```bash\npython -m train fit --config configs/train.yaml --seed 20261115 --epochs 50\n```",
+        "commands": [
+          "python -m train fit --config configs/train.yaml --seed 20261115 --epochs 50",
+          "python -m pipeline validate --stage train"
+        ],
+        "key": "training_and_params",
+        "number": "5",
+        "parameters": [
+          {
+            "name": "learning_rate",
+            "note": "学习率",
+            "unit": "float",
+            "value": "1e-3"
+          },
+          {
+            "name": "batch_size",
+            "note": "批大小",
+            "unit": "int",
+            "value": "32"
+          },
+          {
+            "name": "epochs",
+            "note": "训练轮次",
+            "unit": "int",
+            "value": "50"
+          },
+          {
+            "name": "weight_decay",
+            "note": "权重衰减",
+            "unit": "float",
+            "value": "1e-4"
+          }
+        ],
+        "source_refs": [
+          "src/train/runner.py",
+          "configs/train.yaml"
+        ],
+        "title": "训练与参数"
+      },
+      {
+        "body": "## 6. 评估协议\n\n«评估协议» 规定复现者应在冻结检查点与固定测试清单上运行评估脚本 `src/eval/run.py`，评价口径与阈值参数在本节登记：accuracy_threshold=0.5、decision_mode=argmax、metric_set=frozen。评估流程只产出可复算的判定记录，判定口径的定义见术语表，不在本章写入任何读数；阈值参数为合规 «参数赋值»，与判定读数分别管理。评估入口与 [snap:env-2026-11-15] 及 [tag:v0.1-experiment] 绑定，运行顺序见第 7 节。\n\n```python\nfrom eval.run import evaluate\nrecords = evaluate(checkpoint='outputs/checkpoints/', config='configs/eval.yaml', seed=20261115)\n```\n\n```bash\npython -m eval run --config configs/eval.yaml --checkpoint outputs/checkpoints/ --seed 20261115\n```",
+        "commands": [
+          "python -m eval run --config configs/eval.yaml --checkpoint outputs/checkpoints/ --seed 20261115",
+          "python -m pipeline validate --stage eval"
+        ],
+        "key": "evaluation_protocol",
+        "number": "6",
+        "parameters": [
+          {
+            "name": "accuracy_threshold",
+            "note": "判定阈值参数，属于合规参数值",
+            "unit": "float",
+            "value": "0.5"
+          },
+          {
+            "name": "decision_mode",
+            "note": "判定方式",
+            "unit": "str",
+            "value": "argmax"
+          },
+          {
+            "name": "metric_set",
+            "note": "冻结的评价口径集合",
+            "unit": "str",
+            "value": "frozen"
+          }
+        ],
+        "source_refs": [
+          "src/eval/run.py",
+          "configs/eval.yaml"
+        ],
+        "title": "评估协议"
+      },
+      {
+        "body": "## 7. 复现步骤\n\n«复现命令» 按下列顺序执行：步骤 1 检出 [tag:v0.1-experiment]；步骤 2 依据 [snap:env-2026-11-15] 重建环境；步骤 3 同步数据；步骤 4 执行第 3 节预处理；步骤 5 执行第 5 节训练；步骤 6 运行第 6 节评估协议；步骤 7 执行回归校验。全部命令登记于 `scripts/reproduce.sh`，逐条命令的标识符见引用解析附表，«版本指纹» 用于核对检出版本，环境口径见第 8 节。\n\n```bash\nbash scripts/reproduce.sh --tag v0.1-experiment --snapshot snap:env-2026-11-15 --seed 20261115\n```",
+        "commands": [
+          "bash scripts/reproduce.sh --tag v0.1-experiment --snapshot snap:env-2026-11-15 --seed 20261115",
+          "git status --porcelain"
+        ],
+        "key": "reproduction_steps",
+        "number": "7",
+        "parameters": [
+          {
+            "name": "reproduce_script",
+            "note": "复现入口脚本",
+            "unit": "path",
+            "value": "scripts/reproduce.sh"
+          },
+          {
+            "name": "target_tag",
+            "note": "检出版本标签",
+            "unit": "tag",
+            "value": "v0.1-experiment"
+          },
+          {
+            "name": "step_count",
+            "note": "复现步骤数",
+            "unit": "count",
+            "value": "7"
+          }
+        ],
+        "source_refs": [
+          "scripts/reproduce.sh",
+          "outputs/055_reference_resolution.csv"
+        ],
+        "title": "复现步骤"
+      },
+      {
+        "body": "## 8. 依赖与环境\n\n«环境快照» [snap:env-2026-11-15] 登记解释器 Python 3.13.14、操作系统 Windows 10 Education、硬件架构 x86_64、随机种子 seed=20261115 与关键依赖（numpy 2.1.3）。依赖清单见 `environment.yml` 与 `requirements.lock`，与产物文件同版本提交于 [tag:v0.1-experiment]。«版本指纹» 由章节正文、参数与两份登记共同计算，用于核对复现环境一致性；硬件与依赖的口径见术语表，复现前置条件见第 7 节。\n\n```bash\nconda env create -f environment.yml && python -m pip check\n```\n\n```python\nimport sys\nprint(sys.version)\n```",
+        "commands": [
+          "conda env create -f environment.yml",
+          "python -m pip check"
+        ],
+        "key": "dependencies_and_env",
+        "number": "8",
+        "parameters": [
+          {
+            "name": "python_version",
+            "note": "解释器版本",
+            "unit": "version",
+            "value": "3.13.14"
+          },
+          {
+            "name": "numpy_version",
+            "note": "关键依赖版本",
+            "unit": "version",
+            "value": "2.1.3"
+          },
+          {
+            "name": "global_seed",
+            "note": "全局随机种子",
+            "unit": "int",
+            "value": "20261115"
+          }
+        ],
+        "source_refs": [
+          "environment.yml",
+          "requirements.lock"
+        ],
+        "title": "依赖与环境"
+      }
+    ],
+    "snapshots": [
+      {
+        "captured_at": "2026-11-15",
+        "dependencies": {
+          "numpy": "2.1.3",
+          "pip": "24.2"
+        },
+        "hardware": "x86_64 / 16 GiB",
+        "key": "snap:env-2026-11-15",
+        "os": "Windows 10 Education",
+        "python": "3.13.14",
+        "seed": 20261115
+      },
+      {
+        "captured_at": "2026-11-01",
+        "dependencies": {
+          "numpy": "2.1.3"
+        },
+        "hardware": "x86_64 / 16 GiB",
+        "key": "snap:env-2026-11-01",
+        "os": "Windows 10 Education",
+        "python": "3.13.14",
+        "seed": 20261101
+      }
+    ],
+    "tags": [
+      {
+        "commit": "9f2c1a7b4e",
+        "created_at": "2026-11-15",
+        "key": "tag:v0.1-experiment",
+        "message": "锁定实现章节对应的代码与数据版本",
+        "name": "v0.1-experiment",
+        "snapshot_key": "snap:env-2026-11-15"
+      },
+      {
+        "commit": "1a0b2c3d5f",
+        "created_at": "2026-11-01",
+        "key": "tag:v0.0-setup",
+        "message": "冻结初始数据切分脚本",
+        "name": "v0.0-setup",
+        "snapshot_key": "snap:env-2026-11-01"
+      }
+    ],
+    "title": "系统实现与方法",
+    "version": "v0.1-experiment"
+  },
+  "fenced_blocks": {
+    "has_code_block": true,
+    "has_command_block": true,
+    "illegal_lang": [],
+    "missing_lang": [],
+    "passed": true,
+    "per_section": {
+      "architecture": {
+        "blocks": 2,
+        "languages": [
+          "python",
+          "bash"
+        ]
+      },
+      "data": {
+        "blocks": 2,
+        "languages": [
+          "python",
+          "bash"
+        ]
+      },
+      "dependencies_and_env": {
+        "blocks": 2,
+        "languages": [
+          "bash",
+          "python"
+        ]
+      },
+      "evaluation_protocol": {
+        "blocks": 2,
+        "languages": [
+          "python",
+          "bash"
+        ]
+      },
+      "model_or_algorithm": {
+        "blocks": 2,
+        "languages": [
+          "python",
+          "bash"
+        ]
+      },
+      "preprocessing": {
+        "blocks": 2,
+        "languages": [
+          "python",
+          "bash"
+        ]
+      },
+      "reproduction_steps": {
+        "blocks": 1,
+        "languages": [
+          "bash"
+        ]
+      },
+      "training_and_params": {
+        "blocks": 2,
+        "languages": [
+          "python",
+          "bash"
+        ]
+      }
+    },
+    "total_blocks": 15,
+    "unclosed": []
+  },
+  "generated_at": "2026-12-27T04:27:25+00:00",
+  "number_findings": [
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "1",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 12,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«架构»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 101,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.1-experiment]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 106,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.1-experiment",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 131,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-15]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 141,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-15",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 161,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "图 1",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 166,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "表 1",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 177,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 7 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 62,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 12,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "architecture"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "2",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 17,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«数据血缘»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 70,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.0-setup]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 75,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.0-setup",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 144,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-01]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 154,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-01",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 166,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 2 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 172,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 3 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 185,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "表 1",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 82,
+      "exempted_by": "fenced_block:python",
+      "line_no": 7,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 70,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 11,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "data"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "3",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 1,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«预处理»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 111,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«参数赋值»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 139,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "max_len=512",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 207,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.1-experiment]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 212,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.1-experiment",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 237,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 7 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 43,
+      "exempted_by": "fenced_block:python",
+      "line_no": 7,
+      "matched_text": "512",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 66,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 12,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "preprocessing"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "4",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 1,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«模型或算法»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 79,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "图 2",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 99,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "layers=12",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 109,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "hidden=768",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 157,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-15]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 167,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-15",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 203,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 6 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 213,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«评估协议»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 55,
+      "exempted_by": "fenced_block:python",
+      "line_no": 7,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 58,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 11,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "5",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 1,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«参数赋值»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 16,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "learning_rate=1e-3",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 35,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "batch_size=32",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 49,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "epochs=50",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 59,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "weight_decay=1e-4",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 181,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.1-experiment]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 186,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.1-experiment",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 210,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-15]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 220,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-15",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 249,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 7 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 263,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "表 2",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 53,
+      "exempted_by": "fenced_block:python",
+      "line_no": 7,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 20,
+      "exempted_by": "fenced_block:python",
+      "line_no": 8,
+      "matched_text": "50",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 56,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 12,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 74,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 12,
+      "matched_text": "50",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "training_and_params"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "6",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 68,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "accuracy_threshold=0.5",
+      "reason": "命中结论型模式但落在合规上下文：可操作参数的赋值",
+      "rule": "accuracy_metric",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 1,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«评估协议»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 177,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«参数赋值»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 200,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-15]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 210,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-15",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 224,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.1-experiment]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 229,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.1-experiment",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 254,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 7 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 88,
+      "exempted_by": "fenced_block:python",
+      "line_no": 7,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 88,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 11,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "7",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 1,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«复现命令»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 16,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 1",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 24,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.1-experiment]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 29,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.1-experiment",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 46,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 2",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 54,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-15]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 64,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-15",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 81,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 3",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 91,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 4",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 98,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 3 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 107,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 5",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 114,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 5 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 122,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 6",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 129,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 6 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 139,
+      "exempted_by": "figure_table_number",
+      "line_no": 3,
+      "matched_text": "步骤 7",
+      "reason": "图表或步骤序号",
+      "rule": "figure_table_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 198,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«版本指纹»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 219,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 8 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 34,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 6,
+      "matched_text": "0.1",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 68,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 6,
+      "matched_text": "-2026",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 73,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 6,
+      "matched_text": "-11",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 76,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 6,
+      "matched_text": "-15",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 87,
+      "exempted_by": "fenced_block:bash",
+      "line_no": 6,
+      "matched_text": "20261115",
+      "reason": "代码/命令块内数字，属可复现参数或版本标识",
+      "rule": "fenced_number",
+      "section_key": "reproduction_steps"
+    },
+    {
+      "category": "allowed",
+      "col": 4,
+      "exempted_by": "neutral_context",
+      "line_no": 1,
+      "matched_text": "8",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 1,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«环境快照»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 8,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[snap:env-2026-11-15]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 18,
+      "exempted_by": "iso_date",
+      "line_no": 3,
+      "matched_text": "2026-11-15",
+      "reason": "日期",
+      "rule": "iso_date",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 43,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "3.13.14",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 94,
+      "exempted_by": "parameter_assignment",
+      "line_no": 3,
+      "matched_text": "seed=20261115",
+      "reason": "可操作参数的赋值",
+      "rule": "parameter_assignment",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 99,
+      "exempted_by": "commit_or_fingerprint",
+      "line_no": 3,
+      "matched_text": "20261115",
+      "reason": "提交哈希或版本指纹",
+      "rule": "commit_or_fingerprint",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 120,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "2.1.3",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 185,
+      "exempted_by": "inline_ref_key",
+      "line_no": 3,
+      "matched_text": "[tag:v0.1-experiment]",
+      "reason": "引用键内的版本/快照标识",
+      "rule": "inline_ref_key",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 190,
+      "exempted_by": "semantic_version",
+      "line_no": 3,
+      "matched_text": "v0.1-experiment",
+      "reason": "版本号或依赖版本",
+      "rule": "semantic_version",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 207,
+      "exempted_by": "term_reference",
+      "line_no": 3,
+      "matched_text": "«版本指纹»",
+      "reason": "术语引用标记",
+      "rule": "term_reference",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 264,
+      "exempted_by": "section_number",
+      "line_no": 3,
+      "matched_text": "第 7 节",
+      "reason": "章节或步骤编号",
+      "rule": "section_number",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 64,
+      "exempted_by": "neutral_context",
+      "line_no": 3,
+      "matched_text": "10",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 83,
+      "exempted_by": "neutral_context",
+      "line_no": 3,
+      "matched_text": "86",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "dependencies_and_env"
+    },
+    {
+      "category": "allowed",
+      "col": 86,
+      "exempted_by": "neutral_context",
+      "line_no": 3,
+      "matched_text": "64",
+      "reason": "非结论语境的中性数字（计数或版本片段）",
+      "rule": "neutral_number",
+      "section_key": "dependencies_and_env"
+    }
+  ],
+  "number_scan_summary": {
+    "allowed": 106,
+    "by_rule": {
+      "accuracy_metric": 1,
+      "commit_or_fingerprint": 1,
+      "fenced_number": 18,
+      "figure_table_number": 12,
+      "inline_ref_key": 14,
+      "iso_date": 7,
+      "neutral_number": 11,
+      "parameter_assignment": 8,
+      "section_number": 12,
+      "semantic_version": 9,
+      "term_reference": 13
+    },
+    "by_section": {
+      "architecture": {
+        "allowed": 10,
+        "violation": 0
+      },
+      "data": {
+        "allowed": 11,
+        "violation": 0
+      },
+      "dependencies_and_env": {
+        "allowed": 15,
+        "violation": 0
+      },
+      "evaluation_protocol": {
+        "allowed": 11,
+        "violation": 0
+      },
+      "model_or_algorithm": {
+        "allowed": 11,
+        "violation": 0
+      },
+      "preprocessing": {
+        "allowed": 9,
+        "violation": 0
+      },
+      "reproduction_steps": {
+        "allowed": 23,
+        "violation": 0
+      },
+      "training_and_params": {
+        "allowed": 16,
+        "violation": 0
+      }
+    },
+    "clean": true,
+    "total": 106,
+    "violations": 0
+  },
+  "reference_resolutions": [
+    {
+      "detail": "解析到 Git 标签登记（commit=9f2c1a7b4e）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.1-experiment",
+      "resolved": true,
+      "section_key": "architecture",
+      "target_key": "tag:v0.1-experiment",
+      "target_name": "v0.1-experiment"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-15",
+      "resolved": true,
+      "section_key": "architecture",
+      "target_key": "snap:env-2026-11-15",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到 Git 标签登记（commit=1a0b2c3d5f）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.0-setup",
+      "resolved": true,
+      "section_key": "data",
+      "target_key": "tag:v0.0-setup",
+      "target_name": "v0.0-setup"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-01",
+      "resolved": true,
+      "section_key": "data",
+      "target_key": "snap:env-2026-11-01",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到 Git 标签登记（commit=9f2c1a7b4e）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.1-experiment",
+      "resolved": true,
+      "section_key": "preprocessing",
+      "target_key": "tag:v0.1-experiment",
+      "target_name": "v0.1-experiment"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-15",
+      "resolved": true,
+      "section_key": "model_or_algorithm",
+      "target_key": "snap:env-2026-11-15",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到 Git 标签登记（commit=9f2c1a7b4e）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.1-experiment",
+      "resolved": true,
+      "section_key": "training_and_params",
+      "target_key": "tag:v0.1-experiment",
+      "target_name": "v0.1-experiment"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-15",
+      "resolved": true,
+      "section_key": "training_and_params",
+      "target_key": "snap:env-2026-11-15",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-15",
+      "resolved": true,
+      "section_key": "evaluation_protocol",
+      "target_key": "snap:env-2026-11-15",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到 Git 标签登记（commit=9f2c1a7b4e）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.1-experiment",
+      "resolved": true,
+      "section_key": "evaluation_protocol",
+      "target_key": "tag:v0.1-experiment",
+      "target_name": "v0.1-experiment"
+    },
+    {
+      "detail": "解析到 Git 标签登记（commit=9f2c1a7b4e）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.1-experiment",
+      "resolved": true,
+      "section_key": "reproduction_steps",
+      "target_key": "tag:v0.1-experiment",
+      "target_name": "v0.1-experiment"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-15",
+      "resolved": true,
+      "section_key": "reproduction_steps",
+      "target_key": "snap:env-2026-11-15",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到环境快照登记（python=3.13.14）",
+      "kind": "snap",
+      "line_no": 3,
+      "ref_key": "snap:env-2026-11-15",
+      "resolved": true,
+      "section_key": "dependencies_and_env",
+      "target_key": "snap:env-2026-11-15",
+      "target_name": "3.13.14"
+    },
+    {
+      "detail": "解析到 Git 标签登记（commit=9f2c1a7b4e）",
+      "kind": "tag",
+      "line_no": 3,
+      "ref_key": "tag:v0.1-experiment",
+      "resolved": true,
+      "section_key": "dependencies_and_env",
+      "target_key": "tag:v0.1-experiment",
+      "target_name": "v0.1-experiment"
+    }
+  ],
+  "reproducibility": [
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "architecture"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "data"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "preprocessing"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "model_or_algorithm"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "training_and_params"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "evaluation_protocol"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "reproduction_steps"
+    },
+    {
+      "has_commands": true,
+      "has_parameters": true,
+      "has_source_refs": true,
+      "missing": [],
+      "passed": true,
+      "section_key": "dependencies_and_env"
+    }
+  ],
+  "section_numbering": {
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "issues": [],
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "passed": true
+  },
+  "slug": "implementation_chapter",
+  "spec_acceptance": "他人可按章节复现；引用 Git 标签与环境快照；不写结果数字",
+  "spec_duty": "写系统实现/方法章节",
+  "step": 55,
+  "term_resolutions": [
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "architecture",
+      "term": "架构"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "data",
+      "term": "数据血缘"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "preprocessing",
+      "term": "预处理"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "preprocessing",
+      "term": "参数赋值"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "model_or_algorithm",
+      "term": "模型或算法"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "model_or_algorithm",
+      "term": "评估协议"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "training_and_params",
+      "term": "参数赋值"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "evaluation_protocol",
+      "term": "评估协议"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "evaluation_protocol",
+      "term": "参数赋值"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "reproduction_steps",
+      "term": "复现命令"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "reproduction_steps",
+      "term": "版本指纹"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "dependencies_and_env",
+      "term": "环境快照"
+    },
+    {
+      "detail": "术语表已登记",
+      "line_no": 3,
+      "resolved": true,
+      "section_key": "dependencies_and_env",
+      "term": "版本指纹"
+    }
+  ],
+  "terminology": {
+    "defined_terms": [
+      "git标签",
+      "依赖与环境",
+      "参数赋值",
+      "复现命令",
+      "复现步骤",
+      "实现章节",
+      "数据",
+      "数据血缘",
+      "架构",
+      "模型或算法",
+      "版本指纹",
+      "环境快照",
+      "结论型数字",
+      "训练与参数",
+      "评估协议",
+      "预处理"
+    ],
+    "issues": [],
+    "passed": true,
+    "term_count": 16,
+    "unresolved_term_refs": []
+  },
+  "version_fingerprint": {
+    "algorithm": "sha256 + fnv1a64 over canonicalized chapter/params/registries",
+    "canonical_chars": 5381,
+    "fnv1a64": "3739a5101ab63164",
+    "section_fingerprints": {
+      "architecture": "627986beb99fc8e3",
+      "data": "d48e1f6b54cdc58d",
+      "dependencies_and_env": "001865a9290c30b2",
+      "evaluation_protocol": "5aabd0c2c4710367",
+      "model_or_algorithm": "49e2a3edbd5239e8",
+      "preprocessing": "d7fbdbdd5748d872",
+      "reproduction_steps": "15231e11d61d8d0d",
+      "training_and_params": "4f5476720cec449f"
+    },
+    "sha256": "cf527130d17b98e86d4175e954e88e25792d5c7f19ae55d9baefad4fff8e8311"
+  }
+}

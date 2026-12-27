@@ -1,0 +1,3606 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "condition_design",
+      "expected": "condition_design",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "028_conditions.json",
+      "expected": "028_conditions.json",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_mentions_control",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_mentions_confounder",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "condition_types_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "baseline",
+        "negative_control"
+      ],
+      "expected": [
+        "baseline",
+        "negative_control"
+      ],
+      "name": "control_anchor_types",
+      "passed": true
+    },
+    {
+      "actual": 16654208175385433931,
+      "expected": 16654208175385433931,
+      "name": "stable_hash_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stable_hash_distinct",
+      "passed": true
+    },
+    {
+      "actual": 14197819405845051168,
+      "expected": 14197819405845051168,
+      "name": "derive_seed_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "derive_seed_distinct",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": "a&amp;b&lt;c&gt;d&quot;e&apos;f",
+      "expected": "a&amp;b&lt;c&gt;d&quot;e&apos;f",
+      "name": "xml_escape_all",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_condition_id_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_condition_id_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_factor_name_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_factor_name_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_level_value_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_level_value_bad",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2026",
+      "expected": "hello-world-2026",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": "a=1|b=2",
+      "expected": "a=1|b=2",
+      "name": "combination_key_sorted",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "enumerate_combinations_8",
+      "passed": true
+    },
+    {
+      "actual": {
+        "prompt_style": "plain",
+        "retrieval": "off",
+        "verification": "none"
+      },
+      "expected": {
+        "prompt_style": "plain",
+        "retrieval": "off",
+        "verification": "none"
+      },
+      "name": "enumerate_first_combo",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedupe_unique_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedupe_removed_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "name": "differing_single",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "name": "differing_multi",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "hamming_one",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "hamming_two",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 4,
+        "b": 3,
+        "c": 3
+      },
+      "expected": {
+        "a": 4,
+        "b": 3,
+        "c": 3
+      },
+      "name": "allocate_quotas_known",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "allocate_quotas_conservation",
+      "passed": true
+    },
+    {
+      "actual": {
+        "B1": 41,
+        "B2": 41,
+        "B3": 41
+      },
+      "expected": {
+        "B1": 41,
+        "B2": 41,
+        "B3": 41
+      },
+      "name": "allocate_quotas_123_uniform",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "chi_square_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "chi_square_zero",
+      "passed": true
+    },
+    {
+      "actual": 41,
+      "expected": 41,
+      "name": "permuted_block_length",
+      "passed": true
+    },
+    {
+      "actual": 41,
+      "expected": 41,
+      "name": "permuted_block_conservation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "control_coverage_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "control_coverage_all_five",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "control_coverage_fail",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_all_bound",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bind_no_issues",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_missing_notes_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_unbound_detected",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "pairwise_pair_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pairwise_comparable_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pairwise_comparable_single_factor",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "graph_nodes_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "graph_edges_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "graph_has_control_anchor",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "allocation_records_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "conservation_sum",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "per_condition_sum",
+      "passed": true
+    },
+    {
+      "actual": "9a1eb607835f9471",
+      "expected": "9a1eb607835f9471",
+      "name": "fingerprint_repeat_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "allocation_sequence_repeat_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "allocation_different_seed_differs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "balance_chi_square_nonneg",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "balance_within_tolerance",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "balance_block_size_known",
+      "passed": true
+    },
+    {
+      "actual": [
+        41,
+        41,
+        41
+      ],
+      "expected": [
+        41,
+        41,
+        41
+      ],
+      "name": "stratum_sizes_uniform",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "enumerate_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quota_negative_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bad_top_payload_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_condition_id_raises",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "main_payload_condition_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "main_payload_control_present",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "condition_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "allocation_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "pairwise_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "graph_dot_structure",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "graph_svg_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "graph_svg_svg_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "graph_svg_close",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "graph_svg_rect_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "graph_svg_line_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_conditions",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validation_no_error_issues",
+      "passed": true
+    },
+    {
+      "actual": {
+        "levels": [
+          "plain",
+          "structured"
+        ],
+        "name": "prompt_style",
+        "role": "independent"
+      },
+      "expected": {
+        "levels": [
+          "plain",
+          "structured"
+        ],
+        "name": "prompt_style",
+        "role": "independent"
+      },
+      "name": "roundtrip_factor",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confounder_id": "CF01",
+        "control_action": "权重哈希锁定",
+        "reason": "固定同一模型权重，使模型版本不随条件变化"
+      },
+      "expected": {
+        "confounder_id": "CF01",
+        "control_action": "权重哈希锁定",
+        "reason": "固定同一模型权重，使模型版本不随条件变化"
+      },
+      "name": "roundtrip_confounder_note",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confounder_id": "CF01",
+        "control_strategy": "固定同一模型权重",
+        "name": "model_version",
+        "source": "INPUT_DECLARED"
+      },
+      "expected": {
+        "confounder_id": "CF01",
+        "control_strategy": "固定同一模型权重",
+        "name": "model_version",
+        "source": "INPUT_DECLARED"
+      },
+      "name": "roundtrip_confounder_declaration",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allocated": 24,
+        "condition_id": "C01",
+        "confounder_notes": [
+          {
+            "confounder_id": "CF01",
+            "control_action": "权重哈希锁定",
+            "reason": "固定同一模型权重，使模型版本不随条件变化"
+          },
+          {
+            "confounder_id": "CF02",
+            "control_action": "统一截断策略",
+            "reason": "统一输入截断长度，消除长度差异带来的偏移"
+          }
+        ],
+        "factor_levels": {
+          "prompt_style": "plain",
+          "retrieval": "off",
+          "verification": "none"
+        },
+        "name": "no_signal_negative",
+        "purpose": "提供无任何处理信号的阴性参照，界定测量下限",
+        "rationale": "该组合不启用待测机制，用作判断背景响应幅度的参照",
+        "type": "negative_control"
+      },
+      "expected": {
+        "allocated": 24,
+        "condition_id": "C01",
+        "confounder_notes": [
+          {
+            "confounder_id": "CF01",
+            "control_action": "权重哈希锁定",
+            "reason": "固定同一模型权重，使模型版本不随条件变化"
+          },
+          {
+            "confounder_id": "CF02",
+            "control_action": "统一截断策略",
+            "reason": "统一输入截断长度，消除长度差异带来的偏移"
+          }
+        ],
+        "factor_levels": {
+          "prompt_style": "plain",
+          "retrieval": "off",
+          "verification": "none"
+        },
+        "name": "no_signal_negative",
+        "purpose": "提供无任何处理信号的阴性参照，界定测量下限",
+        "rationale": "该组合不启用待测机制，用作判断背景响应幅度的参照",
+        "type": "negative_control"
+      },
+      "name": "roundtrip_condition",
+      "passed": true
+    },
+    {
+      "actual": {
+        "comparable": true,
+        "condition_a": "C01",
+        "condition_b": "C02",
+        "differing_count": 1,
+        "differing_factors": [
+          "prompt_style"
+        ],
+        "relation": "control_anchor"
+      },
+      "expected": {
+        "comparable": true,
+        "condition_a": "C01",
+        "condition_b": "C02",
+        "differing_count": 1,
+        "differing_factors": [
+          "prompt_style"
+        ],
+        "relation": "control_anchor"
+      },
+      "name": "roundtrip_pairwise",
+      "passed": true
+    },
+    {
+      "actual": {
+        "block_index": 0,
+        "condition_id": "C02",
+        "draw_index": 0,
+        "stratum": "batch=B1",
+        "unit_id": "U0001"
+      },
+      "expected": {
+        "block_index": 0,
+        "condition_id": "C02",
+        "draw_index": 0,
+        "stratum": "batch=B1",
+        "unit_id": "U0001"
+      },
+      "name": "roundtrip_allocation_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allowed_deviation": 3.69,
+        "block_size": 10,
+        "chi_square": 0.13008130081300812,
+        "coefficient_of_variation": 0.03252032520325203,
+        "expected_per_condition": {
+          "C01": 24.6,
+          "C02": 24.6,
+          "C03": 24.6,
+          "C04": 24.6,
+          "C05": 24.6
+        },
+        "max_abs_deviation": 1.3999999999999986,
+        "max_stratum_deviation": 0.8000000000000007,
+        "per_condition": {
+          "C01": 24,
+          "C02": 24,
+          "C03": 25,
+          "C04": 26,
+          "C05": 24
+        },
+        "stratum_count": 3,
+        "tolerance_ratio": 0.15,
+        "total_units": 123,
+        "within_tolerance": true
+      },
+      "expected": {
+        "allowed_deviation": 3.69,
+        "block_size": 10,
+        "chi_square": 0.13008130081300812,
+        "coefficient_of_variation": 0.03252032520325203,
+        "expected_per_condition": {
+          "C01": 24.6,
+          "C02": 24.6,
+          "C03": 24.6,
+          "C04": 24.6,
+          "C05": 24.6
+        },
+        "max_abs_deviation": 1.3999999999999986,
+        "max_stratum_deviation": 0.8000000000000007,
+        "per_condition": {
+          "C01": 24,
+          "C02": 24,
+          "C03": 25,
+          "C04": 26,
+          "C05": 24
+        },
+        "stratum_count": 3,
+        "tolerance_ratio": 0.15,
+        "total_units": 123,
+        "within_tolerance": true
+      },
+      "name": "roundtrip_balance_metrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "edges": [
+          {
+            "factor": "prompt_style",
+            "from": "C01",
+            "kind": "control_anchor",
+            "to": "C02"
+          },
+          {
+            "factor": "retrieval",
+            "from": "C02",
+            "kind": "control_anchor",
+            "to": "C03"
+          },
+          {
+            "factor": "verification",
+            "from": "C03",
+            "kind": "single_factor",
+            "to": "C04"
+          },
+          {
+            "factor": "prompt_style",
+            "from": "C04",
+            "kind": "single_factor",
+            "to": "C05"
+          }
+        ],
+        "nodes": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05"
+        ]
+      },
+      "expected": {
+        "edges": [
+          {
+            "factor": "prompt_style",
+            "from": "C01",
+            "kind": "control_anchor",
+            "to": "C02"
+          },
+          {
+            "factor": "retrieval",
+            "from": "C02",
+            "kind": "control_anchor",
+            "to": "C03"
+          },
+          {
+            "factor": "verification",
+            "from": "C03",
+            "kind": "single_factor",
+            "to": "C04"
+          },
+          {
+            "factor": "prompt_style",
+            "from": "C04",
+            "kind": "single_factor",
+            "to": "C05"
+          }
+        ],
+        "nodes": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05"
+        ]
+      },
+      "name": "roundtrip_condition_graph",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allocation": [
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 0,
+            "stratum": "batch=B1",
+            "unit_id": "U0001"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 1,
+            "stratum": "batch=B1",
+            "unit_id": "U0002"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 2,
+            "stratum": "batch=B1",
+            "unit_id": "U0003"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 3,
+            "stratum": "batch=B1",
+            "unit_id": "U0004"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 4,
+            "stratum": "batch=B1",
+            "unit_id": "U0005"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 5,
+            "stratum": "batch=B1",
+            "unit_id": "U0006"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 6,
+            "stratum": "batch=B1",
+            "unit_id": "U0007"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 7,
+            "stratum": "batch=B1",
+            "unit_id": "U0008"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 8,
+            "stratum": "batch=B1",
+            "unit_id": "U0009"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 9,
+            "stratum": "batch=B1",
+            "unit_id": "U0010"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 10,
+            "stratum": "batch=B1",
+            "unit_id": "U0011"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 11,
+            "stratum": "batch=B1",
+            "unit_id": "U0012"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 12,
+            "stratum": "batch=B1",
+            "unit_id": "U0013"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 13,
+            "stratum": "batch=B1",
+            "unit_id": "U0014"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 14,
+            "stratum": "batch=B1",
+            "unit_id": "U0015"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 15,
+            "stratum": "batch=B1",
+            "unit_id": "U0016"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 16,
+            "stratum": "batch=B1",
+            "unit_id": "U0017"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 17,
+            "stratum": "batch=B1",
+            "unit_id": "U0018"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 18,
+            "stratum": "batch=B1",
+            "unit_id": "U0019"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 19,
+            "stratum": "batch=B1",
+            "unit_id": "U0020"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 20,
+            "stratum": "batch=B1",
+            "unit_id": "U0021"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 21,
+            "stratum": "batch=B1",
+            "unit_id": "U0022"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 22,
+            "stratum": "batch=B1",
+            "unit_id": "U0023"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 23,
+            "stratum": "batch=B1",
+            "unit_id": "U0024"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 24,
+            "stratum": "batch=B1",
+            "unit_id": "U0025"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 25,
+            "stratum": "batch=B1",
+            "unit_id": "U0026"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 26,
+            "stratum": "batch=B1",
+            "unit_id": "U0027"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 27,
+            "stratum": "batch=B1",
+            "unit_id": "U0028"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 28,
+            "stratum": "batch=B1",
+            "unit_id": "U0029"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 29,
+            "stratum": "batch=B1",
+            "unit_id": "U0030"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 30,
+            "stratum": "batch=B1",
+            "unit_id": "U0031"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 31,
+            "stratum": "batch=B1",
+            "unit_id": "U0032"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 32,
+            "stratum": "batch=B1",
+            "unit_id": "U0033"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 33,
+            "stratum": "batch=B1",
+            "unit_id": "U0034"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 34,
+            "stratum": "batch=B1",
+            "unit_id": "U0035"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 35,
+            "stratum": "batch=B1",
+            "unit_id": "U0036"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 36,
+            "stratum": "batch=B1",
+            "unit_id": "U0037"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 37,
+            "stratum": "batch=B1",
+            "unit_id": "U0038"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 38,
+            "stratum": "batch=B1",
+            "unit_id": "U0039"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 39,
+            "stratum": "batch=B1",
+            "unit_id": "U0040"
+          },
+          {
+            "block_index": 4,
+            "condition_id": "C03",
+            "draw_index": 40,
+            "stratum": "batch=B1",
+            "unit_id": "U0041"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 0,
+            "stratum": "batch=B2",
+            "unit_id": "U0042"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 1,
+            "stratum": "batch=B2",
+            "unit_id": "U0043"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 2,
+            "stratum": "batch=B2",
+            "unit_id": "U0044"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 3,
+            "stratum": "batch=B2",
+            "unit_id": "U0045"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 4,
+            "stratum": "batch=B2",
+            "unit_id": "U0046"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 5,
+            "stratum": "batch=B2",
+            "unit_id": "U0047"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 6,
+            "stratum": "batch=B2",
+            "unit_id": "U0048"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 7,
+            "stratum": "batch=B2",
+            "unit_id": "U0049"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 8,
+            "stratum": "batch=B2",
+            "unit_id": "U0050"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 9,
+            "stratum": "batch=B2",
+            "unit_id": "U0051"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 10,
+            "stratum": "batch=B2",
+            "unit_id": "U0052"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 11,
+            "stratum": "batch=B2",
+            "unit_id": "U0053"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 12,
+            "stratum": "batch=B2",
+            "unit_id": "U0054"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 13,
+            "stratum": "batch=B2",
+            "unit_id": "U0055"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 14,
+            "stratum": "batch=B2",
+            "unit_id": "U0056"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 15,
+            "stratum": "batch=B2",
+            "unit_id": "U0057"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 16,
+            "stratum": "batch=B2",
+            "unit_id": "U0058"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 17,
+            "stratum": "batch=B2",
+            "unit_id": "U0059"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 18,
+            "stratum": "batch=B2",
+            "unit_id": "U0060"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 19,
+            "stratum": "batch=B2",
+            "unit_id": "U0061"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 20,
+            "stratum": "batch=B2",
+            "unit_id": "U0062"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 21,
+            "stratum": "batch=B2",
+            "unit_id": "U0063"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 22,
+            "stratum": "batch=B2",
+            "unit_id": "U0064"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 23,
+            "stratum": "batch=B2",
+            "unit_id": "U0065"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 24,
+            "stratum": "batch=B2",
+            "unit_id": "U0066"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 25,
+            "stratum": "batch=B2",
+            "unit_id": "U0067"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 26,
+            "stratum": "batch=B2",
+            "unit_id": "U0068"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 27,
+            "stratum": "batch=B2",
+            "unit_id": "U0069"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 28,
+            "stratum": "batch=B2",
+            "unit_id": "U0070"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 29,
+            "stratum": "batch=B2",
+            "unit_id": "U0071"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 30,
+            "stratum": "batch=B2",
+            "unit_id": "U0072"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 31,
+            "stratum": "batch=B2",
+            "unit_id": "U0073"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 32,
+            "stratum": "batch=B2",
+            "unit_id": "U0074"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 33,
+            "stratum": "batch=B2",
+            "unit_id": "U0075"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 34,
+            "stratum": "batch=B2",
+            "unit_id": "U0076"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 35,
+            "stratum": "batch=B2",
+            "unit_id": "U0077"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 36,
+            "stratum": "batch=B2",
+            "unit_id": "U0078"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 37,
+            "stratum": "batch=B2",
+            "unit_id": "U0079"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 38,
+            "stratum": "batch=B2",
+            "unit_id": "U0080"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 39,
+            "stratum": "batch=B2",
+            "unit_id": "U0081"
+          },
+          {
+            "block_index": 4,
+            "condition_id": "C04",
+            "draw_index": 40,
+            "stratum": "batch=B2",
+            "unit_id": "U0082"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 0,
+            "stratum": "batch=B3",
+            "unit_id": "U0083"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 1,
+            "stratum": "batch=B3",
+            "unit_id": "U0084"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 2,
+            "stratum": "batch=B3",
+            "unit_id": "U0085"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 3,
+            "stratum": "batch=B3",
+            "unit_id": "U0086"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 4,
+            "stratum": "batch=B3",
+            "unit_id": "U0087"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 5,
+            "stratum": "batch=B3",
+            "unit_id": "U0088"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 6,
+            "stratum": "batch=B3",
+            "unit_id": "U0089"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 7,
+            "stratum": "batch=B3",
+            "unit_id": "U0090"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 8,
+            "stratum": "batch=B3",
+            "unit_id": "U0091"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 9,
+            "stratum": "batch=B3",
+            "unit_id": "U0092"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 10,
+            "stratum": "batch=B3",
+            "unit_id": "U0093"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 11,
+            "stratum": "batch=B3",
+            "unit_id": "U0094"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 12,
+            "stratum": "batch=B3",
+            "unit_id": "U0095"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 13,
+            "stratum": "batch=B3",
+            "unit_id": "U0096"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 14,
+            "stratum": "batch=B3",
+            "unit_id": "U0097"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 15,
+            "stratum": "batch=B3",
+            "unit_id": "U0098"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 16,
+            "stratum": "batch=B3",
+            "unit_id": "U0099"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 17,
+            "stratum": "batch=B3",
+            "unit_id": "U0100"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 18,
+            "stratum": "batch=B3",
+            "unit_id": "U0101"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 19,
+            "stratum": "batch=B3",
+            "unit_id": "U0102"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 20,
+            "stratum": "batch=B3",
+            "unit_id": "U0103"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 21,
+            "stratum": "batch=B3",
+            "unit_id": "U0104"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 22,
+            "stratum": "batch=B3",
+            "unit_id": "U0105"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 23,
+            "stratum": "batch=B3",
+            "unit_id": "U0106"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 24,
+            "stratum": "batch=B3",
+            "unit_id": "U0107"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 25,
+            "stratum": "batch=B3",
+            "unit_id": "U0108"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 26,
+            "stratum": "batch=B3",
+            "unit_id": "U0109"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 27,
+            "stratum": "batch=B3",
+            "unit_id": "U0110"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 28,
+            "stratum": "batch=B3",
+            "unit_id": "U0111"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 29,
+            "stratum": "batch=B3",
+            "unit_id": "U0112"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 30,
+            "stratum": "batch=B3",
+            "unit_id": "U0113"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 31,
+            "stratum": "batch=B3",
+            "unit_id": "U0114"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 32,
+            "stratum": "batch=B3",
+            "unit_id": "U0115"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 33,
+            "stratum": "batch=B3",
+            "unit_id": "U0116"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 34,
+            "stratum": "batch=B3",
+            "unit_id": "U0117"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 35,
+            "stratum": "batch=B3",
+            "unit_id": "U0118"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 36,
+            "stratum": "batch=B3",
+            "unit_id": "U0119"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 37,
+            "stratum": "batch=B3",
+            "unit_id": "U0120"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 38,
+            "stratum": "batch=B3",
+            "unit_id": "U0121"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 39,
+            "stratum": "batch=B3",
+            "unit_id": "U0122"
+          },
+          {
+            "block_index": 4,
+            "condition_id": "C04",
+            "draw_index": 40,
+            "stratum": "batch=B3",
+            "unit_id": "U0123"
+          }
+        ],
+        "allocation_fingerprint": "9a1eb607835f9471",
+        "allocation_spec": {
+          "block_repeats": 2,
+          "condition_ids": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05"
+          ],
+          "seed": 20261115,
+          "strata": [
+            "batch=B1",
+            "batch=B2",
+            "batch=B3"
+          ],
+          "stratum_sizes": {},
+          "total": 123,
+          "weights": {
+            "C01": 1,
+            "C02": 1,
+            "C03": 1,
+            "C04": 1,
+            "C05": 1
+          }
+        },
+        "balance": {
+          "allowed_deviation": 3.69,
+          "block_size": 10,
+          "chi_square": 0.13008130081300812,
+          "coefficient_of_variation": 0.03252032520325203,
+          "expected_per_condition": {
+            "C01": 24.6,
+            "C02": 24.6,
+            "C03": 24.6,
+            "C04": 24.6,
+            "C05": 24.6
+          },
+          "max_abs_deviation": 1.3999999999999986,
+          "max_stratum_deviation": 0.8000000000000007,
+          "per_condition": {
+            "C01": 24,
+            "C02": 24,
+            "C03": 25,
+            "C04": 26,
+            "C05": 24
+          },
+          "stratum_count": 3,
+          "tolerance_ratio": 0.15,
+          "total_units": 123,
+          "within_tolerance": true
+        },
+        "binding_report": {
+          "all_bound": true,
+          "binding_level": "BOUND_TO_INPUT_DECLARED_UPSTREAM_026_MISSING",
+          "declared_confounder_count": 4,
+          "declared_confounder_ids": [
+            "CF01",
+            "CF02",
+            "CF03",
+            "CF04"
+          ],
+          "min_notes_required": 1,
+          "min_reason_chars": 6,
+          "per_condition": {
+            "C01": {
+              "confounder_ids": [
+                "CF01",
+                "CF02"
+              ],
+              "note_count": 2
+            },
+            "C02": {
+              "confounder_ids": [
+                "CF01",
+                "CF03"
+              ],
+              "note_count": 2
+            },
+            "C03": {
+              "confounder_ids": [
+                "CF02",
+                "CF04"
+              ],
+              "note_count": 2
+            },
+            "C04": {
+              "confounder_ids": [
+                "CF01",
+                "CF03"
+              ],
+              "note_count": 2
+            },
+            "C05": {
+              "confounder_ids": [
+                "CF04",
+                "CF02"
+              ],
+              "note_count": 2
+            }
+          },
+          "unresolved_bindings": [],
+          "unresolved_count": 0,
+          "upstream_026_available": false
+        },
+        "block_repeats": 2,
+        "comparabilities": [
+          {
+            "comparable": true,
+            "condition_a": "C01",
+            "condition_b": "C02",
+            "differing_count": 1,
+            "differing_factors": [
+              "prompt_style"
+            ],
+            "relation": "control_anchor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C01",
+            "condition_b": "C03",
+            "differing_count": 2,
+            "differing_factors": [
+              "prompt_style",
+              "retrieval"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C01",
+            "condition_b": "C04",
+            "differing_count": 3,
+            "differing_factors": [
+              "prompt_style",
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C01",
+            "condition_b": "C05",
+            "differing_count": 2,
+            "differing_factors": [
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": true,
+            "condition_a": "C02",
+            "condition_b": "C03",
+            "differing_count": 1,
+            "differing_factors": [
+              "retrieval"
+            ],
+            "relation": "control_anchor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C02",
+            "condition_b": "C04",
+            "differing_count": 2,
+            "differing_factors": [
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C02",
+            "condition_b": "C05",
+            "differing_count": 3,
+            "differing_factors": [
+              "prompt_style",
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": true,
+            "condition_a": "C03",
+            "condition_b": "C04",
+            "differing_count": 1,
+            "differing_factors": [
+              "verification"
+            ],
+            "relation": "single_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C03",
+            "condition_b": "C05",
+            "differing_count": 2,
+            "differing_factors": [
+              "prompt_style",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": true,
+            "condition_a": "C04",
+            "condition_b": "C05",
+            "differing_count": 1,
+            "differing_factors": [
+              "prompt_style"
+            ],
+            "relation": "single_factor"
+          }
+        ],
+        "conditions": [
+          {
+            "allocated": 24,
+            "condition_id": "C01",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF01",
+                "control_action": "权重哈希锁定",
+                "reason": "固定同一模型权重，使模型版本不随条件变化"
+              },
+              {
+                "confounder_id": "CF02",
+                "control_action": "统一截断策略",
+                "reason": "统一输入截断长度，消除长度差异带来的偏移"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "plain",
+              "retrieval": "off",
+              "verification": "none"
+            },
+            "name": "no_signal_negative",
+            "purpose": "提供无任何处理信号的阴性参照，界定测量下限",
+            "rationale": "该组合不启用待测机制，用作判断背景响应幅度的参照",
+            "type": "negative_control"
+          },
+          {
+            "allocated": 24,
+            "condition_id": "C02",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF01",
+                "control_action": "权重哈希锁定",
+                "reason": "与阴性对照共用同一模型权重，锁定版本混杂"
+              },
+              {
+                "confounder_id": "CF03",
+                "control_action": "评分器实例固定",
+                "reason": "评分器保持同一实例并采用盲法，消除评分口径漂移"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "structured",
+              "retrieval": "off",
+              "verification": "none"
+            },
+            "name": "plain_prompt_baseline",
+            "purpose": "作为结构化提示但无检索无校验的基线对照",
+            "rationale": "仅相对阴性对照改变提示样式，用于隔离提示因子贡献",
+            "type": "baseline"
+          },
+          {
+            "allocated": 25,
+            "condition_id": "C03",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF02",
+                "control_action": "统一截断策略",
+                "reason": "输入长度统一截断，避免检索引入长度混杂"
+              },
+              {
+                "confounder_id": "CF04",
+                "control_action": "时延预算固定",
+                "reason": "推理时延预算统一，排除计算时间差异"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "structured",
+              "retrieval": "on",
+              "verification": "none"
+            },
+            "name": "retrieval_treatment",
+            "purpose": "启用检索的处理条件，检验检索因子的净效应",
+            "rationale": "仅相对基线打开检索，保持提示与校验不变以单一因子比较",
+            "type": "treatment"
+          },
+          {
+            "allocated": 26,
+            "condition_id": "C04",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF01",
+                "control_action": "权重哈希锁定",
+                "reason": "模型权重与处理条件一致，锁定版本混杂"
+              },
+              {
+                "confounder_id": "CF03",
+                "control_action": "评分器实例固定",
+                "reason": "评分器与盲法口径保持一致，避免评分漂移"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "structured",
+              "retrieval": "on",
+              "verification": "self_check"
+            },
+            "name": "verification_ablation",
+            "purpose": "在处理链上追加自校验环节，观察消融式增量",
+            "rationale": "仅相对处理条件改变校验因子，形成单一因子差异",
+            "type": "ablation"
+          },
+          {
+            "allocated": 24,
+            "condition_id": "C05",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF04",
+                "control_action": "时延预算固定",
+                "reason": "时延预算与其余条件一致，排除时间预算混杂"
+              },
+              {
+                "confounder_id": "CF02",
+                "control_action": "统一截断策略",
+                "reason": "统一截断长度，避免参考样本长度差异"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "plain",
+              "retrieval": "on",
+              "verification": "self_check"
+            },
+            "name": "human_reference_positive",
+            "purpose": "作为人工参考式的阳性对照，检验体系能否识别已知强信号",
+            "rationale": "与消融条件仅差提示因子，便于核验判定链路的有效性",
+            "type": "positive_control"
+          }
+        ],
+        "config": {
+          "balance_tolerance_ratio": 0.15,
+          "block_repeats": 2,
+          "framework_seed": 20261115,
+          "min_comparable_pairs": 1,
+          "min_confounder_notes": 1,
+          "min_reason_chars": 6
+        },
+        "confounder_declarations": [
+          {
+            "confounder_id": "CF01",
+            "control_strategy": "固定同一模型权重",
+            "name": "model_version",
+            "source": "INPUT_DECLARED"
+          },
+          {
+            "confounder_id": "CF02",
+            "control_strategy": "统一 token 截断上限",
+            "name": "input_length",
+            "source": "INPUT_DECLARED"
+          },
+          {
+            "confounder_id": "CF03",
+            "control_strategy": "同一评分器与盲法",
+            "name": "evaluator",
+            "source": "INPUT_DECLARED"
+          },
+          {
+            "confounder_id": "CF04",
+            "control_strategy": "统一推理时延预算",
+            "name": "time_budget",
+            "source": "INPUT_DECLARED"
+          }
+        ],
+        "conservation": {
+          "all_in_declared_conditions": true,
+          "observed_sum": 123,
+          "ok": true,
+          "per_condition": {
+            "C01": 24,
+            "C02": 24,
+            "C03": 25,
+            "C04": 26,
+            "C05": 24
+          },
+          "records_count": 123,
+          "total_sample_size": 123
+        },
+        "control_coverage": {
+          "all_five_types": true,
+          "control_count": 2,
+          "control_ids": [
+            "C01",
+            "C02"
+          ],
+          "has_baseline": true,
+          "has_negative_control": true,
+          "has_negative_or_baseline": true,
+          "has_positive_control": true,
+          "ok": true,
+          "types_present": [
+            "ablation",
+            "baseline",
+            "negative_control",
+            "positive_control",
+            "treatment"
+          ]
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "factor_space": {
+          "adopted_conditions": 5,
+          "adopted_in_space": 5,
+          "adopted_unique_keys": 5,
+          "coverage": 0.625,
+          "duplicate_condition_keys": 0,
+          "duplicate_removed": 0,
+          "enumerated_raw": 8,
+          "removed_keys": [],
+          "space_keys": [
+            "prompt_style=plain|retrieval=off|verification=none",
+            "prompt_style=plain|retrieval=off|verification=self_check",
+            "prompt_style=plain|retrieval=on|verification=none",
+            "prompt_style=plain|retrieval=on|verification=self_check",
+            "prompt_style=structured|retrieval=off|verification=none",
+            "prompt_style=structured|retrieval=off|verification=self_check",
+            "prompt_style=structured|retrieval=on|verification=none",
+            "prompt_style=structured|retrieval=on|verification=self_check"
+          ],
+          "total_combinations": 8
+        },
+        "factors": [
+          {
+            "levels": [
+              "plain",
+              "structured"
+            ],
+            "name": "prompt_style",
+            "role": "independent"
+          },
+          {
+            "levels": [
+              "off",
+              "on"
+            ],
+            "name": "retrieval",
+            "role": "independent"
+          },
+          {
+            "levels": [
+              "none",
+              "self_check"
+            ],
+            "name": "verification",
+            "role": "independent"
+          }
+        ],
+        "graph": {
+          "edges": [
+            {
+              "factor": "prompt_style",
+              "from": "C01",
+              "kind": "control_anchor",
+              "to": "C02"
+            },
+            {
+              "factor": "retrieval",
+              "from": "C02",
+              "kind": "control_anchor",
+              "to": "C03"
+            },
+            {
+              "factor": "verification",
+              "from": "C03",
+              "kind": "single_factor",
+              "to": "C04"
+            },
+            {
+              "factor": "prompt_style",
+              "from": "C04",
+              "kind": "single_factor",
+              "to": "C05"
+            }
+          ],
+          "nodes": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05"
+          ]
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "pairwise_summary": {
+          "comparable_count": 4,
+          "control_anchor_edges": 2,
+          "min_comparable_pairs": 1,
+          "non_comparable_count": 6,
+          "pair_count": 10,
+          "single_factor_edges": 2
+        },
+        "project_title": "condition design self-test probe",
+        "schema_issues": [
+          {
+            "level": "info",
+            "message": "026 混杂变量上游缺失，已如实标记为本地声明绑定",
+            "path": "upstream_026"
+          }
+        ],
+        "seed": 20261115,
+        "stratum_labels": [
+          "batch=B1",
+          "batch=B2",
+          "batch=B3"
+        ],
+        "stratum_sizes": {
+          "batch=B1": 41,
+          "batch=B2": 41,
+          "batch=B3": 41
+        },
+        "total_sample_size": 123,
+        "upstream_status": {
+          "confounder_source": "",
+          "detail": "",
+          "upstream_026": "absent",
+          "upstream_027": "absent"
+        },
+        "weights": {
+          "C01": 1,
+          "C02": 1,
+          "C03": 1,
+          "C04": 1,
+          "C05": 1
+        }
+      },
+      "expected": {
+        "allocation": [
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 0,
+            "stratum": "batch=B1",
+            "unit_id": "U0001"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 1,
+            "stratum": "batch=B1",
+            "unit_id": "U0002"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 2,
+            "stratum": "batch=B1",
+            "unit_id": "U0003"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 3,
+            "stratum": "batch=B1",
+            "unit_id": "U0004"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 4,
+            "stratum": "batch=B1",
+            "unit_id": "U0005"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 5,
+            "stratum": "batch=B1",
+            "unit_id": "U0006"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 6,
+            "stratum": "batch=B1",
+            "unit_id": "U0007"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 7,
+            "stratum": "batch=B1",
+            "unit_id": "U0008"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 8,
+            "stratum": "batch=B1",
+            "unit_id": "U0009"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 9,
+            "stratum": "batch=B1",
+            "unit_id": "U0010"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 10,
+            "stratum": "batch=B1",
+            "unit_id": "U0011"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 11,
+            "stratum": "batch=B1",
+            "unit_id": "U0012"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 12,
+            "stratum": "batch=B1",
+            "unit_id": "U0013"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 13,
+            "stratum": "batch=B1",
+            "unit_id": "U0014"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 14,
+            "stratum": "batch=B1",
+            "unit_id": "U0015"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 15,
+            "stratum": "batch=B1",
+            "unit_id": "U0016"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 16,
+            "stratum": "batch=B1",
+            "unit_id": "U0017"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 17,
+            "stratum": "batch=B1",
+            "unit_id": "U0018"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 18,
+            "stratum": "batch=B1",
+            "unit_id": "U0019"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 19,
+            "stratum": "batch=B1",
+            "unit_id": "U0020"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 20,
+            "stratum": "batch=B1",
+            "unit_id": "U0021"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 21,
+            "stratum": "batch=B1",
+            "unit_id": "U0022"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 22,
+            "stratum": "batch=B1",
+            "unit_id": "U0023"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 23,
+            "stratum": "batch=B1",
+            "unit_id": "U0024"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 24,
+            "stratum": "batch=B1",
+            "unit_id": "U0025"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 25,
+            "stratum": "batch=B1",
+            "unit_id": "U0026"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 26,
+            "stratum": "batch=B1",
+            "unit_id": "U0027"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 27,
+            "stratum": "batch=B1",
+            "unit_id": "U0028"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 28,
+            "stratum": "batch=B1",
+            "unit_id": "U0029"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 29,
+            "stratum": "batch=B1",
+            "unit_id": "U0030"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 30,
+            "stratum": "batch=B1",
+            "unit_id": "U0031"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 31,
+            "stratum": "batch=B1",
+            "unit_id": "U0032"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 32,
+            "stratum": "batch=B1",
+            "unit_id": "U0033"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 33,
+            "stratum": "batch=B1",
+            "unit_id": "U0034"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 34,
+            "stratum": "batch=B1",
+            "unit_id": "U0035"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 35,
+            "stratum": "batch=B1",
+            "unit_id": "U0036"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 36,
+            "stratum": "batch=B1",
+            "unit_id": "U0037"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 37,
+            "stratum": "batch=B1",
+            "unit_id": "U0038"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 38,
+            "stratum": "batch=B1",
+            "unit_id": "U0039"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 39,
+            "stratum": "batch=B1",
+            "unit_id": "U0040"
+          },
+          {
+            "block_index": 4,
+            "condition_id": "C03",
+            "draw_index": 40,
+            "stratum": "batch=B1",
+            "unit_id": "U0041"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 0,
+            "stratum": "batch=B2",
+            "unit_id": "U0042"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 1,
+            "stratum": "batch=B2",
+            "unit_id": "U0043"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 2,
+            "stratum": "batch=B2",
+            "unit_id": "U0044"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 3,
+            "stratum": "batch=B2",
+            "unit_id": "U0045"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 4,
+            "stratum": "batch=B2",
+            "unit_id": "U0046"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 5,
+            "stratum": "batch=B2",
+            "unit_id": "U0047"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 6,
+            "stratum": "batch=B2",
+            "unit_id": "U0048"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 7,
+            "stratum": "batch=B2",
+            "unit_id": "U0049"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 8,
+            "stratum": "batch=B2",
+            "unit_id": "U0050"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 9,
+            "stratum": "batch=B2",
+            "unit_id": "U0051"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 10,
+            "stratum": "batch=B2",
+            "unit_id": "U0052"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 11,
+            "stratum": "batch=B2",
+            "unit_id": "U0053"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 12,
+            "stratum": "batch=B2",
+            "unit_id": "U0054"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 13,
+            "stratum": "batch=B2",
+            "unit_id": "U0055"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 14,
+            "stratum": "batch=B2",
+            "unit_id": "U0056"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 15,
+            "stratum": "batch=B2",
+            "unit_id": "U0057"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 16,
+            "stratum": "batch=B2",
+            "unit_id": "U0058"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 17,
+            "stratum": "batch=B2",
+            "unit_id": "U0059"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 18,
+            "stratum": "batch=B2",
+            "unit_id": "U0060"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 19,
+            "stratum": "batch=B2",
+            "unit_id": "U0061"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 20,
+            "stratum": "batch=B2",
+            "unit_id": "U0062"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 21,
+            "stratum": "batch=B2",
+            "unit_id": "U0063"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 22,
+            "stratum": "batch=B2",
+            "unit_id": "U0064"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 23,
+            "stratum": "batch=B2",
+            "unit_id": "U0065"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 24,
+            "stratum": "batch=B2",
+            "unit_id": "U0066"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 25,
+            "stratum": "batch=B2",
+            "unit_id": "U0067"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 26,
+            "stratum": "batch=B2",
+            "unit_id": "U0068"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 27,
+            "stratum": "batch=B2",
+            "unit_id": "U0069"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 28,
+            "stratum": "batch=B2",
+            "unit_id": "U0070"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 29,
+            "stratum": "batch=B2",
+            "unit_id": "U0071"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 30,
+            "stratum": "batch=B2",
+            "unit_id": "U0072"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 31,
+            "stratum": "batch=B2",
+            "unit_id": "U0073"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 32,
+            "stratum": "batch=B2",
+            "unit_id": "U0074"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 33,
+            "stratum": "batch=B2",
+            "unit_id": "U0075"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 34,
+            "stratum": "batch=B2",
+            "unit_id": "U0076"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 35,
+            "stratum": "batch=B2",
+            "unit_id": "U0077"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 36,
+            "stratum": "batch=B2",
+            "unit_id": "U0078"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 37,
+            "stratum": "batch=B2",
+            "unit_id": "U0079"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 38,
+            "stratum": "batch=B2",
+            "unit_id": "U0080"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 39,
+            "stratum": "batch=B2",
+            "unit_id": "U0081"
+          },
+          {
+            "block_index": 4,
+            "condition_id": "C04",
+            "draw_index": 40,
+            "stratum": "batch=B2",
+            "unit_id": "U0082"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 0,
+            "stratum": "batch=B3",
+            "unit_id": "U0083"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 1,
+            "stratum": "batch=B3",
+            "unit_id": "U0084"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 2,
+            "stratum": "batch=B3",
+            "unit_id": "U0085"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C01",
+            "draw_index": 3,
+            "stratum": "batch=B3",
+            "unit_id": "U0086"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 4,
+            "stratum": "batch=B3",
+            "unit_id": "U0087"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C03",
+            "draw_index": 5,
+            "stratum": "batch=B3",
+            "unit_id": "U0088"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 6,
+            "stratum": "batch=B3",
+            "unit_id": "U0089"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C04",
+            "draw_index": 7,
+            "stratum": "batch=B3",
+            "unit_id": "U0090"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C02",
+            "draw_index": 8,
+            "stratum": "batch=B3",
+            "unit_id": "U0091"
+          },
+          {
+            "block_index": 0,
+            "condition_id": "C05",
+            "draw_index": 9,
+            "stratum": "batch=B3",
+            "unit_id": "U0092"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 10,
+            "stratum": "batch=B3",
+            "unit_id": "U0093"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 11,
+            "stratum": "batch=B3",
+            "unit_id": "U0094"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 12,
+            "stratum": "batch=B3",
+            "unit_id": "U0095"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C03",
+            "draw_index": 13,
+            "stratum": "batch=B3",
+            "unit_id": "U0096"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 14,
+            "stratum": "batch=B3",
+            "unit_id": "U0097"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C01",
+            "draw_index": 15,
+            "stratum": "batch=B3",
+            "unit_id": "U0098"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 16,
+            "stratum": "batch=B3",
+            "unit_id": "U0099"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C04",
+            "draw_index": 17,
+            "stratum": "batch=B3",
+            "unit_id": "U0100"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C05",
+            "draw_index": 18,
+            "stratum": "batch=B3",
+            "unit_id": "U0101"
+          },
+          {
+            "block_index": 1,
+            "condition_id": "C02",
+            "draw_index": 19,
+            "stratum": "batch=B3",
+            "unit_id": "U0102"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 20,
+            "stratum": "batch=B3",
+            "unit_id": "U0103"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 21,
+            "stratum": "batch=B3",
+            "unit_id": "U0104"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 22,
+            "stratum": "batch=B3",
+            "unit_id": "U0105"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 23,
+            "stratum": "batch=B3",
+            "unit_id": "U0106"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 24,
+            "stratum": "batch=B3",
+            "unit_id": "U0107"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C05",
+            "draw_index": 25,
+            "stratum": "batch=B3",
+            "unit_id": "U0108"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C01",
+            "draw_index": 26,
+            "stratum": "batch=B3",
+            "unit_id": "U0109"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C03",
+            "draw_index": 27,
+            "stratum": "batch=B3",
+            "unit_id": "U0110"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C02",
+            "draw_index": 28,
+            "stratum": "batch=B3",
+            "unit_id": "U0111"
+          },
+          {
+            "block_index": 2,
+            "condition_id": "C04",
+            "draw_index": 29,
+            "stratum": "batch=B3",
+            "unit_id": "U0112"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 30,
+            "stratum": "batch=B3",
+            "unit_id": "U0113"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 31,
+            "stratum": "batch=B3",
+            "unit_id": "U0114"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 32,
+            "stratum": "batch=B3",
+            "unit_id": "U0115"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C04",
+            "draw_index": 33,
+            "stratum": "batch=B3",
+            "unit_id": "U0116"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 34,
+            "stratum": "batch=B3",
+            "unit_id": "U0117"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 35,
+            "stratum": "batch=B3",
+            "unit_id": "U0118"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C05",
+            "draw_index": 36,
+            "stratum": "batch=B3",
+            "unit_id": "U0119"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C02",
+            "draw_index": 37,
+            "stratum": "batch=B3",
+            "unit_id": "U0120"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C03",
+            "draw_index": 38,
+            "stratum": "batch=B3",
+            "unit_id": "U0121"
+          },
+          {
+            "block_index": 3,
+            "condition_id": "C01",
+            "draw_index": 39,
+            "stratum": "batch=B3",
+            "unit_id": "U0122"
+          },
+          {
+            "block_index": 4,
+            "condition_id": "C04",
+            "draw_index": 40,
+            "stratum": "batch=B3",
+            "unit_id": "U0123"
+          }
+        ],
+        "allocation_fingerprint": "9a1eb607835f9471",
+        "allocation_spec": {
+          "block_repeats": 2,
+          "condition_ids": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05"
+          ],
+          "seed": 20261115,
+          "strata": [
+            "batch=B1",
+            "batch=B2",
+            "batch=B3"
+          ],
+          "stratum_sizes": {},
+          "total": 123,
+          "weights": {
+            "C01": 1,
+            "C02": 1,
+            "C03": 1,
+            "C04": 1,
+            "C05": 1
+          }
+        },
+        "balance": {
+          "allowed_deviation": 3.69,
+          "block_size": 10,
+          "chi_square": 0.13008130081300812,
+          "coefficient_of_variation": 0.03252032520325203,
+          "expected_per_condition": {
+            "C01": 24.6,
+            "C02": 24.6,
+            "C03": 24.6,
+            "C04": 24.6,
+            "C05": 24.6
+          },
+          "max_abs_deviation": 1.3999999999999986,
+          "max_stratum_deviation": 0.8000000000000007,
+          "per_condition": {
+            "C01": 24,
+            "C02": 24,
+            "C03": 25,
+            "C04": 26,
+            "C05": 24
+          },
+          "stratum_count": 3,
+          "tolerance_ratio": 0.15,
+          "total_units": 123,
+          "within_tolerance": true
+        },
+        "binding_report": {
+          "all_bound": true,
+          "binding_level": "BOUND_TO_INPUT_DECLARED_UPSTREAM_026_MISSING",
+          "declared_confounder_count": 4,
+          "declared_confounder_ids": [
+            "CF01",
+            "CF02",
+            "CF03",
+            "CF04"
+          ],
+          "min_notes_required": 1,
+          "min_reason_chars": 6,
+          "per_condition": {
+            "C01": {
+              "confounder_ids": [
+                "CF01",
+                "CF02"
+              ],
+              "note_count": 2
+            },
+            "C02": {
+              "confounder_ids": [
+                "CF01",
+                "CF03"
+              ],
+              "note_count": 2
+            },
+            "C03": {
+              "confounder_ids": [
+                "CF02",
+                "CF04"
+              ],
+              "note_count": 2
+            },
+            "C04": {
+              "confounder_ids": [
+                "CF01",
+                "CF03"
+              ],
+              "note_count": 2
+            },
+            "C05": {
+              "confounder_ids": [
+                "CF04",
+                "CF02"
+              ],
+              "note_count": 2
+            }
+          },
+          "unresolved_bindings": [],
+          "unresolved_count": 0,
+          "upstream_026_available": false
+        },
+        "block_repeats": 2,
+        "comparabilities": [
+          {
+            "comparable": true,
+            "condition_a": "C01",
+            "condition_b": "C02",
+            "differing_count": 1,
+            "differing_factors": [
+              "prompt_style"
+            ],
+            "relation": "control_anchor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C01",
+            "condition_b": "C03",
+            "differing_count": 2,
+            "differing_factors": [
+              "prompt_style",
+              "retrieval"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C01",
+            "condition_b": "C04",
+            "differing_count": 3,
+            "differing_factors": [
+              "prompt_style",
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C01",
+            "condition_b": "C05",
+            "differing_count": 2,
+            "differing_factors": [
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": true,
+            "condition_a": "C02",
+            "condition_b": "C03",
+            "differing_count": 1,
+            "differing_factors": [
+              "retrieval"
+            ],
+            "relation": "control_anchor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C02",
+            "condition_b": "C04",
+            "differing_count": 2,
+            "differing_factors": [
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C02",
+            "condition_b": "C05",
+            "differing_count": 3,
+            "differing_factors": [
+              "prompt_style",
+              "retrieval",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": true,
+            "condition_a": "C03",
+            "condition_b": "C04",
+            "differing_count": 1,
+            "differing_factors": [
+              "verification"
+            ],
+            "relation": "single_factor"
+          },
+          {
+            "comparable": false,
+            "condition_a": "C03",
+            "condition_b": "C05",
+            "differing_count": 2,
+            "differing_factors": [
+              "prompt_style",
+              "verification"
+            ],
+            "relation": "multi_factor"
+          },
+          {
+            "comparable": true,
+            "condition_a": "C04",
+            "condition_b": "C05",
+            "differing_count": 1,
+            "differing_factors": [
+              "prompt_style"
+            ],
+            "relation": "single_factor"
+          }
+        ],
+        "conditions": [
+          {
+            "allocated": 24,
+            "condition_id": "C01",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF01",
+                "control_action": "权重哈希锁定",
+                "reason": "固定同一模型权重，使模型版本不随条件变化"
+              },
+              {
+                "confounder_id": "CF02",
+                "control_action": "统一截断策略",
+                "reason": "统一输入截断长度，消除长度差异带来的偏移"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "plain",
+              "retrieval": "off",
+              "verification": "none"
+            },
+            "name": "no_signal_negative",
+            "purpose": "提供无任何处理信号的阴性参照，界定测量下限",
+            "rationale": "该组合不启用待测机制，用作判断背景响应幅度的参照",
+            "type": "negative_control"
+          },
+          {
+            "allocated": 24,
+            "condition_id": "C02",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF01",
+                "control_action": "权重哈希锁定",
+                "reason": "与阴性对照共用同一模型权重，锁定版本混杂"
+              },
+              {
+                "confounder_id": "CF03",
+                "control_action": "评分器实例固定",
+                "reason": "评分器保持同一实例并采用盲法，消除评分口径漂移"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "structured",
+              "retrieval": "off",
+              "verification": "none"
+            },
+            "name": "plain_prompt_baseline",
+            "purpose": "作为结构化提示但无检索无校验的基线对照",
+            "rationale": "仅相对阴性对照改变提示样式，用于隔离提示因子贡献",
+            "type": "baseline"
+          },
+          {
+            "allocated": 25,
+            "condition_id": "C03",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF02",
+                "control_action": "统一截断策略",
+                "reason": "输入长度统一截断，避免检索引入长度混杂"
+              },
+              {
+                "confounder_id": "CF04",
+                "control_action": "时延预算固定",
+                "reason": "推理时延预算统一，排除计算时间差异"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "structured",
+              "retrieval": "on",
+              "verification": "none"
+            },
+            "name": "retrieval_treatment",
+            "purpose": "启用检索的处理条件，检验检索因子的净效应",
+            "rationale": "仅相对基线打开检索，保持提示与校验不变以单一因子比较",
+            "type": "treatment"
+          },
+          {
+            "allocated": 26,
+            "condition_id": "C04",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF01",
+                "control_action": "权重哈希锁定",
+                "reason": "模型权重与处理条件一致，锁定版本混杂"
+              },
+              {
+                "confounder_id": "CF03",
+                "control_action": "评分器实例固定",
+                "reason": "评分器与盲法口径保持一致，避免评分漂移"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "structured",
+              "retrieval": "on",
+              "verification": "self_check"
+            },
+            "name": "verification_ablation",
+            "purpose": "在处理链上追加自校验环节，观察消融式增量",
+            "rationale": "仅相对处理条件改变校验因子，形成单一因子差异",
+            "type": "ablation"
+          },
+          {
+            "allocated": 24,
+            "condition_id": "C05",
+            "confounder_notes": [
+              {
+                "confounder_id": "CF04",
+                "control_action": "时延预算固定",
+                "reason": "时延预算与其余条件一致，排除时间预算混杂"
+              },
+              {
+                "confounder_id": "CF02",
+                "control_action": "统一截断策略",
+                "reason": "统一截断长度，避免参考样本长度差异"
+              }
+            ],
+            "factor_levels": {
+              "prompt_style": "plain",
+              "retrieval": "on",
+              "verification": "self_check"
+            },
+            "name": "human_reference_positive",
+            "purpose": "作为人工参考式的阳性对照，检验体系能否识别已知强信号",
+            "rationale": "与消融条件仅差提示因子，便于核验判定链路的有效性",
+            "type": "positive_control"
+          }
+        ],
+        "config": {
+          "balance_tolerance_ratio": 0.15,
+          "block_repeats": 2,
+          "framework_seed": 20261115,
+          "min_comparable_pairs": 1,
+          "min_confounder_notes": 1,
+          "min_reason_chars": 6
+        },
+        "confounder_declarations": [
+          {
+            "confounder_id": "CF01",
+            "control_strategy": "固定同一模型权重",
+            "name": "model_version",
+            "source": "INPUT_DECLARED"
+          },
+          {
+            "confounder_id": "CF02",
+            "control_strategy": "统一 token 截断上限",
+            "name": "input_length",
+            "source": "INPUT_DECLARED"
+          },
+          {
+            "confounder_id": "CF03",
+            "control_strategy": "同一评分器与盲法",
+            "name": "evaluator",
+            "source": "INPUT_DECLARED"
+          },
+          {
+            "confounder_id": "CF04",
+            "control_strategy": "统一推理时延预算",
+            "name": "time_budget",
+            "source": "INPUT_DECLARED"
+          }
+        ],
+        "conservation": {
+          "all_in_declared_conditions": true,
+          "observed_sum": 123,
+          "ok": true,
+          "per_condition": {
+            "C01": 24,
+            "C02": 24,
+            "C03": 25,
+            "C04": 26,
+            "C05": 24
+          },
+          "records_count": 123,
+          "total_sample_size": 123
+        },
+        "control_coverage": {
+          "all_five_types": true,
+          "control_count": 2,
+          "control_ids": [
+            "C01",
+            "C02"
+          ],
+          "has_baseline": true,
+          "has_negative_control": true,
+          "has_negative_or_baseline": true,
+          "has_positive_control": true,
+          "ok": true,
+          "types_present": [
+            "ablation",
+            "baseline",
+            "negative_control",
+            "positive_control",
+            "treatment"
+          ]
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "factor_space": {
+          "adopted_conditions": 5,
+          "adopted_in_space": 5,
+          "adopted_unique_keys": 5,
+          "coverage": 0.625,
+          "duplicate_condition_keys": 0,
+          "duplicate_removed": 0,
+          "enumerated_raw": 8,
+          "removed_keys": [],
+          "space_keys": [
+            "prompt_style=plain|retrieval=off|verification=none",
+            "prompt_style=plain|retrieval=off|verification=self_check",
+            "prompt_style=plain|retrieval=on|verification=none",
+            "prompt_style=plain|retrieval=on|verification=self_check",
+            "prompt_style=structured|retrieval=off|verification=none",
+            "prompt_style=structured|retrieval=off|verification=self_check",
+            "prompt_style=structured|retrieval=on|verification=none",
+            "prompt_style=structured|retrieval=on|verification=self_check"
+          ],
+          "total_combinations": 8
+        },
+        "factors": [
+          {
+            "levels": [
+              "plain",
+              "structured"
+            ],
+            "name": "prompt_style",
+            "role": "independent"
+          },
+          {
+            "levels": [
+              "off",
+              "on"
+            ],
+            "name": "retrieval",
+            "role": "independent"
+          },
+          {
+            "levels": [
+              "none",
+              "self_check"
+            ],
+            "name": "verification",
+            "role": "independent"
+          }
+        ],
+        "graph": {
+          "edges": [
+            {
+              "factor": "prompt_style",
+              "from": "C01",
+              "kind": "control_anchor",
+              "to": "C02"
+            },
+            {
+              "factor": "retrieval",
+              "from": "C02",
+              "kind": "control_anchor",
+              "to": "C03"
+            },
+            {
+              "factor": "verification",
+              "from": "C03",
+              "kind": "single_factor",
+              "to": "C04"
+            },
+            {
+              "factor": "prompt_style",
+              "from": "C04",
+              "kind": "single_factor",
+              "to": "C05"
+            }
+          ],
+          "nodes": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05"
+          ]
+        },
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "pairwise_summary": {
+          "comparable_count": 4,
+          "control_anchor_edges": 2,
+          "min_comparable_pairs": 1,
+          "non_comparable_count": 6,
+          "pair_count": 10,
+          "single_factor_edges": 2
+        },
+        "project_title": "condition design self-test probe",
+        "schema_issues": [
+          {
+            "level": "info",
+            "message": "026 混杂变量上游缺失，已如实标记为本地声明绑定",
+            "path": "upstream_026"
+          }
+        ],
+        "seed": 20261115,
+        "stratum_labels": [
+          "batch=B1",
+          "batch=B2",
+          "batch=B3"
+        ],
+        "stratum_sizes": {
+          "batch=B1": 41,
+          "batch=B2": 41,
+          "batch=B3": 41
+        },
+        "total_sample_size": 123,
+        "upstream_status": {
+          "confounder_source": "",
+          "detail": "",
+          "upstream_026": "absent",
+          "upstream_027": "absent"
+        },
+        "weights": {
+          "C01": 1,
+          "C02": 1,
+          "C03": 1,
+          "C04": 1,
+          "C05": 1
+        }
+      },
+      "name": "roundtrip_condition_matrix",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 87,
+  "total": 87
+}

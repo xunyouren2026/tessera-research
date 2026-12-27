@@ -1,0 +1,421 @@
+{
+  "config": {
+    "allocation_ratio": 1.0,
+    "alpha": 0.05,
+    "curve_points": 12,
+    "max_sample_size": 5000000,
+    "monotonic_stride": 7,
+    "power": 0.8,
+    "sensitivity_alphas": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "sensitivity_effect_scales": [
+      0.75,
+      1.0,
+      1.25
+    ],
+    "sides": 2
+  },
+  "curve": [
+    {
+      "meets_target": false,
+      "n_per_group": 25,
+      "power": 0.41010033244202027,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": false,
+      "n_per_group": 33,
+      "power": 0.5161990021917207,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": false,
+      "n_per_group": 41,
+      "power": 0.6089875852740836,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": false,
+      "n_per_group": 49,
+      "power": 0.6879693731982599,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": false,
+      "n_per_group": 57,
+      "power": 0.7537570562246617,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 65,
+      "power": 0.8075844281216751,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 74,
+      "power": 0.8557353472020617,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 82,
+      "power": 0.8892524794682286,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 90,
+      "power": 0.9155872189538176,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 98,
+      "power": 0.9360778247000654,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 106,
+      "power": 0.9518832465984826,
+      "target_power": 0.8
+    },
+    {
+      "meets_target": true,
+      "n_per_group": 115,
+      "power": 0.9652730732128562,
+      "target_power": 0.8
+    }
+  ],
+  "data_origin": "RESEARCHER_INPUT",
+  "effect": {
+    "computed_from_data": false,
+    "data_summary": {},
+    "kind": "d",
+    "source_detail": "规划假设（planning assumption，非实测数据）：采用 Cohen 中等效应约定 Cohen's d=0.5，用于 028 的 C01(rac) 与 C02(homo) 两独立条件在 026 主指标 V04 搭接剪切粘接强度(kPa) 上的双样本比较，对应 027 预注册冻结主指标 M01=tau_homo/tau_rac 的手性主效应方向。本课题尚无预实验或实测样本，故不采用 literature/pilot 来源，也不从 027 的示例代入值反推效应量；敏感性矩阵以 0.75/1.0/1.25 缩放覆盖 d=0.375~0.625 的不确定性。",
+    "source_kind": "domain_convention",
+    "source_ref": "PLAN030-COHEN-D-MEDIUM",
+    "value": 0.5
+  },
+  "generated_at": "2026-12-27T04:36:59+00:00",
+  "method_comparison": {
+    "abs_diff_integral_vs_series": 1.716404796070492e-13,
+    "abs_diff_normal_vs_integral": 0.005970861510131598,
+    "abs_diff_normal_vs_series": 0.005970861510303238,
+    "df": 126.0,
+    "exact_series": 0.8014595579222593,
+    "integral": 0.801459557922431,
+    "ncp": 2.8284271247461903,
+    "normal_approx": 0.8074304194325626,
+    "sides": 2,
+    "tcrit": 1.9789706019906017,
+    "zcrit": 1.9599639845400347
+  },
+  "notes": [
+    {
+      "description": "Lanczos log-gamma（g=7, 9 项系数），相对误差约 1e-15",
+      "error_source": "9 项截断 + 反射公式",
+      "label": "Lanczos 逼近",
+      "location": "log-gamma",
+      "magnitude_hint": "相对误差 ~1e-15"
+    },
+    {
+      "description": "不完全 gamma P(a,x) 级数展开，收敛判据 |term|<EPS*|sum|；不完全 gamma Q(a,x) Lentz 连分数，收敛判据 |delta-1|<EPS",
+      "error_source": "级数 / 连分数截断判据 EPS",
+      "label": "级数 / Lentz 连分数两支",
+      "location": "incomplete-gamma",
+      "magnitude_hint": "EPS=3e-14"
+    },
+    {
+      "description": "erf(x)=P(1/2,x^2)，把误差函数归约到不完全 gamma",
+      "error_source": "继承 P/Q 的截断误差",
+      "label": "误差函数归约到不完全 gamma",
+      "location": "erf/erfc",
+      "magnitude_hint": "与不完全 gamma 同阶"
+    },
+    {
+      "description": "不完全 beta I_x(a,b) Lentz 连分数 + 对称变换",
+      "error_source": "连分数截断 + log-gamma 前置因子",
+      "label": "Lentz 连分数 + 对称变换",
+      "location": "incomplete-beta",
+      "magnitude_hint": "EPS=3e-15"
+    },
+    {
+      "description": "标准正态 CDF=0.5*erfc(-z/sqrt2)，继承 erfc 的求积误差",
+      "error_source": "erfc 的求积误差",
+      "label": "erfc 构造的正态 CDF/SF",
+      "location": "normal-cdf",
+      "magnitude_hint": "尾部无相消"
+    },
+    {
+      "description": "Acklam 有理逼近作为初值（绝对误差约 1e-9）；Halley 迭代用自实现的 CDF/PDF 细化到机器精度",
+      "error_source": "初值有理逼近 + 有限次迭代",
+      "label": "Acklam + Halley",
+      "location": "normal-ppf",
+      "magnitude_hint": "Halley 4 次"
+    },
+    {
+      "description": "中心 t CDF 由 I_{df/(df+t^2)}(df/2,1/2) 精确表达；对中心 t CDF 二分求根（求根容差 1e-13）",
+      "error_source": "I_x 连分数 + 分位数求根容差",
+      "label": "中心 t 由不完全 beta 精确表达",
+      "location": "student-t",
+      "magnitude_hint": "求根容差 1e-13"
+    },
+    {
+      "description": "非中心 t 近似为 N(ncp,1)：忽略分母卡方波动，小样本偏低估",
+      "error_source": "忽略分母卡方波动",
+      "label": "正态近似路径（对比用）",
+      "location": "noncentral-t",
+      "magnitude_hint": "小自由度偏差明显"
+    },
+    {
+      "description": "非中心 F=Poisson(ncp^2/2) 混合中心 F 的精确级数",
+      "error_source": "级数权重截断",
+      "label": "泊松—不完全 beta 精确级数",
+      "location": "noncentral-F",
+      "magnitude_hint": "TOL=1e-14"
+    },
+    {
+      "description": "非中心 t 功效的一维自适应 Simpson 求积（离散化+截断误差）；卡方变量积分上限按 Q(df/2, u/2)<1e-13 截断",
+      "error_source": "离散化 + 尾部截断",
+      "label": "自适应 Simpson 精确积分",
+      "location": "noncentral-t-integral",
+      "magnitude_hint": "EPS=1e-11, 尾<1e-13"
+    },
+    {
+      "description": "最小样本量由功效函数二分反解，步长=1 组，整数取整",
+      "error_source": "整数取整 + 功效函数求值误差",
+      "label": "最小样本量反解",
+      "location": "bisection",
+      "magnitude_hint": "步长 1 组，上界 5000000"
+    }
+  ],
+  "notice": "非合成材料（synthetic=false），但不是新采集的实验数据：本输入由研究者（research_agent 代执行）为本课题第 030 步 power_analysis 录入，alpha/power/效应量/检验设计全部为 planning assumption（规划假设），不是实测数据、不是预实验结果、也不是从已验收上游反推的统计估计。血缘承接本课题真实上游：026（主指标 V04=搭接剪切粘接强度 kPa，9 变量 V01-V09）、027（预注册冻结 M01 主指标 tau_homo/tau_rac 及 M02/M03/M04，freeze_clean）、028（手性×取向×儿茶酚 5 条件单因子阶梯矩阵 C01-C05，total_sample_size=120，seed=20261118，C01(rac)→C02(homo) 单因子差 chirality 即 M01 主对比，各条件 24 例等分配）、029（自建实验数据源 DS01，9 变量↔9 字段一一对应）。分配比 1.0 取自 028 的等权重设计；每条件 24 例为 028 已验收设计参数。诚信披露一：026/027/028/029 的 SKILL.md 标注上游为『007 假设』，但 007 产物实际主题为『检索增强/RAG 事实性错误率』，与本课题无关；本步一律引用本课题 021-029 真实结论编号，不冒充 007。诚信披露二：027 产物自述其变量表交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false），未能与 026 变量表真实交叉核验；本步如实披露该血缘瑕疵，不代为美化。诚信披露三：本步 requires_human=true，任何确认/审批均为『研究者自审（research_agent 代执行，非导师本人）』，不构成真实导师确认或伦理委员会审批。结果解读：结论为由二分法反解的最小样本量；若所需每组样本量大于 028 的 24 例/条件，则说明以 d=0.5 规划时现有设计对该效应的功效不足，如实记录，不修改已验收的 028 输入或产物。",
+  "parameters": {
+    "allocation_ratio": 1.0,
+    "alpha": 0.05,
+    "continuity_correction": false,
+    "method": "exact_series",
+    "power": 0.8,
+    "sides": 2,
+    "test_type": "two_sample_t"
+  },
+  "power_result": {
+    "achieved_power": 0.8014595579222593,
+    "allocation_ratio": 1.0,
+    "alpha": 0.05,
+    "critical_value": 1.9789706019906017,
+    "degrees_of_freedom": 126.0,
+    "effect_value": 0.5,
+    "method": "exact_series",
+    "n_per_group": 64,
+    "n_total": 128,
+    "noncentrality": 2.8284271247461903,
+    "power_at_n_minus_1": 0.7951683381233363,
+    "sides": 2,
+    "target_power": 0.8,
+    "test_type": "two_sample_t"
+  },
+  "sensitivity": [
+    {
+      "achieved_power": 0.8006699983282626,
+      "alpha": 0.01,
+      "effect_scale": 0.75,
+      "effect_value": 0.375,
+      "n_per_group": 168
+    },
+    {
+      "achieved_power": 0.8045473255128167,
+      "alpha": 0.01,
+      "effect_scale": 1.0,
+      "effect_value": 0.5,
+      "n_per_group": 96
+    },
+    {
+      "achieved_power": 0.804161962171873,
+      "alpha": 0.01,
+      "effect_scale": 1.25,
+      "effect_value": 0.625,
+      "n_per_group": 62
+    },
+    {
+      "achieved_power": 0.8014126429053285,
+      "alpha": 0.05,
+      "effect_scale": 0.75,
+      "effect_value": 0.375,
+      "n_per_group": 113
+    },
+    {
+      "achieved_power": 0.8014595579222593,
+      "alpha": 0.05,
+      "effect_scale": 1.0,
+      "effect_value": 0.5,
+      "n_per_group": 64
+    },
+    {
+      "achieved_power": 0.8079737546921971,
+      "alpha": 0.05,
+      "effect_scale": 1.25,
+      "effect_value": 0.625,
+      "n_per_group": 42
+    },
+    {
+      "achieved_power": 0.8015408068471994,
+      "alpha": 0.1,
+      "effect_scale": 0.75,
+      "effect_value": 0.375,
+      "n_per_group": 89
+    },
+    {
+      "achieved_power": 0.8059150189615247,
+      "alpha": 0.1,
+      "effect_scale": 1.0,
+      "effect_value": 0.5,
+      "n_per_group": 51
+    },
+    {
+      "achieved_power": 0.8070235763737563,
+      "alpha": 0.1,
+      "effect_scale": 1.25,
+      "effect_value": 0.625,
+      "n_per_group": 33
+    }
+  ],
+  "slug": "power_analysis",
+  "spec_acceptance": "报告 alpha/power/效应量来源；标注近似方法；结论=所需最小样本量",
+  "spec_duty": "估算样本量/统计功效",
+  "step": 30,
+  "trace": {
+    "converged": true,
+    "expansions": [
+      {
+        "n": 4,
+        "power": 0.09228237923828653
+      },
+      {
+        "n": 8,
+        "power": 0.154047502336093
+      },
+      {
+        "n": 16,
+        "power": 0.2777445238106263
+      },
+      {
+        "n": 32,
+        "power": 0.5036381673680084
+      },
+      {
+        "n": 64,
+        "power": 0.8014595579222593
+      }
+    ],
+    "iterations": [
+      {
+        "hi": 64,
+        "iteration": 0,
+        "lo": 32,
+        "mid": 48,
+        "power": 0.6788384125320246
+      },
+      {
+        "hi": 64,
+        "iteration": 1,
+        "lo": 48,
+        "mid": 56,
+        "power": 0.7462168183574617
+      },
+      {
+        "hi": 64,
+        "iteration": 2,
+        "lo": 56,
+        "mid": 60,
+        "power": 0.7752658885126111
+      },
+      {
+        "hi": 64,
+        "iteration": 3,
+        "lo": 60,
+        "mid": 62,
+        "power": 0.788707687618338
+      },
+      {
+        "hi": 64,
+        "iteration": 4,
+        "lo": 62,
+        "mid": 63,
+        "power": 0.7951683381233363
+      }
+    ],
+    "lower": 63,
+    "monotonic_ok": true,
+    "monotonic_samples": [
+      {
+        "n": 57,
+        "power": 0.7537570562246617
+      },
+      {
+        "n": 58,
+        "power": 0.7611100720518525
+      },
+      {
+        "n": 59,
+        "power": 0.7682787144964842
+      },
+      {
+        "n": 60,
+        "power": 0.7752658885126111
+      },
+      {
+        "n": 61,
+        "power": 0.7820745477917701
+      },
+      {
+        "n": 62,
+        "power": 0.788707687618338
+      },
+      {
+        "n": 63,
+        "power": 0.7951683381233363
+      },
+      {
+        "n": 64,
+        "power": 0.8014595579222593
+      },
+      {
+        "n": 65,
+        "power": 0.8075844281216751
+      },
+      {
+        "n": 66,
+        "power": 0.8135460466805262
+      },
+      {
+        "n": 67,
+        "power": 0.8193475231115647
+      },
+      {
+        "n": 68,
+        "power": 0.824991973509396
+      },
+      {
+        "n": 69,
+        "power": 0.8304825158915823
+      },
+      {
+        "n": 70,
+        "power": 0.835822265839443
+      },
+      {
+        "n": 71,
+        "power": 0.8410143324259812
+      }
+    ],
+    "target_power": 0.8,
+    "upper": 64
+  }
+}

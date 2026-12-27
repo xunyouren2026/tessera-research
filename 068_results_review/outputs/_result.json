@@ -1,0 +1,264 @@
+{
+  "acceptance_criteria": "遗漏条件清单化；未测条件在局限性中预留位置",
+  "artifacts": [
+    "068_condition_matrix.json",
+    "068_omission_list.json",
+    "068_omission_list.csv",
+    "068_limitation_reservations.json",
+    "068_limitation_reservations.csv",
+    "068_review_records.jsonl",
+    "068_result_coverage.csv",
+    "068_review_metrics.json",
+    "068_verification.json",
+    "068_self_test.json",
+    "068_results_review.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "冻结全集 12 条，指纹 e23565465665be15… 稳定",
+      "evidence": "068_condition_matrix.json",
+      "name": "universe_frozen_and_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "条件 ID 唯一性 12/12",
+      "evidence": "068_condition_matrix.json",
+      "name": "condition_ids_unique_in_universe",
+      "passed": true
+    },
+    {
+      "detail": "全集-已测=['C03', 'C06', 'C09', 'C12']，清单=['C03', 'C06', 'C09', 'C12']",
+      "evidence": "068_omission_list.json",
+      "name": "difference_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "守恒：8+4=12",
+      "evidence": "068_review_metrics.json",
+      "name": "conservation_holds",
+      "passed": true
+    },
+    {
+      "detail": "已测孤儿 0，结果孤儿 0",
+      "evidence": "068_verification.json",
+      "name": "no_orphan_condition_ids",
+      "passed": true
+    },
+    {
+      "detail": "逐 ID 覆盖 12/12",
+      "evidence": "068_result_coverage.csv",
+      "name": "tested_result_coverage_by_id",
+      "passed": true
+    },
+    {
+      "detail": "每个已测条件均登记结果引用",
+      "evidence": "068_result_coverage.csv",
+      "name": "every_tested_has_result_ref",
+      "passed": true
+    },
+    {
+      "detail": "清单逐 ID 覆盖 ['C03', 'C06', 'C09', 'C12'] / 差集 ['C03', 'C06', 'C09', 'C12']",
+      "evidence": "068_omission_list.json",
+      "name": "all_missing_ids_listed",
+      "passed": true
+    },
+    {
+      "detail": "每条遗漏含维度/取值/原因/影响推断",
+      "evidence": "068_omission_list.json",
+      "name": "missing_fields_complete",
+      "passed": true
+    },
+    {
+      "detail": "影响推理明确标注为推断、非实测结果",
+      "evidence": "068_omission_list.json",
+      "name": "impact_marked_as_inference",
+      "passed": true
+    },
+    {
+      "detail": "草稿逐 ID 核对 4 条，缺失 ['C09', 'C12']",
+      "evidence": "068_verification.json",
+      "name": "draft_reservation_audit_complete",
+      "passed": true
+    },
+    {
+      "detail": "草稿缺失 ID 如实列入核验记录（缺失即判不合格并列出）",
+      "evidence": "068_verification.json",
+      "name": "draft_gaps_listed_in_verification",
+      "passed": true
+    },
+    {
+      "detail": "修订版逐一核对 4 条，缺失 []",
+      "evidence": "068_limitation_reservations.json",
+      "name": "final_limitations_reserve_all",
+      "passed": true
+    },
+    {
+      "detail": "全部预留位命中待补/未测标记且无编造结果",
+      "evidence": "068_limitation_reservations.csv",
+      "name": "final_reservation_markers_compliant",
+      "passed": true
+    },
+    {
+      "detail": "修订版 4 条预留位均不含编造结果词",
+      "evidence": "068_limitation_reservations.json",
+      "name": "no_fabricated_result_in_final_text",
+      "passed": true
+    },
+    {
+      "detail": "合格预留位 4 应等于未测数 4",
+      "evidence": "068_limitation_reservations.csv",
+      "name": "final_reservation_table_matches",
+      "passed": true
+    },
+    {
+      "detail": "终态 4 个，被拒动作 4 个",
+      "evidence": "068_verification.json",
+      "name": "state_machine_terminal_reject",
+      "passed": true
+    },
+    {
+      "detail": "预留终态 ['C03', 'C06', 'C09', 'C12'] / 未测 ['C03', 'C06', 'C09', 'C12']",
+      "evidence": "068_verification.json",
+      "name": "state_machine_unmeasured_reserved",
+      "passed": true
+    },
+    {
+      "detail": "确定性优先级 ['C03', 'C06', 'C09', 'C12']",
+      "evidence": "068_omission_list.json",
+      "name": "priority_order_deterministic",
+      "passed": true
+    },
+    {
+      "detail": "覆盖度 0.666667 / 遗漏率 0.333333 可由计数复算",
+      "evidence": "068_review_metrics.json",
+      "name": "coverage_metrics_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "复核意见逐条登记 6 条，全部有效",
+      "evidence": "068_review_records.jsonl",
+      "name": "review_records_all_valid",
+      "passed": true
+    },
+    {
+      "detail": "结构化数据集 JSON 往返一致",
+      "evidence": "068_condition_matrix.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "遗漏 CSV 行数 4 应等于未测数 4",
+      "evidence": "068_omission_list.csv",
+      "name": "omission_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告逐 ID 含全部未测条件的预留位",
+      "evidence": "068_results_review.md",
+      "name": "report_contains_all_missing_ids",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "068_results_review.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "068_results_review.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 118/118 通过",
+      "evidence": "068_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 068_results_review.md 存在",
+      "evidence": "068_results_review/outputs/068_results_review.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 27 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_067']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:26+00:00",
+  "metrics": {
+    "conservation_ok": true,
+    "coverage": 0.666667,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "068_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/068_input.json",
+        "rows": 1,
+        "sha256": "bf2ac47bdf4f8a4b4fdca3b20d1cd5e39307044b66ad3974d285ae81b7d5db63"
+      },
+      {
+        "name": "upstream_067",
+        "origin": "UPSTREAM_STEP_067",
+        "path": "067_results_chapter/outputs/067_results_chapter.md",
+        "rows": 1,
+        "sha256": "bd4a002ced97d70626003f2069aafa0d30ff92a7f9d0cae6fabe3b358d618bd0"
+      }
+    ],
+    "draft_gap_ids": [
+      "C09",
+      "C12"
+    ],
+    "final_gap_ids": [],
+    "frozen_fingerprint": "e23565465665be155aecce03a497282a632fa0d10e438ab7fcbd3a0a554a298f",
+    "missing_count": 4,
+    "mode": "selftest",
+    "omission_rate": 0.333333,
+    "priority_order": [
+      "C03",
+      "C06",
+      "C09",
+      "C12"
+    ],
+    "rejected_action_count": 4,
+    "review_record_count": 6,
+    "self_test_passed": 118,
+    "self_test_total": 118,
+    "tested_count": 8,
+    "universe_count": 12,
+    "upstream_067_available": true
+  },
+  "mode": "selftest",
+  "note": "条件全集/结果/复核意见均来自输入；程序只做冻结、差集、逐 ID 核对与预留位修订，不代写研究结论、不判断结果可信度",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "results_review",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 68
+}

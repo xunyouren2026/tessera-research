@@ -1,0 +1,128 @@
+{
+  "backoff_schedule": [
+    2.0,
+    4.0,
+    8.0
+  ],
+  "chain_verified": true,
+  "duration_metrics": {
+    "count": 4,
+    "max_seconds": 360.0,
+    "median_seconds": 195.0,
+    "min_seconds": 30.0,
+    "p95_seconds": 346.5,
+    "sum_seconds": 780.0
+  },
+  "effective_payload": {
+    "dataset_and_split": {
+      "test": {
+        "path": "data/test_v3.jsonl",
+        "ratio": 0.1,
+        "seed": 20261115
+      },
+      "train": {
+        "path": "data/train_v3.jsonl",
+        "ratio": 0.7,
+        "seed": 20261115
+      },
+      "val": {
+        "path": "data/val_v3.jsonl",
+        "ratio": 0.2,
+        "seed": 20261115
+      }
+    },
+    "evaluation_metrics": [
+      "exact_match",
+      "f1",
+      "latency_ms"
+    ],
+    "parameters": {
+      "batch_size": {
+        "derivation": "32",
+        "unit": "samples",
+        "value": 32
+      },
+      "conditions": {
+        "derivation": "3",
+        "unit": "count",
+        "value": 3
+      },
+      "learning_rate": {
+        "derivation": "0.001",
+        "unit": "-",
+        "value": 0.0005
+      },
+      "max_attempts_per_sample": {
+        "derivation": "3 + 1",
+        "unit": "count",
+        "value": 4
+      },
+      "rounds": {
+        "derivation": "5",
+        "unit": "count",
+        "value": 5
+      },
+      "samples_per_condition": {
+        "derivation": "100",
+        "unit": "count",
+        "value": 100
+      },
+      "total_runs": {
+        "derivation": "rounds * conditions * samples_per_condition",
+        "unit": "count",
+        "value": 1500
+      }
+    },
+    "run_order": [
+      "load_dataset",
+      "init_seed",
+      "warmup",
+      "run_condition",
+      "collect",
+      "finalize"
+    ],
+    "seed": 20261115,
+    "stopping_conditions": [
+      {
+        "condition": "max_rounds_reached",
+        "threshold": 5
+      },
+      {
+        "condition": "wall_clock_budget",
+        "threshold_minutes": 200
+      }
+    ],
+    "system_inventory": [
+      {
+        "component": "runner",
+        "version": "2.4.1"
+      },
+      {
+        "component": "model",
+        "version": "0.9.3"
+      },
+      {
+        "component": "tokenizer",
+        "version": "1.2.0"
+      }
+    ],
+    "version": "1.4.0"
+  },
+  "integrity": {
+    "blocked_fields": [
+      "seed"
+    ],
+    "clean": false,
+    "documented_changes": [
+      "parameters.learning_rate.value",
+      "stopping_conditions.1.threshold_minutes"
+    ],
+    "frozen_sha256": "711c44341bfb42c281618ae373e1502ef1a69d8baab8e89b941e0e37ae970cc7",
+    "observed_sha256": "fc5de0e57bc2bfd72e4d7abce07b301e9dd5c66155d76ca6fc2b0bde0da117cb",
+    "reconstructed_sha256": "26fe3086e18bf313c3c64ba5c4f493dfef21903d9f613a86a5229ff8711022a8",
+    "tamper_detected": true,
+    "undocumented_changes": [
+      "seed"
+    ]
+  }
+}

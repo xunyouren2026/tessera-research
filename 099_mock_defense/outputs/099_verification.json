@@ -1,0 +1,102 @@
+{
+  "artifact_count": 6,
+  "artifacts": [
+    {
+      "path": "099_mock_defense.md",
+      "sha256": "b801bcb8c0afbd9425fdd8725821912cee7265029f3b6f0b3f82ae40157937a2",
+      "size_bytes": 14903
+    },
+    {
+      "path": "099_mock_defense.json",
+      "sha256": "183419e5763838f342a7e18800e4f1c610a37db837cc99270664fac7445d74cd",
+      "size_bytes": 28652
+    },
+    {
+      "path": "099_timing_table.csv",
+      "sha256": "b35bf4c80a96e038479b1d8ebf7d5c88c898967140f68000cfb3278cae5d6d31",
+      "size_bytes": 681
+    },
+    {
+      "path": "099_supplement_closure.csv",
+      "sha256": "ab8abc9382f5fe6b677fc6809bc670d1e2cbfa1ff2c85d145853cdb9e5c562fb",
+      "size_bytes": 1229
+    },
+    {
+      "path": "099_round_comparison.csv",
+      "sha256": "30196ecb014058a90fb79f1e3ecb4e83c54bc93ff4143bba795e44ff25da43c5",
+      "size_bytes": 604
+    },
+    {
+      "path": "099_self_test.json",
+      "sha256": "68cb0f9813e8b802725cd13e9767377532ff988003f0b3a7bee64e31297ad328",
+      "size_bytes": 100806
+    }
+  ],
+  "closed_obligation_total": 6,
+  "closure_ratio": 1.0,
+  "error_finding_total": 0,
+  "human_gate_state": "confirmed",
+  "improvement_rate": 0.333333,
+  "note": "本步只做模拟答辩的计时复算与补答闭环校验：两轮是否都逐页计时、每条被问住的提问与追问是否都有补答或成文预案、两轮同一题的表现是否可比，全部由输入材料与上游产物复算得到；不评价回答质量、不代写研究结论、不代替作者上台答辩。",
+  "obligation_total": 6,
+  "offline": true,
+  "overall_state": "ready_for_final_defense",
+  "recomputed": {
+    "checks": [
+      {
+        "detail": "读回 099_mock_defense.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "从磁盘材料重新计算的模拟答辩核对结论与内存结果一致",
+        "name": "bundle_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "中文全文含全部机器可检索核对标记",
+        "name": "markdown_carries_declarations",
+        "ok": true
+      },
+      {
+        "detail": "全文中的轮次小节 2 个 / 登记轮次 2 轮",
+        "name": "markdown_round_headings_match",
+        "ok": true
+      },
+      {
+        "detail": "计时表 8 行 / 期望 8 行（页数 × 轮数）",
+        "name": "timing_csv_row_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "计时表逐轮记录合计与复算一致",
+        "name": "timing_csv_recorded_sum_matches",
+        "ok": true
+      },
+      {
+        "detail": "闭环表 6 行，其中未关闭 0 行",
+        "name": "closure_csv_has_no_open_row",
+        "ok": true
+      },
+      {
+        "detail": "对比表 5 行 / 结构化报告 5 行",
+        "name": "comparison_csv_row_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "未关闭义务差集 0 条（键：空）",
+        "name": "unclosed_difference_is_empty",
+        "ok": true
+      }
+    ],
+    "closure_ratio": 1.0,
+    "consistent": true,
+    "overall_state": "ready_for_final_defense"
+  },
+  "requires_human": true,
+  "round_total": 2,
+  "slug": "mock_defense",
+  "step": 99,
+  "unclosed_obligation_total": 0,
+  "warning_finding_total": 1
+}

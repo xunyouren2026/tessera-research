@@ -1,0 +1,46 @@
+case_id,category,target_function,expected,actual,status,raises_exception,has_raises_assertion,line_no,detail,test_id
+test_boundary_chunk_empty,boundary,chunk_list,[],OK,passed,,0,100,,s047_dynamic_suite.TestBoundary.test_boundary_chunk_empty
+test_boundary_chunk_exact,boundary,chunk_list,"[[1, 2], [3, 4]]",OK,passed,,0,94,,s047_dynamic_suite.TestBoundary.test_boundary_chunk_exact
+test_boundary_chunk_size_larger,boundary,chunk_list,"[[1, 2]]",OK,passed,,0,97,,s047_dynamic_suite.TestBoundary.test_boundary_chunk_size_larger
+test_boundary_clamp_equal_bounds,boundary,clamp,5,OK,passed,,0,70,,s047_dynamic_suite.TestBoundary.test_boundary_clamp_equal_bounds
+test_boundary_clamp_lower,boundary,clamp,0,OK,passed,,0,64,,s047_dynamic_suite.TestBoundary.test_boundary_clamp_lower
+test_boundary_clamp_upper,boundary,clamp,10,OK,passed,,0,67,,s047_dynamic_suite.TestBoundary.test_boundary_clamp_upper
+test_boundary_fibonacci_one,boundary,fibonacci,1,OK,passed,,0,85,,s047_dynamic_suite.TestBoundary.test_boundary_fibonacci_one
+test_boundary_fibonacci_zero,boundary,fibonacci,0,OK,passed,,0,82,,s047_dynamic_suite.TestBoundary.test_boundary_fibonacci_zero
+test_boundary_grade_hundred,boundary,grade_from_score,'A',OK,passed,,0,91,,s047_dynamic_suite.TestBoundary.test_boundary_grade_hundred
+test_boundary_grade_zero,boundary,grade_from_score,'F',OK,passed,,0,88,,s047_dynamic_suite.TestBoundary.test_boundary_grade_zero
+test_boundary_is_palindrome_empty,boundary,is_palindrome,True,OK,passed,,0,106,,s047_dynamic_suite.TestBoundary.test_boundary_is_palindrome_empty
+test_boundary_item_at_last,boundary,item_at,3,OK,passed,,0,112,,s047_dynamic_suite.TestBoundary.test_boundary_item_at_last
+test_boundary_linear_search_absent,boundary,linear_search,-1,OK,passed,,0,103,,s047_dynamic_suite.TestBoundary.test_boundary_linear_search_absent
+test_boundary_mean_single,boundary,mean,7.0,OK,passed,,0,73,,s047_dynamic_suite.TestBoundary.test_boundary_mean_single
+test_boundary_normalize_empty,boundary,normalize_token,'',OK,passed,,0,109,,s047_dynamic_suite.TestBoundary.test_boundary_normalize_empty
+test_boundary_percentile_q0,boundary,percentile,1.0,OK,passed,,0,76,,s047_dynamic_suite.TestBoundary.test_boundary_percentile_q0
+test_boundary_percentile_q1,boundary,percentile,3.0,OK,passed,,0,79,,s047_dynamic_suite.TestBoundary.test_boundary_percentile_q1
+test_exceptional_chunk_zero_size,exceptional,chunk_list,raises ValueError,OK,passed,ValueError,1,163,,s047_dynamic_suite.TestExceptional.test_exceptional_chunk_zero_size
+test_exceptional_clamp_inverted_bounds,exceptional,clamp,raises ValueError,OK,passed,ValueError,1,119,,s047_dynamic_suite.TestExceptional.test_exceptional_clamp_inverted_bounds
+test_exceptional_dict_lookup_missing,exceptional,dict_lookup,raises KeyError,OK,passed,KeyError,1,167,,s047_dynamic_suite.TestExceptional.test_exceptional_dict_lookup_missing
+test_exceptional_fibonacci_negative,exceptional,fibonacci,raises ValueError,OK,passed,ValueError,1,155,,s047_dynamic_suite.TestExceptional.test_exceptional_fibonacci_negative
+test_exceptional_fibonacci_wrong_type,exceptional,fibonacci,raises TypeError,OK,passed,TypeError,1,159,,s047_dynamic_suite.TestExceptional.test_exceptional_fibonacci_wrong_type
+test_exceptional_grade_above_100,exceptional,grade_from_score,raises ValueError,OK,passed,ValueError,1,151,,s047_dynamic_suite.TestExceptional.test_exceptional_grade_above_100
+test_exceptional_item_at_out_of_range,exceptional,item_at,raises IndexError,OK,passed,IndexError,1,171,,s047_dynamic_suite.TestExceptional.test_exceptional_item_at_out_of_range
+test_exceptional_mean_empty,exceptional,mean,raises ValueError,OK,passed,ValueError,1,139,,s047_dynamic_suite.TestExceptional.test_exceptional_mean_empty
+test_exceptional_parse_negative,exceptional,parse_positive_int,raises ValueError,OK,passed,ValueError,1,135,,s047_dynamic_suite.TestExceptional.test_exceptional_parse_negative
+test_exceptional_parse_non_numeric,exceptional,parse_positive_int,raises ValueError,OK,passed,ValueError,1,127,,s047_dynamic_suite.TestExceptional.test_exceptional_parse_non_numeric
+test_exceptional_parse_zero,exceptional,parse_positive_int,raises ValueError,OK,passed,ValueError,1,131,,s047_dynamic_suite.TestExceptional.test_exceptional_parse_zero
+test_exceptional_percentile_empty,exceptional,percentile,raises ValueError,OK,passed,ValueError,1,147,,s047_dynamic_suite.TestExceptional.test_exceptional_percentile_empty
+test_exceptional_percentile_q_out_of_range,exceptional,percentile,raises ValueError,OK,passed,ValueError,1,143,,s047_dynamic_suite.TestExceptional.test_exceptional_percentile_q_out_of_range
+test_exceptional_safe_divide_by_zero,exceptional,safe_divide,raises ZeroDivisionError,OK,passed,ZeroDivisionError,1,123,,s047_dynamic_suite.TestExceptional.test_exceptional_safe_divide_by_zero
+test_normal_chunk_list,normal,chunk_list,"[[1, 2], [3, 4], [5]]",OK,passed,,0,45,,s047_dynamic_suite.TestNormal.test_normal_chunk_list
+test_normal_clamp_within_range,normal,clamp,5,OK,passed,,0,18,,s047_dynamic_suite.TestNormal.test_normal_clamp_within_range
+test_normal_dict_lookup,normal,dict_lookup,1,OK,passed,,0,54,,s047_dynamic_suite.TestNormal.test_normal_dict_lookup
+test_normal_fibonacci,normal,fibonacci,55,OK,passed,,0,36,,s047_dynamic_suite.TestNormal.test_normal_fibonacci
+test_normal_grade_from_score,normal,grade_from_score,'B',OK,passed,,0,30,,s047_dynamic_suite.TestNormal.test_normal_grade_from_score
+test_normal_is_palindrome,normal,is_palindrome,True,OK,passed,,0,51,,s047_dynamic_suite.TestNormal.test_normal_is_palindrome
+test_normal_item_at,normal,item_at,5,OK,passed,,0,57,,s047_dynamic_suite.TestNormal.test_normal_item_at
+test_normal_levenshtein,normal,levenshtein,3,OK,passed,,0,39,,s047_dynamic_suite.TestNormal.test_normal_levenshtein
+test_normal_linear_search,normal,linear_search,1,OK,passed,,0,48,,s047_dynamic_suite.TestNormal.test_normal_linear_search
+test_normal_mean,normal,mean,5.0,OK,passed,,0,27,,s047_dynamic_suite.TestNormal.test_normal_mean
+test_normal_normalize_token,normal,normalize_token,'ab c',OK,passed,,0,42,,s047_dynamic_suite.TestNormal.test_normal_normalize_token
+test_normal_parse_positive_int,normal,parse_positive_int,42,OK,passed,,0,24,,s047_dynamic_suite.TestNormal.test_normal_parse_positive_int
+test_normal_percentile_median,normal,percentile,3.0,OK,passed,,0,33,,s047_dynamic_suite.TestNormal.test_normal_percentile_median
+test_normal_safe_divide,normal,safe_divide,2.5,OK,passed,,0,21,,s047_dynamic_suite.TestNormal.test_normal_safe_divide

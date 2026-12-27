@@ -1,0 +1,584 @@
+{
+  "aliases": {
+    "dataset": [
+      [
+        "s",
+        "y",
+        "n",
+        "b",
+        "e",
+        "n",
+        "c",
+        "h",
+        "2"
+      ]
+    ],
+    "evaluation_protocol": [],
+    "metric_definition": [
+      [
+        "e",
+        "m",
+        "s",
+        "t",
+        "r",
+        "i",
+        "c",
+        "t",
+        "t",
+        "o",
+        "k",
+        "e",
+        "n",
+        "i",
+        "z",
+        "e",
+        "d"
+      ]
+    ],
+    "sample_scope": []
+  },
+  "artifact": "075_baseline_table.md",
+  "baselines": [
+    {
+      "dataset": "synthetic-bench-v2",
+      "dispersion": 0.051,
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "extra_conditions": {
+        "hardware": "synthetic-cpu",
+        "language": "en"
+      },
+      "metric_definition": "exact_match/strict/tokenized",
+      "metric_name": "exact_match",
+      "metric_polarity": "positive_polarity",
+      "metric_value": 0.74,
+      "role": "baseline",
+      "sample_count": 118,
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-same-01",
+      "work_id": "BASE-SAME-01"
+    },
+    {
+      "dataset": "synbench2",
+      "dispersion": 0.049,
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "extra_conditions": {
+        "hardware": "synthetic-cpu",
+        "language": "en"
+      },
+      "metric_definition": "em/strict/tokenized",
+      "metric_name": "exact_match",
+      "metric_polarity": "positive_polarity",
+      "metric_value": 0.755,
+      "role": "baseline",
+      "sample_count": 96,
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-alias-01",
+      "work_id": "BASE-ALIAS-01"
+    },
+    {
+      "dataset": "other-synthetic-bench",
+      "dispersion": 0.04,
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "extra_conditions": {},
+      "metric_definition": "exact_match/strict/tokenized",
+      "metric_name": "exact_match",
+      "metric_polarity": "positive_polarity",
+      "metric_value": 0.801,
+      "role": "baseline",
+      "sample_count": 300,
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-diff-data",
+      "work_id": "BASE-DIFF-DATA"
+    },
+    {
+      "dataset": "Synthetic-Bench-V2",
+      "dispersion": 0.06,
+      "evaluation_protocol": "",
+      "extra_conditions": {},
+      "metric_definition": "exact_match/strict/tokenized",
+      "metric_name": "exact_match",
+      "metric_polarity": "positive_polarity",
+      "metric_value": 0.72,
+      "role": "baseline",
+      "sample_count": 80,
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-missing-proto",
+      "work_id": "BASE-MISSING-PROTO"
+    },
+    {
+      "dataset": "Synthetic-Bench-V2",
+      "dispersion": null,
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "extra_conditions": {},
+      "metric_definition": "exact_match/strict/tokenized",
+      "metric_name": "exact_match",
+      "metric_polarity": "positive_polarity",
+      "metric_value": null,
+      "role": "baseline",
+      "sample_count": 0,
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-no-metric",
+      "work_id": "BASE-NO-METRIC"
+    }
+  ],
+  "chain_check": {
+    "checked": 5,
+    "genesis": "7f6ed1757c28ccb64d5a3e251f24870ad0ee3cabc2a658b94b721de424868c41",
+    "head": "457cf81db7993b87ebfaa05eaab4d56d4cbe1a997b79b93975568c7dbf2c07b3",
+    "mismatches": [],
+    "ok": true
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "075_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/075_input.json",
+      "rows": 1,
+      "sha256": "248135584327de859e04f0b9067e36f1ad55f2b7c1558557f3e8a43d4e97943a"
+    },
+    {
+      "name": "upstream_070",
+      "origin": "UPSTREAM_STEP_070",
+      "path": "070_hypothesis_testing/outputs/070_tests.json",
+      "rows": 1,
+      "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed"
+    },
+    {
+      "name": "upstream_022",
+      "origin": "UPSTREAM_STEP_022",
+      "path": "022_contradiction_identification/outputs/022_contradictions.json",
+      "rows": 1,
+      "sha256": "6f1c83bfca7d4a16fa080b84153d4f9f1782e28a81f0bf0f39215d30ad52ad35"
+    }
+  ],
+  "generated_at": "2026-12-27T04:27:27+00:00",
+  "methodology": "口径与判定（本段文字与阈值同写入主产物，供人工复核）：\n1) 比较维度固定为数据集、指标定义、评估口径、样本范围四项，顺序固定；指标名称另行核对，名称不同即视为指标定义不可比。\n2) 两侧条件先做书写规范化（NFKC、大小写、空白、分隔符），再按输入显式提供的别名表归一；程序不内置任何数据集或指标的语义等价关系。编辑距离只作为疑似书写接近的提示，不放宽可比条件。\n3) 只有四个维度全部可比，才计算本研究值减基线值的差值、相对差、按指标极性换算的方向差与差值符号三分类；任一维度不满足均不计算。\n4) 缺基线记录、基线缺指标值、缺任一维度条件或维度不一致，一律输出「无法比较」，并逐条列出缺哪个条件或哪个条件不一致；不输出方向性或优劣性措辞。\n5) 显著性使用两侧离散度与样本数构造差值标准误 sqrt(s1^2/n1+s2^2/n2)，双侧正态尾概率与 alpha 比较；任一侧离散度或样本数不足时如实标注不可检验，不臆造概率值。\n6) 逐条判定串成 SHA-256 哈希链，另用原始记录独立第二遍重算并比对状态、差值与概率；全部一致才算可复核。\n",
+  "methodology_definition": {
+    "alpha": 0.05,
+    "claim_policy": "仅报告差值与符号，不输出优劣性措辞",
+    "comparable_rule": "四维度全部相等（规范化 + 输入别名）才可比",
+    "delta_rule": "study.metric_value - baseline.metric_value",
+    "dimension_labels": {
+      "dataset": "数据集",
+      "evaluation_protocol": "评估口径",
+      "metric_definition": "指标定义",
+      "sample_scope": "样本范围"
+    },
+    "dimensions": [
+      "dataset",
+      "metric_definition",
+      "evaluation_protocol",
+      "sample_scope"
+    ],
+    "direction_epsilon": 1e-09,
+    "direction_rule": "sign(delta)，以 direction_epsilon 判零",
+    "edit_distance_role": "仅作书写接近提示，不改变可比判定",
+    "incomparable_rule": "缺基线/缺指标值/缺任一条件/条件不一致 => 无法比较",
+    "metric_name_rule": "指标名称规范化后必须相等",
+    "min_sample_count_for_test": 2,
+    "significance_rule": "z=|delta|/sqrt(s1^2/n1+s2^2/n2)；双侧尾概率 < alpha"
+  },
+  "missing_baseline": false,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "recompute_check": {
+    "checked": 5,
+    "mismatches": [],
+    "ok": true
+  },
+  "slug": "baseline_comparison",
+  "spec_acceptance": "同条件对比声明；缺基线时明说「无法比较」而非暗示更优",
+  "spec_duty": "与已有工作对比，定位本研究位置",
+  "step": 75,
+  "study": {
+    "dataset": "Synthetic-Bench-V2",
+    "dispersion": 0.043,
+    "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+    "extra_conditions": {
+      "hardware": "synthetic-cpu",
+      "language": "en"
+    },
+    "metric_definition": "exact_match/strict/tokenized",
+    "metric_name": "exact_match",
+    "metric_polarity": "positive_polarity",
+    "metric_value": 0.812,
+    "role": "study",
+    "sample_count": 120,
+    "sample_scope": "test_split/adults",
+    "source_ref": "internal:synthetic-run-r1",
+    "work_id": "STUDY-R1"
+  },
+  "summary": {
+    "baseline_records": 5,
+    "comparable_count": 2,
+    "delta_available_count": 2,
+    "incomparable_count": 3,
+    "mismatch_count": 1,
+    "missing_baseline_count": 1,
+    "missing_condition_count": 1,
+    "significance_testable_count": 2,
+    "total": 5
+  },
+  "synthetic": true,
+  "thresholds": {
+    "alpha": 0.05,
+    "direction_epsilon": 1e-09,
+    "min_sample_count_for_test": 2
+  },
+  "upstream_cross_references": {
+    "available": 2,
+    "note": "上游缺失不作失败；未来步骤不可作为上游，如实记录不可用",
+    "records": [
+      {
+        "available": true,
+        "path": "E:/research_project/070_hypothesis_testing/outputs/070_tests.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed",
+        "step": 70
+      },
+      {
+        "available": true,
+        "path": "E:/research_project/022_contradiction_identification/outputs/022_contradictions.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "6f1c83bfca7d4a16fa080b84153d4f9f1782e28a81f0bf0f39215d30ad52ad35",
+        "step": 22
+      }
+    ],
+    "targets": [
+      70,
+      22
+    ],
+    "unavailable": 0
+  },
+  "verdicts": [
+    {
+      "alpha": 0.05,
+      "baseline_id": "BASE-SAME-01",
+      "checks": [
+        {
+          "alias_applied": false,
+          "baseline_canonical": "syntheticbenchv2",
+          "baseline_raw": "synthetic-bench-v2",
+          "comparable": true,
+          "dimension": "dataset",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "syntheticbenchv2",
+          "study_raw": "Synthetic-Bench-V2"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "exactmatchstricttokenized",
+          "baseline_raw": "exact_match/strict/tokenized",
+          "comparable": true,
+          "dimension": "metric_definition",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "exactmatchstricttokenized",
+          "study_raw": "exact_match/strict/tokenized"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "closedbookzeroshotseedfixed",
+          "baseline_raw": "closed_book/zero_shot/seed_fixed",
+          "comparable": true,
+          "dimension": "evaluation_protocol",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "closedbookzeroshotseedfixed",
+          "study_raw": "closed_book/zero_shot/seed_fixed"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "testsplitadults",
+          "baseline_raw": "test_split/adults",
+          "comparable": true,
+          "dimension": "sample_scope",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "testsplitadults",
+          "study_raw": "test_split/adults"
+        }
+      ],
+      "comparable": true,
+      "direction": "positive",
+      "metric_delta": 0.07200000000000006,
+      "mismatched_dimensions": [],
+      "missing_conditions": [],
+      "note": "同条件可比（数据集、指标定义、评估口径、样本范围均一致）：差值 0.072，方向 positive，显著性已按两侧离散度与样本数计算",
+      "oriented_delta": 0.07200000000000006,
+      "p_two_sided": 5.892628458507156e-32,
+      "prev_hash": "7f6ed1757c28ccb64d5a3e251f24870ad0ee3cabc2a658b94b721de424868c41",
+      "record_hash": "8a9641ebfaf77003d48526ae49118e23425d9ba5ed12470624b84eac334dc41c",
+      "relative_delta": 0.09729729729729739,
+      "significance_detail": "z=11.7653，双侧尾概率 5.89263e-32，alpha=0.05",
+      "significance_testable": true,
+      "status": "comparable_same_conditions",
+      "study_id": "STUDY-R1",
+      "z_stat": 11.765286047998522
+    },
+    {
+      "alpha": 0.05,
+      "baseline_id": "BASE-ALIAS-01",
+      "checks": [
+        {
+          "alias_applied": true,
+          "baseline_canonical": "syntheticbenchv2",
+          "baseline_raw": "synbench2",
+          "comparable": true,
+          "dimension": "dataset",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_via_alias",
+          "status": "condition_equal",
+          "study_canonical": "syntheticbenchv2",
+          "study_raw": "Synthetic-Bench-V2"
+        },
+        {
+          "alias_applied": true,
+          "baseline_canonical": "exactmatchstricttokenized",
+          "baseline_raw": "em/strict/tokenized",
+          "comparable": true,
+          "dimension": "metric_definition",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_via_alias",
+          "status": "condition_equal",
+          "study_canonical": "exactmatchstricttokenized",
+          "study_raw": "exact_match/strict/tokenized"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "closedbookzeroshotseedfixed",
+          "baseline_raw": "closed_book/zero_shot/seed_fixed",
+          "comparable": true,
+          "dimension": "evaluation_protocol",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "closedbookzeroshotseedfixed",
+          "study_raw": "closed_book/zero_shot/seed_fixed"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "testsplitadults",
+          "baseline_raw": "test_split/adults",
+          "comparable": true,
+          "dimension": "sample_scope",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "testsplitadults",
+          "study_raw": "test_split/adults"
+        }
+      ],
+      "comparable": true,
+      "direction": "positive",
+      "metric_delta": 0.05700000000000005,
+      "mismatched_dimensions": [],
+      "missing_conditions": [],
+      "note": "同条件可比（数据集、指标定义、评估口径、样本范围均一致）：差值 0.057，方向 positive，显著性已按两侧离散度与样本数计算",
+      "oriented_delta": 0.05700000000000005,
+      "p_two_sided": 3.08361632833752e-19,
+      "prev_hash": "8a9641ebfaf77003d48526ae49118e23425d9ba5ed12470624b84eac334dc41c",
+      "record_hash": "3802e3ce0e638ce9a06c8fd35b75812e2002276c1719b606a901871663000527",
+      "relative_delta": 0.07549668874172193,
+      "significance_detail": "z=8.96568，双侧尾概率 3.08362e-19，alpha=0.05",
+      "significance_testable": true,
+      "status": "comparable_same_conditions",
+      "study_id": "STUDY-R1",
+      "z_stat": 8.965683765745439
+    },
+    {
+      "alpha": 0.05,
+      "baseline_id": "BASE-DIFF-DATA",
+      "checks": [
+        {
+          "alias_applied": false,
+          "baseline_canonical": "othersyntheticbench",
+          "baseline_raw": "other-synthetic-bench",
+          "comparable": false,
+          "dimension": "dataset",
+          "edit_distance": 7,
+          "near_match": false,
+          "reason": "condition_mismatch:dataset",
+          "status": "condition_mismatch",
+          "study_canonical": "syntheticbenchv2",
+          "study_raw": "Synthetic-Bench-V2"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "exactmatchstricttokenized",
+          "baseline_raw": "exact_match/strict/tokenized",
+          "comparable": true,
+          "dimension": "metric_definition",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "exactmatchstricttokenized",
+          "study_raw": "exact_match/strict/tokenized"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "closedbookzeroshotseedfixed",
+          "baseline_raw": "closed_book/zero_shot/seed_fixed",
+          "comparable": true,
+          "dimension": "evaluation_protocol",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "closedbookzeroshotseedfixed",
+          "study_raw": "closed_book/zero_shot/seed_fixed"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "testsplitadults",
+          "baseline_raw": "test_split/adults",
+          "comparable": true,
+          "dimension": "sample_scope",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "testsplitadults",
+          "study_raw": "test_split/adults"
+        }
+      ],
+      "comparable": false,
+      "direction": "not_computed",
+      "metric_delta": null,
+      "mismatched_dimensions": [
+        "dataset"
+      ],
+      "missing_conditions": [],
+      "note": "无法比较：比较条件不一致 数据集；不计算差值与方向",
+      "oriented_delta": null,
+      "p_two_sided": null,
+      "prev_hash": "3802e3ce0e638ce9a06c8fd35b75812e2002276c1719b606a901871663000527",
+      "record_hash": "07e0744a28a7bc222f6d8e7782a812acf35f6cd8a2c1ea30580a9a94b06a7198",
+      "relative_delta": null,
+      "significance_detail": "",
+      "significance_testable": false,
+      "status": "incomparable_condition_mismatch",
+      "study_id": "STUDY-R1",
+      "z_stat": null
+    },
+    {
+      "alpha": 0.05,
+      "baseline_id": "BASE-MISSING-PROTO",
+      "checks": [
+        {
+          "alias_applied": false,
+          "baseline_canonical": "syntheticbenchv2",
+          "baseline_raw": "Synthetic-Bench-V2",
+          "comparable": true,
+          "dimension": "dataset",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "syntheticbenchv2",
+          "study_raw": "Synthetic-Bench-V2"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "exactmatchstricttokenized",
+          "baseline_raw": "exact_match/strict/tokenized",
+          "comparable": true,
+          "dimension": "metric_definition",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "exactmatchstricttokenized",
+          "study_raw": "exact_match/strict/tokenized"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "",
+          "baseline_raw": "",
+          "comparable": false,
+          "dimension": "evaluation_protocol",
+          "edit_distance": 27,
+          "near_match": false,
+          "reason": "baseline_condition_missing:evaluation_protocol",
+          "status": "condition_missing_baseline",
+          "study_canonical": "closedbookzeroshotseedfixed",
+          "study_raw": "closed_book/zero_shot/seed_fixed"
+        },
+        {
+          "alias_applied": false,
+          "baseline_canonical": "testsplitadults",
+          "baseline_raw": "test_split/adults",
+          "comparable": true,
+          "dimension": "sample_scope",
+          "edit_distance": 0,
+          "near_match": false,
+          "reason": "condition_equal_after_normalization",
+          "status": "condition_equal",
+          "study_canonical": "testsplitadults",
+          "study_raw": "test_split/adults"
+        }
+      ],
+      "comparable": false,
+      "direction": "not_computed",
+      "metric_delta": null,
+      "mismatched_dimensions": [],
+      "missing_conditions": [
+        "evaluation_protocol"
+      ],
+      "note": "无法比较：缺比较条件 评估口径；不计算差值与方向",
+      "oriented_delta": null,
+      "p_two_sided": null,
+      "prev_hash": "07e0744a28a7bc222f6d8e7782a812acf35f6cd8a2c1ea30580a9a94b06a7198",
+      "record_hash": "7009527aee2085aad947990db020a38140a1e3d5dfe54bc70e780dfaea049255",
+      "relative_delta": null,
+      "significance_detail": "",
+      "significance_testable": false,
+      "status": "incomparable_missing_condition",
+      "study_id": "STUDY-R1",
+      "z_stat": null
+    },
+    {
+      "alpha": 0.05,
+      "baseline_id": "BASE-NO-METRIC",
+      "checks": [],
+      "comparable": false,
+      "direction": "not_computed",
+      "metric_delta": null,
+      "mismatched_dimensions": [],
+      "missing_conditions": [
+        "baseline_metric_value"
+      ],
+      "note": "无法比较：缺基线记录或基线无可比指标值（缺 baseline_metric_value）；不计算差值与方向",
+      "oriented_delta": null,
+      "p_two_sided": null,
+      "prev_hash": "7009527aee2085aad947990db020a38140a1e3d5dfe54bc70e780dfaea049255",
+      "record_hash": "457cf81db7993b87ebfaa05eaab4d56d4cbe1a997b79b93975568c7dbf2c07b3",
+      "relative_delta": null,
+      "significance_detail": "",
+      "significance_testable": false,
+      "status": "incomparable_missing_baseline",
+      "study_id": "STUDY-R1",
+      "z_stat": null
+    }
+  ],
+  "verification_files": [
+    "075_verification.json",
+    "075_self_test.json"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "acceptance_criteria": "主指标+分布同报；样本量透明；不选择性报告子集",
+  "artifacts": [
+    "069_descriptive.csv",
+    "069_descriptive.json",
+    "069_descriptive.jsonl",
+    "069_distribution_report.md",
+    "069_self_test.json",
+    "069_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 069_descriptive.csv 存在",
+      "evidence": "069_descriptive.csv",
+      "name": "main_csv_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "读回 16 行，表头字段 40 个",
+      "evidence": "069_descriptive.csv",
+      "name": "csv_readable_by_stdlib",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 16 应等于报告单元数 16",
+      "evidence": "069_descriptive.csv",
+      "name": "csv_row_count_matches_units",
+      "passed": true
+    },
+    {
+      "detail": "逐行核对点估计+28 项分布描述，缺失行数 0",
+      "evidence": "069_descriptive.csv",
+      "name": "point_and_distribution_co_reported_all_rows",
+      "passed": true
+    },
+    {
+      "detail": "分布描述字段 28 项均在表头",
+      "evidence": "069_descriptive.csv",
+      "name": "distribution_fields_present_in_header",
+      "passed": true
+    },
+    {
+      "detail": "逐行复算 N=有效N+缺失N，违规 0 行",
+      "evidence": "069_descriptive.csv",
+      "name": "sample_size_conservation_all_rows",
+      "passed": true
+    },
+    {
+      "detail": "每行列明 N/有效N/缺失数且有效N>0",
+      "evidence": "069_descriptive.csv",
+      "name": "sample_size_columns_present_and_positive",
+      "passed": true
+    },
+    {
+      "detail": "输入单元 12 个，报告单元 12 个，被隐藏 0 个",
+      "evidence": "069_verification.json",
+      "name": "no_hidden_input_cells",
+      "passed": true
+    },
+    {
+      "detail": "隐藏指标 0 个，隐藏分组 0 个",
+      "evidence": "069_verification.json",
+      "name": "no_hidden_metrics_or_groups",
+      "passed": true
+    },
+    {
+      "detail": "报告集合与输入全集严格相等（既无隐藏也无多报）",
+      "evidence": "069_verification.json",
+      "name": "reported_cells_equal_expected_no_selective_subset",
+      "passed": true
+    },
+    {
+      "detail": "整体单元 4 个覆盖 4 个指标",
+      "evidence": "069_descriptive.csv",
+      "name": "overall_unit_for_every_metric",
+      "passed": true
+    },
+    {
+      "detail": "逐组单元 12 行 = 输入组合 12 个",
+      "evidence": "069_descriptive.csv",
+      "name": "by_group_unit_for_every_input_cell",
+      "passed": true
+    },
+    {
+      "detail": "每行 bootstrap 均值置信区间下界 <= 上界",
+      "evidence": "069_descriptive.csv",
+      "name": "bootstrap_ci_ordered_all_rows",
+      "passed": true
+    },
+    {
+      "detail": "每行 Jarque-Bera 统计量有限且 p 值在 [0,1]",
+      "evidence": "069_descriptive.csv",
+      "name": "jarque_bera_finite_and_p_bounded",
+      "passed": true
+    },
+    {
+      "detail": "1.5×IQR 与 3×MAD 两种规则均列计数与明细",
+      "evidence": "069_descriptive.csv",
+      "name": "both_outlier_rules_reported_with_details",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 可重建为等价报告对象",
+      "evidence": "069_descriptive.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "核验记录逐条声明三条验收标准结论与原始验收文字",
+      "evidence": "069_verification.json",
+      "name": "verification_declares_three_criteria",
+      "passed": true
+    },
+    {
+      "detail": "分布报告包含全部指标名与原始验收标准文字",
+      "evidence": "069_distribution_report.md",
+      "name": "markdown_report_contains_all_metrics_and_criterion",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 104/104 通过",
+      "evidence": "069_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "自检模式输入显式声明 synthetic 与合成材料声明",
+      "evidence": "069_verification.json",
+      "name": "selftest_material_declared_synthetic",
+      "passed": true
+    },
+    {
+      "detail": "主产物 069_descriptive.csv 存在",
+      "evidence": "069_descriptive_stats/outputs/069_descriptive.csv",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['SYNTHETIC_SELFTEST']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:26+00:00",
+  "metrics": {
+    "completeness_passed": true,
+    "conservation_passed": true,
+    "coverage_passed": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "069_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/069_input.json",
+        "rows": 1,
+        "sha256": "91f93c917d69a34b7ee4c81eee239528e6373559d4ae1565c4fcc983ab362073"
+      }
+    ],
+    "distribution_fields_required": 28,
+    "hidden_items_count": 0,
+    "mode": "selftest",
+    "n_by_group_units": 12,
+    "n_expected_cells": 12,
+    "n_overall_units": 4,
+    "n_units": 16,
+    "selftest_passed": 104,
+    "selftest_total": 104,
+    "total_iqr_outliers": 6,
+    "total_mad_outliers": 7
+  },
+  "mode": "selftest",
+  "note": "逐观测实时计算描述统计；每个单元同报点估计与分布、逐行声明样本量、程序化比对输入与报告全集，不做选择性报告",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "descriptive_stats",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 69
+}

@@ -1,0 +1,75 @@
+{
+  "basis": "规范化 + 输入别名归一后完全相等",
+  "comparable_count": 2,
+  "dimension_labels": {
+    "dataset": "数据集",
+    "evaluation_protocol": "评估口径",
+    "metric_definition": "指标定义",
+    "sample_scope": "样本范围"
+  },
+  "dimensions": [
+    "dataset",
+    "metric_definition",
+    "evaluation_protocol",
+    "sample_scope"
+  ],
+  "incomparable_count": 3,
+  "rows": [
+    {
+      "baseline_id": "BASE-SAME-01",
+      "cells": {
+        "dataset": true,
+        "evaluation_protocol": true,
+        "metric_definition": true,
+        "sample_scope": true
+      },
+      "overall": true,
+      "status": "comparable_same_conditions"
+    },
+    {
+      "baseline_id": "BASE-ALIAS-01",
+      "cells": {
+        "dataset": true,
+        "evaluation_protocol": true,
+        "metric_definition": true,
+        "sample_scope": true
+      },
+      "overall": true,
+      "status": "comparable_same_conditions"
+    },
+    {
+      "baseline_id": "BASE-DIFF-DATA",
+      "cells": {
+        "dataset": false,
+        "evaluation_protocol": true,
+        "metric_definition": true,
+        "sample_scope": true
+      },
+      "overall": false,
+      "status": "incomparable_condition_mismatch"
+    },
+    {
+      "baseline_id": "BASE-MISSING-PROTO",
+      "cells": {
+        "dataset": true,
+        "evaluation_protocol": false,
+        "metric_definition": true,
+        "sample_scope": true
+      },
+      "overall": false,
+      "status": "incomparable_missing_condition"
+    },
+    {
+      "baseline_id": "BASE-NO-METRIC",
+      "cells": {
+        "dataset": false,
+        "evaluation_protocol": false,
+        "metric_definition": false,
+        "sample_scope": false
+      },
+      "overall": false,
+      "status": "incomparable_missing_baseline"
+    }
+  ],
+  "step": 75
+}

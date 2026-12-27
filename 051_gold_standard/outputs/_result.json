@@ -1,0 +1,255 @@
+{
+  "acceptance_criteria": "每条分歧有裁决理由；金标准冻结并打版本",
+  "artifacts": [
+    "051_gold.json",
+    "051_gold_structured.json",
+    "051_gold_records.csv",
+    "051_vote_comparison.csv",
+    "051_adjudications.jsonl",
+    "051_gold.md",
+    "051_freeze_record.json",
+    "051_verification.json",
+    "051_self_test.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "金标准条目 12 条",
+      "evidence": "051_gold.json",
+      "name": "gold_items_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "输入 12 / 金标准 12",
+      "evidence": "051_gold.json",
+      "name": "gold_item_count_equals_input",
+      "passed": true
+    },
+    {
+      "detail": "ID 集合一致，缺失 []，多余 []",
+      "evidence": "051_gold.json",
+      "name": "every_sample_id_covered",
+      "passed": true
+    },
+    {
+      "detail": "一致 4 + 裁决 8 = 12",
+      "evidence": "051_verification.json",
+      "name": "agreement_plus_adjudicated_equals_total",
+      "passed": true
+    },
+    {
+      "detail": "逐条闭环 8/8",
+      "evidence": "051_verification.json",
+      "name": "every_dispute_has_complete_adjudication",
+      "passed": true
+    },
+    {
+      "detail": "理由最短 78 字，要求 >= 12 字",
+      "evidence": "051_verification.json",
+      "name": "every_dispute_reason_explainable",
+      "passed": true
+    },
+    {
+      "detail": "依据规则存在性校验 8/8",
+      "evidence": "051_verification.json",
+      "name": "every_dispute_rule_refs_exist",
+      "passed": true
+    },
+    {
+      "detail": "裁决人登记 8/8",
+      "evidence": "051_verification.json",
+      "name": "every_dispute_has_adjudicator",
+      "passed": true
+    },
+    {
+      "detail": "有效日期 8/8",
+      "evidence": "051_verification.json",
+      "name": "every_dispute_date_valid",
+      "passed": true
+    },
+    {
+      "detail": "裁决标签枚举合法 8/8",
+      "evidence": "051_verification.json",
+      "name": "adjudication_labels_within_enum",
+      "passed": true
+    },
+    {
+      "detail": "关系分类分布 {'adopt_a': 2, 'adopt_b': 4, 'agreement': 4, 'third_label': 2}",
+      "evidence": "051_gold_records.csv",
+      "name": "relation_classes_valid",
+      "passed": true
+    },
+    {
+      "detail": "分歧解决率 1.0000",
+      "evidence": "051_verification.json",
+      "name": "resolution_rate_full",
+      "passed": true
+    },
+    {
+      "detail": "语义化版本 1.0.1",
+      "evidence": "051_freeze_record.json",
+      "name": "version_semantic_format",
+      "passed": true
+    },
+    {
+      "detail": "版本变更日志 2 条，末条版本 1.0.1",
+      "evidence": "051_freeze_record.json",
+      "name": "changelog_nonempty_and_versioned",
+      "passed": true
+    },
+    {
+      "detail": "冻结指纹 9788bc6e4491…，时间戳 2026-12-27T04:27:24+00:00",
+      "evidence": "051_gold.json",
+      "name": "frozen_fingerprint_present",
+      "passed": true
+    },
+    {
+      "detail": "冻结指纹 == 磁盘重算指纹：9788bc6e4491…",
+      "evidence": "051_gold.json",
+      "name": "frozen_fingerprint_matches_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "冻结集当前内容未触发违规",
+      "evidence": "051_freeze_record.json",
+      "name": "freeze_integrity_current_no_violation",
+      "passed": true
+    },
+    {
+      "detail": "变更检测探针 4 项，三类变更均被判违规",
+      "evidence": "051_verification.json",
+      "name": "tamper_detection_effective",
+      "passed": true
+    },
+    {
+      "detail": "多数/加权投票结果可从输入逐条重算复现",
+      "evidence": "051_vote_comparison.csv",
+      "name": "vote_results_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 12 / 金标准条目 12",
+      "evidence": "051_gold_records.csv",
+      "name": "csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行数 8 / 裁决 8",
+      "evidence": "051_adjudications.jsonl",
+      "name": "jsonl_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "051_gold_structured.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 回写验收标准与冻结指纹",
+      "evidence": "051_gold.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "051_gold.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 139/139 通过",
+      "evidence": "051_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 051_gold.json 存在",
+      "evidence": "051_gold_standard/outputs/051_gold.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 25 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 4 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_049', 'UPSTREAM_STEP_050']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:24+00:00",
+  "metrics": {
+    "data_origins": [
+      {
+        "name": "upstream_049",
+        "origin": "UPSTREAM_STEP_049",
+        "path": "049_eval_set_annotation/outputs/049_annotations_v1.json",
+        "rows": 1,
+        "sha256": "704c66e243036ede21605480b9ea441e007f8e4688c30894be8839c92bccad5e"
+      },
+      {
+        "name": "upstream_050",
+        "origin": "UPSTREAM_STEP_050",
+        "path": "050_second_annotator/outputs/050_agreement.json",
+        "rows": 1,
+        "sha256": "91b492c13f4f0a3143ccf3b3e9d1fa7004e49c27eca78c20d76d3598f3fc05f5"
+      },
+      {
+        "name": "051_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/051_input.json",
+        "rows": 1,
+        "sha256": "08b778e43c8b889795598f138f75e97ef2d5ffb91ddeffcd95456252d2973e59"
+      },
+      {
+        "name": "051_previous_freeze",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/051_previous_freeze.json",
+        "rows": 1,
+        "sha256": "5c4eb9018b47359b7791eb9bd776e163233c6cf7167a17a8dfbac83765068ca3"
+      }
+    ],
+    "disputes": 8,
+    "freeze_consistent": true,
+    "frozen_at": "2026-12-27T04:27:24+00:00",
+    "frozen_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633",
+    "gold_items": 12,
+    "input_samples": 12,
+    "mode": "selftest",
+    "resolution_rate": 1.0,
+    "resolved_disputes": 8,
+    "self_test_passed": 139,
+    "self_test_total": 139,
+    "tamper_detection_effective": true,
+    "upstream_049_available": true,
+    "upstream_050_available": true,
+    "version": "1.0.1",
+    "version_id": "gold-standard-1.0.1"
+  },
+  "mode": "selftest",
+  "note": "金标准标签全部来自两方一致或人工裁决记录；多数/加权投票仅作对照，冻结集以 SHA-256 指纹登记并打版本",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "gold_standard",
+  "started_at": "2026-12-27T04:27:24+00:00",
+  "step": 51
+}

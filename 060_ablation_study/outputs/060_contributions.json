@@ -1,0 +1,76 @@
+{
+  "contributions": [
+    {
+      "ablated_metric": 0.833333,
+      "config_id": "CFG_RM_01",
+      "delta_vs_full": 0.0,
+      "flags": [
+        "zero_contribution",
+        "non_positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M01_relevance_gate",
+      "relative_ratio": 0.0,
+      "row_count": 15,
+      "sign": "zero",
+      "signed_delta": 0.0
+    },
+    {
+      "ablated_metric": 0.666667,
+      "config_id": "CFG_RM_02",
+      "delta_vs_full": -0.166666,
+      "flags": [
+        "positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M02_context_fusion",
+      "relative_ratio": 0.199999,
+      "row_count": 15,
+      "sign": "positive",
+      "signed_delta": 0.166666
+    },
+    {
+      "ablated_metric": 0.916667,
+      "config_id": "CFG_RM_03",
+      "delta_vs_full": 0.083334,
+      "flags": [
+        "unexpected_gain",
+        "negative_contribution",
+        "non_positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M03_lexical_bias",
+      "relative_ratio": -0.100001,
+      "row_count": 15,
+      "sign": "negative",
+      "signed_delta": -0.083334
+    },
+    {
+      "ablated_metric": 0.833333,
+      "config_id": "CFG_RM_04",
+      "delta_vs_full": 0.0,
+      "flags": [
+        "zero_contribution",
+        "non_positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M04_confidence_shaping",
+      "relative_ratio": 0.0,
+      "row_count": 15,
+      "sign": "zero",
+      "signed_delta": 0.0
+    }
+  ],
+  "formula": "contribution = full_primary_metric - ablated_primary_metric",
+  "full_reference_metric": 0.833333,
+  "generated_at_utc": "2026-12-27T05:44:01+00:00",
+  "non_positive_explicitly_flagged": true,
+  "table_field_order": [
+    "config_id",
+    "removed_module_id",
+    "row_count",
+    "primary_metric",
+    "contribution",
+    "delta_vs_full"
+  ]
+}

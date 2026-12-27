@@ -1,0 +1,634 @@
+{
+  "cases": [
+    {
+      "actual": "rule_correction",
+      "expected": "rule_correction",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "042_structured_v2",
+      "expected": "042_structured_v2",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "lcs_classic",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "lcs_lines",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.9599628032746725,
+      "expected": 1.959964,
+      "name": "inv_normal_975",
+      "passed": true
+    },
+    {
+      "actual": 0.049999826755250165,
+      "expected": 0.05,
+      "name": "chi2_sf_1df",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wilson_contains_point",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wilson_bounds_unit",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "wilson_zero_lower",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "wilson_full_upper",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_and_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cond_and_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_not",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_in_list",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cond_in_list_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_or_and_precedence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_parentheses",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_numeric_compare",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_record_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cond_matches",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cond_matches_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "malformed_expression_rejected",
+      "passed": true
+    },
+    {
+      "actual": [
+        12.5,
+        true
+      ],
+      "expected": [
+        12.5,
+        true
+      ],
+      "name": "action_coerce",
+      "passed": true
+    },
+    {
+      "actual": [
+        "oops",
+        false
+      ],
+      "expected": [
+        "oops",
+        false
+      ],
+      "name": "action_coerce_bad",
+      "passed": true
+    },
+    {
+      "actual": [
+        "mmol/L",
+        true
+      ],
+      "expected": [
+        "mmol/L",
+        true
+      ],
+      "name": "action_normalize_unit",
+      "passed": true
+    },
+    {
+      "actual": [
+        "kPa",
+        false
+      ],
+      "expected": [
+        "kPa",
+        false
+      ],
+      "name": "action_normalize_unit_noop",
+      "passed": true
+    },
+    {
+      "actual": [
+        "x",
+        true
+      ],
+      "expected": [
+        "x",
+        true
+      ],
+      "name": "action_strip",
+      "passed": true
+    },
+    {
+      "actual": [
+        "10.1000/a",
+        true
+      ],
+      "expected": [
+        "10.1000/a",
+        true
+      ],
+      "name": "action_reformat_doi",
+      "passed": true
+    },
+    {
+      "actual": [
+        "9.9_x",
+        true
+      ],
+      "expected": [
+        "9.9_x",
+        true
+      ],
+      "name": "action_append_suffix",
+      "passed": true
+    },
+    {
+      "actual": [
+        "v",
+        false
+      ],
+      "expected": [
+        "v",
+        false
+      ],
+      "name": "action_identity",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "detect_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "doi_bad",
+        "unit_case",
+        "value_as_string",
+        "whitespace"
+      ],
+      "expected": [
+        "doi_bad",
+        "unit_case",
+        "value_as_string",
+        "whitespace"
+      ],
+      "name": "detect_dirty_set",
+      "passed": true
+    },
+    {
+      "actual": [
+        "missing_field"
+      ],
+      "expected": [
+        "missing_field"
+      ],
+      "name": "detect_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        "type_mismatch"
+      ],
+      "expected": [
+        "type_mismatch"
+      ],
+      "name": "detect_type_mismatch",
+      "passed": true
+    },
+    {
+      "actual": [
+        "out_of_range"
+      ],
+      "expected": [
+        "out_of_range"
+      ],
+      "name": "detect_out_of_range",
+      "passed": true
+    },
+    {
+      "actual": 3.14,
+      "expected": 3.14,
+      "name": "parser_value_coerced",
+      "passed": true
+    },
+    {
+      "actual": "mmol/L",
+      "expected": "mmol/L",
+      "name": "parser_unit_normalized",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parser_change_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "R2"
+      ],
+      "expected": [
+        "R1",
+        "R2"
+      ],
+      "name": "parser_change_rule_ids",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "error_rate_numerator",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "error_rate_denominator",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "error_rate_point",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "error_rate_ci_contains",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unified_diff_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unified_diff_hunk",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unified_diff_minus_plus",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "X",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "X",
+        "C"
+      ],
+      "name": "unified_diff_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "diff_opcodes_has_equal",
+      "passed": true
+    },
+    {
+      "actual": "modified",
+      "expected": "modified",
+      "name": "diff_block_modified",
+      "passed": true
+    },
+    {
+      "actual": "deleted",
+      "expected": "deleted",
+      "name": "diff_block_deleted",
+      "passed": true
+    },
+    {
+      "actual": "added",
+      "expected": "added",
+      "name": "diff_block_added",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "diff_block_count",
+      "passed": true
+    },
+    {
+      "actual": "061b4df46a282aef39a137b5fd46580469dee2b0b882c1cc69f14f66a1577e4e",
+      "expected": "061b4df46a282aef39a137b5fd46580469dee2b0b882c1cc69f14f66a1577e4e",
+      "name": "fingerprint_order_independent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_hex_len",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "hash_chain_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hash_chain_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "hash_chain_tamper_detected",
+      "passed": true
+    },
+    {
+      "actual": "0000000000000000000000000000000000000000000000000000000000000000",
+      "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+      "name": "hash_chain_genesis",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "binding_valid",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "binding_coverage",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "binding_case_coverage",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "binding_dangling_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "binding_unbound_rejected",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "field_change_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "field_change_bound",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "field_change_coverage",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "diff_block_coverage",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "regression_count",
+      "passed": true
+    },
+    {
+      "actual": "S2",
+      "expected": "S2",
+      "name": "regression_record",
+      "passed": true
+    },
+    {
+      "actual": "type_mismatch",
+      "expected": "type_mismatch",
+      "name": "regression_type",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "fixed_event_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "table_regression_row",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "table_fixed_row",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "table_net_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "regression_screen_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "regression_hidden_intercepted",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "dataclass_roundtrip_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dataclass_roundtrip_all",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pipeline_before_errors",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pipeline_after_errors",
+      "passed": true
+    },
+    {
+      "actual": 12.5,
+      "expected": 12.5,
+      "name": "pipeline_value_fixed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "type_mismatch"
+      ],
+      "expected": [
+        "type_mismatch"
+      ],
+      "name": "pipeline_regression_type",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pipeline_regression_listed",
+      "passed": true
+    }
+  ],
+  "passed": 90,
+  "total": 90
+}

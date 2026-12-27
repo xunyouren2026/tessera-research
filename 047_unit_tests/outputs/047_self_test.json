@@ -1,0 +1,718 @@
+{
+  "cases": [
+    {
+      "actual": "unit_tests",
+      "expected": "unit_tests",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "047_tests",
+      "expected": "047_tests",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": [
+        "normal",
+        "boundary",
+        "exceptional"
+      ],
+      "expected": [
+        "normal",
+        "boundary",
+        "exceptional"
+      ],
+      "name": "categories_constant",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.049999826755250165,
+      "expected": 0.05,
+      "name": "chi2_sf_1df",
+      "passed": true
+    },
+    {
+      "actual": 0.9999999989999999,
+      "expected": 1.0,
+      "name": "chi2_sf_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "inverse_normal_975",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "inverse_normal_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 0.9630051925239981,
+      "expected": 0.963002,
+      "name": "wilson_lower_bound_100_of_100",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_q0",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "percentile_q1",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_bytes_abc",
+      "passed": true
+    },
+    {
+      "actual": "normal",
+      "expected": "normal",
+      "name": "classify_normal",
+      "passed": true
+    },
+    {
+      "actual": "boundary",
+      "expected": "boundary",
+      "name": "classify_boundary",
+      "passed": true
+    },
+    {
+      "actual": "exceptional",
+      "expected": "exceptional",
+      "name": "classify_exceptional",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "classify_unknown",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_case_id_valid_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_case_id_valid_bad",
+      "passed": true
+    },
+    {
+      "actual": "ab_c_12",
+      "expected": "ab_c_12",
+      "name": "normalize_identifier_basic",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "source_case_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "boundary",
+        "exceptional",
+        "normal"
+      ],
+      "expected": [
+        "boundary",
+        "exceptional",
+        "normal"
+      ],
+      "name": "source_three_categories",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_normal_ge_1",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_boundary_ge_1",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_exceptional_ge_1",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_all_valid_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_all_have_targets",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_all_have_expected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_all_have_line_numbers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_exceptional_all_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "IndexError",
+        "KeyError",
+        "TypeError",
+        "ValueError",
+        "ZeroDivisionError"
+      ],
+      "expected": [
+        "IndexError",
+        "KeyError",
+        "TypeError",
+        "ValueError",
+        "ZeroDivisionError"
+      ],
+      "name": "source_exception_names",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_normal_no_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_specs_all_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "audit_clean",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "audit_total_matches",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "audit_with_raises_matches",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "negative_source_case_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "negative_source_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "negative_source_failed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "negative_source_not_clean",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_id": "test_normal_x",
+        "category": "normal",
+        "expected": "5",
+        "has_raises_assertion": false,
+        "line_no": 10,
+        "raises_exception": "",
+        "target_function": "clamp"
+      },
+      "expected": {
+        "case_id": "test_normal_x",
+        "category": "normal",
+        "expected": "5",
+        "has_raises_assertion": false,
+        "line_no": 10,
+        "raises_exception": "",
+        "target_function": "clamp"
+      },
+      "name": "roundtrip_case_spec",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actual": "OK",
+        "case_id": "test_normal_x",
+        "category": "normal",
+        "detail": "",
+        "expected": "5",
+        "status": "passed",
+        "target_function": "clamp",
+        "test_id": "mod.Cls.test_normal_x"
+      },
+      "expected": {
+        "actual": "OK",
+        "case_id": "test_normal_x",
+        "category": "normal",
+        "detail": "",
+        "expected": "5",
+        "status": "passed",
+        "target_function": "clamp",
+        "test_id": "mod.Cls.test_normal_x"
+      },
+      "name": "roundtrip_outcome",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_green": true,
+        "counts": {
+          "boundary": 17,
+          "exceptional": 14,
+          "normal": 14
+        },
+        "duration_seconds": 0.01,
+        "errors": 0,
+        "failed": 0,
+        "pass_rate": 1.0,
+        "passed": 45,
+        "ran_tests": 45,
+        "skipped": 0,
+        "total": 45
+      },
+      "expected": {
+        "all_green": true,
+        "counts": {
+          "boundary": 17,
+          "exceptional": 14,
+          "normal": 14
+        },
+        "duration_seconds": 0.01,
+        "errors": 0,
+        "failed": 0,
+        "pass_rate": 1.0,
+        "passed": 45,
+        "ran_tests": 45,
+        "skipped": 0,
+        "total": 45
+      },
+      "name": "roundtrip_summary",
+      "passed": true
+    },
+    {
+      "actual": {
+        "passed": true,
+        "total_exceptional": 14,
+        "unasserted_case_ids": [],
+        "with_raises": 14
+      },
+      "expected": {
+        "passed": true,
+        "total_exceptional": 14,
+        "unasserted_case_ids": [],
+        "with_raises": 14
+      },
+      "name": "roundtrip_assertion_audit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "source_or_output",
+        "name": "under_test.py",
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "size_bytes": 3
+      },
+      "expected": {
+        "kind": "source_or_output",
+        "name": "under_test.py",
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "size_bytes": 3
+      },
+      "name": "roundtrip_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_definitions": [
+          {
+            "case_id": "test_normal_x",
+            "category": "normal"
+          }
+        ],
+        "categories": [
+          "normal",
+          "boundary",
+          "exceptional"
+        ],
+        "category_definitions": {
+          "normal": "typical"
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "description": "d",
+        "expected_exceptions": [
+          "ValueError"
+        ],
+        "function_specs": [
+          {
+            "name": "clamp"
+          }
+        ],
+        "min_per_category": 1,
+        "notice": "SYNTHETIC",
+        "require_raises": true
+      },
+      "expected": {
+        "case_definitions": [
+          {
+            "case_id": "test_normal_x",
+            "category": "normal"
+          }
+        ],
+        "categories": [
+          "normal",
+          "boundary",
+          "exceptional"
+        ],
+        "category_definitions": {
+          "normal": "typical"
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "description": "d",
+        "expected_exceptions": [
+          "ValueError"
+        ],
+        "function_specs": [
+          {
+            "name": "clamp"
+          }
+        ],
+        "min_per_category": 1,
+        "notice": "SYNTHETIC",
+        "require_raises": true
+      },
+      "name": "roundtrip_input",
+      "passed": true
+    },
+    {
+      "actual": {
+        "file": "a.txt",
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "size_bytes": 3
+      },
+      "expected": {
+        "file": "a.txt",
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "size_bytes": 3
+      },
+      "name": "roundtrip_index",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_record_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_record_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "summary_pass_rate_100",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "in_process_tests_run",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "in_process_was_successful",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "in_process_all_ids_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "in_process_console_has_ran",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "in_process_console_has_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "in_process_console_has_case_ids",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "in_process_summary_pass_rate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "in_process_summary_all_green",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "in_process_outcomes_all_passed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "boundary",
+        "exceptional",
+        "normal"
+      ],
+      "expected": [
+        "boundary",
+        "exceptional",
+        "normal"
+      ],
+      "name": "in_process_three_categories",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "in_process_registry_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_header_contains_case_id",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "csv_rows_parseable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jsonl_lines_parseable",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "jsonl_line_count",
+      "passed": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "json_registry_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_results_parseable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_contains_all_case_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_failure_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_green_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "readme_mentions_runner",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "index_record_sha256",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "index_record_size",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprints_all_valid",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "fingerprints_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "under_test_source_compiles",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "test_suite_source_compiles",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "runner_source_compiles",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_missing_synthetic_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_input_exceptional_without_raises_blocked",
+      "passed": true
+    }
+  ],
+  "passed": 88,
+  "total": 88
+}

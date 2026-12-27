@@ -1,0 +1,194 @@
+{
+  "contributions_match": true,
+  "contributions_recomputed": [
+    {
+      "ablated_metric": 0.833333,
+      "config_id": "CFG_RM_01",
+      "delta_vs_full": 0.0,
+      "flags": [
+        "zero_contribution",
+        "non_positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M01_relevance_gate",
+      "relative_ratio": 0.0,
+      "row_count": 15,
+      "sign": "zero",
+      "signed_delta": 0.0
+    },
+    {
+      "ablated_metric": 0.666667,
+      "config_id": "CFG_RM_02",
+      "delta_vs_full": -0.166666,
+      "flags": [
+        "positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M02_context_fusion",
+      "relative_ratio": 0.199999,
+      "row_count": 15,
+      "sign": "positive",
+      "signed_delta": 0.166666
+    },
+    {
+      "ablated_metric": 0.916667,
+      "config_id": "CFG_RM_03",
+      "delta_vs_full": 0.083334,
+      "flags": [
+        "unexpected_gain",
+        "negative_contribution",
+        "non_positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M03_lexical_bias",
+      "relative_ratio": -0.100001,
+      "row_count": 15,
+      "sign": "negative",
+      "signed_delta": -0.083334
+    },
+    {
+      "ablated_metric": 0.833333,
+      "config_id": "CFG_RM_04",
+      "delta_vs_full": 0.0,
+      "flags": [
+        "zero_contribution",
+        "non_positive_contribution"
+      ],
+      "full_metric": 0.833333,
+      "module_id": "M04_confidence_shaping",
+      "relative_ratio": 0.0,
+      "row_count": 15,
+      "sign": "zero",
+      "signed_delta": 0.0
+    }
+  ],
+  "generated_at_utc": "2026-12-27T05:44:01+00:00",
+  "hash_chain_recomputed_ok": true,
+  "jsonl_row_count": 75,
+  "recomputed_metrics": {
+    "CFG_FULL": {
+      "config_id": "CFG_FULL",
+      "correct": 10,
+      "failed": 3,
+      "failure_reasons": {
+        "dimension_mismatch": 1,
+        "empty_feature_vector": 1,
+        "missing_feature_vector": 1
+      },
+      "incorrect": 2,
+      "is_full": true,
+      "mean_confidence": 0.823583,
+      "per_output": {
+        "irrelevant": 4,
+        "partial": 3,
+        "relevant": 2,
+        "undecidable": 3
+      },
+      "primary_metric": 0.833333,
+      "removed_module_id": "",
+      "row_count": 15,
+      "success": 12,
+      "total": 15
+    },
+    "CFG_RM_01": {
+      "config_id": "CFG_RM_01",
+      "correct": 10,
+      "failed": 3,
+      "failure_reasons": {
+        "dimension_mismatch": 1,
+        "empty_feature_vector": 1,
+        "missing_feature_vector": 1
+      },
+      "incorrect": 2,
+      "is_full": false,
+      "mean_confidence": 0.846349,
+      "per_output": {
+        "irrelevant": 4,
+        "partial": 3,
+        "relevant": 2,
+        "undecidable": 3
+      },
+      "primary_metric": 0.833333,
+      "removed_module_id": "M01_relevance_gate",
+      "row_count": 15,
+      "success": 12,
+      "total": 15
+    },
+    "CFG_RM_02": {
+      "config_id": "CFG_RM_02",
+      "correct": 8,
+      "failed": 3,
+      "failure_reasons": {
+        "dimension_mismatch": 1,
+        "empty_feature_vector": 1,
+        "missing_feature_vector": 1
+      },
+      "incorrect": 4,
+      "is_full": false,
+      "mean_confidence": 0.832682,
+      "per_output": {
+        "irrelevant": 5,
+        "partial": 2,
+        "relevant": 3,
+        "undecidable": 2
+      },
+      "primary_metric": 0.666667,
+      "removed_module_id": "M02_context_fusion",
+      "row_count": 15,
+      "success": 12,
+      "total": 15
+    },
+    "CFG_RM_03": {
+      "config_id": "CFG_RM_03",
+      "correct": 11,
+      "failed": 3,
+      "failure_reasons": {
+        "dimension_mismatch": 1,
+        "empty_feature_vector": 1,
+        "missing_feature_vector": 1
+      },
+      "incorrect": 1,
+      "is_full": false,
+      "mean_confidence": 0.844599,
+      "per_output": {
+        "irrelevant": 2,
+        "partial": 3,
+        "relevant": 5,
+        "undecidable": 2
+      },
+      "primary_metric": 0.916667,
+      "removed_module_id": "M03_lexical_bias",
+      "row_count": 15,
+      "success": 12,
+      "total": 15
+    },
+    "CFG_RM_04": {
+      "config_id": "CFG_RM_04",
+      "correct": 10,
+      "failed": 3,
+      "failure_reasons": {
+        "dimension_mismatch": 1,
+        "empty_feature_vector": 1,
+        "missing_feature_vector": 1
+      },
+      "incorrect": 2,
+      "is_full": false,
+      "mean_confidence": 0.822997,
+      "per_output": {
+        "irrelevant": 4,
+        "partial": 3,
+        "relevant": 2,
+        "undecidable": 3
+      },
+      "primary_metric": 0.833333,
+      "removed_module_id": "M04_confidence_shaping",
+      "row_count": 15,
+      "success": 12,
+      "total": 15
+    }
+  },
+  "recorded_metrics_match": true,
+  "results_sha256_match": true,
+  "results_sha256_recomputed": "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f",
+  "results_sha256_recorded": "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f"
+}

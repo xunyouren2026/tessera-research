@@ -1,0 +1,147 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "frozen_at": "2026-11-10T09:00:00Z",
+  "protocol_entries": {
+    "version": "1.4.0",
+    "dataset_and_split": {
+      "train": {"path": "data/train_v3.jsonl", "ratio": 0.7, "seed": 20261115},
+      "val": {"path": "data/val_v3.jsonl", "ratio": 0.2, "seed": 20261115},
+      "test": {"path": "data/test_v3.jsonl", "ratio": 0.1, "seed": 20261115}
+    },
+    "parameters": {
+      "learning_rate": {"value": 0.001, "derivation": "0.001", "unit": "-"},
+      "batch_size": {"value": 32, "derivation": "32", "unit": "samples"},
+      "rounds": {"value": 5, "derivation": "5", "unit": "count"},
+      "conditions": {"value": 3, "derivation": "3", "unit": "count"},
+      "samples_per_condition": {"value": 100, "derivation": "100", "unit": "count"},
+      "total_runs": {"value": 1500, "derivation": "rounds * conditions * samples_per_condition", "unit": "count"},
+      "max_attempts_per_sample": {"value": 4, "derivation": "3 + 1", "unit": "count"}
+    },
+    "seed": 20261115,
+    "evaluation_metrics": ["exact_match", "f1", "latency_ms"],
+    "system_inventory": [
+      {"component": "runner", "version": "2.4.1"},
+      {"component": "model", "version": "0.9.3"},
+      {"component": "tokenizer", "version": "1.2.0"}
+    ],
+    "run_order": ["load_dataset", "init_seed", "warmup", "run_condition", "collect", "finalize"],
+    "stopping_conditions": [
+      {"condition": "max_rounds_reached", "threshold": 5},
+      {"condition": "wall_clock_budget", "threshold_minutes": 180}
+    ]
+  },
+  "execution_records": [
+    {
+      "record_id": "EXEC-001",
+      "sample_id": "S-001",
+      "started_at": "2026-11-10T10:00:00Z",
+      "ended_at": "2026-11-10T10:04:30Z",
+      "status": "ok",
+      "attempt": 1,
+      "error_category": ""
+    },
+    {
+      "record_id": "EXEC-002",
+      "sample_id": "S-002",
+      "started_at": "2026-11-10T18:30:00+08:00",
+      "ended_at": "2026-11-10T18:36:00+08:00",
+      "status": "ok",
+      "attempt": 1,
+      "error_category": ""
+    },
+    {
+      "record_id": "EXEC-003",
+      "sample_id": "S-003",
+      "started_at": "2026-11-10T11:00:00",
+      "ended_at": "2026-11-10T11:02:00",
+      "status": "ok",
+      "attempt": 2,
+      "error_category": "timeout"
+    },
+    {
+      "record_id": "EXEC-004",
+      "sample_id": "S-004",
+      "started_at": "2026-11-10T12:15:30Z",
+      "ended_at": "2026-11-10T12:16:00Z",
+      "status": "failed",
+      "attempt": 1,
+      "error_category": "rate_limit"
+    }
+  ],
+  "retry_policy": {
+    "max_retries": 3,
+    "backoff_strategy": "exponential",
+    "backoff_base_seconds": 2.0,
+    "backoff_multiplier": 2.0,
+    "retryable_categories": ["timeout", "rate_limit", "transient_network", "resource_busy"],
+    "non_retryable_categories": ["invalid_input", "schema_mismatch", "permission_denied"],
+    "failure_record_fields": ["record_id", "timestamp", "sample_id", "attempt", "error_category", "status", "message", "stack_digest"],
+    "continue_on_failure": true,
+    "max_total_attempts": 4
+  },
+  "change_records": [
+    {
+      "change_id": "CHG-001",
+      "field": "parameters.learning_rate.value",
+      "before_value": 0.001,
+      "after_value": 0.0005,
+      "reason": "依据预实验记录下调学习率以稳定收敛，避免训练过程震荡",
+      "applicant": "researcher_a",
+      "approver": "pi_chen",
+      "approved_at": "2026-11-10T13:50:00Z",
+      "timestamp": "2026-11-10T14:00:00Z"
+    },
+    {
+      "change_id": "CHG-002",
+      "field": "parameters.batch_size.value",
+      "before_value": 32,
+      "after_value": 64,
+      "reason": "",
+      "applicant": "researcher_b",
+      "approver": "pi_chen",
+      "approved_at": "2026-11-10T14:50:00Z",
+      "timestamp": "2026-11-10T15:00:00Z"
+    },
+    {
+      "change_id": "CHG-003",
+      "field": "stopping_conditions.1.threshold_minutes",
+      "before_value": 180,
+      "after_value": 200,
+      "reason": "为长尾样本补充运行时间余量，避免提前触发墙钟停止条件",
+      "applicant": "researcher_a",
+      "approver": "pi_li",
+      "approved_at": "2026-11-10T15:50:00Z",
+      "timestamp": "2026-11-10T16:00:00Z"
+    }
+  ],
+  "post_freeze_observation": {
+    "version": "1.4.0",
+    "dataset_and_split": {
+      "train": {"path": "data/train_v3.jsonl", "ratio": 0.7, "seed": 20261115},
+      "val": {"path": "data/val_v3.jsonl", "ratio": 0.2, "seed": 20261115},
+      "test": {"path": "data/test_v3.jsonl", "ratio": 0.1, "seed": 20261115}
+    },
+    "parameters": {
+      "learning_rate": {"value": 0.0005, "derivation": "0.001", "unit": "-"},
+      "batch_size": {"value": 32, "derivation": "32", "unit": "samples"},
+      "rounds": {"value": 5, "derivation": "5", "unit": "count"},
+      "conditions": {"value": 3, "derivation": "3", "unit": "count"},
+      "samples_per_condition": {"value": 100, "derivation": "100", "unit": "count"},
+      "total_runs": {"value": 1500, "derivation": "rounds * conditions * samples_per_condition", "unit": "count"},
+      "max_attempts_per_sample": {"value": 4, "derivation": "3 + 1", "unit": "count"}
+    },
+    "seed": 99999999,
+    "evaluation_metrics": ["exact_match", "f1", "latency_ms"],
+    "system_inventory": [
+      {"component": "runner", "version": "2.4.1"},
+      {"component": "model", "version": "0.9.3"},
+      {"component": "tokenizer", "version": "1.2.0"}
+    ],
+    "run_order": ["load_dataset", "init_seed", "warmup", "run_condition", "collect", "finalize"],
+    "stopping_conditions": [
+      {"condition": "max_rounds_reached", "threshold": 5},
+      {"condition": "wall_clock_budget", "threshold_minutes": 200}
+    ]
+  }
+}

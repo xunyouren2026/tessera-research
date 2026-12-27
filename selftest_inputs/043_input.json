@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "corpus_description": "离线合成的技术短句集合，仅用于验证倒排索引、BM25 打分与抽样查询代码路径真实可执行；不是科研语料，也不是研究结论。",
+  "corpus": [
+    {"id": "doc_01", "text": "Inverted index maps each term to a postings list for fast full text retrieval."},
+    {"id": "doc_02", "text": "BM25 ranking combines term frequency and inverse document frequency with length normalization."},
+    {"id": "doc_03", "text": "Boolean retrieval supports conjunction disjunction negation operators evaluated over the inverted index."},
+    {"id": "doc_04", "text": "Tokenization splits raw text into terms and normalizes case punctuation and whitespace."},
+    {"id": "doc_05", "text": "Positional postings record term positions inside documents to support phrase queries."},
+    {"id": "doc_06", "text": "Inverse document frequency smoothing avoids zero weights for terms appearing everywhere."},
+    {"id": "doc_07", "text": "A deterministic index rebuild reproduces byte identical postings under a fixed seed and version."},
+    {"id": "doc_08", "text": "Query coverage measures how many query terms appear in the index lexicon."},
+    {"id": "doc_09", "text": "Stable ranking breaks score ties by document identifier in ascending order."},
+    {"id": "doc_10", "text": "Document length and average document length drive BM25 length normalization factor."},
+    {"id": "doc_11", "text": "倒排索引把词项映射到 posting 列表，支持快速全文检索。"}
+  ],
+  "build_params": {
+    "k1": 1.5,
+    "b": 0.75,
+    "idf_smoothing": "lucene",
+    "remove_stopwords": true,
+    "lowercase": true,
+    "seed": 20261115,
+    "top_k_default": 5
+  },
+  "sampled_queries": [
+    {"id": "q1", "query": "inverted AND index", "expected_doc_ids": ["doc_01", "doc_03"], "top_k": 5, "note": "两个词项同时出现的文档应被 AND 命中"},
+    {"id": "q2", "query": "bm25 AND ranking", "expected_doc_ids": ["doc_02"], "top_k": 5, "note": "词项大小写经规范化后仍可命中"},
+    {"id": "q3", "query": "postings OR lexicon", "expected_doc_ids": ["doc_01", "doc_08"], "top_k": 5, "note": "OR 取并集"},
+    {"id": "q4", "query": "index AND NOT boolean", "expected_doc_ids": ["doc_01", "doc_07"], "top_k": 5, "note": "NOT 从候选中排除含该词项的文档"},
+    {"id": "q5", "query": "frequency AND smoothing", "expected_doc_ids": ["doc_06"], "top_k": 5, "note": "交集仅剩同时含两个词项的文档"},
+    {"id": "q6", "query": "deterministic AND rebuild", "expected_doc_ids": ["doc_07"], "top_k": 5, "note": "单文档命中"},
+    {"id": "q7", "query": "document AND length", "expected_doc_ids": ["doc_10"], "top_k": 5, "note": "BM25 长度归一化相关词项"},
+    {"id": "q8", "query": "term AND frequency AND length", "expected_doc_ids": ["doc_02"], "top_k": 5, "note": "多操作符连续 AND 的优先级一致性"},
+    {"id": "q9", "query": "nonexistentterm", "expected_doc_ids": [], "top_k": 3, "note": "覆盖度探针：该词项不在词表中，期望零命中且不列入命中计数"}
+  ]
+}

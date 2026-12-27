@@ -1,0 +1,40 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 52,
+  "seed": 20261115,
+  "eval_set": {
+    "name": "synthetic_eval_v1",
+    "version": "1.0",
+    "samples": [
+      {"sample_id": "S001", "features": [0.10, 0.20, 0.30], "expected": 0.35, "tag": "typical", "trigger": "none"},
+      {"sample_id": "S002", "features": [0.90, 0.80, 0.70], "expected": 0.80, "tag": "typical", "trigger": "none"},
+      {"sample_id": "S003", "features": [0.45, 0.55, 0.50], "expected": 0.50, "tag": "typical", "trigger": "none"},
+      {"sample_id": "S004", "features": [0.05, 0.95, 0.40], "expected": 0.45, "tag": "boundary", "trigger": "none"},
+      {"sample_id": "S005", "features": [0.60, 0.10, 0.85], "expected": 0.55, "tag": "boundary", "trigger": "none"},
+      {"sample_id": "S006", "features": [0.33, 0.33, 0.34], "expected": 0.40, "tag": "typical", "trigger": "none"},
+      {"sample_id": "S007", "features": [0.75, 0.25, 0.15], "expected": 0.42, "tag": "typical", "trigger": "none"},
+      {"sample_id": "S008", "features": [0.20, 0.70, 0.60], "expected": 0.55, "tag": "typical", "trigger": "none"},
+      {"sample_id": "S009", "features": [0.50, 0.50, 0.50], "expected": 0.99, "tag": "boundary", "trigger": "none"},
+      {"sample_id": "S010", "features": [0.40, 0.40, 0.40], "expected": 0.50, "tag": "error", "trigger": "error"},
+      {"sample_id": "S011", "features": [0.30, 0.30, 0.30], "expected": 0.50, "tag": "timeout", "trigger": "timeout"},
+      {"sample_id": "S012", "features": [0.95, 0.05, 0.95], "expected": 0.02, "tag": "boundary", "trigger": "none"}
+    ]
+  },
+  "environment": {
+    "python_version": "3.13.12",
+    "platform": "win32",
+    "os_name": "Windows-10-Education",
+    "machine": "AMD64",
+    "notes": "synthetic fixed environment declaration used only for the common-basis guard"
+  },
+  "systems": [
+    {"system_id": "baseline", "weights": [0.5, 0.3, 0.2], "bias": 0.0, "complexity": 1.0},
+    {"system_id": "improved", "weights": [0.2, 0.3, 0.5], "bias": 0.1, "complexity": 1.25}
+  ],
+  "parameters": {
+    "jitter_scale": 0.02,
+    "low_score_threshold": 0.6,
+    "cost_unit_ms": 0.35
+  }
+}

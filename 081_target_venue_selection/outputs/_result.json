@@ -1,0 +1,195 @@
+{
+  "acceptance_criteria": "scope 匹配本研究成果；格式要求清单化；备选 venue 一个",
+  "artifacts": [
+    "081_candidate_scores.csv",
+    "081_format_checklist.csv",
+    "081_template_manifest.json",
+    "081_self_test.json",
+    "081_venue.md",
+    "081_selection.json",
+    "081_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物章节 10 个（要求 10），标题与 DOC_SECTIONS 逐条一致",
+      "evidence": "081_venue.md",
+      "name": "venue_report_sections_complete",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 5，候选数 5，表头 26 列",
+      "evidence": "081_candidate_scores.csv",
+      "name": "candidate_csv_rows_match_candidates",
+      "passed": true
+    },
+    {
+      "detail": "合格候选 3 个，名次 [1, 2, 3]，总分序列 [0.83, 0.647, 0.602] 单调不增",
+      "evidence": "081_selection.json",
+      "name": "ranking_monotone_and_dense",
+      "passed": true
+    },
+    {
+      "detail": "主投 SYNV01 重算余弦 0.672074（阈值 0.1），核心覆盖 1.000000（阈值 0.34），命中核心词 4 个",
+      "evidence": "081_selection.json",
+      "name": "primary_scope_match_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "备选 SYNV03（名次 2、总分 0.646501）",
+      "evidence": "081_selection.json",
+      "name": "backup_venue_present_and_eligible",
+      "passed": true
+    },
+    {
+      "detail": "清单 7 条，venue 声明 7 条，逐条按必备优先、编号升序排列",
+      "evidence": "081_format_checklist.csv",
+      "name": "format_checklist_covers_declared",
+      "passed": true
+    },
+    {
+      "detail": "逐项核对 7 条状态，不一致 0 条",
+      "evidence": "081_format_checklist.csv",
+      "name": "format_status_matches_capabilities",
+      "passed": true
+    },
+    {
+      "detail": "必备缺口 2 条（重算 2），门禁 ready_with_mandatory_gaps（应为 ready_with_mandatory_gaps）",
+      "evidence": "081_selection.json",
+      "name": "mandatory_gap_and_gate_consistent",
+      "passed": true
+    },
+    {
+      "detail": "权重 scope=0.420000、type=0.120000、format=0.180000、metrics=0.160000、policy=0.120000，和 1.000000",
+      "evidence": "081_selection.json",
+      "name": "weights_normalized_from_input",
+      "passed": true
+    },
+    {
+      "detail": "结构化 bundle 可被 from_dict 复原且逐字段一致",
+      "evidence": "081_selection.json",
+      "name": "selection_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "重算差异 0 条，指纹 56886e14f0aa0fbd… 一致",
+      "evidence": "081_verification.json",
+      "name": "independent_recompute_matches",
+      "passed": true
+    },
+    {
+      "detail": "指南摘要 SHA-256 与主投 venue 结构化字段复算一致",
+      "evidence": "081_selection.json",
+      "name": "guide_digest_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 123/123 通过",
+      "evidence": "081_self_test.json",
+      "name": "embedded_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "CSV 7 行与 JSON 清单逐条一致",
+      "evidence": "081_format_checklist.csv",
+      "name": "format_checklist_csv_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "登记产物哈希 5 个，不一致 0 个",
+      "evidence": "081_selection.json",
+      "name": "recorded_hashes_match_disk",
+      "passed": true
+    },
+    {
+      "detail": "输入来源 2 条（含 081_input=True），上游 080 可用=True",
+      "evidence": "081_verification.json",
+      "name": "data_lineage_recorded",
+      "passed": true
+    },
+    {
+      "detail": "主投 SYNV01 / 备选 SYNV03 均来自合格集合",
+      "evidence": "081_candidate_scores.csv",
+      "name": "ineligible_never_recommended",
+      "passed": true
+    },
+    {
+      "detail": "主产物 081_venue.md 存在",
+      "evidence": "081_target_venue_selection/outputs/081_venue.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_080']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:28+00:00",
+  "metrics": {
+    "backup_id": "SYNV03",
+    "blocking_total": 0,
+    "candidate_total": 5,
+    "checklist_total": 7,
+    "core_coverage_primary": 1.0,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "081_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/081_input.json",
+        "rows": 1,
+        "sha256": "19d03595e99881b45f51a89824f84c09640cc62b0167ec674baab741bfb6c7db"
+      },
+      {
+        "name": "upstream_080",
+        "origin": "UPSTREAM_STEP_080",
+        "path": "080_discussion_approval/outputs/080_approval.md",
+        "rows": 1,
+        "sha256": "6da08e4a8c1d5583459e56294de8fb4260f67f4e908155979b8fb14ef8ff83a5"
+      }
+    ],
+    "eligible_total": 3,
+    "fingerprint": "56886e14f0aa0fbd913a634ef96c9fc2c6e90c8d91c6bfeb6f1f99e7323a75b9",
+    "gate_state": "ready_with_mandatory_gaps",
+    "ineligible_total": 2,
+    "mandatory_missing": 2,
+    "mandatory_total": 5,
+    "mode": "selftest",
+    "primary_id": "SYNV01",
+    "rank_margin": 0.183543765327,
+    "recompute_ok": true,
+    "self_test_passed": 123,
+    "self_test_total": 123,
+    "upstream_available": true,
+    "warning_total": 3
+  },
+  "mode": "selftest",
+  "note": "遴选为程序化排序建议；最终投稿决策、模板下载与版本核对需研究者人工完成",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "target_venue_selection",
+  "started_at": "2026-12-27T04:27:28+00:00",
+  "step": 81
+}

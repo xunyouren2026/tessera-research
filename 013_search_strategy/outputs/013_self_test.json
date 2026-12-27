@@ -1,0 +1,1003 @@
+{
+  "cases": [
+    {
+      "actual": "search_strategy",
+      "expected": "search_strategy",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "013_protocol.md",
+      "expected": "013_protocol.md",
+      "name": "artifact_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "field_title_abstract_allowed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "AND",
+        "OR",
+        "NOT"
+      ],
+      "expected": [
+        "AND",
+        "OR",
+        "NOT"
+      ],
+      "name": "operators_tuple",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_collapse",
+      "passed": true
+    },
+    {
+      "actual": "named entity",
+      "expected": "named entity",
+      "name": "normalize_term_lower",
+      "passed": true
+    },
+    {
+      "actual": "named entity",
+      "expected": "named entity",
+      "name": "normalize_phrase_keeps_space",
+      "passed": true
+    },
+    {
+      "actual": "a_b_c",
+      "expected": "a_b_c",
+      "name": "slugify_term",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "criterion_token_count",
+      "passed": true
+    },
+    {
+      "actual": "peer reviewed studies",
+      "expected": "peer reviewed studies",
+      "name": "criterion_signature_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "tokenize_count",
+      "passed": true
+    },
+    {
+      "actual": "FIELDTERM",
+      "expected": "FIELDTERM",
+      "name": "tokenize_field_kind",
+      "passed": true
+    },
+    {
+      "actual": "AND",
+      "expected": "AND",
+      "name": "parse_simple_kind",
+      "passed": true
+    },
+    {
+      "actual": "OR",
+      "expected": "OR",
+      "name": "parse_or_kind",
+      "passed": true
+    },
+    {
+      "actual": "a AND (b OR c)",
+      "expected": "a AND (b OR c)",
+      "name": "canonicalize_parens",
+      "passed": true
+    },
+    {
+      "actual": "a OR b AND c",
+      "expected": "a OR b AND c",
+      "name": "canonicalize_precedence",
+      "passed": true
+    },
+    {
+      "actual": "NOT a AND b",
+      "expected": "NOT a AND b",
+      "name": "canonicalize_not",
+      "passed": true
+    },
+    {
+      "actual": "ti:\"named entity\"",
+      "expected": "ti:\"named entity\"",
+      "name": "canonicalize_field",
+      "passed": true
+    },
+    {
+      "actual": "a AND b",
+      "expected": "a AND b",
+      "name": "canonicalize_case_ops",
+      "passed": true
+    },
+    {
+      "actual": "a AND (b OR c)",
+      "expected": "a AND (b OR c)",
+      "name": "canonicalize_idempotent",
+      "passed": true
+    },
+    {
+      "actual": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "FIELDTERM",
+                "value": {
+                  "field": "ti",
+                  "is_phrase": true,
+                  "term": "Named Entity"
+                }
+              },
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "a"
+              }
+            ],
+            "kind": "AND",
+            "value": null
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "b"
+              }
+            ],
+            "kind": "NOT",
+            "value": null
+          }
+        ],
+        "kind": "OR",
+        "value": null
+      },
+      "expected": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "FIELDTERM",
+                "value": {
+                  "field": "ti",
+                  "is_phrase": true,
+                  "term": "Named Entity"
+                }
+              },
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "a"
+              }
+            ],
+            "kind": "AND",
+            "value": null
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "b"
+              }
+            ],
+            "kind": "NOT",
+            "value": null
+          }
+        ],
+        "kind": "OR",
+        "value": null
+      },
+      "name": "ast_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "a AND (b OR c)",
+      "expected": "a AND (b OR c)",
+      "name": "ast_to_canonical_matches",
+      "passed": true
+    },
+    {
+      "actual": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "FIELDTERM",
+                "value": {
+                  "field": "ti",
+                  "is_phrase": true,
+                  "term": "Named Entity"
+                }
+              },
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "a"
+              }
+            ],
+            "kind": "AND",
+            "value": null
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "b"
+              }
+            ],
+            "kind": "NOT",
+            "value": null
+          }
+        ],
+        "kind": "OR",
+        "value": null
+      },
+      "expected": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "FIELDTERM",
+                "value": {
+                  "field": "ti",
+                  "is_phrase": true,
+                  "term": "Named Entity"
+                }
+              },
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "a"
+              }
+            ],
+            "kind": "AND",
+            "value": null
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "TERM",
+                "value": "b"
+              }
+            ],
+            "kind": "NOT",
+            "value": null
+          }
+        ],
+        "kind": "OR",
+        "value": null
+      },
+      "name": "dict_to_ast_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_ast_tree_contains_root",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_query_syntax_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_query_syntax_bad",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "extract_terms_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "AND"
+      ],
+      "expected": [
+        "AND"
+      ],
+      "name": "collect_operators",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ab",
+        "ti"
+      ],
+      "expected": [
+        "ab",
+        "ti"
+      ],
+      "name": "collect_fields",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "ast_node_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "ast_depth",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "query_fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": "664b1b32b905b303",
+      "expected": "664b1b32b905b303",
+      "name": "query_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "queries_equivalent_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "queries_equivalent_false",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedupe_unique_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedupe_removed_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_query_has_operator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_query_all_terms",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_query_parseable",
+      "passed": true
+    },
+    {
+      "actual": "CNKI",
+      "expected": "CNKI",
+      "name": "normalize_database_cnki",
+      "passed": true
+    },
+    {
+      "actual": "Web of Science",
+      "expected": "Web of Science",
+      "name": "normalize_database_wos",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "normalize_database_unknown",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_database_true",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "require_database_raises",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "coverage_unknown_zero",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "coverage_distinct",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": {
+        "coverage_ratio": 1.0,
+        "distinct_count": 3,
+        "distinct_databases": [
+          "CNKI",
+          "IEEE Xplore",
+          "PubMed"
+        ],
+        "total": 3,
+        "unknown_count": 0,
+        "unknown_raw": [],
+        "valid_count": 3
+      },
+      "expected": {
+        "coverage_ratio": 1.0,
+        "distinct_count": 3,
+        "distinct_databases": [
+          "CNKI",
+          "IEEE Xplore",
+          "PubMed"
+        ],
+        "total": 3,
+        "unknown_count": 0,
+        "unknown_raw": [],
+        "valid_count": 3
+      },
+      "name": "coverage_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 120,
+      "expected": 120,
+      "name": "timewindow_span_months",
+      "passed": true
+    },
+    {
+      "actual": 2015,
+      "expected": 2015,
+      "name": "timewindow_start_year",
+      "passed": true
+    },
+    {
+      "actual": 2024,
+      "expected": 2024,
+      "name": "timewindow_end_year",
+      "passed": true
+    },
+    {
+      "actual": 29,
+      "expected": 29,
+      "name": "timewindow_month_span",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "timewindow_single_year_span",
+      "passed": true
+    },
+    {
+      "actual": 36,
+      "expected": 36,
+      "name": "timewindow_start_end_form",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timewindow_reversed_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timewindow_out_of_bounds",
+      "passed": true
+    },
+    {
+      "actual": 10.0,
+      "expected": 10.0,
+      "name": "window_span_years",
+      "passed": true
+    },
+    {
+      "actual": {
+        "end_month": 12,
+        "end_year": 2024,
+        "granularity": "year",
+        "raw": "2015-2024",
+        "span_months": 120,
+        "start_month": 1,
+        "start_year": 2015
+      },
+      "expected": {
+        "end_month": 12,
+        "end_year": 2024,
+        "granularity": "year",
+        "raw": "2015-2024",
+        "span_months": 120,
+        "start_month": 1,
+        "start_year": 2015
+      },
+      "name": "window_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "2015-01 .. 2024-12",
+      "expected": "2015-01 .. 2024-12",
+      "name": "window_expression",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "name": "parse_version",
+      "passed": true
+    },
+    {
+      "actual": "1.2.4",
+      "expected": "1.2.4",
+      "name": "bump_version_patch",
+      "passed": true
+    },
+    {
+      "actual": "1.3.0",
+      "expected": "1.3.0",
+      "name": "bump_version_minor",
+      "passed": true
+    },
+    {
+      "actual": "2.0.0",
+      "expected": "2.0.0",
+      "name": "bump_version_major",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_version_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_version_raises",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "strategy_fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": "f9d86028c6e0d64e225186f96acb69338b2c59764df79162107f5c4bb34d1310",
+      "expected": "f9d86028c6e0d64e225186f96acb69338b2c59764df79162107f5c4bb34d1310",
+      "name": "strategy_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty_known",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "jaccard_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conflict_exact_blocking",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "conflict_none_pairs",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "criteria_rows_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "criterion_id": "INC-01",
+        "normalized": "peer reviewed",
+        "polarity": "inclusion",
+        "signature": "peer reviewed",
+        "text": "Peer reviewed",
+        "tokens": [
+          "peer",
+          "reviewed"
+        ]
+      },
+      "expected": {
+        "criterion_id": "INC-01",
+        "normalized": "peer reviewed",
+        "polarity": "inclusion",
+        "signature": "peer reviewed",
+        "text": "Peer reviewed",
+        "tokens": [
+          "peer",
+          "reviewed"
+        ]
+      },
+      "name": "criterion_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "criteria_schema_no_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "prisma_conservation_broken",
+      "passed": true
+    },
+    {
+      "actual": 415,
+      "expected": 415,
+      "name": "prisma_expected_screened",
+      "passed": true
+    },
+    {
+      "actual": 30,
+      "expected": 30,
+      "name": "prisma_expected_included",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "prisma_flow_rows_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "consistent": true,
+        "field": "records_total",
+        "planned": 480,
+        "recomputed": "",
+        "stage": "identification"
+      },
+      "expected": {
+        "consistent": true,
+        "field": "records_total",
+        "planned": 480,
+        "recomputed": "",
+        "stage": "identification"
+      },
+      "name": "prisma_flow_row_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "\"named entity recognition\"[TIAB]",
+      "expected": "\"named entity recognition\"[TIAB]",
+      "name": "render_term_pubmed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "db_query_has_start_year",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "db_query_has_language",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "db_queries_distinct",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_dialect_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "balanced_parens_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "balanced_parens_false",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field": "title_abstract",
+        "name": "NER",
+        "synonyms": [
+          "named entity recognition",
+          "NER",
+          "实体识别"
+        ]
+      },
+      "expected": {
+        "field": "title_abstract",
+        "name": "NER",
+        "synonyms": [
+          "named entity recognition",
+          "NER",
+          "实体识别"
+        ]
+      },
+      "name": "concept_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "TERM",
+        "position": 3,
+        "value": "x"
+      },
+      "expected": {
+        "kind": "TERM",
+        "position": 3,
+        "value": "x"
+      },
+      "name": "token_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "database": "PubMed",
+        "fingerprint": "",
+        "is_complete": true,
+        "platform": "",
+        "query": "a",
+        "raw_name": "",
+        "term_count": 0,
+        "validation_issues": []
+      },
+      "expected": {
+        "database": "PubMed",
+        "fingerprint": "",
+        "is_complete": true,
+        "platform": "",
+        "query": "a",
+        "raw_name": "",
+        "term_count": 0,
+        "validation_issues": []
+      },
+      "name": "database_query_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "level": "warn",
+        "message": "message",
+        "path": "path"
+      },
+      "expected": {
+        "level": "warn",
+        "message": "message",
+        "path": "path"
+      },
+      "name": "schema_issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "boolean_operator": "AND",
+        "concepts": [
+          {
+            "field": "title_abstract",
+            "name": "NER",
+            "synonyms": [
+              "named entity recognition",
+              "NER",
+              "实体识别"
+            ]
+          },
+          {
+            "field": "all",
+            "name": "LLM",
+            "synonyms": [
+              "large language model",
+              "LLM",
+              "大语言模型"
+            ]
+          }
+        ],
+        "criteria_frozen": true,
+        "data_origin": "",
+        "databases": [
+          "PubMed"
+        ],
+        "exclusion": [
+          "b"
+        ],
+        "frozen_at": "2026-01-01",
+        "frozen_by": "",
+        "inclusion": [
+          "a"
+        ],
+        "languages": [
+          "English"
+        ],
+        "notice": "",
+        "prisma_plan": {
+          "eligibility": {
+            "full_text_assessed": 115,
+            "full_text_excluded": 85
+          },
+          "identification": {
+            "databases": 5,
+            "duplicates_removed": 65,
+            "records_total": 480,
+            "registers": 0
+          },
+          "included": {
+            "studies_included": 30
+          },
+          "screening": {
+            "records_excluded": 300,
+            "records_screened": 415
+          }
+        },
+        "research_question": "q",
+        "strategy_version": "1.0.0",
+        "synthetic": false,
+        "time_window": {
+          "range": "2015-2024"
+        }
+      },
+      "expected": {
+        "boolean_operator": "AND",
+        "concepts": [
+          {
+            "field": "title_abstract",
+            "name": "NER",
+            "synonyms": [
+              "named entity recognition",
+              "NER",
+              "实体识别"
+            ]
+          },
+          {
+            "field": "all",
+            "name": "LLM",
+            "synonyms": [
+              "large language model",
+              "LLM",
+              "大语言模型"
+            ]
+          }
+        ],
+        "criteria_frozen": true,
+        "data_origin": "",
+        "databases": [
+          "PubMed"
+        ],
+        "exclusion": [
+          "b"
+        ],
+        "frozen_at": "2026-01-01",
+        "frozen_by": "",
+        "inclusion": [
+          "a"
+        ],
+        "languages": [
+          "English"
+        ],
+        "notice": "",
+        "prisma_plan": {
+          "eligibility": {
+            "full_text_assessed": 115,
+            "full_text_excluded": 85
+          },
+          "identification": {
+            "databases": 5,
+            "duplicates_removed": 65,
+            "records_total": 480,
+            "registers": 0
+          },
+          "included": {
+            "studies_included": 30
+          },
+          "screening": {
+            "records_excluded": 300,
+            "records_screened": 415
+          }
+        },
+        "research_question": "q",
+        "strategy_version": "1.0.0",
+        "synthetic": false,
+        "time_window": {
+          "range": "2015-2024"
+        }
+      },
+      "name": "search_strategy_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "blocking_issues_filter",
+      "passed": true
+    }
+  ],
+  "passed": 96,
+  "step": 13,
+  "total": 96
+}

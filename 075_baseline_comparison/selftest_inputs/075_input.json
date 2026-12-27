@@ -1,0 +1,122 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "material_note": "本文件仅用于验证步骤 075 的代码路径可执行，所有标识符与数值均为合成自检材料，不构成任何研究证据或文献事实。",
+  "study": {
+    "work_id": "STUDY-R1",
+    "role": "study",
+    "metric_name": "exact_match",
+    "metric_value": 0.812,
+    "metric_polarity": "positive_polarity",
+    "dispersion": 0.043,
+    "sample_count": 120,
+    "dataset": "Synthetic-Bench-V2",
+    "metric_definition": "exact_match/strict/tokenized",
+    "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+    "sample_scope": "test_split/adults",
+    "source_ref": "internal:synthetic-run-r1",
+    "extra_conditions": {
+      "language": "en",
+      "hardware": "synthetic-cpu"
+    }
+  },
+  "baselines": [
+    {
+      "work_id": "BASE-SAME-01",
+      "role": "baseline",
+      "metric_name": "exact_match",
+      "metric_value": 0.740,
+      "metric_polarity": "positive_polarity",
+      "dispersion": 0.051,
+      "sample_count": 118,
+      "dataset": "synthetic-bench-v2",
+      "metric_definition": "exact_match/strict/tokenized",
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-same-01",
+      "extra_conditions": {
+        "language": "en",
+        "hardware": "synthetic-cpu"
+      }
+    },
+    {
+      "work_id": "BASE-ALIAS-01",
+      "role": "baseline",
+      "metric_name": "exact_match",
+      "metric_value": 0.755,
+      "metric_polarity": "positive_polarity",
+      "dispersion": 0.049,
+      "sample_count": 96,
+      "dataset": "synbench2",
+      "metric_definition": "em/strict/tokenized",
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-alias-01",
+      "extra_conditions": {
+        "language": "en",
+        "hardware": "synthetic-cpu"
+      }
+    },
+    {
+      "work_id": "BASE-DIFF-DATA",
+      "role": "baseline",
+      "metric_name": "exact_match",
+      "metric_value": 0.801,
+      "metric_polarity": "positive_polarity",
+      "dispersion": 0.040,
+      "sample_count": 300,
+      "dataset": "other-synthetic-bench",
+      "metric_definition": "exact_match/strict/tokenized",
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-diff-data",
+      "extra_conditions": {}
+    },
+    {
+      "work_id": "BASE-MISSING-PROTO",
+      "role": "baseline",
+      "metric_name": "exact_match",
+      "metric_value": 0.720,
+      "metric_polarity": "positive_polarity",
+      "dispersion": 0.060,
+      "sample_count": 80,
+      "dataset": "Synthetic-Bench-V2",
+      "metric_definition": "exact_match/strict/tokenized",
+      "evaluation_protocol": "",
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-missing-proto",
+      "extra_conditions": {}
+    },
+    {
+      "work_id": "BASE-NO-METRIC",
+      "role": "baseline",
+      "metric_name": "exact_match",
+      "metric_value": null,
+      "metric_polarity": "positive_polarity",
+      "dispersion": null,
+      "sample_count": 0,
+      "dataset": "Synthetic-Bench-V2",
+      "metric_definition": "exact_match/strict/tokenized",
+      "evaluation_protocol": "closed_book/zero_shot/seed_fixed",
+      "sample_scope": "test_split/adults",
+      "source_ref": "synthetic:baseline-no-metric",
+      "extra_conditions": {}
+    }
+  ],
+  "aliases": {
+    "dataset": [
+      ["synbench2", "synthetic-bench-v2"]
+    ],
+    "metric_definition": [
+      ["em/strict/tokenized", "exact_match/strict/tokenized"]
+    ],
+    "evaluation_protocol": [],
+    "sample_scope": []
+  },
+  "thresholds": {
+    "alpha": 0.05,
+    "direction_epsilon": 1e-9,
+    "min_sample_count_for_test": 2
+  },
+  "upstream_cross_references": [70, 22]
+}

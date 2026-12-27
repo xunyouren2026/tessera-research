@@ -1,0 +1,241 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "source_step": 62,
+  "source_artifact": "outputs/062_failure_cases.jsonl",
+  "source_note": "本文件是 062 失败案例库的自检快照，仅用于验证 063 代码路径真实可执行，不是科研证据",
+  "taxonomy": {
+    "version": "TAX-063-SELFTEST-v1",
+    "defined_at": "2025-01-05T00:00:00Z",
+    "note": "分类体系先定义并冻结，之后才允许任何案例归类；叶子类是唯一归类目标，大类仅作聚合层",
+    "categories": [
+      {
+        "category_id": "C_MODEL",
+        "name": "模型层大类",
+        "parent_id": "",
+        "is_leaf": false,
+        "decision_rule": {},
+        "boundary": "聚合层，不直接接收失败案例",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 0
+      },
+      {
+        "category_id": "C_SYSTEM",
+        "name": "系统层大类",
+        "parent_id": "",
+        "is_leaf": false,
+        "decision_rule": {},
+        "boundary": "聚合层，不直接接收失败案例",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 0
+      },
+      {
+        "category_id": "C_REASONING",
+        "name": "推理链路错误",
+        "parent_id": "C_MODEL",
+        "is_leaf": true,
+        "decision_rule": {
+          "operator": "any",
+          "fields": ["description"],
+          "terms": ["reasoning", "推理", "逻辑", "inference"],
+          "case_sensitive": false,
+          "match_mode": "substring"
+        },
+        "boundary": "仅覆盖推导与逻辑链路类失败，不含资源与时延问题",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 10
+      },
+      {
+        "category_id": "C_KNOWLEDGE",
+        "name": "知识与事实缺失",
+        "parent_id": "C_MODEL",
+        "is_leaf": true,
+        "decision_rule": {
+          "operator": "any",
+          "fields": ["description"],
+          "terms": ["hallucin", "幻觉", "knowledge", "知识", "事实"],
+          "case_sensitive": false,
+          "match_mode": "substring"
+        },
+        "boundary": "覆盖事实性错误与知识缺口，不含推导过程错误",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 11
+      },
+      {
+        "category_id": "C_TIMEOUT",
+        "name": "超时与资源耗尽",
+        "parent_id": "C_SYSTEM",
+        "is_leaf": true,
+        "decision_rule": {
+          "operator": "any",
+          "fields": ["description"],
+          "terms": ["timeout", "超时", "oom", "latency"],
+          "case_sensitive": false,
+          "match_mode": "substring"
+        },
+        "boundary": "覆盖时延与内存资源类失败，不含接口语义错误",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 20
+      },
+      {
+        "category_id": "C_TOOL",
+        "name": "工具与接口失败",
+        "parent_id": "C_SYSTEM",
+        "is_leaf": true,
+        "decision_rule": {
+          "operator": "any",
+          "fields": ["description"],
+          "terms": ["tool", "工具", "api", "接口", "调用失败"],
+          "case_sensitive": false,
+          "match_mode": "substring"
+        },
+        "boundary": "覆盖外部工具与接口调用类失败，不含纯时延问题",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 21
+      },
+      {
+        "category_id": "C_FORMAT",
+        "name": "格式与解析错误",
+        "parent_id": "C_SYSTEM",
+        "is_leaf": true,
+        "decision_rule": {
+          "operator": "any",
+          "fields": ["description"],
+          "terms": ["format", "格式", "parse", "解析"],
+          "case_sensitive": false,
+          "match_mode": "substring"
+        },
+        "boundary": "覆盖输出格式与字段解析类失败；本自检集合特意不含此类案例，用于验证空类计数 0 显式列出",
+        "defined_at": "2025-01-05T00:00:00Z",
+        "priority": 30
+      }
+    ]
+  },
+  "configuration": {
+    "representative_strategy": "most_severe",
+    "max_evidence_terms": 6
+  },
+  "cases": [
+    {
+      "case_id": "F001",
+      "input": "run_case F001",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "high",
+      "observed_at": "2025-03-01T09:00:00Z",
+      "description": "模型 reasoning 链路出错并出现逻辑断裂",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F002",
+      "input": "run_case F002",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "critical",
+      "observed_at": "2025-03-02T09:00:00Z",
+      "description": "推理过程与预期不符，inference 中断",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F003",
+      "input": "run_case F003",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "medium",
+      "observed_at": "2025-03-03T09:00:00Z",
+      "description": "推理错误之后 tool 调用失败，属于多命中案例",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F004",
+      "input": "run_case F004",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "low",
+      "observed_at": "2025-03-04T09:00:00Z",
+      "description": "输出 hallucination 幻觉内容，与来源不一致",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F005",
+      "input": "run_case F005",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "high",
+      "observed_at": "2025-03-05T09:00:00Z",
+      "description": "知识库缺失导致事实错误",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F006",
+      "input": "run_case F006",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "medium",
+      "observed_at": "2025-03-06T09:00:00Z",
+      "description": "knowledge gap 造成回答偏差",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F007",
+      "input": "run_case F007",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "critical",
+      "observed_at": "2025-03-07T09:00:00Z",
+      "description": "请求 timeout 超时后未返回结果",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F008",
+      "input": "run_case F008",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "low",
+      "observed_at": "2025-03-08T09:00:00Z",
+      "description": "latency 过高触发超时保护",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F009",
+      "input": "run_case F009",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "high",
+      "observed_at": "2025-03-09T09:00:00Z",
+      "description": "API 接口返回 500 且未重试",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F010",
+      "input": "run_case F010",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "low",
+      "observed_at": "2025-03-10T09:00:00Z",
+      "description": "工具 tool 执行异常并抛出错误",
+      "claimed_category_id": ""
+    },
+    {
+      "case_id": "F011",
+      "input": "run_case F011",
+      "expected": "normal output",
+      "actual": "unexpected output",
+      "env_ref": "062_snapshot.jsonl",
+      "severity": "medium",
+      "observed_at": "2025-03-11T09:00:00Z",
+      "description": "工具调用失败 tool error 出现在收尾阶段",
+      "claimed_category_id": ""
+    }
+  ]
+}

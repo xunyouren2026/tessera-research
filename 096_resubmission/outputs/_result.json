@@ -1,0 +1,274 @@
+{
+  "acceptance_criteria": "修订版与回复信一一对应；提交记录存档",
+  "artifacts": [
+    "096_resubmission.pdf",
+    "096_resubmission.md",
+    "096_resubmission.json",
+    "096_correspondence.csv",
+    "096_submission_archive.csv",
+    "096_file_manifest.csv",
+    "096_archive_ledger.jsonl",
+    "096_pdf_layout.json",
+    "096_self_test.json",
+    "096_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 096_resubmission.pdf 字节 8702，PDF 头尾合法=True",
+      "evidence": "096_resubmission.pdf",
+      "name": "resubmission_pdf_exists_and_is_pdf",
+      "passed": true
+    },
+    {
+      "detail": "从 PDF 字节解析出 11 个对象偏移，逐个指向对应 'N 0 obj'=True",
+      "evidence": "096_resubmission.pdf",
+      "name": "pdf_xref_offsets_point_to_objects",
+      "passed": true
+    },
+    {
+      "detail": "字节级校验 all_ok=True，页数声明 3，内容流 3 个",
+      "evidence": "096_resubmission.pdf",
+      "name": "pdf_structure_validated",
+      "passed": true
+    },
+    {
+      "detail": "布局记录页数 3，PDF 内声明 3，内容流 3 个",
+      "evidence": "096_pdf_layout.json",
+      "name": "pdf_page_count_consistent",
+      "passed": true
+    },
+    {
+      "detail": "同名 .md 5244 字符，含离线声明=True",
+      "evidence": "096_resubmission.md",
+      "name": "companion_markdown_with_offline_notice",
+      "passed": true
+    },
+    {
+      "detail": "结构化回执区块 14/14 齐备，缺失 []",
+      "evidence": "096_resubmission.json",
+      "name": "structured_receipt_complete",
+      "passed": true
+    },
+    {
+      "detail": "正向=True，反向=True，最大匹配 4，重新计算一致",
+      "evidence": "096_resubmission.json",
+      "name": "correspondence_recomputed_matches",
+      "passed": true
+    },
+    {
+      "detail": "回应条目 4 条，全部定位成功=True，未定位 []",
+      "evidence": "096_resubmission.json",
+      "name": "every_response_location_located_in_manuscript",
+      "passed": true
+    },
+    {
+      "detail": "未被任何回应解释的修订 0 条：[]；修订总数 4",
+      "evidence": "096_correspondence.csv",
+      "name": "reverse_coverage_difference_empty",
+      "passed": true
+    },
+    {
+      "detail": "版本单调=True，本次版本 2，历史最高 1，编号唯一=True",
+      "evidence": "096_resubmission.json",
+      "name": "submission_record_archived_monotonic_and_unique",
+      "passed": true
+    },
+    {
+      "detail": "提交时间 2026-11-16T10:30:00+08:00，回复信定稿 2026-11-16T09:00:00+08:00，存档状态 ok",
+      "evidence": "096_resubmission.json",
+      "name": "submission_time_not_before_final_letter",
+      "passed": true
+    },
+    {
+      "detail": "稿件编号 SJR-2026-0042，核对状态 ok，唯一=True",
+      "evidence": "096_resubmission.json",
+      "name": "manuscript_number_status_recorded",
+      "passed": true
+    },
+    {
+      "detail": "台账长度 2，链自检=True，链头 52b7568aabd71120",
+      "evidence": "096_archive_ledger.jsonl",
+      "name": "submission_ledger_hash_chain_consistent",
+      "passed": true
+    },
+    {
+      "detail": "清单 3 份，摘要复算一致 3 份，字节数一致 3 份",
+      "evidence": "096_file_manifest.csv",
+      "name": "file_manifest_sha256_independently_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "内容印证可执行=True，一致=True，锚点缺失 []",
+      "evidence": "096_resubmission.json",
+      "name": "manifest_content_cross_check_consistent",
+      "passed": true
+    },
+    {
+      "detail": "对应核对表 CSV 4 行 / 回复条目 4 条",
+      "evidence": "096_correspondence.csv",
+      "name": "correspondence_csv_matches_response_entries",
+      "passed": true
+    },
+    {
+      "detail": "存档表 CSV 2 行 / 台账长度 2",
+      "evidence": "096_submission_archive.csv",
+      "name": "archive_csv_matches_ledger_length",
+      "passed": true
+    },
+    {
+      "detail": "承诺 3 条，挂不上回复信 0 条，无修订支撑 0 条",
+      "evidence": "096_resubmission.json",
+      "name": "commitments_linked_to_response_entries",
+      "passed": true
+    },
+    {
+      "detail": "PDF 字节与中文全文均含离线声明标记，结构化回执含声明条目",
+      "evidence": "096_resubmission.json",
+      "name": "offline_resubmission_declared",
+      "passed": true
+    },
+    {
+      "detail": "人工闸门状态 confirmed；确认人 Synth Author A；产物记录值 confirmed",
+      "evidence": "096_resubmission.json",
+      "name": "human_gate_state_recorded",
+      "passed": true
+    },
+    {
+      "detail": "上游 095 可用=True，不可用原因已记录=True",
+      "evidence": "096_resubmission.json",
+      "name": "upstream_availability_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "上游对照可执行=True，共有意见编号 4 个，仅本步出现 []，仅上游出现 ['C-05', 'C-06']",
+      "evidence": "096_resubmission.json",
+      "name": "upstream_comment_id_crosscheck_consistent",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 223/223 通过，核验记录登记 9 个产物",
+      "evidence": "096_self_test.json",
+      "name": "verification_and_selftest_records_written",
+      "passed": true
+    },
+    {
+      "detail": "产物记录的总体状态 complete；由分项结论重新推出的状态 complete",
+      "evidence": "096_resubmission.json",
+      "name": "overall_state_consistent_with_components",
+      "passed": true
+    },
+    {
+      "detail": "声明 complete 时待补字段数 0；待补清单 []",
+      "evidence": "096_resubmission.json",
+      "name": "complete_state_has_no_pending_archive_fields",
+      "passed": true
+    },
+    {
+      "detail": "磁盘复算 7 项，一致=True",
+      "evidence": "096_verification.json",
+      "name": "artifacts_recomputed_from_disk_consistent",
+      "passed": true
+    },
+    {
+      "detail": "CSV 中定位成功 4 行 / JSON 中 4 行，总行数 4 vs 4",
+      "evidence": "096_correspondence.csv",
+      "name": "correspondence_table_agrees_with_json_rows",
+      "passed": true
+    },
+    {
+      "detail": "主产物 096_resubmission.pdf 存在",
+      "evidence": "096_resubmission/outputs/096_resubmission.pdf",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 10 个，实际存在 10 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 27 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_095']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:37+00:00",
+  "metrics": {
+    "archive_status": "ok",
+    "change_total": 4,
+    "commitment_fulfilled_total": 3,
+    "commitment_total": 3,
+    "data_origins": [
+      {
+        "name": "096_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/096_input.json",
+        "rows": 1,
+        "sha256": "17e08d92ed4f1c0e36a4bb1231fc16d622944d712fd58c959174683011c8dd65"
+      },
+      {
+        "name": "upstream_095",
+        "origin": "UPSTREAM_STEP_095",
+        "path": "095_response_letter_final/outputs/095_response_final.md",
+        "rows": 1,
+        "sha256": "36f39d9b870fa378ddebaefb352b9e12c3e9855e0665747d3590b1c2d6a7d952"
+      }
+    ],
+    "fingerprint": "231750fe722dd4165bc869ba4d1798bbb1aae106e4e6d2cced7db2d8a2e17b7c",
+    "forward_ok": true,
+    "human_gate_state": "confirmed",
+    "ledger_consistent": true,
+    "ledger_length": 2,
+    "manifest_content_consistent": true,
+    "manifest_sha256_matched": 3,
+    "manifest_total": 3,
+    "manuscript_id": "SYN-MID-0096",
+    "manuscript_number": "SJR-2026-0042",
+    "manuscript_number_unique": true,
+    "matching_size": 4,
+    "mode": "selftest",
+    "offline_resubmission": true,
+    "one_to_one": true,
+    "overall_state": "complete",
+    "pdf_byte_length": 8702,
+    "pdf_page_count": 3,
+    "pdf_validation_ok": true,
+    "requires_human_confirmation": true,
+    "response_total": 4,
+    "reverse_ok": true,
+    "section_total": 4,
+    "self_test_passed": 223,
+    "self_test_total": 223,
+    "submitted_at": "2026-11-16T10:30:00+08:00",
+    "uncovered_change_total": 0,
+    "unmatched_entry_total": 0,
+    "upstream_available": true,
+    "venue": "Synthetic Journal of Review Replies",
+    "version": 2,
+    "version_monotonic": true
+  },
+  "mode": "selftest",
+  "note": "回执只归档研究者录入的返修提交记录：没有联网、没有代替作者提交、没有编造稿件编号或提交时间；修订稿与回复信的对应关系逐条定位核对、反向覆盖差集必须为空、提交记录按版本与时间核对并以哈希链存档、文件清单摘要逐份独立复算。最终决定仍由期刊与审稿人作出。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "resubmission",
+  "started_at": "2026-12-27T04:27:37+00:00",
+  "step": 96
+}

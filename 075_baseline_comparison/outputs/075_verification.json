@@ -1,0 +1,70 @@
+{
+  "chain_check": {
+    "checked": 5,
+    "genesis": "7f6ed1757c28ccb64d5a3e251f24870ad0ee3cabc2a658b94b721de424868c41",
+    "head": "457cf81db7993b87ebfaa05eaab4d56d4cbe1a997b79b93975568c7dbf2c07b3",
+    "mismatches": [],
+    "ok": true
+  },
+  "generated_at": "2026-12-27T04:27:27+00:00",
+  "missing_baseline_probe": {
+    "comparable": false,
+    "metric_delta": null,
+    "missing_conditions": [
+      "baseline_record"
+    ],
+    "note": "无法比较：缺基线记录或基线无可比指标值（缺 baseline_record）；不计算差值与方向",
+    "p_two_sided": null,
+    "probe_id": "MISSING_BASELINE_PROBE",
+    "status": "incomparable_missing_baseline"
+  },
+  "recompute_check": {
+    "checked": 5,
+    "mismatches": [],
+    "ok": true
+  },
+  "self_test": {
+    "passed": 80,
+    "total": 80
+  },
+  "statement": "所有核验项均基于真实计算与产物内容，缺一即判不合格",
+  "step": 75,
+  "summary": {
+    "baseline_records": 5,
+    "comparable_count": 2,
+    "delta_available_count": 2,
+    "incomparable_count": 3,
+    "mismatch_count": 1,
+    "missing_baseline_count": 1,
+    "missing_condition_count": 1,
+    "significance_testable_count": 2,
+    "total": 5
+  },
+  "upstream_cross_references": {
+    "available": 2,
+    "note": "上游缺失不作失败；未来步骤不可作为上游，如实记录不可用",
+    "records": [
+      {
+        "available": true,
+        "path": "E:/research_project/070_hypothesis_testing/outputs/070_tests.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed",
+        "step": 70
+      },
+      {
+        "available": true,
+        "path": "E:/research_project/022_contradiction_identification/outputs/022_contradictions.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "6f1c83bfca7d4a16fa080b84153d4f9f1782e28a81f0bf0f39215d30ad52ad35",
+        "step": 22
+      }
+    ],
+    "targets": [
+      70,
+      22
+    ],
+    "unavailable": 0
+  }
+}

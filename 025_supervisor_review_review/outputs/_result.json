@@ -1,0 +1,265 @@
+{
+  "acceptance_criteria": "导师对矛盾根源的理解确认；未解决矛盾进入 075 讨论议程",
+  "artifacts": [
+    "025_review_notes.json",
+    "025_review_comments.csv",
+    "025_contradiction_roots.csv",
+    "025_agenda_075.csv",
+    "025_transitions.jsonl",
+    "025_verification.json",
+    "025_self_test.json",
+    "025_review_notes.md",
+    "025_review_notes.html"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "实际评审意见 5 条",
+      "evidence": "025_review_notes.json",
+      "name": "review_comments_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "schema/绑定错误 0 条",
+      "evidence": "025_verification.json",
+      "name": "every_comment_schema_valid",
+      "passed": true
+    },
+    {
+      "detail": "逐条意见状态合法且动作历史重放终态与声明一致",
+      "evidence": "025_transitions.jsonl",
+      "name": "comment_state_machine_consistent",
+      "passed": true
+    },
+    {
+      "detail": "终态 resolved 对 ['acknowledge', 'resolve'] 均拒绝",
+      "evidence": "025_transitions.jsonl",
+      "name": "terminal_state_rejects_actions",
+      "passed": true
+    },
+    {
+      "detail": "矛盾根源条目 2 个",
+      "evidence": "025_contradiction_roots.csv",
+      "name": "contradiction_roots_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "checked 1 条 confirmed 记录的确认人/日期",
+      "evidence": "025_contradiction_roots.csv",
+      "name": "confirmed_roots_have_full_triple",
+      "passed": true
+    },
+    {
+      "detail": "完整确认 1/2 条",
+      "evidence": "025_verification.json",
+      "name": "mentor_understanding_confirmation_present",
+      "passed": true
+    },
+    {
+      "detail": "守恒=True, 未解决=1, 议程项=1",
+      "evidence": "025_agenda_075.csv",
+      "name": "unresolved_contradictions_enter_075_agenda",
+      "passed": true
+    },
+    {
+      "detail": "议程主来源 1 个，去重后 1 个",
+      "evidence": "025_agenda_075.csv",
+      "name": "agenda_items_deduplicated",
+      "passed": true
+    },
+    {
+      "detail": "议程项编号与优先级符合枚举",
+      "evidence": "025_agenda_075.csv",
+      "name": "agenda_items_have_valid_priority",
+      "passed": true
+    },
+    {
+      "detail": "严重度合计 5、状态合计 5、意见数 5",
+      "evidence": "025_review_notes.json",
+      "name": "severity_stats_total_matches_comments",
+      "passed": true
+    },
+    {
+      "detail": "未闭环 3 条",
+      "evidence": "025_review_notes.json",
+      "name": "unclosed_detection_count_consistent",
+      "passed": true
+    },
+    {
+      "detail": "未解决矛盾 1 个",
+      "evidence": "025_verification.json",
+      "name": "unresolved_root_count_consistent",
+      "passed": true
+    },
+    {
+      "detail": "绑定错误 0 条",
+      "evidence": "025_verification.json",
+      "name": "comment_section_citation_bindings_valid",
+      "passed": true
+    },
+    {
+      "detail": "意见/矛盾根源/议程项 JSON 往返一致",
+      "evidence": "025_review_notes.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含全部意见编号与议程项编号",
+      "evidence": "025_review_notes.md",
+      "name": "report_contains_all_ids",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT 与人工参与",
+      "evidence": "025_review_notes.md",
+      "name": "report_declares_origin_and_human",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准，便于人工复核",
+      "evidence": "025_review_notes.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 5 应等于意见数 5",
+      "evidence": "025_review_comments.csv",
+      "name": "comments_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "议程 CSV 行数 1 应等于议程项数 1",
+      "evidence": "025_agenda_075.csv",
+      "name": "agenda_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 115/115 通过",
+      "evidence": "025_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 记录 5 应等于意见数 5",
+      "evidence": "025_transitions.jsonl",
+      "name": "transition_jsonl_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "主产物 025_review_notes.md 存在",
+      "evidence": "025_supervisor_review_review/outputs/025_review_notes.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 7 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_019', 'UPSTREAM_STEP_020', 'UPSTREAM_STEP_021', 'UPSTREAM_STEP_022', 'UPSTREAM_STEP_023', 'UPSTREAM_STEP_024']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:02+00:00",
+  "metrics": {
+    "agenda_conserved": true,
+    "agenda_item_count": 1,
+    "comment_count": 5,
+    "completeness_score": 0.45,
+    "confirmed_root_count": 1,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "025_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/025_input.json",
+        "rows": 1,
+        "sha256": "e3d7fe1a7309e83ff021dcb58a7a47216bf71e84ec8ed26417ad1b2027a15705"
+      },
+      {
+        "name": "upstream_019",
+        "origin": "UPSTREAM_STEP_019",
+        "path": "019_structured_extraction/outputs/019_extractions.json",
+        "rows": 1,
+        "sha256": "f11be6107ef75c87a60a5fdad2cbf13b84da2c3f6f57d198724f927fe18a92c8"
+      },
+      {
+        "name": "upstream_020",
+        "origin": "UPSTREAM_STEP_020",
+        "path": "020_literature_clustering/outputs/020_clusters.md",
+        "rows": 1,
+        "sha256": "ca96af4b6e16f1b4e0f74598ccb05caaca92b222698067cb04610d8ee1f45fee"
+      },
+      {
+        "name": "upstream_021",
+        "origin": "UPSTREAM_STEP_021",
+        "path": "021_consensus_identification/outputs/021_consensus.md",
+        "rows": 1,
+        "sha256": "33a23cc09511bccb7ab3a75f76f2d1caefcc38a07e67f6170b8636f05fa7b5a3"
+      },
+      {
+        "name": "upstream_022",
+        "origin": "UPSTREAM_STEP_022",
+        "path": "022_contradiction_identification/outputs/022_contradictions.json",
+        "rows": 1,
+        "sha256": "a0578819eb7755da10da08d7a6eb5af71ff82c918bd38bf1419a59f1c452cc54"
+      },
+      {
+        "name": "upstream_023",
+        "origin": "UPSTREAM_STEP_023",
+        "path": "023_implicit_assumptions/outputs/023_assumptions.md",
+        "rows": 1,
+        "sha256": "43422bf3440aecf62450d9e2328e7c17f9421b287d351c6ea77dc8b3483f6935"
+      },
+      {
+        "name": "upstream_024",
+        "origin": "UPSTREAM_STEP_024",
+        "path": "024_review_synthesis/outputs/024_review_draft.md",
+        "rows": 1,
+        "sha256": "160521adf711f71f065ccd956c014d6bd77ef2ab1fd9c05a2796dddd18bfa6dd"
+      }
+    ],
+    "mode": "real",
+    "requires_human": true,
+    "root_count": 2,
+    "schema_error_count": 0,
+    "self_test_passed": 115,
+    "self_test_total": 115,
+    "state_replay_consistent": true,
+    "unclosed_comment_count": 3,
+    "unresolved_root_count": 1,
+    "upstream_steps_present": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "mode": "real",
+  "note": "导师评审意见、矛盾根源描述、确认标记均来自输入材料；程序只做记录、状态机重放、议程映射与验收，不代替导师评审",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "supervisor_review_review",
+  "started_at": "2026-12-27T05:01:02+00:00",
+  "step": 25
+}

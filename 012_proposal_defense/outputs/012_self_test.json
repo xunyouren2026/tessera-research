@@ -1,0 +1,1134 @@
+{
+  "cases": [
+    {
+      "actual": "proposal_defense",
+      "expected": "proposal_defense",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "012_defense_qa.md",
+      "expected": "012_defense_qa.md",
+      "name": "artifact_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "sha256_obj_length",
+      "passed": true
+    },
+    {
+      "actual": "a0da1fce57d0e4f9f0ae4e4cbe040d34dcc046255c6c8d18e97f55aaed0655f0",
+      "expected": "a0da1fce57d0e4f9f0ae4e4cbe040d34dcc046255c6c8d18e97f55aaed0655f0",
+      "name": "sha256_obj_stable",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "中",
+        "文",
+        "NER"
+      ],
+      "expected": [
+        "中",
+        "文",
+        "NER"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "中",
+        "文",
+        "ner"
+      ],
+      "expected": [
+        "中",
+        "文",
+        "ner"
+      ],
+      "name": "normalize_tokens_lower",
+      "passed": true
+    },
+    {
+      "actual": "a\\|b c",
+      "expected": "a\\|b c",
+      "name": "escape_md_cell",
+      "passed": true
+    },
+    {
+      "actual": "&lt;a &amp; b&gt;",
+      "expected": "&lt;a &amp; b&gt;",
+      "name": "escape_html_text",
+      "passed": true
+    },
+    {
+      "actual": "&quot;&#39;",
+      "expected": "&quot;&#39;",
+      "name": "escape_html_quote",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        "Title"
+      ],
+      "expected": [
+        2,
+        "Title"
+      ],
+      "name": "markdown_heading",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "markdown_non_heading",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_email_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_email_bad",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "severity_high",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "severity_unknown",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "parse_date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "parse_date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "parse_date_cn",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": 21,
+      "expected": 21,
+      "name": "days_between_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_within_range_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_within_range_false",
+      "passed": true
+    },
+    {
+      "actual": "statistics",
+      "expected": "statistics",
+      "name": "classify_question_enum",
+      "passed": true
+    },
+    {
+      "actual": "statistics",
+      "expected": "statistics",
+      "name": "classify_question_fallback",
+      "passed": true
+    },
+    {
+      "actual": "other",
+      "expected": "other",
+      "name": "classify_question_other",
+      "passed": true
+    },
+    {
+      "actual": "answered",
+      "expected": "answered",
+      "name": "transition_legal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_illegal_raises",
+      "passed": true
+    },
+    {
+      "actual": "closed",
+      "expected": "closed",
+      "name": "closure_answered_state",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "closure_answered_steps",
+      "passed": true
+    },
+    {
+      "actual": "answer_verified",
+      "expected": "answer_verified",
+      "name": "closure_answered_last_event",
+      "passed": true
+    },
+    {
+      "actual": "tracked",
+      "expected": "tracked",
+      "name": "closure_task_tracked_state",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "closure_task_steps",
+      "passed": true
+    },
+    {
+      "actual": "unanswered",
+      "expected": "unanswered",
+      "name": "closure_no_answer_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "closure_no_answer_steps",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "qa_records_count",
+      "passed": true
+    },
+    {
+      "actual": "评审甲",
+      "expected": "评审甲",
+      "name": "qa_records_first_asker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "qa_records_six_fields",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "qa_records_no_issues",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "detect_unanswered_none",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q4"
+      ],
+      "expected": [
+        "Q4"
+      ],
+      "name": "detect_unanswered_missing",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "rate_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "rate_with_response",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "rate_answered",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "rate_closed",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "rate_response_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "rate_closure_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rate_bounded",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "class_count_sum_matches_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "class_category_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "class_high_severity",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "class_novelty_task",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "class_empty_stats",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "qa_schema_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "编号",
+        "提问人",
+        "问题",
+        "答复",
+        "依据",
+        "状态"
+      ],
+      "expected": [
+        "编号",
+        "提问人",
+        "问题",
+        "答复",
+        "依据",
+        "状态"
+      ],
+      "name": "qa_schema_required_fields",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_basis_detects_missing",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_basis_good",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "task_tracking_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "task_tracked_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "task_tracking_detects_untracked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "panel_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "panel_chair_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "panel_min_members",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "panel_detects_no_chair",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_validation_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_within_range",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_validation_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_transitions_checked",
+      "passed": true
+    },
+    {
+      "actual": "closed_with_tasks",
+      "expected": "closed_with_tasks",
+      "name": "outcome_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "outcome_requires_followup",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "outcome_label_nonempty",
+      "passed": true
+    },
+    {
+      "actual": "incomplete",
+      "expected": "incomplete",
+      "name": "outcome_incomplete_on_unanswered",
+      "passed": true
+    },
+    {
+      "actual": "all_closed",
+      "expected": "all_closed",
+      "name": "outcome_all_closed",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "fingerprint_record_count",
+      "passed": true
+    },
+    {
+      "actual": "b96925e92ff59b2be3e24e9169cb346805223cf572915e9c8d319503c6ac1c40",
+      "expected": "b96925e92ff59b2be3e24e9169cb346805223cf572915e9c8d319503c6ac1c40",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "expected": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "name": "fingerprint_keys",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_question_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "orphan_answer_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_panel_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_questions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "plain_has_all_questions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_has_doctype",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_escapes_special",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "qa_record_has_task_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "html_has_all_questions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tasks_has_track_target",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "qa_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "qa_jsonl_rows",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "class_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "task_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "panel_csv_rows",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "dataset_payload_has_records",
+      "passed": true
+    },
+    {
+      "actual": {
+        "affiliation": "本校",
+        "attend": true,
+        "email": "chair@example.edu",
+        "expertise": "自然语言处理",
+        "member_id": "P1",
+        "name": "评审甲",
+        "role": "chair"
+      },
+      "expected": {
+        "affiliation": "本校",
+        "attend": true,
+        "email": "chair@example.edu",
+        "expertise": "自然语言处理",
+        "member_id": "P1",
+        "name": "评审甲",
+        "role": "chair"
+      },
+      "name": "roundtrip_panel",
+      "passed": true
+    },
+    {
+      "actual": {
+        "asker_id": "P1",
+        "basis_required": true,
+        "category": "statistics",
+        "question_id": "Q1",
+        "question_text": "低资源样本是否满足统计功效？",
+        "raised_at": "2026-01-22",
+        "severity": "high",
+        "target_section": "methods"
+      },
+      "expected": {
+        "asker_id": "P1",
+        "basis_required": true,
+        "category": "statistics",
+        "question_id": "Q1",
+        "question_text": "低资源样本是否满足统计功效？",
+        "raised_at": "2026-01-22",
+        "severity": "high",
+        "target_section": "methods"
+      },
+      "name": "roundtrip_question",
+      "passed": true
+    },
+    {
+      "actual": {
+        "basis": "v2 方法章节功效分析段 & 预实验记录",
+        "evidence_refs": [
+          "v2:methods#power"
+        ],
+        "question_id": "Q1",
+        "responded_at": "2026-01-22",
+        "responder": "研究生",
+        "response_text": "已用功效分析估算最小样本量并预留余量。",
+        "status": "answered",
+        "task_id": ""
+      },
+      "expected": {
+        "basis": "v2 方法章节功效分析段 & 预实验记录",
+        "evidence_refs": [
+          "v2:methods#power"
+        ],
+        "question_id": "Q1",
+        "responded_at": "2026-01-22",
+        "responder": "研究生",
+        "response_text": "已用功效分析估算最小样本量并预留余量。",
+        "status": "answered",
+        "task_id": ""
+      },
+      "name": "roundtrip_answer",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "补充逐点对比",
+        "due_date": "2026-02-15",
+        "owner": "研究生",
+        "question_id": "Q2",
+        "status": "open",
+        "task_id": "T1",
+        "tracked_in": "research_tasks.md"
+      },
+      "expected": {
+        "description": "补充逐点对比",
+        "due_date": "2026-02-15",
+        "owner": "研究生",
+        "question_id": "Q2",
+        "status": "open",
+        "task_id": "T1",
+        "tracked_in": "research_tasks.md"
+      },
+      "name": "roundtrip_task",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answer": "已用功效分析估算最小样本量并预留余量。",
+        "asker": "评审甲",
+        "basis": "v2 方法章节功效分析段 & 预实验记录",
+        "category": "statistics",
+        "closure_state": "closed",
+        "evidence_refs": [
+          "v2:methods#power"
+        ],
+        "issues": [],
+        "question": "低资源样本是否满足统计功效？",
+        "question_id": "Q1",
+        "responded_at": "2026-01-22",
+        "responder": "研究生",
+        "severity": "high",
+        "status": "answered",
+        "task_id": "",
+        "timeline": [
+          [
+            "raised",
+            "answered",
+            "answer_provided"
+          ],
+          [
+            "answered",
+            "closed",
+            "answer_verified"
+          ]
+        ]
+      },
+      "expected": {
+        "answer": "已用功效分析估算最小样本量并预留余量。",
+        "asker": "评审甲",
+        "basis": "v2 方法章节功效分析段 & 预实验记录",
+        "category": "statistics",
+        "closure_state": "closed",
+        "evidence_refs": [
+          "v2:methods#power"
+        ],
+        "issues": [],
+        "question": "低资源样本是否满足统计功效？",
+        "question_id": "Q1",
+        "responded_at": "2026-01-22",
+        "responder": "研究生",
+        "severity": "high",
+        "status": "answered",
+        "task_id": "",
+        "timeline": [
+          [
+            "raised",
+            "answered",
+            "answer_provided"
+          ],
+          [
+            "answered",
+            "closed",
+            "answer_verified"
+          ]
+        ]
+      },
+      "name": "roundtrip_qa_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answered": 1,
+        "category": "statistics",
+        "count": 1,
+        "deferred": 0,
+        "high_severity": 1,
+        "ratio": 0.25,
+        "task": 0,
+        "unanswered": 0
+      },
+      "expected": {
+        "answered": 1,
+        "category": "statistics",
+        "count": 1,
+        "deferred": 0,
+        "high_severity": 1,
+        "ratio": 0.25,
+        "task": 0,
+        "unanswered": 0
+      },
+      "name": "roundtrip_class_stat",
+      "passed": true
+    },
+    {
+      "actual": {
+        "answers": [
+          {
+            "basis": "v2 方法章节功效分析段 & 预实验记录",
+            "evidence_refs": [
+              "v2:methods#power"
+            ],
+            "question_id": "Q1",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "已用功效分析估算最小样本量并预留余量。",
+            "status": "answered",
+            "task_id": ""
+          },
+          {
+            "basis": "现场记录；待补对比表",
+            "evidence_refs": [
+              "minutes:Q2"
+            ],
+            "question_id": "Q2",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "需补逐点对比后闭环。",
+            "status": "task",
+            "task_id": "T1"
+          },
+          {
+            "basis": "v2 风险章节稳健性段",
+            "evidence_refs": [
+              "v2:risk#loocv"
+            ],
+            "question_id": "Q3",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "将增加跨领域留一法稳健性检验。",
+            "status": "answered",
+            "task_id": ""
+          },
+          {
+            "basis": "v2 风险章节合规段",
+            "evidence_refs": [
+              "v2:risk#compliance"
+            ],
+            "question_id": "Q4",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "数据来自公开许可语料。",
+            "status": "answered",
+            "task_id": ""
+          }
+        ],
+        "config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "defense_date": "2026-01-22",
+        "notice": "SYNTHETIC SELFTEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "panel": [
+          {
+            "affiliation": "本校",
+            "attend": true,
+            "email": "chair@example.edu",
+            "expertise": "自然语言处理",
+            "member_id": "P1",
+            "name": "评审甲",
+            "role": "chair"
+          },
+          {
+            "affiliation": "本校",
+            "attend": true,
+            "email": "member2@example.edu",
+            "expertise": "机器学习",
+            "member_id": "P2",
+            "name": "评审乙",
+            "role": "member"
+          },
+          {
+            "affiliation": "外校",
+            "attend": true,
+            "email": "ext@example.edu",
+            "expertise": "信息抽取",
+            "member_id": "P3",
+            "name": "评审丙",
+            "role": "external"
+          }
+        ],
+        "proposal_version": "v2",
+        "questions": [
+          {
+            "asker_id": "P1",
+            "basis_required": true,
+            "category": "statistics",
+            "question_id": "Q1",
+            "question_text": "低资源样本是否满足统计功效？",
+            "raised_at": "2026-01-22",
+            "severity": "high",
+            "target_section": "methods"
+          },
+          {
+            "asker_id": "P2",
+            "basis_required": true,
+            "category": "novelty",
+            "question_id": "Q2",
+            "question_text": "增量创新点是否明确？",
+            "raised_at": "2026-01-22",
+            "severity": "high",
+            "target_section": "expected_results"
+          },
+          {
+            "asker_id": "P3",
+            "basis_required": true,
+            "category": "methodology",
+            "question_id": "Q3",
+            "question_text": "领域偏移如何保证外推？",
+            "raised_at": "2026-01-22",
+            "severity": "medium",
+            "target_section": "risks"
+          },
+          {
+            "asker_id": "P1",
+            "basis_required": false,
+            "category": "ethics",
+            "question_id": "Q4",
+            "question_text": "伦理合规是否已规划？",
+            "raised_at": "2026-01-22",
+            "severity": "low",
+            "target_section": "risks"
+          }
+        ],
+        "reference_date": "2026-01-22",
+        "session_note": "答辩秘书现场录入，程序不代答。",
+        "tasks": [
+          {
+            "description": "补充逐点对比",
+            "due_date": "2026-02-15",
+            "owner": "研究生",
+            "question_id": "Q2",
+            "status": "open",
+            "task_id": "T1",
+            "tracked_in": "research_tasks.md"
+          }
+        ],
+        "venue": "会议室 A"
+      },
+      "expected": {
+        "answers": [
+          {
+            "basis": "v2 方法章节功效分析段 & 预实验记录",
+            "evidence_refs": [
+              "v2:methods#power"
+            ],
+            "question_id": "Q1",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "已用功效分析估算最小样本量并预留余量。",
+            "status": "answered",
+            "task_id": ""
+          },
+          {
+            "basis": "现场记录；待补对比表",
+            "evidence_refs": [
+              "minutes:Q2"
+            ],
+            "question_id": "Q2",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "需补逐点对比后闭环。",
+            "status": "task",
+            "task_id": "T1"
+          },
+          {
+            "basis": "v2 风险章节稳健性段",
+            "evidence_refs": [
+              "v2:risk#loocv"
+            ],
+            "question_id": "Q3",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "将增加跨领域留一法稳健性检验。",
+            "status": "answered",
+            "task_id": ""
+          },
+          {
+            "basis": "v2 风险章节合规段",
+            "evidence_refs": [
+              "v2:risk#compliance"
+            ],
+            "question_id": "Q4",
+            "responded_at": "2026-01-22",
+            "responder": "研究生",
+            "response_text": "数据来自公开许可语料。",
+            "status": "answered",
+            "task_id": ""
+          }
+        ],
+        "config": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "defense_date": "2026-01-22",
+        "notice": "SYNTHETIC SELFTEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "panel": [
+          {
+            "affiliation": "本校",
+            "attend": true,
+            "email": "chair@example.edu",
+            "expertise": "自然语言处理",
+            "member_id": "P1",
+            "name": "评审甲",
+            "role": "chair"
+          },
+          {
+            "affiliation": "本校",
+            "attend": true,
+            "email": "member2@example.edu",
+            "expertise": "机器学习",
+            "member_id": "P2",
+            "name": "评审乙",
+            "role": "member"
+          },
+          {
+            "affiliation": "外校",
+            "attend": true,
+            "email": "ext@example.edu",
+            "expertise": "信息抽取",
+            "member_id": "P3",
+            "name": "评审丙",
+            "role": "external"
+          }
+        ],
+        "proposal_version": "v2",
+        "questions": [
+          {
+            "asker_id": "P1",
+            "basis_required": true,
+            "category": "statistics",
+            "question_id": "Q1",
+            "question_text": "低资源样本是否满足统计功效？",
+            "raised_at": "2026-01-22",
+            "severity": "high",
+            "target_section": "methods"
+          },
+          {
+            "asker_id": "P2",
+            "basis_required": true,
+            "category": "novelty",
+            "question_id": "Q2",
+            "question_text": "增量创新点是否明确？",
+            "raised_at": "2026-01-22",
+            "severity": "high",
+            "target_section": "expected_results"
+          },
+          {
+            "asker_id": "P3",
+            "basis_required": true,
+            "category": "methodology",
+            "question_id": "Q3",
+            "question_text": "领域偏移如何保证外推？",
+            "raised_at": "2026-01-22",
+            "severity": "medium",
+            "target_section": "risks"
+          },
+          {
+            "asker_id": "P1",
+            "basis_required": false,
+            "category": "ethics",
+            "question_id": "Q4",
+            "question_text": "伦理合规是否已规划？",
+            "raised_at": "2026-01-22",
+            "severity": "low",
+            "target_section": "risks"
+          }
+        ],
+        "reference_date": "2026-01-22",
+        "session_note": "答辩秘书现场录入，程序不代答。",
+        "tasks": [
+          {
+            "description": "补充逐点对比",
+            "due_date": "2026-02-15",
+            "owner": "研究生",
+            "question_id": "Q2",
+            "status": "open",
+            "task_id": "T1",
+            "tracked_in": "research_tasks.md"
+          }
+        ],
+        "venue": "会议室 A"
+      },
+      "name": "roundtrip_session",
+      "passed": true
+    }
+  ],
+  "passed": 108,
+  "total": 108
+}

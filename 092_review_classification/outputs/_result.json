@@ -1,0 +1,19 @@
+{
+  "acceptance_criteria": "每条意见三类之一；不同意项准备证据链；分类结果经导师确认",
+  "artifacts": [],
+  "blocked": false,
+  "checks": [],
+  "error": "ReviewSchemaError: near_duplicate_threshold 必须落在 (0, 1] 区间",
+  "finished_at": "2026-12-27T05:44:02+00:00",
+  "metrics": {
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\research_project\\research_agent\\core.py\", line 527, in execute\n    result = self.run()\n  File \"E:\\research_project\\092_review_classification\\s092_review_classification.py\", line 3497, in run\n    payload, self.config = load_input(self.ctx)\n                           ~~~~~~~~~~^^^^^^^^^^\n  File \"E:\\research_project\\092_review_classification\\s092_review_classification.py\", line 2717, in load_input\n    config = effective_config(ctx, payload.get(\"thresholds\", {}))\n  File \"E:\\research_project\\092_review_classification\\s092_review_classification.py\", line 2591, in effective_config\n    config = build_config(raw_thresholds)\n  File \"E:\\research_project\\092_review_classification\\s092_review_classification.py\", line 2583, in build_config\n    raise ReviewSchemaError(\"near_duplicate_threshold 必须落在 (0, 1] 区间\")\n_probe_092.ReviewSchemaError: near_duplicate_threshold 必须落在 (0, 1] 区间\n"
+  },
+  "mode": "selftest",
+  "note": "执行异常",
+  "ok": false,
+  "passed": false,
+  "requires_human": true,
+  "slug": "review_classification",
+  "started_at": "2026-12-27T05:44:02+00:00",
+  "step": 92
+}

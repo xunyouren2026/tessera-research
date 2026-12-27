@@ -1,0 +1,1434 @@
+{
+  "cases": [
+    {
+      "actual": 57,
+      "expected": 57,
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "baseline_full_run",
+      "expected": "baseline_full_run",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "057_baseline_results.json",
+      "expected": "057_baseline_results.json",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_constant",
+      "passed": true
+    },
+    {
+      "actual": [
+        "failed",
+        "success"
+      ],
+      "expected": [
+        "failed",
+        "success"
+      ],
+      "name": "valid_statuses",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_basic",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode_accents",
+      "passed": true
+    },
+    {
+      "actual": "gene expression",
+      "expected": "gene expression",
+      "name": "normalize_text_lower_punct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "gene",
+        "expression",
+        "cohort"
+      ],
+      "expected": [
+        "gene",
+        "expression",
+        "cohort"
+      ],
+      "name": "tokenize_basic",
+      "passed": true
+    },
+    {
+      "actual": [
+        "gene",
+        "gene",
+        "gene"
+      ],
+      "expected": [
+        "gene",
+        "gene",
+        "gene"
+      ],
+      "name": "tokenize_repeats_kept",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty_reference",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_reference",
+      "passed": true
+    },
+    {
+      "actual": 204913635321333861,
+      "expected": 204913635321333861,
+      "name": "stable_int_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stable_int_differs",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_f1_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "token_f1_partial",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_f1_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_f1_both_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "softmax_sum_to_one",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "softmax_uniform",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "quantile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "quantile_low",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "quantile_high",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": -0.8427006897475899,
+      "expected": -0.8427006897475899,
+      "name": "erf_approx_symmetry",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_divide_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jitter_range_low",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jitter_range_high",
+      "passed": true
+    },
+    {
+      "actual": 0.44081977398125993,
+      "expected": 0.44081977398125993,
+      "name": "jitter_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jitter_varies_by_token",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_utc_true_z",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_utc_true_offset",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_utc_false_date",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_utc_false_offset",
+      "passed": true
+    },
+    {
+      "actual": 2026,
+      "expected": 2026,
+      "name": "parse_utc_year",
+      "passed": true
+    },
+    {
+      "actual": 3.5,
+      "expected": 3.5,
+      "name": "score_label_reference",
+      "passed": true
+    },
+    {
+      "actual": 2.022041,
+      "expected": 2.022041,
+      "name": "score_label_deterministic",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "predict_label_relevant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predict_scores_relevant_top",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "predict_label_rerun_equal",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "compute_confidence_certain",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.3333333333333333,
+      "name": "compute_confidence_uniform",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compute_confidence_softmax",
+      "passed": true
+    },
+    {
+      "actual": "relevant",
+      "expected": "relevant",
+      "name": "run_baseline_success_label",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "run_baseline_token_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "run_baseline_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "run_baseline_bad_type_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "run_baseline_unknown_gold_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "run_baseline_force_failure_raises",
+      "passed": true
+    },
+    {
+      "actual": "invalid_input",
+      "expected": "invalid_input",
+      "name": "classify_failure_invalid",
+      "passed": true
+    },
+    {
+      "actual": "runtime_exception",
+      "expected": "runtime_exception",
+      "name": "classify_failure_runtime",
+      "passed": true
+    },
+    {
+      "actual": "03c3b061ce208e49c1ae6bca2c970a031e91a08c449d3194bd8b4b0ed4113886",
+      "expected": "03c3b061ce208e49c1ae6bca2c970a031e91a08c449d3194bd8b4b0ed4113886",
+      "name": "sample_input_hash_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sample_input_hash_varies",
+      "passed": true
+    },
+    {
+      "actual": 1.459,
+      "expected": 1.459,
+      "name": "duration_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duration_positive",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "run_full_record_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_full_run",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_equation",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "conservation_success_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "conservation_failed_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "failed_retained_with_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "failed_raw_output_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coverage_full",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "coverage_no_missing",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "coverage_no_extra",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "no_silent_drop_all_ids_present",
+      "passed": true
+    },
+    {
+      "actual": "[{\"duration_ms\": 1.633, \"expected_label\": \"relevant\", \"failure_category\": \"\", \"failure_reason\": \"\", \"input_hash\": \"f6383a49ada5a94dff61a6b6a016bc85f25a153a364bd95bf2d8f9c0c14066e9\", \"is_correct\": true, \"output\": {\"confidence\": 1.0, \"confidence_mode\": \"normalized_margin\", \"normalized_input\": \"gene expression cohort\", \"per_label_scores\": {\"irrelevant\": 0.0, \"partial\": 0.0, \"relevant\": 4.5}, \"predicted_label\": \"relevant\", \"token_count\": 3}, \"output_note\": \"基线输出已产生（含预测标签、置信度与逐标签分数）\", \"predicted_label\": \"relevant\", \"raw_output_status\": \"produced\", \"retry_count\": 0, \"sample_id\": \"S1\", \"score\": 1.0, \"status\": \"success\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.162, \"expected_label\": \"irrelevant\", \"failure_category\": \"\", \"failure_reason\": \"\", \"input_hash\": \"745f3fff608effd7d81e77ff26d3f6f03234d67ac2193953bbba3844f25ea7ae\", \"is_correct\": true, \"output\": {\"confidence\": 1.0, \"confidence_mode\": \"normalized_margin\", \"normalized_input\": \"weather traffic\", \"per_label_scores\": {\"irrelevant\": 3.5, \"partial\": 0.0, \"relevant\": 0.0}, \"predicted_label\": \"irrelevant\", \"token_count\": 2}, \"output_note\": \"基线输出已产生（含预测标签、置信度与逐标签分数）\", \"predicted_label\": \"irrelevant\", \"raw_output_status\": \"produced\", \"retry_count\": 0, \"sample_id\": \"S2\", \"score\": 1.0, \"status\": \"success\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.254, \"expected_label\": \"partial\", \"failure_category\": \"\", \"failure_reason\": \"\", \"input_hash\": \"2b2a5ffa339054e6faedf0b61e470bc7fedf4380173288333b66eea7daeee65b\", \"is_correct\": true, \"output\": {\"confidence\": 1.0, \"confidence_mode\": \"normalized_margin\", \"normalized_input\": \"limited unclear\", \"per_label_scores\": {\"irrelevant\": 0.0, \"partial\": 2.0, \"relevant\": 0.0}, \"predicted_label\": \"partial\", \"token_count\": 2}, \"output_note\": \"基线输出已产生（含预测标签、置信度与逐标签分数）\", \"predicted_label\": \"partial\", \"raw_output_status\": \"produced\", \"retry_count\": 0, \"sample_id\": \"S3\", \"score\": 1.0, \"status\": \"success\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.727, \"expected_label\": \"relevant\", \"failure_category\": \"invalid_input\", \"failure_reason\": \"BaselineInputError: 输入为空字符串，缺少待判定内容\", \"input_hash\": \"cdb9b3c3a0b477b3a4f66b9f7aea9d725486051eacec20f405c25c52b4fc3ebb\", \"is_correct\": false, \"output\": null, \"output_note\": \"未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容\", \"predicted_label\": \"\", \"raw_output_status\": \"not_produced\", \"retry_count\": 0, \"sample_id\": \"F1\", \"score\": 0.0, \"status\": \"failed\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.952, \"expected_label\": \"relevant\", \"failure_category\": \"invalid_input\", \"failure_reason\": \"BaselineInputError: 输入类型不合规：int，期望字符串\", \"input_hash\": \"549209fcdbc8d9c186eff53cf767847b530b646bf16f336ba76fb2061a47d68c\", \"is_correct\": false, \"output\": null, \"output_note\": \"未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容\", \"predicted_label\": \"\", \"raw_output_status\": \"not_produced\", \"retry_count\": 0, \"sample_id\": \"F2\", \"score\": 0.0, \"status\": \"failed\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.45, \"expected_label\": \"relevant\", \"failure_category\": \"runtime_exception\", \"failure_reason\": \"BaselineRuntimeError: 注入运行期失败\", \"input_hash\": \"5a86fc01d53ac10eda9026a29cc95916815c394af58bbcd1ed7dd5b84db037a8\", \"is_correct\": false, \"output\": null, \"output_note\": \"未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容\", \"predicted_label\": \"\", \"raw_output_status\": \"not_produced\", \"retry_count\": 0, \"sample_id\": \"F3\", \"score\": 0.0, \"status\": \"failed\", \"system_id\": \"selftest-baseline\"}]",
+      "expected": "[{\"duration_ms\": 1.633, \"expected_label\": \"relevant\", \"failure_category\": \"\", \"failure_reason\": \"\", \"input_hash\": \"f6383a49ada5a94dff61a6b6a016bc85f25a153a364bd95bf2d8f9c0c14066e9\", \"is_correct\": true, \"output\": {\"confidence\": 1.0, \"confidence_mode\": \"normalized_margin\", \"normalized_input\": \"gene expression cohort\", \"per_label_scores\": {\"irrelevant\": 0.0, \"partial\": 0.0, \"relevant\": 4.5}, \"predicted_label\": \"relevant\", \"token_count\": 3}, \"output_note\": \"基线输出已产生（含预测标签、置信度与逐标签分数）\", \"predicted_label\": \"relevant\", \"raw_output_status\": \"produced\", \"retry_count\": 0, \"sample_id\": \"S1\", \"score\": 1.0, \"status\": \"success\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.162, \"expected_label\": \"irrelevant\", \"failure_category\": \"\", \"failure_reason\": \"\", \"input_hash\": \"745f3fff608effd7d81e77ff26d3f6f03234d67ac2193953bbba3844f25ea7ae\", \"is_correct\": true, \"output\": {\"confidence\": 1.0, \"confidence_mode\": \"normalized_margin\", \"normalized_input\": \"weather traffic\", \"per_label_scores\": {\"irrelevant\": 3.5, \"partial\": 0.0, \"relevant\": 0.0}, \"predicted_label\": \"irrelevant\", \"token_count\": 2}, \"output_note\": \"基线输出已产生（含预测标签、置信度与逐标签分数）\", \"predicted_label\": \"irrelevant\", \"raw_output_status\": \"produced\", \"retry_count\": 0, \"sample_id\": \"S2\", \"score\": 1.0, \"status\": \"success\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.254, \"expected_label\": \"partial\", \"failure_category\": \"\", \"failure_reason\": \"\", \"input_hash\": \"2b2a5ffa339054e6faedf0b61e470bc7fedf4380173288333b66eea7daeee65b\", \"is_correct\": true, \"output\": {\"confidence\": 1.0, \"confidence_mode\": \"normalized_margin\", \"normalized_input\": \"limited unclear\", \"per_label_scores\": {\"irrelevant\": 0.0, \"partial\": 2.0, \"relevant\": 0.0}, \"predicted_label\": \"partial\", \"token_count\": 2}, \"output_note\": \"基线输出已产生（含预测标签、置信度与逐标签分数）\", \"predicted_label\": \"partial\", \"raw_output_status\": \"produced\", \"retry_count\": 0, \"sample_id\": \"S3\", \"score\": 1.0, \"status\": \"success\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.727, \"expected_label\": \"relevant\", \"failure_category\": \"invalid_input\", \"failure_reason\": \"BaselineInputError: 输入为空字符串，缺少待判定内容\", \"input_hash\": \"cdb9b3c3a0b477b3a4f66b9f7aea9d725486051eacec20f405c25c52b4fc3ebb\", \"is_correct\": false, \"output\": null, \"output_note\": \"未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容\", \"predicted_label\": \"\", \"raw_output_status\": \"not_produced\", \"retry_count\": 0, \"sample_id\": \"F1\", \"score\": 0.0, \"status\": \"failed\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.952, \"expected_label\": \"relevant\", \"failure_category\": \"invalid_input\", \"failure_reason\": \"BaselineInputError: 输入类型不合规：int，期望字符串\", \"input_hash\": \"549209fcdbc8d9c186eff53cf767847b530b646bf16f336ba76fb2061a47d68c\", \"is_correct\": false, \"output\": null, \"output_note\": \"未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容\", \"predicted_label\": \"\", \"raw_output_status\": \"not_produced\", \"retry_count\": 0, \"sample_id\": \"F2\", \"score\": 0.0, \"status\": \"failed\", \"system_id\": \"selftest-baseline\"}, {\"duration_ms\": 1.45, \"expected_label\": \"relevant\", \"failure_category\": \"runtime_exception\", \"failure_reason\": \"BaselineRuntimeError: 注入运行期失败\", \"input_hash\": \"5a86fc01d53ac10eda9026a29cc95916815c394af58bbcd1ed7dd5b84db037a8\", \"is_correct\": false, \"output\": null, \"output_note\": \"未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容\", \"predicted_label\": \"\", \"raw_output_status\": \"not_produced\", \"retry_count\": 0, \"sample_id\": \"F3\", \"score\": 0.0, \"status\": \"failed\", \"system_id\": \"selftest-baseline\"}]",
+      "name": "deterministic_rerun_byte_equal",
+      "passed": true
+    },
+    {
+      "actual": "f3ab1d7bf3e379f92e5401137c1f1de3ee4002bf48d2e35290fe82019019157f",
+      "expected": "f3ab1d7bf3e379f92e5401137c1f1de3ee4002bf48d2e35290fe82019019157f",
+      "name": "results_hash_recomputable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "results_hash_is_hex64",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "agg_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "agg_success",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "agg_failed",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "agg_failure_rate",
+      "passed": true
+    },
+    {
+      "actual": {
+        "accuracy_over_all": 0.5,
+        "correct_count": 3,
+        "failed_count": 3,
+        "failure_rate": 0.5,
+        "incorrect_count": 0,
+        "mean_score": 1.0,
+        "per_expected_label": {
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 4
+        },
+        "per_failure_category": {
+          "invalid_input": 2,
+          "runtime_exception": 1
+        },
+        "per_predicted_label": {
+          "": 3,
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 1
+        },
+        "per_status": {
+          "failed": 3,
+          "success": 3
+        },
+        "score_max": 1.0,
+        "score_median": 1.0,
+        "score_min": 1.0,
+        "score_quantiles": {
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 1.0
+        },
+        "success_accuracy": 1.0,
+        "success_count": 3,
+        "total": 6
+      },
+      "expected": {
+        "accuracy_over_all": 0.5,
+        "correct_count": 3,
+        "failed_count": 3,
+        "failure_rate": 0.5,
+        "incorrect_count": 0,
+        "mean_score": 1.0,
+        "per_expected_label": {
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 4
+        },
+        "per_failure_category": {
+          "invalid_input": 2,
+          "runtime_exception": 1
+        },
+        "per_predicted_label": {
+          "": 3,
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 1
+        },
+        "per_status": {
+          "failed": 3,
+          "success": 3
+        },
+        "score_max": 1.0,
+        "score_median": 1.0,
+        "score_min": 1.0,
+        "score_quantiles": {
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 1.0
+        },
+        "success_accuracy": 1.0,
+        "success_count": 3,
+        "total": 6
+      },
+      "name": "agg_recomputed_matches",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "agg_per_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "resolve_reference_hit",
+      "passed": true
+    },
+    {
+      "actual": "ENV-A",
+      "expected": "ENV-A",
+      "name": "resolve_reference_hit_id",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "resolve_reference_dangling",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_references_all_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_references_dangling_raises",
+      "passed": true
+    },
+    {
+      "actual": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "name": "fingerprint_sha256_valid",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "fingerprint_sha256_invalid",
+      "passed": true
+    },
+    {
+      "actual": [
+        "2026-11-15T09:00:00Z",
+        "2026-11-15T09:42:17Z"
+      ],
+      "expected": [
+        "2026-11-15T09:00:00Z",
+        "2026-11-15T09:42:17Z"
+      ],
+      "name": "validate_timestamps_returns",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_timestamps_order_raises",
+      "passed": true
+    },
+    {
+      "actual": {
+        "expected_label": "relevant",
+        "failure_reason": "",
+        "force_failure": false,
+        "group": "",
+        "raw_input": "gene expression",
+        "sample_id": "G1"
+      },
+      "expected": {
+        "expected_label": "relevant",
+        "failure_reason": "",
+        "force_failure": false,
+        "group": "",
+        "raw_input": "gene expression",
+        "sample_id": "G1"
+      },
+      "name": "roundtrip_evals",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "gene expression",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.0,
+          "relevant": 3.5
+        },
+        "predicted_label": "relevant",
+        "token_count": 2
+      },
+      "expected": {
+        "confidence": 1.0,
+        "confidence_mode": "normalized_margin",
+        "normalized_input": "gene expression",
+        "per_label_scores": {
+          "irrelevant": 0.0,
+          "partial": 0.0,
+          "relevant": 3.5
+        },
+        "predicted_label": "relevant",
+        "token_count": 2
+      },
+      "name": "roundtrip_output",
+      "passed": true
+    },
+    {
+      "actual": {
+        "duration_ms": 1.633,
+        "expected_label": "relevant",
+        "failure_category": "",
+        "failure_reason": "",
+        "input_hash": "f6383a49ada5a94dff61a6b6a016bc85f25a153a364bd95bf2d8f9c0c14066e9",
+        "is_correct": true,
+        "output": {
+          "confidence": 1.0,
+          "confidence_mode": "normalized_margin",
+          "normalized_input": "gene expression cohort",
+          "per_label_scores": {
+            "irrelevant": 0.0,
+            "partial": 0.0,
+            "relevant": 4.5
+          },
+          "predicted_label": "relevant",
+          "token_count": 3
+        },
+        "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+        "predicted_label": "relevant",
+        "raw_output_status": "produced",
+        "retry_count": 0,
+        "sample_id": "S1",
+        "score": 1.0,
+        "status": "success",
+        "system_id": "selftest-baseline"
+      },
+      "expected": {
+        "duration_ms": 1.633,
+        "expected_label": "relevant",
+        "failure_category": "",
+        "failure_reason": "",
+        "input_hash": "f6383a49ada5a94dff61a6b6a016bc85f25a153a364bd95bf2d8f9c0c14066e9",
+        "is_correct": true,
+        "output": {
+          "confidence": 1.0,
+          "confidence_mode": "normalized_margin",
+          "normalized_input": "gene expression cohort",
+          "per_label_scores": {
+            "irrelevant": 0.0,
+            "partial": 0.0,
+            "relevant": 4.5
+          },
+          "predicted_label": "relevant",
+          "token_count": 3
+        },
+        "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+        "predicted_label": "relevant",
+        "raw_output_status": "produced",
+        "retry_count": 0,
+        "sample_id": "S1",
+        "score": 1.0,
+        "status": "success",
+        "system_id": "selftest-baseline"
+      },
+      "name": "roundtrip_record_success",
+      "passed": true
+    },
+    {
+      "actual": {
+        "duration_ms": 1.727,
+        "expected_label": "relevant",
+        "failure_category": "invalid_input",
+        "failure_reason": "BaselineInputError: 输入为空字符串，缺少待判定内容",
+        "input_hash": "cdb9b3c3a0b477b3a4f66b9f7aea9d725486051eacec20f405c25c52b4fc3ebb",
+        "is_correct": false,
+        "output": null,
+        "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+        "predicted_label": "",
+        "raw_output_status": "not_produced",
+        "retry_count": 0,
+        "sample_id": "F1",
+        "score": 0.0,
+        "status": "failed",
+        "system_id": "selftest-baseline"
+      },
+      "expected": {
+        "duration_ms": 1.727,
+        "expected_label": "relevant",
+        "failure_category": "invalid_input",
+        "failure_reason": "BaselineInputError: 输入为空字符串，缺少待判定内容",
+        "input_hash": "cdb9b3c3a0b477b3a4f66b9f7aea9d725486051eacec20f405c25c52b4fc3ebb",
+        "is_correct": false,
+        "output": null,
+        "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+        "predicted_label": "",
+        "raw_output_status": "not_produced",
+        "retry_count": 0,
+        "sample_id": "F1",
+        "score": 0.0,
+        "status": "failed",
+        "system_id": "selftest-baseline"
+      },
+      "name": "roundtrip_record_failed",
+      "passed": true
+    },
+    {
+      "actual": {
+        "accuracy_over_all": 0.5,
+        "correct_count": 3,
+        "failed_count": 3,
+        "failure_rate": 0.5,
+        "incorrect_count": 0,
+        "mean_score": 1.0,
+        "per_expected_label": {
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 4
+        },
+        "per_failure_category": {
+          "invalid_input": 2,
+          "runtime_exception": 1
+        },
+        "per_predicted_label": {
+          "": 3,
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 1
+        },
+        "per_status": {
+          "failed": 3,
+          "success": 3
+        },
+        "score_max": 1.0,
+        "score_median": 1.0,
+        "score_min": 1.0,
+        "score_quantiles": {
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 1.0
+        },
+        "success_accuracy": 1.0,
+        "success_count": 3,
+        "total": 6
+      },
+      "expected": {
+        "accuracy_over_all": 0.5,
+        "correct_count": 3,
+        "failed_count": 3,
+        "failure_rate": 0.5,
+        "incorrect_count": 0,
+        "mean_score": 1.0,
+        "per_expected_label": {
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 4
+        },
+        "per_failure_category": {
+          "invalid_input": 2,
+          "runtime_exception": 1
+        },
+        "per_predicted_label": {
+          "": 3,
+          "irrelevant": 1,
+          "partial": 1,
+          "relevant": 1
+        },
+        "per_status": {
+          "failed": 3,
+          "success": 3
+        },
+        "score_max": 1.0,
+        "score_median": 1.0,
+        "score_min": 1.0,
+        "score_quantiles": {
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 1.0
+        },
+        "success_accuracy": 1.0,
+        "success_count": 3,
+        "total": 6
+      },
+      "name": "roundtrip_metrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "record": {
+          "python": "3.13",
+          "snapshot_id": "ENV-A"
+        },
+        "ref_id": "ENV-A",
+        "registry_key": "snapshot_id",
+        "resolved": true
+      },
+      "expected": {
+        "record": {
+          "python": "3.13",
+          "snapshot_id": "ENV-A"
+        },
+        "ref_id": "ENV-A",
+        "registry_key": "snapshot_id",
+        "resolved": true
+      },
+      "name": "roundtrip_resolution",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aggregation": {
+          "accuracy_over_all": 0.5,
+          "correct_count": 3,
+          "failed_count": 3,
+          "failure_rate": 0.5,
+          "incorrect_count": 0,
+          "mean_score": 1.0,
+          "per_expected_label": {
+            "irrelevant": 1,
+            "partial": 1,
+            "relevant": 4
+          },
+          "per_failure_category": {
+            "invalid_input": 2,
+            "runtime_exception": 1
+          },
+          "per_predicted_label": {
+            "": 3,
+            "irrelevant": 1,
+            "partial": 1,
+            "relevant": 1
+          },
+          "per_status": {
+            "failed": 3,
+            "success": 3
+          },
+          "score_max": 1.0,
+          "score_median": 1.0,
+          "score_min": 1.0,
+          "score_quantiles": {
+            "q25": 1.0,
+            "q50": 1.0,
+            "q75": 1.0
+          },
+          "success_accuracy": 1.0,
+          "success_count": 3,
+          "total": 6
+        },
+        "artifact": "057_baseline_results.json",
+        "config": {
+          "seed": 12345
+        },
+        "conservation": {
+          "equation": "total = success + failed",
+          "equation_holds": true,
+          "failed_count": 3,
+          "failed_retained": 3,
+          "full_run_no_sampling": true,
+          "input_sample_count": 6,
+          "result_record_count": 6,
+          "success_count": 3
+        },
+        "coverage": {
+          "all_result_ids": [
+            "F1",
+            "F2",
+            "F3",
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "all_sample_ids": [
+            "F1",
+            "F2",
+            "F3",
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "extra_ids": [],
+          "full_coverage": true,
+          "missing_ids": [],
+          "no_duplicate_input_ids": true,
+          "no_duplicate_result_ids": true
+        },
+        "environment": {
+          "snapshot_id": "ENV-A",
+          "snapshot_record": {
+            "snapshot_id": "ENV-A"
+          },
+          "source_fingerprint_ref": "SRC-A",
+          "source_fingerprint_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "generated_at_utc": "2026-11-15T09:42:17Z",
+        "hash_scope": "sha256(canonical_json(records)) where canonical_json=sort_keys+compact",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "protocol": {
+          "protocol_record": {
+            "protocol_id": "PRO-A"
+          },
+          "protocol_ref": "PRO-A",
+          "upstream_056": {
+            "available": false
+          }
+        },
+        "records": [
+          {
+            "duration_ms": 1.633,
+            "expected_label": "relevant",
+            "failure_category": "",
+            "failure_reason": "",
+            "input_hash": "f6383a49ada5a94dff61a6b6a016bc85f25a153a364bd95bf2d8f9c0c14066e9",
+            "is_correct": true,
+            "output": {
+              "confidence": 1.0,
+              "confidence_mode": "normalized_margin",
+              "normalized_input": "gene expression cohort",
+              "per_label_scores": {
+                "irrelevant": 0.0,
+                "partial": 0.0,
+                "relevant": 4.5
+              },
+              "predicted_label": "relevant",
+              "token_count": 3
+            },
+            "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+            "predicted_label": "relevant",
+            "raw_output_status": "produced",
+            "retry_count": 0,
+            "sample_id": "S1",
+            "score": 1.0,
+            "status": "success",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.162,
+            "expected_label": "irrelevant",
+            "failure_category": "",
+            "failure_reason": "",
+            "input_hash": "745f3fff608effd7d81e77ff26d3f6f03234d67ac2193953bbba3844f25ea7ae",
+            "is_correct": true,
+            "output": {
+              "confidence": 1.0,
+              "confidence_mode": "normalized_margin",
+              "normalized_input": "weather traffic",
+              "per_label_scores": {
+                "irrelevant": 3.5,
+                "partial": 0.0,
+                "relevant": 0.0
+              },
+              "predicted_label": "irrelevant",
+              "token_count": 2
+            },
+            "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+            "predicted_label": "irrelevant",
+            "raw_output_status": "produced",
+            "retry_count": 0,
+            "sample_id": "S2",
+            "score": 1.0,
+            "status": "success",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.254,
+            "expected_label": "partial",
+            "failure_category": "",
+            "failure_reason": "",
+            "input_hash": "2b2a5ffa339054e6faedf0b61e470bc7fedf4380173288333b66eea7daeee65b",
+            "is_correct": true,
+            "output": {
+              "confidence": 1.0,
+              "confidence_mode": "normalized_margin",
+              "normalized_input": "limited unclear",
+              "per_label_scores": {
+                "irrelevant": 0.0,
+                "partial": 2.0,
+                "relevant": 0.0
+              },
+              "predicted_label": "partial",
+              "token_count": 2
+            },
+            "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+            "predicted_label": "partial",
+            "raw_output_status": "produced",
+            "retry_count": 0,
+            "sample_id": "S3",
+            "score": 1.0,
+            "status": "success",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.727,
+            "expected_label": "relevant",
+            "failure_category": "invalid_input",
+            "failure_reason": "BaselineInputError: 输入为空字符串，缺少待判定内容",
+            "input_hash": "cdb9b3c3a0b477b3a4f66b9f7aea9d725486051eacec20f405c25c52b4fc3ebb",
+            "is_correct": false,
+            "output": null,
+            "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+            "predicted_label": "",
+            "raw_output_status": "not_produced",
+            "retry_count": 0,
+            "sample_id": "F1",
+            "score": 0.0,
+            "status": "failed",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.952,
+            "expected_label": "relevant",
+            "failure_category": "invalid_input",
+            "failure_reason": "BaselineInputError: 输入类型不合规：int，期望字符串",
+            "input_hash": "549209fcdbc8d9c186eff53cf767847b530b646bf16f336ba76fb2061a47d68c",
+            "is_correct": false,
+            "output": null,
+            "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+            "predicted_label": "",
+            "raw_output_status": "not_produced",
+            "retry_count": 0,
+            "sample_id": "F2",
+            "score": 0.0,
+            "status": "failed",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.45,
+            "expected_label": "relevant",
+            "failure_category": "runtime_exception",
+            "failure_reason": "BaselineRuntimeError: 注入运行期失败",
+            "input_hash": "5a86fc01d53ac10eda9026a29cc95916815c394af58bbcd1ed7dd5b84db037a8",
+            "is_correct": false,
+            "output": null,
+            "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+            "predicted_label": "",
+            "raw_output_status": "not_produced",
+            "retry_count": 0,
+            "sample_id": "F3",
+            "score": 0.0,
+            "status": "failed",
+            "system_id": "selftest-baseline"
+          }
+        ],
+        "reference_resolution": {
+          "environment_snapshot": {
+            "record": {
+              "python": "3.13",
+              "snapshot_id": "ENV-A"
+            },
+            "ref_id": "ENV-A",
+            "registry_key": "snapshot_id",
+            "resolved": true
+          }
+        },
+        "results_sha256": "f3ab1d7bf3e379f92e5401137c1f1de3ee4002bf48d2e35290fe82019019157f",
+        "run_label": "selftest",
+        "seed": 12345,
+        "slug": "baseline_full_run",
+        "spec_acceptance": "全量无抽样；失败样本保留并计数；结果含时间戳与环境引用",
+        "step": 57,
+        "system_id": "selftest-baseline",
+        "timing": {
+          "finished_at_utc": "2026-11-15T09:42:17Z",
+          "started_at_utc": "2026-11-15T09:00:00Z",
+          "timestamp_source": "input_run_registry",
+          "timezone": "UTC"
+        }
+      },
+      "expected": {
+        "aggregation": {
+          "accuracy_over_all": 0.5,
+          "correct_count": 3,
+          "failed_count": 3,
+          "failure_rate": 0.5,
+          "incorrect_count": 0,
+          "mean_score": 1.0,
+          "per_expected_label": {
+            "irrelevant": 1,
+            "partial": 1,
+            "relevant": 4
+          },
+          "per_failure_category": {
+            "invalid_input": 2,
+            "runtime_exception": 1
+          },
+          "per_predicted_label": {
+            "": 3,
+            "irrelevant": 1,
+            "partial": 1,
+            "relevant": 1
+          },
+          "per_status": {
+            "failed": 3,
+            "success": 3
+          },
+          "score_max": 1.0,
+          "score_median": 1.0,
+          "score_min": 1.0,
+          "score_quantiles": {
+            "q25": 1.0,
+            "q50": 1.0,
+            "q75": 1.0
+          },
+          "success_accuracy": 1.0,
+          "success_count": 3,
+          "total": 6
+        },
+        "artifact": "057_baseline_results.json",
+        "config": {
+          "seed": 12345
+        },
+        "conservation": {
+          "equation": "total = success + failed",
+          "equation_holds": true,
+          "failed_count": 3,
+          "failed_retained": 3,
+          "full_run_no_sampling": true,
+          "input_sample_count": 6,
+          "result_record_count": 6,
+          "success_count": 3
+        },
+        "coverage": {
+          "all_result_ids": [
+            "F1",
+            "F2",
+            "F3",
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "all_sample_ids": [
+            "F1",
+            "F2",
+            "F3",
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "extra_ids": [],
+          "full_coverage": true,
+          "missing_ids": [],
+          "no_duplicate_input_ids": true,
+          "no_duplicate_result_ids": true
+        },
+        "environment": {
+          "snapshot_id": "ENV-A",
+          "snapshot_record": {
+            "snapshot_id": "ENV-A"
+          },
+          "source_fingerprint_ref": "SRC-A",
+          "source_fingerprint_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "generated_at_utc": "2026-11-15T09:42:17Z",
+        "hash_scope": "sha256(canonical_json(records)) where canonical_json=sort_keys+compact",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "protocol": {
+          "protocol_record": {
+            "protocol_id": "PRO-A"
+          },
+          "protocol_ref": "PRO-A",
+          "upstream_056": {
+            "available": false
+          }
+        },
+        "records": [
+          {
+            "duration_ms": 1.633,
+            "expected_label": "relevant",
+            "failure_category": "",
+            "failure_reason": "",
+            "input_hash": "f6383a49ada5a94dff61a6b6a016bc85f25a153a364bd95bf2d8f9c0c14066e9",
+            "is_correct": true,
+            "output": {
+              "confidence": 1.0,
+              "confidence_mode": "normalized_margin",
+              "normalized_input": "gene expression cohort",
+              "per_label_scores": {
+                "irrelevant": 0.0,
+                "partial": 0.0,
+                "relevant": 4.5
+              },
+              "predicted_label": "relevant",
+              "token_count": 3
+            },
+            "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+            "predicted_label": "relevant",
+            "raw_output_status": "produced",
+            "retry_count": 0,
+            "sample_id": "S1",
+            "score": 1.0,
+            "status": "success",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.162,
+            "expected_label": "irrelevant",
+            "failure_category": "",
+            "failure_reason": "",
+            "input_hash": "745f3fff608effd7d81e77ff26d3f6f03234d67ac2193953bbba3844f25ea7ae",
+            "is_correct": true,
+            "output": {
+              "confidence": 1.0,
+              "confidence_mode": "normalized_margin",
+              "normalized_input": "weather traffic",
+              "per_label_scores": {
+                "irrelevant": 3.5,
+                "partial": 0.0,
+                "relevant": 0.0
+              },
+              "predicted_label": "irrelevant",
+              "token_count": 2
+            },
+            "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+            "predicted_label": "irrelevant",
+            "raw_output_status": "produced",
+            "retry_count": 0,
+            "sample_id": "S2",
+            "score": 1.0,
+            "status": "success",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.254,
+            "expected_label": "partial",
+            "failure_category": "",
+            "failure_reason": "",
+            "input_hash": "2b2a5ffa339054e6faedf0b61e470bc7fedf4380173288333b66eea7daeee65b",
+            "is_correct": true,
+            "output": {
+              "confidence": 1.0,
+              "confidence_mode": "normalized_margin",
+              "normalized_input": "limited unclear",
+              "per_label_scores": {
+                "irrelevant": 0.0,
+                "partial": 2.0,
+                "relevant": 0.0
+              },
+              "predicted_label": "partial",
+              "token_count": 2
+            },
+            "output_note": "基线输出已产生（含预测标签、置信度与逐标签分数）",
+            "predicted_label": "partial",
+            "raw_output_status": "produced",
+            "retry_count": 0,
+            "sample_id": "S3",
+            "score": 1.0,
+            "status": "success",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.727,
+            "expected_label": "relevant",
+            "failure_category": "invalid_input",
+            "failure_reason": "BaselineInputError: 输入为空字符串，缺少待判定内容",
+            "input_hash": "cdb9b3c3a0b477b3a4f66b9f7aea9d725486051eacec20f405c25c52b4fc3ebb",
+            "is_correct": false,
+            "output": null,
+            "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+            "predicted_label": "",
+            "raw_output_status": "not_produced",
+            "retry_count": 0,
+            "sample_id": "F1",
+            "score": 0.0,
+            "status": "failed",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.952,
+            "expected_label": "relevant",
+            "failure_category": "invalid_input",
+            "failure_reason": "BaselineInputError: 输入类型不合规：int，期望字符串",
+            "input_hash": "549209fcdbc8d9c186eff53cf767847b530b646bf16f336ba76fb2061a47d68c",
+            "is_correct": false,
+            "output": null,
+            "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+            "predicted_label": "",
+            "raw_output_status": "not_produced",
+            "retry_count": 0,
+            "sample_id": "F2",
+            "score": 0.0,
+            "status": "failed",
+            "system_id": "selftest-baseline"
+          },
+          {
+            "duration_ms": 1.45,
+            "expected_label": "relevant",
+            "failure_category": "runtime_exception",
+            "failure_reason": "BaselineRuntimeError: 注入运行期失败",
+            "input_hash": "5a86fc01d53ac10eda9026a29cc95916815c394af58bbcd1ed7dd5b84db037a8",
+            "is_correct": false,
+            "output": null,
+            "output_note": "未产生基线输出；该样本执行失败，保留失败原因与原始输入哈希，不写入任何替代输出内容",
+            "predicted_label": "",
+            "raw_output_status": "not_produced",
+            "retry_count": 0,
+            "sample_id": "F3",
+            "score": 0.0,
+            "status": "failed",
+            "system_id": "selftest-baseline"
+          }
+        ],
+        "reference_resolution": {
+          "environment_snapshot": {
+            "record": {
+              "python": "3.13",
+              "snapshot_id": "ENV-A"
+            },
+            "ref_id": "ENV-A",
+            "registry_key": "snapshot_id",
+            "resolved": true
+          }
+        },
+        "results_sha256": "f3ab1d7bf3e379f92e5401137c1f1de3ee4002bf48d2e35290fe82019019157f",
+        "run_label": "selftest",
+        "seed": 12345,
+        "slug": "baseline_full_run",
+        "spec_acceptance": "全量无抽样；失败样本保留并计数；结果含时间戳与环境引用",
+        "step": 57,
+        "system_id": "selftest-baseline",
+        "timing": {
+          "finished_at_utc": "2026-11-15T09:42:17Z",
+          "started_at_utc": "2026-11-15T09:00:00Z",
+          "timestamp_source": "input_run_registry",
+          "timezone": "UTC"
+        }
+      },
+      "name": "roundtrip_fullrun",
+      "passed": true
+    },
+    {
+      "actual": "f3ab1d7bf3e379f92e5401137c1f1de3ee4002bf48d2e35290fe82019019157f",
+      "expected": "f3ab1d7bf3e379f92e5401137c1f1de3ee4002bf48d2e35290fe82019019157f",
+      "name": "roundtrip_fullrun_hash_kept",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_hash",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_conservation",
+      "passed": true
+    }
+  ],
+  "passed": 100,
+  "total": 100
+}

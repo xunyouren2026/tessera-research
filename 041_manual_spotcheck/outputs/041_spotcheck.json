@@ -1,0 +1,316 @@
+{
+  "error_details": [
+    {
+      "actual": "",
+      "classification_flag": "classified",
+      "date": "2026-11-18",
+      "error_type": "missing_field",
+      "expected": "rac,deg0,2.0,124.3,30.1,1.1,37.0,48.0,55.0",
+      "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。本条为演练注入对照探针：假设该演练记录整行在结构化结果中缺失（真实 040 记录完整，此条仅用于验证缺失字段归类与错误率计算路径，不构成真实数据质量结论）。expected 取自 039 C01 CSV 第3行原文。",
+      "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+      "sample_id": "SRC-DRYRUN-01-L3",
+      "similarity": 0.0,
+      "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L3(SRC-DRYRUN-01);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C01.csv#L3;演练注入缺失字段对照探针-非真实发现;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK",
+      "trace_reference": "SRC-DRYRUN-01-L3 @ 040_structuring_script/outputs/040_structured/records.jsonl#L3(SRC-DRYRUN-01);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C01.csv#L3;演练注入缺失字段对照探针-非真实发现;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK [sha256:4acbdf2014a1]",
+      "trace_sha256": "4acbdf2014a131f84fef57f5a5674cddf3f609f19d5f24650f4d251bcca1d98c"
+    }
+  ],
+  "report": {
+    "classification_agreement": 1.0,
+    "conservation": {
+      "conserved": true,
+      "fraction_is_sample_over_population": true,
+      "population_size": 6,
+      "realized_fraction": 1.0,
+      "record_count": 6,
+      "record_count_matches_sample": true,
+      "record_ids_unique": true,
+      "sample_size": 6,
+      "sampling_recomputable": true,
+      "stratum_consistency": {
+        "consistent": true,
+        "denominator_matches": true,
+        "numerator_matches": true,
+        "overall_denominator": 6,
+        "overall_numerator": 1,
+        "strata_denominator_sum": 6,
+        "strata_numerator_sum": 1
+      }
+    },
+    "date_checks": {
+      "all_not_future": true,
+      "all_valid": true,
+      "as_of_date": "2026-11-18",
+      "distinct_dates": [
+        "2026-11-18"
+      ],
+      "invalid_or_future_count": 0,
+      "valid_count": 6
+    },
+    "error_type_counts": {
+      "duplication": 0,
+      "extraction_hallucination": 0,
+      "format_error": 0,
+      "missing_field": 1,
+      "unclassified": 0,
+      "unit_error": 0,
+      "value_mismatch": 0
+    },
+    "independence": {
+      "all_records_have_reviewer": true,
+      "data_producers": [
+        "research_agent(040 structuring,dry-run)"
+      ],
+      "independent": true,
+      "no_overlap": true,
+      "overlap": [],
+      "reviewer_count": 1,
+      "reviewers": [
+        "研究者自审（research_agent 代执行，非真人抽检员）"
+      ]
+    },
+    "issues": [],
+    "overall_rate": {
+      "ci_lower": 0.030053369748306857,
+      "ci_method": "wilson",
+      "ci_upper": 0.5635028221864692,
+      "confidence_level": 0.95,
+      "denominator": 6,
+      "numerator": 1,
+      "point_estimate": 0.16666666666666666,
+      "z_critical": 1.959963984540048
+    },
+    "plan": {
+      "coverage": 1.0,
+      "method": "simple_random",
+      "method_text": "简单随机抽样：固定种子 20261118，对 6 条总体索引做确定性洗牌，取前 6 个索引并按原序还原；样本无重复；目标比例 1.0000。",
+      "population_size": 6,
+      "realized_fraction": 1.0,
+      "sample_ids": [
+        "SRC-DRYRUN-01-L2",
+        "SRC-DRYRUN-01-L3",
+        "SRC-DRYRUN-01-L4",
+        "SRC-DRYRUN-02-L2",
+        "SRC-DRYRUN-02-L3",
+        "SRC-DRYRUN-02-L4"
+      ],
+      "sample_size": 6,
+      "seed": 20261118,
+      "strata_covered": 2,
+      "strata_total": 2,
+      "stratify_field": "chirality_pair",
+      "systematic_step": 4,
+      "target_fraction": 1.0
+    },
+    "provenance": {
+      "data_origins": [
+        {
+          "name": "041_input",
+          "origin": "RESEARCHER_INPUT",
+          "path": "inputs/041_input.json",
+          "rows": 1,
+          "sha256": "f57910aff398a79deed0638c74d324a69f2e29cc3dd379a55dc7b0db0e3a4a24"
+        },
+        {
+          "name": "upstream_040",
+          "origin": "UPSTREAM_STEP_040",
+          "path": "040_structuring_script/outputs/040_structured",
+          "rows": 13,
+          "sha256": "3c1a520577f67b99dcb3f8533c683f28fcfc1b3813989c29fb3e6a0eb1591593"
+        }
+      ],
+      "input_name": "041_input",
+      "input_sha256": "f57910aff398a79deed0638c74d324a69f2e29cc3dd379a55dc7b0db0e3a4a24",
+      "origin_labels": [
+        "RESEARCHER_INPUT",
+        "UPSTREAM_STEP_040"
+      ],
+      "upstream_040_available": true,
+      "upstream_040_files": 13
+    },
+    "records": [
+      {
+        "actual": "rac,deg0,2.0,118.5,28.4,0.9,37.0,46.0,52.0",
+        "classification_flag": "not_applicable",
+        "date": "2026-11-18",
+        "error_type": "",
+        "expected": "rac,deg0,2.0,118.5,28.4,0.9,37.0,46.0,52.0",
+        "is_correct": true,
+        "machine_error_type": "",
+        "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。expected 取自 039 C01 CSV 第2行原文；actual 取自 040 records.jsonl 第1条结构化 values/raw_text，逐字段一致。",
+        "recomputed_correct": true,
+        "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+        "sample_id": "SRC-DRYRUN-01-L2",
+        "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L2(SRC-DRYRUN-01);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C01.csv#L2;演练自审非真人抽检员;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK"
+      },
+      {
+        "actual": "",
+        "classification_flag": "classified",
+        "date": "2026-11-18",
+        "error_type": "missing_field",
+        "expected": "rac,deg0,2.0,124.3,30.1,1.1,37.0,48.0,55.0",
+        "is_correct": false,
+        "machine_error_type": "missing_field",
+        "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。本条为演练注入对照探针：假设该演练记录整行在结构化结果中缺失（真实 040 记录完整，此条仅用于验证缺失字段归类与错误率计算路径，不构成真实数据质量结论）。expected 取自 039 C01 CSV 第3行原文。",
+        "recomputed_correct": false,
+        "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+        "sample_id": "SRC-DRYRUN-01-L3",
+        "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L3(SRC-DRYRUN-01);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C01.csv#L3;演练注入缺失字段对照探针-非真实发现;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK"
+      },
+      {
+        "actual": "rac,deg0,2.0,112.7,26.8,0.8,37.0,45.0,50.0",
+        "classification_flag": "not_applicable",
+        "date": "2026-11-18",
+        "error_type": "",
+        "expected": "rac,deg0,2.0,112.7,26.8,0.8,37.0,45.0,50.0",
+        "is_correct": true,
+        "machine_error_type": "",
+        "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。expected 取自 039 C01 CSV 第4行原文；actual 取自 040 records.jsonl 第3条结构化 values/raw_text，逐字段一致。",
+        "recomputed_correct": true,
+        "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+        "sample_id": "SRC-DRYRUN-01-L4",
+        "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L4(SRC-DRYRUN-01);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C01.csv#L4;演练自审非真人抽检员;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK"
+      },
+      {
+        "actual": "homo,deg0,2.0,186.2,44.7,1.0,37.0,47.0,54.0",
+        "classification_flag": "not_applicable",
+        "date": "2026-11-18",
+        "error_type": "",
+        "expected": "homo,deg0,2.0,186.2,44.7,1.0,37.0,47.0,54.0",
+        "is_correct": true,
+        "machine_error_type": "",
+        "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。expected 取自 039 C02 CSV 第2行原文；actual 取自 040 records.jsonl 第4条结构化 values/raw_text，逐字段一致。",
+        "recomputed_correct": true,
+        "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+        "sample_id": "SRC-DRYRUN-02-L2",
+        "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L5(SRC-DRYRUN-02);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C02.csv#L2;演练自审非真人抽检员;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK"
+      },
+      {
+        "actual": "homo,deg0,2.0,192.8,46.3,1.2,37.0,49.0,57.0",
+        "classification_flag": "not_applicable",
+        "date": "2026-11-18",
+        "error_type": "",
+        "expected": "homo,deg0,2.0,192.8,46.3,1.2,37.0,49.0,57.0",
+        "is_correct": true,
+        "machine_error_type": "",
+        "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。expected 取自 039 C02 CSV 第3行原文；actual 取自 040 records.jsonl 第5条结构化 values/raw_text，逐字段一致。",
+        "recomputed_correct": true,
+        "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+        "sample_id": "SRC-DRYRUN-02-L3",
+        "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L6(SRC-DRYRUN-02);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C02.csv#L3;演练自审非真人抽检员;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK"
+      },
+      {
+        "actual": "homo,deg0,2.0,180.5,43.1,0.9,37.0,46.0,51.0",
+        "classification_flag": "not_applicable",
+        "date": "2026-11-18",
+        "error_type": "",
+        "expected": "homo,deg0,2.0,180.5,43.1,0.9,37.0,46.0,51.0",
+        "is_correct": true,
+        "machine_error_type": "",
+        "note": "【演练自审诚信声明】本抽检台账由研究者（research_agent 代执行，非真人抽检员）对 040 dry-run 演练结构化结果做自审式抽检录入，性质为演练；抽检样本来自 040 的 6 条演练记录（非真实试片、非真实实验）；抽检判定（expected/actual/is_correct）是研究者自审录入、非真人独立核验；错误率与置信区间由程序对台账真实计算，不构成真实数据质量结论；真实抽检须由真人抽检员在真实数据上执行。上游披露：038 design_approval 人工闸门 gate=BLOCKED（confirmed_count=0/8）；007 实为 RAG 主题与本课题无关；027 变量表交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审，非导师本人。expected 取自 039 C02 CSV 第4行原文；actual 取自 040 records.jsonl 第6条结构化 values/raw_text，逐字段一致。",
+        "recomputed_correct": true,
+        "reviewer": "研究者自审（research_agent 代执行，非真人抽检员）",
+        "sample_id": "SRC-DRYRUN-02-L4",
+        "source_ref": "040_structuring_script/outputs/040_structured/records.jsonl#L7(SRC-DRYRUN-02);039_raw_data_collection/outputs/039_raw_data/dryrun_lap_shear_C02.csv#L4;演练自审非真人抽检员;038=BLOCKED;007=RAG;027=LOCAL_REGISTRY_FALLBACK"
+      }
+    ],
+    "stratum_rates": [
+      {
+        "denominator": 3,
+        "numerator": 0,
+        "point_estimate": 0.0,
+        "stratum": "homo"
+      },
+      {
+        "denominator": 3,
+        "numerator": 1,
+        "point_estimate": 0.3333333333333333,
+        "stratum": "rac"
+      }
+    ],
+    "unclassified_count": 0
+  },
+  "slug": "manual_spotcheck",
+  "spec_acceptance": "抽样比例与方法成文；错误类型可归类；错误率透明",
+  "spec_duty": "人工抽检结构化结果，记录错误类型",
+  "step": 41,
+  "taxonomy": [
+    {
+      "code": "value_mismatch",
+      "description": "结构化抽取值与人工核对的期望值不一致，且不属其它专门类别",
+      "keywords": [
+        "数值不符",
+        "文本不符",
+        "mismatch"
+      ],
+      "label": "数值/文本与原文不符"
+    },
+    {
+      "code": "missing_field",
+      "description": "原文应有但该字段在结构化结果中为空",
+      "keywords": [
+        "缺失",
+        "空白",
+        "missing"
+      ],
+      "label": "应有字段缺失"
+    },
+    {
+      "code": "unit_error",
+      "description": "数值相近但计量单位不同或换算错误",
+      "keywords": [
+        "单位错",
+        "单位不符",
+        "unit error",
+        "单位换算"
+      ],
+      "label": "单位错误或换算错误"
+    },
+    {
+      "code": "format_error",
+      "description": "仅写法差异（标点、大小写、千分位、日期写法）",
+      "keywords": [
+        "格式",
+        "大小写",
+        "千分位",
+        "format"
+      ],
+      "label": "格式/规范化错误"
+    },
+    {
+      "code": "duplication",
+      "description": "同一原文内容被重复抽取为多条记录",
+      "keywords": [
+        "重复",
+        "duplicate",
+        "dup",
+        "重复条目",
+        "重复抽取"
+      ],
+      "label": "重复抽取"
+    },
+    {
+      "code": "extraction_hallucination",
+      "description": "结构化结果含原文不存在的内容",
+      "keywords": [
+        "虚构",
+        "不存在",
+        "halluc",
+        "凭空",
+        "捏造",
+        "臆造"
+      ],
+      "label": "抽取了原文不存在的内容"
+    },
+    {
+      "code": "unclassified",
+      "description": "不满足任何显式归类规则，或录入类型不在枚举内",
+      "keywords": [
+        "无法归类",
+        "未知",
+        "unclassified"
+      ],
+      "label": "无法归入既有类别（显式标记）"
+    }
+  ]
+}

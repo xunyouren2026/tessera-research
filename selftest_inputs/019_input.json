@@ -1,0 +1,118 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "纳入文献结构化抽取自检课题",
+  "reference_date": "2026-11-15",
+  "form_version": "1.2.0",
+  "source_label": "018 纳入集（自检合成副本，三篇结构相似的纳入文献）",
+  "documents": [
+    {
+      "record_id": "INC001",
+      "title": "Structured allocation and measured response in adult outpatients",
+      "doi": "10.1234/inc001",
+      "year": "2024",
+      "extractor": "extractor_A",
+      "reviewer": "reviewer_B",
+      "form_version": "1.2.0",
+      "review_status": "verified",
+      "review_note": "双人核对通过；样本量备用抽取存在差异，保留主取值待人工确认",
+      "sections": [
+        {"section": "abstract", "page": 1, "paragraph": 1, "table": "", "text": "This synthesis examined whether a structured allocation procedure changes the measured response rate in adult outpatients. The research question concerns the comparison between a checklist based workflow and standard care."},
+        {"section": "methods", "page": 3, "paragraph": 1, "table": "", "text": "A total of 120 participants were randomly assigned to the intervention arm or the control arm; 45% were female. Each participant received 500 mg of the study compound and was followed for 6 weeks. The controlled comparison was prespecified before extraction."},
+        {"section": "results", "page": 5, "paragraph": 1, "table": "Table 2", "text": "The primary outcome was response rate; the response rate was 36% in the intervention arm and adherence reached 90%. Detailed values are reported in Table 2 of the Results section."},
+        {"section": "discussion", "page": 7, "paragraph": 2, "table": "", "text": "Allocation changed the measured response in this sample. The single-site design limits generalizability and the short observation window constrains interpretation."}
+      ],
+      "extractions": {
+        "research_question": {"value": "Does structured allocation change the measured response rate", "locator": "Abstract p.1 para1", "quote": "whether a structured allocation procedure changes the measured response rate"},
+        "study_design": {"value": "rct", "locator": "Methods p.3 para1", "quote": "randomly assigned"},
+        "methods": {"value": "Parallel group random allocation", "locator": "Methods p.3 para1", "quote": "were randomly assigned to the intervention arm"},
+        "intervention": {"value": "Structured allocation checklist", "locator": "Methods p.3 para1", "quote": "the intervention arm"},
+        "comparator": {"value": "Standard care", "locator": "Methods p.3 para1", "quote": "the control arm"},
+        "population": {"value": "Adult outpatients", "locator": "Methods p.3 para1", "quote": "120 participants"},
+        "sample_size": {"value": "120", "locator": "Methods p.3 para1", "quote": "A total of 120 participants"},
+        "percent_female": {"value": "45%", "locator": "Methods p.3 para1", "quote": "45% were female"},
+        "outcome_measures": {"value": "Response rate", "locator": "Results p.5 para1 Table 2", "quote": "The primary outcome was response rate"},
+        "results": {"value": "Response rate differed between arms", "locator": "Results p.5 para1", "quote": "the response rate was 36% in the intervention arm"},
+        "effect_estimate": {"value": "36%", "locator": "Results p.5 para1", "quote": "36% in the intervention arm"},
+        "adherence_rate": {"value": "90%", "locator": "Results p.5 para1", "quote": "adherence reached 90%"},
+        "follow_up": {"value": "6 weeks", "locator": "Methods p.3 para1", "quote": "followed for 6 weeks"},
+        "dose": {"value": "500 mg", "locator": "Methods p.3 para1", "quote": "500 mg of the study compound"},
+        "conclusion": {"value": "Allocation changed the measured response", "locator": "Discussion p.7 para2", "quote": "Allocation changed the measured response"},
+        "limitations": {"value": "Single-site design limits generalizability", "locator": "Discussion p.7 para2", "quote": "The single-site design limits generalizability"}
+      },
+      "alternate_extraction": {"sample_size": "118"}
+    },
+    {
+      "record_id": "INC002",
+      "title": "Checklist based workflow and documented adherence in community clinics",
+      "doi": "10.1234/inc002",
+      "year": "2025",
+      "extractor": "extractor_C",
+      "reviewer": "reviewer_D",
+      "form_version": "1.2.0",
+      "review_status": "disputed",
+      "review_note": "效应估计两人取值不一致，待第三人裁定",
+      "sections": [
+        {"section": "abstract", "page": 1, "paragraph": 1, "table": "", "text": "This synthesis examined whether a structured allocation procedure changes the measured response rate in adult outpatients. The research question concerns the comparison between a checklist based workflow and standard care."},
+        {"section": "methods", "page": 3, "paragraph": 1, "table": "", "text": "A total of 120 participants were randomly assigned to the intervention arm or the control arm; 45% were female. Each participant received 500 mg of the study compound and was followed for 6 weeks. The controlled comparison was prespecified before extraction."},
+        {"section": "results", "page": 5, "paragraph": 1, "table": "Table 2", "text": "The primary outcome was response rate; the response rate was 36% in the intervention arm and adherence reached 90%. Detailed values are reported in Table 2 of the Results section."},
+        {"section": "discussion", "page": 7, "paragraph": 2, "table": "", "text": "Allocation changed the measured response in this sample. The single-site design limits generalizability and the short observation window constrains interpretation."}
+      ],
+      "extractions": {
+        "research_question": {"value": "Does a checklist workflow alter documented adherence", "locator": "Abstract p.1 para1", "quote": "whether a structured allocation procedure changes the measured response rate"},
+        "study_design": {"value": "controlled", "locator": "Methods p.3 para1", "quote": "randomly assigned"},
+        "methods": {"value": "Controlled comparison with prespecified allocation", "locator": "Methods p.3 para1", "quote": "were randomly assigned to the intervention arm"},
+        "intervention": {"value": "Checklist based workflow", "locator": "Methods p.3 para1", "quote": "the intervention arm"},
+        "comparator": {"value": "Usual care without checklist", "locator": "Methods p.3 para1", "quote": "the control arm"},
+        "population": {"value": "Community clinic patients", "locator": "Methods p.3 para1", "quote": "120 participants"},
+        "sample_size": {"value": "86", "locator": "Methods p.3 para1", "quote": "A total of 120 participants"},
+        "percent_female": {"value": "0.52 fraction", "locator": "Methods p.3 para1", "quote": "45% were female"},
+        "outcome_measures": {"value": "Documented adherence", "locator": "Results p.5 para1 Table 2", "quote": "The primary outcome was response rate"},
+        "results": {"value": "Adherence differed between groups", "locator": "Results p.5 para1", "quote": "the response rate was 36% in the intervention arm"},
+        "effect_estimate": {"value": "28%", "locator": "Results p.5 para1", "quote": "36% in the intervention arm"},
+        "adherence_rate": {"value": "0.88 fraction", "locator": "Results p.5 para1", "quote": "adherence reached 90%"},
+        "follow_up": {"value": "12 months", "locator": "Methods p.3 para1", "quote": "followed for 6 weeks"},
+        "dose": {"value": "0.5 g", "locator": "Methods p.3 para1", "quote": "500 mg of the study compound"},
+        "conclusion": {"value": "Workflow altered documented adherence", "locator": "Discussion p.7 para2", "quote": "Allocation changed the measured response"},
+        "limitations": {"value": "未报告", "locator": "Discussion p.7 para2", "quote": ""}
+      },
+      "alternate_extraction": {"effect_estimate": "0.30 fraction"}
+    },
+    {
+      "record_id": "INC003",
+      "title": "Allocation and measured response in a larger prospective sample",
+      "doi": "10.1234/inc003",
+      "year": "2025",
+      "extractor": "extractor_E",
+      "reviewer": "reviewer_F",
+      "form_version": "1.2.0",
+      "review_status": "resolved",
+      "review_note": "备用抽取与主抽取一致，冲突关闭",
+      "sections": [
+        {"section": "abstract", "page": 1, "paragraph": 1, "table": "", "text": "This synthesis examined whether a structured allocation procedure changes the measured response rate in adult outpatients. The research question concerns the comparison between a checklist based workflow and standard care."},
+        {"section": "methods", "page": 3, "paragraph": 1, "table": "", "text": "A total of 120 participants were randomly assigned to the intervention arm or the control arm; 45% were female. Each participant received 500 mg of the study compound and was followed for 6 weeks. The controlled comparison was prespecified before extraction."},
+        {"section": "results", "page": 5, "paragraph": 1, "table": "Table 2", "text": "The primary outcome was response rate; the response rate was 36% in the intervention arm and adherence reached 90%. Detailed values are reported in Table 2 of the Results section."},
+        {"section": "discussion", "page": 7, "paragraph": 2, "table": "", "text": "Allocation changed the measured response in this sample. The single-site design limits generalizability and the short observation window constrains interpretation."}
+      ],
+      "extractions": {
+        "research_question": {"value": "Does allocation influence response in a larger cohort", "locator": "Abstract p.1 para1", "quote": "whether a structured allocation procedure changes the measured response rate"},
+        "study_design": {"value": "cohort", "locator": "Methods p.3 para1", "quote": "randomly assigned"},
+        "methods": {"value": "Prospective cohort allocation", "locator": "Methods p.3 para1", "quote": "were randomly assigned to the intervention arm"},
+        "intervention": {"value": "Structured allocation", "locator": "Methods p.3 para1", "quote": "the intervention arm"},
+        "comparator": {"value": "未报告", "locator": "Methods p.3 para1", "quote": ""},
+        "population": {"value": "Adult outpatients in a larger sample", "locator": "Methods p.3 para1", "quote": "120 participants"},
+        "sample_size": {"value": "240", "locator": "Methods p.3 para1", "quote": "A total of 120 participants"},
+        "percent_female": {"value": "480 per_mille", "locator": "Methods p.3 para1", "quote": "45% were female"},
+        "outcome_measures": {"value": "Response rate", "locator": "Results p.5 para1 Table 2", "quote": "The primary outcome was response rate"},
+        "results": {"value": "Response rate differed across allocation groups", "locator": "Results p.5 para1", "quote": "the response rate was 36% in the intervention arm"},
+        "effect_estimate": {"value": "22%", "locator": "Results p.5 para1", "quote": "36% in the intervention arm"},
+        "adherence_rate": {"value": "88%", "locator": "Results p.5 para1", "quote": "adherence reached 90%"},
+        "follow_up": {"value": "90 days", "locator": "Methods p.3 para1", "quote": "followed for 6 weeks"},
+        "dose": {"value": "250 mg", "locator": "Methods p.3 para1", "quote": "500 mg of the study compound"},
+        "conclusion": {"value": "Allocation influenced measured response", "locator": "Discussion p.7 para2", "quote": "Allocation changed the measured response"},
+        "limitations": {"value": "Short observation window constrains interpretation", "locator": "Discussion p.7 para2", "quote": "The single-site design limits generalizability"}
+      },
+      "alternate_extraction": {"sample_size": "240"}
+    }
+  ]
+}

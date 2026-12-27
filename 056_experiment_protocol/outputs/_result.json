@@ -1,0 +1,218 @@
+{
+  "acceptance_criteria": "协议先于执行冻结；重试/失败规则成文；协议变更需记录理由",
+  "artifacts": [
+    "056_protocol.json",
+    "056_parameters.csv",
+    "056_execution_records.csv",
+    "056_changes.jsonl",
+    "056_fingerprint_chain.jsonl",
+    "056_state_transitions.jsonl",
+    "056_freeze_record.json",
+    "056_integrity.json",
+    "056_self_test.json",
+    "056_verification.json",
+    "056_protocol.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "齐备组件 9/9",
+      "evidence": "056_protocol.json",
+      "name": "schema_sections_complete",
+      "passed": true
+    },
+    {
+      "detail": "从结构化 JSON 反序列化后复算：冻结严格早于所有执行记录时间戳",
+      "evidence": "056_protocol.json",
+      "name": "freeze_strictly_before_all_executions",
+      "passed": true
+    },
+    {
+      "detail": "至少一条执行记录带非 UTC 偏移且 UTC 折算可复算一致",
+      "evidence": "056_execution_records.csv",
+      "name": "timezone_normalization_applied",
+      "passed": true
+    },
+    {
+      "detail": "策略=exponential，失败格式字段 8 个",
+      "evidence": "056_protocol.json",
+      "name": "retry_policy_written",
+      "passed": true
+    },
+    {
+      "detail": "规则错误 0 条，退避调度复算一致=True",
+      "evidence": "056_integrity.json",
+      "name": "retry_policy_logically_consistent",
+      "passed": true
+    },
+    {
+      "detail": "已受理 2 条，全部含非空理由与审批",
+      "evidence": "056_changes.jsonl",
+      "name": "accepted_changes_have_reason_and_approval",
+      "passed": true
+    },
+    {
+      "detail": "缺理由拦截 1 条；受理+拦截=3 应等于输入变更 3",
+      "evidence": "056_changes.jsonl",
+      "name": "missing_reason_changes_intercepted",
+      "passed": true
+    },
+    {
+      "detail": "冻结指纹 711c44341bfb… 与载荷复算一致",
+      "evidence": "056_freeze_record.json",
+      "name": "freeze_fingerprint_present",
+      "passed": true
+    },
+    {
+      "detail": "未记录改动 1 处并已全部拦截",
+      "evidence": "056_integrity.json",
+      "name": "post_freeze_tamper_detected_and_blocked",
+      "passed": true
+    },
+    {
+      "detail": "哈希链 3 环，末环与有效协议指纹一致",
+      "evidence": "056_fingerprint_chain.jsonl",
+      "name": "fingerprint_chain_verified",
+      "passed": true
+    },
+    {
+      "detail": "终态 sealed 拒绝后续动作=True",
+      "evidence": "056_state_transitions.jsonl",
+      "name": "state_machine_terminal_rejects_actions",
+      "passed": true
+    },
+    {
+      "detail": "记录迁移 5 条，均合法或为终态拒绝",
+      "evidence": "056_state_transitions.jsonl",
+      "name": "state_transitions_valid",
+      "passed": true
+    },
+    {
+      "detail": "7/7 条参数声明值与推导式复算一致",
+      "evidence": "056_parameters.csv",
+      "name": "parameters_all_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容逐字段一致",
+      "evidence": "056_protocol.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "参数 CSV 行=7，执行 CSV 行=4",
+      "evidence": "056_parameters.csv",
+      "name": "csv_row_counts_match",
+      "passed": true
+    },
+    {
+      "detail": "变更 JSONL 行=3（受理+拦截全覆盖）",
+      "evidence": "056_changes.jsonl",
+      "name": "changes_jsonl_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含 1..11 全部小节",
+      "evidence": "056_protocol.md",
+      "name": "markdown_contains_all_sections",
+      "passed": true
+    },
+    {
+      "detail": "报告回写规格验收标准并声明数据来源",
+      "evidence": "056_protocol.md",
+      "name": "report_declares_origin_and_acceptance",
+      "passed": true
+    },
+    {
+      "detail": "阻断级错误 0 条",
+      "evidence": "056_verification.json",
+      "name": "no_blocking_validation_errors",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 98/98 通过",
+      "evidence": "056_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 056_protocol.md 存在",
+      "evidence": "056_experiment_protocol/outputs/056_protocol.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_055']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "accepted_change_count": 2,
+    "chain_verified": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "056_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/056_input.json",
+        "rows": 1,
+        "sha256": "019e785f6e3336a89859b9c303d2bc8f5cd7644382abaa5858fab3412a826bc2"
+      },
+      {
+        "name": "upstream_055",
+        "origin": "UPSTREAM_STEP_055",
+        "path": "055_implementation_chapter/outputs/055_impl_chapter.md",
+        "rows": 1,
+        "sha256": "4e9ac80762b1834ab701319d5b4def210758d24f6d7165bac7a51048ed0315c4"
+      }
+    ],
+    "execution_record_count": 4,
+    "final_state": "sealed",
+    "fingerprint": "711c44341bfb42c281618ae373e1502ef1a69d8baab8e89b941e0e37ae970cc7",
+    "freeze_order_checked_timestamps": 8,
+    "freeze_order_violations": 0,
+    "intercepted_change_count": 1,
+    "missing_reason_intercepts": 1,
+    "mode": "selftest",
+    "parameter_count": 7,
+    "parameters_recomputable": 7,
+    "schema_sections_present": 9,
+    "schema_sections_required": 9,
+    "self_test_passed": 98,
+    "self_test_total": 98,
+    "tamper_detected": true,
+    "terminal_state_rejects_actions": true,
+    "undocumented_changes": 1,
+    "upstream_055_available": true
+  },
+  "mode": "selftest",
+  "note": "协议条目、冻结/执行时间戳、重试规则、变更记录与观测状态均来自输入材料；程序只做解析、时区规范化、逐条复算、时序守卫、缺理由拦截、指纹与篡改检测，不代执行实验、不代替人工审批",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "experiment_protocol",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 56
+}

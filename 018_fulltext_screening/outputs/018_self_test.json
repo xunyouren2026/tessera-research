@@ -1,0 +1,767 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "fulltext_screening",
+      "expected": "fulltext_screening",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "018_screening_ft.csv",
+      "expected": "018_screening_ft.csv",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "artifact_is_file",
+      "passed": true
+    },
+    {
+      "actual": 33,
+      "expected": 33,
+      "name": "csv_field_count",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "taxonomy_code_count",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "randomized controlled",
+      "expected": "randomized controlled",
+      "name": "normalize_token_punct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "to_bool_true_str",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "to_bool_false_str",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "to_bool_cn_true",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "loose_equal_bool",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "loose_equal_casefold",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "loose_equal_numeric_str",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "loose_equal_none",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "as_number_bool",
+      "passed": true
+    },
+    {
+      "actual": [
+        "en",
+        "zh"
+      ],
+      "expected": [
+        "en",
+        "zh"
+      ],
+      "name": "coerce_expected_csv",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "name": "coerce_expected_list",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-15",
+      "expected": "2026-11-15",
+      "name": "parse_date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2026-03-04",
+      "expected": "2026-03-04",
+      "name": "parse_date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2026-03-04",
+      "expected": "2026-03-04",
+      "name": "parse_date_cn",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_date_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adj_date_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adj_date_future",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "adj_date_badfmt",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reviewer_id_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reviewer_id_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_eq_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "op_eq_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_ne",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_in_hit",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "op_in_miss",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_not_in",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_gte_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "op_gte_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_lt",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_contains",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_is_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "op_unknown_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_criterion_hit",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "eval_criterion_miss",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "eval_criterion_missing_field",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_criterion_explain_contains",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "tokenize_count",
+      "passed": true
+    },
+    {
+      "actual": "OR",
+      "expected": "OR",
+      "name": "parse_root_or",
+      "passed": true
+    },
+    {
+      "actual": "OR",
+      "expected": "OR",
+      "name": "parse_precedence",
+      "passed": true
+    },
+    {
+      "actual": "NOT",
+      "expected": "NOT",
+      "name": "parse_not_wrap",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_and_tt",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "eval_and_tf",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_or_ft",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_not",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_compound",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "eval_compound_blocked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_precedence_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_unknown_var_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_bad_syntax_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_trace_nonempty",
+      "passed": true
+    },
+    {
+      "actual": "A AND B AND NOT C",
+      "expected": "A AND B AND NOT C",
+      "name": "build_default_expression",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_default_no_required",
+      "passed": true
+    },
+    {
+      "actual": "include",
+      "expected": "include",
+      "name": "rules_machine_include",
+      "passed": true
+    },
+    {
+      "actual": "exclude",
+      "expected": "exclude",
+      "name": "rules_machine_exclude",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B"
+      ],
+      "expected": [
+        "A",
+        "B"
+      ],
+      "name": "rules_hit_ids",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "name": "rules_miss_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rules_expression_value",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "rules_optional_hit_excludes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "evidence_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "evidence_missing_quote",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "evidence_bad_locator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "evidence_not_required",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reason_bound_ok",
+      "passed": true
+    },
+    {
+      "actual": "criterion_miss",
+      "expected": "criterion_miss",
+      "name": "reason_bound_kind",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "reason_bound_no_issues",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reason_override_ok",
+      "passed": true
+    },
+    {
+      "actual": "human_override",
+      "expected": "human_override",
+      "name": "reason_override_kind",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "reason_override_requires_disagreement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reason_override_issue_recorded",
+      "passed": true
+    },
+    {
+      "actual": "language",
+      "expected": "language",
+      "name": "classify_reason_known",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "classify_reason_unknown",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "adj_transition_flag",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "adj_transition_resolve",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "adj_transition_reopen",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adj_transition_illegal_raises",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "adj_pending_no_material",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "adj_pending_not_forged",
+      "passed": true
+    },
+    {
+      "actual": "resolved",
+      "expected": "resolved",
+      "name": "adj_resolved_with_material",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "adj_resolved_valid",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "adj_invalid_decision",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "kappa_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "kappa_chance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "kappa_mismatch_len_raises",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "agreement_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_ok_all_hold",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_identity_1",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prisma_identity_2",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "prisma_broken",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conservation_included",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "conservation_excluded",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "conservation_undecided_zero",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_broken",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conflict_list_size",
+      "passed": true
+    },
+    {
+      "actual": "V9",
+      "expected": "V9",
+      "name": "conflict_list_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_criterion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_criterion_result",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_paragraph_evidence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_fulltext_record",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_rule_outcome",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_screening_verdict",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_screening_summary",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_upstream_link",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_screening_dataset",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_row_has_all_fields",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "selftest_payload_all_passed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "assessment_entry_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reasons_taxonomy_rendered",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "adjudication_queue_size",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_criteria_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_criteria_dup_id",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_record_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_record_missing_field",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "validate_dataset_expression_ok",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 122,
+  "step": 18,
+  "total": 122
+}

@@ -1,0 +1,279 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "material_note": "本文件仅用于验证步骤 076 的代码路径可执行：假设、证据、发现、文献关系、机制条目全部为合成标识与合成数值，不代表任何真实研究结果，也不指向任何真实文献。",
+  "thresholds": {
+    "min_support_weight": 3,
+    "min_contradict_weight": 1,
+    "min_argument_coverage": 1.0
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "H1",
+      "statement": "合成假设一：处理组在合成指标 delta_alpha 上相对对照组的变化量为正。",
+      "expected_direction": "increase",
+      "source_step": 70,
+      "note": "合成假设，仅用于结构校验"
+    },
+    {
+      "hypothesis_id": "H2",
+      "statement": "合成假设二：处理组在合成指标 delta_beta 上的变化量为负。",
+      "expected_direction": "decrease",
+      "source_step": 70,
+      "note": "合成假设，仅用于结构校验"
+    },
+    {
+      "hypothesis_id": "H3",
+      "statement": "合成假设三：处理组在合成指标 delta_gamma 上与对照组无差异。",
+      "expected_direction": "no_difference",
+      "source_step": 70,
+      "note": "合成假设，仅用于结构校验"
+    },
+    {
+      "hypothesis_id": "H4",
+      "statement": "合成假设四：合成指标 delta_delta 随合成条件层级单调变化。",
+      "expected_direction": "difference",
+      "source_step": 70,
+      "note": "合成假设，故意不给任何发现，用于验证未回答假设的显式登记"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "source_step": 70,
+      "locator": "table:syn-01/row:02",
+      "kind": "statistic",
+      "description": "合成统计量记录一（区间上界）"
+    },
+    {
+      "evidence_id": "E2",
+      "source_step": 70,
+      "locator": "table:syn-01/row:03",
+      "kind": "statistic",
+      "description": "合成统计量记录二（区间下界）"
+    },
+    {
+      "evidence_id": "E3",
+      "source_step": 69,
+      "locator": "table:syn-02/row:01",
+      "kind": "descriptive",
+      "description": "合成描述统计记录"
+    },
+    {
+      "evidence_id": "E4",
+      "source_step": 70,
+      "locator": "table:syn-03/row:04",
+      "kind": "statistic",
+      "description": "合成统计量记录四"
+    },
+    {
+      "evidence_id": "E5",
+      "source_step": 71,
+      "locator": "section:assumption/syn-04",
+      "kind": "diagnostic",
+      "description": "合成前提检验记录"
+    },
+    {
+      "evidence_id": "E6",
+      "source_step": 72,
+      "locator": "table:syn-05/row:01",
+      "kind": "sensitivity",
+      "description": "合成敏感性记录一"
+    },
+    {
+      "evidence_id": "E7",
+      "source_step": 72,
+      "locator": "table:syn-05/row:02",
+      "kind": "sensitivity",
+      "description": "合成敏感性记录二"
+    },
+    {
+      "evidence_id": "E8",
+      "source_step": 73,
+      "locator": "table:syn-06/row:03",
+      "kind": "distribution",
+      "description": "合成失败分布记录"
+    },
+    {
+      "evidence_id": "E9",
+      "source_step": 74,
+      "locator": "table:syn-07/row:05",
+      "kind": "negative-result",
+      "description": "合成负向结果记录，故意不被任何发现引用，用于验证未使用证据的登记"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "F1",
+      "hypothesis_id": "H1",
+      "evidence_ids": ["E1", "E2"],
+      "direction": "supports",
+      "strength": "strong",
+      "observed_direction": "increase",
+      "quantity": "delta_alpha",
+      "estimate": 0.072,
+      "ci_low": 0.031,
+      "ci_high": 0.114,
+      "source_step": 70,
+      "note": "合成发现一"
+    },
+    {
+      "finding_id": "F2",
+      "hypothesis_id": "H1",
+      "evidence_ids": ["E3"],
+      "direction": "supports",
+      "strength": "moderate",
+      "observed_direction": "increase",
+      "quantity": "delta_alpha",
+      "estimate": 0.028,
+      "ci_low": 0.004,
+      "ci_high": 0.061,
+      "source_step": 69,
+      "note": "合成发现二"
+    },
+    {
+      "finding_id": "F3",
+      "hypothesis_id": "H2",
+      "evidence_ids": ["E4"],
+      "direction": "contradicts",
+      "strength": "moderate",
+      "observed_direction": "decrease",
+      "quantity": "delta_beta",
+      "estimate": -0.051,
+      "ci_low": -0.088,
+      "ci_high": -0.021,
+      "source_step": 70,
+      "note": "合成发现三"
+    },
+    {
+      "finding_id": "F4",
+      "hypothesis_id": "H2",
+      "evidence_ids": ["E5"],
+      "direction": "inconclusive",
+      "strength": "weak",
+      "observed_direction": "unknown",
+      "quantity": "delta_beta",
+      "estimate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "source_step": 71,
+      "note": "合成发现四，故意缺区间"
+    },
+    {
+      "finding_id": "F5",
+      "hypothesis_id": "H3",
+      "evidence_ids": ["E6", "E7"],
+      "direction": "supports",
+      "strength": "moderate",
+      "observed_direction": "no_change",
+      "quantity": "delta_gamma",
+      "estimate": 0.001,
+      "ci_low": -0.012,
+      "ci_high": 0.010,
+      "source_step": 72,
+      "note": "合成发现五"
+    },
+    {
+      "finding_id": "F6",
+      "hypothesis_id": "H3",
+      "evidence_ids": ["E8"],
+      "direction": "mixed",
+      "strength": "weak",
+      "observed_direction": "decrease",
+      "quantity": "delta_gamma",
+      "estimate": -0.014,
+      "ci_low": -0.05,
+      "ci_high": 0.02,
+      "source_step": 73,
+      "note": "合成发现六，故意使观测方向与假设预期不一致"
+    }
+  ],
+  "literature_relations": [
+    {
+      "relation_id": "LR1",
+      "finding_id": "F1",
+      "relation": "consistent",
+      "citation_keys": ["SYNTH-DOI-0001", "SYNTH-DOI-0002"],
+      "statement": "合成文献条目一与本发现的方向一致（合成文本，非真实文献）。",
+      "scope_note": "合成范围说明：不同合成数据集之间的一致性"
+    },
+    {
+      "relation_id": "LR2",
+      "finding_id": "F2",
+      "relation": "no_direct_literature",
+      "citation_keys": [],
+      "statement": "合成检索未返回可直接对照的合成文献条目。",
+      "scope_note": "合成范围说明：该合成指标缺直接对照"
+    },
+    {
+      "relation_id": "LR3",
+      "finding_id": "F3",
+      "relation": "conflicting",
+      "citation_keys": ["SYNTH-DOI-0003"],
+      "statement": "合成文献条目三与本发现的方向相反（合成文本，非真实文献）。",
+      "scope_note": "合成范围说明：合成条件层级不同"
+    },
+    {
+      "relation_id": "LR4",
+      "finding_id": "F4",
+      "relation": "no_direct_literature",
+      "citation_keys": [],
+      "statement": "合成检索未返回可对照的合成文献条目。",
+      "scope_note": "合成范围说明：该合成发现方向不确定，无法与文献对齐"
+    },
+    {
+      "relation_id": "LR5",
+      "finding_id": "F5",
+      "relation": "consistent",
+      "citation_keys": ["SYNTH-DOI-0004"],
+      "statement": "合成文献条目四同样报告无差异（合成文本，非真实文献）。",
+      "scope_note": "合成范围说明：同一合成评估口径"
+    },
+    {
+      "relation_id": "LR6",
+      "finding_id": "F6",
+      "relation": "conflicting",
+      "citation_keys": ["SYNTH-DOI-0005"],
+      "statement": "合成文献条目五报告了方向相反的合成变化（合成文本，非真实文献）。",
+      "scope_note": "合成范围说明：合成样本范围更窄"
+    }
+  ],
+  "mechanisms": [
+    {
+      "mechanism_id": "M1",
+      "finding_id": "F1",
+      "mechanism_text": "【推测】可能的合成机制：合成处理改变了合成中间量的分配比例，从而影响合成指标 delta_alpha。",
+      "is_speculative": true,
+      "basis": "该解释仅由合成发现的符号与合成敏感性记录间接提示，未做中介测量。",
+      "testable_prediction": "若该合成机制成立，则合成中间量应随处理同步变化。",
+      "alternative_explanations": [
+        "合成选择效应",
+        "合成测量口径差异"
+      ]
+    },
+    {
+      "mechanism_id": "M2",
+      "finding_id": "F3",
+      "mechanism_text": "【推测】尚不能排除的合成机制：合成条件层级差异使合成指标 delta_beta 的符号发生翻转。",
+      "is_speculative": true,
+      "basis": "该解释依赖合成分层记录，尚无合成直接证据。",
+      "testable_prediction": "若该合成机制成立，则在合成同层比较中符号应消失。",
+      "alternative_explanations": [
+        "合成样本量不足",
+        "合成区间估计偏窄"
+      ]
+    },
+    {
+      "mechanism_id": "M3",
+      "finding_id": "F5",
+      "mechanism_text": "【推测】有待检验的合成机制：两种合成条件在合成路径上互相抵消，使合成指标 delta_gamma 接近零。",
+      "is_speculative": true,
+      "basis": "该解释来自合成敏感性分析的方向提示，未做合成机制干预。",
+      "testable_prediction": "若该合成机制成立，则单独关闭任一合成路径应出现非零变化。",
+      "alternative_explanations": [
+        "合成指标分辨率不足"
+      ]
+    }
+  ],
+  "upstream_cross_references": [69, 70, 71, 72, 73, 74, 75]
+}

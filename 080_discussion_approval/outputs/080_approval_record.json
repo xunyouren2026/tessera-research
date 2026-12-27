@@ -1,0 +1,842 @@
+{
+  "actions": [
+    {
+      "action": "downgrade_or_withdraw_claim",
+      "action_id": "PA-001",
+      "action_label": "把主张降到证据上限以内或撤回该主张",
+      "claim_id": "MC02",
+      "detail": "状态 approved_above_evidence（批准但强度超证据）；当前强度 B、证据上限 C、原因代码 APPROVED_ABOVE_EVIDENCE",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "作者",
+      "reason_code": "APPROVED_ABOVE_EVIDENCE"
+    },
+    {
+      "action": "author_revise_then_reconfirm",
+      "action_id": "PA-002",
+      "action_label": "按返修要求修改主张后重新提交确认",
+      "claim_id": "MC03",
+      "detail": "状态 needs_revision（需返修）；当前强度 C、证据上限 B、原因代码 revision_requested；返修要求：补写合成子集范围与不确定性限定后重新提交确认。",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "作者",
+      "reason_code": "revision_requested"
+    },
+    {
+      "action": "withdraw_rejected_claim",
+      "action_id": "PA-003",
+      "action_label": "接受驳回结论，该主张不写入投稿稿",
+      "claim_id": "MC04",
+      "detail": "状态 rejected（已驳回）；当前强度 D、证据上限 D、原因代码 mentor_rejected",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "作者",
+      "reason_code": "mentor_rejected"
+    },
+    {
+      "action": "request_mentor_decision",
+      "action_id": "PA-004",
+      "action_label": "请导师逐条录入确认决定",
+      "claim_id": "MC05",
+      "detail": "状态 pending（待导师确认）；当前强度 C、证据上限 C、原因代码 not_confirmed",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "导师",
+      "reason_code": "not_confirmed"
+    }
+  ],
+  "approval_round": 1,
+  "approvers": [
+    {
+      "affiliation": "合成自检单位",
+      "name": "合成导师甲",
+      "role": "导师"
+    },
+    {
+      "affiliation": "合成自检单位",
+      "name": "合成导师乙",
+      "role": "导师"
+    }
+  ],
+  "artifact_hashes": {
+    "080_approval.md": "2abb0b34d07565abf31872be6f3bd9ddd310543d162e1534d8c46a0aa05aeac5",
+    "080_claim_decisions.csv": "b870a032ecf2f6a8ba9d3b565b2691bd6ac13e61336465fe2b4b3d104f75bd69",
+    "080_confirmation_ledger.jsonl": "03f7623de425b822526e0a4e1236f816968c848409ab266b599fb7bc06a4f5d7",
+    "080_pending_actions.json": "9758b4cedac10f6496f21ecc294b4633890f2c3fc454cc50a1c02b4392c1709a"
+  },
+  "claims": [
+    {
+      "claim_grade": "C",
+      "claim_grade_label": "关联级断言",
+      "claim_id": "MC01",
+      "claim_rank": 3,
+      "downgraded_by": "079",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "ME01",
+        "ME02"
+      ],
+      "note": "",
+      "section": "合成讨论段",
+      "text": "合成表述一：合成分组与合成标记之间可能存在关联。",
+      "text_length": 24,
+      "text_sha256": "e02db5ae0a997f38acc161b27dc94981b3a0237f300cd3807238be0b5f7c9db9"
+    },
+    {
+      "claim_grade": "B",
+      "claim_grade_label": "比较级断言",
+      "claim_id": "MC02",
+      "claim_rank": 4,
+      "downgraded_by": "",
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ME03"
+      ],
+      "note": "",
+      "section": "合成讨论段",
+      "text": "合成表述二：合成分组的合成读数高于合成对照。",
+      "text_length": 22,
+      "text_sha256": "820b4640f07c49867a8a5c4bf0bd0e3bf393c496f68de6faef037f78ab63bed0"
+    },
+    {
+      "claim_grade": "C",
+      "claim_grade_label": "关联级断言",
+      "claim_id": "MC03",
+      "claim_rank": 3,
+      "downgraded_by": "079",
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ME04"
+      ],
+      "note": "",
+      "section": "合成讨论段",
+      "text": "合成表述三：合成指标与合成分组呈单调关系。",
+      "text_length": 21,
+      "text_sha256": "e726b622c34589634de590a6a85575aec3618463e4f8cf02911c664d14ee46bd"
+    },
+    {
+      "claim_grade": "D",
+      "claim_grade_label": "描述级断言",
+      "claim_id": "MC04",
+      "claim_rank": 2,
+      "downgraded_by": "079",
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ME05"
+      ],
+      "note": "",
+      "section": "合成讨论段",
+      "text": "合成表述四：合成样本中观察到合成副产物。",
+      "text_length": 20,
+      "text_sha256": "e9f262366d1972bce2f9f086672dfb16c768a4b8f03454af5de523a1f87a7edf"
+    },
+    {
+      "claim_grade": "C",
+      "claim_grade_label": "关联级断言",
+      "claim_id": "MC05",
+      "claim_rank": 3,
+      "downgraded_by": "",
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ME06"
+      ],
+      "note": "",
+      "section": "合成讨论段",
+      "text": "合成表述五：合成条件改变时合成读数同步变化。",
+      "text_length": 22,
+      "text_sha256": "b568563b303d1e4c0aadad4a9d2eb587f51724f1a72371cc8fa14875c1e73ea6"
+    },
+    {
+      "claim_grade": "E",
+      "claim_grade_label": "仅记录或不确定表述",
+      "claim_id": "MC06",
+      "claim_rank": 1,
+      "downgraded_by": "079",
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ME07"
+      ],
+      "note": "",
+      "section": "合成讨论段",
+      "text": "合成表述六：合成副产物目前仅作观察记录。",
+      "text_length": 20,
+      "text_sha256": "57429fabb07a14ce4ecd78b4ae7b7c8c202f650a7cbdd94460057d255ab0080e"
+    }
+  ],
+  "config": {
+    "allow_empty_checked_evidence_for_rejection": true,
+    "allowed_roles": [
+      "导师",
+      "supervisor"
+    ],
+    "approval_round": 1,
+    "max_decision_per_claim_per_round": 1,
+    "mentor_role_marker": "导师",
+    "min_claim_text_chars": 4,
+    "min_rationale_chars": 8,
+    "require_checked_evidence_for_approval": true,
+    "require_rationale": true,
+    "require_timezone": true
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "080_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/080_input.json",
+      "rows": 1,
+      "sha256": "b184d0af099365b19cc1ce0f92cc392a069a103961ffd1b4fe21cc8122176de8"
+    },
+    {
+      "name": "upstream_079",
+      "origin": "UPSTREAM_STEP_079",
+      "path": "079_claim_downgrade/outputs/079_downgrade_log.json",
+      "rows": 1,
+      "sha256": "e47c2c032464f616dbe2c78f2826f42a344e9faeedce970e6cb00570647d4d88"
+    }
+  ],
+  "decision_fields": [
+    "claim_id",
+    "claim_grade",
+    "evidence_ceiling",
+    "strength_margin",
+    "evidence_count",
+    "status",
+    "decision",
+    "decision_id",
+    "confirmer",
+    "confirmed_at",
+    "checked_evidence_ids",
+    "rationale",
+    "included_in_manuscript",
+    "exclusion_code",
+    "issue_codes"
+  ],
+  "decision_kinds": {
+    "kinds": [
+      "approved",
+      "rejected",
+      "needs_revision"
+    ],
+    "labels": {
+      "approved": "确认通过",
+      "needs_revision": "需返修",
+      "rejected": "驳回"
+    },
+    "policy": "每条主张在每个确认轮次必须有且仅有一条决定；缺记录即 pending"
+  },
+  "decisions": [
+    {
+      "checked_evidence_ids": [
+        "ME01",
+        "ME02"
+      ],
+      "claim_id": "MC01",
+      "confirmed_at": "2026-05-10T09:00:00+00:00",
+      "confirmer": "合成导师甲",
+      "confirmer_role": "导师",
+      "decision": "approved",
+      "decision_id": "MD01",
+      "decision_label": "确认通过",
+      "note": "",
+      "rationale": "合成自检理由：主张强度与合成观察记录的上限一致。",
+      "rationale_sha256": "c7003af205c400ef1f422057335ccf114e6be7f449c729e5e2bec5b21f08ed28",
+      "requested_change": "",
+      "round_no": 1
+    },
+    {
+      "checked_evidence_ids": [
+        "ME03"
+      ],
+      "claim_id": "MC02",
+      "confirmed_at": "2026-05-10T09:05:00+00:00",
+      "confirmer": "合成导师甲",
+      "confirmer_role": "导师",
+      "decision": "approved",
+      "decision_id": "MD02",
+      "decision_label": "确认通过",
+      "note": "",
+      "rationale": "合成自检理由：记录照录，用于核对超证据拦截是否生效。",
+      "rationale_sha256": "9fe20a00ef7a8a76c34f6e1b7f55ae79f77257278e2a1b303169be3300467350",
+      "requested_change": "",
+      "round_no": 1
+    },
+    {
+      "checked_evidence_ids": [
+        "ME04"
+      ],
+      "claim_id": "MC03",
+      "confirmed_at": "2026-05-10T09:10:00+00:00",
+      "confirmer": "合成导师乙",
+      "confirmer_role": "导师",
+      "decision": "needs_revision",
+      "decision_id": "MD03",
+      "decision_label": "需返修",
+      "note": "",
+      "rationale": "合成自检理由：合成关联的措辞需要补充范围限定。",
+      "rationale_sha256": "0a82e0ca72b50a8eb96180a3b0c4bb580f364b60ec449a5d2f43041fbb4d6e27",
+      "requested_change": "补写合成子集范围与不确定性限定后重新提交确认。",
+      "round_no": 1
+    },
+    {
+      "checked_evidence_ids": [
+        "ME05"
+      ],
+      "claim_id": "MC04",
+      "confirmed_at": "2026-05-10T09:15:00+00:00",
+      "confirmer": "合成导师乙",
+      "confirmer_role": "导师",
+      "decision": "rejected",
+      "decision_id": "MD04",
+      "decision_label": "驳回",
+      "note": "",
+      "rationale": "合成自检理由：合成描述记录不足以支撑该表述的适用范围。",
+      "rationale_sha256": "e60c953370af50fedbac65f4bce4b54e7567622911143b42785ec70337f13cf3",
+      "requested_change": "",
+      "round_no": 1
+    },
+    {
+      "checked_evidence_ids": [
+        "ME07"
+      ],
+      "claim_id": "MC06",
+      "confirmed_at": "2026-05-10T09:20:00+00:00",
+      "confirmer": "合成导师甲",
+      "confirmer_role": "导师",
+      "decision": "approved",
+      "decision_id": "MD05",
+      "decision_label": "确认通过",
+      "note": "",
+      "rationale": "合成自检理由：仅记录级表述与合成对照记录相符。",
+      "rationale_sha256": "b8f7b5fcda019069a6bd0e88f09f46bd0d7d38ba625ce30ba4af3331c0f0f11b",
+      "requested_change": "",
+      "round_no": 1
+    }
+  ],
+  "doc_sections": [
+    "口径与总览",
+    "确认人、轮次与时间窗",
+    "主张-证据逐条匹配表",
+    "未匹配项与不进投稿稿清单",
+    "可进投稿稿清单",
+    "待确认与返修办事项",
+    "确认台账与独立复核",
+    "数据血缘与上游交叉核对",
+    "人工职责声明"
+  ],
+  "evidence": [
+    {
+      "design": "合成观察性记录",
+      "evidence_id": "ME01",
+      "max_supported_grade": "C",
+      "max_supported_rank": 3,
+      "note": "",
+      "source": "合成自检材料"
+    },
+    {
+      "design": "合成重复观察",
+      "evidence_id": "ME02",
+      "max_supported_grade": "C",
+      "max_supported_rank": 3,
+      "note": "",
+      "source": "合成自检材料"
+    },
+    {
+      "design": "合成对照观察",
+      "evidence_id": "ME03",
+      "max_supported_grade": "C",
+      "max_supported_rank": 3,
+      "note": "",
+      "source": "合成自检材料"
+    },
+    {
+      "design": "合成对照实验",
+      "evidence_id": "ME04",
+      "max_supported_grade": "B",
+      "max_supported_rank": 4,
+      "note": "",
+      "source": "合成自检材料"
+    },
+    {
+      "design": "合成描述记录",
+      "evidence_id": "ME05",
+      "max_supported_grade": "D",
+      "max_supported_rank": 2,
+      "note": "",
+      "source": "合成自检材料"
+    },
+    {
+      "design": "合成重复测量",
+      "evidence_id": "ME06",
+      "max_supported_grade": "C",
+      "max_supported_rank": 3,
+      "note": "",
+      "source": "合成自检材料"
+    },
+    {
+      "design": "合成对照记录",
+      "evidence_id": "ME07",
+      "max_supported_grade": "B",
+      "max_supported_rank": 4,
+      "note": "",
+      "source": "合成自检材料"
+    }
+  ],
+  "gate": {
+    "blocking_reasons": [
+      "1 条主张被批准但其强度高于证据上限"
+    ],
+    "excluded_claim_count": 4,
+    "excluded_claim_ids": [
+      "MC02",
+      "MC03",
+      "MC04",
+      "MC05"
+    ],
+    "manuscript_claim_count": 2,
+    "manuscript_claim_ids": [
+      "MC01",
+      "MC06"
+    ],
+    "state": "evidence_mismatch",
+    "state_label": "存在批准但强度超过证据上限的主张，必须先降级或撤回",
+    "status_counts": {
+      "approved_above_evidence": 1,
+      "approved_matched": 2,
+      "conflict": 0,
+      "invalid": 0,
+      "needs_revision": 1,
+      "pending": 1,
+      "rejected": 1
+    }
+  },
+  "gate_states": [
+    "ready_for_manuscript",
+    "pending_confirmation",
+    "revision_required",
+    "evidence_mismatch",
+    "record_invalid",
+    "empty_manuscript"
+  ],
+  "generated_at": "2026-12-27T04:27:28+00:00",
+  "grade_scale": {
+    "approval_rule": "批准项必须满足 rank(主张强度) <= rank(证据上限)",
+    "ceiling_rule": "主张可支撑上限 = 其全部证据项可支撑强度的最小值",
+    "labels": {
+      "A": "强断言级（因果或普适）",
+      "B": "比较级断言",
+      "C": "关联级断言",
+      "D": "描述级断言",
+      "E": "仅记录或不确定表述"
+    },
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "rank": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "strongest": "A",
+    "weakest": "E"
+  },
+  "ledger": [
+    {
+      "claim_grade": "C",
+      "claim_id": "MC01",
+      "confirmed_at": "2026-05-10T09:00:00+00:00",
+      "confirmer": "合成导师甲",
+      "decision": "approved",
+      "decision_id": "MD01",
+      "entry_hash": "810a3506a683768e669c32a33eaf46513a956e2ab81b6b074b307034c7c94e61",
+      "evidence_ceiling": "C",
+      "prev_hash": "5fb3713a87f2b6f21a767bce9fcd902076f5cbb63bd39f302bee3a402142da14",
+      "rationale_sha256": "c7003af205c400ef1f422057335ccf114e6be7f449c729e5e2bec5b21f08ed28",
+      "round_no": 1,
+      "seq": 1
+    },
+    {
+      "claim_grade": "B",
+      "claim_id": "MC02",
+      "confirmed_at": "2026-05-10T09:05:00+00:00",
+      "confirmer": "合成导师甲",
+      "decision": "approved",
+      "decision_id": "MD02",
+      "entry_hash": "bfcae437f42642eb9a1d0954d3dc2a761a091a382e2234869fc081543e8fbf00",
+      "evidence_ceiling": "C",
+      "prev_hash": "810a3506a683768e669c32a33eaf46513a956e2ab81b6b074b307034c7c94e61",
+      "rationale_sha256": "9fe20a00ef7a8a76c34f6e1b7f55ae79f77257278e2a1b303169be3300467350",
+      "round_no": 1,
+      "seq": 2
+    },
+    {
+      "claim_grade": "C",
+      "claim_id": "MC03",
+      "confirmed_at": "2026-05-10T09:10:00+00:00",
+      "confirmer": "合成导师乙",
+      "decision": "needs_revision",
+      "decision_id": "MD03",
+      "entry_hash": "386cd06b57ae8516731ca50055f3296f7cc45931d1193a8da974539bc8421a0c",
+      "evidence_ceiling": "B",
+      "prev_hash": "bfcae437f42642eb9a1d0954d3dc2a761a091a382e2234869fc081543e8fbf00",
+      "rationale_sha256": "0a82e0ca72b50a8eb96180a3b0c4bb580f364b60ec449a5d2f43041fbb4d6e27",
+      "round_no": 1,
+      "seq": 3
+    },
+    {
+      "claim_grade": "D",
+      "claim_id": "MC04",
+      "confirmed_at": "2026-05-10T09:15:00+00:00",
+      "confirmer": "合成导师乙",
+      "decision": "rejected",
+      "decision_id": "MD04",
+      "entry_hash": "b4b01e689b0186362d5b47fc650a1a7a10c3879116230b53e38530d0086711d0",
+      "evidence_ceiling": "D",
+      "prev_hash": "386cd06b57ae8516731ca50055f3296f7cc45931d1193a8da974539bc8421a0c",
+      "rationale_sha256": "e60c953370af50fedbac65f4bce4b54e7567622911143b42785ec70337f13cf3",
+      "round_no": 1,
+      "seq": 4
+    },
+    {
+      "claim_grade": "E",
+      "claim_id": "MC06",
+      "confirmed_at": "2026-05-10T09:20:00+00:00",
+      "confirmer": "合成导师甲",
+      "decision": "approved",
+      "decision_id": "MD05",
+      "entry_hash": "9e566e416329f72426b13792c0489c8b482724b2ba1c74d8f091774f5a917c2b",
+      "evidence_ceiling": "B",
+      "prev_hash": "b4b01e689b0186362d5b47fc650a1a7a10c3879116230b53e38530d0086711d0",
+      "rationale_sha256": "b8f7b5fcda019069a6bd0e88f09f46bd0d7d38ba625ce30ba4af3331c0f0f11b",
+      "round_no": 1,
+      "seq": 5
+    }
+  ],
+  "ledger_check": {
+    "genesis": "5fb3713a87f2b6f21a767bce9fcd902076f5cbb63bd39f302bee3a402142da14",
+    "head": "9e566e416329f72426b13792c0489c8b482724b2ba1c74d8f091774f5a917c2b",
+    "length": 5,
+    "mismatches": [],
+    "ok": true
+  },
+  "ledger_fields": [
+    "seq",
+    "decision_id",
+    "claim_id",
+    "round_no",
+    "decision",
+    "confirmer",
+    "confirmed_at",
+    "claim_grade",
+    "evidence_ceiling",
+    "rationale_sha256",
+    "prev_hash",
+    "entry_hash"
+  ],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "recompute_check": {
+    "checked_claims": 6,
+    "checked_decisions": 5,
+    "checked_ledger_entries": 5,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "9e566e416329f72426b13792c0489c8b482724b2ba1c74d8f091774f5a917c2b"
+  },
+  "replay_check": {
+    "conflict_claims": [],
+    "mismatches": [],
+    "ok": true,
+    "replayed_claims": 5,
+    "round": 1
+  },
+  "requires_human": true,
+  "run_ts": "2026-12-27T04:27:28+00:00",
+  "session": {
+    "deadline": "2026-05-31T00:00:00+00:00",
+    "location": "合成自检线上会议室",
+    "session_id": "SS-080-01",
+    "session_name": "合成自检讨论确认会",
+    "started_at": "2026-05-01T00:00:00+00:00"
+  },
+  "slug": "discussion_approval",
+  "spec": {
+    "acceptance": "导师逐条确认主张-证据匹配；未匹配项不进投稿稿",
+    "artifact": "outputs/080_approval.md",
+    "duty": "导师确认结论强度匹配证据强度",
+    "inputs": "079",
+    "number": "080",
+    "outputs": "讨论确认记录",
+    "rk": "I1"
+  },
+  "step": 80,
+  "summary": {
+    "above_evidence_total": 1,
+    "accounted": true,
+    "action_total": 4,
+    "approver_total": 2,
+    "blocking_count": 1,
+    "claim_total": 6,
+    "conflict_total": 0,
+    "coverage_ratio": 0.833333333333,
+    "current_decisions": 5,
+    "current_round": 1,
+    "decided_total": 5,
+    "decision_total": 5,
+    "evidence_total": 7,
+    "excluded_total": 4,
+    "gate_state": "evidence_mismatch",
+    "includable_total": 2,
+    "invalid_total": 0,
+    "ledger_head": "9e566e416329f72426b13792c0489c8b482724b2ba1c74d8f091774f5a917c2b",
+    "ledger_length": 5,
+    "match_ratio": 0.666666666667,
+    "matched_total": 2,
+    "mean_margin": 1.5,
+    "needs_revision_total": 1,
+    "pending_total": 1,
+    "rejected_total": 1,
+    "release_ratio": 0.333333333333,
+    "status_counts": {
+      "approved_above_evidence": 1,
+      "approved_matched": 2,
+      "conflict": 0,
+      "invalid": 0,
+      "needs_revision": 1,
+      "pending": 1,
+      "rejected": 1
+    },
+    "superseded_decisions": 0,
+    "warning_count": 1
+  },
+  "synthetic": true,
+  "upstream": {
+    "artifact": "079_claim_downgrade/outputs/079_downgrade_log.json",
+    "available": true,
+    "cross_checked": true,
+    "downgrade_count": 9,
+    "files": [
+      "079_downgrade_log.json"
+    ],
+    "grade_mismatches": [],
+    "overlap_claim_ids": [],
+    "reason": "上游 079 降级记录可用，但与本批主张编号无重叠，未发生实际强度比对",
+    "step": 79,
+    "upstream_claim_ids": [
+      "sc01",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sc05",
+      "sc06",
+      "sc07",
+      "sc08",
+      "sc09",
+      "sc10"
+    ]
+  },
+  "upstream_check": {
+    "artifact": "079_claim_downgrade/outputs/079_downgrade_log.json",
+    "available": true,
+    "cross_checked": true,
+    "downgrade_count": 9,
+    "files": [
+      "079_downgrade_log.json"
+    ],
+    "grade_mismatches": [],
+    "overlap_claim_ids": [],
+    "reason": "上游 079 降级记录可用，但与本批主张编号无重叠，未发生实际强度比对",
+    "step": 79,
+    "upstream_claim_ids": [
+      "sc01",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sc05",
+      "sc06",
+      "sc07",
+      "sc08",
+      "sc09",
+      "sc10"
+    ]
+  },
+  "verdict_statuses": [
+    "approved_matched",
+    "approved_above_evidence",
+    "rejected",
+    "needs_revision",
+    "pending",
+    "conflict",
+    "invalid"
+  ],
+  "verdicts": [
+    {
+      "checked_evidence_ids": [
+        "ME01",
+        "ME02"
+      ],
+      "claim_grade": "C",
+      "claim_grade_label": "关联级断言",
+      "claim_id": "MC01",
+      "confirmed_at": "2026-05-10T09:00:00+00:00",
+      "confirmer": "合成导师甲",
+      "decision": "approved",
+      "decision_id": "MD01",
+      "decision_label": "确认通过",
+      "evidence_ceiling": "C",
+      "evidence_ceiling_label": "关联级断言",
+      "evidence_count": 2,
+      "evidence_missing": [],
+      "exclusion_code": "",
+      "included_in_manuscript": true,
+      "issue_codes": [],
+      "rationale": "合成自检理由：主张强度与合成观察记录的上限一致。",
+      "requested_change": "",
+      "status": "approved_matched",
+      "status_label": "已批准且强度匹配",
+      "strength_margin": 0
+    },
+    {
+      "checked_evidence_ids": [
+        "ME03"
+      ],
+      "claim_grade": "B",
+      "claim_grade_label": "比较级断言",
+      "claim_id": "MC02",
+      "confirmed_at": "2026-05-10T09:05:00+00:00",
+      "confirmer": "合成导师甲",
+      "decision": "approved",
+      "decision_id": "MD02",
+      "decision_label": "确认通过",
+      "evidence_ceiling": "C",
+      "evidence_ceiling_label": "关联级断言",
+      "evidence_count": 1,
+      "evidence_missing": [],
+      "exclusion_code": "APPROVED_ABOVE_EVIDENCE",
+      "included_in_manuscript": false,
+      "issue_codes": [
+        "APPROVED_ABOVE_EVIDENCE"
+      ],
+      "rationale": "合成自检理由：记录照录，用于核对超证据拦截是否生效。",
+      "requested_change": "",
+      "status": "approved_above_evidence",
+      "status_label": "批准但强度超证据",
+      "strength_margin": -1
+    },
+    {
+      "checked_evidence_ids": [
+        "ME04"
+      ],
+      "claim_grade": "C",
+      "claim_grade_label": "关联级断言",
+      "claim_id": "MC03",
+      "confirmed_at": "2026-05-10T09:10:00+00:00",
+      "confirmer": "合成导师乙",
+      "decision": "needs_revision",
+      "decision_id": "MD03",
+      "decision_label": "需返修",
+      "evidence_ceiling": "B",
+      "evidence_ceiling_label": "比较级断言",
+      "evidence_count": 1,
+      "evidence_missing": [],
+      "exclusion_code": "revision_requested",
+      "included_in_manuscript": false,
+      "issue_codes": [],
+      "rationale": "合成自检理由：合成关联的措辞需要补充范围限定。",
+      "requested_change": "补写合成子集范围与不确定性限定后重新提交确认。",
+      "status": "needs_revision",
+      "status_label": "需返修",
+      "strength_margin": 0
+    },
+    {
+      "checked_evidence_ids": [
+        "ME05"
+      ],
+      "claim_grade": "D",
+      "claim_grade_label": "描述级断言",
+      "claim_id": "MC04",
+      "confirmed_at": "2026-05-10T09:15:00+00:00",
+      "confirmer": "合成导师乙",
+      "decision": "rejected",
+      "decision_id": "MD04",
+      "decision_label": "驳回",
+      "evidence_ceiling": "D",
+      "evidence_ceiling_label": "描述级断言",
+      "evidence_count": 1,
+      "evidence_missing": [],
+      "exclusion_code": "mentor_rejected",
+      "included_in_manuscript": false,
+      "issue_codes": [],
+      "rationale": "合成自检理由：合成描述记录不足以支撑该表述的适用范围。",
+      "requested_change": "",
+      "status": "rejected",
+      "status_label": "已驳回",
+      "strength_margin": 0
+    },
+    {
+      "checked_evidence_ids": [],
+      "claim_grade": "C",
+      "claim_grade_label": "关联级断言",
+      "claim_id": "MC05",
+      "confirmed_at": "",
+      "confirmer": "",
+      "decision": "",
+      "decision_id": "",
+      "decision_label": "未登记",
+      "evidence_ceiling": "C",
+      "evidence_ceiling_label": "关联级断言",
+      "evidence_count": 1,
+      "evidence_missing": [],
+      "exclusion_code": "not_confirmed",
+      "included_in_manuscript": false,
+      "issue_codes": [
+        "CLAIM_PENDING_CONFIRMATION"
+      ],
+      "rationale": "",
+      "requested_change": "",
+      "status": "pending",
+      "status_label": "待导师确认",
+      "strength_margin": 0
+    },
+    {
+      "checked_evidence_ids": [
+        "ME07"
+      ],
+      "claim_grade": "E",
+      "claim_grade_label": "仅记录或不确定表述",
+      "claim_id": "MC06",
+      "confirmed_at": "2026-05-10T09:20:00+00:00",
+      "confirmer": "合成导师甲",
+      "decision": "approved",
+      "decision_id": "MD05",
+      "decision_label": "确认通过",
+      "evidence_ceiling": "B",
+      "evidence_ceiling_label": "比较级断言",
+      "evidence_count": 1,
+      "evidence_missing": [],
+      "exclusion_code": "",
+      "included_in_manuscript": true,
+      "issue_codes": [],
+      "rationale": "合成自检理由：仅记录级表述与合成对照记录相符。",
+      "requested_change": "",
+      "status": "approved_matched",
+      "status_label": "已批准且强度匹配",
+      "strength_margin": 3
+    }
+  ],
+  "violations": [
+    {
+      "code": "APPROVED_ABOVE_EVIDENCE",
+      "detail": "主张 MC02 的决定 MD02 存在 APPROVED_ABOVE_EVIDENCE：状态判定为 批准但强度超证据",
+      "severity": "blocking",
+      "subject_id": "MC02/MD02"
+    },
+    {
+      "code": "CLAIM_PENDING_CONFIRMATION",
+      "detail": "主张 MC05 在第 1 轮没有确认记录：如实标记待确认，不自动放行",
+      "severity": "warning",
+      "subject_id": "MC05"
+    }
+  ]
+}

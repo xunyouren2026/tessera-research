@@ -1,0 +1,206 @@
+{
+  "acceptance_criteria": "摘要含问题-方法-结果-结论四句；引言三段式（重要性-局限-贡献）",
+  "artifacts": [
+    "083_element_map.csv",
+    "083_sentence_metrics.csv",
+    "083_issues.csv",
+    "083_structure.json",
+    "083_abstract_intro.md",
+    "083_self_test.json",
+    "083_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物摘要块 4 句，结构化结果 4 句，句序 ['problem', 'method', 'result', 'conclusion']",
+      "evidence": "083_abstract_intro.md",
+      "name": "abstract_four_sentences_in_product",
+      "passed": true
+    },
+    {
+      "detail": "摘要要素 4 个，各角色句数 {'problem': 1, 'method': 1, 'result': 1, 'conclusion': 1}",
+      "evidence": "083_element_map.csv",
+      "name": "each_abstract_role_single_sentence",
+      "passed": true
+    },
+    {
+      "detail": "重算有效长度 164（允许 130-360），结构化记录 164",
+      "evidence": "083_abstract_intro.md",
+      "name": "abstract_length_within_constraints",
+      "passed": true
+    },
+    {
+      "detail": "命中 3/3=1.000（下限 0.600），记录 1.000，未命中 无",
+      "evidence": "083_structure.json",
+      "name": "keyword_coverage_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "三段有效长度 {'importance': 57, 'limitation': 100, 'contribution': 75}（允许 50-480），记录 {'importance': 57, 'limitation': 100, 'contribution': 75}",
+      "evidence": "083_abstract_intro.md",
+      "name": "intro_three_paragraphs_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "已有工作 2 条，出现在局限段 2 条，重算引用标记 2 处",
+      "evidence": "083_element_map.csv",
+      "name": "prior_work_rendered_and_counted",
+      "passed": true
+    },
+    {
+      "detail": "贡献 2 条，出现在贡献段 2 条，与摘要词元联系 [0.792, 0.385]（下限 0.150）",
+      "evidence": "083_structure.json",
+      "name": "contributions_rendered_and_traceable",
+      "passed": true
+    },
+    {
+      "detail": "句间最大相似度 0.091（阈值 0.600），记录 0.090909",
+      "evidence": "083_sentence_metrics.csv",
+      "name": "no_redundant_abstract_elements",
+      "passed": true
+    },
+    {
+      "detail": "重算数量陈述 1 条、冲突 0 条；问题清单冲突项 无",
+      "evidence": "083_structure.json",
+      "name": "no_numeric_or_direction_conflict",
+      "passed": true
+    },
+    {
+      "detail": "CSV 10 行 / 结构化要素 10 条，逐行键-角色-哈希一致=True",
+      "evidence": "083_element_map.csv",
+      "name": "element_map_matches_structure",
+      "passed": true
+    },
+    {
+      "detail": "逐句 CSV 11 行（应为 11），摘要行逐行哈希/长度一致=True",
+      "evidence": "083_sentence_metrics.csv",
+      "name": "sentence_metrics_match_structure",
+      "passed": true
+    },
+    {
+      "detail": "重算指纹 2e148422996ee880… vs 记录 2e148422996ee880…；要素哈希一致=True",
+      "evidence": "083_structure.json",
+      "name": "fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "上游 082_full_draft_v1/outputs/082_draft_v1.md 3410 字符；数字 0/1 命中",
+      "evidence": "083_structure.json",
+      "name": "upstream_record_consistent",
+      "passed": true
+    },
+    {
+      "detail": "约束 12 行，必备项齐备=True，逐行状态可复算=True，未通过 0 项",
+      "evidence": "083_structure.json",
+      "name": "constraint_table_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 100/100 通过，要求 >= 40 且全过",
+      "evidence": "083_self_test.json",
+      "name": "module_self_test_sufficient",
+      "passed": true
+    },
+    {
+      "detail": "模式 selftest，产物合成声明=存在",
+      "evidence": "083_abstract_intro.md",
+      "name": "mode_notice_consistent",
+      "passed": true
+    },
+    {
+      "detail": "requires_human=True，状态 pending_author_review，确认项 6 条",
+      "evidence": "083_structure.json",
+      "name": "author_gate_pending",
+      "passed": true
+    },
+    {
+      "detail": "主产物 083_abstract_intro.md 存在",
+      "evidence": "083_abstract_intro/outputs/083_abstract_intro.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_082']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:28+00:00",
+  "metrics": {
+    "abstract_duplicate_max": 0.090909,
+    "abstract_effective_length": 164,
+    "abstract_sentence_count": 4,
+    "conflict_total": 0,
+    "constraint_failed": 0,
+    "constraint_total": 12,
+    "contribution_count": 2,
+    "contribution_link_min_observed": 0.384615,
+    "data_origins": [
+      {
+        "name": "083_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/083_input.json",
+        "rows": 1,
+        "sha256": "b19bd62d4bfac9b08c5310f170a669991e4acbb847a1e858b4276cf0c9dd495c"
+      },
+      {
+        "name": "083_author_notes",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/083_author_notes.json",
+        "rows": 1,
+        "sha256": "f31c512f42a41efbf8e56ec936b82baf93138b6854f3ab67e423cc544634f98c"
+      },
+      {
+        "name": "upstream_082",
+        "origin": "UPSTREAM_STEP_082",
+        "path": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+        "rows": 1,
+        "sha256": "b2c875caccf57f59a8807901e0ea8859cb67dcff8f920e5e1a85a0337f21fdaa"
+      }
+    ],
+    "error_total": 0,
+    "fingerprint": "2e148422996ee880681b73d0b8e31a55992b1e98dbc5ba8983a70287bc4475dc",
+    "info_total": 0,
+    "intro_paragraph_count": 3,
+    "issue_total": 1,
+    "keyword_coverage": 1.0,
+    "linked_contribution_count": 2,
+    "mode": "selftest",
+    "prior_work_count": 2,
+    "quantity_total": 1,
+    "self_test_passed": 100,
+    "self_test_total": 100,
+    "upstream_available": true,
+    "upstream_number_found": 0,
+    "upstream_number_total": 1,
+    "warning_total": 1
+  },
+  "mode": "selftest",
+  "note": "摘要与引言由输入要素组装并做结构核对；四要素/三段式/重复/矛盾/覆盖可复算，学术质量与措辞由作者确认",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "abstract_intro",
+  "started_at": "2026-12-27T04:27:28+00:00",
+  "step": 83
+}

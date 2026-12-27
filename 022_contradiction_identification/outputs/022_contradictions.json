@@ -1,0 +1,651 @@
+{
+  "claims": [
+    {
+      "canonical_unit": "kg_per_0.2mg_cm2",
+      "canonical_value": null,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F01",
+      "conditions": [
+        "homochiral_pairing"
+      ],
+      "definition": "同手性配对界面粘附",
+      "dimension": "unknown",
+      "evidence_refs": [
+        "doi:10.1002/adma.73961",
+        "019_extraction_table.json#P01"
+      ],
+      "matched_terms": [
+        "increase",
+        "increased"
+      ],
+      "method": "macroscopic_adhesion_and_AFM",
+      "metric": "macroscale_adhesion",
+      "polarity": "increase",
+      "polarity_confidence": 1.0,
+      "population": "fluoroalkylated_binaphthyl_amphiphile_film",
+      "sample_desc": "轴手性氟烷基两亲膜",
+      "sample_size": 0,
+      "source": "Crossref DOI 10.1002/adma.73961 (Adv. Mater. 2026) abstract",
+      "stance_raw": "support",
+      "statement": "同手性膜呈现强界面粘附并可承重 3 kg/0.2 mg·cm^-2，异手性或外消旋配对几乎无粘附",
+      "study_id": "P01",
+      "topic": "chirality_vs_adhesion_strength",
+      "unit": "kg_per_0.2mg_cm2",
+      "value": 3.0
+    },
+    {
+      "canonical_unit": "",
+      "canonical_value": null,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F02",
+      "conditions": [
+        "racemic_L_plus_D",
+        "tyrosinase_oxidative_polymerization"
+      ],
+      "definition": "薄膜弹性模量/刚度（非宏观粘接强度）",
+      "dimension": "unknown",
+      "evidence_refs": [
+        "doi:10.1038/s41467-023-38845-3"
+      ],
+      "matched_terms": [
+        "increase",
+        "increased",
+        "increases",
+        "stronger",
+        "增加",
+        "提高",
+        "更强"
+      ],
+      "method": "enzymatic_oxidative_polymerization",
+      "metric": "elastic_modulus",
+      "polarity": "increase",
+      "polarity_confidence": 1.0,
+      "population": "L-DOPA_self_assembled_film",
+      "sample_desc": "L-DOPA 酶氧化聚合自组装膜",
+      "sample_size": 0,
+      "source": "Crossref DOI 10.1038/s41467-023-38845-3 (Nat. Commun. 2023) abstract",
+      "stance_raw": "oppose",
+      "statement": "L+D 外消旋混合物共组装的氧化产物结合能增加、分子间作用力更强，显著提高弹性模量（刚度），但未直接测量宏观粘接强度",
+      "study_id": "DOPA-POLY",
+      "topic": "chirality_vs_adhesion_strength",
+      "unit": "",
+      "value": null
+    },
+    {
+      "canonical_unit": "orders_of_magnitude",
+      "canonical_value": null,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F03",
+      "conditions": [
+        "parallel_groove_alignment"
+      ],
+      "definition": "粘附各向异性系数=最大粘附/最小粘附",
+      "dimension": "unknown",
+      "evidence_refs": [
+        "doi:10.1002/admi.201801268"
+      ],
+      "matched_terms": [],
+      "method": "moire_pattern_alignment_dry_adhesion",
+      "metric": "adhesion_force",
+      "polarity": "unknown",
+      "polarity_confidence": 0.0,
+      "population": "rectangular_grooved_polymer_surfaces",
+      "sample_desc": "同矩形沟槽 PDMS 类聚合物表面",
+      "sample_size": 0,
+      "source": "Crossref DOI 10.1002/admi.201801268 (Adv. Mater. Interfaces 2018) abstract",
+      "stance_raw": "support",
+      "statement": "两相同矩形沟槽聚合物表面：沟槽彼此平行时粘附最强，垂直交叉时最弱，改变对准状态可使粘附件变化超过两个数量级",
+      "study_id": "ORIENT-GROOVE",
+      "topic": "orientation_vs_adhesion_anisotropy",
+      "unit": "orders_of_magnitude",
+      "value": 2.0
+    },
+    {
+      "canonical_unit": "fraction",
+      "canonical_value": 0.5,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F04",
+      "conditions": [
+        "director_perpendicular_to_substrate"
+      ],
+      "definition": "探针粘性测试 tack 能",
+      "dimension": "proportion",
+      "evidence_refs": [
+        "arXiv:1208.2348"
+      ],
+      "matched_terms": [
+        "larger"
+      ],
+      "method": "nematic_dumbbell_constitutive_model_probe_tack",
+      "metric": "tack_energy",
+      "polarity": "increase",
+      "polarity_confidence": 1.0,
+      "population": "nematic_liquid_crystal_elastomer",
+      "sample_desc": "向列相 LCE 压敏胶模型",
+      "sample_size": 0,
+      "source": "arXiv:1208.2348 (Tack energy and switchable adhesion of liquid crystal elastomers) abstract",
+      "stance_raw": "support",
+      "statement": "向列型液晶弹性体：指向矢平行于基底时 tack energy 比各向同性状态高两倍以上，垂直时比各向同性低约 50%",
+      "study_id": "ORIENT-LCE",
+      "topic": "orientation_vs_adhesion_anisotropy",
+      "unit": "%",
+      "value": 50.0
+    }
+  ],
+  "comparability_verdicts": [
+    {
+      "claim_a_id": "F01",
+      "claim_b_id": "F02",
+      "comparable": false,
+      "condition_disjoint": true,
+      "condition_overlap": 0.0,
+      "dimension_match": false,
+      "gap_ratio": 0.0,
+      "has_both_values": false,
+      "metric_match": false,
+      "metric_similarity": 0.0556,
+      "population_heterogeneous": false,
+      "population_match": false,
+      "population_similarity": 0.1625,
+      "reasons": [
+        "量纲不一致或无法识别，数值没有共同的比较基准",
+        "双侧单位无法换算到同一量纲",
+        "指标名称差异过大，不能视为同一测量对象",
+        "人群/样本不相关，缺乏共同的外推基础",
+        "至少一侧缺少可归一化的数值，量级无从比较"
+      ],
+      "unit_convertible": false
+    },
+    {
+      "claim_a_id": "F03",
+      "claim_b_id": "F04",
+      "comparable": false,
+      "condition_disjoint": true,
+      "condition_overlap": 0.0,
+      "dimension_match": false,
+      "gap_ratio": 0.0,
+      "has_both_values": false,
+      "metric_match": false,
+      "metric_similarity": 0.1154,
+      "population_heterogeneous": false,
+      "population_match": false,
+      "population_similarity": 0.0,
+      "reasons": [
+        "量纲不一致或无法识别，数值没有共同的比较基准",
+        "双侧单位无法换算到同一量纲",
+        "指标名称差异过大，不能视为同一测量对象",
+        "人群/样本不相关，缺乏共同的外推基础",
+        "至少一侧缺少可归一化的数值，量级无从比较"
+      ],
+      "unit_convertible": false
+    }
+  ],
+  "data_origin": "RESEARCHER_INPUT",
+  "generated_at": "2026-12-27T05:01:01+00:00",
+  "methodology": {
+    "classification_priority": [
+      "conditional_dependence",
+      "sample_heterogeneity",
+      "direction_opposite",
+      "magnitude_inconsistent",
+      "consistent"
+    ],
+    "contradiction_types": [
+      "direction_opposite",
+      "magnitude_inconsistent",
+      "conditional_dependence",
+      "sample_heterogeneity",
+      "consistent",
+      "undecidable"
+    ],
+    "formula_evidence": "0.40*min(1,n/min_n)+0.20*has_source+0.20*has_ci+0.20*has_study_id",
+    "formula_gap_ratio": "|canon_a - canon_b| / max(|canon_a|,|canon_b|)",
+    "formula_strength": "sum(weight[k]*component[k]) / sum(weights) -> [0,1]",
+    "polarities": [
+      "increase",
+      "decrease",
+      "no_difference",
+      "conditional",
+      "unknown"
+    ],
+    "polarity_priority": [
+      "conditional",
+      "no_difference",
+      "increase",
+      "decrease",
+      "unknown"
+    ],
+    "stance_policy": "每对矛盾给出双方 stance 与可能根源，不断言谁对谁错",
+    "thresholds": {
+      "evidence_sufficiency_min": 0.6,
+      "insufficient_strength_discount": 0.5,
+      "magnitude_ratio_threshold": 0.25,
+      "metric_match_threshold": 0.75,
+      "min_sample_size": 30,
+      "population_hard_threshold": 0.3,
+      "population_same_threshold": 0.85
+    },
+    "unit_table": {
+      "cm": {
+        "canonical_unit": "m",
+        "dimension": "length",
+        "factor": 0.01
+      },
+      "coefficient": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      },
+      "corr": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      },
+      "count": {
+        "canonical_unit": "count",
+        "dimension": "count",
+        "factor": 1.0
+      },
+      "fold": {
+        "canonical_unit": "fold",
+        "dimension": "fold",
+        "factor": 1.0
+      },
+      "fraction": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 1.0
+      },
+      "g": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 1.0
+      },
+      "h": {
+        "canonical_unit": "s",
+        "dimension": "time",
+        "factor": 3600.0
+      },
+      "index": {
+        "canonical_unit": "index",
+        "dimension": "index",
+        "factor": 1.0
+      },
+      "kg": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 1000.0
+      },
+      "kg/m2": {
+        "canonical_unit": "kg/m2",
+        "dimension": "bmi",
+        "factor": 1.0
+      },
+      "kpa": {
+        "canonical_unit": "mmhg",
+        "dimension": "pressure",
+        "factor": 7.50061683
+      },
+      "m": {
+        "canonical_unit": "m",
+        "dimension": "length",
+        "factor": 1.0
+      },
+      "mg": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 0.001
+      },
+      "mg/dl": {
+        "canonical_unit": "mmol/l",
+        "dimension": "concentration_glucose",
+        "factor": 0.0554994394556615
+      },
+      "min": {
+        "canonical_unit": "s",
+        "dimension": "time",
+        "factor": 60.0
+      },
+      "mm": {
+        "canonical_unit": "m",
+        "dimension": "length",
+        "factor": 0.001
+      },
+      "mmhg": {
+        "canonical_unit": "mmhg",
+        "dimension": "pressure",
+        "factor": 1.0
+      },
+      "mmol/l": {
+        "canonical_unit": "mmol/l",
+        "dimension": "concentration_glucose",
+        "factor": 1.0
+      },
+      "n": {
+        "canonical_unit": "count",
+        "dimension": "count",
+        "factor": 1.0
+      },
+      "percent": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 0.01
+      },
+      "points": {
+        "canonical_unit": "points",
+        "dimension": "score",
+        "factor": 1.0
+      },
+      "proportion": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 1.0
+      },
+      "r": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      },
+      "ratio": {
+        "canonical_unit": "fraction",
+        "dimension": "proportion",
+        "factor": 1.0
+      },
+      "s": {
+        "canonical_unit": "s",
+        "dimension": "time",
+        "factor": 1.0
+      },
+      "score": {
+        "canonical_unit": "points",
+        "dimension": "score",
+        "factor": 1.0
+      },
+      "ug": {
+        "canonical_unit": "g",
+        "dimension": "mass",
+        "factor": 1e-06
+      },
+      "unitless": {
+        "canonical_unit": "coefficient",
+        "dimension": "dimensionless",
+        "factor": 1.0
+      }
+    },
+    "verdicts": [
+      "contradiction",
+      "consistent",
+      "undecidable"
+    ]
+  },
+  "mode": "real",
+  "notice": "非合成材料：本批结论声明逐条来自已发表论文，doc_id 与 study_id 指向真实文献；每条 claim 的 statement/direction_text 由研究者依 Crossref 官方摘要原文转述，数值与方向词均可在摘要中核实。与 019 提取表的关系：019 仅含 4 篇（P01/P05/P07/P09），本批为识别真实矛盾另经 Crossref 补检 3 篇真实文献（DOPA-POLY / ORIENT-GROOVE / ORIENT-LCE），已在 source_note 明确标注超出 019 原表范围，不冒充 019 原始记录。程序只做极性抽取、可比性与矛盾判定，不判定谁对、不生成研究结论。",
+  "pairs": [
+    {
+      "claim_a_id": "F01",
+      "claim_b_id": "F02",
+      "comparability": {
+        "claim_a_id": "F01",
+        "claim_b_id": "F02",
+        "comparable": false,
+        "condition_disjoint": true,
+        "condition_overlap": 0.0,
+        "dimension_match": false,
+        "gap_ratio": 0.0,
+        "has_both_values": false,
+        "metric_match": false,
+        "metric_similarity": 0.0556,
+        "population_heterogeneous": false,
+        "population_match": false,
+        "population_similarity": 0.1625,
+        "reasons": [
+          "量纲不一致或无法识别，数值没有共同的比较基准",
+          "双侧单位无法换算到同一量纲",
+          "指标名称差异过大，不能视为同一测量对象",
+          "人群/样本不相关，缺乏共同的外推基础",
+          "至少一侧缺少可归一化的数值，量级无从比较"
+        ],
+        "unit_convertible": false
+      },
+      "comparable": false,
+      "contradiction_type": "undecidable",
+      "evidence_binding": {
+        "a": {
+          "canonical_unit": "kg_per_0.2mg_cm2",
+          "canonical_value": null,
+          "ci_high": null,
+          "ci_low": null,
+          "claim_id": "F01",
+          "conditions": [
+            "homochiral_pairing"
+          ],
+          "dimension": "unknown",
+          "evidence_refs": [
+            "doi:10.1002/adma.73961",
+            "019_extraction_table.json#P01"
+          ],
+          "metric": "macroscale_adhesion",
+          "polarity": "increase",
+          "population": "fluoroalkylated_binaphthyl_amphiphile_film",
+          "sample_desc": "轴手性氟烷基两亲膜",
+          "sample_size": 0,
+          "source": "Crossref DOI 10.1002/adma.73961 (Adv. Mater. 2026) abstract",
+          "stance_raw": "support",
+          "statement": "同手性膜呈现强界面粘附并可承重 3 kg/0.2 mg·cm^-2，异手性或外消旋配对几乎无粘附",
+          "study_id": "P01",
+          "unit": "kg_per_0.2mg_cm2",
+          "value": 3.0
+        },
+        "b": {
+          "canonical_unit": "",
+          "canonical_value": null,
+          "ci_high": null,
+          "ci_low": null,
+          "claim_id": "F02",
+          "conditions": [
+            "racemic_L_plus_D",
+            "tyrosinase_oxidative_polymerization"
+          ],
+          "dimension": "unknown",
+          "evidence_refs": [
+            "doi:10.1038/s41467-023-38845-3"
+          ],
+          "metric": "elastic_modulus",
+          "polarity": "increase",
+          "population": "L-DOPA_self_assembled_film",
+          "sample_desc": "L-DOPA 酶氧化聚合自组装膜",
+          "sample_size": 0,
+          "source": "Crossref DOI 10.1038/s41467-023-38845-3 (Nat. Commun. 2023) abstract",
+          "stance_raw": "oppose",
+          "statement": "L+D 外消旋混合物共组装的氧化产物结合能增加、分子间作用力更强，显著提高弹性模量（刚度），但未直接测量宏观粘接强度",
+          "study_id": "DOPA-POLY",
+          "unit": "",
+          "value": null
+        }
+      },
+      "evidence_score_a": 0.4,
+      "evidence_score_b": 0.4,
+      "evidence_sufficiency": false,
+      "pair_id": "chirality-vs-adhesion-strength::F01::F02::elastic-modulus|macroscale-adhesion",
+      "polarity_a": "increase",
+      "polarity_b": "increase",
+      "rationale": "不可判定：量纲不一致或无法识别，数值没有共同的比较基准；双侧单位无法换算到同一量纲；指标名称差异过大，不能视为同一测量对象；人群/样本不相关，缺乏共同的外推基础；至少一侧缺少可归一化的数值，量级无从比较。两侧极性分别为 increase/increase，指标 macroscale_adhesion/elastic_modulus，量纲 unknown/unknown，人群相似度 0.1625。按规则不强行判为矛盾，留待人工核对指标与量纲后重判。",
+      "root_causes": [
+        "样本描述不同",
+        "方法/测量手段不同",
+        "定义/口径不同",
+        "人群/亚组不同",
+        "实验条件不同"
+      ],
+      "source_locators": [
+        "doi:10.1002/adma.73961",
+        "019_extraction_table.json#P01",
+        "Crossref DOI 10.1002/adma.73961 (Adv. Mater. 2026) abstract",
+        "doi:10.1038/s41467-023-38845-3",
+        "Crossref DOI 10.1038/s41467-023-38845-3 (Nat. Commun. 2023) abstract"
+      ],
+      "strength": 0.0,
+      "strength_components": {
+        "comparability": 0.0,
+        "direction": 0.0,
+        "evidence": 0.0,
+        "magnitude": 0.0
+      },
+      "strength_raw": 0.0,
+      "topic": "chirality_vs_adhesion_strength",
+      "verdict": "undecidable"
+    },
+    {
+      "claim_a_id": "F03",
+      "claim_b_id": "F04",
+      "comparability": {
+        "claim_a_id": "F03",
+        "claim_b_id": "F04",
+        "comparable": false,
+        "condition_disjoint": true,
+        "condition_overlap": 0.0,
+        "dimension_match": false,
+        "gap_ratio": 0.0,
+        "has_both_values": false,
+        "metric_match": false,
+        "metric_similarity": 0.1154,
+        "population_heterogeneous": false,
+        "population_match": false,
+        "population_similarity": 0.0,
+        "reasons": [
+          "量纲不一致或无法识别，数值没有共同的比较基准",
+          "双侧单位无法换算到同一量纲",
+          "指标名称差异过大，不能视为同一测量对象",
+          "人群/样本不相关，缺乏共同的外推基础",
+          "至少一侧缺少可归一化的数值，量级无从比较"
+        ],
+        "unit_convertible": false
+      },
+      "comparable": false,
+      "contradiction_type": "undecidable",
+      "evidence_binding": {
+        "a": {
+          "canonical_unit": "orders_of_magnitude",
+          "canonical_value": null,
+          "ci_high": null,
+          "ci_low": null,
+          "claim_id": "F03",
+          "conditions": [
+            "parallel_groove_alignment"
+          ],
+          "dimension": "unknown",
+          "evidence_refs": [
+            "doi:10.1002/admi.201801268"
+          ],
+          "metric": "adhesion_force",
+          "polarity": "unknown",
+          "population": "rectangular_grooved_polymer_surfaces",
+          "sample_desc": "同矩形沟槽 PDMS 类聚合物表面",
+          "sample_size": 0,
+          "source": "Crossref DOI 10.1002/admi.201801268 (Adv. Mater. Interfaces 2018) abstract",
+          "stance_raw": "support",
+          "statement": "两相同矩形沟槽聚合物表面：沟槽彼此平行时粘附最强，垂直交叉时最弱，改变对准状态可使粘附件变化超过两个数量级",
+          "study_id": "ORIENT-GROOVE",
+          "unit": "orders_of_magnitude",
+          "value": 2.0
+        },
+        "b": {
+          "canonical_unit": "fraction",
+          "canonical_value": 0.5,
+          "ci_high": null,
+          "ci_low": null,
+          "claim_id": "F04",
+          "conditions": [
+            "director_perpendicular_to_substrate"
+          ],
+          "dimension": "proportion",
+          "evidence_refs": [
+            "arXiv:1208.2348"
+          ],
+          "metric": "tack_energy",
+          "polarity": "increase",
+          "population": "nematic_liquid_crystal_elastomer",
+          "sample_desc": "向列相 LCE 压敏胶模型",
+          "sample_size": 0,
+          "source": "arXiv:1208.2348 (Tack energy and switchable adhesion of liquid crystal elastomers) abstract",
+          "stance_raw": "support",
+          "statement": "向列型液晶弹性体：指向矢平行于基底时 tack energy 比各向同性状态高两倍以上，垂直时比各向同性低约 50%",
+          "study_id": "ORIENT-LCE",
+          "unit": "%",
+          "value": 50.0
+        }
+      },
+      "evidence_score_a": 0.4,
+      "evidence_score_b": 0.4,
+      "evidence_sufficiency": false,
+      "pair_id": "orientation-vs-adhesion-anisotropy::F03::F04::adhesion-force|tack-energy",
+      "polarity_a": "unknown",
+      "polarity_b": "increase",
+      "rationale": "不可判定：量纲不一致或无法识别，数值没有共同的比较基准；双侧单位无法换算到同一量纲；指标名称差异过大，不能视为同一测量对象；人群/样本不相关，缺乏共同的外推基础；至少一侧缺少可归一化的数值，量级无从比较。两侧极性分别为 unknown/increase，指标 adhesion_force/tack_energy，量纲 unknown/proportion，人群相似度 0.0000。按规则不强行判为矛盾，留待人工核对指标与量纲后重判。",
+      "root_causes": [
+        "样本描述不同",
+        "方法/测量手段不同",
+        "定义/口径不同",
+        "人群/亚组不同",
+        "实验条件不同"
+      ],
+      "source_locators": [
+        "doi:10.1002/admi.201801268",
+        "Crossref DOI 10.1002/admi.201801268 (Adv. Mater. Interfaces 2018) abstract",
+        "arXiv:1208.2348",
+        "arXiv:1208.2348 (Tack energy and switchable adhesion of liquid crystal elastomers) abstract"
+      ],
+      "strength": 0.0,
+      "strength_components": {
+        "comparability": 0.0,
+        "direction": 0.0,
+        "evidence": 0.0,
+        "magnitude": 0.0
+      },
+      "strength_raw": 0.0,
+      "topic": "orientation_vs_adhesion_anisotropy",
+      "verdict": "undecidable"
+    }
+  ],
+  "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响",
+  "removed_duplicate_pairs": [],
+  "slug": "contradiction_identification",
+  "source_note": "真实来源：P01=Adv. Mater. 2026 DOI 10.1002/adma.73961（Crossref 核实）；DOPA-POLY=Nat. Commun. 2023 DOI 10.1038/s41467-023-38845-3（Crossref 核实）；ORIENT-GROOVE=Adv. Mater. Interfaces 2018 DOI 10.1002/admi.201801268（Crossref 核实）；ORIENT-LCE=arXiv:1208.2348（预印本， tack energy 方向性结论取自其公开摘要）。工作日志中转述的 poly(DOPA) 单分子力数值与 acsami.6c06193 的四取向/peel-lap-shear 细节未获 Crossref 摘要支持，故不采用。",
+  "spec_acceptance": "每对矛盾给出 stance 与可能根源（样本/方法/定义）；不断言谁对",
+  "spec_duty": "识别矛盾点及样本/方法差异",
+  "step": 22,
+  "summary": {
+    "by_type": {
+      "conditional_dependence": 0,
+      "consistent": 0,
+      "direction_opposite": 0,
+      "magnitude_inconsistent": 0,
+      "sample_heterogeneity": 0,
+      "undecidable": 2
+    },
+    "by_verdict": {
+      "consistent": 0,
+      "contradiction": 0,
+      "undecidable": 2
+    },
+    "comparability_records": 2,
+    "consistent_pairs": 0,
+    "contradiction_pairs": 0,
+    "enumerated_combinations": 2,
+    "insufficient_evidence_pairs": 2,
+    "max_strength": 0.0,
+    "mean_strength": 0.0,
+    "removed_duplicate_pairs": 0,
+    "topics": [
+      "chirality_vs_adhesion_strength",
+      "orientation_vs_adhesion_anisotropy"
+    ],
+    "total_pairs": 2,
+    "undecidable_pairs": 2
+  },
+  "synthetic": false
+}

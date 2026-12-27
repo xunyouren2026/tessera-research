@@ -1,0 +1,272 @@
+{
+  "acceptance_criteria": "每个失败点有时间/原因/影响面；只追加不删除",
+  "artifacts": [
+    "035_failures.jsonl",
+    "035_summary.json",
+    "035_failures.csv",
+    "035_failures.md",
+    "035_append_audit.json",
+    "035_verification.json",
+    "035_self_test.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 JSONL 记录数 7",
+      "evidence": "035_failures.jsonl",
+      "name": "main_jsonl_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "每条记录含 ID/UTC 时间/来源步骤/阶段/原因分类/描述/影响面/严重度/证据引用/状态及链字段",
+      "evidence": "035_failures.jsonl",
+      "name": "every_record_has_full_schema",
+      "passed": true
+    },
+    {
+      "detail": "每个失败点时间均为可解析的 ISO8601 带时区时间",
+      "evidence": "035_failures.jsonl",
+      "name": "every_failure_has_parsable_time",
+      "passed": true
+    },
+    {
+      "detail": "每个失败点原因描述非空且原因分类合法",
+      "evidence": "035_failures.jsonl",
+      "name": "every_failure_has_cause",
+      "passed": true
+    },
+    {
+      "detail": "每个失败点影响面属于允许枚举集合",
+      "evidence": "035_failures.jsonl",
+      "name": "every_failure_has_impact_in_enum",
+      "passed": true
+    },
+    {
+      "detail": "每条 prev_hash/record_hash 均为 64 位十六进制",
+      "evidence": "035_failures.jsonl",
+      "name": "every_record_hash_fields_hex64",
+      "passed": true
+    },
+    {
+      "detail": "哈希链复核长度 7，断链信息 None",
+      "evidence": "035_failures.jsonl",
+      "name": "hash_chain_intact",
+      "passed": true
+    },
+    {
+      "detail": "追加后 7 = 追加前 7 + 新增 0",
+      "evidence": "035_append_audit.json",
+      "name": "append_final_equals_initial_plus_new",
+      "passed": true
+    },
+    {
+      "detail": "前 N 行字节完全一致、历史内容哈希不变",
+      "evidence": "035_append_audit.json",
+      "name": "append_prefix_lines_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "历史行计数单调不减（只追加不删除）",
+      "evidence": "035_append_audit.json",
+      "name": "append_history_count_monotonic",
+      "passed": true
+    },
+    {
+      "detail": "主产物以 open('a') 逐行 flush 追加，未整体重写覆盖",
+      "evidence": "035_append_audit.json",
+      "name": "append_uses_true_append_mode",
+      "passed": true
+    },
+    {
+      "detail": "审计记录链有效，链长 7",
+      "evidence": "035_append_audit.json",
+      "name": "append_audit_chain_valid",
+      "passed": true
+    },
+    {
+      "detail": "读回行数与审计一致，历史前缀 SHA-256 前后相同",
+      "evidence": "035_append_audit.json",
+      "name": "history_rows_never_removed",
+      "passed": true
+    },
+    {
+      "detail": "重复观测 1 条均标记 duplicate_of 且历史保留",
+      "evidence": "035_summary.json",
+      "name": "duplicates_marked_not_deleted",
+      "passed": true
+    },
+    {
+      "detail": "主产物无同指纹重复数据行（重复只登记不追加）",
+      "evidence": "035_failures.jsonl",
+      "name": "no_duplicate_data_rows_in_jsonl",
+      "passed": true
+    },
+    {
+      "detail": "影响面分布合计 7 等于记录数 7",
+      "evidence": "035_summary.json",
+      "name": "impact_distribution_sums_to_total",
+      "passed": true
+    },
+    {
+      "detail": "原因分类统计合计等于记录数",
+      "evidence": "035_summary.json",
+      "name": "cause_distribution_sums_to_total",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 7 应等于 JSONL 记录数 7",
+      "evidence": "035_failures.csv",
+      "name": "csv_row_count_matches_jsonl",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含全部失败点 ID 与数据来源",
+      "evidence": "035_failures.md",
+      "name": "markdown_contains_all_ids_and_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "035_failures.md",
+      "name": "markdown_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "核验记录声明链复核通过并登记状态机",
+      "evidence": "035_verification.json",
+      "name": "verification_chain_report_ok",
+      "passed": true
+    },
+    {
+      "detail": "resolved 为终态，拒绝任何后续动作",
+      "evidence": "035_verification.json",
+      "name": "status_machine_terminal_rejects",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 111/111 通过",
+      "evidence": "035_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 035_failures.jsonl 存在",
+      "evidence": "035_failure_point_log/outputs/035_failures.jsonl",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_034']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:40+00:00",
+  "metrics": {
+    "appended_count": 0,
+    "chain_tail_hash": "dae1dab48eb5e03e6eb1aba0a53dcbc9f411a2ec116969bc33b60354758a4489",
+    "chain_valid": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "035_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/035_input.json",
+        "rows": 1,
+        "sha256": "c3c31de3d95150e0733ec59e5f20ff0949f1c6375e45c9810ca674181c4eb27e"
+      },
+      {
+        "name": "upstream_034",
+        "origin": "UPSTREAM_STEP_034",
+        "path": "034_pilot_experiment/outputs/034_pilot_logs",
+        "rows": 9,
+        "sha256": "979297c04441e07bfdc36df1f5e27a9293555026f44f39be1824cf31c71216b0"
+      }
+    ],
+    "distribution": {
+      "by_cause_category": {
+        "calibration": 1,
+        "data_loss": 1,
+        "encoding": 1,
+        "environment": 1,
+        "instrument": 1,
+        "protocol_deviation": 1,
+        "software": 1
+      },
+      "by_impact": {
+        "data_integrity": 2,
+        "operational": 1,
+        "resource": 1,
+        "safety": 1,
+        "schedule": 1,
+        "scientific_validity": 1
+      },
+      "by_phase": {
+        "pilot_analysis": 1,
+        "pilot_report": 1,
+        "pilot_review": 0,
+        "pilot_run": 4,
+        "pilot_setup": 1
+      },
+      "by_severity": {
+        "critical": 1,
+        "high": 3,
+        "low": 1,
+        "medium": 2
+      },
+      "by_status": {
+        "acknowledged": 0,
+        "open": 7,
+        "resolved": 0
+      },
+      "severity_percentiles": {
+        "p25": 2.0,
+        "p50": 3.0,
+        "p75": 3.0
+      },
+      "total": 7
+    },
+    "duplicate_count": 1,
+    "failure_count": 7,
+    "final_lines": 7,
+    "history_content_hash_unchanged": true,
+    "history_count_monotonic": true,
+    "initial_lines": 7,
+    "mode": "real",
+    "prefix_line_matches": true,
+    "self_test_passed": 111,
+    "self_test_total": 111,
+    "upstream_034_available": true,
+    "upstream_034_evidence_refs": [
+      "034_run_log.jsonl"
+    ]
+  },
+  "mode": "real",
+  "note": "失败点三要素逐条校验；主产物 open('a') 逐行 flush 追加，历史行不删不改，哈希链逐条可复核，断链即报错",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "failure_point_log",
+  "started_at": "2026-12-27T04:37:39+00:00",
+  "step": 35
+}

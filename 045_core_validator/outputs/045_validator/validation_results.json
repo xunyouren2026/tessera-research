@@ -1,0 +1,285 @@
+{
+  "content_fingerprint": "bcef360694accf1ea52502448fb8caba181683eebbca898be0cdbcba1b2310da",
+  "engine_version": "validator-engine/1.0",
+  "metrics": {
+    "detection_rate": 1.0,
+    "false_positive_ids": [],
+    "false_positive_rate": 0.0,
+    "missed_ids": [],
+    "n_correct_expected": 5,
+    "n_detected": 11,
+    "n_errors_expected": 11,
+    "n_false_positive": 0,
+    "n_missed": 0,
+    "n_total": 16,
+    "passed": true
+  },
+  "records": [
+    {
+      "case_id": "E01",
+      "category": "missing_field",
+      "detail": "error-level violations: 1; hit rules: R001",
+      "expected": "error",
+      "hit_rules": [
+        "R001"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "<missing>",
+          "constraint": "required",
+          "field": "record_id",
+          "message": "record_id 为必填字段：演练记录须带唯一标识（承接 040 结构化记录行标识口径）",
+          "rule_id": "R001",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E02",
+      "category": "type_error",
+      "detail": "error-level violations: 1; hit rules: R009",
+      "expected": "error",
+      "hit_rules": [
+        "R009"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "abc",
+          "constraint": "type",
+          "field": "lap_shear_kpa",
+          "message": "lap_shear_kpa 必须为数值类型（029-V04 搭接剪切强度）",
+          "rule_id": "R009",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E03",
+      "category": "range_violation",
+      "detail": "error-level violations: 1; hit rules: R010",
+      "expected": "error",
+      "hit_rules": [
+        "R010"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "501.0",
+          "constraint": "range",
+          "field": "lap_shear_kpa",
+          "message": "lap_shear_kpa 取值越界，应位于 [0,500] kPa（029-V04 合理区间）",
+          "rule_id": "R010",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E04",
+      "category": "range_violation",
+      "detail": "error-level violations: 1; hit rules: R011",
+      "expected": "error",
+      "hit_rules": [
+        "R011"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "15.0",
+          "constraint": "range",
+          "field": "cure_temp_c",
+          "message": "cure_temp_c 取值越界，应位于 [20,80] ℃",
+          "rule_id": "R011",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E05",
+      "category": "enum_illegal",
+      "detail": "error-level violations: 1; hit rules: R007",
+      "expected": "error",
+      "hit_rules": [
+        "R007"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "mixed",
+          "constraint": "enum",
+          "field": "chirality_pair",
+          "message": "chirality_pair 取值不在 040 允许的枚举集合内",
+          "rule_id": "R007",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E06",
+      "category": "enum_illegal",
+      "detail": "error-level violations: 1; hit rules: R008",
+      "expected": "error",
+      "hit_rules": [
+        "R008"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "deg180",
+          "constraint": "enum",
+          "field": "orientation_deg",
+          "message": "orientation_deg 取值不在 040 允许的取向枚举内",
+          "rule_id": "R008",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E07",
+      "category": "format_error",
+      "detail": "error-level violations: 1; hit rules: R003",
+      "expected": "error",
+      "hit_rules": [
+        "R003"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "bad-id",
+          "constraint": "regex",
+          "field": "record_id",
+          "message": "record_id 不满足 DRY-NNNN 演练格式约束",
+          "rule_id": "R003",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E08",
+      "category": "duplicate_id",
+      "detail": "error-level violations: 1; hit rules: R004",
+      "expected": "error",
+      "hit_rules": [
+        "R004"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "DRY-0008",
+          "constraint": "unique",
+          "field": "record_id",
+          "message": "record_id 在数据集中重复出现",
+          "rule_id": "R004",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E09",
+      "category": "dangling_reference",
+      "detail": "error-level violations: 1; hit rules: R006",
+      "expected": "error",
+      "hit_rules": [
+        "R006"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "SRC-UNKNOWN",
+          "constraint": "reference",
+          "field": "source_ref",
+          "message": "source_ref 引用了不存在的来源标识",
+          "rule_id": "R006",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E10",
+      "category": "range_violation",
+      "detail": "error-level violations: 1; hit rules: R012",
+      "expected": "error",
+      "hit_rules": [
+        "R012"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "150.0",
+          "constraint": "range",
+          "field": "m01_ratio",
+          "message": "m01_ratio（027 主指标 M01=tau_homo/tau_rac）越界，应位于 027 冻结区间 [0,100]",
+          "rule_id": "R012",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "E11",
+      "category": "missing_field",
+      "detail": "error-level violations: 1; hit rules: R005",
+      "expected": "error",
+      "hit_rules": [
+        "R005"
+      ],
+      "passed": false,
+      "violations": [
+        {
+          "actual": "<missing>",
+          "constraint": "required",
+          "field": "source_ref",
+          "message": "source_ref 为必填字段：须声明来源标识",
+          "rule_id": "R005",
+          "severity": "error"
+        }
+      ]
+    },
+    {
+      "case_id": "C01",
+      "category": "valid",
+      "detail": "error-level violations: 0; hit rules: none",
+      "expected": "pass",
+      "hit_rules": [],
+      "passed": true,
+      "violations": []
+    },
+    {
+      "case_id": "C02",
+      "category": "valid",
+      "detail": "error-level violations: 0; hit rules: none",
+      "expected": "pass",
+      "hit_rules": [],
+      "passed": true,
+      "violations": []
+    },
+    {
+      "case_id": "C03",
+      "category": "valid",
+      "detail": "error-level violations: 0; hit rules: none",
+      "expected": "pass",
+      "hit_rules": [],
+      "passed": true,
+      "violations": []
+    },
+    {
+      "case_id": "C04",
+      "category": "valid",
+      "detail": "error-level violations: 0; hit rules: none",
+      "expected": "pass",
+      "hit_rules": [],
+      "passed": true,
+      "violations": []
+    },
+    {
+      "case_id": "C05",
+      "category": "valid",
+      "detail": "error-level violations: 0; hit rules: none",
+      "expected": "pass",
+      "hit_rules": [],
+      "passed": true,
+      "violations": []
+    }
+  ],
+  "ruleset_version": "1.0.0"
+}

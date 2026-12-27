@@ -1,0 +1,221 @@
+{
+  "acceptance_criteria": "索引可复现（参数+版本登记）；抽样查询验证可用",
+  "artifacts": [
+    "043_index/postings.json",
+    "043_index/doc_stats.csv",
+    "043_index/lexicon.jsonl",
+    "043_index/build_params.json",
+    "043_index/index_statistics.json",
+    "043_index/query_validation.jsonl",
+    "043_index/reproducibility.json",
+    "043_verification.json",
+    "043_self_test.json",
+    "043_index/README.md",
+    "043_index/_index.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "倒排索引主文件 043_index/postings.json 存在",
+      "evidence": "043_index/postings.json",
+      "name": "postings_json_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物含 _index.json",
+      "evidence": "043_index/_index.json",
+      "name": "index_json_present",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 登记 8 个文件（要求 >= 2）",
+      "evidence": "043_index/_index.json",
+      "name": "index_lists_min_files",
+      "passed": true
+    },
+    {
+      "detail": "每个登记文件均含合法 SHA-256",
+      "evidence": "043_index/_index.json",
+      "name": "index_sha256_fields_valid",
+      "passed": true
+    },
+    {
+      "detail": "逐文件重算 SHA-256 与登记值一致",
+      "evidence": "043_index/_index.json",
+      "name": "index_sha256_all_match",
+      "passed": true
+    },
+    {
+      "detail": "postings=274 statistics=274 lexicon=274",
+      "evidence": "043_index/index_statistics.json",
+      "name": "term_count_consistent",
+      "passed": true
+    },
+    {
+      "detail": "守恒校验 True；postings_total=443 position_sum=501",
+      "evidence": "043_index/index_statistics.json",
+      "name": "statistics_conservation_ok",
+      "passed": true
+    },
+    {
+      "detail": "csv=18 input=18 statistics=18",
+      "evidence": "043_index/doc_stats.csv",
+      "name": "document_count_consistent",
+      "passed": true
+    },
+    {
+      "detail": "复算 avgdl=27.833333 登记=27.833333",
+      "evidence": "043_index/index_statistics.json",
+      "name": "avgdl_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "词项 274 个，IDF 均为正",
+      "evidence": "043_index/lexicon.jsonl",
+      "name": "idf_all_positive",
+      "passed": true
+    },
+    {
+      "detail": "查询 q1 top 文档 复算分数差 3.74e-13",
+      "evidence": "043_index/query_validation.jsonl",
+      "name": "bm25_score_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "canonical=33fb8754d99274b27ef98b04c3ac08f47f7687026604e2b5941ea427c0fb325b same=True shuffled=True",
+      "evidence": "043_index/reproducibility.json",
+      "name": "rebuild_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "参数 + 分词器版本 + 源码/语料 SHA-256 均已登记",
+      "evidence": "043_index/build_params.json",
+      "name": "build_params_registered",
+      "passed": true
+    },
+    {
+      "detail": "命中预期文档的查询 9/10 条",
+      "evidence": "043_verification.json",
+      "name": "sampled_query_expected_hit",
+      "passed": true
+    },
+    {
+      "detail": "查询日志 10 条 / 抽样查询 10 条",
+      "evidence": "043_index/query_validation.jsonl",
+      "name": "query_log_complete",
+      "passed": true
+    },
+    {
+      "detail": "所有查询结果按分数降序、同分按文档 id 稳定排序",
+      "evidence": "043_index/query_validation.jsonl",
+      "name": "ranking_deterministic",
+      "passed": true
+    },
+    {
+      "detail": "已执行操作符 ['AND', 'NOT', 'OR', 'TERM']",
+      "evidence": "043_index/query_validation.jsonl",
+      "name": "boolean_and_or_not_exercised",
+      "passed": true
+    },
+    {
+      "detail": "10 条查询覆盖度均在 [0,1]",
+      "evidence": "043_index/query_validation.jsonl",
+      "name": "query_coverage_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 95/95 通过",
+      "evidence": "043_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "README 回写验收标准与数据来源标记",
+      "evidence": "043_index/README.md",
+      "name": "readme_declares_acceptance",
+      "passed": true
+    },
+    {
+      "detail": "主产物 043_index 存在",
+      "evidence": "043_index_building/outputs/043_index",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 9",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_042']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:41:00+00:00",
+  "metrics": {
+    "average_document_length": 27.833333,
+    "bm25_b": 0.75,
+    "bm25_k1": 1.5,
+    "canonical_index_sha256": "33fb8754d99274b27ef98b04c3ac08f47f7687026604e2b5941ea427c0fb325b",
+    "conservation_ok": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "043_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/043_input.json",
+        "rows": 1,
+        "sha256": "458b5057b5229c30c58ab025bfff224248e5e73863a5e20ded8cff2b51afd098"
+      },
+      {
+        "name": "upstream_042",
+        "origin": "UPSTREAM_STEP_042",
+        "path": "042_rule_correction/outputs/042_structured_v2",
+        "rows": 15,
+        "sha256": "87d55f069d752b321eec345f52b4226a3298de63dd84029c845b5b1c169aa214"
+      }
+    ],
+    "document_count": 18,
+    "idf_smoothing": "lucene",
+    "mode": "real",
+    "postings_total": 443,
+    "queries_hitting_expected": 9,
+    "rebuild_all_identical": true,
+    "sampled_query_count": 10,
+    "self_test_passed": 95,
+    "self_test_total": 95,
+    "term_count": 274,
+    "tokenizer_version": "tok-1.0-cjk-char-latin-word",
+    "upstream_042_available": true
+  },
+  "mode": "real",
+  "note": "文档集、参数、抽样查询与预期命中均来自输入材料；程序只做索引构建、BM25 打分、可复现性比对与抽样验证，不代写研究内容",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "index_building",
+  "started_at": "2026-12-27T05:40:59+00:00",
+  "step": 43
+}

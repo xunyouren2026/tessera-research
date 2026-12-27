@@ -1,0 +1,36 @@
+{
+  "branch_coverage": {
+    "all_confirmed_open": true,
+    "all_confirmed_state": "OPEN",
+    "note": "反事实分支自检：仅验证门禁 OPEN 逻辑，不是真实门禁判定",
+    "probe_mandatory_total": 8
+  },
+  "current_is_real_gate": true,
+  "gate": {
+    "blocked_actions": [
+      "进入阶段四：原始数据收集",
+      "进入阶段四：系统实现",
+      "进入阶段四：数据字典登记"
+    ],
+    "confirmed_count": 0,
+    "evaluated_at": "2026-11-15",
+    "fingerprint": "ad7c5639b3f6cc84b48bad3cf1901a6a9884a5f8e11614f54bf87f0bdcb7c6d5",
+    "mandatory_total": 8,
+    "round_no": 1,
+    "state": "BLOCKED",
+    "unconfirmed_ids": [
+      "DR-038-01",
+      "DR-038-02",
+      "DR-038-03",
+      "DR-038-04",
+      "DR-038-05",
+      "DR-038-06",
+      "DR-038-07",
+      "DR-038-08"
+    ]
+  },
+  "semantics": {
+    "BLOCKED": "存在未确认必审项，任何阶段四动作被程序化断言拦截",
+    "OPEN": "全部必审项书面确认齐全，允许进入阶段四"
+  }
+}

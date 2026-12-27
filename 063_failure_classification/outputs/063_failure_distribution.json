@@ -1,0 +1,120 @@
+{
+  "conservation": {
+    "balanced": true,
+    "by_category": {
+      "C_KNOWLEDGE": 3,
+      "C_REASONING": 3,
+      "C_TIMEOUT": 2,
+      "C_TOOL": 3
+    },
+    "classified_cases": 11,
+    "total_cases": 11
+  },
+  "distribution": {
+    "category_count": 5,
+    "classified_cases": 11,
+    "empty_category_count": 1,
+    "gini": 0.25454545454545463,
+    "herfindahl_index": 0.256198347107438,
+    "normalized_entropy": 0.8530952963576459,
+    "representative_strategy": "most_severe",
+    "shannon_entropy": 1.9808259362290785,
+    "stats": [
+      {
+        "category_id": "C_REASONING",
+        "count": 3,
+        "entropy_contribution": 0.5112188503407658,
+        "name": "推理链路错误",
+        "parent_id": "C_MODEL",
+        "proportion": 0.2727272727272727,
+        "representative_case_id": "F002",
+        "representative_rule": "most_severe"
+      },
+      {
+        "category_id": "C_KNOWLEDGE",
+        "count": 3,
+        "entropy_contribution": 0.5112188503407658,
+        "name": "知识与事实缺失",
+        "parent_id": "C_MODEL",
+        "proportion": 0.2727272727272727,
+        "representative_case_id": "F005",
+        "representative_rule": "most_severe"
+      },
+      {
+        "category_id": "C_TIMEOUT",
+        "count": 2,
+        "entropy_contribution": 0.44716938520678134,
+        "name": "超时与资源耗尽",
+        "parent_id": "C_SYSTEM",
+        "proportion": 0.18181818181818182,
+        "representative_case_id": "F007",
+        "representative_rule": "most_severe"
+      },
+      {
+        "category_id": "C_TOOL",
+        "count": 3,
+        "entropy_contribution": 0.5112188503407658,
+        "name": "工具与接口失败",
+        "parent_id": "C_SYSTEM",
+        "proportion": 0.2727272727272727,
+        "representative_case_id": "F009",
+        "representative_rule": "most_severe"
+      },
+      {
+        "category_id": "C_FORMAT",
+        "count": 0,
+        "entropy_contribution": 0.0,
+        "name": "格式与解析错误",
+        "parent_id": "C_SYSTEM",
+        "proportion": 0.0,
+        "representative_case_id": "",
+        "representative_rule": "most_severe"
+      }
+    ],
+    "top1_share": 0.2727272727272727,
+    "total_cases": 11
+  },
+  "entropy_formula": "H = -sum(p_i * log2(p_i)); HHI = sum(p_i^2); Gini 基于升序计数加权和",
+  "frozen_fingerprint": "b43bf68604bb85ec63c21de46c38b0471b5c0eec51f8453a6776fa5f0d8ccb3f",
+  "generated_at": "2026-12-27T04:27:25+00:00",
+  "multi_hit_cases": [
+    "F003"
+  ],
+  "n_cases": 11,
+  "parent_aggregation": [
+    {
+      "child_ids": [
+        "C_REASONING",
+        "C_KNOWLEDGE"
+      ],
+      "count": 6,
+      "parent_id": "C_MODEL",
+      "parent_name": "模型层大类",
+      "proportion": 0.5454545454545454
+    },
+    {
+      "child_ids": [
+        "C_TIMEOUT",
+        "C_TOOL",
+        "C_FORMAT"
+      ],
+      "count": 5,
+      "parent_id": "C_SYSTEM",
+      "parent_name": "系统层大类",
+      "proportion": 0.45454545454545453
+    }
+  ],
+  "representative_strategy": "most_severe",
+  "scheme_defined_at": "2025-01-05T00:00:00Z",
+  "slug": "failure_classification",
+  "spec_acceptance": "分类体系先定义后归类；每类有计数与代表案例",
+  "spec_duty": "失败案例分类统计",
+  "step": 63,
+  "upstream_062": {
+    "artifact": "outputs/062_failure_cases.jsonl",
+    "available": true,
+    "note": "上游产物存在，仅登记来源可用性；本步归类以必需输入为准",
+    "step": 62
+  },
+  "zero_hit_cases": []
+}

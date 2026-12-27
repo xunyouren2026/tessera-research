@@ -1,0 +1,20 @@
+========================================================================
+STEP 052 pilot_run_outputs - PILOT RUN RAW OUTPUTS
+========================================================================
+spec_acceptance : 同评估集同环境；原始输出不筛选不修饰；含运行元数据
+seed            : 20261115
+eval_set_sha256 : 1bf965a7b2bae79f9f810c8056cb27effe1707b98426d37a34b0e476e9a419b0
+env_fingerprint : d42382c9146cc2c9d17c11b6f4c65ed9196d0472610bdcf05f1af90172d7d056
+source_sha256   : 8dd17f9c440e1fd9990edc75995f533807277edefa3449712fe950fe2fab9165
+common_basis    : blocked=False (同评估集同环境，校验通过)
+------------------------------------------------------------------------
+[baseline] records=12 failures=3 counts={"error": 1, "failure": 1, "low_score": 1, "ok": 9}
+[improved] records=12 failures=3 counts={"error": 1, "failure": 1, "low_score": 1, "ok": 9}
+------------------------------------------------------------------------
+conservation[baseline] : ok=True 12 -> 12
+conservation[improved] : ok=True 12 -> 12
+no_tamper[baseline]    : ok=True checked=12
+no_tamper[improved]    : ok=True checked=12
+determinism[baseline]  : identical=True d04b1c9ca8202499855620989b112d97045bb888fb7e9a2135ae32d3cc326af7
+determinism[improved]  : identical=True de97cb25268e276efeeb85803b772693a3966e35a2dde378b9870b24a138a8dc
+========================================================================

@@ -1,0 +1,383 @@
+{
+  "combination_conservation": {
+    "actual_run_count": 5,
+    "config_set_fingerprint": "ab036f91b88828cd27f1bc7e062c47baf74eb678b2490b77c257fd809a5431f3",
+    "conservation_formula": "runs == modules + 1",
+    "duplicate_remove_one": [],
+    "expected_run_count": 5,
+    "issues": [],
+    "missing_remove_one": [],
+    "module_count": 4,
+    "ok": true,
+    "removed_counter": {
+      "M01_relevance_gate": 1,
+      "M02_context_fusion": 1,
+      "M03_lexical_bias": 1,
+      "M04_confidence_shaping": 1
+    },
+    "removed_undeclared_module": []
+  },
+  "condition_parity": {
+    "all_runs_match_main_experiment": true,
+    "compared_fields": [
+      "seed",
+      "environment_snapshot_id",
+      "evaluation_set_sha256",
+      "protocol_version",
+      "params"
+    ],
+    "ok": true,
+    "records": [
+      {
+        "compared_fields": [
+          "seed",
+          "environment_snapshot_id",
+          "evaluation_set_sha256",
+          "protocol_version",
+          "params"
+        ],
+        "comparisons": [
+          {
+            "field": "seed",
+            "main_value": "20261115",
+            "match": true,
+            "run_value": "20261115"
+          },
+          {
+            "field": "environment_snapshot_id",
+            "main_value": "ENV-057-CPU-01",
+            "match": true,
+            "run_value": "ENV-057-CPU-01"
+          },
+          {
+            "field": "evaluation_set_sha256",
+            "main_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+            "match": true,
+            "run_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328"
+          },
+          {
+            "field": "protocol_version",
+            "main_value": "PROTO-057-FROZEN-01",
+            "match": true,
+            "run_value": "PROTO-057-FROZEN-01"
+          },
+          {
+            "field": "params",
+            "main_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}",
+            "match": true,
+            "run_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}"
+          }
+        ],
+        "mismatch_fields": [],
+        "ok": true,
+        "where": "CFG_FULL"
+      },
+      {
+        "compared_fields": [
+          "seed",
+          "environment_snapshot_id",
+          "evaluation_set_sha256",
+          "protocol_version",
+          "params"
+        ],
+        "comparisons": [
+          {
+            "field": "seed",
+            "main_value": "20261115",
+            "match": true,
+            "run_value": "20261115"
+          },
+          {
+            "field": "environment_snapshot_id",
+            "main_value": "ENV-057-CPU-01",
+            "match": true,
+            "run_value": "ENV-057-CPU-01"
+          },
+          {
+            "field": "evaluation_set_sha256",
+            "main_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+            "match": true,
+            "run_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328"
+          },
+          {
+            "field": "protocol_version",
+            "main_value": "PROTO-057-FROZEN-01",
+            "match": true,
+            "run_value": "PROTO-057-FROZEN-01"
+          },
+          {
+            "field": "params",
+            "main_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}",
+            "match": true,
+            "run_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}"
+          }
+        ],
+        "mismatch_fields": [],
+        "ok": true,
+        "where": "CFG_RM_01"
+      },
+      {
+        "compared_fields": [
+          "seed",
+          "environment_snapshot_id",
+          "evaluation_set_sha256",
+          "protocol_version",
+          "params"
+        ],
+        "comparisons": [
+          {
+            "field": "seed",
+            "main_value": "20261115",
+            "match": true,
+            "run_value": "20261115"
+          },
+          {
+            "field": "environment_snapshot_id",
+            "main_value": "ENV-057-CPU-01",
+            "match": true,
+            "run_value": "ENV-057-CPU-01"
+          },
+          {
+            "field": "evaluation_set_sha256",
+            "main_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+            "match": true,
+            "run_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328"
+          },
+          {
+            "field": "protocol_version",
+            "main_value": "PROTO-057-FROZEN-01",
+            "match": true,
+            "run_value": "PROTO-057-FROZEN-01"
+          },
+          {
+            "field": "params",
+            "main_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}",
+            "match": true,
+            "run_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}"
+          }
+        ],
+        "mismatch_fields": [],
+        "ok": true,
+        "where": "CFG_RM_02"
+      },
+      {
+        "compared_fields": [
+          "seed",
+          "environment_snapshot_id",
+          "evaluation_set_sha256",
+          "protocol_version",
+          "params"
+        ],
+        "comparisons": [
+          {
+            "field": "seed",
+            "main_value": "20261115",
+            "match": true,
+            "run_value": "20261115"
+          },
+          {
+            "field": "environment_snapshot_id",
+            "main_value": "ENV-057-CPU-01",
+            "match": true,
+            "run_value": "ENV-057-CPU-01"
+          },
+          {
+            "field": "evaluation_set_sha256",
+            "main_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+            "match": true,
+            "run_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328"
+          },
+          {
+            "field": "protocol_version",
+            "main_value": "PROTO-057-FROZEN-01",
+            "match": true,
+            "run_value": "PROTO-057-FROZEN-01"
+          },
+          {
+            "field": "params",
+            "main_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}",
+            "match": true,
+            "run_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}"
+          }
+        ],
+        "mismatch_fields": [],
+        "ok": true,
+        "where": "CFG_RM_03"
+      },
+      {
+        "compared_fields": [
+          "seed",
+          "environment_snapshot_id",
+          "evaluation_set_sha256",
+          "protocol_version",
+          "params"
+        ],
+        "comparisons": [
+          {
+            "field": "seed",
+            "main_value": "20261115",
+            "match": true,
+            "run_value": "20261115"
+          },
+          {
+            "field": "environment_snapshot_id",
+            "main_value": "ENV-057-CPU-01",
+            "match": true,
+            "run_value": "ENV-057-CPU-01"
+          },
+          {
+            "field": "evaluation_set_sha256",
+            "main_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+            "match": true,
+            "run_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328"
+          },
+          {
+            "field": "protocol_version",
+            "main_value": "PROTO-057-FROZEN-01",
+            "match": true,
+            "run_value": "PROTO-057-FROZEN-01"
+          },
+          {
+            "field": "params",
+            "main_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}",
+            "match": true,
+            "run_value": "{\"feature_dim\": 4, \"score_threshold\": 0.0, \"seed_delta_scale\": 0.02, \"temperature\": 1.0}"
+          }
+        ],
+        "mismatch_fields": [],
+        "ok": true,
+        "where": "CFG_RM_04"
+      }
+    ]
+  },
+  "declaration_timing": {
+    "all_runs_strictly_after_declaration": true,
+    "declared_at_utc": "2026-11-14T09:00:00+00:00",
+    "ok": true,
+    "parsed_run_timestamps_utc": [
+      "2026-11-15T10:00:00+00:00",
+      "2026-11-15T10:05:00+00:00",
+      "2026-11-15T10:10:00+00:00",
+      "2026-11-15T10:15:00+00:00",
+      "2026-11-15T10:20:00+00:00"
+    ],
+    "run_count": 5,
+    "violations": []
+  },
+  "declaration_validation": {
+    "computed_fingerprint": "239b88c03737248be1f6dd54406debe8429a81aa93cecbf2b955b94e7047b534",
+    "frozen": true,
+    "issues": [],
+    "module_count": 4,
+    "ok": true
+  },
+  "determinism": {
+    "all_hashes_equal": true,
+    "byte_identical": true,
+    "core_sha256_list": [
+      "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f",
+      "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f"
+    ],
+    "first_core_sha256": "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f",
+    "last_core_sha256": "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f",
+    "reruns": 2,
+    "seed": 20261115
+  },
+  "environment_reference": {
+    "captured_at_utc": "2026-11-15T08:00:00Z",
+    "executor": "researchkit execution.runner E1",
+    "platform": "win32",
+    "python_version": "3.13.12",
+    "snapshot_sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9"
+  },
+  "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+  "generated_at_utc": "2026-12-27T05:44:01+00:00",
+  "hash_chain_verification": {
+    "chain_length": 75,
+    "issues": [],
+    "ok": true,
+    "row_count": 75,
+    "tail_hash": "2a201a8ffe1d71d5eeb1c65527cde13bee7cf2a48eecde7187eea0cf05089926"
+  },
+  "non_positive_contribution_count": 3,
+  "protocol_reference": {
+    "ablation_policy": "full_plus_remove_one_each_key_module",
+    "condition_parity_fields": [
+      "seed",
+      "environment_snapshot_id",
+      "evaluation_set_sha256",
+      "protocol_version",
+      "params"
+    ],
+    "failure_policy": "失败样本保留并计数；总数 = 成功 + 失败",
+    "frozen_at_utc": "2026-11-14T23:00:00Z",
+    "retry_policy": "no_retry_keep_failure",
+    "rounds": 1,
+    "sampling_policy": "full_census_no_sampling"
+  },
+  "results_sha256": "c29c029602aba2f24bff5916b98a7761173f8d1a1f9215152a09499c8becb74f",
+  "row_conservation": {
+    "actual_rows": 75,
+    "config_count_seen": 5,
+    "expected_rows": 75,
+    "input_hash_mismatches": [],
+    "issues": [],
+    "ok": true,
+    "per_config_counts": {
+      "CFG_FULL": 15,
+      "CFG_RM_01": 15,
+      "CFG_RM_02": 15,
+      "CFG_RM_03": 15,
+      "CFG_RM_04": 15
+    }
+  },
+  "statement": "声明时间/冻结指纹/组合守恒/条件一致性/确定性/哈希链均由真实计算得出；负贡献与意外提升显式列出，不作隐藏",
+  "undeclared_module_scan": [
+    {
+      "declared_count": 4,
+      "observed_count": 4,
+      "ok": true,
+      "undeclared_module_ids": [],
+      "where": "CFG_FULL"
+    },
+    {
+      "declared_count": 4,
+      "observed_count": 4,
+      "ok": true,
+      "undeclared_module_ids": [],
+      "where": "CFG_RM_01"
+    },
+    {
+      "declared_count": 4,
+      "observed_count": 4,
+      "ok": true,
+      "undeclared_module_ids": [],
+      "where": "CFG_RM_02"
+    },
+    {
+      "declared_count": 4,
+      "observed_count": 4,
+      "ok": true,
+      "undeclared_module_ids": [],
+      "where": "CFG_RM_03"
+    },
+    {
+      "declared_count": 4,
+      "observed_count": 4,
+      "ok": true,
+      "undeclared_module_ids": [],
+      "where": "CFG_RM_04"
+    }
+  ],
+  "upstream_cross_check": {
+    "evaluation_set_sha256_match": true,
+    "locally_computed_evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "main_experiment_evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "main_experiment_seed": 20261115,
+    "note": "上游缺失或不含该字段时如实记录不可用，不伪造、不作失败",
+    "reason": "upstream_cross_check_recorded",
+    "upstream_available": true,
+    "upstream_evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "upstream_step": 58
+  }
+}

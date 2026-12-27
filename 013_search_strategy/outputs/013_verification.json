@@ -1,0 +1,83 @@
+{
+  "coverage": {
+    "coverage_ratio": 1.0,
+    "distinct_count": 3,
+    "distinct_databases": [
+      "Crossref",
+      "OpenAlex",
+      "arXiv"
+    ],
+    "total": 3,
+    "unknown_count": 0,
+    "unknown_raw": [],
+    "valid_count": 3
+  },
+  "criteria_conflicts": {
+    "blocking": false,
+    "exact_count": 0,
+    "near_count": 0,
+    "pairs": [],
+    "threshold": 0.8
+  },
+  "dedupe": {
+    "fingerprints": [
+      "ce8845bc95b4b4c0"
+    ],
+    "input_count": 3,
+    "removed": [
+      {
+        "duplicate_of": "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")",
+        "fingerprint": "ce8845bc95b4b4c0",
+        "query": "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")"
+      },
+      {
+        "duplicate_of": "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")",
+        "fingerprint": "ce8845bc95b4b4c0",
+        "query": "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")"
+      }
+    ],
+    "removed_count": 2,
+    "unique": [
+      "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")"
+    ],
+    "unique_count": 1
+  },
+  "out_of_bounds": [],
+  "prisma": {
+    "conservation_ok": true,
+    "counts": {
+      "eligibility.full_text_assessed": 60,
+      "eligibility.full_text_excluded": 45,
+      "identification.databases": 3,
+      "identification.duplicates_removed": 85,
+      "identification.records_total": 282,
+      "identification.registers": 0,
+      "included.studies_included": 15,
+      "screening.records_excluded": 137,
+      "screening.records_screened": 197
+    },
+    "error_count": 0,
+    "expected": {
+      "eligibility.full_text_assessed": 60,
+      "included.studies_included": 15,
+      "screening.records_screened": 197
+    },
+    "issues": []
+  },
+  "reference_date": "2026-12-27",
+  "schema_error_count": 0,
+  "schema_issues": [],
+  "step": 13,
+  "strategy_fingerprint": "3c052acb899cea566b05260488cf38aa7246e59abdb4d4d434b71340654a0022",
+  "strategy_version": "1.0.0",
+  "time_window": {
+    "end_month": 12,
+    "end_year": 2026,
+    "granularity": "year",
+    "raw": "2024-2026",
+    "span_months": 36,
+    "start_month": 1,
+    "start_year": 2024
+  },
+  "version_fingerprint": "e453479e62083358c57d63cb0e463d9040d76af11e53d7036d0dc6ed393c4bd2"
+}

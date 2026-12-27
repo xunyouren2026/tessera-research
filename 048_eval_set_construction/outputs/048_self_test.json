@@ -1,0 +1,884 @@
+{
+  "cases": [
+    {
+      "actual": "eval_set_construction",
+      "expected": "eval_set_construction",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "048_eval_raw",
+      "expected": "048_eval_raw",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "typical",
+        "boundary",
+        "adversarial"
+      ],
+      "expected": [
+        "typical",
+        "boundary",
+        "adversarial"
+      ],
+      "name": "categories_tuple",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "schema_required_field_count",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": "hello world",
+      "expected": "hello world",
+      "name": "normalize_text_basic",
+      "passed": true
+    },
+    {
+      "actual": "alpha beta",
+      "expected": "alpha beta",
+      "name": "normalize_text_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta",
+        "42"
+      ],
+      "expected": [
+        "alpha",
+        "beta",
+        "42"
+      ],
+      "name": "tokenize_latin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "norm_fingerprint_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "norm_fingerprint_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "norm_fingerprint_distinct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "token_fingerprint_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": "cbf29ce484222325",
+      "expected": "cbf29ce484222325",
+      "name": "fnv1a_known",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "levenshtein_flaw",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "edit_sim_kitten",
+      "passed": true
+    },
+    {
+      "actual": 0.9444444444444445,
+      "expected": 0.944444,
+      "name": "jaro_martha",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 0.8133,
+      "expected": 0.8133,
+      "name": "jaro_winkler_dixon",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "token_jaccard_half",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_both_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        3,
+        3
+      ],
+      "expected": [
+        4,
+        3,
+        3
+      ],
+      "name": "apportion_equal_10",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        2,
+        1
+      ],
+      "expected": [
+        4,
+        2,
+        1
+      ],
+      "name": "apportion_7_weights",
+      "passed": true
+    },
+    {
+      "actual": [
+        8,
+        5,
+        3
+      ],
+      "expected": [
+        8,
+        5,
+        3
+      ],
+      "name": "apportion_16_weights",
+      "passed": true
+    },
+    {
+      "actual": 100,
+      "expected": 100,
+      "name": "apportion_conservation",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "name": "apportion_zero_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "name": "apportion_zero_weights",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "apportion_tie_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quota_plan_conserved",
+      "passed": true
+    },
+    {
+      "actual": [
+        8,
+        5,
+        3
+      ],
+      "expected": [
+        8,
+        5,
+        3
+      ],
+      "name": "quota_plan_apportioned",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quota_verify_conservation",
+      "passed": true
+    },
+    {
+      "actual": "typical",
+      "expected": "typical",
+      "name": "classify_typical",
+      "passed": true
+    },
+    {
+      "actual": "adversarial",
+      "expected": "adversarial",
+      "name": "classify_adv_marker",
+      "passed": true
+    },
+    {
+      "actual": "R_ADV_TEXT_TRIGGER",
+      "expected": "R_ADV_TEXT_TRIGGER",
+      "name": "classify_adv_text",
+      "passed": true
+    },
+    {
+      "actual": "R_BOUNDARY_DIFFICULTY_BAND",
+      "expected": "R_BOUNDARY_DIFFICULTY_BAND",
+      "name": "classify_boundary_band",
+      "passed": true
+    },
+    {
+      "actual": "R_BOUNDARY_OOD",
+      "expected": "R_BOUNDARY_OOD",
+      "name": "classify_boundary_ood",
+      "passed": true
+    },
+    {
+      "actual": "R_BOUNDARY_MARKER",
+      "expected": "R_BOUNDARY_MARKER",
+      "name": "classify_boundary_marker",
+      "passed": true
+    },
+    {
+      "actual": "adversarial",
+      "expected": "adversarial",
+      "name": "classify_adv_priority",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "label_rule_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "label_reason_nonempty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "adversarial",
+        "boundary",
+        "typical"
+      ],
+      "expected": [
+        "adversarial",
+        "boundary",
+        "typical"
+      ],
+      "name": "distribution_keys_complete",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "typical",
+        "category_reason": "no adversarial or boundary signal matched the declared rules",
+        "category_rule": "R_TYPICAL_DEFAULT",
+        "category_signals": [
+          "difficulty=0.2000",
+          "ood_score=0.1000",
+          "markers:none"
+        ],
+        "collected_at": "2026-01-01T00:00:00Z",
+        "difficulty": 0.2,
+        "features": [
+          0.1,
+          0.2
+        ],
+        "license": "CC0-1.0",
+        "markers": [],
+        "norm_fingerprint": "77a0ee349448f129101ee8bbba2964e4bdfa8fbabbd78fbde9728154b4f805a3",
+        "ood_score": 0.1,
+        "sample_id": "s1",
+        "sample_sha256": "04bd2bb00ebf45d9fd3578dc8e8259e8c8aa70123dd1109e18c407a9b5b807b4",
+        "source_id": "SRC-T",
+        "source_locator": "unit:s1",
+        "split": "eval",
+        "text": "spectral calibration drift",
+        "token_fingerprint": "4d062de31dc04027c8b6226937f0371fd58d99ab8706983dddc30c60a9f14f9b"
+      },
+      "expected": {
+        "category": "typical",
+        "category_reason": "no adversarial or boundary signal matched the declared rules",
+        "category_rule": "R_TYPICAL_DEFAULT",
+        "category_signals": [
+          "difficulty=0.2000",
+          "ood_score=0.1000",
+          "markers:none"
+        ],
+        "collected_at": "2026-01-01T00:00:00Z",
+        "difficulty": 0.2,
+        "features": [
+          0.1,
+          0.2
+        ],
+        "license": "CC0-1.0",
+        "markers": [],
+        "norm_fingerprint": "77a0ee349448f129101ee8bbba2964e4bdfa8fbabbd78fbde9728154b4f805a3",
+        "ood_score": 0.1,
+        "sample_id": "s1",
+        "sample_sha256": "04bd2bb00ebf45d9fd3578dc8e8259e8c8aa70123dd1109e18c407a9b5b807b4",
+        "source_id": "SRC-T",
+        "source_locator": "unit:s1",
+        "split": "eval",
+        "text": "spectral calibration drift",
+        "token_fingerprint": "4d062de31dc04027c8b6226937f0371fd58d99ab8706983dddc30c60a9f14f9b"
+      },
+      "name": "sample_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "typical",
+        "reason": "no adversarial or boundary signal matched the declared rules",
+        "rule": "R_TYPICAL_DEFAULT",
+        "signals": [
+          "difficulty=0.2000",
+          "ood_score=0.1000",
+          "markers:none"
+        ]
+      },
+      "expected": {
+        "category": "typical",
+        "reason": "no adversarial or boundary signal matched the declared rules",
+        "rule": "R_TYPICAL_DEFAULT",
+        "signals": [
+          "difficulty=0.2000",
+          "ood_score=0.1000",
+          "markers:none"
+        ]
+      },
+      "name": "category_label_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "apportioned": {
+          "adversarial": 3,
+          "boundary": 5,
+          "typical": 8
+        },
+        "conserved": true,
+        "declared": {
+          "adversarial": 3,
+          "boundary": 5,
+          "typical": 8
+        },
+        "total_size": 16,
+        "weights": {
+          "adversarial": 2,
+          "boundary": 3,
+          "typical": 5
+        }
+      },
+      "expected": {
+        "apportioned": {
+          "adversarial": 3,
+          "boundary": 5,
+          "typical": 8
+        },
+        "conserved": true,
+        "declared": {
+          "adversarial": 3,
+          "boundary": 5,
+          "typical": 8
+        },
+        "total_size": 16,
+        "weights": {
+          "adversarial": 2,
+          "boundary": 3,
+          "typical": 5
+        }
+      },
+      "name": "quota_plan_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "edit_hit": true,
+        "edit_similarity": 1.0,
+        "exact_fingerprint_equal": true,
+        "is_leak": true,
+        "jaro_winkler": 1.0,
+        "jw_hit": true,
+        "token_fingerprint_equal": true,
+        "token_hit": true,
+        "token_jaccard": 1.0
+      },
+      "expected": {
+        "edit_hit": true,
+        "edit_similarity": 1.0,
+        "exact_fingerprint_equal": true,
+        "is_leak": true,
+        "jaro_winkler": 1.0,
+        "jw_hit": true,
+        "token_fingerprint_equal": true,
+        "token_hit": true,
+        "token_jaccard": 1.0
+      },
+      "name": "leakage_match_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "action": "blocked",
+        "hit_metrics": [
+          "norm_fingerprint",
+          "edit_similarity",
+          "jaro_winkler",
+          "token_fingerprint"
+        ],
+        "match": {
+          "edit_hit": true,
+          "edit_similarity": 1.0,
+          "exact_fingerprint_equal": true,
+          "is_leak": true,
+          "jaro_winkler": 1.0,
+          "jw_hit": true,
+          "token_fingerprint_equal": true,
+          "token_hit": true,
+          "token_jaccard": 1.0
+        },
+        "matched_text": "",
+        "matched_training_id": "",
+        "sample_id": "x",
+        "source_id": ""
+      },
+      "expected": {
+        "action": "blocked",
+        "hit_metrics": [
+          "norm_fingerprint",
+          "edit_similarity",
+          "jaro_winkler",
+          "token_fingerprint"
+        ],
+        "match": {
+          "edit_hit": true,
+          "edit_similarity": 1.0,
+          "exact_fingerprint_equal": true,
+          "is_leak": true,
+          "jaro_winkler": 1.0,
+          "jw_hit": true,
+          "token_fingerprint_equal": true,
+          "token_hit": true,
+          "token_jaccard": 1.0
+        },
+        "matched_text": "",
+        "matched_training_id": "",
+        "sample_id": "x",
+        "source_id": ""
+      },
+      "name": "leakage_record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "apportioned_quotas": {},
+        "canonical_byte_length": 0,
+        "canonical_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "declared_quotas": {},
+        "input_sources": [],
+        "layer_sizes": {},
+        "parameters": {
+          "seed": 1
+        },
+        "rebuild_first_sha256": "",
+        "rebuild_identical": true,
+        "rebuild_second_sha256": "",
+        "sampling_log": [],
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "expected": {
+        "apportioned_quotas": {},
+        "canonical_byte_length": 0,
+        "canonical_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "declared_quotas": {},
+        "input_sources": [],
+        "layer_sizes": {},
+        "parameters": {
+          "seed": 1
+        },
+        "rebuild_first_sha256": "",
+        "rebuild_identical": true,
+        "rebuild_second_sha256": "",
+        "sampling_log": [],
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "name": "build_record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_complete_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "schema_complete_missing_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leak_exact_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leak_exact_is_leak",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leak_edit_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leak_edit_is_leak",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leak_reorder_token_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leak_reorder_is_leak",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "no_leak_different",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "no_leak_low_jaccard",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dedup_kept_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_removed_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "training_index_size",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "screen_clean_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "screen_blocked_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "screen_blocked_action",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "zero_leakage_of_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "zero_leakage_raises_on_hit",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "intersection_size_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rebuild_bytes_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rebuild_hash_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reproduce_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reproduce_byte_length_positive",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "build_total_size",
+      "passed": true
+    },
+    {
+      "actual": [
+        8,
+        5,
+        3
+      ],
+      "expected": [
+        8,
+        5,
+        3
+      ],
+      "name": "built_counts_match_quota",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "built_three_categories_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "canonical_bytes_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "canonical_sha_hex64",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "different_seed_changes_selection",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "jsonl_line_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jsonl_each_parses",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_has_category_column",
+      "passed": true
+    },
+    {
+      "actual": "819e16ad9624a0b5417e4b191aa7cca62a1fa2020ac7b40897fb288ac7183919",
+      "expected": "819e16ad9624a0b5417e4b191aa7cca62a1fa2020ac7b40897fb288ac7183919",
+      "name": "eval_json_canonical_matches",
+      "passed": true
+    },
+    {
+      "actual": "819e16ad9624a0b5417e4b191aa7cca62a1fa2020ac7b40897fb288ac7183919",
+      "expected": "819e16ad9624a0b5417e4b191aa7cca62a1fa2020ac7b40897fb288ac7183919",
+      "name": "eval_json_readback_hash",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "dir_payload_file_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_written_includes_index",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "index_file_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_sha256_matches_bytes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_all_hex64",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_error_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quota_error_raises_on_empty",
+      "passed": true
+    }
+  ],
+  "passed": 98,
+  "total": 98
+}

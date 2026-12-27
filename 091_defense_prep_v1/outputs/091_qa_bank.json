@@ -1,0 +1,735 @@
+{
+  "answer_kind_counts": {
+    "admit_unknown": 3,
+    "evidence_based": 5
+  },
+  "counts": {
+    "covered_weakness_total": 6,
+    "manuscript_point_total": 3,
+    "method_point_total": 3,
+    "plan_total": 3,
+    "question_total": 8,
+    "uncovered_weakness_total": 0,
+    "weakness_total": 6
+  },
+  "coverage_matrix": [
+    {
+      "covered": true,
+      "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+      "evidence_refs": [
+        "EV-01"
+      ],
+      "question_ids": [
+        "Q-01",
+        "Q-07"
+      ],
+      "question_total": 2,
+      "sections": [
+        "3.1"
+      ],
+      "severity": "critical",
+      "severity_label": "严重",
+      "top_question_id": "Q-01",
+      "weakness_id": "W-01",
+      "weakness_type": "uncalculated",
+      "weakness_type_label": "未复算"
+    },
+    {
+      "covered": true,
+      "description": "合成弱点：稿件两处的表述方向相反。",
+      "evidence_refs": [
+        "EV-02"
+      ],
+      "question_ids": [
+        "Q-02"
+      ],
+      "question_total": 1,
+      "sections": [
+        "3.1"
+      ],
+      "severity": "high",
+      "severity_label": "高",
+      "top_question_id": "Q-02",
+      "weakness_id": "W-02",
+      "weakness_type": "contradiction",
+      "weakness_type_label": "矛盾"
+    },
+    {
+      "covered": true,
+      "description": "合成弱点：一项检验未给出方向性读数。",
+      "evidence_refs": [
+        "EV-03"
+      ],
+      "question_ids": [
+        "Q-03"
+      ],
+      "question_total": 1,
+      "sections": [
+        "4.2"
+      ],
+      "severity": "high",
+      "severity_label": "高",
+      "top_question_id": "Q-03",
+      "weakness_id": "W-03",
+      "weakness_type": "negative",
+      "weakness_type_label": "阴性结果"
+    },
+    {
+      "covered": true,
+      "description": "合成弱点：缺少对照臂，比较缺少参照。",
+      "evidence_refs": [
+        "EV-04"
+      ],
+      "question_ids": [
+        "Q-04",
+        "Q-08"
+      ],
+      "question_total": 2,
+      "sections": [
+        "4.2"
+      ],
+      "severity": "critical",
+      "severity_label": "严重",
+      "top_question_id": "Q-04",
+      "weakness_id": "W-04",
+      "weakness_type": "missing_baseline",
+      "weakness_type_label": "缺基线"
+    },
+    {
+      "covered": true,
+      "description": "合成弱点：子集上的样本规模受限。",
+      "evidence_refs": [
+        "EV-05"
+      ],
+      "question_ids": [
+        "Q-05"
+      ],
+      "question_total": 1,
+      "sections": [
+        "4.3"
+      ],
+      "severity": "medium",
+      "severity_label": "中",
+      "top_question_id": "Q-05",
+      "weakness_id": "W-05",
+      "weakness_type": "insufficient_sample",
+      "weakness_type_label": "样本不足"
+    },
+    {
+      "covered": true,
+      "description": "合成弱点：结论表述范围宽于材料覆盖范围。",
+      "evidence_refs": [
+        "EV-06"
+      ],
+      "question_ids": [
+        "Q-06"
+      ],
+      "question_total": 1,
+      "sections": [
+        "4.3"
+      ],
+      "severity": "low",
+      "severity_label": "低",
+      "top_question_id": "Q-06",
+      "weakness_id": "W-06",
+      "weakness_type": "overgeneralization",
+      "weakness_type_label": "过度推广"
+    }
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "defense_round": "synthetic-round-1",
+  "disclaimers": [
+    "本程序只核验「每个弱点是否被问到」与「承认不知道时预案是否成文」；回答本身的质量由答辩人本人评估，程序不代答、不代写结论。",
+    "程序不代写研究结论，也不代替答辩人作答。",
+    "覆盖完整只代表每个弱点都被提问覆盖，不代表回答质量已达标。",
+    "上游 082 / 077 不可用时如实标注，不以任何方式推断其内容。",
+    "自检产物携带 SYNTHETIC 声明，不是科研证据。"
+  ],
+  "fallback_plans": [
+    {
+      "alternative_evidence": "合成替代证据：以附录中的留一法结果作为替代。",
+      "complete": true,
+      "limitation": "合成受限因素：该复算受限于当前可得的记录范围。",
+      "missing_parts": [],
+      "planned_action": "合成计划补做：答辩后按既定脚本重跑该复算。",
+      "question_id": "Q-01",
+      "weakness_ids": [
+        "W-01"
+      ]
+    },
+    {
+      "alternative_evidence": "合成替代证据：以区间的完整覆盖作为替代陈述。",
+      "complete": true,
+      "limitation": "合成受限因素：该读数受限于当前的数据留存口径。",
+      "missing_parts": [],
+      "planned_action": "合成计划补做：补跑该检验并把区间写入修订稿。",
+      "question_id": "Q-03",
+      "weakness_ids": [
+        "W-03"
+      ]
+    },
+    {
+      "alternative_evidence": "合成替代证据：以已覆盖层级的结果作为替代陈述。",
+      "complete": true,
+      "limitation": "合成受限因素：外推边界受限于已覆盖的层级。",
+      "missing_parts": [],
+      "planned_action": "合成计划补做：在修订稿中逐条改写表述范围。",
+      "question_id": "Q-06",
+      "weakness_ids": [
+        "W-06"
+      ]
+    }
+  ],
+  "fingerprint": "3dc7c21741fdda5c188313838bdda2286b7e29d4171a86d1ecdcdb1e0ab5fb19",
+  "gaps": {
+    "dangling_method_refs": [],
+    "dangling_weakness_refs": [],
+    "duplicate_questions": [],
+    "empty_answer_questions": [],
+    "gap_total": 0,
+    "missing_mandatory_types": [],
+    "missing_plan_questions": [],
+    "near_duplicate_pairs": [],
+    "orphan_questions": [],
+    "uncovered_weaknesses": [],
+    "unknown_section_weaknesses": [],
+    "unknown_type_weaknesses": [],
+    "unspecified_severity_weaknesses": []
+  },
+  "generated_at": "2026-12-27T04:27:30+00:00",
+  "human_review_tag": "HUMAN-REVIEW-REQUIRED: ANSWER QUALITY IS ASSESSED BY THE CANDIDATE",
+  "manuscript_points": [
+    {
+      "kind": "design",
+      "kind_label": "设计",
+      "point_id": "MP-01",
+      "section": "3.1",
+      "statement": "合成稿件要点：设计层面的陈述点，仅用于结构校验。"
+    },
+    {
+      "kind": "analysis",
+      "kind_label": "分析",
+      "point_id": "MP-02",
+      "section": "4.2",
+      "statement": "合成稿件要点：分析层面的陈述点，仅用于结构校验。"
+    },
+    {
+      "kind": "result",
+      "kind_label": "结果",
+      "point_id": "MP-03",
+      "section": "4.3",
+      "statement": "合成稿件要点：结果层面的陈述点，仅用于结构校验。"
+    }
+  ],
+  "manuscript_ref": "SYN-DRAFT-0001",
+  "method_points": [
+    {
+      "point_id": "M-01",
+      "sections": [
+        "3.1"
+      ],
+      "statement": "合成方法学要点：口径一，仅用于结构校验。",
+      "topic": "synthetic-topic-a"
+    },
+    {
+      "point_id": "M-02",
+      "sections": [
+        "4.2"
+      ],
+      "statement": "合成方法学要点：口径二，仅用于结构校验。",
+      "topic": "synthetic-topic-b"
+    },
+    {
+      "point_id": "M-03",
+      "sections": [
+        "4.3"
+      ],
+      "statement": "合成方法学要点：口径三，仅用于结构校验。",
+      "topic": "synthetic-topic-c"
+    }
+  ],
+  "mode": "selftest",
+  "plan_complete_ratio": 1.0,
+  "prepared_by": "synthetic-preparer",
+  "priority_order": [
+    "Q-01",
+    "Q-04",
+    "Q-07",
+    "Q-08",
+    "Q-02",
+    "Q-03",
+    "Q-05",
+    "Q-06"
+  ],
+  "questions": [
+    {
+      "answer_kind": "admit_unknown",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "承认不知道",
+      "answer_points": [
+        "合成回答要点：复算流程已在附录模板中固定。"
+      ],
+      "fallback_plan": {
+        "alternative_evidence": "合成替代证据：以附录中的留一法结果作为替代。",
+        "limitation": "合成受限因素：该复算受限于当前可得的记录范围。",
+        "planned_action": "合成计划补做：答辩后按既定脚本重跑该复算。"
+      },
+      "method_point_ids": [
+        "M-01"
+      ],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 1,
+      "question_id": "Q-01",
+      "score": 48,
+      "text": "合成问题：关于关键中间量复算步骤如何补做的追问。",
+      "weakness_ids": [
+        "W-01"
+      ]
+    },
+    {
+      "answer_kind": "evidence_based",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "有据可答",
+      "answer_points": [
+        "合成回答要点：两处讨论的是不同阶段的量。"
+      ],
+      "fallback_plan": {},
+      "method_point_ids": [],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 5,
+      "question_id": "Q-02",
+      "score": 35,
+      "text": "合成问题：关于稿件两处表述方向相反如何解释的追问。",
+      "weakness_ids": [
+        "W-02"
+      ]
+    },
+    {
+      "answer_kind": "admit_unknown",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "承认不知道",
+      "answer_points": [
+        "合成回答要点：该检验的方向性读数尚未在稿件中登记。"
+      ],
+      "fallback_plan": {
+        "alternative_evidence": "合成替代证据：以区间的完整覆盖作为替代陈述。",
+        "limitation": "合成受限因素：该读数受限于当前的数据留存口径。",
+        "planned_action": "合成计划补做：补跑该检验并把区间写入修订稿。"
+      },
+      "method_point_ids": [],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 6,
+      "question_id": "Q-03",
+      "score": 35,
+      "text": "合成问题：关于未给出方向性读数的那项检验如何解释的追问。",
+      "weakness_ids": [
+        "W-03"
+      ]
+    },
+    {
+      "answer_kind": "evidence_based",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "有据可答",
+      "answer_points": [
+        "合成回答要点：比较以同期基线读数作为参照。"
+      ],
+      "fallback_plan": {},
+      "method_point_ids": [
+        "M-02"
+      ],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 2,
+      "question_id": "Q-04",
+      "score": 48,
+      "text": "合成问题：关于缺少对照臂时比较如何成立的追问。",
+      "weakness_ids": [
+        "W-04"
+      ]
+    },
+    {
+      "answer_kind": "evidence_based",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "有据可答",
+      "answer_points": [
+        "合成回答要点：受限范围已在稿件中写明。"
+      ],
+      "fallback_plan": {},
+      "method_point_ids": [],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 7,
+      "question_id": "Q-05",
+      "score": 25,
+      "text": "合成问题：关于子集样本规模受限如何处理的追问。",
+      "weakness_ids": [
+        "W-05"
+      ]
+    },
+    {
+      "answer_kind": "admit_unknown",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "承认不知道",
+      "answer_points": [
+        "合成回答要点：外推边界尚未写成统一口径。"
+      ],
+      "fallback_plan": {
+        "alternative_evidence": "合成替代证据：以已覆盖层级的结果作为替代陈述。",
+        "limitation": "合成受限因素：外推边界受限于已覆盖的层级。",
+        "planned_action": "合成计划补做：在修订稿中逐条改写表述范围。"
+      },
+      "method_point_ids": [],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 8,
+      "question_id": "Q-06",
+      "score": 15,
+      "text": "合成问题：关于结论表述范围如何收窄的追问。",
+      "weakness_ids": [
+        "W-06"
+      ]
+    },
+    {
+      "answer_kind": "evidence_based",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "有据可答",
+      "answer_points": [
+        "合成回答要点：复算脚本与主分析共用同一份配置。"
+      ],
+      "fallback_plan": {},
+      "method_point_ids": [
+        "M-01"
+      ],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 3,
+      "question_id": "Q-07",
+      "score": 48,
+      "text": "合成问题：复算步骤补做后结论是否仍然成立的追问。",
+      "weakness_ids": [
+        "W-01"
+      ]
+    },
+    {
+      "answer_kind": "evidence_based",
+      "answer_kind_explicit": true,
+      "answer_kind_label": "有据可答",
+      "answer_points": [
+        "合成回答要点：口径以同期基线读数重新界定。"
+      ],
+      "fallback_plan": {},
+      "method_point_ids": [
+        "M-02"
+      ],
+      "plan_complete": true,
+      "plan_missing_parts": [],
+      "priority_rank": 4,
+      "question_id": "Q-08",
+      "score": 48,
+      "text": "合成问题：缺少对照臂后如何重新界定比较口径的追问。",
+      "weakness_ids": [
+        "W-04"
+      ]
+    }
+  ],
+  "severity_distribution": [
+    {
+      "question_total": 4,
+      "severity": "critical",
+      "severity_label": "严重",
+      "weakness_total": 2,
+      "weight": 4
+    },
+    {
+      "question_total": 2,
+      "severity": "high",
+      "severity_label": "高",
+      "weakness_total": 2,
+      "weight": 3
+    },
+    {
+      "question_total": 1,
+      "severity": "medium",
+      "severity_label": "中",
+      "weakness_total": 1,
+      "weight": 2
+    },
+    {
+      "question_total": 1,
+      "severity": "low",
+      "severity_label": "低",
+      "weakness_total": 1,
+      "weight": 1
+    }
+  ],
+  "signoff": {
+    "note": "等待答辩人本人复核后签署。",
+    "signed_at": "",
+    "signed_by": "",
+    "status": "pending"
+  },
+  "slug": "defense_prep_v1",
+  "spec_acceptance": "每个弱点（未复算/矛盾/阴性/缺基线）至少一题；答不知道的预案成文",
+  "spec_duty": "准备可能被问的问题及回答要点",
+  "spec_inputs": "082 全文 + 局限性",
+  "spec_outputs": "预期问题库 + 回答要点",
+  "step": 91,
+  "type_denominators": [
+    {
+      "coverage_ratio": 1.0,
+      "covered_total": 1,
+      "denominator": 1,
+      "mandatory": true,
+      "question_total": 2,
+      "uncovered_ids": [],
+      "uncovered_total": 0,
+      "weakness_type": "uncalculated",
+      "weakness_type_label": "未复算",
+      "weight": 3
+    },
+    {
+      "coverage_ratio": 1.0,
+      "covered_total": 1,
+      "denominator": 1,
+      "mandatory": true,
+      "question_total": 1,
+      "uncovered_ids": [],
+      "uncovered_total": 0,
+      "weakness_type": "contradiction",
+      "weakness_type_label": "矛盾",
+      "weight": 2
+    },
+    {
+      "coverage_ratio": 1.0,
+      "covered_total": 1,
+      "denominator": 1,
+      "mandatory": true,
+      "question_total": 1,
+      "uncovered_ids": [],
+      "uncovered_total": 0,
+      "weakness_type": "negative",
+      "weakness_type_label": "阴性结果",
+      "weight": 2
+    },
+    {
+      "coverage_ratio": 1.0,
+      "covered_total": 1,
+      "denominator": 1,
+      "mandatory": true,
+      "question_total": 2,
+      "uncovered_ids": [],
+      "uncovered_total": 0,
+      "weakness_type": "missing_baseline",
+      "weakness_type_label": "缺基线",
+      "weight": 3
+    },
+    {
+      "coverage_ratio": 1.0,
+      "covered_total": 1,
+      "denominator": 1,
+      "mandatory": false,
+      "question_total": 1,
+      "uncovered_ids": [],
+      "uncovered_total": 0,
+      "weakness_type": "insufficient_sample",
+      "weakness_type_label": "样本不足",
+      "weight": 2
+    },
+    {
+      "coverage_ratio": 1.0,
+      "covered_total": 1,
+      "denominator": 1,
+      "mandatory": false,
+      "question_total": 1,
+      "uncovered_ids": [],
+      "uncovered_total": 0,
+      "weakness_type": "overgeneralization",
+      "weakness_type_label": "过度推广",
+      "weight": 2
+    }
+  ],
+  "upstream": {
+    "cross_check": {
+      "counts_compared": true,
+      "detail": "已按上游局限性条目数与本步弱点数逐项对照",
+      "draft_available": true,
+      "draft_page_total": 3,
+      "limitations_available": true,
+      "limitations_category_total": 9,
+      "limitations_entry_total": 14,
+      "plan_total": 3,
+      "verifiable": true,
+      "weakness_le_limitations": true,
+      "weakness_total": 6
+    },
+    "upstream_077": {
+      "artifact": "077_limitations.md",
+      "available": true,
+      "byte_length": 14939,
+      "categories": [
+        "口径与覆盖总览",
+        "样本局限",
+        "范围局限",
+        "主观性局限",
+        "版本依赖局限",
+        "证据绑定表",
+        "审稿人必问项自答",
+        "研究 flag 归并情况",
+        "复核与数据血缘"
+      ],
+      "category_total": 9,
+      "detail": "解析出 9 个类别小节、14 条局限条目",
+      "entry_ids": [
+        "SL1",
+        "SL2",
+        "SL3",
+        "SL4",
+        "SL5",
+        "SL6",
+        "SL7",
+        "SL8",
+        "SQ1",
+        "SQ2",
+        "SQ3",
+        "SQ4",
+        "SQ5",
+        "SQ6"
+      ],
+      "entry_total": 14,
+      "label": "077 局限性章节",
+      "path": "077_limitations_section/outputs/077_limitations.md",
+      "reason": "",
+      "sha256": "e308b88c569b59df06384a6272eccddd74932eed194148052c668a8c35a77ad5",
+      "size_bytes": 14939,
+      "step": 77
+    },
+    "upstream_082": {
+      "artifact": "082_draft_v1.pdf",
+      "available": true,
+      "byte_length": 7270,
+      "detail": "按 /Type /Page 计得 3 个页面对象",
+      "label": "082 全文初稿",
+      "page_total": 3,
+      "path": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+      "reason": "",
+      "sha256": "4cbc72dd86a690edc9279a1343b0037db1c311cf11ebd18729e08e56c3474a4b",
+      "size_bytes": 7270,
+      "step": 82
+    }
+  },
+  "upstream_tag": "UPSTREAM-AVAILABILITY-RECORDED: MISSING UPSTREAM IS REPORTED AS UNAVAILABLE, NEVER SUBSTITUTED",
+  "weaknesses": [
+    {
+      "description": "合成弱点：关键中间量的复算步骤未在稿件中给出。",
+      "evidence_refs": [
+        "EV-01"
+      ],
+      "raw_type": "未复算",
+      "sections": [
+        "3.1"
+      ],
+      "severity": "critical",
+      "severity_label": "严重",
+      "severity_recognized": true,
+      "severity_weight": 4,
+      "type_recognized": true,
+      "weakness_id": "W-01",
+      "weakness_type": "uncalculated",
+      "weakness_type_label": "未复算"
+    },
+    {
+      "description": "合成弱点：稿件两处的表述方向相反。",
+      "evidence_refs": [
+        "EV-02"
+      ],
+      "raw_type": "矛盾",
+      "sections": [
+        "3.1"
+      ],
+      "severity": "high",
+      "severity_label": "高",
+      "severity_recognized": true,
+      "severity_weight": 3,
+      "type_recognized": true,
+      "weakness_id": "W-02",
+      "weakness_type": "contradiction",
+      "weakness_type_label": "矛盾"
+    },
+    {
+      "description": "合成弱点：一项检验未给出方向性读数。",
+      "evidence_refs": [
+        "EV-03"
+      ],
+      "raw_type": "阴性结果",
+      "sections": [
+        "4.2"
+      ],
+      "severity": "high",
+      "severity_label": "高",
+      "severity_recognized": true,
+      "severity_weight": 3,
+      "type_recognized": true,
+      "weakness_id": "W-03",
+      "weakness_type": "negative",
+      "weakness_type_label": "阴性结果"
+    },
+    {
+      "description": "合成弱点：缺少对照臂，比较缺少参照。",
+      "evidence_refs": [
+        "EV-04"
+      ],
+      "raw_type": "缺基线",
+      "sections": [
+        "4.2"
+      ],
+      "severity": "critical",
+      "severity_label": "严重",
+      "severity_recognized": true,
+      "severity_weight": 4,
+      "type_recognized": true,
+      "weakness_id": "W-04",
+      "weakness_type": "missing_baseline",
+      "weakness_type_label": "缺基线"
+    },
+    {
+      "description": "合成弱点：子集上的样本规模受限。",
+      "evidence_refs": [
+        "EV-05"
+      ],
+      "raw_type": "样本不足",
+      "sections": [
+        "4.3"
+      ],
+      "severity": "medium",
+      "severity_label": "中",
+      "severity_recognized": true,
+      "severity_weight": 2,
+      "type_recognized": true,
+      "weakness_id": "W-05",
+      "weakness_type": "insufficient_sample",
+      "weakness_type_label": "样本不足"
+    },
+    {
+      "description": "合成弱点：结论表述范围宽于材料覆盖范围。",
+      "evidence_refs": [
+        "EV-06"
+      ],
+      "raw_type": "过度推广",
+      "sections": [
+        "4.3"
+      ],
+      "severity": "low",
+      "severity_label": "低",
+      "severity_recognized": true,
+      "severity_weight": 1,
+      "type_recognized": true,
+      "weakness_id": "W-06",
+      "weakness_type": "overgeneralization",
+      "weakness_type_label": "过度推广"
+    }
+  ],
+  "weighted_coverage_index": 1.0
+}

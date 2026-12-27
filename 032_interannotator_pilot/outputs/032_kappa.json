@@ -1,0 +1,727 @@
+{
+  "cohen": {
+    "auxiliary": {
+      "bootstrap_replications": 2000,
+      "bootstrap_seed": 20293403,
+      "bootstrap_skipped": 0,
+      "bootstrap_valid": 2000,
+      "col_props": [
+        0.3333333333333333,
+        0.25,
+        0.2777777777777778,
+        0.1388888888888889
+      ],
+      "col_sums": [
+        12,
+        9,
+        10,
+        5
+      ],
+      "dropped_pairs": [
+        "F037"
+      ],
+      "mcnemar": null,
+      "off_diagonal": 10,
+      "row_props": [
+        0.3055555555555556,
+        0.2777777777777778,
+        0.25,
+        0.16666666666666666
+      ],
+      "row_sums": [
+        11,
+        10,
+        9,
+        6
+      ]
+    },
+    "bootstrap_high": 0.8125000000000001,
+    "bootstrap_low": 0.39748533696951593,
+    "method": "cohen",
+    "n_categories": 4,
+    "n_items": 36,
+    "n_raters": 2,
+    "notes": "po/pe 与行列边际均来自输入标注矩阵；SE 为 delta-method 大样本近似",
+    "pe": 0.2638888888888889,
+    "po": 0.7222222222222222,
+    "se": 0.10295275294526623,
+    "value": 0.6226415094339622,
+    "wald_high": 0.8244251973159334,
+    "wald_low": 0.42085782155199103,
+    "z_critical": 1.959963984540048
+  },
+  "confusion": {
+    "categories": [
+      "cohesive_failure",
+      "interfacial_failure",
+      "mixed_failure",
+      "substrate_failure"
+    ],
+    "cells": [
+      [
+        8,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        7,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        6,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        5
+      ]
+    ],
+    "rater_a": "role_a",
+    "rater_b": "role_b"
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "decision": {
+    "comparison": "0.622642 vs 0.700000",
+    "low_agreement_labels": [
+      "cohesive_failure",
+      "interfacial_failure",
+      "mixed_failure"
+    ],
+    "met_target": false,
+    "primary_statistic": "cohen",
+    "revision_required": true
+  },
+  "fleiss": null,
+  "generated_at": "2026-12-27T04:37:21+00:00",
+  "human_review": {
+    "program_role": "compute_statistics_and_validate_plan_structure",
+    "requires_human": true,
+    "signoff_state": "pending_human_confirmation",
+    "statement": "程序不批准修订计划、不替人评审；达标结论仅供人工复核"
+  },
+  "input": {
+    "categories": [
+      "cohesive_failure",
+      "interfacial_failure",
+      "mixed_failure",
+      "substrate_failure"
+    ],
+    "category_values": {
+      "cohesive_failure": 0.0,
+      "interfacial_failure": 1.0,
+      "mixed_failure": 2.0,
+      "substrate_failure": 3.0
+    },
+    "items": [
+      {
+        "item_id": "F001",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F002",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F003",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F004",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F005",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F006",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F007",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F008",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F009",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F010",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F011",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F012",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F013",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F014",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F015",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F016",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F017",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F018",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F019",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F020",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F021",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F022",
+        "labels": {
+          "role_a": "substrate_failure",
+          "role_b": "substrate_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F023",
+        "labels": {
+          "role_a": "substrate_failure",
+          "role_b": "substrate_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F024",
+        "labels": {
+          "role_a": "substrate_failure",
+          "role_b": "substrate_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F025",
+        "labels": {
+          "role_a": "substrate_failure",
+          "role_b": "substrate_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F026",
+        "labels": {
+          "role_a": "substrate_failure",
+          "role_b": "substrate_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F027",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F028",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F029",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F030",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F031",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F032",
+        "labels": {
+          "role_a": "mixed_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F033",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "mixed_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F034",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": "interfacial_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F035",
+        "labels": {
+          "role_a": "interfacial_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F036",
+        "labels": {
+          "role_a": "substrate_failure",
+          "role_b": "cohesive_failure"
+        },
+        "source": "input"
+      },
+      {
+        "item_id": "F037",
+        "labels": {
+          "role_a": "cohesive_failure",
+          "role_b": null
+        },
+        "source": "input"
+      }
+    ],
+    "manual_reference": "031_annotation_protocol_v1/outputs/031_annotation_v1.md",
+    "missing_policy": "explicit",
+    "n_categories": 4,
+    "n_items": 37,
+    "n_missing": 1,
+    "n_raters": 2,
+    "pilot_id": "PILOT-032-DRYRUN-20261118",
+    "raters": [
+      "role_a",
+      "role_b"
+    ]
+  },
+  "krippendorff": {
+    "auxiliary": {
+      "coincidence": [
+        [
+          16.0,
+          2.0,
+          4.0,
+          1.0
+        ],
+        [
+          2.0,
+          14.0,
+          3.0,
+          0.0
+        ],
+        [
+          4.0,
+          3.0,
+          12.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          10.0
+        ]
+      ],
+      "de": 0.7456964006259781,
+      "do": 0.2777777777777778,
+      "metric": "nominal",
+      "n": 72.0,
+      "n_c": [
+        23.0,
+        19.0,
+        19.0,
+        11.0
+      ],
+      "units_excluded": [
+        "F037"
+      ]
+    },
+    "bootstrap_high": 0.0,
+    "bootstrap_low": 0.0,
+    "method": "krippendorff_nominal",
+    "n_categories": 4,
+    "n_items": 36,
+    "n_raters": 2,
+    "notes": "重合矩阵 + 名义/序数/区间距离；单元内标注数可不等（显式缺失）",
+    "pe": 0.7456964006259781,
+    "po": 0.2777777777777778,
+    "se": 0.0,
+    "value": 0.6274921301154249,
+    "wald_high": 0.0,
+    "wald_low": 0.0,
+    "z_critical": 0.0
+  },
+  "mode": "real",
+  "per_label": [
+    {
+      "binary_matrix": [
+        [
+          8,
+          3
+        ],
+        [
+          4,
+          21
+        ]
+      ],
+      "label": "cohesive_failure",
+      "support": 23,
+      "value": 0.5531914893617023
+    },
+    {
+      "binary_matrix": [
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          24
+        ]
+      ],
+      "label": "interfacial_failure",
+      "support": 19,
+      "value": 0.6428571428571429
+    },
+    {
+      "binary_matrix": [
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          23
+        ]
+      ],
+      "label": "mixed_failure",
+      "support": 19,
+      "value": 0.5
+    },
+    {
+      "binary_matrix": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "label": "substrate_failure",
+      "support": 11,
+      "value": 0.8928571428571428
+    }
+  ],
+  "percent_agreement": 0.7222222222222222,
+  "revision_plan": {
+    "actions": [
+      {
+        "action_id": "R1",
+        "created_at": "2026-11-18",
+        "evidence_item_ids": [
+          "F027",
+          "F029",
+          "F034",
+          "F036"
+        ],
+        "issue": "内聚失效与混合失效、界面失效在 40%-60% 残胶面积临界带判定不一致（演练单元 F027/F029 内聚 vs 混合，F034 内聚 vs 界面，F036 基材 vs 内聚），逐标签 kappa≈0.5532 低于 0.7",
+        "owner": "研究者自审（research_agent 代执行；真人标注负责人待指派）",
+        "proposed_rule": "在 033 annotation_protocol_v2 中把 B02/B05/B07 的 60% 主导阈值与 40%-60% 混合带改为可量化的网格面积测量流程，规定两侧残胶面积估读的取样网格与取整规则，并补充临界带正/反例；仍存疑按 031 歧义流程由第二标注员裁决，不由个人改判。",
+        "reviewer": "",
+        "status": "open",
+        "target_label": "cohesive_failure"
+      },
+      {
+        "action_id": "R2",
+        "created_at": "2026-11-18",
+        "evidence_item_ids": [
+          "F031",
+          "F032",
+          "F033",
+          "F035"
+        ],
+        "issue": "界面失效与混合失效在薄层残胶是否算界面分离上判定不一致（演练单元 F031/F033 界面 vs 混合，F032 混合 vs 界面，F035 界面 vs 内聚），逐标签 kappa≈0.6429 低于 0.7",
+        "owner": "研究者自审（research_agent 代执行；真人标注负责人待指派）",
+        "proposed_rule": "在 033 annotation_protocol_v2 中为 B04 增加薄层均匀残胶的判定上限（如连续残胶厚度或覆盖比例阈值）与能谱佐证条目，明确『薄层覆盖不视为界面分离』与『洁净区露出』的可操作判据，并规定与 B05 共用同一面积口径以避免重复计数。",
+        "reviewer": "",
+        "status": "open",
+        "target_label": "interfacial_failure"
+      },
+      {
+        "action_id": "R3",
+        "created_at": "2026-11-18",
+        "evidence_item_ids": [
+          "F027",
+          "F028",
+          "F031",
+          "F032"
+        ],
+        "issue": "混合失效同时与内聚、界面两类混淆（演练单元 F027/F028 与内聚互判、F031/F032 与界面互判），逐标签 kappa≈0.5000 为四标签最低，低于 0.7",
+        "owner": "研究者自审（research_agent 代执行；真人标注负责人待指派）",
+        "proposed_rule": "在 033 annotation_protocol_v2 中收紧 B07 使 mixed_failure 仅在两形貌面积均落入 40%-60% 且无主导时落入；对疑为制样缺陷（气泡、污染、涂布不匀）的混合形貌按 B09 先标记缺陷并进入歧义流程，不直接归本类；补充各象限形貌面积估读的一致口径与正/反例。",
+        "reviewer": "",
+        "status": "open",
+        "target_label": "mixed_failure"
+      }
+    ],
+    "low_agreement_labels": [
+      "cohesive_failure",
+      "interfacial_failure",
+      "mixed_failure"
+    ],
+    "summary": "演练矩阵 Cohen's kappa≈0.6226 未达目标 0.7（领域惯例），如实走不达标-修订计划路径；低一致标签为 cohesive_failure / interfacial_failure / mixed_failure，substrate_failure 逐标签 kappa≈0.8929 达标。修订计划逐条绑定三个低一致标签，指向 033 annotation_protocol_v2 要消除的歧义：40%-60% 面积临界带口径、薄层残胶是否算界面分离、混合形貌与制样缺陷的区分。本计划仅为研究者（research_agent 代执行，非真人独立标注）对演练矩阵的结构化修订安排，程序只校验结构与证据闭环，不替真人批准；真实 kappa 仍须两名真人对真实试片独立标注后重新测量。",
+    "validation_problems": []
+  },
+  "schema_version": "032.1",
+  "self_test": {
+    "passed": 128,
+    "total": 128
+  },
+  "slug": "interannotator_pilot",
+  "spec_acceptance": "kappa 达标（领域惯例，如 >=0.7）或不达标有修订计划",
+  "spec_duty": "2 人预标注，计算 Cohen's kappa",
+  "step": 32,
+  "threshold": {
+    "alpha_metric": "nominal",
+    "bootstrap_replications": 2000,
+    "bootstrap_seed": 20293403,
+    "confidence_level": 0.95,
+    "target_kappa": 0.7,
+    "threshold_source": "input:target_kappa",
+    "z_critical": 1.959963984540048
+  },
+  "upstream_manual_available": true,
+  "weighted_linear": {
+    "auxiliary": {
+      "bootstrap_seed": 20293405,
+      "bootstrap_valid": 2000,
+      "form_gap": 1.1102230246251565e-16,
+      "similarity_form_check": 0.6235294117647058,
+      "weights": [
+        [
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.0
+        ]
+      ]
+    },
+    "bootstrap_high": 0.8257281488421897,
+    "bootstrap_low": 0.3702532054662171,
+    "method": "weighted_linear",
+    "n_categories": 4,
+    "n_items": 36,
+    "n_raters": 2,
+    "notes": "线性/二次分歧权重；两种等价实现互为交叉校验",
+    "pe": 0.2638888888888889,
+    "po": 0.7222222222222222,
+    "se": 0.0,
+    "value": 0.6235294117647059,
+    "wald_high": 0.6235294117647059,
+    "wald_low": 0.6235294117647059,
+    "z_critical": 1.959963984540048
+  },
+  "weighted_quadratic": {
+    "auxiliary": {
+      "bootstrap_seed": 20293404,
+      "bootstrap_valid": 2000,
+      "form_gap": 2.220446049250313e-16,
+      "similarity_form_check": 0.6321525885558581,
+      "weights": [
+        [
+          0.0,
+          0.1111111111111111,
+          0.4444444444444444,
+          1.0
+        ],
+        [
+          0.1111111111111111,
+          0.0,
+          0.1111111111111111,
+          0.4444444444444444
+        ],
+        [
+          0.4444444444444444,
+          0.1111111111111111,
+          0.0,
+          0.1111111111111111
+        ],
+        [
+          1.0,
+          0.4444444444444444,
+          0.1111111111111111,
+          0.0
+        ]
+      ]
+    },
+    "bootstrap_high": 0.8666867469879517,
+    "bootstrap_low": 0.29507991803278677,
+    "method": "weighted_quadratic",
+    "n_categories": 4,
+    "n_items": 36,
+    "n_raters": 2,
+    "notes": "线性/二次分歧权重；两种等价实现互为交叉校验",
+    "pe": 0.2638888888888889,
+    "po": 0.7222222222222222,
+    "se": 0.0,
+    "value": 0.6321525885558583,
+    "wald_high": 0.6321525885558583,
+    "wald_low": 0.6321525885558583,
+    "z_critical": 1.959963984540048
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "config": {
+    "max_impact_depth": 12,
+    "min_rationale_chars": 8,
+    "reference_date_override": "",
+    "require_metadata": true
+  },
+  "consistency_issues": [],
+  "coverage": {
+    "coverage_ratio": 1.0,
+    "covered": [
+      "DES-0002",
+      "DES-0003",
+      "FP-0001"
+    ],
+    "covered_count": 3,
+    "disposition_ids": [
+      "FP-0001",
+      "DES-0002",
+      "DES-0003"
+    ],
+    "failure_ids": [
+      "FP-0001",
+      "DES-0002",
+      "DES-0003"
+    ],
+    "orphan": [],
+    "total": 3,
+    "uncovered": []
+  },
+  "cycle_detection": {
+    "cycles": [],
+    "has_cycle": false,
+    "performed": true,
+    "topological_order_size": 10
+  },
+  "generated_at": "2026-12-27T04:37:40+00:00",
+  "metadata_issues": [],
+  "state_classification": {
+    "DES-0002": [
+      "design_change"
+    ],
+    "DES-0003": [
+      "accepted_risk"
+    ],
+    "FP-0001": [
+      "resolved"
+    ]
+  },
+  "state_machine": {
+    "exactly_one_count": 3,
+    "missing_ids": [],
+    "multiple_ids": [],
+    "total_failure_points": 3,
+    "unknown_states": []
+  },
+  "statement": "程序只做结构化登记、三态判定、覆盖率、影响面传播与可复算校验，不代替研究者做设计决策，也不伪造上游产物",
+  "unmapped_targets": [],
+  "upstream": {
+    "available": true,
+    "matched_ids": [
+      "FP-0001"
+    ],
+    "note": "已按失败点标识与上游 035 记录交叉核对",
+    "unmatched_ids": [
+      "DES-0002",
+      "DES-0003"
+    ],
+    "upstream_count": 7
+  },
+  "version": {
+    "base_fingerprint": "dc26e84468705daa8cca750bf0f42d94f18d07f4986e9087bb7e03c3d6e7f92e",
+    "change_count": 1,
+    "change_log_sha256": "cebaa2ee4fa286f25a3180f4669e7e9557755567b4ee05ff882a2555212dcd0a",
+    "final_fingerprint": "863544809404e0ffab57d48a507a2c1eadc9ad00a142c7828249393a292ff7e1",
+    "from_version": "v1",
+    "generated_at": "2026-12-27T04:37:40+00:00",
+    "to_version": "v2"
+  }
+}

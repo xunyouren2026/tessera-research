@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "alpha": 0.05,
+  "power": 0.8,
+  "sides": 2,
+  "allocation_ratio": 1.0,
+  "test_type": "two_sample_t",
+  "method": "exact_series",
+  "continuity_correction": false,
+  "effect": {
+    "kind": "d",
+    "source_kind": "pilot",
+    "source_ref": "PILOT-2026-017",
+    "source_detail": "预实验 A/B 两组测量值（合成自检材料，非真实科研证据）",
+    "from_data": {
+      "group1": [10.3, 9.8, 10.6, 10.1, 9.9, 10.4, 10.0, 10.5, 9.7, 10.2],
+      "group2": [10.1, 9.7, 10.4, 9.9, 9.8, 10.2, 9.9, 10.3, 9.6, 10.1]
+    }
+  },
+  "sensitivity_alphas": [0.01, 0.05, 0.10],
+  "sensitivity_effect_scales": [0.75, 1.0, 1.25],
+  "curve_points": 12,
+  "note": "合成自检材料：所有数值仅用于验证功效分析代码路径真实可执行。"
+}

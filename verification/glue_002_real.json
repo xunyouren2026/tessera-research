@@ -1,0 +1,198 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 2,
+    "slug": "preliminary_search",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "关键词、检索式、时间窗、命中量均来自输入材料；程序只做解析、规范化去重、多库合并与复算，不代为执行检索或判定冷热",
+    "artifacts": [
+      "002_queries.json",
+      "002_hits.csv",
+      "002_hits.jsonl",
+      "002_queries.csv",
+      "002_hit_totals.json",
+      "002_metrics.json",
+      "002_self_test.json",
+      "002_verification.json",
+      "002_search_log.md"
+    ],
+    "metrics": {
+      "keyword_group_count": 4,
+      "hit_record_count": 8,
+      "distinct_databases": 2,
+      "grand_total_hits": 10,
+      "dedupe_removed": 0,
+      "coverage_overall_score": 0.36529,
+      "hot_cold_p75": 2.5,
+      "self_test_passed": 121,
+      "self_test_total": 121,
+      "schema_error_count": 0,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "002_input",
+          "path": "inputs/002_input.json",
+          "rows": 1,
+          "sha256": "dd2c004ad4f131ecefaf8fde35d0dfc3ada485b01f4c336530a5253b748d9969",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "keyword_group_count_within_spec",
+        "passed": true,
+        "detail": "关键词组数 4，要求 3-5",
+        "evidence": "002_queries.json"
+      },
+      {
+        "name": "every_group_has_database",
+        "passed": true,
+        "detail": "每组命中记录数 [2, 2, 2, 2]",
+        "evidence": "002_hits.csv"
+      },
+      {
+        "name": "every_group_has_query",
+        "passed": true,
+        "detail": "每组均登记原始检索式与规范化检索式",
+        "evidence": "002_queries.json"
+      },
+      {
+        "name": "every_query_parseable",
+        "passed": true,
+        "detail": "4/4 条检索式可解析出词项",
+        "evidence": "002_queries.json"
+      },
+      {
+        "name": "canonical_queries_stable",
+        "passed": true,
+        "detail": "4/4 条规范式满足幂等",
+        "evidence": "002_queries.json"
+      },
+      {
+        "name": "every_group_has_valid_window",
+        "passed": true,
+        "detail": "各时间窗覆盖月数 [36, 36, 36, 36]",
+        "evidence": "002_verification.json"
+      },
+      {
+        "name": "every_group_has_nonneg_hits",
+        "passed": true,
+        "detail": "命中记录 8 条，全部非负",
+        "evidence": "002_hits.csv"
+      },
+      {
+        "name": "all_databases_valid",
+        "passed": true,
+        "detail": "8/8 条数据库标识合法",
+        "evidence": "002_verification.json"
+      },
+      {
+        "name": "no_duplicate_group_ids",
+        "passed": true,
+        "detail": "group_id 唯一性 4/4",
+        "evidence": "002_queries.json"
+      },
+      {
+        "name": "csv_row_count_matches",
+        "passed": true,
+        "detail": "CSV 行数 8 应等于命中记录数 8",
+        "evidence": "002_hits.csv"
+      },
+      {
+        "name": "hit_totals_recomputable_from_csv",
+        "passed": true,
+        "detail": "从 CSV 复算合计 10，合并结果 10",
+        "evidence": "002_hits.csv"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 反序列化后与写入内容一致",
+        "evidence": "002_queries.json"
+      },
+      {
+        "name": "markdown_contains_all_groups",
+        "passed": true,
+        "detail": "Markdown 报告包含全部关键词组 id",
+        "evidence": "002_search_log.md"
+      },
+      {
+        "name": "report_states_acceptance_criterion",
+        "passed": true,
+        "detail": "报告回写原始验收标准便于人工复核",
+        "evidence": "002_search_log.md"
+      },
+      {
+        "name": "report_declares_data_origin",
+        "passed": true,
+        "detail": "报告声明数据来源 RESEARCHER_INPUT",
+        "evidence": "002_search_log.md"
+      },
+      {
+        "name": "coverage_metrics_complete",
+        "passed": true,
+        "detail": "覆盖度组数 4，综合分 0.36529",
+        "evidence": "002_metrics.json"
+      },
+      {
+        "name": "hot_cold_recomputable",
+        "passed": true,
+        "detail": "冷热指标总命中量 10 与合并结果一致",
+        "evidence": "002_metrics.json"
+      },
+      {
+        "name": "no_blocking_schema_errors",
+        "passed": true,
+        "detail": "schema 错误 0 条",
+        "evidence": "002_verification.json"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 121/121 通过",
+        "evidence": "002_self_test.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 002_search_log.md 存在",
+        "evidence": "002_preliminary_search/outputs/002_search_log.md"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 9 个，实际存在 9 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T05:57:42+00:00",
+    "finished_at": "2026-11-17T05:57:43+00:00",
+    "mode": "real"
+  }
+}

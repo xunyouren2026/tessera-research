@@ -1,0 +1,975 @@
+{
+  "cases": [
+    {
+      "actual": "GAP-01",
+      "expected": "GAP-01",
+      "name": "canonical_id_underscore",
+      "passed": true
+    },
+    {
+      "actual": "RT-03",
+      "expected": "RT-03",
+      "name": "canonical_id_spaces",
+      "passed": true
+    },
+    {
+      "actual": "RT-03",
+      "expected": "RT-03",
+      "name": "canonical_id_three_digits",
+      "passed": true
+    },
+    {
+      "actual": "HYPOTHESIS-12",
+      "expected": "HYPOTHESIS-12",
+      "name": "canonical_id_words",
+      "passed": true
+    },
+    {
+      "actual": "AUTHOR-ORDER",
+      "expected": "AUTHOR-ORDER",
+      "name": "canonical_id_plain_word",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "canonical_id_empty",
+      "passed": true
+    },
+    {
+      "actual": "C-07",
+      "expected": "C-07",
+      "name": "canonical_id_idempotent",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.571429,
+      "expected": 0.571429,
+      "name": "normalized_edit_known",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "lcs_length_known",
+      "passed": true
+    },
+    {
+      "actual": 0.615385,
+      "expected": 0.615385,
+      "name": "char_lcs_known",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "jaccard_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "char_lcs_empty_both",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "tau_identical",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "tau_reversed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "tau_one_swap",
+      "passed": true
+    },
+    {
+      "actual": "AuthorSchemaError",
+      "expected": "AuthorSchemaError",
+      "name": "tau_mismatched_sets",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "inversions_empty",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "inversions_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "order_permutation_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "name": "order_permutation_dup",
+      "passed": true
+    },
+    {
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "name": "order_permutation_gap",
+      "passed": true
+    },
+    {
+      "actual": [
+        5
+      ],
+      "expected": [
+        5
+      ],
+      "name": "order_permutation_extra",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "matching_complete",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "matching_incomplete",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C-02"
+      ],
+      "expected": [
+        "C-02"
+      ],
+      "name": "matching_unmatched",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RT-02"
+      ],
+      "expected": [
+        "RT-02"
+      ],
+      "name": "coverage_missing",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RT-09"
+      ],
+      "expected": [
+        "RT-09"
+      ],
+      "name": "coverage_extra",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": 2.68,
+      "expected": 2.68,
+      "name": "round_half_up_known",
+      "passed": true
+    },
+    {
+      "actual": "0.3333",
+      "expected": "0.3333",
+      "name": "format_number_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_iso_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_iso_invalid",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor_id": "GAP-01",
+        "anchor_kind": "gap",
+        "anchor_kind_label": "研究空白（gap）",
+        "parent_gaps": [],
+        "source_step": 5,
+        "statement": "合成空白一：既有合成研究未给出可复算的分解口径。",
+        "status": ""
+      },
+      "expected": {
+        "anchor_id": "GAP-01",
+        "anchor_kind": "gap",
+        "anchor_kind_label": "研究空白（gap）",
+        "parent_gaps": [],
+        "source_step": 5,
+        "statement": "合成空白一：既有合成研究未给出可复算的分解口径。",
+        "status": ""
+      },
+      "name": "roundtrip_anchor",
+      "passed": true
+    },
+    {
+      "actual": {
+        "evidence_id": "SE-01",
+        "kind": "table",
+        "locator": "results/t1",
+        "source_step": 0
+      },
+      "expected": {
+        "evidence_id": "SE-01",
+        "kind": "table",
+        "locator": "results/t1",
+        "source_step": 0
+      },
+      "name": "roundtrip_evidence",
+      "passed": true
+    },
+    {
+      "actual": {
+        "anchor_ids": [
+          "GAP-01"
+        ],
+        "contribution_id": "C-01",
+        "evidence_ids": [
+          "SE-01"
+        ],
+        "kind": "method",
+        "kind_label": "方法/口径",
+        "owner_ids": [
+          "A-01",
+          "A-02"
+        ],
+        "section": "results",
+        "statement": "合成贡献一：给出合成指标的可加分解，并说明各分解项如何复算。",
+        "statement_chars": 30,
+        "strength": 3
+      },
+      "expected": {
+        "anchor_ids": [
+          "GAP-01"
+        ],
+        "contribution_id": "C-01",
+        "evidence_ids": [
+          "SE-01"
+        ],
+        "kind": "method",
+        "kind_label": "方法/口径",
+        "owner_ids": [
+          "A-01",
+          "A-02"
+        ],
+        "section": "results",
+        "statement": "合成贡献一：给出合成指标的可加分解，并说明各分解项如何复算。",
+        "statement_chars": 30,
+        "strength": 3
+      },
+      "name": "roundtrip_contribution",
+      "passed": true
+    },
+    {
+      "actual": {
+        "limitation_id": "L-01",
+        "mitigation": "写明场景清单并限定适用范围。",
+        "red_team_ids": [
+          "RT-01"
+        ],
+        "section": "limitations",
+        "severity": "high",
+        "statement": "合成局限一：合成样本只覆盖两个场景，外推需另行验证。",
+        "statement_chars": 26
+      },
+      "expected": {
+        "limitation_id": "L-01",
+        "mitigation": "写明场景清单并限定适用范围。",
+        "red_team_ids": [
+          "RT-01"
+        ],
+        "section": "limitations",
+        "severity": "high",
+        "statement": "合成局限一：合成样本只覆盖两个场景，外推需另行验证。",
+        "statement_chars": 26
+      },
+      "name": "roundtrip_limitation",
+      "passed": true
+    },
+    {
+      "actual": {
+        "directive": "限定适用范围或补其他场景记录。",
+        "issue_id": "RT-01",
+        "quote": "合成结论可推广到其他场景",
+        "section": "讨论",
+        "severity": "high",
+        "status": "resolved"
+      },
+      "expected": {
+        "directive": "限定适用范围或补其他场景记录。",
+        "issue_id": "RT-01",
+        "quote": "合成结论可推广到其他场景",
+        "section": "讨论",
+        "severity": "high",
+        "status": "resolved"
+      },
+      "name": "roundtrip_red_team",
+      "passed": true
+    },
+    {
+      "actual": {
+        "affiliation": "合成单位一",
+        "author_id": "A-01",
+        "claimed_contribution_ids": [
+          "C-01",
+          "C-04"
+        ],
+        "corresponding": true,
+        "name": "作者甲",
+        "order": 1,
+        "role": "first_author",
+        "signed": true
+      },
+      "expected": {
+        "affiliation": "合成单位一",
+        "author_id": "A-01",
+        "claimed_contribution_ids": [
+          "C-01",
+          "C-04"
+        ],
+        "corresponding": true,
+        "name": "作者甲",
+        "order": 1,
+        "role": "first_author",
+        "signed": true
+      },
+      "name": "roundtrip_author",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confirmed_at": "2026-11-10T09:30:00+08:00",
+        "confirmed_by": "导师-合成",
+        "covers_all_authors": true,
+        "dissenting_authors": [],
+        "order": [
+          "A-01",
+          "A-02",
+          "A-03",
+          "A-04"
+        ],
+        "signature_id": "SIG-01",
+        "statement": "合成署名顺序与贡献声明一致，全体作者已阅读终稿。"
+      },
+      "expected": {
+        "confirmed_at": "2026-11-10T09:30:00+08:00",
+        "confirmed_by": "导师-合成",
+        "covers_all_authors": true,
+        "dissenting_authors": [],
+        "order": [
+          "A-01",
+          "A-02",
+          "A-03",
+          "A-04"
+        ],
+        "signature_id": "SIG-01",
+        "statement": "合成署名顺序与贡献声明一致，全体作者已阅读终稿。"
+      },
+      "name": "roundtrip_signature",
+      "passed": true
+    },
+    {
+      "actual": {
+        "decision": "approved",
+        "decision_id": "D-01",
+        "issued_at": "2026-11-12T09:00:00+08:00",
+        "prev_hash": "",
+        "rationale": "贡献表述与 GAP-01 对应，证据 SE-01 可定位。",
+        "rationale_chars": 29,
+        "record_hash": "",
+        "state_label": "通过",
+        "supervisor": "导师-合成",
+        "target_id": "C-01",
+        "target_type": "contribution"
+      },
+      "expected": {
+        "decision": "approved",
+        "decision_id": "D-01",
+        "issued_at": "2026-11-12T09:00:00+08:00",
+        "prev_hash": "",
+        "rationale": "贡献表述与 GAP-01 对应，证据 SE-01 可定位。",
+        "rationale_chars": 29,
+        "record_hash": "",
+        "state_label": "通过",
+        "supervisor": "导师-合成",
+        "target_id": "C-01",
+        "target_type": "contribution"
+      },
+      "name": "roundtrip_decision",
+      "passed": true
+    },
+    {
+      "actual": {
+        "duplicate_similarity_threshold": 0.82,
+        "min_rationale_chars": 12,
+        "min_report_chars": 3000,
+        "min_statement_chars": 10,
+        "require_all_targets_decided": true,
+        "require_red_team_coverage": true,
+        "require_signature": true
+      },
+      "expected": {
+        "duplicate_similarity_threshold": 0.82,
+        "min_rationale_chars": 12,
+        "min_report_chars": 3000,
+        "min_statement_chars": 10,
+        "require_all_targets_decided": true,
+        "require_red_team_coverage": true,
+        "require_signature": true
+      },
+      "name": "roundtrip_policy",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "reject_synthetic_without_notice",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "reject_empty_payload",
+      "passed": true
+    },
+    {
+      "actual": "ReviewSchemaError",
+      "expected": "ReviewSchemaError",
+      "name": "reject_duplicate_contribution",
+      "passed": true
+    },
+    {
+      "actual": "ContributionSchemaError",
+      "expected": "ContributionSchemaError",
+      "name": "reject_unknown_contribution_kind",
+      "passed": true
+    },
+    {
+      "actual": "DecisionSchemaError",
+      "expected": "DecisionSchemaError",
+      "name": "reject_unknown_decision_state",
+      "passed": true
+    },
+    {
+      "actual": "AuthorSchemaError",
+      "expected": "AuthorSchemaError",
+      "name": "reject_zero_order",
+      "passed": true
+    },
+    {
+      "actual": "AnchorSchemaError",
+      "expected": "AnchorSchemaError",
+      "name": "reject_unknown_anchor_kind",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "clean_contributions_linked",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clean_contribution_ratio",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "clean_red_team_covered",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clean_coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "clean_author_order_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "clean_signature_valid",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "clean_signature_tau",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "clean_decisions_approved",
+      "passed": true
+    },
+    {
+      "actual": "approved_records_complete",
+      "expected": "approved_records_complete",
+      "name": "clean_gate",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "clean_followup_total",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "clean_criteria_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "clean_ledger_ok",
+      "passed": true
+    },
+    {
+      "actual": "e492745f77a0baed0b4511f64379762f345867cb36be86e8a21cf497a236ccfb",
+      "expected": "e492745f77a0baed0b4511f64379762f345867cb36be86e8a21cf497a236ccfb",
+      "name": "clean_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "clean_markdown_headers",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "clean_markdown_blocks",
+      "passed": true
+    },
+    {
+      "actual": "no_anchor_declared",
+      "expected": "no_anchor_declared",
+      "name": "unlinked_status",
+      "passed": true
+    },
+    {
+      "actual": "blocked_structure",
+      "expected": "blocked_structure",
+      "name": "unlinked_gate",
+      "passed": true
+    },
+    {
+      "actual": [
+        "contribution_link"
+      ],
+      "expected": [
+        "contribution_link"
+      ],
+      "name": "unlinked_followup_blocking",
+      "passed": true
+    },
+    {
+      "actual": "unlinked",
+      "expected": "unlinked",
+      "name": "unknown_anchor_status",
+      "passed": true
+    },
+    {
+      "actual": [
+        "GAP-99"
+      ],
+      "expected": [
+        "GAP-99"
+      ],
+      "name": "unknown_anchor_resolved_list",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "missing_red_team_list",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RT-05"
+      ],
+      "expected": [
+        "RT-05"
+      ],
+      "name": "missing_red_team_id",
+      "passed": true
+    },
+    {
+      "actual": 0.8,
+      "expected": 0.8,
+      "name": "missing_red_team_coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": "blocked_structure",
+      "expected": "blocked_structure",
+      "name": "missing_red_team_gate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "suggestion_is_registered_limitation",
+      "passed": true
+    },
+    {
+      "actual": "covered",
+      "expected": "covered",
+      "name": "limitation_unlinked_status",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ownership_conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": "blocked_structure",
+      "expected": "blocked_structure",
+      "name": "ownership_conflict_gate",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "signature_tau_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "signature_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unsigned_author_codes",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "duplicate_order_permutation",
+      "passed": true
+    },
+    {
+      "actual": [
+        "SIG-01"
+      ],
+      "expected": [
+        "SIG-01"
+      ],
+      "name": "pending_missing_signature_target",
+      "passed": true
+    },
+    {
+      "actual": "pending_decision_record",
+      "expected": "pending_decision_record",
+      "name": "pending_gate",
+      "passed": true
+    },
+    {
+      "actual": [
+        "pending_record_missing"
+      ],
+      "expected": [
+        "pending_record_missing"
+      ],
+      "name": "pending_state_row",
+      "passed": true
+    },
+    {
+      "actual": [
+        "supervisor_decision"
+      ],
+      "expected": [
+        "supervisor_decision"
+      ],
+      "name": "pending_followup_category",
+      "passed": true
+    },
+    {
+      "actual": "rejected",
+      "expected": "rejected",
+      "name": "rejected_gate",
+      "passed": true
+    },
+    {
+      "actual": "needs_revision",
+      "expected": "needs_revision",
+      "name": "needs_revision_gate",
+      "passed": true
+    },
+    {
+      "actual": "needs_revision",
+      "expected": "needs_revision",
+      "name": "decision_alias_parse",
+      "passed": true
+    },
+    {
+      "actual": "pending_decision_record",
+      "expected": "pending_decision_record",
+      "name": "ambiguous_gate",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ambiguous_timestamp"
+      ],
+      "expected": [
+        "ambiguous_timestamp"
+      ],
+      "name": "ambiguous_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "invalid_target_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "invalid_target_blocks_criterion",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ledger_tamper_detected",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "ledger_length",
+      "passed": true
+    },
+    {
+      "actual": "19c34713eb56d546e0004643c4a9fcbef8ab552ad422cc7a2759ed4d79675e5c",
+      "expected": "19c34713eb56d546e0004643c4a9fcbef8ab552ad422cc7a2759ed4d79675e5c",
+      "name": "ledger_head_matches",
+      "passed": true
+    },
+    {
+      "actual": 88,
+      "expected": 88,
+      "name": "payload_json_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "correspondence_rows_nonempty",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "followup_rows_empty_on_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        "contribution_anchor_linkage",
+        "limitation_red_team_coverage",
+        "author_order_signature_confirmed",
+        "supervisor_decisions_recorded"
+      ],
+      "expected": [
+        "contribution_anchor_linkage",
+        "limitation_red_team_coverage",
+        "author_order_signature_confirmed",
+        "supervisor_decisions_recorded"
+      ],
+      "name": "criteria_names",
+      "passed": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "criteria_recompute_all",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "contribution_checks_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "limitation_checks_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "coverage_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "targets_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "author_rows_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C-01",
+        "C-04"
+      ],
+      "expected": [
+        "C-01",
+        "C-04"
+      ],
+      "name": "shared_contribution_list",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "upstream_absent_is_not_failure",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "generated_at": "2026-12-27T04:27:30+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "passed": 110,
+  "slug": "final_supervisor_review",
+  "step": 88,
+  "total": 110
+}

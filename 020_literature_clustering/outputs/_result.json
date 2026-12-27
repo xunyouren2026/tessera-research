@@ -1,0 +1,217 @@
+{
+  "acceptance_criteria": "每篇归入至少一个簇；簇名可被领域外读者理解",
+  "artifacts": [
+    "020_clusters.json",
+    "020_assignments.csv",
+    "020_assignments.jsonl",
+    "020_metrics.json",
+    "020_self_test.json",
+    "020_verification.json",
+    "020_clusters.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "文献数 12，要求 >= 6",
+      "evidence": "020_clusters.json",
+      "name": "document_count_meets_minimum",
+      "passed": true
+    },
+    {
+      "detail": "分配数 12/12，簇 id 均在 [0,3)",
+      "evidence": "020_assignments.csv",
+      "name": "every_document_assigned_to_a_cluster",
+      "passed": true
+    },
+    {
+      "detail": "簇数 3，各簇规模 [4, 6, 2]",
+      "evidence": "020_clusters.json",
+      "name": "all_clusters_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "每个簇均有自动标签与关键词",
+      "evidence": "020_clusters.json",
+      "name": "cluster_labels_readable",
+      "passed": true
+    },
+    {
+      "detail": "各簇代表文献数 [2, 2, 2]",
+      "evidence": "020_clusters.json",
+      "name": "every_cluster_has_representatives",
+      "passed": true
+    },
+    {
+      "detail": "代表文献均来自本簇成员（近质心规则）",
+      "evidence": "020_clusters.json",
+      "name": "representatives_are_cluster_members",
+      "passed": true
+    },
+    {
+      "detail": "收敛=True，迭代 2/100，末次位移 0.0",
+      "evidence": "020_verification.json",
+      "name": "kmeans_converged_within_budget",
+      "passed": true
+    },
+    {
+      "detail": "平均轮廓 0.022301，逐样本均在 [-1,1]",
+      "evidence": "020_metrics.json",
+      "name": "silhouette_within_valid_range",
+      "passed": true
+    },
+    {
+      "detail": "N×N 余弦矩阵对称、对角为 1、与向量点积一致",
+      "evidence": "020_metrics.json",
+      "name": "cosine_matrix_recomputable_and_symmetric",
+      "passed": true
+    },
+    {
+      "detail": "12 个向量模长为 1",
+      "evidence": "020_clusters.json",
+      "name": "tfidf_vectors_unit_normalized",
+      "passed": true
+    },
+    {
+      "detail": "固定种子复跑标签与迭代数一致",
+      "evidence": "020_verification.json",
+      "name": "kmeans_deterministic_replay",
+      "passed": true
+    },
+    {
+      "detail": "各簇关键词按 TF-IDF 权重降序",
+      "evidence": "020_clusters.json",
+      "name": "cluster_keywords_sorted_desc",
+      "passed": true
+    },
+    {
+      "detail": "分布总计 12 应等于文献数 12",
+      "evidence": "020_metrics.json",
+      "name": "cluster_size_distribution_sums_to_docs",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 12 应等于文献数 12",
+      "evidence": "020_assignments.csv",
+      "name": "assignment_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "020_clusters.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "离群点 2 个，标记均为布尔",
+      "evidence": "020_assignments.csv",
+      "name": "outlier_flags_are_boolean",
+      "passed": true
+    },
+    {
+      "detail": "各文献到质心余弦均在 [-1,1]",
+      "evidence": "020_assignments.csv",
+      "name": "centroid_similarities_bounded",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部簇自动标签",
+      "evidence": "020_clusters.md",
+      "name": "markdown_contains_all_cluster_labels",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "020_clusters.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "020_clusters.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 111/111 通过",
+      "evidence": "020_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 020_clusters.md 存在",
+      "evidence": "020_literature_clustering/outputs/020_clusters.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 21 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_019']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:01+00:00",
+  "metrics": {
+    "cluster_count": 3,
+    "cluster_size_balance": 0.333333,
+    "converged": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "020_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/020_input.json",
+        "rows": 1,
+        "sha256": "9ac8e3e8e890f5dcbe3dcc0a8b79d14a35cfb5271b606e90c315023cdc47f344"
+      },
+      {
+        "name": "upstream_019",
+        "origin": "UPSTREAM_STEP_019",
+        "path": "019_structured_extraction/outputs/019_extractions.json",
+        "rows": 1,
+        "sha256": "f11be6107ef75c87a60a5fdad2cbf13b84da2c3f6f57d198724f927fe18a92c8"
+      }
+    ],
+    "document_count": 12,
+    "empty_cluster_repairs": 0,
+    "empty_clusters_final": 0,
+    "iterations": 2,
+    "mode": "real",
+    "outlier_count": 2,
+    "self_test_passed": 111,
+    "self_test_total": 111,
+    "silhouette_mean": 0.022301,
+    "silhouette_min": -0.016006,
+    "upstream_sources": [
+      "step_019_structured_extraction"
+    ],
+    "vocabulary_size": 766
+  },
+  "mode": "real",
+  "note": "文献、元数据与聚类参数均来自输入材料；程序只做分词、向量化、确定性聚类与可解释性计算，不代写研究结论或人工命名簇",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "literature_clustering",
+  "started_at": "2026-12-27T05:01:01+00:00",
+  "step": 20
+}

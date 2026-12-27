@@ -1,0 +1,56 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "consensus_candidates": [
+    {
+      "cid": "c01",
+      "statement": "预训练语言模型在下游任务上可通过微调获得稳定提升",
+      "source_topic": "transfer_learning",
+      "refs": [
+        {"study_id": "S2019_01", "stance": "support", "note": "GLUE 基准提升"},
+        {"study_id": "S2020_07", "stance": "support", "note": "多任务验证"},
+        {"study_id": "S2021_12", "stance": "support", "note": "跨语言迁移"}
+      ]
+    },
+    {
+      "cid": "c02",
+      "statement": "注意力机制可解释性仍缺乏统一评估框架",
+      "source_topic": "interpretability",
+      "refs": [
+        {"study_id": "S2018_03", "stance": "support", "note": "综述指出评估碎片化"},
+        {"study_id": "S2022_05", "stance": "support", "note": "提出新的探针方法"},
+        {"study_id": "S2023_09", "stance": "oppose", "note": "认为已有可用指标"}
+      ]
+    },
+    {
+      "cid": "c03",
+      "statement": "数据规模与模型性能近似呈幂律关系",
+      "source_topic": "scaling_law",
+      "refs": [
+        {"study_id": "S2020_02", "stance": "support", "note": "原始幂律论文"},
+        {"study_id": "S2022_11", "stance": "support", "note": "跨模态复现"},
+        {"study_id": "S2023_04", "stance": "neutral", "note": "限定条件下成立"}
+      ]
+    },
+    {
+      "cid": "c04",
+      "statement": "模型规模扩大必然带来下游任务泛化能力的单调改善",
+      "source_topic": "scaling_law",
+      "refs": [
+        {"study_id": "S2021_08", "stance": "support", "note": "同分布内验证", "study_type": "rct"},
+        {"study_id": "S2022_03", "stance": "support", "note": "中等规模趋势", "study_type": "cohort"},
+        {"study_id": "S2023_01", "stance": "oppose", "note": "分布外出现回退", "study_type": "case_control"},
+        {"study_id": "S2023_06", "stance": "oppose", "note": "逆缩放现象", "study_type": "case_report"},
+        {"study_id": "S2020_09", "stance": "neutral", "note": "仅讨论特定区间", "study_type": "review"}
+      ]
+    },
+    {
+      "cid": "c05",
+      "statement": "检索增强生成在所有知识密集型任务上均优于参数化记忆",
+      "source_topic": "retrieval_augmented",
+      "refs": [
+        {"study_id": "S2024_02", "stance": "support", "note": "单篇初步报告", "study_type": "case_report"}
+      ]
+    }
+  ]
+}

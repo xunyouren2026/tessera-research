@@ -1,0 +1,161 @@
+{
+  "action_statement": "每条 major 意见都带位置、理由与可执行动作三要素；动作描述的是作者需要补做或改写的内容，程序不代做实验、不代写结果",
+  "artifacts": [
+    {
+      "path": "086_rubric_scores.csv",
+      "sha256": "ff252c4c5f5b68ba13d85689729a3171bf1e119b60bb57b782b3133465504ee9",
+      "size_bytes": 877
+    },
+    {
+      "path": "086_issues.jsonl",
+      "sha256": "4b845550545ebedd825459e814d669b93ec027bbb100284cfa6affbc7bcf24cf",
+      "size_bytes": 23970
+    },
+    {
+      "path": "086_review.json",
+      "sha256": "f9747dec6e4fab9985ea2b1d4bc53659eba8ee330413a0abc92d1f53cf1d4ce5",
+      "size_bytes": 86430
+    },
+    {
+      "path": "086_sim_review.md",
+      "sha256": "aea5d2b1e13aaecfa838b09f94598cf484381534fa6589922b132ce11899bda8",
+      "size_bytes": 33347
+    },
+    {
+      "path": "086_self_test.json",
+      "sha256": "c319049760eb3a2f0f71b1fa0bbd6899c74d7b21bf4d2ac54ae5065397c44ad7",
+      "size_bytes": 159270
+    }
+  ],
+  "decision_trace": [
+    {
+      "expected": ">=4.0",
+      "measured": 1.61,
+      "passed": false,
+      "rule": "weighted>=accept_min"
+    },
+    {
+      "expected": "==0",
+      "measured": 12,
+      "passed": false,
+      "rule": "major_count==0"
+    },
+    {
+      "expected": ">=3.5",
+      "measured": 0.0,
+      "passed": false,
+      "rule": "min_dimension>=accept_min_dimension"
+    },
+    {
+      "expected": ">=3.2",
+      "measured": 1.61,
+      "passed": false,
+      "rule": "weighted>=minor_min"
+    },
+    {
+      "expected": "<=2",
+      "measured": 12,
+      "passed": false,
+      "rule": "major_count<=max_major_for_minor"
+    },
+    {
+      "expected": ">=2.2",
+      "measured": 1.61,
+      "passed": false,
+      "rule": "weighted>=major_min"
+    },
+    {
+      "expected": "按档位阈值取首个满足档",
+      "measured": "拒稿（reject）",
+      "passed": true,
+      "rule": "base_level"
+    },
+    {
+      "expected": "只升不降",
+      "measured": "min_dimension 0.0 < floor 2.0；major_count 12 > 2；upstream_blockers 1 > 0",
+      "passed": true,
+      "rule": "escalation"
+    }
+  ],
+  "fingerprint": "fb880764ab15576c16c3bc5a3e77487d17ab16b290237dce31f9993c31835338",
+  "generated_at": "2026-12-27T04:27:29+00:00",
+  "mode": "selftest",
+  "network_checked": false,
+  "recomputed_from_artifacts": {
+    "fingerprint_matches": true,
+    "issue_count_matches": true,
+    "json_readable": true,
+    "jsonl_readable": true,
+    "jsonl_rows_match": true,
+    "markdown_blocks_present": true,
+    "markdown_has_all_major": true,
+    "markdown_readable": true,
+    "score_count_matches": true,
+    "score_rows_match": true,
+    "scores_csv_readable": true
+  },
+  "requires_human": true,
+  "review_scope": "venue_rubric_based_simulated_review",
+  "scope_statement": "本报告按录入的目标 venue 评审标准清单逐维度核查稿件中**是否存在可核对的证据**，并据此生成作者自检用审稿意见；不判断思路是否真正新颖、不替代真人评审、不代表任何期刊的决定",
+  "slug": "simulated_review",
+  "step": 86,
+  "summary": {
+    "constraint_failed": 0,
+    "decision": "reject",
+    "issue_total": 23,
+    "major_actionable": 12,
+    "major_total": 12,
+    "minor_total": 9,
+    "section_total": 5,
+    "upstream_available": 4,
+    "upstream_issues": 7,
+    "vague_major": 0,
+    "weighted_score": 1.61
+  },
+  "upstream": [
+    {
+      "artifact": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+      "available": true,
+      "detail": "章节 4 个：abstract、introduction、methods、results",
+      "label": "full_draft_v1",
+      "parsed": 4,
+      "path": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+      "reason": "",
+      "sha256": "4cbc72dd86a690edc9279a1343b0037db1c311cf11ebd18729e08e56c3474a4b",
+      "step": 82
+    },
+    {
+      "artifact": "083_abstract_intro/outputs/083_abstract_intro.md",
+      "available": true,
+      "detail": "摘要与引言文本 5879 字符 / 40 段",
+      "label": "abstract_intro",
+      "parsed": 40,
+      "path": "083_abstract_intro/outputs/083_abstract_intro.md",
+      "reason": "",
+      "sha256": "8fc294104baa58b72c209020605ae0b2e8611cb487a74f568accccae2582e6d5",
+      "step": 83
+    },
+    {
+      "artifact": "084_citation_verification/outputs/084_citation_check.json",
+      "available": true,
+      "detail": "问题条目 5 条",
+      "label": "citation_verification",
+      "parsed": 5,
+      "path": "084_citation_verification/outputs/084_citation_check.json",
+      "reason": "",
+      "sha256": "dcc9fb0aeb8554003ff9e5016a039bf00a04c44f1bd9949b2c12a76f655e361d",
+      "step": 84
+    },
+    {
+      "artifact": "085_internal_consistency/outputs/085_consistency.json",
+      "available": true,
+      "detail": "问题条目 7 条",
+      "label": "internal_consistency",
+      "parsed": 7,
+      "path": "085_internal_consistency/outputs/085_consistency.json",
+      "reason": "",
+      "sha256": "51f20d2144f544c32459e5c1cdc7a4459ab6dda070a3b2c591f78d3cca5d6ea6",
+      "step": 85
+    }
+  ]
+}

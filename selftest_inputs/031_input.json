@@ -1,0 +1,110 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "version": "v1.0.0",
+  "title": "科研句子功能类型标注手册（合成自检草稿）",
+  "annotation_target": "学术论文正文句子的功能类型标注",
+  "tags": [
+    {
+      "id": "T01",
+      "name": "claim",
+      "definition": "句子中提出的、可被证据支持或反驳的实质性研究主张或判断性陈述",
+      "positive_examples": [
+        {"text": "本方法在留出测试集上的 F1 达到 0.87", "source": "corpusA", "locator": "corpusA:p.12", "note": "含量化结果的主张"},
+        {"text": "扩大训练样本可降低参数估计的方差", "source": "corpusA", "locator": "corpusA:s003", "note": "因果性主张"}
+      ],
+      "negative_examples": [
+        {"text": "本节介绍与该方向相关的工作", "source": "corpusA", "locator": "corpusA:s004", "note": "背景陈述"},
+        {"text": "全部实验在同一台工作站上完成", "source": "corpusB", "locator": "corpusB:L45", "note": "实验条件说明"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B01", "text": "仅复述他人观点且无本方新判断的句子归 background 而非 claim", "covers": ["scope", "overlap"]},
+        {"rule_id": "B02", "text": "含可解析数值的 claim 进一步归入 claim_quant 或 claim_qual", "covers": ["scope"]},
+        {"rule_id": "B03", "text": "致谢与基金说明一律不判为 claim", "covers": ["exception"]}
+      ],
+      "ambiguity_guide": "存疑时优先查 B01 与 B04，仍无法判定则进入歧义处理流程",
+      "version": "v1.0.0",
+      "parent": "",
+      "mutually_exclusive_with": ["T02"]
+    },
+    {
+      "id": "T02",
+      "name": "background",
+      "definition": "介绍研究领域现状、已有工作或通用常识且不构成新主张的陈述",
+      "positive_examples": [
+        {"text": "近年来该方向受到广泛关注", "source": "corpusA", "locator": "corpusA:p.3", "note": "领域现状"},
+        {"text": "传统方法多依赖人工设计的特征", "source": "corpusB", "locator": "corpusB:para7", "note": "已有工作"}
+      ],
+      "negative_examples": [
+        {"text": "我们证明该估计量具有一致性", "source": "corpusA", "locator": "corpusA:s005", "note": "本方新主张"},
+        {"text": "A 组均值比 B 组高 0.3 个单位", "source": "corpusC", "locator": "corpusC:p.8", "note": "量化主张"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B04", "text": "背景句若含本方新判断应改判为 claim", "covers": ["overlap", "exception"]},
+        {"rule_id": "B05", "text": "带时间状语的领域历史描述归入 background", "covers": ["temporal"]},
+        {"rule_id": "B06", "text": "纯术语定义与符号解释归入 background", "covers": ["scope"]}
+      ],
+      "ambiguity_guide": "与 claim 混淆时查 B04，仍存疑走歧义处理流程",
+      "version": "v1.0.0",
+      "parent": "",
+      "mutually_exclusive_with": ["T01"]
+    },
+    {
+      "id": "T03",
+      "name": "claim_quant",
+      "definition": "包含具体数值、比例、统计量或量级比较结果的 claim 子类",
+      "positive_examples": [
+        {"text": "准确率相对基线提升了 12 个百分点", "source": "corpusA", "locator": "corpusA:p.14", "note": "相对变化"},
+        {"text": "显著性水平设定为 0.05", "source": "corpusC", "locator": "corpusC:s011", "note": "阈值数值"}
+      ],
+      "negative_examples": [
+        {"text": "该方法具有一定优势", "source": "corpusB", "locator": "corpusB:L46", "note": "定性判断"},
+        {"text": "结果整体向好", "source": "corpusB", "locator": "corpusB:para8", "note": "模糊定性"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B07", "text": "必须出现可解析数值或量级比较，否则归 claim_qual", "covers": ["scope", "overlap"]},
+        {"rule_id": "B08", "text": "相对变化百分比亦计入量化主张", "covers": ["scope"]},
+        {"rule_id": "B09", "text": "仅含年份或编号而无量值的不算量化主张", "covers": ["exception"]}
+      ],
+      "ambiguity_guide": "数值边界存疑时查 B07 与 B09，无法判定走歧义处理流程",
+      "version": "v1.0.0",
+      "parent": "T01",
+      "mutually_exclusive_with": ["T04"]
+    },
+    {
+      "id": "T04",
+      "name": "claim_qual",
+      "definition": "仅作性质、方向或类别判断而不含具体数值的 claim 子类",
+      "positive_examples": [
+        {"text": "该方法在收敛速度上优于对照方案", "source": "corpusA", "locator": "corpusA:p.16", "note": "方向判断"},
+        {"text": "新增特征对分类边界有正向作用", "source": "corpusC", "locator": "corpusC:s012", "note": "性质判断"}
+      ],
+      "negative_examples": [
+        {"text": "准确率从 0.80 提升到 0.91", "source": "corpusA", "locator": "corpusA:p.17", "note": "含具体数值"},
+        {"text": "共纳入 240 个样本", "source": "corpusC", "locator": "corpusC:p.9", "note": "样本计数"}
+      ],
+      "boundary_rules": [
+        {"rule_id": "B10", "text": "只作方向或性质判断且无任何数值", "covers": ["scope", "overlap"]},
+        {"rule_id": "B11", "text": "含模糊量词但无数值的仍归本类", "covers": ["exception"]},
+        {"rule_id": "B12", "text": "跨段落的定性总结仍按本类处理", "covers": ["temporal"]}
+      ],
+      "ambiguity_guide": "与 claim_quant 混淆时查 B10 与 B11，存疑走歧义处理流程",
+      "version": "v1.0.0",
+      "parent": "T01",
+      "mutually_exclusive_with": ["T03"]
+    }
+  ],
+  "ambiguity_flow": {
+    "trigger_conditions": [
+      "标注者对标签归属存疑",
+      "文本同时命中两个互斥标签",
+      "出现边界规则未覆盖的新情形"
+    ],
+    "adjudicator": "第二标注员（资深）",
+    "adjudication_basis": ["标签定义", "边界规则", "既有正例与反例", "上一轮分歧裁决记录"],
+    "archive": "分歧案例写入 031_ambiguity_cases.json 并关联协议指纹",
+    "states": ["detected", "clarifying", "adjudicating", "archived"],
+    "initial_state": "detected",
+    "terminal_state": "archived"
+  }
+}

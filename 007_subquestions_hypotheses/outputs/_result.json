@@ -1,0 +1,237 @@
+{
+  "acceptance_criteria": "每个子问题有方向性假设；假设可被 026-038 的设计检验",
+  "artifacts": [
+    "007_hypotheses.json",
+    "007_hypotheses.md",
+    "007_hypotheses.csv",
+    "007_hypotheses.jsonl",
+    "007_hypotheses.html",
+    "007_variable_bindings.json",
+    "007_testability.json",
+    "007_families.json",
+    "007_directionality.json",
+    "007_self_test.json",
+    "007_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物名 007_hypotheses.json 与规格一致",
+      "evidence": "007_hypotheses.json",
+      "name": "primary_artifact_name_matches_spec",
+      "passed": true
+    },
+    {
+      "detail": "主产物可反序列化且含 dataset.hypotheses",
+      "evidence": "007_hypotheses.json",
+      "name": "primary_artifact_is_valid_json",
+      "passed": true
+    },
+    {
+      "detail": "子问题数 3 在 2-3",
+      "evidence": "007_hypotheses.json",
+      "name": "subquestion_count_in_2_3",
+      "passed": true
+    },
+    {
+      "detail": "双射=True，编号唯一=True",
+      "evidence": "007_families.json",
+      "name": "bijection_is_one_to_one",
+      "passed": true
+    },
+    {
+      "detail": "假设编号按 H1..Hn 连续",
+      "evidence": "007_hypotheses.json",
+      "name": "hypothesis_ids_follow_sequence",
+      "passed": true
+    },
+    {
+      "detail": "每条假设均有符号化与陈述化 H0/H1 及算子",
+      "evidence": "007_hypotheses.json",
+      "name": "every_hypothesis_has_formal_h0_h1",
+      "passed": true
+    },
+    {
+      "detail": "方向性检查通过 3/3",
+      "evidence": "007_directionality.json",
+      "name": "directionality_all_pass",
+      "passed": true
+    },
+    {
+      "detail": "方向集合 ['noninferiority', 'one_sided_greater', 'one_sided_less']",
+      "evidence": "007_hypotheses.json",
+      "name": "every_direction_declared_and_valid",
+      "passed": true
+    },
+    {
+      "detail": "全部 H1 使用严格不等式或 ≠，方向性明确",
+      "evidence": "007_directionality.json",
+      "name": "all_h1_use_strict_or_neq_operator",
+      "passed": true
+    },
+    {
+      "detail": "单侧假设数 3",
+      "evidence": "007_directionality.json",
+      "name": "at_least_one_one_sided_hypothesis",
+      "passed": true
+    },
+    {
+      "detail": "自变量/因变量/控制变量/结局绑定完整",
+      "evidence": "007_variable_bindings.json",
+      "name": "variable_bindings_complete",
+      "passed": true
+    },
+    {
+      "detail": "全部结局具备指标编号、量表与测量方式",
+      "evidence": "007_variable_bindings.json",
+      "name": "all_outcomes_measurable",
+      "passed": true
+    },
+    {
+      "detail": "可检验 3/3",
+      "evidence": "007_testability.json",
+      "name": "testability_engine_all_testable",
+      "passed": true
+    },
+    {
+      "detail": "得分阈值 1.0",
+      "evidence": "007_testability.json",
+      "name": "testability_score_at_threshold",
+      "passed": true
+    },
+    {
+      "detail": "无必需规则失败",
+      "evidence": "007_testability.json",
+      "name": "no_required_rule_failures",
+      "passed": true
+    },
+    {
+      "detail": "026-038 覆盖率阈值 1.0",
+      "evidence": "007_testability.json",
+      "name": "design_step_coverage_full",
+      "passed": true
+    },
+    {
+      "detail": "族系数 2，全部假设已分族并分配 α",
+      "evidence": "007_families.json",
+      "name": "families_assigned_and_numbered",
+      "passed": true
+    },
+    {
+      "detail": "族系 α 分配可由字段复算一致",
+      "evidence": "007_families.json",
+      "name": "family_alpha_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "多重校正汇总可由族系复算一致",
+      "evidence": "007_families.json",
+      "name": "multiple_correction_recomputation_matches",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 75/75 通过",
+      "evidence": "007_self_test.json",
+      "name": "self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 dataset 可完整 JSON 往返",
+      "evidence": "007_hypotheses.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数等于假设数 3",
+      "evidence": "007_hypotheses.csv",
+      "name": "csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含全部假设编号",
+      "evidence": "007_hypotheses.md",
+      "name": "markdown_contains_all_hypothesis_ids",
+      "passed": true
+    },
+    {
+      "detail": "主产物与报告声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "007_hypotheses.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "主产物与报告回写原始验收标准",
+      "evidence": "007_hypotheses.md",
+      "name": "acceptance_criterion_restated",
+      "passed": true
+    },
+    {
+      "detail": "近重复子问题对 0",
+      "evidence": "007_verification.json",
+      "name": "no_near_duplicate_subquestions",
+      "passed": true
+    },
+    {
+      "detail": "主产物 007_hypotheses.json 存在",
+      "evidence": "007_subquestions_hypotheses/outputs/007_hypotheses.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 26 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['SYNTHETIC_SELFTEST']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:56:22+00:00",
+  "metrics": {
+    "bijective": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "007_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/007_input.json",
+        "rows": 1,
+        "sha256": "001db9dbe8fc27fdbc66da1314af5095ec613d8aa08a9c00cd7e16a89c64f3af"
+      }
+    ],
+    "family_count": 2,
+    "hypothesis_count": 3,
+    "mean_testability_score": 1.0,
+    "mode": "selftest",
+    "one_sided_count": 3,
+    "self_test_passed": 75,
+    "self_test_total": 75,
+    "subquestion_count": 3,
+    "testable_count": 3
+  },
+  "mode": "selftest",
+  "note": "子问题、方向、变量、效应均来自输入材料；程序只做形式化、绑定核验与可检验性判定，不代写研究内容，也不代替 038 人工审批",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "subquestions_hypotheses",
+  "started_at": "2026-12-27T04:56:22+00:00",
+  "step": 7
+}

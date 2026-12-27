@@ -1,0 +1,14 @@
+digraph condition_graph {
+  rankdir=LR;
+  node [shape=box, style="filled,rounded", fontname="Helvetica"];
+  "C01" [label="C01 negative_control", fillcolor="#c0392b", fontcolor="#ffffff"];
+  "C02" [label="C02 baseline", fillcolor="#2c3e50", fontcolor="#ffffff"];
+  "C03" [label="C03 treatment", fillcolor="#2980b9", fontcolor="#ffffff"];
+  "C04" [label="C04 ablation", fillcolor="#8e44ad", fontcolor="#ffffff"];
+  "C05" [label="C05 positive_control", fillcolor="#27ae60", fontcolor="#ffffff"];
+  "C01" -> "C02" [label="control_anchor:chirality"];
+  "C02" -> "C03" [label="control_anchor:catechol"];
+  "C03" -> "C04" [label="single_factor:orientation"];
+  "C03" -> "C05" [label="single_factor:orientation"];
+  "C04" -> "C05" [label="single_factor:orientation"];
+}

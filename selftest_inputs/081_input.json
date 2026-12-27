@@ -1,0 +1,272 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "as_of": "2026-11-16",
+  "weights": {
+    "scope": 0.42,
+    "type": 0.12,
+    "format": 0.18,
+    "metrics": 0.16,
+    "policy": 0.12
+  },
+  "thresholds": {
+    "min_scope_cosine": 0.10,
+    "min_core_coverage": 0.34,
+    "min_candidates": 2,
+    "prep_days_min": 45,
+    "max_primary_apc_usd": 2500.0,
+    "optional_format_weight": 0.5,
+    "idf_smoothing": 1.0,
+    "min_format_items": 3
+  },
+  "manuscript": {
+    "manuscript_id": "MS-SYN-081",
+    "title": "Synthetic profile for venue matching checks",
+    "primary_field": "synthetic analytical science",
+    "article_type": "research_article",
+    "keywords": [
+      {"term": "marker stability", "weight": 0.95, "core": true},
+      {"term": "chromatographic fingerprint", "weight": 0.9, "core": true},
+      {"term": "herbal matrix", "weight": 0.8, "core": true},
+      {"term": "storage condition", "weight": 0.7, "core": true},
+      {"term": "quality control", "weight": 0.65, "core": false},
+      {"term": "method validation", "weight": 0.55, "core": false},
+      {"term": "hplc", "weight": 0.6, "core": false}
+    ],
+    "methods": [
+      "reversed phase separation",
+      "photodiode array detection"
+    ],
+    "word_count": 8400,
+    "figure_count": 6,
+    "table_count": 3,
+    "reference_count": 62,
+    "open_access_preferred": true,
+    "apc_budget_usd": 2500.0,
+    "capabilities": {
+      "double_blind_manuscript": false,
+      "structured_abstract": true,
+      "word_limit_8000": true,
+      "figure_tiff_600dpi": false,
+      "data_availability_statement": true,
+      "reference_style_vancouver": true,
+      "supplementary_material": true,
+      "cover_letter": true,
+      "graphical_abstract": false
+    },
+    "approval_ref": {
+      "step": 80,
+      "released_claim_ids": []
+    }
+  },
+  "candidates": [
+    {
+      "venue_id": "SYNV01",
+      "name": "Synthetic Journal of Separation Studies",
+      "kind": "journal",
+      "primary_field": "synthetic analytical science",
+      "scope_keywords": [
+        "marker stability",
+        "chromatographic fingerprint",
+        "storage condition",
+        "quality control",
+        "herbal matrix",
+        "method validation",
+        "hplc",
+        "chemometrics"
+      ],
+      "article_types": ["research_article", "review"],
+      "impact_factor": 3.8,
+      "quartile": "Q2",
+      "acceptance_rate": 0.24,
+      "open_access": true,
+      "apc_usd": 1800.0,
+      "deadline": {
+        "policy": "rolling",
+        "next_deadline": "",
+        "note": "synthetic rolling policy"
+      },
+      "format_requirements": [
+        {"req_id": "F01", "item": "双盲稿件正文", "capability_key": "double_blind_manuscript", "mandatory": true, "category": "review_model"},
+        {"req_id": "F02", "item": "结构式摘要 250 词以内", "capability_key": "structured_abstract", "mandatory": true, "category": "front_matter"},
+        {"req_id": "F03", "item": "正文 8000 词以内", "capability_key": "word_limit_8000", "mandatory": true, "category": "length"},
+        {"req_id": "F04", "item": "图件 600 dpi TIFF", "capability_key": "figure_tiff_600dpi", "mandatory": true, "category": "figures"},
+        {"req_id": "F05", "item": "数据可得性声明", "capability_key": "data_availability_statement", "mandatory": true, "category": "statements"},
+        {"req_id": "F06", "item": "Vancouver 参考文献格式", "capability_key": "reference_style_vancouver", "mandatory": false, "category": "references"},
+        {"req_id": "F07", "item": "图文摘要 5×13 cm", "capability_key": "graphical_abstract", "mandatory": false, "category": "figures"}
+      ],
+      "template_sources": {
+        "latex": "synthetic://author-kit/latex",
+        "word": "synthetic://author-kit/docx",
+        "guide": "synthetic://author-kit/guide"
+      },
+      "guide": {
+        "abstract_limit_words": 250,
+        "figure_format": "TIFF 600 dpi",
+        "reference_style": "Vancouver",
+        "supplementary_allowed": true,
+        "word_limit": 8000
+      }
+    },
+    {
+      "venue_id": "SYNV02",
+      "name": "Synthetic Letters in Matrix Analysis",
+      "kind": "journal",
+      "primary_field": "synthetic natural product science",
+      "scope_keywords": [
+        "marker stability",
+        "quality control",
+        "herbal matrix",
+        "extraction",
+        "phytochemical profiling"
+      ],
+      "article_types": ["research_article", "short_communication"],
+      "impact_factor": 2.4,
+      "quartile": "Q3",
+      "acceptance_rate": 0.31,
+      "open_access": false,
+      "apc_usd": 0.0,
+      "deadline": {
+        "policy": "rolling",
+        "next_deadline": "",
+        "note": "synthetic rolling policy"
+      },
+      "format_requirements": [
+        {"req_id": "G01", "item": "双盲稿件正文", "capability_key": "double_blind_manuscript", "mandatory": true, "category": "review_model"},
+        {"req_id": "G02", "item": "结构式摘要", "capability_key": "structured_abstract", "mandatory": true, "category": "front_matter"},
+        {"req_id": "G03", "item": "正文 8000 词以内", "capability_key": "word_limit_8000", "mandatory": true, "category": "length"},
+        {"req_id": "G04", "item": "补充材料单列", "capability_key": "supplementary_material", "mandatory": false, "category": "supplement"},
+        {"req_id": "G05", "item": "Vancouver 参考文献格式", "capability_key": "reference_style_vancouver", "mandatory": false, "category": "references"},
+        {"req_id": "G06", "item": "投稿信", "capability_key": "cover_letter", "mandatory": false, "category": "submission"}
+      ],
+      "template_sources": {
+        "latex": "synthetic://letters-kit/latex",
+        "word": "",
+        "guide": "synthetic://letters-kit/guide"
+      },
+      "guide": {
+        "abstract_limit_words": 200,
+        "reference_style": "Vancouver",
+        "supplementary_allowed": true,
+        "word_limit": 8000
+      }
+    },
+    {
+      "venue_id": "SYNV03",
+      "name": "Synthetic Journal of Chemometric Methods",
+      "kind": "journal",
+      "primary_field": "synthetic chemometrics",
+      "scope_keywords": [
+        "chemometrics",
+        "multivariate calibration",
+        "method validation",
+        "marker stability",
+        "storage condition",
+        "spectral preprocessing"
+      ],
+      "article_types": ["research_article", "methods_article"],
+      "impact_factor": 4.6,
+      "quartile": "Q1",
+      "acceptance_rate": 0.19,
+      "open_access": true,
+      "apc_usd": 2900.0,
+      "deadline": {
+        "policy": "fixed",
+        "next_deadline": "2027-06-30",
+        "note": "synthetic fixed cycle"
+      },
+      "format_requirements": [
+        {"req_id": "H01", "item": "双盲稿件正文", "capability_key": "double_blind_manuscript", "mandatory": true, "category": "review_model"},
+        {"req_id": "H02", "item": "结构式摘要", "capability_key": "structured_abstract", "mandatory": true, "category": "front_matter"},
+        {"req_id": "H03", "item": "正文词数上限", "capability_key": "word_limit_8000", "mandatory": true, "category": "length"},
+        {"req_id": "H04", "item": "数据可得性声明", "capability_key": "data_availability_statement", "mandatory": true, "category": "statements"},
+        {"req_id": "H05", "item": "Vancouver 参考文献格式", "capability_key": "reference_style_vancouver", "mandatory": false, "category": "references"},
+        {"req_id": "H06", "item": "图文摘要", "capability_key": "graphical_abstract", "mandatory": false, "category": "figures"}
+      ],
+      "template_sources": {
+        "latex": "synthetic://chemometrics-kit/latex",
+        "word": "synthetic://chemometrics-kit/docx",
+        "guide": ""
+      },
+      "guide": {
+        "abstract_limit_words": 250,
+        "reference_style": "Vancouver",
+        "word_limit": 8000
+      }
+    },
+    {
+      "venue_id": "SYNV04",
+      "name": "Synthetic Conference on Applied Measurement",
+      "kind": "conference",
+      "primary_field": "synthetic measurement science",
+      "scope_keywords": [
+        "method validation",
+        "quality control",
+        "instrumentation",
+        "signal processing"
+      ],
+      "article_types": ["conference_paper"],
+      "impact_factor": 0.0,
+      "quartile": "",
+      "acceptance_rate": 0.42,
+      "open_access": false,
+      "apc_usd": 600.0,
+      "deadline": {
+        "policy": "fixed",
+        "next_deadline": "2026-12-01",
+        "note": "synthetic conference cycle"
+      },
+      "format_requirements": [
+        {"req_id": "C01", "item": "四页短文", "capability_key": "word_limit_8000", "mandatory": true, "category": "length"},
+        {"req_id": "C02", "item": "匿名评审版本", "capability_key": "double_blind_manuscript", "mandatory": true, "category": "review_model"},
+        {"req_id": "C03", "item": "版权声明", "capability_key": "cover_letter", "mandatory": false, "category": "submission"}
+      ],
+      "template_sources": {
+        "latex": "synthetic://conference-kit/latex",
+        "word": "",
+        "guide": "synthetic://conference-kit/guide"
+      },
+      "guide": {
+        "page_limit": 4,
+        "blinding": "double-blind"
+      }
+    },
+    {
+      "venue_id": "SYNV05",
+      "name": "Synthetic Journal of Energy Systems",
+      "kind": "journal",
+      "primary_field": "synthetic energy systems",
+      "scope_keywords": [
+        "power grid",
+        "load forecasting",
+        "energy market",
+        "demand response"
+      ],
+      "article_types": ["research_article"],
+      "impact_factor": 5.2,
+      "quartile": "Q1",
+      "acceptance_rate": 0.12,
+      "open_access": true,
+      "apc_usd": 2200.0,
+      "deadline": {
+        "policy": "rolling",
+        "next_deadline": "",
+        "note": "synthetic rolling policy"
+      },
+      "format_requirements": [
+        {"req_id": "E01", "item": "结构式摘要", "capability_key": "structured_abstract", "mandatory": true, "category": "front_matter"},
+        {"req_id": "E02", "item": "正文词数上限", "capability_key": "word_limit_8000", "mandatory": true, "category": "length"},
+        {"req_id": "E03", "item": "数据可得性声明", "capability_key": "data_availability_statement", "mandatory": true, "category": "statements"}
+      ],
+      "template_sources": {
+        "latex": "synthetic://energy-kit/latex",
+        "word": "synthetic://energy-kit/docx",
+        "guide": "synthetic://energy-kit/guide"
+      },
+      "guide": {
+        "abstract_limit_words": 200,
+        "reference_style": "numeric"
+      }
+    }
+  ]
+}

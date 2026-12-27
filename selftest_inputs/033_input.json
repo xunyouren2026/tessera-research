@@ -1,0 +1,218 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 33,
+  "title": "学术文本主张标注手册（合成自检材料）",
+  "annotation_target": "论文摘要句中的 claim / method / other 三类标注",
+  "v1_version": "1.2.0",
+  "v2_version": "2.0.0",
+  "base_timestamp": "2026-11-15T09:00:00+00:00",
+  "v1_manual_lines": [
+    "# 标注手册 v1",
+    "标签 claim：可被证伪的断言",
+    "标签 method：研究方法描述",
+    "正例：实验组结果高于对照组",
+    "反例：感谢基金资助",
+    "边界：背景介绍不计入任何标签",
+    "临时条款：含糊表述暂按 claim 处理",
+    "歧义处理：由第三方裁决",
+    "版本：1.2.0"
+  ],
+  "v2_manual_lines": [
+    "# 标注手册 v2",
+    "标签 claim：可被证伪或可比较的实质断言",
+    "标签 method：研究方法与参数的具体描述",
+    "正例：实验组结果高于对照组",
+    "反例：感谢基金资助",
+    "新增规则：比较句一律归入 claim",
+    "新增边界：致谢与基金声明不计入 claim",
+    "边界：背景介绍不计入任何标签",
+    "歧义处理：由第三方裁决",
+    "版本：2.0.0"
+  ],
+  "v1_rules": [
+    {"rule_id": "V1-R1", "location": "tags/claim/definition", "text": "可被证伪的断言"},
+    {"rule_id": "V1-R2", "location": "tags/method/definition", "text": "研究方法描述"},
+    {"rule_id": "V1-R3", "location": "tags/claim/examples", "text": "正例与反例清单"},
+    {"rule_id": "V1-R4", "location": "tags/claim/boundary_rules", "text": "边界：背景介绍不计入任何标签"},
+    {"rule_id": "V1-R5", "location": "rules/temp_clause", "text": "含糊表述暂按 claim 处理"},
+    {"rule_id": "V1-R6", "location": "ambiguity_flow/escalation", "text": "由第三方裁决"}
+  ],
+  "tags": [
+    {
+      "name": "claim",
+      "definition": "可被证伪或可比较的实质断言，含比较级与因果句式",
+      "positive_examples": [
+        {"text": "实验组结果高于对照组", "note": "比较句"},
+        {"text": "该处理导致误差下降", "note": "因果句"}
+      ],
+      "negative_examples": [
+        {"text": "感谢基金资助", "note": "致谢"},
+        {"text": "本文结构安排如下", "note": "提纲"}
+      ],
+      "boundary_rules": [
+        "背景介绍不计入任何标签",
+        "致谢与基金声明不计入 claim"
+      ]
+    },
+    {
+      "name": "method",
+      "definition": "研究方法与关键参数的具体描述，含样本与设计流程",
+      "positive_examples": [
+        {"text": "采用随机双盲对照设计", "note": "设计"},
+        {"text": "样本按中心分层后独立观测", "note": "样本"}
+      ],
+      "negative_examples": [
+        {"text": "结果优于既有方法", "note": "属于主张"}
+      ],
+      "boundary_rules": [
+        "仅陈述结果优劣的句子归入 claim",
+        "参数缺失时仍按方法描述标注"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "case_id": "D-01",
+      "text": "实验组结果高于对照组",
+      "annotator_a_label": "claim",
+      "annotator_b_label": "other",
+      "dispute_point": "比较级句式是否计入主张",
+      "adjudication": "归入 claim，扩展定义使其覆盖比较句",
+      "resolved_by": ["R-V2-01", "R-V2-05"]
+    },
+    {
+      "case_id": "D-02",
+      "text": "感谢国家自然科学基金资助",
+      "annotator_a_label": "claim",
+      "annotator_b_label": "other",
+      "dispute_point": "致谢句是否被误标为主张",
+      "adjudication": "不计入 claim，新增排除边界",
+      "resolved_by": ["R-V2-06"]
+    },
+    {
+      "case_id": "D-03",
+      "text": "采用随机双盲对照设计，样本按中心分层",
+      "annotator_a_label": "method",
+      "annotator_b_label": "claim",
+      "dispute_point": "方法描述与结果主张之间的边界",
+      "adjudication": "含方法参数者归入 method，并明确边界",
+      "resolved_by": ["R-V2-02"]
+    },
+    {
+      "case_id": "D-04",
+      "text": "含糊表述暂按 claim 处理",
+      "annotator_a_label": "claim",
+      "annotator_b_label": "method",
+      "dispute_point": "临时条款造成的裁决不一致",
+      "adjudication": "删除临时条款，裁决过程写入 decision_log",
+      "resolved_by": ["R-V2-04", "R-V2-08"]
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "R-V2-01",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "tags/claim/definition",
+      "before_text": "可被证伪的断言",
+      "after_text": "可被证伪或可比较的实质断言，含比较级与因果句式",
+      "text": "claim 定义扩展为覆盖比较级与因果句式",
+      "reason": "D-01 裁决：比较句归入 claim，消除两名标注者的标签分歧",
+      "addresses": ["D-01"],
+      "v1_ref": "V1-R1",
+      "tag": "claim"
+    },
+    {
+      "rule_id": "R-V2-02",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "tags/method/definition",
+      "before_text": "研究方法描述",
+      "after_text": "研究方法与关键参数的具体描述，含样本与设计流程",
+      "text": "method 定义补充样本与设计参数，并明确与 claim 的边界",
+      "reason": "D-03 裁决：含方法参数的句子归入 method",
+      "addresses": ["D-03"],
+      "v1_ref": "V1-R2",
+      "tag": "method"
+    },
+    {
+      "rule_id": "R-V2-03",
+      "change_type": "kept",
+      "decision": "keep",
+      "location": "tags/claim/examples",
+      "before_text": "正例与反例清单",
+      "after_text": "正例与反例清单",
+      "text": "保留 v1 已有的正例与反例清单，不作改动",
+      "reason": "该部分在预标注中未产生分歧，按守恒原则保留",
+      "addresses": [],
+      "v1_ref": "V1-R3",
+      "tag": "claim"
+    },
+    {
+      "rule_id": "R-V2-04",
+      "change_type": "revised",
+      "decision": "revise_definition",
+      "location": "ambiguity_flow/escalation",
+      "before_text": "由第三方裁决",
+      "after_text": "由第三方裁决并逐条写入 decision_log",
+      "text": "歧义裁决须逐条留痕到 decision_log，形成可追溯记录",
+      "reason": "D-04 裁决：裁决过程必须可追溯，避免同类分歧复发",
+      "addresses": ["D-04"],
+      "v1_ref": "V1-R6",
+      "tag": "claim"
+    },
+    {
+      "rule_id": "R-V2-05",
+      "change_type": "added",
+      "decision": "add_boundary",
+      "location": "rules/comparative_claim",
+      "before_text": "",
+      "after_text": "比较级句式一律归入 claim",
+      "text": "新增规则：出现比较级或因果句式的句子一律标注为 claim",
+      "reason": "D-01 裁决：以显式规则固化比较句的归属",
+      "addresses": ["D-01"],
+      "v1_ref": "",
+      "tag": "claim"
+    },
+    {
+      "rule_id": "R-V2-06",
+      "change_type": "added",
+      "decision": "add_boundary",
+      "location": "rules/acknowledgement",
+      "before_text": "",
+      "after_text": "致谢与基金声明不计入 claim",
+      "text": "新增边界：致谢与基金资助声明一律不标注为 claim",
+      "reason": "D-02 裁决：排除被误标为主张的致谢句",
+      "addresses": ["D-02"],
+      "v1_ref": "",
+      "tag": "claim"
+    },
+    {
+      "rule_id": "R-V2-07",
+      "change_type": "kept",
+      "decision": "keep",
+      "location": "tags/claim/boundary_rules",
+      "before_text": "边界：背景介绍不计入任何标签",
+      "after_text": "边界：背景介绍不计入任何标签",
+      "text": "保留 v1 已有的背景介绍边界规则",
+      "reason": "该边界规则在预标注中未产生分歧，按守恒原则保留",
+      "addresses": [],
+      "v1_ref": "V1-R4",
+      "tag": "claim"
+    },
+    {
+      "rule_id": "R-V2-08",
+      "change_type": "deleted",
+      "decision": "remove_clause",
+      "location": "rules/temp_clause",
+      "before_text": "含糊表述暂按 claim 处理",
+      "after_text": "",
+      "text": "删除临时条款：该条款导致裁决不一致，予以废止",
+      "reason": "D-04 裁决：废止引发分歧的临时条款",
+      "addresses": ["D-04"],
+      "v1_ref": "V1-R5",
+      "tag": "claim"
+    }
+  ]
+}

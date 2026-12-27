@@ -1,0 +1,1061 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "search_execution",
+      "expected": "search_execution",
+      "name": "spec_slug",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "014_raw_exports",
+      "expected": "014_raw_exports",
+      "name": "artifact_rel_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "artifact_is_directory",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": [
+        "csv",
+        "json",
+        "ris",
+        "bibtex"
+      ],
+      "expected": [
+        "csv",
+        "json",
+        "ris",
+        "bibtex"
+      ],
+      "name": "supported_formats",
+      "passed": true
+    },
+    {
+      "actual": [
+        "registered",
+        "exported"
+      ],
+      "expected": [
+        "registered",
+        "exported"
+      ],
+      "name": "state_events_have_export",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "terminal_states_contain_verified",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace_collapse",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode_accents",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/abc",
+      "expected": "10.1000/abc",
+      "name": "normalize_doi_url",
+      "passed": true
+    },
+    {
+      "actual": "10.5555/xyz_1",
+      "expected": "10.5555/xyz_1",
+      "name": "normalize_doi_prefix",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/abc",
+      "expected": "10.1000/abc",
+      "name": "normalize_doi_tail",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_valid_doi_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_valid_doi_bad",
+      "passed": true
+    },
+    {
+      "actual": "x",
+      "expected": "x",
+      "name": "normalize_title_stable",
+      "passed": true
+    },
+    {
+      "actual": "doi:10.1000/abc",
+      "expected": "doi:10.1000/abc",
+      "name": "record_identity_key_doi",
+      "passed": true
+    },
+    {
+      "actual": "title:fe89d94c5e7ed233",
+      "expected": "title:fe89d94c5e7ed233",
+      "name": "record_identity_key_title_fallback",
+      "passed": true
+    },
+    {
+      "actual": "ACM Digital Library",
+      "expected": "ACM Digital Library",
+      "name": "normalize_database_alias",
+      "passed": true
+    },
+    {
+      "actual": "CNKI",
+      "expected": "CNKI",
+      "name": "normalize_database_cnki",
+      "passed": true
+    },
+    {
+      "actual": "Unknown DB",
+      "expected": "Unknown DB",
+      "name": "normalize_database_unknown_kept",
+      "passed": true
+    },
+    {
+      "actual": "ieee_xplore",
+      "expected": "ieee_xplore",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 2021,
+      "expected": 2021,
+      "name": "parse_year_extract",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "parse_year_invalid",
+      "passed": true
+    },
+    {
+      "actual": "Hello",
+      "expected": "Hello",
+      "name": "pick_field_alias",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B"
+      ],
+      "expected": [
+        "A",
+        "B"
+      ],
+      "name": "pick_field_list_preserved",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "expected": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "name": "sha256_hello",
+      "passed": true
+    },
+    {
+      "actual": "cbf29ce484222325",
+      "expected": "cbf29ce484222325",
+      "name": "fnv_empty",
+      "passed": true
+    },
+    {
+      "actual": "85944171f73967e8",
+      "expected": "85944171f73967e8",
+      "name": "fnv_foobar",
+      "passed": true
+    },
+    {
+      "actual": "af63dc4c8601ec8c",
+      "expected": "af63dc4c8601ec8c",
+      "name": "fnv_a",
+      "passed": true
+    },
+    {
+      "actual": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "expected": "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777",
+      "name": "stable_object_digest_key_order",
+      "passed": true
+    },
+    {
+      "actual": "0d415ec6db084f69fb1bd1861de6cfc92273636bba29371b659eb440c70a102f",
+      "expected": "0d415ec6db084f69fb1bd1861de6cfc92273636bba29371b659eb440c70a102f",
+      "name": "batch_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "batch_fingerprint_content_sensitive",
+      "passed": true
+    },
+    {
+      "actual": "(\"llm\" OR ner) AND 2015-2024[PY]",
+      "expected": "(\"llm\" OR ner) AND 2015-2024[PY]",
+      "name": "canonicalize_query_known",
+      "passed": true
+    },
+    {
+      "actual": "(a OR b)",
+      "expected": "(a OR b)",
+      "name": "canonicalize_query_paren",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_query_keeps_phrase",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_query_phrase_normalized",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_query_drops_bool",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_csv_count",
+      "passed": true
+    },
+    {
+      "actual": "Doe, Jane",
+      "expected": "Doe, Jane",
+      "name": "parse_csv_quoted_comma",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_csv_missing_header_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_csv_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_json_array_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_json_wrapped_records",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_json_lines_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_json_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_json_non_object_item_raises",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_ris_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Auth A",
+        "Auth B"
+      ],
+      "expected": [
+        "Auth A",
+        "Auth B"
+      ],
+      "name": "parse_ris_multivalue_authors",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_ris_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_bibtex_count",
+      "passed": true
+    },
+    {
+      "actual": "A {Nested} Title",
+      "expected": "A {Nested} Title",
+      "name": "parse_bibtex_nested_brace",
+      "passed": true
+    },
+    {
+      "actual": "Second Title",
+      "expected": "Second Title",
+      "name": "parse_bibtex_quoted_value",
+      "passed": true
+    },
+    {
+      "actual": "K1",
+      "expected": "K1",
+      "name": "parse_bibtex_entry_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_bibtex_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "X1",
+      "expected": "X1",
+      "name": "coerce_record_id",
+      "passed": true
+    },
+    {
+      "actual": "A Title",
+      "expected": "A Title",
+      "name": "coerce_record_title_ws",
+      "passed": true
+    },
+    {
+      "actual": "Author A; Author B",
+      "expected": "Author A; Author B",
+      "name": "coerce_record_authors_join",
+      "passed": true
+    },
+    {
+      "actual": 2021,
+      "expected": 2021,
+      "name": "coerce_record_year",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/abc",
+      "expected": "10.1000/abc",
+      "name": "coerce_record_doi",
+      "passed": true
+    },
+    {
+      "actual": "doi:10.1000/abc",
+      "expected": "doi:10.1000/abc",
+      "name": "coerce_record_norm_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_record_has_doi",
+      "passed": true
+    },
+    {
+      "actual": "B9-0003",
+      "expected": "B9-0003",
+      "name": "coerce_record_fallback_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_conservation_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_conservation_false",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "detect_duplicate_group_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "detect_duplicate_group_size",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "detect_duplicate_no_false_positive",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Web of Science"
+      ],
+      "expected": [
+        "Web of Science"
+      ],
+      "name": "find_missing_databases",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A1",
+        "A3"
+      ],
+      "expected": [
+        "A1",
+        "A3"
+      ],
+      "name": "effective_batch_ids_dedup",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "compute_parsed_totals_raw",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "compute_parsed_totals_effective",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "cross_db_cluster_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CNKI",
+        "PubMed",
+        "Scopus"
+      ],
+      "expected": [
+        "CNKI",
+        "PubMed",
+        "Scopus"
+      ],
+      "name": "cross_db_cluster_dbs",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "cross_db_cluster_size",
+      "passed": true
+    },
+    {
+      "actual": "exported",
+      "expected": "exported",
+      "name": "transition_batch_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "transition_history_recorded",
+      "passed": true
+    },
+    {
+      "actual": "parsed",
+      "expected": "parsed",
+      "name": "transition_batch_parse_ok_legal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_wrong_from_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_unknown_event_raises",
+      "passed": true
+    },
+    {
+      "actual": "verified",
+      "expected": "verified",
+      "name": "lifecycle_verified",
+      "passed": true
+    },
+    {
+      "actual": "duplicate",
+      "expected": "duplicate",
+      "name": "lifecycle_duplicate",
+      "passed": true
+    },
+    {
+      "actual": "count_mismatch",
+      "expected": "count_mismatch",
+      "name": "lifecycle_mismatch",
+      "passed": true
+    },
+    {
+      "actual": "parse_error",
+      "expected": "parse_error",
+      "name": "lifecycle_parse_error",
+      "passed": true
+    },
+    {
+      "actual": "missing",
+      "expected": "missing",
+      "name": "missing_state",
+      "passed": true
+    },
+    {
+      "actual": "missing_export",
+      "expected": "missing_export",
+      "name": "missing_issue_recorded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_batch_schema_bad_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_iso_date_bad",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-10",
+      "expected": "2026-01-10",
+      "name": "parse_iso_date_good",
+      "passed": true
+    },
+    {
+      "actual": {
+        "batch_id": "B",
+        "database": "PubMed",
+        "export_format": "csv",
+        "parsed_count": 2,
+        "path": "a.csv",
+        "sha256": "h",
+        "size_bytes": 10
+      },
+      "expected": {
+        "batch_id": "B",
+        "database": "PubMed",
+        "export_format": "csv",
+        "parsed_count": 2,
+        "path": "a.csv",
+        "sha256": "h",
+        "size_bytes": 10
+      },
+      "name": "roundtrip_manifest",
+      "passed": true
+    },
+    {
+      "actual": {
+        "authors": "Author A; Author B",
+        "batch_id": "B1",
+        "database": "PubMed",
+        "doi": "10.1000/abc",
+        "duplicate_export": false,
+        "norm_key": "doi:10.1000/abc",
+        "ordinal": 1,
+        "record_id": "X1",
+        "title": "A Title",
+        "venue": "Venue",
+        "year": 2021
+      },
+      "expected": {
+        "authors": "Author A; Author B",
+        "batch_id": "B1",
+        "database": "PubMed",
+        "doi": "10.1000/abc",
+        "duplicate_export": false,
+        "norm_key": "doi:10.1000/abc",
+        "ordinal": 1,
+        "record_id": "X1",
+        "title": "A Title",
+        "venue": "Venue",
+        "year": 2021
+      },
+      "name": "roundtrip_rawrecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "batch_id": "B",
+        "code": "c",
+        "message": "m",
+        "severity": "error"
+      },
+      "expected": {
+        "batch_id": "B",
+        "code": "c",
+        "message": "m",
+        "severity": "error"
+      },
+      "name": "roundtrip_batchissue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "batch_id": "L1",
+        "canonical_query": "",
+        "content_sha256": "",
+        "database": "",
+        "database_raw": "",
+        "declared_hits": 0,
+        "execution_date": "",
+        "export_format": "",
+        "file_name": "",
+        "fingerprint": "",
+        "history": [
+          {
+            "at": "2026-12-27T04:56:28+00:00",
+            "event": "export",
+            "from": "registered",
+            "to": "exported"
+          },
+          {
+            "at": "2026-12-27T04:56:28+00:00",
+            "event": "parse_ok",
+            "from": "exported",
+            "to": "parsed"
+          },
+          {
+            "at": "2026-12-27T04:56:28+00:00",
+            "event": "verify_ok",
+            "from": "parsed",
+            "to": "verified"
+          }
+        ],
+        "is_duplicate_export": false,
+        "issues": [],
+        "parsed_count": 0,
+        "query": "",
+        "raw_export": "",
+        "records": [],
+        "state": "verified"
+      },
+      "expected": {
+        "batch_id": "L1",
+        "canonical_query": "",
+        "content_sha256": "",
+        "database": "",
+        "database_raw": "",
+        "declared_hits": 0,
+        "execution_date": "",
+        "export_format": "",
+        "file_name": "",
+        "fingerprint": "",
+        "history": [
+          {
+            "at": "2026-12-27T04:56:28+00:00",
+            "event": "export",
+            "from": "registered",
+            "to": "exported"
+          },
+          {
+            "at": "2026-12-27T04:56:28+00:00",
+            "event": "parse_ok",
+            "from": "exported",
+            "to": "parsed"
+          },
+          {
+            "at": "2026-12-27T04:56:28+00:00",
+            "event": "verify_ok",
+            "from": "parsed",
+            "to": "verified"
+          }
+        ],
+        "is_duplicate_export": false,
+        "issues": [],
+        "parsed_count": 0,
+        "query": "",
+        "raw_export": "",
+        "records": [],
+        "state": "verified"
+      },
+      "name": "roundtrip_exportbatch",
+      "passed": true
+    },
+    {
+      "actual": {
+        "batch_ids": [
+          "A",
+          "B"
+        ],
+        "fingerprint": "f",
+        "reason": "r",
+        "representative_id": "A",
+        "size": 2
+      },
+      "expected": {
+        "batch_ids": [
+          "A",
+          "B"
+        ],
+        "fingerprint": "f",
+        "reason": "r",
+        "representative_id": "A",
+        "size": 2
+      },
+      "name": "roundtrip_duplicategroup",
+      "passed": true
+    },
+    {
+      "actual": {
+        "databases": [
+          "A",
+          "B"
+        ],
+        "norm_key": "doi:10/1",
+        "record_ids": [
+          "1",
+          "2"
+        ],
+        "size": 2
+      },
+      "expected": {
+        "databases": [
+          "A",
+          "B"
+        ],
+        "norm_key": "doi:10/1",
+        "record_ids": [
+          "1",
+          "2"
+        ],
+        "size": 2
+      },
+      "name": "roundtrip_crossdbcluster",
+      "passed": true
+    },
+    {
+      "actual": {
+        "batches": [
+          {
+            "batch_id": "BX",
+            "canonical_query": "a AND b",
+            "content_sha256": "abc",
+            "database": "PubMed",
+            "database_raw": "pubmed",
+            "declared_hits": 1,
+            "execution_date": "2026-01-10",
+            "export_format": "csv",
+            "file_name": "BX_pubmed.csv",
+            "fingerprint": "fp",
+            "history": [
+              {
+                "at": "2026-01-10T00:00:00+00:00",
+                "event": "export",
+                "from": "registered",
+                "to": "exported"
+              }
+            ],
+            "is_duplicate_export": false,
+            "issues": [
+              {
+                "batch_id": "BX",
+                "code": "probe",
+                "message": "probe issue",
+                "severity": "warning"
+              }
+            ],
+            "parsed_count": 1,
+            "query": "a AND b",
+            "raw_export": "id,title\nx,Title X",
+            "records": [
+              {
+                "authors": "Author A",
+                "batch_id": "BX",
+                "database": "PubMed",
+                "doi": "10.1000/x",
+                "duplicate_export": false,
+                "norm_key": "doi:10.1000/x",
+                "ordinal": 1,
+                "record_id": "x",
+                "title": "Title X",
+                "venue": "Venue",
+                "year": 2021
+              }
+            ],
+            "state": "verified"
+          }
+        ],
+        "config": {
+          "min_export_files": 2
+        },
+        "cross_db_clusters": [
+          {
+            "databases": [
+              "PubMed",
+              "Scopus"
+            ],
+            "norm_key": "doi:10.1000/x",
+            "record_ids": [
+              "x",
+              "y"
+            ],
+            "size": 2
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "duplicate_groups": [
+          {
+            "batch_ids": [
+              "BX",
+              "BY"
+            ],
+            "fingerprint": "fp",
+            "reason": "probe",
+            "representative_id": "BX",
+            "size": 2
+          }
+        ],
+        "effective_batch_ids": [
+          "BX"
+        ],
+        "execution_date": "2026-01-10",
+        "expected_databases": [
+          "PubMed",
+          "Scopus"
+        ],
+        "grand_total_effective": 1,
+        "grand_total_raw": 2,
+        "missing_databases": [
+          "Scopus"
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "protocol_id": "P",
+        "protocol_ref": "",
+        "spec_acceptance": "acceptance",
+        "spec_duty": "duty"
+      },
+      "expected": {
+        "batches": [
+          {
+            "batch_id": "BX",
+            "canonical_query": "a AND b",
+            "content_sha256": "abc",
+            "database": "PubMed",
+            "database_raw": "pubmed",
+            "declared_hits": 1,
+            "execution_date": "2026-01-10",
+            "export_format": "csv",
+            "file_name": "BX_pubmed.csv",
+            "fingerprint": "fp",
+            "history": [
+              {
+                "at": "2026-01-10T00:00:00+00:00",
+                "event": "export",
+                "from": "registered",
+                "to": "exported"
+              }
+            ],
+            "is_duplicate_export": false,
+            "issues": [
+              {
+                "batch_id": "BX",
+                "code": "probe",
+                "message": "probe issue",
+                "severity": "warning"
+              }
+            ],
+            "parsed_count": 1,
+            "query": "a AND b",
+            "raw_export": "id,title\nx,Title X",
+            "records": [
+              {
+                "authors": "Author A",
+                "batch_id": "BX",
+                "database": "PubMed",
+                "doi": "10.1000/x",
+                "duplicate_export": false,
+                "norm_key": "doi:10.1000/x",
+                "ordinal": 1,
+                "record_id": "x",
+                "title": "Title X",
+                "venue": "Venue",
+                "year": 2021
+              }
+            ],
+            "state": "verified"
+          }
+        ],
+        "config": {
+          "min_export_files": 2
+        },
+        "cross_db_clusters": [
+          {
+            "databases": [
+              "PubMed",
+              "Scopus"
+            ],
+            "norm_key": "doi:10.1000/x",
+            "record_ids": [
+              "x",
+              "y"
+            ],
+            "size": 2
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "duplicate_groups": [
+          {
+            "batch_ids": [
+              "BX",
+              "BY"
+            ],
+            "fingerprint": "fp",
+            "reason": "probe",
+            "representative_id": "BX",
+            "size": 2
+          }
+        ],
+        "effective_batch_ids": [
+          "BX"
+        ],
+        "execution_date": "2026-01-10",
+        "expected_databases": [
+          "PubMed",
+          "Scopus"
+        ],
+        "grand_total_effective": 1,
+        "grand_total_raw": 2,
+        "missing_databases": [
+          "Scopus"
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "protocol_id": "P",
+        "protocol_ref": "",
+        "spec_acceptance": "acceptance",
+        "spec_duty": "duty"
+      },
+      "name": "roundtrip_batchregistry",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "roundtrip_registry_batch_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "roundtrip_registry_nested_records",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_manifest_all_ok",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "verify_manifest_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_manifest_detects_change",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    }
+  ],
+  "generated_at": "2026-12-27T04:56:28+00:00",
+  "passed": 107,
+  "step": 14,
+  "total": 107
+}

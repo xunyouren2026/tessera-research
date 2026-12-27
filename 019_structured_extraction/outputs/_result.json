@@ -1,0 +1,206 @@
+{
+  "acceptance_criteria": "六列齐全；每个字段标注来源（章节/摘要）；无信息填「未报告」不留空",
+  "artifacts": [
+    "019_extractions.json",
+    "019_extractions_detail.json",
+    "019_records.jsonl",
+    "019_field_matrix.csv",
+    "019_six_columns.csv",
+    "019_missing_stats.json",
+    "019_consistency.json",
+    "019_conflicts.json",
+    "019_verification.json",
+    "019_self_test.json",
+    "019_extractions.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物记录数 4 / 实际 4，表单版本 1.2.0",
+      "evidence": "019_extractions.json",
+      "name": "main_artifact_records_match",
+      "passed": true
+    },
+    {
+      "detail": "每篇覆盖六列核心列 6 列",
+      "evidence": "019_six_columns.csv",
+      "name": "six_core_columns_complete",
+      "passed": true
+    },
+    {
+      "detail": "64/64 字段带章节/页码/段落/表号",
+      "evidence": "019_field_matrix.csv",
+      "name": "every_field_has_source_locator",
+      "passed": true
+    },
+    {
+      "detail": "33/33 有值字段引句逐字定位通过",
+      "evidence": "019_verification.json",
+      "name": "every_value_field_quote_verified",
+      "passed": true
+    },
+    {
+      "detail": "非空引句 33 条，未定位 0 条",
+      "evidence": "019_verification.json",
+      "name": "no_forged_quotes",
+      "passed": true
+    },
+    {
+      "detail": "缺失字段 31 个全部显式标记，无未标记空值",
+      "evidence": "019_missing_stats.json",
+      "name": "missing_explicitly_marked_no_blanks",
+      "passed": true
+    },
+    {
+      "detail": "CSV 复算缺失 31，统计 31；CSV 行 64 / 单元格 64",
+      "evidence": "019_field_matrix.csv",
+      "name": "missing_stats_recomputable_from_csv",
+      "passed": true
+    },
+    {
+      "detail": "1/1 数值字段完成量纲规范化",
+      "evidence": "019_consistency.json",
+      "name": "unit_dimension_normalization_applied",
+      "passed": true
+    },
+    {
+      "detail": "4/4 篇抽取人与复核人相互独立",
+      "evidence": "019_extractions_detail.json",
+      "name": "reviewer_independence",
+      "passed": true
+    },
+    {
+      "detail": "全部记录表单版本兼容，主产物指纹与当前表单一致",
+      "evidence": "019_extractions.json",
+      "name": "form_version_and_fingerprint_consistent",
+      "passed": true
+    },
+    {
+      "detail": "冲突 0 组均带复核状态并保留双方取值",
+      "evidence": "019_conflicts.json",
+      "name": "conflicts_recorded_with_review_state",
+      "passed": true
+    },
+    {
+      "detail": "一致性报告 7 / 应报 7 字段",
+      "evidence": "019_consistency.json",
+      "name": "consistency_reports_complete",
+      "passed": true
+    },
+    {
+      "detail": "schema 错误 0 条",
+      "evidence": "019_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "主产物全部记录反序列化后与写入内容一致",
+      "evidence": "019_extractions.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 135/135 通过，用例数 135 >= 40",
+      "evidence": "019_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部 4 篇记录 id",
+      "evidence": "019_extractions.md",
+      "name": "report_contains_all_records",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "019_extractions.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "019_extractions.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物 019_extractions.json 存在",
+      "evidence": "019_structured_extraction/outputs/019_extractions.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_018']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:00+00:00",
+  "metrics": {
+    "conflict_count": 0,
+    "consistency_field_count": 7,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "019_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/019_input.json",
+        "rows": 1,
+        "sha256": "f972d36dd5db96b230abaafeff04c3b333215efb6d3ef759256fb090fead5317"
+      },
+      {
+        "name": "upstream_018",
+        "origin": "UPSTREAM_STEP_018",
+        "path": "018_fulltext_screening/outputs/018_screening_ft.csv",
+        "rows": 1,
+        "sha256": "58587036f5b8f33042e2dd2d1008d6eb894cd177a294ab1bcb2b507ba8b6d15a"
+      }
+    ],
+    "field_cell_count": 64,
+    "field_count": 16,
+    "form_fingerprint": "b6dab3ad611705b69fcda4c2cb6a3d0f7a046bd759771a63d066575630f7586a",
+    "form_version": "1.2.0",
+    "missing_cells": 31,
+    "mode": "real",
+    "overall_missing_rate": 0.484375,
+    "quote_verbatim_count": 33,
+    "quote_verified_count": 33,
+    "record_count": 4,
+    "schema_error_count": 0,
+    "schema_warning_count": 0,
+    "self_test_passed": 135,
+    "self_test_total": 135,
+    "six_core_columns": 6,
+    "upstream_steps_used": [
+      18
+    ]
+  },
+  "mode": "real",
+  "note": "字段值、来源定位、原文引句、抽取人与复核人均来自输入材料；程序只做形式校验、逐字引句定位、单位量纲规范化与结构化复算，不代写研究内容，不裁决冲突值",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "structured_extraction",
+  "started_at": "2026-12-27T05:01:00+00:00",
+  "step": 19
+}

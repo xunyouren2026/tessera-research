@@ -1,0 +1,229 @@
+    def _checks(self, report_text: str | None = None) -> list[Check]:
+        """把 014 验收标准逐条转成基于产物内容/真实结果的复核断言。"""
+        registry = self.registry
+        checks: list[Check] = []
+        if registry is None:
+            return [Check("registry_loaded", False, "登记表未装载")]
+
+        # 报告文本：允许在报告尚未落盘时直接对渲染字符串断言。
+        if report_text is None:
+            try:
+                report_text = self.store.read_text(ARTIFACT_REPORT)
+            except (FileNotFoundError, OSError):
+                report_text = ""
+
+        dir_path = self.store.resolve(ARTIFACT_DIR)
+        export_files = sorted(
+            p for p in dir_path.glob("*")
+            if p.is_file() and p.name != "_index.json"
+            and not p.name.startswith("014_export_report")
+        ) if dir_path.is_dir() else []
+
+        # 1) 目录型产物内至少 min_export_files 个真实导出文件。
+        checks.append(Check(
+            "at_least_two_export_files",
+            len(self.export_rels) >= int(self.config["min_export_files"]),
+            f"原样落盘导出文件 {len(self.export_rels)} 个，"
+            f"目录内可见 {len(export_files)} 个",
+            ARTIFACT_INDEX))
+
+        # 2) _index.json 存在且列出的文件数等于导出批次落盘数。
+        index_ok = self.store.exists(ARTIFACT_INDEX)
+        index_payload = self.store.read_json(ARTIFACT_INDEX) if index_ok else {}
+        listed = index_payload.get("files", []) if isinstance(index_payload, Mapping) else []
+        checks.append(Check(
+            "index_lists_every_export_file",
+            index_ok and len(listed) == len(self.export_rels)
+            and bool(listed),
+            f"清单登记 {len(listed)} 个文件，落盘 {len(self.export_rels)} 个",
+            ARTIFACT_INDEX))
+
+        # 3) 清单内每个 SHA-256 都能按当前文件字节重算得到（可校验）。
+        recomputed = []
+        for entry in listed:
+            if not isinstance(entry, Mapping):
+                recomputed.append(False)
+                continue
+            path = self.store.resolve(str(entry.get("path", "")))
+            if not path.is_file():
+                recomputed.append(False)
+                continue
+            recomputed.append(io.sha256_file(path) == entry.get("sha256", ""))
+        checks.append(Check(
+            "index_hashes_recompute",
+            bool(recomputed) and all(recomputed),
+            f"{sum(recomputed)}/{len(recomputed)} 个导出文件哈希复核一致",
+            ARTIFACT_INDEX))
+
+        # 4) 原始导出保留不修改：文件字节 == 输入 raw_export 文本。
+        preserved = []
+        for batch in registry.batches:
+            if batch.state == "missing":
+                continue
+            path = self.store.resolve(f"{ARTIFACT_DIR}/{batch.file_name}")
+            if not path.is_file():
+                preserved.append(False)
+                continue
+            on_disk = path.read_text(encoding=io.ENCODING)
+            preserved.append(on_disk == batch.raw_export
+                             and io.sha256_file(path) == batch.content_sha256)
+        checks.append(Check(
+            "raw_export_preserved_unmodified",
+            bool(preserved) and all(preserved),
+            f"{sum(preserved)}/{len(preserved)} 个导出文件与输入文本字节一致",
+            ARTIFACT_INTEGRITY_JSON))
+
+        # 5) 批内计数守恒：声明命中数 == 实际解析记录数。
+        real_batches = [b for b in registry.batches if b.state != "missing"]
+        conserved_flags = [verify_count_conservation(b) for b in real_batches]
+        checks.append(Check(
+            "declared_hits_equals_parsed_count",
+            bool(conserved_flags) and all(conserved_flags),
+            f"{sum(conserved_flags)}/{len(conserved_flags)} 个批次命中数守恒",
+            ARTIFACT_VERIFICATION_JSON))
+
+        # 6) 守恒结果被逐批写入验收汇总产物。
+        verification = self.store.read_json(ARTIFACT_VERIFICATION_JSON) \
+            if self.store.exists(ARTIFACT_VERIFICATION_JSON) else {}
+        cons_rows = verification.get("conservation", []) \
+            if isinstance(verification, Mapping) else []
+        checks.append(Check(
+            "count_conservation_recorded",
+            len(cons_rows) == len(real_batches)
+            and all("status" in row for row in cons_rows),
+            f"守恒记录 {len(cons_rows)} 条，应等于实际批次 {len(real_batches)}",
+            ARTIFACT_VERIFICATION_JSON))
+
+        # 7) 检索式与执行日期逐批登记完整。
+        registry_payload = self.store.read_json(ARTIFACT_REGISTRY_JSON) \
+            if self.store.exists(ARTIFACT_REGISTRY_JSON) else {}
+        stored_batches = registry_payload.get("registry", {}).get("batches", []) \
+            if isinstance(registry_payload, Mapping) else []
+        query_ok = (len(stored_batches) == len(registry.batches)
+                    and all(isinstance(b, Mapping)
+                            and str(b.get("execution_date", ""))
+                            == registry.execution_date
+                            for b in stored_batches)
+                    and all(str(b.get("query", "")).strip()
+                            for b in stored_batches
+                            if b.get("state") != "missing"))
+        checks.append(Check(
+            "query_and_date_recorded",
+            query_ok,
+            f"{len(stored_batches)} 个批次均记录检索式与执行日期 "
+            f"{registry.execution_date}",
+            ARTIFACT_REGISTRY_JSON))
+
+        # 8) 重复导出检测：登记表含全部批次指纹，分组与算法复算一致。
+        fingerprint_registry = [b.fingerprint for b in registry.batches
+                                if b.state != "missing"]
+        recomputed_groups = detect_duplicate_batches(
+            [b for b in registry.batches if b.state != "missing"])
+        groups_match = (len(recomputed_groups)
+                        == len(registry.duplicate_groups)
+                        and all(g.fingerprint == h.fingerprint
+                                for g, h in zip(recomputed_groups,
+                                                registry.duplicate_groups)))
+        checks.append(Check(
+            "duplicate_export_detection_recorded",
+            len(fingerprint_registry) == len(real_batches)
+            and all(len(fp) == 64 for fp in fingerprint_registry)
+            and groups_match,
+            f"指纹 {len(fingerprint_registry)} 个，重复组 "
+            f"{len(registry.duplicate_groups)} 组",
+            ARTIFACT_VERIFICATION_JSON))
+
+        # 9) 缺失批次显式标记：差集一致且存在 state=missing 的批次。
+        expected_set = set(registry.expected_databases)
+        present_set = {b.database for b in registry.batches
+                       if b.state != "missing"}
+        missing_expected = sorted(expected_set - present_set)
+        missing_batches = [b for b in registry.batches
+                           if b.state == "missing"]
+        checks.append(Check(
+            "missing_batches_explicitly_flagged",
+            missing_expected == registry.missing_databases
+            and len(missing_batches) == len(registry.missing_databases)
+            and all(b.issues for b in missing_batches),
+            f"缺失库 {registry.missing_databases}，显式标记批次 "
+            f"{len(missing_batches)} 个",
+            ARTIFACT_VERIFICATION_JSON))
+
+        # 10) 批次状态机：每个批次终态合法且审计轨迹非空。
+        state_ok = all(b.state in BATCH_STATES and b.state in TERMINAL_STATES
+                       and len(b.history) >= 2 for b in registry.batches)
+        checks.append(Check(
+            "batch_state_machine_terminal",
+            state_ok,
+            f"{sum(1 for b in registry.batches if b.state in TERMINAL_STATES)}"
+            f"/{len(registry.batches)} 个批次处于合法终态",
+            ARTIFACT_REGISTRY_JSON))
+
+        # 11) 跨库记录标识规范化：JSONL 每条有规范键，合法 DOI 用 doi: 前缀。
+        records = io.read_jsonl(self.store.resolve(ARTIFACT_RECORDS_JSONL)) \
+            if self.store.exists(ARTIFACT_RECORDS_JSONL) else []
+        norm_ok = (bool(records)
+                   and all(isinstance(r, Mapping) and str(r.get("norm_key", ""))
+                           and (not r.get("doi") or
+                                str(r.get("norm_key", "")).startswith("doi:"))
+                           for r in records))
+        checks.append(Check(
+            "cross_db_identity_normalized",
+            norm_ok,
+            f"{len(records)} 条记录均带规范化跨库标识键",
+            ARTIFACT_RECORDS_JSONL))
+
+        # 12) JSONL 记录行数 == 所有批次解析记录之和。
+        total_parsed = sum(b.parsed_count for b in registry.batches)
+        checks.append(Check(
+            "records_jsonl_row_count_conserved",
+            len(records) == total_parsed,
+            f"JSONL 行数 {len(records)} == 解析记录总数 {total_parsed}",
+            ARTIFACT_RECORDS_JSONL))
+
+        # 13) 跨库簇与记录重算一致。
+        recomputed_clusters = detect_cross_database_records(
+            [RawRecord.from_dict(r) for r in records])
+        checks.append(Check(
+            "cross_database_duplicates_detected",
+            len(recomputed_clusters) == len(registry.cross_db_clusters),
+            f"跨库簇 {len(registry.cross_db_clusters)} 组，重算 "
+            f"{len(recomputed_clusters)} 组",
+            ARTIFACT_VERIFICATION_JSON))
+
+        # 14) 多格式渲染：md/json/csv/jsonl 产物齐全且非空。
+        rendered = [ARTIFACT_REPORT, ARTIFACT_REGISTRY_JSON,
+                    ARTIFACT_REGISTRY_CSV, ARTIFACT_RECORDS_JSONL]
+        render_ok = all(self.store.exists(name)
+                        and self.store.resolve(name).stat().st_size > 0
+                        for name in rendered)
+        checks.append(Check(
+            "multi_format_rendering_present",
+            render_ok,
+            "Markdown / JSON / CSV / JSONL 四类产物均存在且非空",
+            ARTIFACT_REPORT))
+
+        # 15) 内嵌自测全部通过（写进独立产物）。
+        cases_ok = (bool(self.selftest_results)
+                    and all(c["passed"] for c in self.selftest_results))
+        checks.append(Check(
+            "module_self_test_all_passed",
+            cases_ok,
+            f"内嵌自测 {sum(1 for c in self.selftest_results if c['passed'])}"
+            f"/{len(self.selftest_results)} 通过",
+            ARTIFACT_SELFTEST))
+
+        # 16) 报告回写协议编号、执行日期与原始验收标准，且不含占位词。
+        report_ok = (bool(report_text)
+                     and len(report_text) >= 200
+                     and registry.execution_date in report_text
+                     and (not registry.protocol_id
+                          or registry.protocol_id in report_text)
+                     and spec_of(STEP_NUM).acceptance[:8] in report_text)
+        checks.append(Check(
+            "report_declares_protocol_and_acceptance",
+            report_ok,
+            "报告回写协议编号/执行日期/验收标准，且无占位标记",
+            ARTIFACT_REPORT))
+
+        return checks

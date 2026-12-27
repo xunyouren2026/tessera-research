@@ -1,0 +1,127 @@
+{
+  "baseline_resolution": {
+    "discrepancies": [
+      "上游 057 未提供结构化 run_conditions 块；权威基线条件取输入声明，交叉核对结果如实记录"
+    ],
+    "source": "input_declared_baseline",
+    "upstream_057_available": true,
+    "upstream_cross_check": {
+      "all_observed_match": true,
+      "comparisons": [
+        {
+          "declared": "20261115",
+          "field": "seed",
+          "observed": "20261115",
+          "status": "match"
+        },
+        {
+          "declared": "ENV-057-CPU-01",
+          "field": "environment_snapshot_id",
+          "observed": "ENV-057-CPU-01",
+          "status": "match"
+        },
+        {
+          "declared": "PROTO-057-FROZEN-01",
+          "field": "protocol_version",
+          "observed": "PROTO-057-FROZEN-01",
+          "status": "match"
+        },
+        {
+          "declared": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+          "field": "evaluation_set_sha256",
+          "observed": null,
+          "status": "upstream_does_not_expose_eval_set_sha256_declared_authoritative"
+        }
+      ],
+      "evaluation_set_sha256_source": "input_declared_baseline",
+      "mismatches": [],
+      "upstream_available": true
+    },
+    "upstream_observations": {
+      "environment_snapshot_id": "ENV-057-CPU-01",
+      "exposes_evaluation_set_sha256": false,
+      "protocol_version": "PROTO-057-FROZEN-01",
+      "results_sha256": "ab5b63377f550dfc99052d85b2b1f06b2500d463b0ba1bdacd1eb28fc805e3ba",
+      "seed": 20261115
+    }
+  },
+  "condition_parity": {
+    "baseline_source": "input_declared_baseline",
+    "compared_fields": [
+      "seed",
+      "environment_snapshot_id",
+      "evaluation_set_sha256",
+      "protocol_version"
+    ],
+    "comparisons": [
+      {
+        "baseline_value": "20261115",
+        "field": "seed",
+        "improved_value": "20261115",
+        "match": true
+      },
+      {
+        "baseline_value": "ENV-057-CPU-01",
+        "field": "environment_snapshot_id",
+        "improved_value": "ENV-057-CPU-01",
+        "match": true
+      },
+      {
+        "baseline_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+        "field": "evaluation_set_sha256",
+        "improved_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+        "match": true
+      },
+      {
+        "baseline_value": "PROTO-057-FROZEN-01",
+        "field": "protocol_version",
+        "improved_value": "PROTO-057-FROZEN-01",
+        "match": true
+      }
+    ],
+    "mismatch_fields": [],
+    "ok": true
+  },
+  "conservation": {
+    "expected_total": 15,
+    "failed": 3,
+    "input_hash_mismatches": [],
+    "issues": [],
+    "ok": true,
+    "success": 12,
+    "total": 15,
+    "unique_ids": 15
+  },
+  "determinism": {
+    "byte_identical": true,
+    "first_core_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+    "reruns": 2,
+    "second_core_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+    "seed": 20261115
+  },
+  "environment_reference_resolved": true,
+  "environment_snapshot_id": "ENV-057-CPU-01",
+  "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+  "generated_at_utc": "2026-12-27T04:27:25+00:00",
+  "hash_chain_length": 15,
+  "hash_chain_tail": {
+    "hash": "8fc6a9b0ecdc773638db31ce974fe247a32aead26ded6fe62adb1e4cfb4b8520",
+    "prev_hash": "f3d1da94cb7a71b1c7ebeda26837865ee7cbb1d71b38d426c8925cc7bc4899ac",
+    "sample_id": "S015"
+  },
+  "notice": "两系统运行条件一致性由四个字段逐字段真实比对得出；任一不一致会在 run() 抛 RunConditionMismatchError 判不合格",
+  "parity_fields": [
+    "seed",
+    "environment_snapshot_id",
+    "evaluation_set_sha256",
+    "protocol_version"
+  ],
+  "protocol_reference_resolved": true,
+  "protocol_version": "PROTO-057-FROZEN-01",
+  "results_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+  "statuses": [
+    "failed",
+    "success"
+  ],
+  "step": 58
+}

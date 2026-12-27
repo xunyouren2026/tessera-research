@@ -1,0 +1,107 @@
+{
+  "algorithms": [
+    "scan_triggers: 可解释触发词规则引擎",
+    "classify_explicitness: 显式/隐含区分",
+    "verbatim_locate: 来源引句逐字校验",
+    "detect_cycle / topological_sort: 依赖图环检测与稳定拓扑序",
+    "transitive_successors / downstream_claims: 影响范围传递闭包",
+    "classify_testability / assess_impact: 可检验性与影响分级",
+    "detect_contradictions: 相互矛盾假设对检测",
+    "resolve_status: 证据不足标为待核",
+    "validate_assumption_set: schema 与状态自洽校验"
+  ],
+  "config": {
+    "contradiction_min_hits": 1,
+    "impact_broad_min": 2,
+    "impact_critical_min": 4,
+    "min_quote_chars": 3,
+    "min_rule_hits": 1,
+    "min_statement_chars": 4,
+    "testability_conditional": 0.25,
+    "testability_direct": 0.8,
+    "testability_proxy": 0.5
+  },
+  "data_origins": [
+    {
+      "name": "023_input",
+      "origin": "RESEARCHER_INPUT",
+      "path": "inputs/023_input.json",
+      "rows": 1,
+      "sha256": "d39e1a5b4df8a502c4e37cd2c8267920d17480e68b02a6c8b0e9e48979664102"
+    },
+    {
+      "name": "upstream_021",
+      "origin": "UPSTREAM_STEP_021",
+      "path": "021_consensus_identification/outputs/021_consensus.md",
+      "rows": 1,
+      "sha256": "33a23cc09511bccb7ab3a75f76f2d1caefcc38a07e67f6170b8636f05fa7b5a3"
+    },
+    {
+      "name": "upstream_022",
+      "origin": "UPSTREAM_STEP_022",
+      "path": "022_contradiction_identification/outputs/022_contradictions.json",
+      "rows": 1,
+      "sha256": "a0578819eb7755da10da08d7a6eb5af71ff82c918bd38bf1419a59f1c452cc54"
+    }
+  ],
+  "metrics": {
+    "assumption_count": 4,
+    "category_distribution": {
+      "causal": 0,
+      "definitional": 1,
+      "distributional": 0,
+      "generalization": 1,
+      "independence": 0,
+      "measurement": 1,
+      "methodological": 1,
+      "missing_data": 0,
+      "resource": 0,
+      "statistical": 0,
+      "temporal": 0,
+      "unclassified": 0
+    },
+    "claim_count": 3,
+    "contradicted_count": 0,
+    "contradiction_count": 0,
+    "cycle_size": 0,
+    "document_count": 4,
+    "edge_count": 5,
+    "has_cycle": false,
+    "node_count": 7,
+    "pending_count": 0,
+    "quote_verified_count": 4,
+    "registered_count": 4,
+    "rule_hit_total": 9,
+    "upstream_steps_used": [
+      21,
+      22
+    ]
+  },
+  "schema_issues": [
+    {
+      "message": "假设陈述少于 4 字符",
+      "path": "assumptions[a01].statement",
+      "severity": "error"
+    },
+    {
+      "message": "假设陈述少于 4 字符",
+      "path": "assumptions[a02].statement",
+      "severity": "error"
+    },
+    {
+      "message": "假设陈述少于 4 字符",
+      "path": "assumptions[a03].statement",
+      "severity": "error"
+    },
+    {
+      "message": "假设陈述少于 4 字符",
+      "path": "assumptions[a04].statement",
+      "severity": "error"
+    }
+  ],
+  "slug": "implicit_assumptions",
+  "spec_acceptance": "每条假设注明「谁默认接受」「从未被检验的证据」；与主问题相关",
+  "spec_duty": "识别被默认接受但未检验的假设",
+  "statement": "标识符与引句只做本地逐字校验，不等于文献已核实；状态为 registered 仅表示字段齐备、来源逐字命中且触发词可解释，程序不代替研究者判定假设是否成立；相关性来自录入字段",
+  "step": 23
+}

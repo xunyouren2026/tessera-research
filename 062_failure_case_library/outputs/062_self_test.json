@@ -1,0 +1,962 @@
+{
+  "cases": [
+    {
+      "actual": "failure_case_library",
+      "expected": "failure_case_library",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "062_failure_cases.jsonl",
+      "expected": "062_failure_cases.jsonl",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_mentions_invariant",
+      "passed": true
+    },
+    {
+      "actual": [
+        "input_snapshot",
+        "expected",
+        "actual",
+        "env_ref"
+      ],
+      "expected": [
+        "input_snapshot",
+        "expected",
+        "actual",
+        "env_ref"
+      ],
+      "name": "four_elements_tuple",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "genesis_hash_length",
+      "passed": true
+    },
+    {
+      "actual": [
+        "0"
+      ],
+      "expected": [
+        "0"
+      ],
+      "name": "genesis_hash_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "genesis_hash_matches_regex",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "d3626ac30a87e6f7a6428233b3c68299976865fa5508e4267c5415c76af7a772",
+      "expected": "d3626ac30a87e6f7a6428233b3c68299976865fa5508e4267c5415c76af7a772",
+      "name": "sha256_obj_sorted",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "fold_text",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "fold_text_idempotent",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta",
+        "gamma"
+      ],
+      "expected": [
+        "alpha",
+        "beta",
+        "gamma"
+      ],
+      "name": "tokenize",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_sorted",
+      "passed": true
+    },
+    {
+      "actual": "{\"x\":[1,2]}",
+      "expected": "{\"x\":[1,2]}",
+      "name": "canonical_json_compact",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_edit_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_edit_similarity_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_value",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "percentile_quartile",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "percentile_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": {
+        "high": 2,
+        "low": 1
+      },
+      "expected": {
+        "high": 2,
+        "low": 1
+      },
+      "name": "distribution_counts",
+      "passed": true
+    },
+    {
+      "actual": {
+        "high": 0.5,
+        "low": 0.5
+      },
+      "expected": {
+        "high": 0.5,
+        "low": 0.5
+      },
+      "name": "distribution_shares",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "distribution_allowed_zeros",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "screen_one_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "screen_validation_valid",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+      "expected": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+      "name": "same_content_same_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "changed_content_diff_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+      "expected": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+      "name": "fingerprint_recompute_stable",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "build_env_index_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_env_index_duplicate_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_env_index_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "missing_expected_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_expected_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_expected_no_case",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dangling_env_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_env_reason",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dangling_env_not_resolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bad_severity_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bad_source_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bad_category_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "good_env_resolved",
+      "passed": true
+    },
+    {
+      "actual": "2026-11-10T09:00:00+00:00",
+      "expected": "2026-11-10T09:00:00+00:00",
+      "name": "parse_timestamp_iso",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "parse_timestamp_bad",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config_digest": "",
+        "env_id": "ENV-X",
+        "note": "",
+        "os": "",
+        "python_version": "",
+        "runtime": "",
+        "seed": 5
+      },
+      "expected": {
+        "config_digest": "",
+        "env_id": "ENV-X",
+        "note": "",
+        "os": "",
+        "python_version": "",
+        "runtime": "",
+        "seed": 5
+      },
+      "name": "roundtrip_environment",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actual": "returns an empty vector",
+        "case_id": "FC-T1",
+        "content_fingerprint": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+        "env_ref": "ENV-A",
+        "evidence_ref": "057_run_log.jsonl#L12",
+        "expected": "returns a numeric vector",
+        "failure_category": "data_missing",
+        "input": "{\"params\":{\"k\":3},\"query\":\"alpha\"}",
+        "input_snapshot": {
+          "params": {
+            "k": 3
+          },
+          "query": "alpha"
+        },
+        "run_ref": "RUN-T",
+        "severity": "high",
+        "source_step": 57,
+        "timestamp": "2026-11-10T09:00:00+00:00"
+      },
+      "expected": {
+        "actual": "returns an empty vector",
+        "case_id": "FC-T1",
+        "content_fingerprint": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+        "env_ref": "ENV-A",
+        "evidence_ref": "057_run_log.jsonl#L12",
+        "expected": "returns a numeric vector",
+        "failure_category": "data_missing",
+        "input": "{\"params\":{\"k\":3},\"query\":\"alpha\"}",
+        "input_snapshot": {
+          "params": {
+            "k": 3
+          },
+          "query": "alpha"
+        },
+        "run_ref": "RUN-T",
+        "severity": "high",
+        "source_step": 57,
+        "timestamp": "2026-11-10T09:00:00+00:00"
+      },
+      "name": "roundtrip_case",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actual": "returns an empty vector",
+        "case_id": "FC-T1",
+        "content_fingerprint": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+        "env_ref": "ENV-A",
+        "evidence_ref": "057_run_log.jsonl#L12",
+        "expected": "returns a numeric vector",
+        "failure_category": "data_missing",
+        "input": "{\"params\":{\"k\":3},\"query\":\"alpha\"}",
+        "input_snapshot": {
+          "params": {
+            "k": 3
+          },
+          "query": "alpha"
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "record_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+        "run_ref": "RUN-T",
+        "seq": 1,
+        "severity": "high",
+        "source_step": 57,
+        "timestamp": "2026-11-10T09:00:00+00:00"
+      },
+      "expected": {
+        "actual": "returns an empty vector",
+        "case_id": "FC-T1",
+        "content_fingerprint": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+        "env_ref": "ENV-A",
+        "evidence_ref": "057_run_log.jsonl#L12",
+        "expected": "returns a numeric vector",
+        "failure_category": "data_missing",
+        "input": "{\"params\":{\"k\":3},\"query\":\"alpha\"}",
+        "input_snapshot": {
+          "params": {
+            "k": 3
+          },
+          "query": "alpha"
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "record_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+        "run_ref": "RUN-T",
+        "seq": 1,
+        "severity": "high",
+        "source_step": 57,
+        "timestamp": "2026-11-10T09:00:00+00:00"
+      },
+      "name": "roundtrip_chain_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "case_id": "FC-T1",
+        "env_resolved": true,
+        "fingerprint": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+        "issues": [],
+        "valid": true
+      },
+      "expected": {
+        "case_id": "FC-T1",
+        "env_resolved": true,
+        "fingerprint": "056feeb7eda041bd50e3e96342fef3cbe17c421b01b935ebdcf06a32003125d7",
+        "issues": [],
+        "valid": true
+      },
+      "name": "roundtrip_validation",
+      "passed": true
+    },
+    {
+      "actual": {
+        "after_bytes": 0,
+        "after_rows": 1,
+        "appended_count": 1,
+        "before_bytes": 0,
+        "before_rows": 0,
+        "chain_valid": false,
+        "count_monotonic": false,
+        "duplicate_count": 0,
+        "head_hash_after": "",
+        "head_hash_before": "",
+        "history_bytes_unchanged": false,
+        "written_line_hashes": [
+          "ab"
+        ]
+      },
+      "expected": {
+        "after_bytes": 0,
+        "after_rows": 1,
+        "appended_count": 1,
+        "before_bytes": 0,
+        "before_rows": 0,
+        "chain_valid": false,
+        "count_monotonic": false,
+        "duplicate_count": 0,
+        "head_hash_after": "",
+        "head_hash_before": "",
+        "history_bytes_unchanged": false,
+        "written_line_hashes": [
+          "ab"
+        ]
+      },
+      "name": "roundtrip_append_report",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cluster_id": 1,
+        "max_similarity": 0.9,
+        "member_case_ids": [
+          "FC-T1",
+          "FC-T2"
+        ],
+        "representative_case_id": "FC-T1",
+        "representative_fingerprint": "fp",
+        "size": 2
+      },
+      "expected": {
+        "cluster_id": 1,
+        "max_similarity": 0.9,
+        "member_case_ids": [
+          "FC-T1",
+          "FC-T2"
+        ],
+        "representative_case_id": "FC-T1",
+        "representative_fingerprint": "fp",
+        "size": 2
+      },
+      "name": "roundtrip_cluster",
+      "passed": true
+    },
+    {
+      "actual": {
+        "all_valid": true,
+        "broken_indices": [],
+        "head_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "row_count": 1,
+        "rows": [
+          {
+            "expected_prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "index": 0,
+            "recomputed_record_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+            "seq": 1,
+            "stored_prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "stored_record_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+            "valid": true
+          }
+        ],
+        "tail_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790"
+      },
+      "expected": {
+        "all_valid": true,
+        "broken_indices": [],
+        "head_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "row_count": 1,
+        "rows": [
+          {
+            "expected_prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "index": 0,
+            "recomputed_record_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+            "seq": 1,
+            "stored_prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "stored_record_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+            "valid": true
+          }
+        ],
+        "tail_hash": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790"
+      },
+      "name": "roundtrip_chain_verification",
+      "passed": true
+    },
+    {
+      "actual": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+      "expected": "59b894f56ab976a44eb2380b3170092f33f11941514893780ae81cfc7ba46790",
+      "name": "record_hash_formula",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_hash_chain_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "recompute_chain_all_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_hash_chain_broken_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "name": "recompute_chain_locates_break",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "recompute_chain_detects_bad_hash",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "append_first_appended",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "append_first_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_first_bytes_increase",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_first_history_unchanged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_first_monotonic",
+      "passed": true
+    },
+    {
+      "actual": "0000000000000000000000000000000000000000000000000000000000000000",
+      "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+      "name": "append_first_head_is_genesis",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_first_chain_valid",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "append_second_noop",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "append_second_duplicate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_second_bytes_unchanged",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "append_second_rows_unchanged",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "append_line_increment_matches",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "append_jsonl_parseable_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_disk_four_elements",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_disk_hash_recompute",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "screen_two_distinct_ids",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "duplicate_fingerprint_appends_one",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "duplicate_fingerprint_skips_one",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "duplicate_history_preserved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "append_guard_missing_final_newline",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "cluster_seed_all_valid",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "cluster_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "cluster_largest_size",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cluster_exact_duplicate_same_group",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cluster_near_duplicate_same_group",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cluster_count_bounded",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "stats_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "stats_severity_sum",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "stats_severity_weight_sum",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "stats_category_timeout",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "stats_source_allowed_zero",
+      "passed": true
+    },
+    {
+      "actual": 18.0,
+      "expected": 18.0,
+      "name": "stats_length_median",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_csv_rows_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "seq",
+        "case_id",
+        "input",
+        "input_snapshot",
+        "expected",
+        "actual",
+        "env_ref",
+        "source_step",
+        "run_ref",
+        "failure_category",
+        "severity",
+        "timestamp",
+        "evidence_ref",
+        "content_fingerprint",
+        "prev_hash",
+        "record_hash"
+      ],
+      "expected": [
+        "seq",
+        "case_id",
+        "input",
+        "input_snapshot",
+        "expected",
+        "actual",
+        "env_ref",
+        "source_step",
+        "run_ref",
+        "failure_category",
+        "severity",
+        "timestamp",
+        "evidence_ref",
+        "content_fingerprint",
+        "prev_hash",
+        "record_hash"
+      ],
+      "name": "render_csv_fields",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_artifact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_chain",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_traceability_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_traceability_env_resolved",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_rejected_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_rejected_has_reason",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_append_log_bytes_equal",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_chain_verification_rows",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_clusters_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_idempotency_zero",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_verification_self_test_total",
+      "passed": true
+    }
+  ],
+  "passed": 115,
+  "total": 115
+}

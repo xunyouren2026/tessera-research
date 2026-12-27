@@ -1,0 +1,71 @@
+{
+  "cluster_size_distribution": {
+    "balance": 0.333333,
+    "empty_count": 0,
+    "k": 3,
+    "max": 6,
+    "mean": 4.0,
+    "min": 2,
+    "sizes": [
+      4,
+      6,
+      2
+    ],
+    "std": 1.632993,
+    "total": 12
+  },
+  "config": {
+    "idf_smooth": true,
+    "k": 3,
+    "max_iter": 100,
+    "min_docs": 6,
+    "min_token_len": 2,
+    "outlier_silhouette_threshold": 0.0,
+    "seed": 20261115,
+    "tol": 1e-06,
+    "top_keywords": 6,
+    "top_representatives": 2
+  },
+  "convergence": {
+    "converged": true,
+    "final_shift": 0.0,
+    "history": [
+      {
+        "empty_clusters": 0,
+        "iteration": 1,
+        "members": [
+          4,
+          6,
+          2
+        ],
+        "shift": 2.530159098265
+      },
+      {
+        "empty_clusters": 0,
+        "iteration": 2,
+        "members": [
+          4,
+          6,
+          2
+        ],
+        "shift": 0.0
+      }
+    ],
+    "iterations": 2,
+    "k": 3,
+    "max_iter": 100,
+    "seed": 20261115,
+    "tol": 1e-06,
+    "total_empty_repairs": 0
+  },
+  "cosine_formula": "cos(a,b) = (a·b) / (||a|| * ||b||)，向量经 L2 归一化",
+  "idf_plain_formula": "idf(t) = ln(N / df(t))",
+  "idf_smooth_formula": "idf(t) = ln((1 + N) / (1 + df(t))) + 1",
+  "kmeans_formula": "球面 k-means：质心取成员向量均值的 L2 归一化，按余弦最近分配",
+  "silhouette_formula": "s(i) = (b(i) - a(i)) / max(a(i), b(i))，距离取 1 - 余弦",
+  "silhouette_max": 0.075359,
+  "silhouette_mean": 0.022301,
+  "silhouette_min": -0.016006,
+  "similarity_matrix_symmetric": true,
+  "similarity_offdiagonal_mean": 0.063314
+}

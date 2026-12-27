@@ -1,0 +1,231 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 11,
+    "slug": "proposal_revision",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "章节正文、评审意见、回应理由、方法论证均来自输入材料；程序只做绑定、LCS 差异复算、指纹、结构校验与合法 PDF 构造，不代写研究内容",
+    "artifacts": [
+      "011_proposal_v2.pdf",
+      "011_revision_dataset.json",
+      "011_change_binding.csv",
+      "011_section_diff.json",
+      "011_diff_ops.csv",
+      "011_fingerprints.json",
+      "011_closure.csv",
+      "011_pdf_check.json",
+      "011_verification.json",
+      "011_self_test.json",
+      "011_proposal_v2.md"
+    ],
+    "metrics": {
+      "section_count": 6,
+      "required_change_count": 3,
+      "suggested_change_count": 3,
+      "decision_count": 6,
+      "bound_change_count": 6,
+      "required_closure_rate": 1.0,
+      "unresponded_change_count": 0,
+      "changed_section_count": 5,
+      "total_added_tokens": 946,
+      "total_removed_tokens": 31,
+      "v1_sha256": "8b719321f185fc601bee483fd71c32683276f8416fe23848ffcd01934198f12a",
+      "v2_sha256": "f470ee45ffeecbbdf901bb25177e5b2bd37b0d06629611e248c3d06451294eb0",
+      "pdf_bytes": 8945,
+      "pdf_all_ok": true,
+      "pdf_pages": 3,
+      "self_test_passed": 96,
+      "self_test_total": 96,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "011_input",
+          "path": "inputs/011_input.json",
+          "rows": 1,
+          "sha256": "4f67b09f1a463b3548e24ff907580b7b049acd68d68940c4841380cf8d9620a2",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "required_changes_all_closed",
+        "passed": true,
+        "detail": "必须改项 3/3 闭环，闭环率 1.0",
+        "evidence": "011_revision_dataset.json"
+      },
+      {
+        "name": "suggested_changes_have_adopt_or_reject_reason",
+        "passed": true,
+        "detail": "建议改项有采纳/不采纳理由 3/3",
+        "evidence": "011_closure.csv"
+      },
+      {
+        "name": "no_unresponded_review_comments",
+        "passed": true,
+        "detail": "未回应意见 0 条：[]",
+        "evidence": "011_verification.json"
+      },
+      {
+        "name": "every_change_bound_to_exactly_one_decision",
+        "passed": true,
+        "detail": "绑定 6 条 / 意见 6 条",
+        "evidence": "011_change_binding.csv"
+      },
+      {
+        "name": "every_adopted_required_change_has_section_diff",
+        "passed": true,
+        "detail": "被采纳的必须改项，其绑定章节 v1→v2 确有 LCS diff 改动",
+        "evidence": "011_section_diff.json"
+      },
+      {
+        "name": "section_structure_valid",
+        "passed": true,
+        "detail": "结构问题 []",
+        "evidence": "011_verification.json"
+      },
+      {
+        "name": "five_elements_all_present",
+        "passed": true,
+        "detail": "五要素落实 5/5",
+        "evidence": "011_revision_dataset.json"
+      },
+      {
+        "name": "method_argument_substantiated",
+        "passed": true,
+        "detail": "方法论证词元重叠 130，Jaccard 0.366197",
+        "evidence": "011_verification.json"
+      },
+      {
+        "name": "revision_meta_valid",
+        "passed": true,
+        "detail": "版本元信息问题 []",
+        "evidence": "011_verification.json"
+      },
+      {
+        "name": "diff_computed_and_replayable_all_sections",
+        "passed": true,
+        "detail": "6 个章节的 LCS diff 均可从 v1 重放到 v2",
+        "evidence": "011_section_diff.json"
+      },
+      {
+        "name": "revision_has_real_text_changes",
+        "passed": true,
+        "detail": "改动章节 5，新增 946 / 删除 31 词元",
+        "evidence": "011_section_diff.json"
+      },
+      {
+        "name": "v1_v2_fingerprints_distinct",
+        "passed": true,
+        "detail": "v1 8b719321f185 vs v2 f470ee45ffee",
+        "evidence": "011_fingerprints.json"
+      },
+      {
+        "name": "v2_fingerprint_recomputable_from_text",
+        "passed": true,
+        "detail": "从 v2 章节全文复算的 SHA-256 与记录一致",
+        "evidence": "011_fingerprints.json"
+      },
+      {
+        "name": "pdf_is_valid_pdf_14",
+        "passed": true,
+        "detail": "PDF 字节自检 all_ok=True，对象数 11",
+        "evidence": "011_pdf_check.json"
+      },
+      {
+        "name": "pdf_xref_and_length_bytes_consistent",
+        "passed": true,
+        "detail": "xref 逐对象偏移、startxref 指向、/Length 与实际流长度均一致",
+        "evidence": "011_pdf_check.json"
+      },
+      {
+        "name": "pdf_not_a_renamed_markdown",
+        "passed": true,
+        "detail": "主产物为真 PDF 对象表字节，而非改名后的 Markdown 文本",
+        "evidence": "011_proposal_v2.pdf"
+      },
+      {
+        "name": "md_full_text_contains_all_sections",
+        "passed": true,
+        "detail": ".md 全文包含全部章节键与 v2 中文正文",
+        "evidence": "011_proposal_v2.md"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 反序列化后与写入内容一致",
+        "evidence": "011_revision_dataset.json"
+      },
+      {
+        "name": "binding_csv_row_count_matches",
+        "passed": true,
+        "detail": "绑定 CSV 6 行 / 意见 6 条",
+        "evidence": "011_change_binding.csv"
+      },
+      {
+        "name": "diff_ops_replayable_from_csv",
+        "passed": true,
+        "detail": "从 diff CSV 读取的操作序列可精确重建 v2 词元序列",
+        "evidence": "011_diff_ops.csv"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 96/96 通过",
+        "evidence": "011_self_test.json"
+      },
+      {
+        "name": "report_declares_data_origin",
+        "passed": true,
+        "detail": "报告声明数据来源 RESEARCHER_INPUT",
+        "evidence": "011_proposal_v2.md"
+      },
+      {
+        "name": "report_states_acceptance_criterion",
+        "passed": true,
+        "detail": "报告回写原始验收标准便于人工复核",
+        "evidence": "011_proposal_v2.md"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 011_proposal_v2.pdf 存在",
+        "evidence": "011_proposal_revision/outputs/011_proposal_v2.pdf"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 11 个，实际存在 11 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 23 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:41:44+00:00",
+    "finished_at": "2026-11-17T06:41:46+00:00",
+    "mode": "real"
+  }
+}

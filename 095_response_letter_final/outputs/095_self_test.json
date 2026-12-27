@@ -1,0 +1,1697 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "c01",
+      "expected": "c01",
+      "name": "normalize_key_strips_punct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "expected": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_hex_pattern",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "text_length_counts_chars",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "text_length_collapses_inner_space",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "split_sentences_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "split_clauses_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "find_term_positions_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "EV-01",
+        "EV-02"
+      ],
+      "expected": [
+        "EV-01",
+        "EV-02"
+      ],
+      "name": "bracket_citation_extracted",
+      "passed": true
+    },
+    {
+      "actual": [
+        "EV-01"
+      ],
+      "expected": [
+        "EV-01"
+      ],
+      "name": "bracket_citation_dedup",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a.b": 1
+      },
+      "expected": {
+        "a.b": 1
+      },
+      "name": "flatten_mapping_nested",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "mean_known",
+      "passed": true
+    },
+    {
+      "actual": 1.666667,
+      "expected": 1.666667,
+      "name": "sample_variance_known",
+      "passed": true
+    },
+    {
+      "actual": 4.571429,
+      "expected": 4.571429,
+      "name": "sample_variance_reference_set",
+      "passed": true
+    },
+    {
+      "actual": 1.290994,
+      "expected": 1.290994,
+      "name": "sample_stdev_known",
+      "passed": true
+    },
+    {
+      "actual": 0.645497,
+      "expected": 0.645497,
+      "name": "standard_error_known",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "median_odd",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "median_even",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "quantile_linear_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "quantile_linear_zero",
+      "passed": true
+    },
+    {
+      "actual": 3.5,
+      "expected": 3.5,
+      "name": "interquartile_range_known",
+      "passed": true
+    },
+    {
+      "actual": 0.058824,
+      "expected": 0.058824,
+      "name": "coefficient_of_variation_known",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021,
+      "expected": 0.9750021,
+      "name": "normal_cdf_known",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "student_t_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 2.228139,
+      "expected": 2.228139,
+      "name": "t_critical_df10",
+      "passed": true
+    },
+    {
+      "actual": 12.706205,
+      "expected": 12.706205,
+      "name": "t_critical_df1",
+      "passed": true
+    },
+    {
+      "actual": 2.042272,
+      "expected": 2.042272,
+      "name": "t_critical_df30",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "regularized_incomplete_beta_half",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "regularized_incomplete_beta_zero",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "regularized_incomplete_beta_one",
+      "passed": true
+    },
+    {
+      "actual": 0.05,
+      "expected": 0.05,
+      "name": "chi2_sf_known_df1",
+      "passed": true
+    },
+    {
+      "actual": 0.05,
+      "expected": 0.05,
+      "name": "chi2_sf_known_df2",
+      "passed": true
+    },
+    {
+      "actual": 0.05,
+      "expected": 0.05,
+      "name": "chi2_sf_known_df3",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "chi2_uniform_statistic_known",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "chi2_uniform_degrees_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shannon_entropy_uniform",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shannon_entropy_single",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shannon_entropy_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.4902,
+      "expected": 0.4902,
+      "name": "wilson_interval_known_lower",
+      "passed": true
+    },
+    {
+      "actual": 0.9433,
+      "expected": 0.9433,
+      "name": "wilson_interval_known_upper",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "wilson_interval_zero_total",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "safe_ratio_zero_denominator",
+      "passed": true
+    },
+    {
+      "actual": "argument",
+      "expected": "argument",
+      "name": "entry_alias_argument",
+      "passed": true
+    },
+    {
+      "actual": "action",
+      "expected": "action",
+      "name": "entry_alias_action",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "entry_alias_unknown_absent",
+      "passed": true
+    },
+    {
+      "actual": "论证",
+      "expected": "论证",
+      "name": "entry_label_known",
+      "passed": true
+    },
+    {
+      "actual": "failed",
+      "expected": "failed",
+      "name": "exec_status_alias_failed",
+      "passed": true
+    },
+    {
+      "actual": "incomplete",
+      "expected": "incomplete",
+      "name": "exec_status_alias_incomplete",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "exec_status_alias_unknown_absent",
+      "passed": true
+    },
+    {
+      "actual": "pass",
+      "expected": "pass",
+      "name": "review_verdict_alias_pass",
+      "passed": true
+    },
+    {
+      "actual": "revised_as_required",
+      "expected": "revised_as_required",
+      "name": "review_verdict_alias_revised",
+      "passed": true
+    },
+    {
+      "actual": "needs_revision",
+      "expected": "needs_revision",
+      "name": "review_verdict_alias_needs",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "review_closed_verdicts_two",
+      "passed": true
+    },
+    {
+      "actual": "未闭环（没有任何执行记录）",
+      "expected": "未闭环（没有任何执行记录）",
+      "name": "closure_label_known",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "closure_order_has_four_states",
+      "passed": true
+    },
+    {
+      "actual": 100,
+      "expected": 100,
+      "name": "tone_weight_max_is_hundred",
+      "passed": true
+    },
+    {
+      "actual": "095_response_final.md",
+      "expected": "095_response_final.md",
+      "name": "artifact_md_from_spec",
+      "passed": true
+    },
+    {
+      "actual": "response_letter_final",
+      "expected": "response_letter_final",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_entry_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_commitment_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_record_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_source_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_review_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": {
+        "change_location": "3.1",
+        "citation_total": 1,
+        "citations": [
+          "EV-01"
+        ],
+        "comment_id": "C-01",
+        "commitment_ids": [
+          "CM-C-01-001"
+        ],
+        "entry_id": "RS-01",
+        "kind": "argument",
+        "kind_label": "论证",
+        "reviewer_id": "R-1",
+        "section_title": "回应 C-01",
+        "text": "感谢审稿人指出对照条件设置缺失的问题。根据登记的实验设置，本轮修订已在方法节补充对照条件与补做口径 [EV-01]，我们接受该条建议，因此该缺口已在本轮消除。",
+        "text_chars": 79,
+        "text_sha256": "d8a7ffb06b9ad631ef0f9df387b6ea65893c19d11248523ea2c7f353c0b43db4"
+      },
+      "expected": {
+        "change_location": "3.1",
+        "citation_total": 1,
+        "citations": [
+          "EV-01"
+        ],
+        "comment_id": "C-01",
+        "commitment_ids": [
+          "CM-C-01-001"
+        ],
+        "entry_id": "RS-01",
+        "kind": "argument",
+        "kind_label": "论证",
+        "reviewer_id": "R-1",
+        "section_title": "回应 C-01",
+        "text": "感谢审稿人指出对照条件设置缺失的问题。根据登记的实验设置，本轮修订已在方法节补充对照条件与补做口径 [EV-01]，我们接受该条建议，因此该缺口已在本轮消除。",
+        "text_chars": 79,
+        "text_sha256": "d8a7ffb06b9ad631ef0f9df387b6ea65893c19d11248523ea2c7f353c0b43db4"
+      },
+      "name": "entry_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "comment_id": "C-01",
+        "commitment_id": "CM-C-01-001",
+        "protocol_ref": "056",
+        "requested_experiment": "对照条件补做",
+        "statement": "合成承诺一：在方法节补充对照条件与补做口径。",
+        "statement_chars": 22,
+        "statement_sha256": "cc1479108d8f16a5fbb48e81bedc2c88c830145318b7141f7b8ec48a4ebee579"
+      },
+      "expected": {
+        "comment_id": "C-01",
+        "commitment_id": "CM-C-01-001",
+        "protocol_ref": "056",
+        "requested_experiment": "对照条件补做",
+        "statement": "合成承诺一：在方法节补充对照条件与补做口径。",
+        "statement_chars": 22,
+        "statement_sha256": "cc1479108d8f16a5fbb48e81bedc2c88c830145318b7141f7b8ec48a4ebee579"
+      },
+      "name": "commitment_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "commitment_ids": [
+          "CM-C-01-001"
+        ],
+        "experiment_name": "对照条件补做",
+        "protocol_ref": "056",
+        "record_id": "SE-01",
+        "record_sha256": "8445ff5f35434c299987a04171d19695d4374d1c0c9629afc740e54566c3039f",
+        "status": "success",
+        "status_label": "执行成功",
+        "summary": "合成执行记录：对照条件补做已按冻结协议完成。",
+        "summary_chars": 22
+      },
+      "expected": {
+        "commitment_ids": [
+          "CM-C-01-001"
+        ],
+        "experiment_name": "对照条件补做",
+        "protocol_ref": "056",
+        "record_id": "SE-01",
+        "record_sha256": "8445ff5f35434c299987a04171d19695d4374d1c0c9629afc740e54566c3039f",
+        "status": "success",
+        "status_label": "执行成功",
+        "summary": "合成执行记录：对照条件补做已按冻结协议完成。",
+        "summary_chars": 22
+      },
+      "name": "record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "稿件数据",
+        "locator": "3.1 表 1",
+        "note": "合成出处：对照条件读数登记。",
+        "source_id": "EV-01",
+        "source_key": "ev01"
+      },
+      "expected": {
+        "kind": "稿件数据",
+        "locator": "3.1 表 1",
+        "note": "合成出处：对照条件读数登记。",
+        "source_id": "EV-01",
+        "source_key": "ev01"
+      },
+      "name": "source_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "comment_id": "C-01",
+        "requirement": "合成修改要求一：语气与出处均符合要求。",
+        "requirement_chars": 19,
+        "review_id": "SR-01",
+        "reviewed_at": "2026-02-20T09:00:00+00:00",
+        "reviewer": "synthetic-supervisor",
+        "tone_score": 86.0,
+        "verdict": "pass",
+        "verdict_label": "通过"
+      },
+      "expected": {
+        "comment_id": "C-01",
+        "requirement": "合成修改要求一：语气与出处均符合要求。",
+        "requirement_chars": 19,
+        "review_id": "SR-01",
+        "reviewed_at": "2026-02-20T09:00:00+00:00",
+        "reviewer": "synthetic-supervisor",
+        "tone_score": 86.0,
+        "verdict": "pass",
+        "verdict_label": "通过"
+      },
+      "name": "review_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adversarial_hit_total": 0,
+        "adversarial_terms": [],
+        "blame_free": true,
+        "blame_hits": [],
+        "comment_id": "",
+        "concession": false,
+        "concession_hits": [],
+        "courtesy": false,
+        "courtesy_hits": [],
+        "entry_id": "RS-01",
+        "limitation": false,
+        "limitation_hits": [],
+        "reason": false,
+        "reason_hits": [],
+        "tone_score": 85,
+        "tone_score_max": 100
+      },
+      "expected": {
+        "adversarial_hit_total": 0,
+        "adversarial_terms": [],
+        "blame_free": true,
+        "blame_hits": [],
+        "comment_id": "",
+        "concession": false,
+        "concession_hits": [],
+        "courtesy": false,
+        "courtesy_hits": [],
+        "entry_id": "RS-01",
+        "limitation": false,
+        "limitation_hits": [],
+        "reason": false,
+        "reason_hits": [],
+        "tone_score": 85,
+        "tone_score_max": 100
+      },
+      "name": "tone_profile_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bracket_citations": [],
+        "cited": [],
+        "cited_total": 0,
+        "comment_id": "",
+        "dangling_bracket_citations": [],
+        "entry_id": "RS-01",
+        "is_argument_entry": false,
+        "provenance_ok": false,
+        "registered": [],
+        "registered_total": 0,
+        "source_kinds": [],
+        "source_ok": true,
+        "unregistered": [],
+        "unregistered_total": 0
+      },
+      "expected": {
+        "bracket_citations": [],
+        "cited": [],
+        "cited_total": 0,
+        "comment_id": "",
+        "dangling_bracket_citations": [],
+        "entry_id": "RS-01",
+        "is_argument_entry": false,
+        "provenance_ok": false,
+        "registered": [],
+        "registered_total": 0,
+        "source_kinds": [],
+        "source_ok": true,
+        "unregistered": [],
+        "unregistered_total": 0
+      },
+      "name": "provenance_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "closure_label": "已闭环（执行成功）",
+        "closure_state": "closed_success",
+        "comment_id": "",
+        "commitment_id": "CM-01",
+        "failed_total": 0,
+        "incomplete_total": 0,
+        "issue_codes": [],
+        "linked_record_ids": [],
+        "linked_record_total": 0,
+        "protocol_ref": "",
+        "requested_experiment": "",
+        "success_total": 0
+      },
+      "expected": {
+        "closure_label": "已闭环（执行成功）",
+        "closure_state": "closed_success",
+        "comment_id": "",
+        "commitment_id": "CM-01",
+        "failed_total": 0,
+        "incomplete_total": 0,
+        "issue_codes": [],
+        "linked_record_ids": [],
+        "linked_record_total": 0,
+        "protocol_ref": "",
+        "requested_experiment": "",
+        "success_total": 0
+      },
+      "name": "closure_row_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "closed": true,
+        "comment_id": "",
+        "entry_found": false,
+        "issue_codes": [],
+        "recomputed_tone_score": 0.0,
+        "requirement": "",
+        "review_id": "SR-01",
+        "tone_score": 0.0,
+        "tone_score_delta": 0.0,
+        "verdict": "",
+        "verdict_label": "未登记"
+      },
+      "expected": {
+        "closed": true,
+        "comment_id": "",
+        "entry_found": false,
+        "issue_codes": [],
+        "recomputed_tone_score": 0.0,
+        "requirement": "",
+        "review_id": "SR-01",
+        "tone_score": 0.0,
+        "tone_score_delta": 0.0,
+        "verdict": "",
+        "verdict_label": "未登记"
+      },
+      "name": "review_closure_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "",
+        "entry_id": "RS-01",
+        "excerpt": "",
+        "position": 0,
+        "severity": "medium",
+        "severity_label": "中等",
+        "term": "胡说"
+      },
+      "expected": {
+        "category": "",
+        "entry_id": "RS-01",
+        "excerpt": "",
+        "position": 0,
+        "severity": "medium",
+        "severity_label": "中等",
+        "term": "胡说"
+      },
+      "name": "tone_finding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_gate_all_true",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_gate_tone",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_gate_provenance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_gate_commitment",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_gate_review",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_adversarial_total_zero",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_argument_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_argument_source_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_courtesy_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_closure_ratio",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_review_closure_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_blocking_issue_zero",
+      "passed": true
+    },
+    {
+      "actual": 65,
+      "expected": 65,
+      "name": "bundle_tone_score_min",
+      "passed": true
+    },
+    {
+      "actual": 85,
+      "expected": 85,
+      "name": "bundle_tone_score_max",
+      "passed": true
+    },
+    {
+      "actual": 80.0,
+      "expected": 80.0,
+      "name": "bundle_tone_score_mean",
+      "passed": true
+    },
+    {
+      "actual": 7.745967,
+      "expected": 7.745967,
+      "name": "bundle_tone_dispersion_known",
+      "passed": true
+    },
+    {
+      "actual": 20.0,
+      "expected": 20.0,
+      "name": "bundle_tone_range_known",
+      "passed": true
+    },
+    {
+      "actual": "closed_success",
+      "expected": "closed_success",
+      "name": "bundle_closure_cm01_success",
+      "passed": true
+    },
+    {
+      "actual": "closed_with_failure",
+      "expected": "closed_with_failure",
+      "name": "bundle_closure_cm02_failure",
+      "passed": true
+    },
+    {
+      "actual": "closed_with_incomplete",
+      "expected": "closed_with_incomplete",
+      "name": "bundle_closure_cm04_incomplete",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bundle_closure_failure_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_ledger_ok",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_ledger_length",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_recompute_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "外部文献",
+        "稿件数据",
+        "计算脚本"
+      ],
+      "expected": [
+        "外部文献",
+        "稿件数据",
+        "计算脚本"
+      ],
+      "name": "bundle_source_kinds_registered",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_source_entropy_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_hit_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_hit_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tone_hit_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_hit_score_penalized",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_hit_blocking_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_hit_reported_in_summary",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_dispersion_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tone_dispersion_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tone_dispersion_code_present",
+      "passed": true
+    },
+    {
+      "actual": 7.745967,
+      "expected": 7.745967,
+      "name": "tone_dispersion_computed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "argument_missing_source_flagged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "argument_missing_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "argument_missing_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "argument_missing_ratio",
+      "passed": true
+    },
+    {
+      "actual": [
+        "EV-99"
+      ],
+      "expected": [
+        "EV-99"
+      ],
+      "name": "unregistered_source_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unregistered_source_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "unregistered_source_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": [
+        "EV-77"
+      ],
+      "expected": [
+        "EV-77"
+      ],
+      "name": "dangling_citation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dangling_citation_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dangling_citation_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": "open_no_record",
+      "expected": "open_no_record",
+      "name": "commitment_open_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "commitment_open_code",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "commitment_open_total",
+      "passed": true
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.666667,
+      "name": "commitment_open_ratio",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "commitment_open_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "commitment_open_still_listed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "failed_record_counts_as_recorded",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "failed_record_closure_ratio_kept",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "incomplete_record_counts_as_recorded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_commitment_ref_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_commitment_ref_blocking",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_pass_closed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_revised_closed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "review_open_flagged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_open_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "review_open_gate_fails",
+      "passed": true
+    },
+    {
+      "actual": 0.833333,
+      "expected": 0.833333,
+      "name": "review_open_ratio",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "review_without_entry_flagged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_without_entry_code",
+      "passed": true
+    },
+    {
+      "actual": -75.0,
+      "expected": -75.0,
+      "name": "review_tone_delta_computed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_tone_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_tone_mismatch_is_warning",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "ledger_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "name": "ledger_seq_continuous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_chain_contiguous",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ledger_detects_tamper",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_tamper_reports_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ledger_untampered_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_unavailable_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_available_verifiable",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "cross_entry_total",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "upstream_single_file_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "upstream_single_heading_count",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "upstream_single_sha_length",
+      "passed": true
+    },
+    {
+      "actual": "ee42ef99ce39e66069a0bd62e025b3520773ef08854536d10dd131f1d998d4c6",
+      "expected": "ee42ef99ce39e66069a0bd62e025b3520773ef08854536d10dd131f1d998d4c6",
+      "name": "upstream_single_sha_known",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "upstream_dir_file_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "upstream_dir_heading_count",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "upstream_dir_sha_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_dir_size_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_dir_sha_differs_from_file",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_letter_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_tone_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_provenance_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_closure_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_review_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_gate_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_lists_all_entries",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_lists_all_commitments",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_lists_all_reviews",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_tone_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_provenance_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_closure_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_review_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_upstream_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_no_fabrication_tag",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "markdown_free_of_reserved_markers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_carries_entry_text_verbatim",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_entry_rows",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_profile_rows",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_provenance_rows",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "json_closure_rows",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_review_closure_rows",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "json_ledger_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_has_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "json_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_gate_all_true",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "audit_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": "RS-01",
+      "expected": "RS-01",
+      "name": "audit_csv_first_entry",
+      "passed": true
+    },
+    {
+      "actual": 85,
+      "expected": 85,
+      "name": "audit_csv_score_value",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "closure_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "closure_csv_failure_row_present",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "review_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "review_csv_all_closed",
+      "passed": true
+    },
+    {
+      "actual": "LetterEntryError",
+      "expected": "LetterEntryError",
+      "name": "duplicate_entry_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "LetterEntryError",
+      "expected": "LetterEntryError",
+      "name": "missing_entry_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "empty_entry_text_raises",
+      "passed": true
+    },
+    {
+      "actual": "LetterEntryError",
+      "expected": "LetterEntryError",
+      "name": "unknown_entry_kind_raises",
+      "passed": true
+    },
+    {
+      "actual": "LetterEntryError",
+      "expected": "LetterEntryError",
+      "name": "missing_entry_comment_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "missing_entries_raises",
+      "passed": true
+    },
+    {
+      "actual": "CommitmentIdentityError",
+      "expected": "CommitmentIdentityError",
+      "name": "duplicate_commitment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "CommitmentIdentityError",
+      "expected": "CommitmentIdentityError",
+      "name": "missing_commitment_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "CommitmentIdentityError",
+      "expected": "CommitmentIdentityError",
+      "name": "duplicate_record_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupervisorReviewError",
+      "expected": "SupervisorReviewError",
+      "name": "duplicate_review_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "empty_commitments_raises",
+      "passed": true
+    },
+    {
+      "actual": "SourceRegistryError",
+      "expected": "SourceRegistryError",
+      "name": "missing_sources_raises",
+      "passed": true
+    },
+    {
+      "actual": "SourceRegistryError",
+      "expected": "SourceRegistryError",
+      "name": "duplicate_source_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "SourceRegistryError",
+      "expected": "SourceRegistryError",
+      "name": "missing_source_kind_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupervisorReviewError",
+      "expected": "SupervisorReviewError",
+      "name": "missing_reviews_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupervisorReviewError",
+      "expected": "SupervisorReviewError",
+      "name": "unknown_review_verdict_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupervisorReviewError",
+      "expected": "SupervisorReviewError",
+      "name": "missing_review_tone_score_raises",
+      "passed": true
+    },
+    {
+      "actual": "SupervisorReviewError",
+      "expected": "SupervisorReviewError",
+      "name": "missing_review_requirement_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "unknown_record_status_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "non_mapping_root_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "invalid_ratio_threshold_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "invalid_score_threshold_raises",
+      "passed": true
+    },
+    {
+      "actual": "ResponseSchemaError",
+      "expected": "ResponseSchemaError",
+      "name": "invalid_dispersion_threshold_raises",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "generated_at": "2026-12-27T04:27:36+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "passed": 231,
+  "slug": "response_letter_final",
+  "step": 95,
+  "total": 231
+}

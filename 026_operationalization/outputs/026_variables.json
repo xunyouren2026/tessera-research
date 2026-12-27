@@ -1,0 +1,2148 @@
+{
+  "artifact": "026_variables.json",
+  "causal_graph": {
+    "adjacency": {
+      "V01": [
+        "V04",
+        "V05"
+      ],
+      "V02": [
+        "V04"
+      ],
+      "V03": [
+        "V04"
+      ],
+      "V04": [],
+      "V05": [],
+      "V06": [],
+      "V07": [],
+      "V08": [],
+      "V09": []
+    },
+    "confounder_bindings": [
+      {
+        "binding_id": "B1",
+        "confounder_id": "V08",
+        "dv_id": "V04",
+        "iv_id": "V01",
+        "mechanism": "湿度同时影响手性膜界面水化状态与搭接剪切读数"
+      },
+      {
+        "binding_id": "B2",
+        "confounder_id": "V09",
+        "dv_id": "V04",
+        "iv_id": "V02",
+        "mechanism": "涂层厚度随取向装配变化并直接影响剪切强度"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "from_id": "V01",
+        "kind": "causal",
+        "note": "手性配对类型对决剪切强度的方向性声明（对应 021-c01）",
+        "to_id": "V04"
+      },
+      {
+        "edge_id": "E2",
+        "from_id": "V02",
+        "kind": "causal",
+        "note": "相对取向角对同一粘接强度指标的方向性声明（对应 021-c05/023-a03）",
+        "to_id": "V04"
+      },
+      {
+        "edge_id": "E3",
+        "from_id": "V03",
+        "kind": "causal",
+        "note": "儿茶酚交联密度对粘接强度的方向性声明（对应 021-c03）",
+        "to_id": "V04"
+      },
+      {
+        "edge_id": "E4",
+        "from_id": "V01",
+        "kind": "causal",
+        "note": "手性配对类型对界面断裂能的方向性声明（主指标敏感性检验）",
+        "to_id": "V05"
+      }
+    ],
+    "has_cycle": false,
+    "indegree": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 3,
+      "V05": 1,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0
+    },
+    "mermaid": "graph LR\n    V01[\"V01 手性配对类型\"]\n    V02[\"V02 相对取向角\"]\n    V03[\"V03 儿茶酚交联密度\"]\n    V04[\"V04 搭接剪切粘接强度\"]\n    V05[\"V05 界面断裂能\"]\n    V06[\"V06 基底表面粗糙度Ra\"]\n    V07[\"V07 固化温度\"]\n    V08[\"V08 环境湿度\"]\n    V09[\"V09 涂层厚度\"]\n    V01 -->|causal| V04\n    V02 -->|causal| V04\n    V03 -->|causal| V04\n    V01 -->|causal| V05\n    V08 -.->|confounds| V01\n    V08 -.->|confounds| V04\n    V09 -.->|confounds| V02\n    V09 -.->|confounds| V04",
+    "nodes": [
+      {
+        "id": "V01",
+        "name": "手性配对类型",
+        "role": "IV"
+      },
+      {
+        "id": "V02",
+        "name": "相对取向角",
+        "role": "IV"
+      },
+      {
+        "id": "V03",
+        "name": "儿茶酚交联密度",
+        "role": "IV"
+      },
+      {
+        "id": "V04",
+        "name": "搭接剪切粘接强度",
+        "role": "DV"
+      },
+      {
+        "id": "V05",
+        "name": "界面断裂能",
+        "role": "DV"
+      },
+      {
+        "id": "V06",
+        "name": "基底表面粗糙度Ra",
+        "role": "CONTROL"
+      },
+      {
+        "id": "V07",
+        "name": "固化温度",
+        "role": "CONTROL"
+      },
+      {
+        "id": "V08",
+        "name": "环境湿度",
+        "role": "CONFOUNDER"
+      },
+      {
+        "id": "V09",
+        "name": "涂层厚度",
+        "role": "CONFOUNDER"
+      }
+    ],
+    "outdegree": {
+      "V01": 2,
+      "V02": 1,
+      "V03": 1,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0
+    }
+  },
+  "causal_issues": [],
+  "collinearity": {
+    "flagged": [
+      {
+        "a": "V03",
+        "b": "V04",
+        "dimension_equal": false,
+        "pearson_r": 0.915931,
+        "recommendation": "两变量观测高度共线：人工核查是否重复测量同一构念，择一保留或显式构造合成指标，避免同时进入同一模型",
+        "roles": [
+          "DV",
+          "IV"
+        ],
+        "signal": "pearson"
+      },
+      {
+        "a": "V03",
+        "b": "V07",
+        "dimension_equal": false,
+        "pearson_r": 0.948683,
+        "recommendation": "两变量观测高度共线：人工核查是否重复测量同一构念，择一保留或显式构造合成指标，避免同时进入同一模型",
+        "roles": [
+          "CONTROL",
+          "IV"
+        ],
+        "signal": "pearson"
+      },
+      {
+        "a": "V04",
+        "b": "V06",
+        "dimension_equal": false,
+        "pearson_r": 0.997103,
+        "recommendation": "两变量观测高度共线：人工核查是否重复测量同一构念，择一保留或显式构造合成指标，避免同时进入同一模型",
+        "roles": [
+          "CONTROL",
+          "DV"
+        ],
+        "signal": "pearson"
+      },
+      {
+        "a": "V04",
+        "b": "V07",
+        "dimension_equal": false,
+        "pearson_r": 0.969966,
+        "recommendation": "两变量观测高度共线：人工核查是否重复测量同一构念，择一保留或显式构造合成指标，避免同时进入同一模型",
+        "roles": [
+          "CONTROL",
+          "DV"
+        ],
+        "signal": "pearson"
+      },
+      {
+        "a": "V06",
+        "b": "V07",
+        "dimension_equal": false,
+        "pearson_r": 0.965438,
+        "recommendation": "两变量观测高度共线：人工核查是否重复测量同一构念，择一保留或显式构造合成指标，避免同时进入同一模型",
+        "roles": [
+          "CONTROL"
+        ],
+        "signal": "pearson"
+      }
+    ],
+    "flagged_count": 5,
+    "matrix": [
+      {
+        "a": "V01",
+        "b": "V02",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 1.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.55
+      },
+      {
+        "a": "V01",
+        "b": "V03",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.305
+      },
+      {
+        "a": "V01",
+        "b": "V04",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.004,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.001
+      },
+      {
+        "a": "V01",
+        "b": "V05",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.005
+      },
+      {
+        "a": "V01",
+        "b": "V06",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.2,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.05
+      },
+      {
+        "a": "V01",
+        "b": "V07",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.0
+      },
+      {
+        "a": "V01",
+        "b": "V08",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.305
+      },
+      {
+        "a": "V01",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.01,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.0025
+      },
+      {
+        "a": "V02",
+        "b": "V03",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.305
+      },
+      {
+        "a": "V02",
+        "b": "V04",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.004,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.001
+      },
+      {
+        "a": "V02",
+        "b": "V05",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.005
+      },
+      {
+        "a": "V02",
+        "b": "V06",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.2,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.05
+      },
+      {
+        "a": "V02",
+        "b": "V07",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.0
+      },
+      {
+        "a": "V02",
+        "b": "V08",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.305
+      },
+      {
+        "a": "V02",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": null,
+        "range_overlap": 0.01,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.0025
+      },
+      {
+        "a": "V03",
+        "b": "V04",
+        "dimension_equal": false,
+        "flagged": true,
+        "pearson_r": 0.915931,
+        "range_overlap": 0.2,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.05
+      },
+      {
+        "a": "V03",
+        "b": "V05",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.710742,
+        "range_overlap": 1.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.25
+      },
+      {
+        "a": "V03",
+        "b": "V06",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.898225,
+        "range_overlap": 0.1,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.025
+      },
+      {
+        "a": "V03",
+        "b": "V07",
+        "dimension_equal": false,
+        "flagged": true,
+        "pearson_r": 0.948683,
+        "range_overlap": 0.6,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.15
+      },
+      {
+        "a": "V03",
+        "b": "V08",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": 0.266778,
+        "range_overlap": 1.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.55
+      },
+      {
+        "a": "V03",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.456518,
+        "range_overlap": 0.5,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.125
+      },
+      {
+        "a": "V04",
+        "b": "V05",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.410924,
+        "range_overlap": 0.2,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.05
+      },
+      {
+        "a": "V04",
+        "b": "V06",
+        "dimension_equal": false,
+        "flagged": true,
+        "pearson_r": 0.997103,
+        "range_overlap": 0.02,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.005
+      },
+      {
+        "a": "V04",
+        "b": "V07",
+        "dimension_equal": false,
+        "flagged": true,
+        "pearson_r": 0.969966,
+        "range_overlap": 0.12,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.03
+      },
+      {
+        "a": "V04",
+        "b": "V08",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.145891,
+        "range_overlap": 0.2,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.05
+      },
+      {
+        "a": "V04",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.655815,
+        "range_overlap": 0.4,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.1
+      },
+      {
+        "a": "V05",
+        "b": "V06",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.364804,
+        "range_overlap": 0.1,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.025
+      },
+      {
+        "a": "V05",
+        "b": "V07",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.540486,
+        "range_overlap": 0.6,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.15
+      },
+      {
+        "a": "V05",
+        "b": "V08",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.616371,
+        "range_overlap": 1.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.25
+      },
+      {
+        "a": "V05",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.050664,
+        "range_overlap": 0.5,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.125
+      },
+      {
+        "a": "V06",
+        "b": "V07",
+        "dimension_equal": false,
+        "flagged": true,
+        "pearson_r": 0.965438,
+        "range_overlap": 0.0,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.0
+      },
+      {
+        "a": "V06",
+        "b": "V08",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.1326,
+        "range_overlap": 0.1,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.025
+      },
+      {
+        "a": "V06",
+        "b": "V09",
+        "dimension_equal": true,
+        "flagged": false,
+        "pearson_r": 0.632202,
+        "range_overlap": 0.05,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.3125
+      },
+      {
+        "a": "V07",
+        "b": "V08",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.275469,
+        "range_overlap": 0.6,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.15
+      },
+      {
+        "a": "V07",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": 0.492403,
+        "range_overlap": 0.3,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.075
+      },
+      {
+        "a": "V08",
+        "b": "V09",
+        "dimension_equal": false,
+        "flagged": false,
+        "pearson_r": -0.058033,
+        "range_overlap": 0.5,
+        "same_method": false,
+        "same_source": false,
+        "structure_score": 0.125
+      }
+    ],
+    "matrix_complete": true,
+    "pair_count": 36,
+    "threshold": 0.9
+  },
+  "dataset": {
+    "causal_edges": [
+      {
+        "edge_id": "E1",
+        "from_id": "V01",
+        "kind": "causal",
+        "note": "手性配对类型对决剪切强度的方向性声明（对应 021-c01）",
+        "to_id": "V04"
+      },
+      {
+        "edge_id": "E2",
+        "from_id": "V02",
+        "kind": "causal",
+        "note": "相对取向角对同一粘接强度指标的方向性声明（对应 021-c05/023-a03）",
+        "to_id": "V04"
+      },
+      {
+        "edge_id": "E3",
+        "from_id": "V03",
+        "kind": "causal",
+        "note": "儿茶酚交联密度对粘接强度的方向性声明（对应 021-c03）",
+        "to_id": "V04"
+      },
+      {
+        "edge_id": "E4",
+        "from_id": "V01",
+        "kind": "causal",
+        "note": "手性配对类型对界面断裂能的方向性声明（主指标敏感性检验）",
+        "to_id": "V05"
+      }
+    ],
+    "config": {
+      "collinearity_threshold": 0.9,
+      "duplicate_name_threshold": 0.92,
+      "min_role_count": 1,
+      "range_overlap_threshold": 0.8,
+      "reference_unit": "s"
+    },
+    "confounder_bindings": [
+      {
+        "binding_id": "B1",
+        "confounder_id": "V08",
+        "dv_id": "V04",
+        "iv_id": "V01",
+        "mechanism": "湿度同时影响手性膜界面水化状态与搭接剪切读数"
+      },
+      {
+        "binding_id": "B2",
+        "confounder_id": "V09",
+        "dv_id": "V04",
+        "iv_id": "V02",
+        "mechanism": "涂层厚度随取向装配变化并直接影响剪切强度"
+      }
+    ],
+    "data_origin": "RESEARCHER_INPUT",
+    "declared_operations": [
+      {
+        "operation": "mode",
+        "variable_id": "V01"
+      },
+      {
+        "operation": "median",
+        "variable_id": "V02"
+      },
+      {
+        "operation": "mean",
+        "variable_id": "V03"
+      },
+      {
+        "operation": "mean",
+        "variable_id": "V04"
+      },
+      {
+        "operation": "cv",
+        "variable_id": "V04"
+      },
+      {
+        "operation": "pearson",
+        "variable_id": "V04"
+      },
+      {
+        "operation": "geometric_mean",
+        "variable_id": "V05"
+      },
+      {
+        "operation": "mean",
+        "variable_id": "V07"
+      }
+    ],
+    "notice": "非合成材料，但不是新采集的实验数据：本变量表由研究者（research_agent 代执行）依据本课题 021 共识识别、022 矛盾识别（两条指标错配伪矛盾）、023 隐含假设（a01-a04）与 024/025 综述审阅意见，把核心研究问题操作化为一份可在统一指标下判定的因子设计。四个变量角色、测量定义、控制策略与混杂绑定均为研究者的设计判断，不是文献原文结论；probe 数组是为共线性/结构自检提供的示例读数，不是实验观测数据。血缘披露：SKILL.md 标注本步输入为「007 假设」，但当前 007 产物主题为『检索增强对事实性错误率的影响』，与本课题『手性比例与方向对胶黏剂粘接强度的影响』不一致，故 hypothesis_ref 一律引用本课题真实上游结论编号（021-cxx / 022-Fxx / 023-a0x），不冒充 007 的 RAG 假设。主指标 V04 采用搭接剪切强度，直接回应 022 指出的『宏观粘附力 vs 弹性模量/ tack 能量纲错配』——在同一力学量下重新判定方向效应。",
+    "primary_metric_variable": "V04",
+    "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响（026 操作化：统一指标下的因子设计）",
+    "unit_overrides": {
+      "J/m2": {
+        "dimension": "M T^-2",
+        "factor": 1.0,
+        "family": "energy_per_area",
+        "label": "焦每平方米",
+        "offset": 0.0
+      },
+      "N/m": {
+        "dimension": "M T^-2",
+        "factor": 1.0,
+        "family": "energy_per_area",
+        "label": "牛每米（界面断裂能基准单位）",
+        "offset": 0.0
+      },
+      "Pa": {
+        "dimension": "M L^-1 T^-2",
+        "factor": 1.0,
+        "family": "pressure",
+        "label": "帕（压强基准单位）",
+        "offset": 0.0
+      },
+      "kPa": {
+        "dimension": "M L^-1 T^-2",
+        "factor": 1000.0,
+        "family": "pressure",
+        "label": "千帕",
+        "offset": 0.0
+      },
+      "um": {
+        "dimension": "L",
+        "factor": 1e-06,
+        "family": "length",
+        "label": "微米",
+        "offset": 0.0
+      }
+    },
+    "variables": [
+      {
+        "control_strategy": "同一基底、同一涂层工艺下按随机区组分配三水平",
+        "description": "胶黏剂两亲分子的手性配对：同手性(homochiral)、外消旋(racemic L+D)、异手性(heterochiral)三水平；对应 021-c01 同手性强粘附共识的操纵变量。",
+        "direction": "neutral",
+        "extra_roles": [],
+        "hypothesis_ref": "021-c01（同手性配对强粘附共识）；023-a02（外消旋模量增益外推粘接力的待检假设）",
+        "id": "V01",
+        "measurement": {
+          "category_count": 3,
+          "dimension": "1",
+          "formula_ref": "REF-CHIRALITY-PAIRING",
+          "instrument": "投料记录表",
+          "level": "nominal",
+          "method": "按配料手性比例编码为 0/1/2 并核对投料单",
+          "range_max": 2.0,
+          "range_min": 0.0,
+          "source": "配投料记录与手性试剂批号单",
+          "timepoint": "T0 配胶投料时",
+          "unit": "category"
+        },
+        "name": "手性配对类型",
+        "probe": [
+          0.0,
+          1.0,
+          2.0,
+          0.0,
+          1.0,
+          2.0,
+          1.0
+        ],
+        "role": "IV",
+        "var_type": "categorical"
+      },
+      {
+        "control_strategy": "用同一取向夹具固定三档角度，随机化试片装配顺序",
+        "description": "两粘接面沟槽/介晶取向的相对角 0°/45°/90°，取代 022 中 F03 与 F04 不同指标的方向表述，在同一搭接剪切指标下检验方向效应（回应 021-c05 证据不足与 023-a03 跨尺度外推假设）。",
+        "direction": "neutral",
+        "extra_roles": [],
+        "hypothesis_ref": "021-c05（方向对强度影响证据不足）；023-a03（宏观取向可外推分子手性的待检假设）",
+        "id": "V02",
+        "measurement": {
+          "category_count": 3,
+          "dimension": "1",
+          "formula_ref": "REF-REL-ORIENT",
+          "instrument": "角度可调取向夹具",
+          "level": "ordinal",
+          "method": "取向夹具刻度设定 0/45/90 度并编码 0/1/2",
+          "range_max": 2.0,
+          "range_min": 0.0,
+          "source": "装配夹具角度记录表",
+          "timepoint": "T0 试片装配时",
+          "unit": "category"
+        },
+        "name": "相对取向角",
+        "probe": [
+          0.0,
+          1.0,
+          2.0,
+          0.0,
+          1.0,
+          2.0,
+          0.0
+        ],
+        "role": "IV",
+        "var_type": "ordinal"
+      },
+      {
+        "control_strategy": "按梯度配比配制并随机分配到各实验组",
+        "description": "儿茶酚/超分子交联单体摩尔百分比，对应 021-c03 儿茶酚增强水下/组织粘附共识的可调参数。",
+        "direction": "higher_is_better",
+        "extra_roles": [],
+        "hypothesis_ref": "021-c03（儿茶酚交联增强粘附共识）",
+        "id": "V03",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "1",
+          "formula_ref": "REF-CATECHOL-MOLPCT",
+          "instrument": "精密电子天平与配料台账",
+          "level": "ratio",
+          "method": "按交联单体摩尔百分比计算 catechol mol%",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "source": "配投料记录与交联剂批号单",
+          "timepoint": "T0 配胶投料时",
+          "unit": "percent"
+        },
+        "name": "儿茶酚交联密度",
+        "probe": [
+          10.0,
+          20.0,
+          30.0,
+          40.0,
+          50.0,
+          60.0,
+          70.0
+        ],
+        "role": "IV",
+        "var_type": "continuous"
+      },
+      {
+        "control_strategy": "统一试样尺寸、加载速率与豚鼠/基底处理，测试者盲法",
+        "description": "主指标：标准搭接剪切试验的峰值剪切应力，作为统一力学量同时检验手性与方向效应；直接消除 022-F01/F02 与 F03/F04 的量纲错配。",
+        "direction": "higher_is_better",
+        "extra_roles": [],
+        "hypothesis_ref": "022-F01/F02/F03/F04（在同一指标下重判指标错配伪矛盾）；023-a01（宏观粘附力作为通用强度指标的待检假设）",
+        "id": "V04",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "M L^-1 T^-2",
+          "formula_ref": "REF-LAP-SHEAR",
+          "instrument": "校准万能材料试验机",
+          "level": "ratio",
+          "method": "搭接剪切峰值载荷除以粘接面积 F/A",
+          "range_max": 500.0,
+          "range_min": 0.0,
+          "source": "万能材料试验机原始载荷-位移曲线",
+          "timepoint": "T1 固化 24h 后测试",
+          "unit": "kPa"
+        },
+        "name": "搭接剪切粘接强度",
+        "probe": [
+          120.0,
+          180.0,
+          150.0,
+          260.0,
+          240.0,
+          310.0,
+          290.0
+        ],
+        "role": "DV",
+        "var_type": "continuous"
+      },
+      {
+        "control_strategy": "统一剥离速率与背衬材料，双人独立读数核对",
+        "description": "次要因变量：180° 剥离测得的界面断裂能，与 V04 共同构成力学响应剖面，用于检验主指标选择的敏感性。",
+        "direction": "higher_is_better",
+        "extra_roles": [],
+        "hypothesis_ref": "023-a01（不同宏观粘附量是否可互换表述的待检假设）",
+        "id": "V05",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "M T^-2",
+          "formula_ref": "REF-PEEL-G",
+          "instrument": "校准剥离试验机",
+          "level": "ratio",
+          "method": "180° 剥离平台力除以胶层宽度 G=F/w",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "source": "剥离试验机原始力-位移曲线",
+          "timepoint": "T1 固化 24h 后测试",
+          "unit": "J/m2"
+        },
+        "name": "界面断裂能",
+        "probe": [
+          20.0,
+          30.0,
+          45.0,
+          25.0,
+          55.0,
+          35.0,
+          60.0
+        ],
+        "role": "DV",
+        "var_type": "continuous"
+      },
+      {
+        "control_strategy": "同一抛光工艺制备并逐片抽检 Ra 落在窄区间",
+        "description": "基底表面算术平均粗糙度，作为控制变量固定在同一量级，避免基底形貌混淆手性/方向效应。",
+        "direction": "neutral",
+        "extra_roles": [],
+        "hypothesis_ref": "设计控制项（非假设变量）；对应 022 的可比性条件控制",
+        "id": "V06",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "L",
+          "formula_ref": "REF-RA",
+          "instrument": "白光干涉轮廓仪",
+          "level": "ratio",
+          "method": "白光干涉轮廓仪测算术平均粗糙度 Ra",
+          "range_max": 10.0,
+          "range_min": 0.0,
+          "source": "台阶仪抽检报告",
+          "timepoint": "T0 基底预处理后",
+          "unit": "um"
+        },
+        "name": "基底表面粗糙度Ra",
+        "probe": [
+          1.2,
+          2.0,
+          1.5,
+          3.1,
+          2.8,
+          4.0,
+          3.5
+        ],
+        "role": "CONTROL",
+        "var_type": "continuous"
+      },
+      {
+        "control_strategy": "恒温箱统一设定并连续记录偏差",
+        "description": "胶层固化环境温度，定距量（摄氏零点为约定零点），作为控制变量恒定。",
+        "direction": "neutral",
+        "extra_roles": [],
+        "hypothesis_ref": "设计控制项（非假设变量）；对应 022 的条件可比性控制",
+        "id": "V07",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "K",
+          "formula_ref": "REF-CURE-TEMP",
+          "instrument": "校准温度传感器",
+          "level": "interval",
+          "method": "恒温箱温度传感器连续记录固化温度",
+          "range_max": 80.0,
+          "range_min": 20.0,
+          "source": "恒温箱温度日志",
+          "timepoint": "T0 固化全程",
+          "unit": "degC"
+        },
+        "name": "固化温度",
+        "probe": [
+          25.0,
+          30.0,
+          28.0,
+          40.0,
+          45.0,
+          50.0,
+          48.0
+        ],
+        "role": "CONTROL",
+        "var_type": "continuous"
+      },
+      {
+        "control_strategy": "在模型中加入湿度协变量并按湿度区间分层随机化",
+        "description": "测试环境相对湿度，既可能影响手性膜界面稳定性又影响搭接剪切读数，是需统计控制的混杂变量。",
+        "direction": "neutral",
+        "extra_roles": [],
+        "hypothesis_ref": "设计混杂项（对应 021-c03 水下/湿度相关粘附条件）",
+        "id": "V08",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "1",
+          "formula_ref": "REF-RH",
+          "instrument": "校准温湿度记录仪",
+          "level": "ratio",
+          "method": "温湿度记录仪读取测试舱相对湿度",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "source": "测试舱温湿度日志",
+          "timepoint": "T1 力学测试全程",
+          "unit": "percent"
+        },
+        "name": "环境湿度",
+        "probe": [
+          40.0,
+          65.0,
+          45.0,
+          30.0,
+          70.0,
+          50.0,
+          58.0
+        ],
+        "role": "CONFOUNDER",
+        "var_type": "continuous"
+      },
+      {
+        "control_strategy": "作为协变量纳入模型，并按厚度分档区组随机化",
+        "description": "胶层干膜厚度，既随手性/交联配比变化又直接影响剪切强度，是需统计控制的混杂变量。",
+        "direction": "neutral",
+        "extra_roles": [],
+        "hypothesis_ref": "设计混杂项（对应 023-a02 刚度/用量与粘附混淆）",
+        "id": "V09",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "L",
+          "formula_ref": "REF-FILM-THICKNESS",
+          "instrument": "膜厚仪/椭偏仪",
+          "level": "ratio",
+          "method": "膜厚仪台阶法测干膜厚度",
+          "range_max": 200.0,
+          "range_min": 0.0,
+          "source": "椭偏仪测量报告",
+          "timepoint": "T1 固化后测试前",
+          "unit": "um"
+        },
+        "name": "涂层厚度",
+        "probe": [
+          50.0,
+          120.0,
+          65.0,
+          150.0,
+          80.0,
+          100.0,
+          130.0
+        ],
+        "role": "CONFOUNDER",
+        "var_type": "continuous"
+      }
+    ]
+  },
+  "dimension_checks": {
+    "consistent_count": 9,
+    "issues": [],
+    "ok": true,
+    "rows": [
+      {
+        "consistent": true,
+        "declared_dimension": "1",
+        "declared_dimension_canonical": "1",
+        "unit": "category",
+        "unit_dimension": "1",
+        "variable_id": "V01"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "1",
+        "declared_dimension_canonical": "1",
+        "unit": "category",
+        "unit_dimension": "1",
+        "variable_id": "V02"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "1",
+        "declared_dimension_canonical": "1",
+        "unit": "percent",
+        "unit_dimension": "1",
+        "variable_id": "V03"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "M L^-1 T^-2",
+        "declared_dimension_canonical": "L^-1*M^1*T^-2",
+        "unit": "kPa",
+        "unit_dimension": "L^-1*M^1*T^-2",
+        "variable_id": "V04"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "M T^-2",
+        "declared_dimension_canonical": "M^1*T^-2",
+        "unit": "J/m2",
+        "unit_dimension": "M^1*T^-2",
+        "variable_id": "V05"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "L",
+        "declared_dimension_canonical": "L^1",
+        "unit": "um",
+        "unit_dimension": "L^1",
+        "variable_id": "V06"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "K",
+        "declared_dimension_canonical": "K^1",
+        "unit": "degC",
+        "unit_dimension": "K^1",
+        "variable_id": "V07"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "1",
+        "declared_dimension_canonical": "1",
+        "unit": "percent",
+        "unit_dimension": "1",
+        "variable_id": "V08"
+      },
+      {
+        "consistent": true,
+        "declared_dimension": "L",
+        "declared_dimension_canonical": "L^1",
+        "unit": "um",
+        "unit_dimension": "L^1",
+        "variable_id": "V09"
+      }
+    ],
+    "total": 9
+  },
+  "direction_issues": [],
+  "duplicate_variables": [],
+  "generated_at": "2026-12-27T05:01:02+00:00",
+  "id_uniqueness": {
+    "duplicates": [],
+    "invalid_ids": [],
+    "ok": true,
+    "total": 9
+  },
+  "level_issues": [],
+  "level_labels": {
+    "interval": "定距",
+    "nominal": "定类",
+    "ordinal": "定序",
+    "ratio": "定比"
+  },
+  "level_operations": {
+    "interval": [
+      "add",
+      "anova",
+      "chi_square",
+      "compare",
+      "contingency",
+      "count",
+      "equal",
+      "frequency",
+      "linear_regression",
+      "mann_whitney",
+      "mean",
+      "median",
+      "mode",
+      "not_equal",
+      "order",
+      "pearson",
+      "percentile",
+      "rank",
+      "spearman",
+      "std",
+      "subtract",
+      "t_test",
+      "variance"
+    ],
+    "nominal": [
+      "chi_square",
+      "contingency",
+      "count",
+      "equal",
+      "frequency",
+      "mode",
+      "not_equal"
+    ],
+    "ordinal": [
+      "chi_square",
+      "compare",
+      "contingency",
+      "count",
+      "equal",
+      "frequency",
+      "mann_whitney",
+      "median",
+      "mode",
+      "not_equal",
+      "order",
+      "percentile",
+      "rank",
+      "spearman"
+    ],
+    "ratio": [
+      "add",
+      "anova",
+      "chi_square",
+      "compare",
+      "contingency",
+      "count",
+      "cv",
+      "divide",
+      "equal",
+      "frequency",
+      "geometric_mean",
+      "harmonic_mean",
+      "linear_regression",
+      "log",
+      "mann_whitney",
+      "mean",
+      "median",
+      "mode",
+      "multiply",
+      "not_equal",
+      "order",
+      "pearson",
+      "percentile",
+      "rank",
+      "ratio_op",
+      "spearman",
+      "std",
+      "subtract",
+      "t_test",
+      "variance"
+    ]
+  },
+  "measurement_levels": [
+    "nominal",
+    "ordinal",
+    "interval",
+    "ratio"
+  ],
+  "metric_bridge": [
+    {
+      "aggregation": "mode",
+      "dimension": "1",
+      "downstream_step": "027",
+      "formula_ref": "REF-CHIRALITY-PAIRING",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "neutral",
+      "is_primary": false,
+      "level": "nominal",
+      "method": "按配料手性比例编码为 0/1/2 并核对投料单",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": false,
+      "range_max": 2.0,
+      "range_min": 0.0,
+      "role": "IV",
+      "source": "配投料记录与手性试剂批号单",
+      "timepoint": "T0 配胶投料时",
+      "unit": "category",
+      "variable_id": "V01"
+    },
+    {
+      "aggregation": "median",
+      "dimension": "1",
+      "downstream_step": "027",
+      "formula_ref": "REF-REL-ORIENT",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "neutral",
+      "is_primary": false,
+      "level": "ordinal",
+      "method": "取向夹具刻度设定 0/45/90 度并编码 0/1/2",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": false,
+      "range_max": 2.0,
+      "range_min": 0.0,
+      "role": "IV",
+      "source": "装配夹具角度记录表",
+      "timepoint": "T0 试片装配时",
+      "unit": "category",
+      "variable_id": "V02"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "1",
+      "downstream_step": "027",
+      "formula_ref": "REF-CATECHOL-MOLPCT",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "higher_is_better",
+      "is_primary": false,
+      "level": "ratio",
+      "method": "按交联单体摩尔百分比计算 catechol mol%",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": false,
+      "range_max": 100.0,
+      "range_min": 0.0,
+      "role": "IV",
+      "source": "配投料记录与交联剂批号单",
+      "timepoint": "T0 配胶投料时",
+      "unit": "percent",
+      "variable_id": "V03"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "L^-1*M^1*T^-2",
+      "downstream_step": "027",
+      "formula_ref": "REF-LAP-SHEAR",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "higher_is_better",
+      "is_primary": true,
+      "level": "ratio",
+      "method": "搭接剪切峰值载荷除以粘接面积 F/A",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": true,
+      "range_max": 500.0,
+      "range_min": 0.0,
+      "role": "DV",
+      "source": "万能材料试验机原始载荷-位移曲线",
+      "timepoint": "T1 固化 24h 后测试",
+      "unit": "kPa",
+      "variable_id": "V04"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "M^1*T^-2",
+      "downstream_step": "027",
+      "formula_ref": "REF-PEEL-G",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "higher_is_better",
+      "is_primary": false,
+      "level": "ratio",
+      "method": "180° 剥离平台力除以胶层宽度 G=F/w",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": true,
+      "range_max": 100.0,
+      "range_min": 0.0,
+      "role": "DV",
+      "source": "剥离试验机原始力-位移曲线",
+      "timepoint": "T1 固化 24h 后测试",
+      "unit": "J/m2",
+      "variable_id": "V05"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "L^1",
+      "downstream_step": "027",
+      "formula_ref": "REF-RA",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "neutral",
+      "is_primary": false,
+      "level": "ratio",
+      "method": "白光干涉轮廓仪测算术平均粗糙度 Ra",
+      "metric_key": "metric_ra",
+      "primary_metric_candidate": false,
+      "range_max": 10.0,
+      "range_min": 0.0,
+      "role": "CONTROL",
+      "source": "台阶仪抽检报告",
+      "timepoint": "T0 基底预处理后",
+      "unit": "um",
+      "variable_id": "V06"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "K^1",
+      "downstream_step": "027",
+      "formula_ref": "REF-CURE-TEMP",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "neutral",
+      "is_primary": false,
+      "level": "interval",
+      "method": "恒温箱温度传感器连续记录固化温度",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": false,
+      "range_max": 80.0,
+      "range_min": 20.0,
+      "role": "CONTROL",
+      "source": "恒温箱温度日志",
+      "timepoint": "T0 固化全程",
+      "unit": "degC",
+      "variable_id": "V07"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "1",
+      "downstream_step": "027",
+      "formula_ref": "REF-RH",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "neutral",
+      "is_primary": false,
+      "level": "ratio",
+      "method": "温湿度记录仪读取测试舱相对湿度",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": false,
+      "range_max": 100.0,
+      "range_min": 0.0,
+      "role": "CONFOUNDER",
+      "source": "测试舱温湿度日志",
+      "timepoint": "T1 力学测试全程",
+      "unit": "percent",
+      "variable_id": "V08"
+    },
+    {
+      "aggregation": "mean",
+      "dimension": "L^1",
+      "downstream_step": "027",
+      "formula_ref": "REF-FILM-THICKNESS",
+      "formula_status": "deferred_to_step_027",
+      "interpretation_direction": "neutral",
+      "is_primary": false,
+      "level": "ratio",
+      "method": "膜厚仪台阶法测干膜厚度",
+      "metric_key": "metric_metric",
+      "primary_metric_candidate": false,
+      "range_max": 200.0,
+      "range_min": 0.0,
+      "role": "CONFOUNDER",
+      "source": "椭偏仪测量报告",
+      "timepoint": "T1 固化后测试前",
+      "unit": "um",
+      "variable_id": "V09"
+    }
+  ],
+  "operational_definition_check": {
+    "all_ok": true,
+    "operational_count": 9,
+    "per_variable": [
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "IV",
+        "variable_id": "V01"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "IV",
+        "variable_id": "V02"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "IV",
+        "variable_id": "V03"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "DV",
+        "variable_id": "V04"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "DV",
+        "variable_id": "V05"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "CONTROL",
+        "variable_id": "V06"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "CONTROL",
+        "variable_id": "V07"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "CONFOUNDER",
+        "variable_id": "V08"
+      },
+      {
+        "missing_fields": [],
+        "operational": true,
+        "present_fields": [
+          "method",
+          "unit",
+          "source",
+          "timepoint"
+        ],
+        "role": "CONFOUNDER",
+        "variable_id": "V09"
+      }
+    ],
+    "required_fields": [
+      "method",
+      "unit",
+      "source",
+      "timepoint"
+    ],
+    "total": 9
+  },
+  "operational_fields": [
+    "method",
+    "unit",
+    "source",
+    "timepoint"
+  ],
+  "operations_check": {
+    "allowed_count": 8,
+    "level_operations": {
+      "interval": [
+        "add",
+        "anova",
+        "chi_square",
+        "compare",
+        "contingency",
+        "count",
+        "equal",
+        "frequency",
+        "linear_regression",
+        "mann_whitney",
+        "mean",
+        "median",
+        "mode",
+        "not_equal",
+        "order",
+        "pearson",
+        "percentile",
+        "rank",
+        "spearman",
+        "std",
+        "subtract",
+        "t_test",
+        "variance"
+      ],
+      "nominal": [
+        "chi_square",
+        "contingency",
+        "count",
+        "equal",
+        "frequency",
+        "mode",
+        "not_equal"
+      ],
+      "ordinal": [
+        "chi_square",
+        "compare",
+        "contingency",
+        "count",
+        "equal",
+        "frequency",
+        "mann_whitney",
+        "median",
+        "mode",
+        "not_equal",
+        "order",
+        "percentile",
+        "rank",
+        "spearman"
+      ],
+      "ratio": [
+        "add",
+        "anova",
+        "chi_square",
+        "compare",
+        "contingency",
+        "count",
+        "cv",
+        "divide",
+        "equal",
+        "frequency",
+        "geometric_mean",
+        "harmonic_mean",
+        "linear_regression",
+        "log",
+        "mann_whitney",
+        "mean",
+        "median",
+        "mode",
+        "multiply",
+        "not_equal",
+        "order",
+        "pearson",
+        "percentile",
+        "rank",
+        "ratio_op",
+        "spearman",
+        "std",
+        "subtract",
+        "t_test",
+        "variance"
+      ]
+    },
+    "ok": true,
+    "rows": [
+      {
+        "allowed": true,
+        "level": "nominal",
+        "operation": "mode",
+        "variable_id": "V01"
+      },
+      {
+        "allowed": true,
+        "level": "ordinal",
+        "operation": "median",
+        "variable_id": "V02"
+      },
+      {
+        "allowed": true,
+        "level": "ratio",
+        "operation": "mean",
+        "variable_id": "V03"
+      },
+      {
+        "allowed": true,
+        "level": "ratio",
+        "operation": "mean",
+        "variable_id": "V04"
+      },
+      {
+        "allowed": true,
+        "level": "ratio",
+        "operation": "cv",
+        "variable_id": "V04"
+      },
+      {
+        "allowed": true,
+        "level": "ratio",
+        "operation": "pearson",
+        "variable_id": "V04"
+      },
+      {
+        "allowed": true,
+        "level": "ratio",
+        "operation": "geometric_mean",
+        "variable_id": "V05"
+      },
+      {
+        "allowed": true,
+        "level": "interval",
+        "operation": "mean",
+        "variable_id": "V07"
+      }
+    ],
+    "total": 8,
+    "violations": []
+  },
+  "primary_metric_check": {
+    "issues": [],
+    "ok": true,
+    "primary_metric_variable": "V04",
+    "unique": true
+  },
+  "role_conflicts": [],
+  "role_coverage": {
+    "counts": {
+      "CONFOUNDER": 2,
+      "CONTROL": 2,
+      "DV": 2,
+      "IV": 3
+    },
+    "min_count": 1,
+    "missing": [],
+    "ok": true,
+    "role_labels": {
+      "CONFOUNDER": "混杂变量",
+      "CONTROL": "控制变量",
+      "DV": "因变量",
+      "IV": "自变量"
+    }
+  },
+  "role_enum": [
+    "IV",
+    "DV",
+    "CONTROL",
+    "CONFOUNDER"
+  ],
+  "role_labels": {
+    "CONFOUNDER": "混杂变量",
+    "CONTROL": "控制变量",
+    "DV": "因变量",
+    "IV": "自变量"
+  },
+  "schema_issues": [],
+  "slug": "operationalization",
+  "spec_acceptance": "IV/DV/控制/混杂四类齐全；每个变量有可操作测量定义",
+  "spec_duty": "明确自变量/因变量/控制变量/评估指标",
+  "step": 26,
+  "unit_table": {
+    "example_count": 26,
+    "examples": [
+      {
+        "converted_value": 1.0,
+        "family": "count",
+        "from_unit": "count",
+        "input_value": 1.0,
+        "to_base_unit": "count"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "energy_per_area",
+        "from_unit": "J/m2",
+        "input_value": 1.0,
+        "to_base_unit": "J/m2"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "energy_per_area",
+        "from_unit": "N/m",
+        "input_value": 1.0,
+        "to_base_unit": "J/m2"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "frequency",
+        "from_unit": "Hz",
+        "input_value": 1.0,
+        "to_base_unit": "Hz"
+      },
+      {
+        "converted_value": 0.01,
+        "family": "length",
+        "from_unit": "cm",
+        "input_value": 1.0,
+        "to_base_unit": "m"
+      },
+      {
+        "converted_value": 0.0254,
+        "family": "length",
+        "from_unit": "inch",
+        "input_value": 1.0,
+        "to_base_unit": "m"
+      },
+      {
+        "converted_value": 1000.0,
+        "family": "length",
+        "from_unit": "km",
+        "input_value": 1.0,
+        "to_base_unit": "m"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "length",
+        "from_unit": "m",
+        "input_value": 1.0,
+        "to_base_unit": "m"
+      },
+      {
+        "converted_value": 0.001,
+        "family": "length",
+        "from_unit": "mm",
+        "input_value": 1.0,
+        "to_base_unit": "m"
+      },
+      {
+        "converted_value": 1e-06,
+        "family": "length",
+        "from_unit": "um",
+        "input_value": 1.0,
+        "to_base_unit": "m"
+      },
+      {
+        "converted_value": 0.001,
+        "family": "mass",
+        "from_unit": "g",
+        "input_value": 1.0,
+        "to_base_unit": "kg"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "mass",
+        "from_unit": "kg",
+        "input_value": 1.0,
+        "to_base_unit": "kg"
+      },
+      {
+        "converted_value": 1e-06,
+        "family": "mass",
+        "from_unit": "mg",
+        "input_value": 1.0,
+        "to_base_unit": "kg"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "nominal",
+        "from_unit": "category",
+        "input_value": 1.0,
+        "to_base_unit": "category"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "pressure",
+        "from_unit": "Pa",
+        "input_value": 1.0,
+        "to_base_unit": "Pa"
+      },
+      {
+        "converted_value": 1000.0,
+        "family": "pressure",
+        "from_unit": "kPa",
+        "input_value": 1.0,
+        "to_base_unit": "Pa"
+      },
+      {
+        "converted_value": 0.01,
+        "family": "ratio",
+        "from_unit": "percent",
+        "input_value": 1.0,
+        "to_base_unit": "ratio"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "ratio",
+        "from_unit": "ratio",
+        "input_value": 1.0,
+        "to_base_unit": "ratio"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "score",
+        "from_unit": "score",
+        "input_value": 1.0,
+        "to_base_unit": "score"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "temperature",
+        "from_unit": "K",
+        "input_value": 1.0,
+        "to_base_unit": "K"
+      },
+      {
+        "converted_value": 274.15,
+        "family": "temperature",
+        "from_unit": "degC",
+        "input_value": 1.0,
+        "to_base_unit": "K"
+      },
+      {
+        "converted_value": 86400.0,
+        "family": "time",
+        "from_unit": "day",
+        "input_value": 1.0,
+        "to_base_unit": "s"
+      },
+      {
+        "converted_value": 3600.0,
+        "family": "time",
+        "from_unit": "h",
+        "input_value": 1.0,
+        "to_base_unit": "s"
+      },
+      {
+        "converted_value": 60.0,
+        "family": "time",
+        "from_unit": "min",
+        "input_value": 1.0,
+        "to_base_unit": "s"
+      },
+      {
+        "converted_value": 0.001,
+        "family": "time",
+        "from_unit": "ms",
+        "input_value": 1.0,
+        "to_base_unit": "s"
+      },
+      {
+        "converted_value": 1.0,
+        "family": "time",
+        "from_unit": "s",
+        "input_value": 1.0,
+        "to_base_unit": "s"
+      }
+    ],
+    "families": [
+      "count",
+      "energy_per_area",
+      "frequency",
+      "length",
+      "mass",
+      "nominal",
+      "pressure",
+      "ratio",
+      "score",
+      "temperature",
+      "time"
+    ],
+    "unit_count": 26,
+    "units": [
+      {
+        "dimension": "T^-1",
+        "dimension_canonical": "T^-1",
+        "factor_to_base": 1.0,
+        "family": "frequency",
+        "label": "赫兹",
+        "offset_to_base": 0.0,
+        "unit": "Hz"
+      },
+      {
+        "dimension": "M T^-2",
+        "dimension_canonical": "M^1*T^-2",
+        "factor_to_base": 1.0,
+        "family": "energy_per_area",
+        "label": "焦每平方米",
+        "offset_to_base": 0.0,
+        "unit": "J/m2"
+      },
+      {
+        "dimension": "K",
+        "dimension_canonical": "K^1",
+        "factor_to_base": 1.0,
+        "family": "temperature",
+        "label": "开尔文",
+        "offset_to_base": 0.0,
+        "unit": "K"
+      },
+      {
+        "dimension": "M T^-2",
+        "dimension_canonical": "M^1*T^-2",
+        "factor_to_base": 1.0,
+        "family": "energy_per_area",
+        "label": "牛每米（界面断裂能基准单位）",
+        "offset_to_base": 0.0,
+        "unit": "N/m"
+      },
+      {
+        "dimension": "M L^-1 T^-2",
+        "dimension_canonical": "L^-1*M^1*T^-2",
+        "factor_to_base": 1.0,
+        "family": "pressure",
+        "label": "帕（压强基准单位）",
+        "offset_to_base": 0.0,
+        "unit": "Pa"
+      },
+      {
+        "dimension": "1",
+        "dimension_canonical": "1",
+        "factor_to_base": 1.0,
+        "family": "nominal",
+        "label": "类别",
+        "offset_to_base": 0.0,
+        "unit": "category"
+      },
+      {
+        "dimension": "L",
+        "dimension_canonical": "L^1",
+        "factor_to_base": 0.01,
+        "family": "length",
+        "label": "厘米",
+        "offset_to_base": 0.0,
+        "unit": "cm"
+      },
+      {
+        "dimension": "1",
+        "dimension_canonical": "1",
+        "factor_to_base": 1.0,
+        "family": "count",
+        "label": "计数",
+        "offset_to_base": 0.0,
+        "unit": "count"
+      },
+      {
+        "dimension": "T",
+        "dimension_canonical": "T^1",
+        "factor_to_base": 86400.0,
+        "family": "time",
+        "label": "天",
+        "offset_to_base": 0.0,
+        "unit": "day"
+      },
+      {
+        "dimension": "K",
+        "dimension_canonical": "K^1",
+        "factor_to_base": 1.0,
+        "family": "temperature",
+        "label": "摄氏度",
+        "offset_to_base": 273.15,
+        "unit": "degC"
+      },
+      {
+        "dimension": "M",
+        "dimension_canonical": "M^1",
+        "factor_to_base": 0.001,
+        "family": "mass",
+        "label": "克",
+        "offset_to_base": 0.0,
+        "unit": "g"
+      },
+      {
+        "dimension": "T",
+        "dimension_canonical": "T^1",
+        "factor_to_base": 3600.0,
+        "family": "time",
+        "label": "小时",
+        "offset_to_base": 0.0,
+        "unit": "h"
+      },
+      {
+        "dimension": "L",
+        "dimension_canonical": "L^1",
+        "factor_to_base": 0.0254,
+        "family": "length",
+        "label": "英寸",
+        "offset_to_base": 0.0,
+        "unit": "inch"
+      },
+      {
+        "dimension": "M L^-1 T^-2",
+        "dimension_canonical": "L^-1*M^1*T^-2",
+        "factor_to_base": 1000.0,
+        "family": "pressure",
+        "label": "千帕",
+        "offset_to_base": 0.0,
+        "unit": "kPa"
+      },
+      {
+        "dimension": "M",
+        "dimension_canonical": "M^1",
+        "factor_to_base": 1.0,
+        "family": "mass",
+        "label": "千克",
+        "offset_to_base": 0.0,
+        "unit": "kg"
+      },
+      {
+        "dimension": "L",
+        "dimension_canonical": "L^1",
+        "factor_to_base": 1000.0,
+        "family": "length",
+        "label": "千米",
+        "offset_to_base": 0.0,
+        "unit": "km"
+      },
+      {
+        "dimension": "L",
+        "dimension_canonical": "L^1",
+        "factor_to_base": 1.0,
+        "family": "length",
+        "label": "米",
+        "offset_to_base": 0.0,
+        "unit": "m"
+      },
+      {
+        "dimension": "M",
+        "dimension_canonical": "M^1",
+        "factor_to_base": 1e-06,
+        "family": "mass",
+        "label": "毫克",
+        "offset_to_base": 0.0,
+        "unit": "mg"
+      },
+      {
+        "dimension": "T",
+        "dimension_canonical": "T^1",
+        "factor_to_base": 60.0,
+        "family": "time",
+        "label": "分",
+        "offset_to_base": 0.0,
+        "unit": "min"
+      },
+      {
+        "dimension": "L",
+        "dimension_canonical": "L^1",
+        "factor_to_base": 0.001,
+        "family": "length",
+        "label": "毫米",
+        "offset_to_base": 0.0,
+        "unit": "mm"
+      },
+      {
+        "dimension": "T",
+        "dimension_canonical": "T^1",
+        "factor_to_base": 0.001,
+        "family": "time",
+        "label": "毫秒",
+        "offset_to_base": 0.0,
+        "unit": "ms"
+      },
+      {
+        "dimension": "1",
+        "dimension_canonical": "1",
+        "factor_to_base": 0.01,
+        "family": "ratio",
+        "label": "百分数",
+        "offset_to_base": 0.0,
+        "unit": "percent"
+      },
+      {
+        "dimension": "1",
+        "dimension_canonical": "1",
+        "factor_to_base": 1.0,
+        "family": "ratio",
+        "label": "比值",
+        "offset_to_base": 0.0,
+        "unit": "ratio"
+      },
+      {
+        "dimension": "T",
+        "dimension_canonical": "T^1",
+        "factor_to_base": 1.0,
+        "family": "time",
+        "label": "秒",
+        "offset_to_base": 0.0,
+        "unit": "s"
+      },
+      {
+        "dimension": "1",
+        "dimension_canonical": "1",
+        "factor_to_base": 1.0,
+        "family": "score",
+        "label": "量表分",
+        "offset_to_base": 0.0,
+        "unit": "score"
+      },
+      {
+        "dimension": "L",
+        "dimension_canonical": "L^1",
+        "factor_to_base": 1e-06,
+        "family": "length",
+        "label": "微米",
+        "offset_to_base": 0.0,
+        "unit": "um"
+      }
+    ]
+  }
+}

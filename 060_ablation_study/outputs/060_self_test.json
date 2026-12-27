@@ -1,0 +1,1047 @@
+{
+  "cases": [
+    {
+      "actual": "ablation_study",
+      "expected": "ablation_study",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "060_ablation.json",
+      "expected": "060_ablation.json",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_abc",
+      "passed": true
+    },
+    {
+      "actual": "58972659401cbee9ac0c6f92382c5cabc26bc5ea44ab8902b68c4363672fafb9",
+      "expected": "58972659401cbee9ac0c6f92382c5cabc26bc5ea44ab8902b68c4363672fafb9",
+      "name": "sha256_matches_io",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021048517795,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.049999964833747405,
+      "expected": 0.05,
+      "name": "chi2_sf_df1_384146",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "softmax_uniform_sum",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "softmax_uniform_each",
+      "passed": true
+    },
+    {
+      "actual": 32.0,
+      "expected": 32.0,
+      "name": "dot_product",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "argmax_first_tie",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "argmax_unique",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": [
+        -0.019916262459,
+        -0.00243054427,
+        0.026625418453,
+        0.016109187028
+      ],
+      "expected": [
+        -0.019916262459,
+        -0.00243054427,
+        0.026625418453,
+        0.016109187028
+      ],
+      "name": "seeded_delta_deterministic",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "seeded_delta_seed_sensitive",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "seeded_delta_length",
+      "passed": true
+    },
+    {
+      "actual": [
+        1.0,
+        2.0
+      ],
+      "expected": [
+        1.0,
+        2.0
+      ],
+      "name": "feature_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "feature_missing_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "feature_dim_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "feature_bool_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "feature_nonnumeric_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_hash_is_sha256",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "eval_hash_order_sensitive",
+      "passed": true
+    },
+    {
+      "actual": "3eecca5836972a980701b62c6455db9d0ca3ca6f5fcf8049444c317c25f26fd7",
+      "expected": "3eecca5836972a980701b62c6455db9d0ca3ca6f5fcf8049444c317c25f26fd7",
+      "name": "sample_hash_reproducible",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "iso_utc_z_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "iso_utc_offset_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "iso_utc_naive_invalid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "iso_utc_garbage_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timing_all_after_ok",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "timing_run_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "timing_violation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timing_violation_named",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_utc_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_is_sha256",
+      "passed": true
+    },
+    {
+      "actual": "efe611c31d4ffc909701aba8e1c90d23461f230d15e2a86e742e408b87e089db",
+      "expected": "efe611c31d4ffc909701aba8e1c90d23461f230d15e2a86e742e408b87e089db",
+      "name": "fingerprint_deterministic",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "fingerprint_order_sensitive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "declaration_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "declaration_invalid_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "declaration_duplicate_flagged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "declaration_fingerprint_flagged",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "undeclared_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "M_GHOST"
+      ],
+      "expected": [
+        "M_GHOST"
+      ],
+      "name": "undeclared_named",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "undeclared_clean",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "enumerate_count",
+      "passed": true
+    },
+    {
+      "actual": "CFG_FULL",
+      "expected": "CFG_FULL",
+      "name": "enumerate_full_first",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "enumerate_full_no_removal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "M_A",
+        "M_B",
+        "M_C"
+      ],
+      "expected": [
+        "M_A",
+        "M_B",
+        "M_C"
+      ],
+      "name": "enumerate_removed_exact",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "enumerate_active_size",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "conservation_formula_count",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "conservation_no_issues",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_missing_named",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_undeclared_removal_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parity_identical_ok",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "parity_field_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "parity_seed_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parity_seed_named",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parity_params_mismatch",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "aggregate_bias_full_length",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "aggregate_bias_changes_on_removal",
+      "passed": true
+    },
+    {
+      "actual": "L0",
+      "expected": "L0",
+      "name": "predict_obvious_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predict_confidence_in_range",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "predict_probs_sum",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.9984882971666533,
+        0.0015117028333467316
+      ],
+      "expected": [
+        0.9984882971666533,
+        0.0015117028333467316
+      ],
+      "name": "predict_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predict_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "metrics_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "metrics_success",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "metrics_failed",
+      "passed": true
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.666667,
+      "name": "metrics_primary_metric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metrics_conservation",
+      "passed": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "contribution_positive_delta",
+      "passed": true
+    },
+    {
+      "actual": "positive",
+      "expected": "positive",
+      "name": "contribution_positive_sign",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "contribution_relative_ratio",
+      "passed": true
+    },
+    {
+      "actual": -0.2,
+      "expected": -0.2,
+      "name": "contribution_delta_vs_full",
+      "passed": true
+    },
+    {
+      "actual": "negative",
+      "expected": "negative",
+      "name": "contribution_negative_sign",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contribution_unexpected_gain_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contribution_non_positive_flag",
+      "passed": true
+    },
+    {
+      "actual": "zero",
+      "expected": "zero",
+      "name": "contribution_zero_sign",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contribution_zero_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contribution_annotation_complete",
+      "passed": true
+    },
+    {
+      "actual": "negative",
+      "expected": "negative",
+      "name": "contribution_sign_function",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "hash_chain_length",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "hash_chain_first_prev_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hash_chain_links",
+      "passed": true
+    },
+    {
+      "actual": [
+        "539eb5d9a199b4a185bd314ba10468740c7a936d50ec1ca4fdf3e3bc2bed2e05",
+        "8b64b0c8b6a58490481144ec79e7e594212e3b867e4b5a5f54a28f44d3970b76",
+        "3f22e3b3ec0f1b32e8cb5a638868ce269e9b7108d3ed59b7bd66345df45b71b3"
+      ],
+      "expected": [
+        "539eb5d9a199b4a185bd314ba10468740c7a936d50ec1ca4fdf3e3bc2bed2e05",
+        "8b64b0c8b6a58490481144ec79e7e594212e3b867e4b5a5f54a28f44d3970b76",
+        "3f22e3b3ec0f1b32e8cb5a638868ce269e9b7108d3ed59b7bd66345df45b71b3"
+      ],
+      "name": "hash_chain_reproducible",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hash_chain_verify_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "hash_chain_tamper_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "row_conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bias_delta": {
+          "L0": 0.4,
+          "L1": -0.1
+        },
+        "description": "probe a",
+        "module_id": "M_A",
+        "stage": "s"
+      },
+      "expected": {
+        "bias_delta": {
+          "L0": 0.4,
+          "L1": -0.1
+        },
+        "description": "probe a",
+        "module_id": "M_A",
+        "stage": "s"
+      },
+      "name": "roundtrip_module_decl",
+      "passed": true
+    },
+    {
+      "actual": {
+        "declaration_id": "DECL-1",
+        "declared_at_utc": "2026-11-14T09:00:00+00:00",
+        "declared_fingerprint": "efe611c31d4ffc909701aba8e1c90d23461f230d15e2a86e742e408b87e089db",
+        "fingerprint": "efe611c31d4ffc909701aba8e1c90d23461f230d15e2a86e742e408b87e089db",
+        "frozen": true,
+        "module_ids": [
+          "M_A",
+          "M_B",
+          "M_C"
+        ],
+        "modules": [
+          {
+            "bias_delta": {
+              "L0": 0.4,
+              "L1": -0.1
+            },
+            "description": "probe a",
+            "module_id": "M_A",
+            "stage": "s"
+          },
+          {
+            "bias_delta": {
+              "L0": 0.0,
+              "L1": 0.5
+            },
+            "description": "probe b",
+            "module_id": "M_B",
+            "stage": "s"
+          },
+          {
+            "bias_delta": {
+              "L0": -0.3,
+              "L1": 0.2
+            },
+            "description": "probe c",
+            "module_id": "M_C",
+            "stage": "s"
+          }
+        ]
+      },
+      "expected": {
+        "declaration_id": "DECL-1",
+        "declared_at_utc": "2026-11-14T09:00:00+00:00",
+        "declared_fingerprint": "efe611c31d4ffc909701aba8e1c90d23461f230d15e2a86e742e408b87e089db",
+        "fingerprint": "efe611c31d4ffc909701aba8e1c90d23461f230d15e2a86e742e408b87e089db",
+        "frozen": true,
+        "module_ids": [
+          "M_A",
+          "M_B",
+          "M_C"
+        ],
+        "modules": [
+          {
+            "bias_delta": {
+              "L0": 0.4,
+              "L1": -0.1
+            },
+            "description": "probe a",
+            "module_id": "M_A",
+            "stage": "s"
+          },
+          {
+            "bias_delta": {
+              "L0": 0.0,
+              "L1": 0.5
+            },
+            "description": "probe b",
+            "module_id": "M_B",
+            "stage": "s"
+          },
+          {
+            "bias_delta": {
+              "L0": -0.3,
+              "L1": 0.2
+            },
+            "description": "probe c",
+            "module_id": "M_C",
+            "stage": "s"
+          }
+        ]
+      },
+      "name": "roundtrip_declaration",
+      "passed": true
+    },
+    {
+      "actual": {
+        "environment_snapshot_id": "ENV-PROBE",
+        "evaluation_set_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "params": {
+          "feature_dim": 2,
+          "temperature": 1.0
+        },
+        "protocol_version": "PROTO-PROBE",
+        "seed": 20261115,
+        "system_id": "probe_system"
+      },
+      "expected": {
+        "environment_snapshot_id": "ENV-PROBE",
+        "evaluation_set_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "params": {
+          "feature_dim": 2,
+          "temperature": 1.0
+        },
+        "protocol_version": "PROTO-PROBE",
+        "seed": 20261115,
+        "system_id": "probe_system"
+      },
+      "name": "roundtrip_conditions",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field": "seed",
+        "main_value": "",
+        "match": true,
+        "run_value": ""
+      },
+      "expected": {
+        "field": "seed",
+        "main_value": "",
+        "match": true,
+        "run_value": ""
+      },
+      "name": "roundtrip_comparison",
+      "passed": true
+    },
+    {
+      "actual": {
+        "difficulty": "",
+        "features": [
+          1.0,
+          2.0
+        ],
+        "gold_label": "L0",
+        "sample_id": "S1"
+      },
+      "expected": {
+        "difficulty": "",
+        "features": [
+          1.0,
+          2.0
+        ],
+        "gold_label": "L0",
+        "sample_id": "S1"
+      },
+      "name": "roundtrip_eval_sample",
+      "passed": true
+    },
+    {
+      "actual": {
+        "active_module_ids": [
+          "M_A"
+        ],
+        "config_id": "C",
+        "correct": true,
+        "elapsed_ms": 0.0,
+        "error": "",
+        "input_sha256": "h",
+        "output": "L0",
+        "probabilities": null,
+        "recorded_at_utc": "",
+        "removed_module_id": "",
+        "sample_id": "S1",
+        "score": 0.7,
+        "status": "success",
+        "system_id": ""
+      },
+      "expected": {
+        "active_module_ids": [
+          "M_A"
+        ],
+        "config_id": "C",
+        "correct": true,
+        "elapsed_ms": 0.0,
+        "error": "",
+        "input_sha256": "h",
+        "output": "L0",
+        "probabilities": null,
+        "recorded_at_utc": "",
+        "removed_module_id": "",
+        "sample_id": "S1",
+        "score": 0.7,
+        "status": "success",
+        "system_id": ""
+      },
+      "name": "roundtrip_sample_result",
+      "passed": true
+    },
+    {
+      "actual": {
+        "active_module_ids": [
+          "M_B",
+          "M_C"
+        ],
+        "conditions": {
+          "environment_snapshot_id": "ENV-PROBE",
+          "evaluation_set_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "params": {
+            "feature_dim": 2,
+            "temperature": 1.0
+          },
+          "protocol_version": "PROTO-PROBE",
+          "seed": 20261115,
+          "system_id": "probe_system"
+        },
+        "config_id": "CFG_RM_01",
+        "is_full": false,
+        "removed_module_id": "M_A",
+        "run_at_utc": "2026-11-15T10:01:00+00:00"
+      },
+      "expected": {
+        "active_module_ids": [
+          "M_B",
+          "M_C"
+        ],
+        "conditions": {
+          "environment_snapshot_id": "ENV-PROBE",
+          "evaluation_set_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "params": {
+            "feature_dim": 2,
+            "temperature": 1.0
+          },
+          "protocol_version": "PROTO-PROBE",
+          "seed": 20261115,
+          "system_id": "probe_system"
+        },
+        "config_id": "CFG_RM_01",
+        "is_full": false,
+        "removed_module_id": "M_A",
+        "run_at_utc": "2026-11-15T10:01:00+00:00"
+      },
+      "name": "roundtrip_ablation_config",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config_id": "CFG_FULL",
+        "correct": 2,
+        "failed": 1,
+        "failure_reasons": {
+          "missing_feature_vector": 1
+        },
+        "incorrect": 1,
+        "is_full": true,
+        "mean_confidence": 0.7,
+        "per_output": {
+          "L0": 2,
+          "L1": 1
+        },
+        "primary_metric": 0.666667,
+        "removed_module_id": "",
+        "row_count": 4,
+        "success": 3,
+        "total": 4
+      },
+      "expected": {
+        "config_id": "CFG_FULL",
+        "correct": 2,
+        "failed": 1,
+        "failure_reasons": {
+          "missing_feature_vector": 1
+        },
+        "incorrect": 1,
+        "is_full": true,
+        "mean_confidence": 0.7,
+        "per_output": {
+          "L0": 2,
+          "L1": 1
+        },
+        "primary_metric": 0.666667,
+        "removed_module_id": "",
+        "row_count": 4,
+        "success": 3,
+        "total": 4
+      },
+      "name": "roundtrip_config_metrics",
+      "passed": true
+    },
+    {
+      "actual": {
+        "ablated_metric": 0.9,
+        "config_id": "CFG_RM_02",
+        "delta_vs_full": 0.3,
+        "flags": [
+          "unexpected_gain",
+          "negative_contribution",
+          "non_positive_contribution"
+        ],
+        "full_metric": 0.6,
+        "module_id": "M_B",
+        "relative_ratio": -0.5,
+        "row_count": 4,
+        "sign": "negative",
+        "signed_delta": -0.3
+      },
+      "expected": {
+        "ablated_metric": 0.9,
+        "config_id": "CFG_RM_02",
+        "delta_vs_full": 0.3,
+        "flags": [
+          "unexpected_gain",
+          "negative_contribution",
+          "non_positive_contribution"
+        ],
+        "full_metric": 0.6,
+        "module_id": "M_B",
+        "relative_ratio": -0.5,
+        "row_count": 4,
+        "sign": "negative",
+        "signed_delta": -0.3
+      },
+      "name": "roundtrip_contribution",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config_id": "CFG_FULL",
+        "hash": "539eb5d9a199b4a185bd314ba10468740c7a936d50ec1ca4fdf3e3bc2bed2e05",
+        "index": 0,
+        "prev_hash": "",
+        "sample_id": "S1"
+      },
+      "expected": {
+        "config_id": "CFG_FULL",
+        "hash": "539eb5d9a199b4a185bd314ba10468740c7a936d50ec1ca4fdf3e3bc2bed2e05",
+        "index": 0,
+        "prev_hash": "",
+        "sample_id": "S1"
+      },
+      "name": "roundtrip_hash_link",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_table_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_table_columns_present",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "render_table_full_contribution_zero",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_detail_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_jsonl_records_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_self_test_payload_keys",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "softmax_bad_temp_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dot_mismatch_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "argmax_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_env_dangling_raises",
+      "passed": true
+    }
+  ],
+  "generated_at_utc": "2026-12-27T05:44:01+00:00",
+  "passed": 117,
+  "total": 117
+}

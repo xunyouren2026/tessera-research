@@ -1,0 +1,43 @@
+{
+  "conservation": {
+    "count_ok": true,
+    "disjoint": true,
+    "missing_count": 4,
+    "no_extra": true,
+    "ok": true,
+    "tested_count": 8,
+    "union_ok": true,
+    "universe_count": 12
+  },
+  "formulas": {
+    "coverage": "tested_count / universe_count",
+    "difference": "missing_ids = universe_ids - tested_ids",
+    "omission_rate": "missing_count / universe_count",
+    "priority_score": "span_weight * (dim_total * dim_missing) + dim_total"
+  },
+  "metrics": {
+    "conservation_ok": true,
+    "coverage": 0.666667,
+    "draft_gap_ids": [
+      "C09",
+      "C12"
+    ],
+    "final_gap_ids": [],
+    "fingerprint": "e23565465665be155aecce03a497282a632fa0d10e438ab7fcbd3a0a554a298f",
+    "missing_count": 4,
+    "omission_rate": 0.333333,
+    "orphan_result_count": 0,
+    "orphan_tested_count": 0,
+    "priority_order": [
+      "C03",
+      "C06",
+      "C09",
+      "C12"
+    ],
+    "rejected_action_count": 4,
+    "review_record_count": 6,
+    "tested_count": 8,
+    "universe_count": 12
+  },
+  "step": 68
+}

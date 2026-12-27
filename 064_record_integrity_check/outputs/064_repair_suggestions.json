@@ -1,0 +1,55 @@
+{
+  "count": 7,
+  "rows": [
+    {
+      "advice": "核对环境登记，修正引用到已登记的环境 ID，或把该运行环境补登到环境登记。",
+      "affected_count": 1,
+      "affected_ids": "R-201",
+      "issue_type": "dangling_env_ref",
+      "label": "环境引用悬空（不在环境登记）"
+    },
+    {
+      "advice": "核对输入登记，修正引用到已登记的输入 ID，或把缺失的输入补登到输入登记。",
+      "affected_count": 1,
+      "affected_ids": "R-202",
+      "issue_type": "dangling_input_ref",
+      "label": "输入 ID 交叉引用悬空（不在输入登记）"
+    },
+    {
+      "advice": "依据 CHAIN-SHA256-V1 规范重算记录哈希与前驱链接，恢复链连续；不要直接改写原始结果内容。",
+      "affected_count": 2,
+      "affected_ids": "R-301|R-302",
+      "issue_type": "hash_chain_broken",
+      "label": "SHA-256 哈希链断链或重算不一致"
+    },
+    {
+      "advice": "补录运行环境或镜像引用，并与环境登记条目对齐。",
+      "affected_count": 3,
+      "affected_ids": "R-104|R-106|R-107",
+      "issue_type": "missing_env_ref",
+      "label": "缺环境引用"
+    },
+    {
+      "advice": "补录该结果对应的输入标识或输入快照 ID，并确保其能在输入登记里查到。",
+      "affected_count": 3,
+      "affected_ids": "R-101|R-105|R-107",
+      "issue_type": "missing_input_ref",
+      "label": "缺输入标识"
+    },
+    {
+      "advice": "补录该次运行产生的输出值或结果引用，使结果可被定位。",
+      "affected_count": 3,
+      "affected_ids": "R-102|R-106|R-107",
+      "issue_type": "missing_output_ref",
+      "label": "缺输出或结果"
+    },
+    {
+      "advice": "补录运行参数、随机种子或配置摘要，使他人可用相同设置重跑。",
+      "affected_count": 4,
+      "affected_ids": "R-103|R-105|R-106|R-107",
+      "issue_type": "missing_run_param",
+      "label": "缺运行参数或种子"
+    }
+  ],
+  "statement": "修复建议按问题类型聚合，仅给出建议，不修改任何原始记录。"
+}

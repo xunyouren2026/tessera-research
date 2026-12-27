@@ -1,0 +1,53 @@
+{
+  "bidirectional_consistent": true,
+  "bidirectional_rule": "结果引用的快照 ID 必须等于本快照 ID；缺失即判不合格",
+  "collection_policy": {
+    "dependencies": "importlib.metadata 优先，__version__ 兜底，探测不到不编造",
+    "environment": "白名单记脱敏值，密钥类只记存在与否",
+    "files": "对声明文件逐文件真实读盘分块计算 SHA-256",
+    "hardware": "标准库探测，不可用如实标注 available=False 与原因",
+    "python_os": "运行时向 sys / platform / os 真实询问",
+    "seeds": "来自输入声明 + 框架种子"
+  },
+  "content_sha256": "a677067d592f4504c9a1565bd791d3c285db836e6397da8c39cbde5bece65f88",
+  "file_manifest_sha256": "1652e389b1310309933d8f52787b19f90db9217a38e97d1c7df98e8ab361f0a1",
+  "generated_at": "2026-12-27T04:39:41+00:00",
+  "result_references": [
+    {
+      "artifact_role": "result_declaration",
+      "consistent": true,
+      "declares_snapshot_id": "esnap-febc65ba5f0af5964de516fe",
+      "declares_version_tag": "v0.1-experiment",
+      "extracted_snapshot_id": "esnap-febc65ba5f0af5964de516fe",
+      "extracted_version_tag": "v0.1-experiment",
+      "file_present": true,
+      "file_sha256": "a304614518445d73ea76ed2e472b575b9621a38f63ee2f117e5c4262bf48f42f",
+      "path": "selftest_inputs/053_result_reference.json",
+      "snapshot_id_field": "environment_snapshot_id",
+      "version_tag_field": "version_tag"
+    }
+  ],
+  "self_test_summary": {
+    "passed": 135,
+    "total": 135
+  },
+  "snapshot_id": "esnap-febc65ba5f0af5964de516fe",
+  "spec_acceptance": "快照含 Python/OS/关键依赖/种子/硬件；与结果文件同版本提交",
+  "upstream_availability": {
+    "available": true,
+    "file_count": 9,
+    "paths": [
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\_index.json",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\determinism_report.json",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\environment.json",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\raw_outputs.csv",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\raw_outputs.json",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\raw_outputs.jsonl",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\README.md",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\report.txt",
+      "E:\\research_project\\052_pilot_run_outputs\\outputs\\052_run_outputs\\run_metadata.json"
+    ],
+    "step": 52
+  },
+  "version_tag": "v0.1-experiment"
+}

@@ -1,0 +1,198 @@
+{
+  "acceptance_criteria": "每条共识有独立文献支撑；注明支撑强度（一致/多数）",
+  "artifacts": [
+    "021_consensus.md",
+    "021_consensus.json",
+    "021_support_detail.csv",
+    "021_bipartite_edges.jsonl",
+    "021_bipartite.dot",
+    "021_summary.txt",
+    "021_self_test.json",
+    "021_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "候选主张数 5（规格要求识别 3-5 条）",
+      "evidence": "021_consensus.json",
+      "name": "claim_count_in_3_5",
+      "passed": true
+    },
+    {
+      "detail": "状态合法=True，三态计数和=5/主张数=5",
+      "evidence": "021_consensus.json",
+      "name": "tristate_partition_complete",
+      "passed": true
+    },
+    {
+      "detail": "共识态条数 3（要求 >= 3）",
+      "evidence": "021_consensus.json",
+      "name": "consensus_count_meets_min",
+      "passed": true
+    },
+    {
+      "detail": "每条共识支撑文献数 >= 2；实际 [3, 3, 2]",
+      "evidence": "021_consensus.json",
+      "name": "every_consensus_has_support_count",
+      "passed": true
+    },
+    {
+      "detail": "每条共识均显式记录反例（计数=列表长度=反对证据数）",
+      "evidence": "021_consensus.json",
+      "name": "every_consensus_has_counterexample_record",
+      "passed": true
+    },
+    {
+      "detail": "共识支撑强度 ['agreement', 'majority', 'agreement']",
+      "evidence": "021_consensus.json",
+      "name": "every_consensus_has_strength",
+      "passed": true
+    },
+    {
+      "detail": "证据不足主张 2 条，均未判为共识且充分性为否",
+      "evidence": "021_consensus.json",
+      "name": "insufficient_never_labeled_consensus",
+      "passed": true
+    },
+    {
+      "detail": "全部共识满足支持比例>=0.60、反例比例<=0.50 与决定性证据门槛",
+      "evidence": "021_verification.json",
+      "name": "no_forced_consensus",
+      "passed": true
+    },
+    {
+      "detail": "全部主张的支持比例/反例比例/归一化熵 ∈ [0,1]，Shannon 熵 >= 0",
+      "evidence": "021_consensus.json",
+      "name": "ratio_and_entropy_bounds",
+      "passed": true
+    },
+    {
+      "detail": "5/5 个唯一合法指纹",
+      "evidence": "021_verification.json",
+      "name": "fingerprints_unique_and_valid",
+      "passed": true
+    },
+    {
+      "detail": "边数=14，唯一关系=14，CSV 明细行=14（三者应相等）",
+      "evidence": "021_support_detail.csv",
+      "name": "bipartite_edges_match_csv",
+      "passed": true
+    },
+    {
+      "detail": "主张节点=5/5，文献节点=9",
+      "evidence": "021_consensus.json",
+      "name": "graph_node_count_consistent",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 含全部 cid、支撑强度、反例记录与验收标准回写",
+      "evidence": "021_consensus.md",
+      "name": "main_markdown_complete",
+      "passed": true
+    },
+    {
+      "detail": "产物 JSON 可重建为 ConsensusReport 且 to_dict 往返一致",
+      "evidence": "021_consensus.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 102/102 通过",
+      "evidence": "021_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "6 类辅助产物存在且非空：6/6",
+      "evidence": "021_verification.json",
+      "name": "all_rendered_formats_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "核验记录的主张数/三态汇总/判定不变量与产物一致",
+      "evidence": "021_verification.json",
+      "name": "verification_payload_consistent",
+      "passed": true
+    },
+    {
+      "detail": "主产物 021_consensus.md 存在",
+      "evidence": "021_consensus_identification/outputs/021_consensus.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_020']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:01+00:00",
+  "metrics": {
+    "bipartite_edges": 14,
+    "claim_count": 5,
+    "consensus_count": 3,
+    "counterexample_total": 4,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "021_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/021_input.json",
+        "rows": 1,
+        "sha256": "276130c845a4aabc4756a62c7695b114d2d119ceec010c0c21303d389184e5b6"
+      },
+      {
+        "name": "upstream_020",
+        "origin": "UPSTREAM_STEP_020",
+        "path": "020_literature_clustering/outputs/020_clusters.md",
+        "rows": 1,
+        "sha256": "ca96af4b6e16f1b4e0f74598ccb05caaca92b222698067cb04610d8ee1f45fee"
+      }
+    ],
+    "duplicates_removed": 0,
+    "entropy_max": 0.811278,
+    "mode": "real",
+    "near_duplicate_clusters": 0,
+    "self_test_passed": 102,
+    "self_test_total": 102,
+    "strengths": [
+      "agreement",
+      "majority",
+      "minority"
+    ],
+    "tristate_summary": {
+      "consensus": 3,
+      "insufficient_evidence": 2,
+      "non_consensus": 0
+    },
+    "upstream_020": "present"
+  },
+  "mode": "real",
+  "note": "共识识别完成；支撑强度为证据分布度量，证据不足不判共识，程序不代写研究结论。",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "consensus_identification",
+  "started_at": "2026-12-27T05:01:01+00:00",
+  "step": 21
+}

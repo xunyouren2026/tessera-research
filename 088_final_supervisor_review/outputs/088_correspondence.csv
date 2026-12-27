@@ -1,0 +1,39 @@
+relation,left_type,left_id,right_type,right_id,declared,resolved,status,detail
+contribution_to_anchor,contribution,C-01,anchor,GAP-01,1,1,resolved,锚点已登记
+contribution_to_evidence,contribution,C-01,evidence,SE-01,1,1,resolved,证据已登记
+contribution_to_anchor,contribution,C-02,anchor,HYP-01,1,1,resolved,锚点已登记
+contribution_to_evidence,contribution,C-02,evidence,SE-02,1,1,resolved,证据已登记
+contribution_to_anchor,contribution,C-03,anchor,GAP-02,1,1,resolved,锚点已登记
+contribution_to_anchor,contribution,C-03,anchor,HYP-02,1,1,resolved,锚点已登记
+contribution_to_evidence,contribution,C-03,evidence,SE-03,1,1,resolved,证据已登记
+contribution_to_anchor,contribution,C-04,anchor,GAP-03,1,1,resolved,锚点已登记
+contribution_to_evidence,contribution,C-04,evidence,SE-04,1,1,resolved,证据已登记
+contribution_to_evidence,contribution,C-04,evidence,SE-05,1,1,resolved,证据已登记
+limitation_to_red_team,limitation,L-01,red_team_issue,RT-01,1,1,resolved,红队编号在清单内
+limitation_to_red_team,limitation,L-02,red_team_issue,RT-02,1,1,resolved,红队编号在清单内
+limitation_to_red_team,limitation,L-03,red_team_issue,RT-03,1,1,resolved,红队编号在清单内
+limitation_to_red_team,limitation,L-04,red_team_issue,RT-04,1,1,resolved,红队编号在清单内
+limitation_to_red_team,limitation,L-05,red_team_issue,RT-05,1,1,resolved,红队编号在清单内
+author_to_contribution,author,A-01,contribution,C-01,1,1,consistent,与贡献声明一致
+author_to_contribution,author,A-01,contribution,C-04,1,1,consistent,与贡献声明一致
+author_to_contribution,author,A-02,contribution,C-01,1,1,consistent,与贡献声明一致
+author_to_contribution,author,A-02,contribution,C-02,1,1,consistent,与贡献声明一致
+author_to_contribution,author,A-03,contribution,C-03,1,1,consistent,与贡献声明一致
+author_to_contribution,author,A-04,contribution,C-04,1,1,consistent,与贡献声明一致
+author_order,author,A-01,order,1,1,1,ok,顺序号参与 1..N 置换
+author_order,author,A-02,order,2,2,1,ok,顺序号参与 1..N 置换
+author_order,author,A-03,order,3,3,1,ok,顺序号参与 1..N 置换
+author_order,author,A-04,order,4,4,1,ok,顺序号参与 1..N 置换
+signature_confirmation,signature,SIG-01,author_order,AUTHOR-ORDER,1,1,valid,署名确认记录合规
+supervisor_decision,decision,D-01,contribution,C-01,1,1,approved,贡献表述与 GAP-01 对应，证据 SE-01 可定位。
+supervisor_decision,decision,D-02,contribution,C-02,1,1,approved,贡献表述与 HYP-01 对应，区间报告方式已确认。
+supervisor_decision,decision,D-03,contribution,C-03,1,1,approved,两处对应关系均落地，适用边界已在贡献句内写明。
+supervisor_decision,decision,D-04,contribution,C-04,1,1,approved,脚本与校验规则可复跑，证据两处均可定位。
+supervisor_decision,decision,D-05,limitation,L-01,1,1,approved,覆盖 RT-01，适用范围限定写在局限句内。
+supervisor_decision,decision,D-06,limitation,L-02,1,1,approved,覆盖 RT-02，口径差异以单独一张表说明。
+supervisor_decision,decision,D-07,limitation,L-03,1,1,approved,覆盖 RT-03，单一来源已在方法章节登记。
+supervisor_decision,decision,D-08,limitation,L-04,1,1,approved,覆盖 RT-04，比较性措辞已按建议删除。
+supervisor_decision,decision,D-09,limitation,L-05,1,1,approved,覆盖 RT-05，环境快照编号已写入附录。
+supervisor_decision,decision,D-10,author_order,AUTHOR-ORDER,1,1,approved,署名顺序与贡献声明一致，无重复序号。
+supervisor_decision,decision,D-11,signature,SIG-01,1,1,approved,全体作者签署回执齐备，确认时间与轮次匹配。
+supervisor_decision,decision,D-12,manuscript,MANUSCRIPT,1,1,approved,终稿版本与贡献、局限章节一致，可进入下一步排版。

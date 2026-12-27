@@ -1,0 +1,97 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "evaluation_set_id": "EVAL-SET-051-FROZEN-v1",
+  "evaluation_set_description": "来自 051 金标准冻结的评估样本；改进系统与基线系统必须在完全相同的本集合上运行",
+  "label_enum": ["relevant", "irrelevant", "partial", "undecidable"],
+  "feature_dim": 4,
+  "algorithm": {
+    "name": "improved_linear_softmax_v2",
+    "strategy": "seed_calibrated_bias",
+    "temperature": 1.0,
+    "seed_delta_scale": 0.05,
+    "score_threshold": 0.0,
+    "weights": {
+      "relevant": [2.0, -0.5, -0.3, -0.2],
+      "irrelevant": [-0.5, 2.0, -0.3, -0.2],
+      "partial": [-0.3, -0.3, 2.0, -0.2],
+      "undecidable": [-0.2, -0.2, -0.3, 2.0]
+    },
+    "bias": {
+      "relevant": 0.0,
+      "irrelevant": 0.0,
+      "partial": 0.0,
+      "undecidable": 0.0
+    }
+  },
+  "improved_run": {
+    "seed": 20261115,
+    "environment_snapshot_id": "ENV-057-CPU-01",
+    "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "protocol_version": "PROTO-057-FROZEN-01",
+    "system_id": "improved_system_v2"
+  },
+  "declared_baseline_conditions": {
+    "seed": 20261115,
+    "environment_snapshot_id": "ENV-057-CPU-01",
+    "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "protocol_version": "PROTO-057-FROZEN-01",
+    "system_id": "baseline_system_v1",
+    "note": "与 057 基线运行相同的种子/环境快照/协议版本；评估集 SHA-256 为本次全量评估集的真实计算值"
+  },
+  "environment_registry": {
+    "ENV-057-CPU-01": {
+      "captured_at_utc": "2026-11-15T08:00:00Z",
+      "python_version": "3.13.12",
+      "platform": "win32",
+      "executor": "researchkit execution.runner E1",
+      "snapshot_sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9"
+    },
+    "ENV-SNAPSHOT-053-B": {
+      "captured_at_utc": "2026-11-14T18:30:00Z",
+      "python_version": "3.13.12",
+      "platform": "linux",
+      "executor": "researchkit execution.runner E1",
+      "snapshot_sha256": "1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091"
+    }
+  },
+  "protocol_registry": {
+    "PROTO-057-FROZEN-01": {
+      "frozen_at_utc": "2026-11-14T23:00:00Z",
+      "rounds": 1,
+      "retry_policy": "no_retry_keep_failure；无效特征向量直接判失败样本并保留",
+      "sampling_policy": "full_census_no_sampling",
+      "failure_policy": "失败样本保留并计数；总数 = 成功 + 失败"
+    },
+    "PROTOCOL-056-FROZEN-v2": {
+      "frozen_at_utc": "2026-11-14T12:00:00Z",
+      "rounds": 5,
+      "retry_policy": "最多 3 次重试",
+      "sampling_policy": "全量无抽样",
+      "failure_policy": "失败样本保留并计数；总数 = 成功 + 失败"
+    }
+  },
+  "expected_failures": 3,
+  "failure_mode_notes": [
+    "invalid_feature_vector: features 为 null 或空",
+    "dimension_mismatch: 特征维度与 feature_dim 不符",
+    "non_finite_feature: 特征值非有限数值"
+  ],
+  "evaluation_set": [
+    {"sample_id": "S001", "features": [3.0, 0.2, 0.1, 0.0], "gold_label": "relevant", "difficulty": "easy"},
+    {"sample_id": "S002", "features": [0.1, 3.0, 0.2, 0.0], "gold_label": "irrelevant", "difficulty": "easy"},
+    {"sample_id": "S003", "features": [0.0, 0.2, 3.0, 0.1], "gold_label": "partial", "difficulty": "easy"},
+    {"sample_id": "S004", "features": [0.0, 0.1, 0.2, 3.0], "gold_label": "undecidable", "difficulty": "easy"},
+    {"sample_id": "S005", "features": [2.5, 0.3, 0.4, 0.1], "gold_label": "relevant", "difficulty": "easy"},
+    {"sample_id": "S006", "features": [0.2, 2.6, 0.3, 0.1], "gold_label": "irrelevant", "difficulty": "easy"},
+    {"sample_id": "S007", "features": [0.1, 0.3, 2.7, 0.2], "gold_label": "partial", "difficulty": "easy"},
+    {"sample_id": "S008", "features": [0.1, 0.2, 0.3, 2.8], "gold_label": "undecidable", "difficulty": "easy"},
+    {"sample_id": "S009", "features": [1.6, 1.5, 0.2, 0.1], "gold_label": "relevant", "difficulty": "borderline"},
+    {"sample_id": "S010", "features": [0.1, 1.4, 1.6, 0.2], "gold_label": "partial", "difficulty": "borderline"},
+    {"sample_id": "S011", "features": [0.9, 0.8, 0.7, 0.6], "gold_label": "relevant", "difficulty": "hard"},
+    {"sample_id": "S012", "features": [2.0, 0.1, 0.1, 2.0], "gold_label": "undecidable", "difficulty": "hard"},
+    {"sample_id": "S013", "features": null, "gold_label": "relevant", "difficulty": "corrupt"},
+    {"sample_id": "S014", "features": [], "gold_label": "partial", "difficulty": "corrupt"},
+    {"sample_id": "S015", "features": [1.0, 2.0], "gold_label": "undecidable", "difficulty": "corrupt"}
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "allowed": true,
+  "change": {
+    "added": [],
+    "compared": 5,
+    "modified": [],
+    "observed": 5,
+    "removed": [],
+    "state": "clean"
+  },
+  "conservation_issues": [],
+  "conservation_ok": true,
+  "conservation_stats": {
+    "code_count": 2,
+    "distinct": 5,
+    "environment_count": 1,
+    "result_count": 2,
+    "total": 5
+  },
+  "duplicate_tags": [],
+  "expected_count": 5,
+  "fingerprint": "130755da867074c80960fb05f1e631211bc81dfb4245f7741f5bd54545f9b836",
+  "fingerprint_ok": true,
+  "fingerprint_recomputed": "130755da867074c80960fb05f1e631211bc81dfb4245f7741f5bd54545f9b836",
+  "gate_reasons": [],
+  "integrity_issues": [],
+  "issue_reasons": [],
+  "probe_results": [
+    {
+      "blocked": true,
+      "expected_block_reason": "hash_mismatch",
+      "observed_reason": "hash_mismatch",
+      "path": "selftest_inputs/066_registered/result_metrics.txt",
+      "reason_match": true
+    },
+    {
+      "blocked": true,
+      "expected_block_reason": "missing_file",
+      "observed_reason": "missing_file",
+      "path": "selftest_inputs/066_registered/does_not_exist.txt",
+      "reason_match": true
+    },
+    {
+      "blocked": true,
+      "expected_block_reason": "unsafe_path",
+      "observed_reason": "unsafe_path",
+      "path": "../outside_project.txt",
+      "reason_match": true
+    }
+  ],
+  "probes_all_blocked": true,
+  "repro_consistency_ok": true,
+  "repro_issues": [],
+  "repro_missing_artifacts": [],
+  "repro_ok": true,
+  "semver_ok": true,
+  "tag_name": "v1.0-results",
+  "unique": true,
+  "verified_count": 5
+}

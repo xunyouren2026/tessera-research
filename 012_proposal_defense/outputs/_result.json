@@ -1,0 +1,214 @@
+{
+  "acceptance_criteria": "每个质疑有回应或待办；待办进入 research_tasks.md 跟踪",
+  "artifacts": [
+    "012_defense_dataset.json",
+    "012_qa_records.csv",
+    "012_qa_records.jsonl",
+    "012_classification.json",
+    "012_classification.csv",
+    "012_tasks.csv",
+    "012_panel.csv",
+    "012_research_tasks.md",
+    "012_verification.json",
+    "012_self_test.json",
+    "012_defense_qa.txt",
+    "012_defense_qa.html",
+    "012_defense_qa.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "六字段 schema 校验问题 []",
+      "evidence": "012_defense_dataset.json",
+      "name": "every_question_has_six_field_schema",
+      "passed": true
+    },
+    {
+      "detail": "绑定 9 条 / 质疑 9 条",
+      "evidence": "012_qa_records.csv",
+      "name": "every_answer_bound_to_existing_question",
+      "passed": true
+    },
+    {
+      "detail": "每条答复均带人工答复人且无代答痕迹；程序不生成答复内容",
+      "evidence": "012_qa_records.jsonl",
+      "name": "no_program_generated_answers",
+      "passed": true
+    },
+    {
+      "detail": "未答复检测 0 条，率计算未答复 0 条",
+      "evidence": "012_verification.json",
+      "name": "unanswered_detection_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "待办 2/2 登记到 research_tasks.md",
+      "evidence": "012_tasks.csv",
+      "name": "every_task_tracked_in_task_file",
+      "passed": true
+    },
+    {
+      "detail": "状态转移校验 18 步，问题 []",
+      "evidence": "012_defense_dataset.json",
+      "name": "closure_state_machine_consistent",
+      "passed": true
+    },
+    {
+      "detail": "从分类 CSV 复算计数 9 / 记录 9",
+      "evidence": "012_classification.csv",
+      "name": "classification_stats_recomputable_from_csv",
+      "passed": true
+    },
+    {
+      "detail": "评委 5 人，主席 1，问题 []",
+      "evidence": "012_panel.csv",
+      "name": "panel_information_valid",
+      "passed": true
+    },
+    {
+      "detail": "日期窗口 True，时序问题 []",
+      "evidence": "012_verification.json",
+      "name": "defense_date_and_sequence_valid",
+      "passed": true
+    },
+    {
+      "detail": "判定 closed_with_tasks / 答复已记录并保留待办跟踪项，可由计数复算",
+      "evidence": "012_defense_dataset.json",
+      "name": "defense_outcome_explicit_and_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "答复率 1.0，闭环率 0.777778",
+      "evidence": "012_verification.json",
+      "name": "response_and_closure_rates_bounded",
+      "passed": true
+    },
+    {
+      "detail": "CSV 9 / JSONL 9 / TXT+HTML 均含全部 9 条记录",
+      "evidence": "012_qa_records.csv",
+      "name": "multiformat_renderings_consistent",
+      "passed": true
+    },
+    {
+      "detail": "HTML 渲染具备文档头与闭合标签",
+      "evidence": "012_defense_qa.html",
+      "name": "html_document_structure_valid",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "012_defense_dataset.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "从 JSON 复算的逐条指纹与记录一致",
+      "evidence": "012_defense_dataset.json",
+      "name": "session_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "待办明细声明跟踪文件 research_tasks.md",
+      "evidence": "012_research_tasks.md",
+      "name": "task_tracking_file_declares_target",
+      "passed": true
+    },
+    {
+      "detail": "问答 CSV 9 行 / 记录 9 条",
+      "evidence": "012_qa_records.csv",
+      "name": "qa_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 108/108 通过",
+      "evidence": "012_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "012_defense_qa.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "012_defense_qa.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "主产物 012_defense_qa.md 存在",
+      "evidence": "012_proposal_defense/outputs/012_defense_qa.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 13 个，实际存在 13 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:58:35+00:00",
+  "metrics": {
+    "answer_count": 9,
+    "category_count": 7,
+    "closed_count": 7,
+    "closure_rate": 0.777778,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "012_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/012_input.json",
+        "rows": 1,
+        "sha256": "c68ebf1eaed15962b61006af5cd63fd256478b569f1275b0b18337606d0185b5"
+      }
+    ],
+    "date_validation_ok": true,
+    "high_severity_total": 3,
+    "mode": "real",
+    "panel_count": 5,
+    "panel_validation_ok": true,
+    "qa_record_count": 9,
+    "question_count": 9,
+    "requires_followup": true,
+    "requires_human": true,
+    "response_rate": 1.0,
+    "self_test_passed": 108,
+    "self_test_total": 108,
+    "task_count": 2,
+    "task_validation_ok": true,
+    "timeline_validation_ok": true,
+    "unanswered_count": 0,
+    "verdict": "closed_with_tasks"
+  },
+  "mode": "real",
+  "note": "评委问题、答复正文、依据、答复人与时间均来自输入材料；程序只做绑定、闭环状态机、分类统计、日期/评委校验与多格式渲染，绝不代替任何人作答",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "proposal_defense",
+  "started_at": "2026-12-27T04:58:35+00:00",
+  "step": 12
+}

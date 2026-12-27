@@ -1,0 +1,209 @@
+{
+  "acceptance_criteria": "变体预先声明；robustness 量化；<1.0 时必须进局限性",
+  "artifacts": [
+    "072_robustness.json",
+    "072_variant_declarations.json",
+    "072_variants.csv",
+    "072_variants.jsonl",
+    "072_limitation_agenda.csv",
+    "072_robustness_report.md",
+    "072_self_test.json",
+    "072_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物含 9/9 个必需字段，变体数 6",
+      "evidence": "072_robustness.json",
+      "name": "main_artifact_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "6 条记录均匹配冻结声明且指纹可重算",
+      "evidence": "072_variant_declarations.json",
+      "name": "all_variants_predeclared_and_frozen",
+      "passed": true
+    },
+    {
+      "detail": "6 条声明时间均严格早于 2026-11-15T09:00:00+00:00",
+      "evidence": "072_variant_declarations.json",
+      "name": "declarations_precede_run_timestamp",
+      "passed": true
+    },
+    {
+      "detail": "冻结清单 SHA-256 指纹合法且独立重算一致",
+      "evidence": "072_variant_declarations.json",
+      "name": "manifest_fingerprint_valid",
+      "passed": true
+    },
+    {
+      "detail": "运行期未声明变体被守卫拦截并如实记录",
+      "evidence": "072_verification.json",
+      "name": "undeclared_variant_intercepted",
+      "passed": true
+    },
+    {
+      "detail": "从产物独立重算 6 条，指标与三条件一致",
+      "evidence": "072_variants.jsonl",
+      "name": "metrics_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "robustness=0.500000 与 3/6 一致，离散度字段齐全",
+      "evidence": "072_robustness.json",
+      "name": "robustness_formula_matches",
+      "passed": true
+    },
+    {
+      "detail": "6 条记录均含方向/显著性/阈值三条件比对",
+      "evidence": "072_variants.csv",
+      "name": "three_conclusion_conditions_per_variant",
+      "passed": true
+    },
+    {
+      "detail": "robustness<目标：3 个失败/翻转变体，议程 3 条，逐条核对通过",
+      "evidence": "072_limitation_agenda.csv",
+      "name": "limitation_agenda_closed_per_flip",
+      "passed": true
+    },
+    {
+      "detail": "逐变体哈希链 6 条，链头=清单指纹，独立重算一致",
+      "evidence": "072_variants.jsonl",
+      "name": "hash_chain_valid",
+      "passed": true
+    },
+    {
+      "detail": "独立第二遍重算 6 条全部一致",
+      "evidence": "072_verification.json",
+      "name": "recompute_check_passed",
+      "passed": true
+    },
+    {
+      "detail": "CSV 6 行 = 变体数 6，表头齐全",
+      "evidence": "072_variants.csv",
+      "name": "variant_csv_rows_match",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 含链头/链尾与 6 条逐变体记录",
+      "evidence": "072_variants.jsonl",
+      "name": "variant_jsonl_structure",
+      "passed": true
+    },
+    {
+      "detail": "局限性议程表 3 行 = 议程条目 3",
+      "evidence": "072_limitation_agenda.csv",
+      "name": "agenda_csv_rows_match",
+      "passed": true
+    },
+    {
+      "detail": "稳健性报告成文写明阈值、判定口径、robustness 定义与议程表",
+      "evidence": "072_robustness_report.md",
+      "name": "report_states_methodology_and_thresholds",
+      "passed": true
+    },
+    {
+      "detail": "报告如实声明数据来源（自检/研究者录入）",
+      "evidence": "072_robustness_report.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "交叉引用 3 个目标全部登记状态，未来步骤如实记为不可引用；可用 2/缺失 1",
+      "evidence": "072_robustness.json",
+      "name": "upstream_cross_references_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 132/132 通过",
+      "evidence": "072_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 072_robustness.json 存在",
+      "evidence": "072_sensitivity_analysis/outputs/072_robustness.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_061', 'UPSTREAM_STEP_067']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:27+00:00",
+  "metrics": {
+    "agenda_entries": 3,
+    "chain_ok": true,
+    "coverage_ok": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "072_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/072_input.json",
+        "rows": 1,
+        "sha256": "6a7786c2566f1e3c1c474c21a79eb2538f0958850e74c18d6a32622a561a1530"
+      },
+      {
+        "name": "upstream_061",
+        "origin": "UPSTREAM_STEP_061",
+        "path": "061_sensitivity_study/outputs/061_sensitivity.json",
+        "rows": 1,
+        "sha256": "2d5b20693b0fbbe0dc6fd84202541cc8cc8cd502f6e1aab96571d20d950d13c5"
+      },
+      {
+        "name": "upstream_067",
+        "origin": "UPSTREAM_STEP_067",
+        "path": "067_results_chapter/outputs/067_results_chapter.md",
+        "rows": 1,
+        "sha256": "bd4a002ced97d70626003f2069aafa0d30ff92a7f9d0cae6fabe3b358d618bd0"
+      }
+    ],
+    "flipped_variants": [
+      "V03",
+      "V04",
+      "V05"
+    ],
+    "limitations_required": true,
+    "mode": "selftest",
+    "recompute_ok": true,
+    "robustness": 0.5,
+    "self_test_passed": 132,
+    "self_test_total": 132,
+    "undeclared_intercept_blocked": true,
+    "upstream_available": 2,
+    "upstream_unavailable": 1,
+    "variant_kept": 3,
+    "variant_total": 6
+  },
+  "mode": "selftest",
+  "note": "变体声明时间先于运行时间戳并冻结 SHA-256 指纹；主指标由评估集固定种子真实重算；robustness 量化与局限性议程闭环均基于产物",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "sensitivity_analysis",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 72
+}

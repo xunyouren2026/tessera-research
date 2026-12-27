@@ -1,0 +1,659 @@
+{
+  "artifact": "077_limitations.md",
+  "blocking_codes": [],
+  "categories": [
+    {
+      "category": "sample",
+      "category_label": "样本局限",
+      "citation_count": 3,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL1",
+        "SL2"
+      ],
+      "target": 1,
+      "weighted_severity": 5
+    },
+    {
+      "category": "scope",
+      "category_label": "范围局限",
+      "citation_count": 2,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL3",
+        "SL4"
+      ],
+      "target": 1,
+      "weighted_severity": 5
+    },
+    {
+      "category": "subjectivity",
+      "category_label": "主观性局限",
+      "citation_count": 2,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL5",
+        "SL6"
+      ],
+      "target": 1,
+      "weighted_severity": 3
+    },
+    {
+      "category": "version_dependency",
+      "category_label": "版本依赖局限",
+      "citation_count": 2,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL7",
+        "SL8"
+      ],
+      "target": 1,
+      "weighted_severity": 5
+    }
+  ],
+  "category_order": [
+    "sample",
+    "scope",
+    "subjectivity",
+    "version_dependency"
+  ],
+  "chain_check": {
+    "genesis": "49d5d67a0d0a370fed8e9bb85f337b2a98621aef332353dbaafb8d400f4ca378",
+    "head": "b06e74ed1c11b8263656e6c88102fa56f6d82d17cb8d1c0ded468e0313074522",
+    "length": 8,
+    "ok": true
+  },
+  "chain_records": [
+    {
+      "limitation_id": "SL1",
+      "prev_hash": "49d5d67a0d0a370fed8e9bb85f337b2a98621aef332353dbaafb8d400f4ca378",
+      "record_hash": "c06cf7881088b81a7087346cf7303e04c758f8ee869b07222695ab1e44b12d1f"
+    },
+    {
+      "limitation_id": "SL2",
+      "prev_hash": "c06cf7881088b81a7087346cf7303e04c758f8ee869b07222695ab1e44b12d1f",
+      "record_hash": "c95a7d760b9e41b9d25467837845a3e3d7e40e45816330eff81fe7b661d078ec"
+    },
+    {
+      "limitation_id": "SL3",
+      "prev_hash": "c95a7d760b9e41b9d25467837845a3e3d7e40e45816330eff81fe7b661d078ec",
+      "record_hash": "4d432f3644a4b0706c03f509816e76cae56fb421dc35fcdc27547d7cdaaf7374"
+    },
+    {
+      "limitation_id": "SL4",
+      "prev_hash": "4d432f3644a4b0706c03f509816e76cae56fb421dc35fcdc27547d7cdaaf7374",
+      "record_hash": "034ddeef3dbfd6886e31600db02af1f8514ac9aa02a53140583d7ee3a3ce1c63"
+    },
+    {
+      "limitation_id": "SL5",
+      "prev_hash": "034ddeef3dbfd6886e31600db02af1f8514ac9aa02a53140583d7ee3a3ce1c63",
+      "record_hash": "cd083071d0e906009fb6486af7f9fb7fc2f18df54373bb0178f914ce19738675"
+    },
+    {
+      "limitation_id": "SL6",
+      "prev_hash": "cd083071d0e906009fb6486af7f9fb7fc2f18df54373bb0178f914ce19738675",
+      "record_hash": "c5516d37b49b2fd36ef6c0c84f36eaf68ddca06930457a6bf5d5723d860e2ae2"
+    },
+    {
+      "limitation_id": "SL7",
+      "prev_hash": "c5516d37b49b2fd36ef6c0c84f36eaf68ddca06930457a6bf5d5723d860e2ae2",
+      "record_hash": "d172172cf0bc63410109cc47290e167f10b086ff8bd1d7dd8bf72f5eca059401"
+    },
+    {
+      "limitation_id": "SL8",
+      "prev_hash": "d172172cf0bc63410109cc47290e167f10b086ff8bd1d7dd8bf72f5eca059401",
+      "record_hash": "b06e74ed1c11b8263656e6c88102fa56f6d82d17cb8d1c0ded468e0313074522"
+    }
+  ],
+  "config": {
+    "duplicate_statement_jaccard": 0.9,
+    "min_answer_chars": 12,
+    "min_completeness_ratio": 1.0,
+    "min_evidence_per_limitation": 1,
+    "min_impact_chars": 4,
+    "min_limitations_per_category": 1,
+    "min_statement_chars": 6
+  },
+  "coverage": {
+    "categories_covered": 4,
+    "category_ratio": 1.0,
+    "category_total": 4,
+    "citation_total": 9,
+    "completeness_ratio": 1.0,
+    "evidence_density": 1.125,
+    "evidence_total": 9,
+    "evidence_used": 8,
+    "evidence_utilization": 0.8888888888888888,
+    "flag_absorbed": 5,
+    "flag_active": 5,
+    "flag_ratio": 1.0,
+    "flag_total": 6,
+    "limitation_complete": 8,
+    "limitation_ratio": 1.0,
+    "limitation_total": 8,
+    "meets_target": true,
+    "min_per_category": 1,
+    "question_answered": 6,
+    "question_ratio": 1.0,
+    "question_total": 6,
+    "target_ratio": 1.0,
+    "weighted_severity": 18
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "077_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/077_input.json",
+      "rows": 1,
+      "sha256": "d3d02b81afa927a28f8c538c307d357a295610fbe05091b94b17c7cc7b80168f"
+    },
+    {
+      "name": "upstream_072",
+      "origin": "UPSTREAM_STEP_072",
+      "path": "072_sensitivity_analysis/outputs/072_robustness.json",
+      "rows": 1,
+      "sha256": "f5fafbf1d703222dc2031398b456d34a0b8ab6047893394638679cb9f38ec529"
+    },
+    {
+      "name": "upstream_074",
+      "origin": "UPSTREAM_STEP_074",
+      "path": "074_negative_result_interpretation/outputs/074_negative.md",
+      "rows": 1,
+      "sha256": "e08243f720199ab7e1d33b62a5d296e70fe523f123928cfc664ec839dcbf39f5"
+    },
+    {
+      "name": "upstream_075",
+      "origin": "UPSTREAM_STEP_075",
+      "path": "075_baseline_comparison/outputs/075_baseline_table.md",
+      "rows": 1,
+      "sha256": "69d1f84b4f1207b767fa0a3b8f5b2b97d082f31d00bcd8c658bc6a484885bbde"
+    }
+  ],
+  "evidence": [
+    {
+      "description": "合成稳健性记录：留一法在合成子集上的方向变化",
+      "evidence_id": "SE1",
+      "kind": "robustness",
+      "locator": "table:syn-072-01/row:02",
+      "source_step": 72
+    },
+    {
+      "description": "合成稳健性记录：参数扰动后合成指标的区间宽度",
+      "evidence_id": "SE2",
+      "kind": "robustness",
+      "locator": "table:syn-072-01/row:05",
+      "source_step": 72
+    },
+    {
+      "description": "合成敏感性记录：合成筛选口径变化下的条目数",
+      "evidence_id": "SE3",
+      "kind": "sensitivity",
+      "locator": "table:syn-074-02/row:01",
+      "source_step": 74
+    },
+    {
+      "description": "合成敏感性记录：合成排除规则调整后的分层计数",
+      "evidence_id": "SE4",
+      "kind": "sensitivity",
+      "locator": "section:syn-074-03",
+      "source_step": 74
+    },
+    {
+      "description": "合成标注记录：两名合成编码者的分歧条目清单",
+      "evidence_id": "SE5",
+      "kind": "annotation",
+      "locator": "table:syn-075-01/row:03",
+      "source_step": 75
+    },
+    {
+      "description": "合成标注记录：合成编码手册的判定规则条目",
+      "evidence_id": "SE6",
+      "kind": "annotation",
+      "locator": "table:syn-075-02/row:02",
+      "source_step": 75
+    },
+    {
+      "description": "合成环境记录：合成依赖版本与合成运行参数快照",
+      "evidence_id": "SE7",
+      "kind": "environment",
+      "locator": "section:syn-071-env",
+      "source_step": 71
+    },
+    {
+      "description": "合成环境记录：合成锁定清单与合成工具链标识",
+      "evidence_id": "SE8",
+      "kind": "environment",
+      "locator": "section:syn-071-lock",
+      "source_step": 71
+    },
+    {
+      "description": "合成描述记录，故意不被任何局限或必问项引用，用于验证未使用证据的登记",
+      "evidence_id": "SE9",
+      "kind": "descriptive",
+      "locator": "table:syn-073-04/row:07",
+      "source_step": 73
+    }
+  ],
+  "flags": [
+    {
+      "active": true,
+      "category": "sample",
+      "category_label": "样本局限",
+      "evidence_ids": [
+        "SE3"
+      ],
+      "flag_id": "SFL1",
+      "note": "",
+      "severity": "high",
+      "severity_label": "高",
+      "source_step": 74,
+      "statement": "合成 flag：合成样本的纳入范围被合成筛选口径限制。"
+    },
+    {
+      "active": true,
+      "category": "sample",
+      "category_label": "样本局限",
+      "evidence_ids": [
+        "SE1"
+      ],
+      "flag_id": "SFL2",
+      "note": "",
+      "severity": "medium",
+      "severity_label": "中",
+      "source_step": 72,
+      "statement": "合成 flag：合成子集在留一法下方向发生变化。"
+    },
+    {
+      "active": true,
+      "category": "scope",
+      "category_label": "范围局限",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "flag_id": "SFL3",
+      "note": "",
+      "severity": "high",
+      "severity_label": "高",
+      "source_step": 74,
+      "statement": "合成 flag：合成结论只在合成条件下成立。"
+    },
+    {
+      "active": true,
+      "category": "subjectivity",
+      "category_label": "主观性局限",
+      "evidence_ids": [
+        "SE5",
+        "SE6"
+      ],
+      "flag_id": "SFL4",
+      "note": "",
+      "severity": "medium",
+      "severity_label": "中",
+      "source_step": 75,
+      "statement": "合成 flag：合成编码判定带有合成编码者的判断成分。"
+    },
+    {
+      "active": true,
+      "category": "version_dependency",
+      "category_label": "版本依赖局限",
+      "evidence_ids": [
+        "SE7",
+        "SE8"
+      ],
+      "flag_id": "SFL5",
+      "note": "",
+      "severity": "high",
+      "severity_label": "高",
+      "source_step": 71,
+      "statement": "合成 flag：合成流程依赖合成工具链的特定版本。"
+    },
+    {
+      "active": false,
+      "category": "version_dependency",
+      "category_label": "版本依赖局限",
+      "evidence_ids": [
+        "SE8"
+      ],
+      "flag_id": "SFL6",
+      "note": "",
+      "severity": "low",
+      "severity_label": "低",
+      "source_step": 71,
+      "statement": "合成 flag：已被合成复核关闭的历史合成提醒。"
+    }
+  ],
+  "generated_at": "2026-12-27T04:27:27+00:00",
+  "limitations": [
+    {
+      "category": "sample",
+      "category_label": "样本局限",
+      "evidence_ids": [
+        "SE1",
+        "SE3"
+      ],
+      "flag_ids": [
+        "SFL1"
+      ],
+      "impact": "合成样本层面的差异会限制把合成结果直接套用到更宽的合成人群。",
+      "limitation_id": "SL1",
+      "mitigation": "在合成敏感性分析中重复合成筛选口径，并登记合成子集的构成差异。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成子集之外的合成人群仍未被覆盖。",
+      "severity": "high",
+      "severity_label": "高",
+      "source_step": 74,
+      "statement": "合成样本局限一：合成样本的纳入范围受合成筛选口径限制，合成子集的构成与合成总体不同。"
+    },
+    {
+      "category": "sample",
+      "category_label": "样本局限",
+      "evidence_ids": [
+        "SE2"
+      ],
+      "flag_ids": [
+        "SFL2"
+      ],
+      "impact": "合成样本层面的不稳定性使合成区间估计的宽度难以收窄。",
+      "limitation_id": "SL2",
+      "mitigation": "在合成报告中并列给出留一法的合成结果，并标注合成区间宽度。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成样本层面的波动未做合成再抽样扩展。",
+      "severity": "medium",
+      "severity_label": "中",
+      "source_step": 72,
+      "statement": "合成样本局限二：合成子集在合成留一法下出现方向变化，合成样本的稳定性有限。"
+    },
+    {
+      "category": "scope",
+      "category_label": "范围局限",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "flag_ids": [
+        "SFL3"
+      ],
+      "impact": "合成范围的外推边界受合成条件层级约束，跨层比较缺少合成对照。",
+      "limitation_id": "SL3",
+      "mitigation": "在合成讨论中显式写出合成条件的适用边界，并列出未覆盖的合成层级。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成边界之外的合成场景未做合成验证。",
+      "severity": "high",
+      "severity_label": "高",
+      "source_step": 74,
+      "statement": "合成范围局限一：合成结论只在合成条件层级内成立，超出合成条件即缺少对照。"
+    },
+    {
+      "category": "scope",
+      "category_label": "范围局限",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "flag_ids": [
+        "SFL3"
+      ],
+      "impact": "合成范围的收窄使合成结论不能覆盖同一构念的其他合成测量方式。",
+      "limitation_id": "SL4",
+      "mitigation": "在合成附录列出合成测量口径清单，并标注未纳入的合成测量方式。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成构念的其他测量口径仍缺少合成对照。",
+      "severity": "medium",
+      "severity_label": "中",
+      "source_step": 74,
+      "statement": "合成范围局限二：合成指标只覆盖合成测量口径，合成口径之外的构念未被测量。"
+    },
+    {
+      "category": "subjectivity",
+      "category_label": "主观性局限",
+      "evidence_ids": [
+        "SE5"
+      ],
+      "flag_ids": [
+        "SFL4"
+      ],
+      "impact": "合成编码者的主观判断会影响合成分类结果的稳定性。",
+      "limitation_id": "SL5",
+      "mitigation": "保留合成分歧条目清单，并在合成复核环节逐条登记判定理由。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成编码者的判断差异只能部分通过合成复核收敛。",
+      "severity": "medium",
+      "severity_label": "中",
+      "source_step": 75,
+      "statement": "合成主观性局限一：合成编码判定依赖合成编码者的判断，合成分歧条目需要复核。"
+    },
+    {
+      "category": "subjectivity",
+      "category_label": "主观性局限",
+      "evidence_ids": [
+        "SE6"
+      ],
+      "flag_ids": [
+        "SFL4"
+      ],
+      "impact": "合成解释口径的差异使合成判定在边界条目上不稳定。",
+      "limitation_id": "SL6",
+      "mitigation": "在合成编码手册中补充边界条目的合成判定规则，并留存合成讨论记录。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成手册无法穷尽所有合成边界情形。",
+      "severity": "low",
+      "severity_label": "低",
+      "source_step": 75,
+      "statement": "合成主观性局限二：合成编码手册的规则留有解释空间，合成判定的一致性受解释口径影响。"
+    },
+    {
+      "category": "version_dependency",
+      "category_label": "版本依赖局限",
+      "evidence_ids": [
+        "SE7"
+      ],
+      "flag_ids": [
+        "SFL5"
+      ],
+      "impact": "合成版本的差异会使合成结果在其他合成环境中难以逐字节复现。",
+      "limitation_id": "SL7",
+      "mitigation": "记录合成依赖版本与合成运行参数快照，并在合成附录给出合成环境清单。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：未在所有合成版本组合上做合成回归。",
+      "severity": "high",
+      "severity_label": "高",
+      "source_step": 71,
+      "statement": "合成版本依赖局限一：合成流程依赖合成工具链的特定版本，版本变化可能改变合成输出。"
+    },
+    {
+      "category": "version_dependency",
+      "category_label": "版本依赖局限",
+      "evidence_ids": [
+        "SE8"
+      ],
+      "flag_ids": [
+        "SFL5"
+      ],
+      "impact": "合成间接依赖的版本漂移可能改变合成数值的可复现性。",
+      "limitation_id": "SL8",
+      "mitigation": "在合成锁定清单中补登间接依赖，并在合成复核时比对清单哈希。",
+      "note": "合成局限，仅用于结构校验",
+      "residual_risk": "合成残余风险：合成间接依赖的上游变更仍可能绕过合成锁定。",
+      "severity": "medium",
+      "severity_label": "中",
+      "source_step": 71,
+      "statement": "合成版本依赖局限二：合成锁定清单只覆盖合成主依赖，合成间接依赖的版本未被固定。"
+    }
+  ],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "questions": [
+    {
+      "answer": "合成样本的纳入范围受合成筛选口径限制，合成子集构成与合成总体不同，因此只能限定在合成子集内解释。",
+      "evidence_ids": [
+        "SE1",
+        "SE3"
+      ],
+      "limitation_ids": [
+        "SL1",
+        "SL2"
+      ],
+      "note": "",
+      "priority": "high",
+      "question": "合成审稿人必问项一：合成样本能否代表合成总体？",
+      "question_id": "SQ1"
+    },
+    {
+      "answer": "合成结论只在合成条件层级内成立，跨层比较缺少合成对照，因此外推需要额外的合成验证。",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "limitation_ids": [
+        "SL3"
+      ],
+      "note": "",
+      "priority": "high",
+      "question": "合成审稿人必问项二：合成结论能否外推到其他合成条件？",
+      "question_id": "SQ2"
+    },
+    {
+      "answer": "合成编码判定带有合成编码者的判断成分，合成分歧条目已登记并在合成复核中逐条讨论。",
+      "evidence_ids": [
+        "SE5"
+      ],
+      "limitation_ids": [
+        "SL5"
+      ],
+      "note": "",
+      "priority": "high",
+      "question": "合成审稿人必问项三：合成编码是否受合成编码者主观判断影响？",
+      "question_id": "SQ3"
+    },
+    {
+      "answer": "合成流程依赖特定合成版本，合成锁定清单只覆盖主依赖，换版本后需要重新跑合成回归。",
+      "evidence_ids": [
+        "SE7",
+        "SE8"
+      ],
+      "limitation_ids": [
+        "SL7",
+        "SL8"
+      ],
+      "note": "",
+      "priority": "medium",
+      "question": "合成审稿人必问项四：更换合成工具版本后合成结果是否改变？",
+      "question_id": "SQ4"
+    },
+    {
+      "answer": "合成指标只覆盖一种合成测量口径，合成口径之外的构念未被测量，已在合成附录列出未纳入项。",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "limitation_ids": [
+        "SL4"
+      ],
+      "note": "",
+      "priority": "medium",
+      "question": "合成审稿人必问项五：合成测量口径之外是否还有未测构念？",
+      "question_id": "SQ5"
+    },
+    {
+      "answer": "每条合成局限都登记了合成缓解措施与合成残余风险，缓解措施不能消除局限本身。",
+      "evidence_ids": [
+        "SE1",
+        "SE4",
+        "SE5",
+        "SE7"
+      ],
+      "limitation_ids": [
+        "SL1",
+        "SL3",
+        "SL5",
+        "SL7"
+      ],
+      "note": "",
+      "priority": "low",
+      "question": "合成审稿人必问项六：合成局限是否都有对应的缓解措施？",
+      "question_id": "SQ6"
+    }
+  ],
+  "recompute_check": {
+    "checked_limitations": 8,
+    "checked_questions": 6,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "b06e74ed1c11b8263656e6c88102fa56f6d82d17cb8d1c0ded468e0313074522"
+  },
+  "required_category_sections": [
+    "样本局限",
+    "范围局限",
+    "主观性局限",
+    "版本依赖局限"
+  ],
+  "section_titles": [
+    "口径与覆盖总览",
+    "样本局限",
+    "范围局限",
+    "主观性局限",
+    "版本依赖局限",
+    "证据绑定表",
+    "审稿人必问项自答",
+    "研究 flag 归并情况",
+    "复核与数据血缘"
+  ],
+  "slug": "limitations_section",
+  "spec_acceptance": "至少覆盖四类；每条局限对应证据；审稿人必问项先自答",
+  "spec_duty": "写局限性：样本、范围、主观性、版本依赖",
+  "step": 77,
+  "synthetic": true,
+  "upstream_cross_references": {
+    "available": 3,
+    "note": "上游缺失不作失败；未来步骤不可作为上游；只登记产物形态与哈希，不复制上游结论",
+    "records": [
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "f5fafbf1d703222dc2031398b456d34a0b8ab6047893394638679cb9f38ec529",
+        "shape": "json_object/28_keys",
+        "step": 72
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "e08243f720199ab7e1d33b62a5d296e70fe523f123928cfc664ec839dcbf39f5",
+        "shape": "# 步骤 074 · negative_result_interpretation · 阴性结果原因解释",
+        "step": 74
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "69d1f84b4f1207b767fa0a3b8f5b2b97d082f31d00bcd8c658bc6a484885bbde",
+        "shape": "# 步骤 075 · baseline_comparison · 基线对比表",
+        "step": 75
+      }
+    ],
+    "targets": [
+      72,
+      74,
+      75
+    ],
+    "unavailable": 0
+  },
+  "violation_summary": {
+    "EVIDENCE_UNUSED": 1
+  },
+  "violations": [
+    {
+      "code": "EVIDENCE_UNUSED",
+      "detail": "证据 SE9 未被任何局限或必问项引用，需确认是否漏写或多余登记",
+      "severity": "warning",
+      "subject_id": "SE9"
+    }
+  ]
+}

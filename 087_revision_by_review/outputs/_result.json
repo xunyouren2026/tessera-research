@@ -1,0 +1,239 @@
+{
+  "acceptance_criteria": "major 100% 闭环；minor 有采纳/不采纳理由；修改可 diff",
+  "artifacts": [
+    "087_section_diff.csv",
+    "087_closure.csv",
+    "087_revised_manuscript.md",
+    "087_revision.json",
+    "087_revision_log.md",
+    "087_self_test.json",
+    "087_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 9827 字符（下限 3500），必需小节 8/8 齐备",
+      "evidence": "087_revision_log.md",
+      "name": "main_report_complete",
+      "passed": true
+    },
+    {
+      "detail": "章节标题 7 个，章节齐备=True，正文逐节落地=True",
+      "evidence": "087_revised_manuscript.md",
+      "name": "revised_manuscript_consistent",
+      "passed": true
+    },
+    {
+      "detail": "major 6 条，全部闭环=True，记录闭环率 1.0",
+      "evidence": "087_closure.csv",
+      "name": "major_closure_complete",
+      "passed": true
+    },
+    {
+      "detail": "重算 6 条 major 的闭环状态，不一致 无",
+      "evidence": "087_closure.csv",
+      "name": "major_closure_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "minor 6 条，未闭环 1 条，理由不合格 无",
+      "evidence": "087_closure.csv",
+      "name": "minor_reason_complete",
+      "passed": true
+    },
+    {
+      "detail": "CSV 13 行 / 意见 13 条，顺序一致=True",
+      "evidence": "087_closure.csv",
+      "name": "closure_table_covers_all_issues",
+      "passed": true
+    },
+    {
+      "detail": "处置合计 13 / 动作 13；重复认领 无；未知动作引用 无",
+      "evidence": "087_revision.json",
+      "name": "disposition_totals_consistent",
+      "passed": true
+    },
+    {
+      "detail": "重算增删行/相似度，不一致 无",
+      "evidence": "087_section_diff.csv",
+      "name": "global_diff_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "分节 6 行，重算不一致 无",
+      "evidence": "087_section_diff.csv",
+      "name": "section_diff_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "采纳类动作定位失败 无（共 11 条）",
+      "evidence": "087_revised_manuscript.md",
+      "name": "accepted_actions_located",
+      "passed": true
+    },
+    {
+      "detail": "缺少 diff 佐证的动作 无",
+      "evidence": "087_section_diff.csv",
+      "name": "diff_corroborates_every_accepted_action",
+      "passed": true
+    },
+    {
+      "detail": "重算未申报块 1 个，记录 1 个，报告逐块列出=True",
+      "evidence": "087_revision_log.md",
+      "name": "unregistered_changes_declared",
+      "passed": true
+    },
+    {
+      "detail": "带原句的 major 5 条，原句仍残留 无",
+      "evidence": "087_revision_log.md",
+      "name": "major_quotes_retired",
+      "passed": true
+    },
+    {
+      "detail": "判据段=True，闭环段=True，major 段=True，minor 段=True",
+      "evidence": "087_revision_log.md",
+      "name": "report_blocks_consistent",
+      "passed": true
+    },
+    {
+      "detail": "重算 d039dc2f0fda71b7… vs 记录 d039dc2f0fda71b7…",
+      "evidence": "087_revision.json",
+      "name": "fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "上游 1 个，异常 无，可用 1 个",
+      "evidence": "087_revision.json",
+      "name": "upstream_snapshots_truthful",
+      "passed": true
+    },
+    {
+      "detail": "本地 13 条，匹配 13 / 缺失 0 / 上游多出 10",
+      "evidence": "087_revision.json",
+      "name": "upstream_match_consistent",
+      "passed": true
+    },
+    {
+      "detail": "判据 3 行，不满足/不可复算 无",
+      "evidence": "087_revision.json",
+      "name": "acceptance_criteria_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 97/97 通过，要求 >= 40 且全过",
+      "evidence": "087_self_test.json",
+      "name": "module_self_test_sufficient",
+      "passed": true
+    },
+    {
+      "detail": "模式 selftest，合成声明=存在",
+      "evidence": "087_revision_log.md",
+      "name": "mode_notice_consistent",
+      "passed": true
+    },
+    {
+      "detail": "requires_human=True 且报告含两条人工确认声明",
+      "evidence": "087_revision_log.md",
+      "name": "human_confirmation_disclaimer",
+      "passed": true
+    },
+    {
+      "detail": "原稿 334 词 / 修订稿 540 词，变化率 0.616766",
+      "evidence": "087_revision.json",
+      "name": "word_counts_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 087_revision_log.md 存在",
+      "evidence": "087_revision_by_review/outputs/087_revision_log.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 7 个，实际存在 7 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_086']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:30+00:00",
+  "metrics": {
+    "accepted_total": 11,
+    "action_total": 13,
+    "added_lines": 12,
+    "changed_sections": 5,
+    "criteria_failed": 0,
+    "data_origins": [
+      {
+        "name": "087_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/087_input.json",
+        "rows": 1,
+        "sha256": "5eb1378f8ef3a347fedd4f8d73858bb33e7ec3a56038587ba68911223c8ee9c1"
+      },
+      {
+        "name": "upstream_086",
+        "origin": "UPSTREAM_STEP_086",
+        "path": "086_simulated_review/outputs/086_sim_review.md",
+        "rows": 1,
+        "sha256": "9af6c9c2bacd5cfafa5612c71ccadefe511dfed8742d9be75f37ae4c4358ebf9"
+      }
+    ],
+    "deferred_total": 1,
+    "fingerprint": "d039dc2f0fda71b7c36c0c3b8de7356dde02ad51ce784df9e1a98fc95500f51c",
+    "info_total": 1,
+    "issue_total": 13,
+    "major_closed": 6,
+    "major_closure_rate": 1.0,
+    "major_total": 6,
+    "minor_closed": 5,
+    "minor_justified": 1,
+    "minor_total": 6,
+    "minor_unjustified": 0,
+    "mode": "selftest",
+    "orphan_actions": 0,
+    "partial_total": 0,
+    "quote_residual": 0,
+    "quote_total": 5,
+    "rejected_total": 1,
+    "removed_lines": 8,
+    "requires_human_confirmation": true,
+    "self_test_passed": 97,
+    "self_test_total": 97,
+    "similarity": 0.623123,
+    "similarity_method": "difflib_ratio",
+    "unregistered_blocks": 1,
+    "unregistered_lines": 1,
+    "upstream_available": 1,
+    "upstream_matched": 13,
+    "upstream_missing": 0,
+    "word_growth": 0.616766
+  },
+  "mode": "selftest",
+  "note": "修订稿与修订动作均由研究者提供；程序核对了 major 闭环、minor 理由与两稿 diff，但逐条回复是否真正回应学术问题仍须作者与导师人工确认",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "revision_by_review",
+  "started_at": "2026-12-27T04:27:30+00:00",
+  "step": 87
+}

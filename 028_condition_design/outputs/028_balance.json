@@ -1,0 +1,48 @@
+{
+  "allocation_fingerprint": "105e7ac63783c6d8",
+  "balance": {
+    "allowed_deviation": 3.5999999999999996,
+    "block_size": 10,
+    "chi_square": 0.0,
+    "coefficient_of_variation": 0.0,
+    "expected_per_condition": {
+      "C01": 24.0,
+      "C02": 24.0,
+      "C03": 24.0,
+      "C04": 24.0,
+      "C05": 24.0
+    },
+    "max_abs_deviation": 0.0,
+    "max_stratum_deviation": 0.0,
+    "per_condition": {
+      "C01": 24,
+      "C02": 24,
+      "C03": 24,
+      "C04": 24,
+      "C05": 24
+    },
+    "stratum_count": 2,
+    "tolerance_ratio": 0.15,
+    "total_units": 120,
+    "within_tolerance": true
+  },
+  "conservation": {
+    "all_in_declared_conditions": true,
+    "observed_sum": 120,
+    "ok": true,
+    "per_condition": {
+      "C01": 24,
+      "C02": 24,
+      "C03": 24,
+      "C04": 24,
+      "C05": 24
+    },
+    "records_count": 120,
+    "total_sample_size": 120
+  },
+  "formula": "chi_square = sum((observed - expected)^2 / expected); expected = total * weight / sum(weights)",
+  "stratum_sizes": {
+    "batch=B1": 60,
+    "batch=B2": 60
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "synthetic": false,
+  "project_title": "手性比例与方向对胶原基粘接材料搭接剪切粘接强度的影响",
+  "approval_round": 1,
+  "prior_version_fingerprint": "FIRST_ROUND_038_NO_PRIOR_FINGERPRINT",
+  "review_policy": {
+    "date_format": "YYYY-MM-DD",
+    "allowed_roles": ["advisor", "co_advisor", "committee_chair", "principal_investigator"],
+    "require_written_opinion": true,
+    "reference_date": "2026-11-18"
+  },
+  "reviewer": {
+    "name": "导师书面确认待取得（未指定真人）",
+    "role": "advisor",
+    "staff_id": "",
+    "email": "",
+    "affiliation": ""
+  },
+  "approval_items": [
+    {
+      "item_id": "DR-038-01",
+      "category": "研究问题与假设",
+      "content": "研究问题（手性配对类型、相对取向角与儿茶酚交联密度对搭接剪切粘接强度的影响）与待检验假设的对应关系是否成立",
+      "evidence_refs": ["037_method_chapter#sec-3.1", "037_method_chapter#sec-3.4", "037_method_chapter.md"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "info"
+    },
+    {
+      "item_id": "DR-038-02",
+      "category": "样本与功效",
+      "content": "每条件 64 例（主对比 128 例）规划样本的确定依据：030 在 Cohen's d=0.5、alpha=0.05 双侧、target power=0.80 下反解 n=64/组，achieved_power=0.80145956；原 028 每条件 24 例功效不足，036 以 DES-0002 变更设计上调",
+      "evidence_refs": ["030_power_analysis/outputs/030_power.json", "036_design_revision/outputs/036_design_v2.md", "037_method_chapter#sec-3.5"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "major"
+    },
+    {
+      "item_id": "DR-038-03",
+      "category": "变量操作化",
+      "content": "9 个变量的角色与测量口径：自变量三水平手性配对（homo/rac/hetero）、三档相对取向角（0/45/90 度）与儿茶酚交联密度；主因变量搭接剪切粘接强度(kPa)、次因变量界面断裂能(J/m2)；控制与混杂变量的协变量分层策略",
+      "evidence_refs": ["037_method_chapter#sec-3.3", "037_method_chapter#sec-3.1"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "info"
+    },
+    {
+      "item_id": "DR-038-04",
+      "category": "主指标 M01",
+      "content": "主指标 M01=tau_homo/tau_rac（手性粘附增益比）在结果采集前预注册冻结，PREREG-027-CHIRAL-ADHESION-01，declared_at=2026-11-18；次指标 M02-M04 配套，防止事后换指标",
+      "evidence_refs": ["037_method_chapter#sec-3.4", "037_method_chapter.md"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "info"
+    },
+    {
+      "item_id": "DR-038-05",
+      "category": "数据分析方法",
+      "content": "主分析双样本 t 检验（alpha=0.05 双侧、target power=0.80、规划效应量 d=0.5），按 030 精确级数反解样本量；断口一致性采用 Cohen's kappa 与 Krippendorff's alpha，演练值不作真实信度结论",
+      "evidence_refs": ["037_method_chapter#sec-3.7", "030_power_analysis/outputs/030_power.json"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "major"
+    },
+    {
+      "item_id": "DR-038-06",
+      "category": "伦理与数据合规",
+      "content": "DS01 自建实验测量数据集，不含人类受试与敏感数据；license=internal-approved 仅为内部受控标识，正式采集前须真人研究者完成法务与伦理确认，本设计不构成已完成的法律或伦理审查",
+      "evidence_refs": ["037_method_chapter#sec-3.2", "037_method_chapter.md"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "blocking"
+    },
+    {
+      "item_id": "DR-038-07",
+      "category": "pilot 失败点闭环",
+      "content": "3 个失败点处置闭环：FP-0001 输入校验规则变更（resolved）、DES-0002 样本量 24→64（design_change）、DES-0003 断口标注一致性 kappa=0.6226 未达 0.7 且 role_a/role_b 非真人（accepted_risk，待真人复标重测）",
+      "evidence_refs": ["036_design_revision/outputs/036_design_v2.md", "035_failure_point_log/outputs/035_failures.jsonl", "037_method_chapter#sec-3.6"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "major"
+    },
+    {
+      "item_id": "DR-038-08",
+      "category": "复现环境",
+      "content": "复现环境为 Python 3.13.12、stdlib-only（无第三方科学计算依赖），固定种子 20261118，章节号 3；复现命令、环境指纹与版本指纹写入核验记录",
+      "evidence_refs": ["037_method_chapter#sec-3.8", "037_method_chapter.md"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "minor"
+    },
+    {
+      "item_id": "DR-038-09",
+      "category": "披露完整性（选填）",
+      "content": "诚信披露完整性：007 产物实为 RAG 主题与本课题无关；027 变量交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批为研究者自审（research_agent 代执行，非导师本人）；4 篇文献 DOI 经 Crossref 独立核验",
+      "evidence_refs": ["037_method_chapter.md", "037_method_chapter#references"],
+      "mandatory": false,
+      "confirmed": false,
+      "confirmation": {"confirmed_by": "", "confirmed_on": "", "written_opinion": ""},
+      "severity_hint": "info"
+    }
+  ],
+  "opinions": [
+    {
+      "opinion_id": "OP-038-01",
+      "item_id": "DR-038-01",
+      "text": "导师本人书面确认尚未取得，不得视为已通过设计审批，不得进入阶段四；本条为研究者自审代记录，非导师意见。",
+      "severity": "blocking",
+      "author": "研究者自审（research_agent 代执行，非导师本人）",
+      "raised_on": "2026-11-18"
+    },
+    {
+      "opinion_id": "OP-038-02",
+      "item_id": "DR-038-02",
+      "text": "样本量由每条件 24 上调为 64（主对比 128）系基于 030 功效反解的规划值，须真人复核确认该变更依据；本稿不代替导师批准。",
+      "severity": "major",
+      "author": "待导师复核",
+      "raised_on": "2026-11-18"
+    },
+    {
+      "opinion_id": "OP-038-03",
+      "item_id": "DR-038-07",
+      "text": "DES-0003 断口标注一致性 kappa=0.6226 来自演练矩阵且 role_a/role_b 非真人，未达 0.7 目标，须真人复标重测，不得虚构达标信度。",
+      "severity": "major",
+      "author": "待导师复核",
+      "raised_on": "2026-11-18"
+    },
+    {
+      "opinion_id": "OP-038-04",
+      "item_id": "DR-038-06",
+      "text": "伦理与法务确认须真人研究者完成；internal-approved 仅为内部受控标识，不构成外部授权或已完成伦理审查。",
+      "severity": "blocking",
+      "author": "研究者自审（research_agent 代执行，非导师本人）",
+      "raised_on": "2026-11-18"
+    },
+    {
+      "opinion_id": "OP-038-05",
+      "item_id": "DR-038-05",
+      "text": "全部必审项四要素留空、confirmed=false 为如实记录而非程序失败；程序不得把任何确认布尔由否提升为是。",
+      "severity": "major",
+      "author": "研究者自审（research_agent 代执行，非导师本人）",
+      "raised_on": "2026-11-18"
+    },
+    {
+      "opinion_id": "OP-038-06",
+      "item_id": "DR-038-09",
+      "text": "须如实保留披露：007 为 RAG 主题与本课题无关、027 为 LOCAL_REGISTRY_FALLBACK、所有确认审批为研究者自审；上游血缘 037/036/030/032/035。",
+      "severity": "info",
+      "author": "研究者自审（research_agent 代执行，非导师本人）",
+      "raised_on": "2026-11-18"
+    }
+  ],
+  "phase4_actions": [
+    "进入阶段四：原始数据收集",
+    "进入阶段四：系统实现"
+  ],
+  "notice": "诚信声明：本课题没有真实导师、没有真人审批。导师本人书面确认尚未取得，不得视为已通过设计审批，不得进入阶段四。本输入为如实记录：全部必审项 confirmed=false、确认人/确认日期/书面意见三元组留空，reviewer 使用占位标识（未指定真人，工号/邮箱/单位留空）而非真人导师——这些都是如实记载，不是程序失败，绝不为强行 OPEN 而伪造导师姓名、工号、邮箱、单位、签字日期或书面意见。门禁应由程序据四要素强校验复算为 BLOCKED，阶段四动作由 assert_phase4_action 程序化拦截，未确认项列入待办。上游血缘真实存在：037 方法章节稿（8 节 3.1-3.8，data_origin=RESEARCHER_INPUT，4 篇经 Crossref 独立核验的真实 DOI 文献）、036 设计 v2（FP-0001 resolved / DES-0002 design_change 24→64 / DES-0003 accepted_risk κ 待真人复标）、030 功效分析（d=0.5 下 n=64/组）、032 κ=0.6226 演练值（非真人）、033 标注手册 v2、034 dry-run pilot、035 唯一真实失败 FP-0001。诚信披露：007 实为 RAG 主题与本课题无关；027 指标交叉核验为 LOCAL_REGISTRY_FALLBACK；所有确认/审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批；本设计稿为规划性方法设计，不是已完成实验的报告。"
+}

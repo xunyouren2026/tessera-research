@@ -1,0 +1,1244 @@
+{
+  "cases": [
+    {
+      "actual": "review_synthesis",
+      "expected": "review_synthesis",
+      "name": "spec_slug",
+      "passed": true
+    },
+    {
+      "actual": "024_review_draft.md",
+      "expected": "024_review_draft.md",
+      "name": "artifact_rel_value",
+      "passed": true
+    },
+    {
+      "actual": [
+        "question",
+        "consensus",
+        "contradiction",
+        "gap"
+      ],
+      "expected": [
+        "question",
+        "consensus",
+        "contradiction",
+        "gap"
+      ],
+      "name": "required_sections",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "section_index_gap",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": [
+        "测",
+        "量",
+        "ab",
+        "口",
+        "径"
+      ],
+      "expected": [
+        "测",
+        "量",
+        "ab",
+        "口",
+        "径"
+      ],
+      "name": "tokenize_mixed",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_reference",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "token_jaccard_half",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9999999999999998,
+      "expected": 1.0,
+      "name": "cosine_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cosine_orthogonal",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify_en",
+      "passed": true
+    },
+    {
+      "actual": "x",
+      "expected": "x",
+      "name": "claim_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "口|基|径|测|线|量",
+      "expected": "口|基|径|测|线|量",
+      "name": "claim_fingerprint_cjk_stable",
+      "passed": true
+    },
+    {
+      "actual": "测量 口径",
+      "expected": "测量 口径",
+      "name": "normalize_claim_text",
+      "passed": true
+    },
+    {
+      "actual": "甲 乙",
+      "expected": "甲 乙",
+      "name": "remove_inline_citations",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R01",
+        "R02"
+      ],
+      "expected": [
+        "R01",
+        "R02"
+      ],
+      "name": "extract_inline_markers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bind_traceable",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R01"
+      ],
+      "expected": [
+        "R01"
+      ],
+      "name": "bind_bound_ids",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R99"
+      ],
+      "expected": [
+        "R99"
+      ],
+      "name": "bind_dangling",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_dangling_not_traceable",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bind_inconsistent",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "bind_all_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R99"
+      ],
+      "expected": [
+        "R99"
+      ],
+      "name": "dangling_aggregate",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "author_density_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "author_density_positive",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alvarez",
+        "borges"
+      ],
+      "expected": [
+        "alvarez",
+        "borges"
+      ],
+      "name": "detect_author_mentions",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "detect_author_year",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "enumeration_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "enumeration_flagged",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_author_heading_normal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_author_heading_author",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_author_listing_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_author_listing_flagged",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "find_duplicate_pairs",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "deduplicate_kept",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "deduplicate_removed",
+      "passed": true
+    },
+    {
+      "actual": "A",
+      "expected": "A",
+      "name": "deduplicate_keeps_smaller_id",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "deduplicate_distinct_kept",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "deduplicate_distinct_removed",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "cluster_size_sum",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cluster_at_least_one",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "cross_ref_no_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_ref_edges_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_ref_dangling_flagged",
+      "passed": true
+    },
+    {
+      "actual": [
+        1.0,
+        2,
+        2
+      ],
+      "expected": [
+        1.0,
+        2,
+        2
+      ],
+      "name": "topic_coverage_full",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "toc_entry_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "toc_numbering",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "validate_toc_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_toc_broken_count",
+      "passed": true
+    },
+    {
+      "actual": "2. 领域共识",
+      "expected": "2. 领域共识",
+      "name": "numbered_heading_consensus",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "polarity_has_support",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "annotation_issues_none",
+      "passed": true
+    },
+    {
+      "actual": {
+        "authors": [
+          "A. Alvarez"
+        ],
+        "doi": "10.0000/a",
+        "id": "R01",
+        "title": "t",
+        "venue": "v",
+        "year": 2020
+      },
+      "expected": {
+        "authors": [
+          "A. Alvarez"
+        ],
+        "doi": "10.0000/a",
+        "id": "R01",
+        "title": "t",
+        "venue": "v",
+        "year": 2020
+      },
+      "name": "reference_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "citations": [
+          "R01"
+        ],
+        "cluster_id": 3,
+        "id": "Q1",
+        "polarity": "neutral",
+        "relates_to": [
+          "X1"
+        ],
+        "strength": "moderate",
+        "text": "文本 [R01]。",
+        "topic": "测量"
+      },
+      "expected": {
+        "citations": [
+          "R01"
+        ],
+        "cluster_id": 3,
+        "id": "Q1",
+        "polarity": "neutral",
+        "relates_to": [
+          "X1"
+        ],
+        "strength": "moderate",
+        "text": "文本 [R01]。",
+        "topic": "测量"
+      },
+      "name": "claim_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "claims": [
+          {
+            "citations": [
+              "R01"
+            ],
+            "cluster_id": 3,
+            "id": "Q1",
+            "polarity": "neutral",
+            "relates_to": [
+              "X1"
+            ],
+            "strength": "moderate",
+            "text": "文本 [R01]。",
+            "topic": "测量"
+          }
+        ],
+        "key": "question",
+        "theme": [
+          "测量"
+        ],
+        "title": "研究问题"
+      },
+      "expected": {
+        "claims": [
+          {
+            "citations": [
+              "R01"
+            ],
+            "cluster_id": 3,
+            "id": "Q1",
+            "polarity": "neutral",
+            "relates_to": [
+              "X1"
+            ],
+            "strength": "moderate",
+            "text": "文本 [R01]。",
+            "topic": "测量"
+          }
+        ],
+        "key": "question",
+        "theme": [
+          "测量"
+        ],
+        "title": "研究问题"
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "code_x",
+        "level": "error",
+        "message": "说明",
+        "path": "a/b"
+      },
+      "expected": {
+        "code": "code_x",
+        "level": "error",
+        "message": "说明",
+        "path": "a/b"
+      },
+      "name": "validation_issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bound": [
+          "R01"
+        ],
+        "claim_id": "Q1",
+        "consistent": true,
+        "dangling": [],
+        "declared": [
+          "R01"
+        ],
+        "inline": [
+          "R01"
+        ],
+        "section_key": "question",
+        "traceable": true
+      },
+      "expected": {
+        "bound": [
+          "R01"
+        ],
+        "claim_id": "Q1",
+        "consistent": true,
+        "dangling": [],
+        "declared": [
+          "R01"
+        ],
+        "inline": [
+          "R01"
+        ],
+        "section_key": "question",
+        "traceable": true
+      },
+      "name": "citation_binding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "centroid_term": "测量",
+        "claim_ids": [
+          "Q1",
+          "Q2"
+        ],
+        "cluster_id": 1,
+        "representative_id": "Q1",
+        "section_keys": [
+          "question"
+        ],
+        "size": 2
+      },
+      "expected": {
+        "centroid_term": "测量",
+        "claim_ids": [
+          "Q1",
+          "Q2"
+        ],
+        "cluster_id": 1,
+        "representative_id": "Q1",
+        "section_keys": [
+          "question"
+        ],
+        "size": 2
+      },
+      "name": "claim_cluster_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "author_density": 0.0,
+        "author_heading_flag": false,
+        "author_mention_count": 0,
+        "char_count": 120,
+        "citation_count": 3,
+        "claim_count": 2,
+        "distinct_topics": 1,
+        "enumeration_count": 0,
+        "is_author_listing": false,
+        "mean_polarity_score": 0.0,
+        "mean_strength_rank": 2.0,
+        "section_index": 1,
+        "section_key": "question",
+        "sentence_count": 3,
+        "theme_terms_hit": 2,
+        "theme_terms_total": 2,
+        "token_count": 60,
+        "topic_coverage": 1.0
+      },
+      "expected": {
+        "author_density": 0.0,
+        "author_heading_flag": false,
+        "author_mention_count": 0,
+        "char_count": 120,
+        "citation_count": 3,
+        "claim_count": 2,
+        "distinct_topics": 1,
+        "enumeration_count": 0,
+        "is_author_listing": false,
+        "mean_polarity_score": 0.0,
+        "mean_strength_rank": 2.0,
+        "section_index": 1,
+        "section_key": "question",
+        "sentence_count": 3,
+        "theme_terms_hit": 2,
+        "theme_terms_total": 2,
+        "token_count": 60,
+        "topic_coverage": 1.0
+      },
+      "name": "section_metrics_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "authorship": {
+          "author": "tester",
+          "evidence_ref": "mini.json",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "status": "drafted"
+        },
+        "config_overrides": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "form_version": "",
+        "generated_at": "2026-12-27T05:01:02+00:00",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "mini",
+        "references": [
+          {
+            "authors": [
+              "A. Alvarez"
+            ],
+            "doi": "10.0000/a",
+            "id": "R01",
+            "title": "t1",
+            "venue": "v",
+            "year": 2018
+          },
+          {
+            "authors": [
+              "B. Borges"
+            ],
+            "doi": "10.0000/b",
+            "id": "R02",
+            "title": "t2",
+            "venue": "v",
+            "year": 2019
+          },
+          {
+            "authors": [
+              "C. Chen"
+            ],
+            "doi": "10.0000/c",
+            "id": "R03",
+            "title": "t3",
+            "venue": "v",
+            "year": 2020
+          },
+          {
+            "authors": [
+              "D. Dubois"
+            ],
+            "doi": "10.0000/d",
+            "id": "R04",
+            "title": "t4",
+            "venue": "v",
+            "year": 2021
+          }
+        ],
+        "sections": {
+          "consensus": {
+            "claims": [
+              {
+                "citations": [
+                  "R01",
+                  "R03"
+                ],
+                "cluster_id": 3,
+                "id": "C1",
+                "polarity": "support",
+                "relates_to": [],
+                "strength": "strong",
+                "text": "测量口径的定义在多数来源间保持一致，用于组织主论断 [R01][R03]。",
+                "topic": "口径"
+              },
+              {
+                "citations": [
+                  "R04"
+                ],
+                "cluster_id": 4,
+                "id": "C2",
+                "polarity": "support",
+                "relates_to": [],
+                "strength": "moderate",
+                "text": "数据前提被显式记录时论断的可复核性得到普遍承认 [R04]。",
+                "topic": "记录"
+              }
+            ],
+            "key": "consensus",
+            "theme": [
+              "一致",
+              "口径"
+            ],
+            "title": "领域共识"
+          },
+          "contradiction": {
+            "claims": [
+              {
+                "citations": [
+                  "R02",
+                  "R04"
+                ],
+                "cluster_id": 5,
+                "id": "X1",
+                "polarity": "contradict",
+                "relates_to": [
+                  "C1"
+                ],
+                "strength": "moderate",
+                "text": "关于测量口径是否应统一，不同来源存在分歧且方向相反 [R02][R04]。",
+                "topic": "口径"
+              },
+              {
+                "citations": [
+                  "R03"
+                ],
+                "cluster_id": 6,
+                "id": "X2",
+                "polarity": "mixed",
+                "relates_to": [
+                  "C1"
+                ],
+                "strength": "weak",
+                "text": "基线设定变化对论断方向的影响在来源间并不一致 [R03]。",
+                "topic": "基线"
+              }
+            ],
+            "key": "contradiction",
+            "theme": [
+              "分歧",
+              "方向"
+            ],
+            "title": "矛盾与分歧"
+          },
+          "gap": {
+            "claims": [
+              {
+                "citations": [
+                  "R04"
+                ],
+                "cluster_id": 7,
+                "id": "G1",
+                "polarity": "neutral",
+                "relates_to": [
+                  "X1"
+                ],
+                "strength": "weak",
+                "text": "上述分歧尚未在统一口径下被系统复核，构成一处研究空白 [R04]。",
+                "topic": "口径"
+              },
+              {
+                "citations": [
+                  "R02"
+                ],
+                "cluster_id": 8,
+                "id": "G2",
+                "polarity": "neutral",
+                "relates_to": [
+                  "X2"
+                ],
+                "strength": "weak",
+                "text": "基线设定记录缺少可共享的复核清单，留待后续整理 [R02]。",
+                "topic": "基线"
+              }
+            ],
+            "key": "gap",
+            "theme": [
+              "空白",
+              "复核"
+            ],
+            "title": "研究空白"
+          },
+          "question": {
+            "claims": [
+              {
+                "citations": [
+                  "R01"
+                ],
+                "cluster_id": 1,
+                "id": "Q1",
+                "polarity": "neutral",
+                "relates_to": [],
+                "strength": "moderate",
+                "text": "本段关注测量口径与基线设定之间的关系如何在来源间被澄清 [R01]。",
+                "topic": "测量"
+              },
+              {
+                "citations": [
+                  "R02"
+                ],
+                "cluster_id": 2,
+                "id": "Q2",
+                "polarity": "neutral",
+                "relates_to": [],
+                "strength": "weak",
+                "text": "基线设定的差异会改变论断方向的表达，需在统一前提下讨论 [R02]。",
+                "topic": "基线"
+              }
+            ],
+            "key": "question",
+            "theme": [
+              "测量",
+              "基线"
+            ],
+            "title": "研究问题"
+          }
+        },
+        "upstream_present": []
+      },
+      "expected": {
+        "authorship": {
+          "author": "tester",
+          "evidence_ref": "mini.json",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "status": "drafted"
+        },
+        "config_overrides": {},
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "form_version": "",
+        "generated_at": "2026-12-27T05:01:02+00:00",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "mini",
+        "references": [
+          {
+            "authors": [
+              "A. Alvarez"
+            ],
+            "doi": "10.0000/a",
+            "id": "R01",
+            "title": "t1",
+            "venue": "v",
+            "year": 2018
+          },
+          {
+            "authors": [
+              "B. Borges"
+            ],
+            "doi": "10.0000/b",
+            "id": "R02",
+            "title": "t2",
+            "venue": "v",
+            "year": 2019
+          },
+          {
+            "authors": [
+              "C. Chen"
+            ],
+            "doi": "10.0000/c",
+            "id": "R03",
+            "title": "t3",
+            "venue": "v",
+            "year": 2020
+          },
+          {
+            "authors": [
+              "D. Dubois"
+            ],
+            "doi": "10.0000/d",
+            "id": "R04",
+            "title": "t4",
+            "venue": "v",
+            "year": 2021
+          }
+        ],
+        "sections": {
+          "consensus": {
+            "claims": [
+              {
+                "citations": [
+                  "R01",
+                  "R03"
+                ],
+                "cluster_id": 3,
+                "id": "C1",
+                "polarity": "support",
+                "relates_to": [],
+                "strength": "strong",
+                "text": "测量口径的定义在多数来源间保持一致，用于组织主论断 [R01][R03]。",
+                "topic": "口径"
+              },
+              {
+                "citations": [
+                  "R04"
+                ],
+                "cluster_id": 4,
+                "id": "C2",
+                "polarity": "support",
+                "relates_to": [],
+                "strength": "moderate",
+                "text": "数据前提被显式记录时论断的可复核性得到普遍承认 [R04]。",
+                "topic": "记录"
+              }
+            ],
+            "key": "consensus",
+            "theme": [
+              "一致",
+              "口径"
+            ],
+            "title": "领域共识"
+          },
+          "contradiction": {
+            "claims": [
+              {
+                "citations": [
+                  "R02",
+                  "R04"
+                ],
+                "cluster_id": 5,
+                "id": "X1",
+                "polarity": "contradict",
+                "relates_to": [
+                  "C1"
+                ],
+                "strength": "moderate",
+                "text": "关于测量口径是否应统一，不同来源存在分歧且方向相反 [R02][R04]。",
+                "topic": "口径"
+              },
+              {
+                "citations": [
+                  "R03"
+                ],
+                "cluster_id": 6,
+                "id": "X2",
+                "polarity": "mixed",
+                "relates_to": [
+                  "C1"
+                ],
+                "strength": "weak",
+                "text": "基线设定变化对论断方向的影响在来源间并不一致 [R03]。",
+                "topic": "基线"
+              }
+            ],
+            "key": "contradiction",
+            "theme": [
+              "分歧",
+              "方向"
+            ],
+            "title": "矛盾与分歧"
+          },
+          "gap": {
+            "claims": [
+              {
+                "citations": [
+                  "R04"
+                ],
+                "cluster_id": 7,
+                "id": "G1",
+                "polarity": "neutral",
+                "relates_to": [
+                  "X1"
+                ],
+                "strength": "weak",
+                "text": "上述分歧尚未在统一口径下被系统复核，构成一处研究空白 [R04]。",
+                "topic": "口径"
+              },
+              {
+                "citations": [
+                  "R02"
+                ],
+                "cluster_id": 8,
+                "id": "G2",
+                "polarity": "neutral",
+                "relates_to": [
+                  "X2"
+                ],
+                "strength": "weak",
+                "text": "基线设定记录缺少可共享的复核清单，留待后续整理 [R02]。",
+                "topic": "基线"
+              }
+            ],
+            "key": "gap",
+            "theme": [
+              "空白",
+              "复核"
+            ],
+            "title": "研究空白"
+          },
+          "question": {
+            "claims": [
+              {
+                "citations": [
+                  "R01"
+                ],
+                "cluster_id": 1,
+                "id": "Q1",
+                "polarity": "neutral",
+                "relates_to": [],
+                "strength": "moderate",
+                "text": "本段关注测量口径与基线设定之间的关系如何在来源间被澄清 [R01]。",
+                "topic": "测量"
+              },
+              {
+                "citations": [
+                  "R02"
+                ],
+                "cluster_id": 2,
+                "id": "Q2",
+                "polarity": "neutral",
+                "relates_to": [],
+                "strength": "weak",
+                "text": "基线设定的差异会改变论断方向的表达，需在统一前提下讨论 [R02]。",
+                "topic": "基线"
+              }
+            ],
+            "key": "question",
+            "theme": [
+              "测量",
+              "基线"
+            ],
+            "title": "研究问题"
+          }
+        },
+        "upstream_present": []
+      },
+      "name": "review_synthesis_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alvarez"
+      ],
+      "expected": [
+        "alvarez"
+      ],
+      "name": "reference_surnames",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R01"
+      ],
+      "expected": [
+        "R01"
+      ],
+      "name": "claim_citation_markers",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "claim_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "reference_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "citation_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_titles",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_data_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structure_json_serializable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "structure_has_dataset",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "metrics_coverage_p50",
+      "passed": true
+    },
+    {
+      "actual": 82,
+      "expected": 82,
+      "name": "self_test_payload_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "question",
+        "consensus",
+        "contradiction",
+        "gap"
+      ],
+      "expected": [
+        "question",
+        "consensus",
+        "contradiction",
+        "gap"
+      ],
+      "name": "verification_payload_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_section_key_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_section_raises",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "safe_int_bad",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "safe_float_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "authorship_bad_status",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "effective_config_ctx_override",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "effective_config_default_kept",
+      "passed": true
+    },
+    {
+      "actual": 0.77,
+      "expected": 0.77,
+      "name": "effective_config_payload_override",
+      "passed": true
+    },
+    {
+      "actual": 0.33,
+      "expected": 0.33,
+      "name": "effective_config_ctx_beats_payload",
+      "passed": true
+    }
+  ],
+  "passed": 93,
+  "total": 93
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<title>007 子问题与假设</title></head><body>
+<h1>007 子问题与可检验假设</h1>
+<p>数据来源：SYNTHETIC_SELFTEST</p>
+<p>声明：SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE</p>
+<table border="1"><thead><tr>
+<th>编号</th>
+<th>子问题</th>
+<th>方向</th>
+<th>单/双侧</th>
+<th>H1 符号</th>
+<th>H0 符号</th>
+<th>族系</th>
+<th>可检验</th>
+<th>得分</th>
+</tr></thead><tbody>
+<tr>
+<td>H1</td>
+<td>检索增强相对无检索基线是否降低长文本生成中的事实性错误率？</td>
+<td>one_sided_less</td>
+<td>one_sided</td>
+<td>H1: θ = μ_T − μ_C  (结局: 事实性错误率; 指标: M-FACT-ERR) &lt; 0</td>
+<td>H0: θ = μ_T − μ_C  (结局: 事实性错误率; 指标: M-FACT-ERR) ≥ 0</td>
+<td>F-EFFECT/H1a</td>
+<td>是</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>检索增强相对无检索基线是否提升生成文本中可被文献佐证的引用比例？</td>
+<td>one_sided_greater</td>
+<td>one_sided</td>
+<td>H1: θ = μ_T − μ_C  (结局: 引用可核验比例; 指标: M-CITE-VER) &gt; 0</td>
+<td>H0: θ = μ_T − μ_C  (结局: 引用可核验比例; 指标: M-CITE-VER) ≤ 0</td>
+<td>F-EFFECT/H2b</td>
+<td>是</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>H3</td>
+<td>引入检索增强后，端到端响应时延是否仍不劣于基线加预设裕度？</td>
+<td>noninferiority</td>
+<td>one_sided</td>
+<td>H1: θ = μ_T − μ_C  (结局: 端到端响应时延; 指标: M-LATENCY) &gt; −0.5</td>
+<td>H0: θ = μ_T − μ_C  (结局: 端到端响应时延; 指标: M-LATENCY) ≤ −0.5</td>
+<td>F-SAFETY/H3</td>
+<td>是</td>
+<td>1.0000</td>
+</tr>
+</tbody></table>
+</body></html>

@@ -1,0 +1,111 @@
+{
+  "check_passed": 13,
+  "check_total": 16,
+  "checks": [
+    {
+      "detail": "schema_version=1.0.0 fields=9",
+      "evidence": "040_structured/schema.json",
+      "name": "schema_defined_with_version_and_fingerprint",
+      "passed": true
+    },
+    {
+      "detail": "recomputed=ea0d2523486a9062bb8a0e2a767f21256e279c0f276e5c121d2985d1faa36de6",
+      "evidence": "040_structured/schema.json",
+      "name": "schema_fingerprint_matches_recompute",
+      "passed": true
+    },
+    {
+      "detail": "success_records=6 rechecked_clean=True",
+      "evidence": "040_structured/records.json",
+      "name": "success_records_pass_schema_recheck",
+      "passed": true
+    },
+    {
+      "detail": "listed=0 expected=0",
+      "evidence": "040_structured/validation_issues.json",
+      "name": "violations_explicitly_listed",
+      "passed": false
+    },
+    {
+      "detail": "per_source_conserved=True global_conserved=True",
+      "evidence": "040_structured/parse_stats.json",
+      "name": "parse_stats_conservation",
+      "passed": true
+    },
+    {
+      "detail": "failed_records=0 detail_lines=0",
+      "evidence": "040_structured/failures.jsonl",
+      "name": "failure_details_cover_all_failures",
+      "passed": false
+    },
+    {
+      "detail": "two_run_identical=True third_recompute_disk_equal=True",
+      "evidence": "040_structured/rerun_verification.json",
+      "name": "rerun_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "scanned=13 hits=[]",
+      "evidence": "040_structured/_index.json",
+      "name": "no_timestamp_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "indexed_files=12",
+      "evidence": "040_structured/_index.json",
+      "name": "index_lists_files_with_sha256",
+      "passed": true
+    },
+    {
+      "detail": "verified=12 files",
+      "evidence": "040_structured/_index.json",
+      "name": "index_sha256_matches_disk",
+      "passed": true
+    },
+    {
+      "detail": "json=6 csv=6 jsonl=6 expected=6",
+      "evidence": "040_structured/records.json",
+      "name": "multi_format_record_counts_consistent",
+      "passed": true
+    },
+    {
+      "detail": "script_sha=cbda2070f945",
+      "evidence": "040_structured/repro_fingerprint.json",
+      "name": "repro_fingerprint_matches_script_and_params",
+      "passed": true
+    },
+    {
+      "detail": "field_names=['chirality_pair', 'orientation_deg', 'catechol_molpct', 'lap_shear_kpa', 'interface_energy_jm2', 'substrate_ra_um', 'cure_temp_c', 'ambient_humidity_pct', 'dry_film_um']",
+      "evidence": "040_structured/records.json",
+      "name": "field_mapping_applied",
+      "passed": true
+    },
+    {
+      "detail": "checked=6 float_scores",
+      "evidence": "040_structured/records.json",
+      "name": "typed_values_are_native_types",
+      "passed": false
+    },
+    {
+      "detail": "fingerprint=bacb52cff4be",
+      "evidence": "040_structured/records.json",
+      "name": "content_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "selftest=104/104",
+      "evidence": "040_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    }
+  ],
+  "content_fingerprint": "bacb52cff4be1085e657d4815c29ef51209757b99bb3c661b78e75c642ecd936",
+  "record_count": 6,
+  "rerun_byte_identical": true,
+  "rerun_overall_sha": "de7d6593f1d3091a8588717c88ee595dc97d59c7735f0737ffe2615e95fa8c49",
+  "schema_fingerprint": "ea0d2523486a9062bb8a0e2a767f21256e279c0f276e5c121d2985d1faa36de6",
+  "schema_version": "1.0.0",
+  "spec_acceptance": "脚本可重跑（同输入同输出）；输出格式有 schema",
+  "stats_conserved": true,
+  "step": 40
+}

@@ -1,0 +1,184 @@
+{
+  "acceptance_criteria": "报告 alpha/power/效应量来源；标注近似方法；结论=所需最小样本量",
+  "artifacts": [
+    "030_power.json",
+    "030_power_curve.csv",
+    "030_sensitivity.csv",
+    "030_self_test.json",
+    "030_verification.json",
+    "030_power.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "报告结论句含最小样本量 n=64",
+      "evidence": "030_power.md",
+      "name": "report_has_min_sample_conclusion",
+      "passed": true
+    },
+    {
+      "detail": "报告回写 alpha、目标功效与效应量来源类别/引用",
+      "evidence": "030_power.md",
+      "name": "report_declares_alpha_power_effect_source",
+      "passed": true
+    },
+    {
+      "detail": "复算 power(n*)=0.80145956 >= 目标 0.8",
+      "evidence": "030_power.json",
+      "name": "min_n_power_meets_target_from_function",
+      "passed": true
+    },
+    {
+      "detail": "power(n*-1)=0.79516834 < 目标 0.8",
+      "evidence": "030_power.json",
+      "name": "min_n_is_minimal",
+      "passed": true
+    },
+    {
+      "detail": "单调性抽样 15 点，二分收敛=True",
+      "evidence": "030_verification.json",
+      "name": "power_monotonicity_verified",
+      "passed": true
+    },
+    {
+      "detail": "近似方法标注 11 条，均在报告逐条列出",
+      "evidence": "030_power.md",
+      "name": "approximation_notes_listed",
+      "passed": true
+    },
+    {
+      "detail": "精确积分-级数差=1.72e-13",
+      "evidence": "030_verification.json",
+      "name": "power_methods_compared",
+      "passed": true
+    },
+    {
+      "detail": "敏感性 9 格 = 3x3，CSV 9 行",
+      "evidence": "030_sensitivity.csv",
+      "name": "sensitivity_matrix_shape",
+      "passed": true
+    },
+    {
+      "detail": "PowerDataset JSON 往返一致且结论 n 与反解结果一致",
+      "evidence": "030_power.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "效应量来源 domain_convention:PLAN030-COHEN-D-MEDIUM (规划假设（planning assumption，非实测数据）：采用 Cohen 中等效应约定 Cohen's d=0.5，用于 028 的 C01(rac) 与 C02(homo) 两独立条件在 026 主指标 V04 搭接剪切粘接强度(kPa) 上的双样本比较，对应 027 预注册冻结主指标 M01=tau_homo/tau_rac 的手性主效应方向。本课题尚无预实验或实测样本，故不采用 literature/pilot 来源，也不从 027 的示例代入值反推效应量；敏感性矩阵以 0.75/1.0/1.25 缩放覆盖 d=0.375~0.625 的不确定性。)",
+      "evidence": "030_power.json",
+      "name": "effect_source_traceable",
+      "passed": true
+    },
+    {
+      "detail": "功效曲线采样 12 点，CSV 12 行",
+      "evidence": "030_power_curve.csv",
+      "name": "power_curve_csv_row_count",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 107/107 通过",
+      "evidence": "030_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告回写 steps_data.py 的原始验收标准",
+      "evidence": "030_power.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "校验 28 个计算数值均有限",
+      "evidence": "030_power.json",
+      "name": "no_nonfinite_numbers",
+      "passed": true
+    },
+    {
+      "detail": "二分终值 hi=64 与结论 n 一致",
+      "evidence": "030_verification.json",
+      "name": "conclusion_equals_bisection_upper",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "030_power.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物 030_power.md 存在",
+      "evidence": "030_power_analysis/outputs/030_power.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 16 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:20+00:00",
+  "metrics": {
+    "achieved_power": 0.80145956,
+    "alpha": 0.05,
+    "approximation_note_count": 11,
+    "critical_value": 1.9789706,
+    "curve_points": 12,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "030_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/030_input.json",
+        "rows": 1,
+        "sha256": "86e5ebce54e9cf5a2d96cfdb48c12cfdff3ef7ca61cf14ea21213473e4836b3c"
+      }
+    ],
+    "degrees_of_freedom": 126.0,
+    "effect_kind": "d",
+    "effect_source_kind": "domain_convention",
+    "effect_source_ref": "PLAN030-COHEN-D-MEDIUM",
+    "effect_value": 0.5,
+    "method": "exact_series",
+    "method_diff_normal_vs_series": 0.00597086,
+    "min_n_per_group": 64,
+    "mode": "real",
+    "n_total": 128,
+    "noncentrality": 2.82842712,
+    "self_test_passed": 107,
+    "self_test_total": 107,
+    "sensitivity_cells": 9,
+    "sides": 2,
+    "target_power": 0.8,
+    "test_type": "two_sample_t"
+  },
+  "mode": "real",
+  "note": "功效由内联数值内核真实计算；所需最小样本量由二分法对功效函数反解得到；每处近似方法与误差来源已在报告逐条标注，结论数值未在代码或产物中写死。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "power_analysis",
+  "started_at": "2026-12-27T04:36:00+00:00",
+  "step": 30
+}

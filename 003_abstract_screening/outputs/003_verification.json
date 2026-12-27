@@ -1,0 +1,21 @@
+{
+  "config": {
+    "abstract_weight": 1,
+    "max_abstracts": 50,
+    "min_abstracts": 30,
+    "min_include": 10,
+    "possible_min": 2,
+    "relevant_min": 6,
+    "title_jaccard_min": 0.85,
+    "title_sim_threshold": 0.88,
+    "title_weight": 3
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "notice": "非合成材料：40 篇题名与摘要由 OpenAlex works API 的 title_and_abstract.search 检索返回（2024-11-15 至 2026-11-15 窗口），经 G1 快照门按 DOI 落库；摘要由 abstract_inverted_index 还原，未改写。reviewer_a/reviewer_b 记录研究智能体两轮独立判读（严/宽），分歧由 003 可复算规则引擎仲裁，并非两名人类评审；003 人工闸门未代签。",
+  "schema_error_count": 0,
+  "schema_issues": [],
+  "schema_warning_count": 0,
+  "source_file": "003_input",
+  "statement": "DOI 规范化与关键词命中均为本地规则；不等同于元数据已核实或全文语义判断",
+  "verification_level": "identifier_normalization_only"
+}

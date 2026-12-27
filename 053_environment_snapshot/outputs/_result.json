@@ -1,0 +1,268 @@
+{
+  "acceptance_criteria": "快照含 Python/OS/关键依赖/种子/硬件；与结果文件同版本提交",
+  "artifacts": [
+    "053_env_snapshot.json",
+    "053_env_snapshot.md",
+    "053_env_snapshot.csv",
+    "053_env_snapshot.sha256",
+    "053_env_snapshot.fingerprint.json",
+    "053_env_dependencies.jsonl",
+    "053_self_test.json",
+    "053_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "sys.version 与快照一致；实现=cpython",
+      "evidence": "053_env_snapshot.json",
+      "name": "python_version_real",
+      "passed": true
+    },
+    {
+      "detail": "字节序=little；文件系统编码=utf-8；位宽=64",
+      "evidence": "053_env_snapshot.json",
+      "name": "byteorder_and_fs_encoding_real",
+      "passed": true
+    },
+    {
+      "detail": "platform=Windows-10-10.0.18363-SP0；machine=AMD64",
+      "evidence": "053_env_snapshot.json",
+      "name": "os_platform_real",
+      "passed": true
+    },
+    {
+      "detail": "processor 字段真实记录：AMD64 Family 25 Model 80 Stepping 0, Aut",
+      "evidence": "053_env_snapshot.json",
+      "name": "os_processor_field_present",
+      "passed": true
+    },
+    {
+      "detail": "探测模块数 11，声明数 11",
+      "evidence": "053_env_snapshot.json",
+      "name": "dependencies_matches_input_declared",
+      "passed": true
+    },
+    {
+      "detail": "全部模块状态属于 installed/importable_no_version/not_installed",
+      "evidence": "053_env_snapshot.json",
+      "name": "dependencies_status_enum_valid",
+      "passed": true
+    },
+    {
+      "detail": "未安装或未暴露版本的模块不写任何版本号",
+      "evidence": "053_env_dependencies.jsonl",
+      "name": "uninstalled_versions_not_fabricated",
+      "passed": true
+    },
+    {
+      "detail": "installed_count=4 与列表复算一致",
+      "evidence": "053_env_snapshot.json",
+      "name": "installed_count_recount",
+      "passed": true
+    },
+    {
+      "detail": "登记 5 项；主种子=20261115；框架种子=20261115",
+      "evidence": "053_env_snapshot.json",
+      "name": "seeds_registered_match_input",
+      "passed": true
+    },
+    {
+      "detail": "密钥类 7 项，仅记存在与否",
+      "evidence": "053_env_snapshot.json",
+      "name": "env_secret_values_not_disclosed",
+      "passed": true
+    },
+    {
+      "detail": "环境变量记录分类仅含白名单研究项与密钥项",
+      "evidence": "053_env_snapshot.json",
+      "name": "env_whitelist_only_categories",
+      "passed": true
+    },
+    {
+      "detail": "cpu_count=16；内存可用=True；磁盘可用=True",
+      "evidence": "053_env_snapshot.json",
+      "name": "hardware_sections_present",
+      "passed": true
+    },
+    {
+      "detail": "声明 9 个文件，存在 9 个",
+      "evidence": "053_env_snapshot.json",
+      "name": "all_declared_files_present",
+      "passed": true
+    },
+    {
+      "detail": "逐文件真实读盘复算 SHA-256 与清单记录一致",
+      "evidence": "053_env_snapshot.json",
+      "name": "file_digests_recomputed_match",
+      "passed": true
+    },
+    {
+      "detail": "整份文件清单派生 SHA-256 复算一致",
+      "evidence": "053_env_snapshot.fingerprint.json",
+      "name": "file_manifest_sha256_matches",
+      "passed": true
+    },
+    {
+      "detail": "主产物规范化 JSON 的 SHA-256 指纹复算一致",
+      "evidence": "053_env_snapshot.json",
+      "name": "content_sha256_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "快照与结果文件引用的双向一致性校验通过",
+      "evidence": "053_verification.json",
+      "name": "version_binding_bidirectional_consistent",
+      "passed": true
+    },
+    {
+      "detail": "每条结果引用的快照 ID 等于本快照 ID（缺失即不合格）",
+      "evidence": "053_verification.json",
+      "name": "result_refs_snapshot_id_equal",
+      "passed": true
+    },
+    {
+      "detail": "每条结果引用的版本标签等于本快照版本标签",
+      "evidence": "053_verification.json",
+      "name": "result_refs_version_tag_equal",
+      "passed": true
+    },
+    {
+      "detail": "结果文件 1 个，均真实存在并计算 SHA-256",
+      "evidence": "053_verification.json",
+      "name": "result_refs_files_present_and_hashed",
+      "passed": true
+    },
+    {
+      "detail": "快照 ID 由版本标签与主种子按确定性公式重算一致",
+      "evidence": "053_env_snapshot.fingerprint.json",
+      "name": "snapshot_id_formula_matches",
+      "passed": true
+    },
+    {
+      "detail": "数据来源声明 SYNTHETIC_SELFTEST 与运行模式一致",
+      "evidence": "053_env_snapshot.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "上游 52 可用性如实记录：True",
+      "evidence": "053_verification.json",
+      "name": "upstream_availability_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 135/135 通过",
+      "evidence": "053_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "顶层快照 JSON 往返一致",
+      "evidence": "053_env_snapshot.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告含 Python/OS/依赖/种子/硬件各段及快照 ID/指纹",
+      "evidence": "053_env_snapshot.md",
+      "name": "markdown_report_contains_core_sections",
+      "passed": true
+    },
+    {
+      "detail": "独立指纹文件记录的内容 SHA-256 与主产物一致",
+      "evidence": "053_env_snapshot.sha256",
+      "name": "fingerprint_file_matches",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数与重新渲染的行数一致",
+      "evidence": "053_env_snapshot.csv",
+      "name": "csv_row_count_matches_recompute",
+      "passed": true
+    },
+    {
+      "detail": "依赖明细 JSONL 可被标准解析器读回且行数匹配",
+      "evidence": "053_env_dependencies.jsonl",
+      "name": "dependency_jsonl_parseable",
+      "passed": true
+    },
+    {
+      "detail": "主产物 053_env_snapshot.json 存在",
+      "evidence": "053_environment_snapshot/outputs/053_env_snapshot.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 29 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_052']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:39:41+00:00",
+  "metrics": {
+    "bidirectional_consistent": true,
+    "content_sha256": "a677067d592f4504c9a1565bd791d3c285db836e6397da8c39cbde5bece65f88",
+    "cpu_count": 16,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "053_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/053_input.json",
+        "rows": 1,
+        "sha256": "e0638249e85cc8cfa082b5e424bd4dd59b037c290fd3c723729d3ce335270792"
+      },
+      {
+        "name": "upstream_052",
+        "origin": "UPSTREAM_STEP_052",
+        "path": "052_pilot_run_outputs/outputs/052_run_outputs",
+        "rows": 9,
+        "sha256": "aa5772e900294dd2df5258ad18d6db2bb4cc8418fec5017390474586d3d2b8af"
+      }
+    ],
+    "dependency_count": 11,
+    "env_secret_value_disclosed": false,
+    "file_digest_count": 9,
+    "file_manifest_sha256": "1652e389b1310309933d8f52787b19f90db9217a38e97d1c7df98e8ab361f0a1",
+    "installed_dependency_count": 4,
+    "mode": "selftest",
+    "platform": "Windows-10-10.0.18363-SP0",
+    "python_version": "3.13.16",
+    "result_reference_count": 1,
+    "seed_count": 5,
+    "self_test_passed": 135,
+    "self_test_total": 135,
+    "snapshot_id": "esnap-febc65ba5f0af5964de516fe",
+    "upstream_available": true,
+    "upstream_step": 52,
+    "version_tag": "v0.1-experiment"
+  },
+  "mode": "selftest",
+  "note": "环境信息全部运行时真实采集；依赖版本探测不到如实记为未安装；与结果文件引用做双向一致性校验，缺失即判不合格",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "environment_snapshot",
+  "started_at": "2026-12-27T04:39:40+00:00",
+  "step": 53
+}

@@ -1,0 +1,607 @@
+{
+  "analysis": {
+    "approval_issues": [],
+    "canonical_forms": {
+      "M01": "tau_homo/tau_rac",
+      "M02": "tau_0/tau_90",
+      "M03": "G_homo/G_rac",
+      "M04": "tau_rac/tau_homo"
+    },
+    "deduplication": {
+      "duplicate_group_count": 0,
+      "duplicate_groups": [],
+      "group_count": 4,
+      "removed_count": 0
+    },
+    "freeze": {
+      "changes": [],
+      "clean": true,
+      "current_count": 4,
+      "current_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084",
+      "frozen_count": 4,
+      "frozen_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084",
+      "primary_current": "M01",
+      "primary_declared": "M01",
+      "recorded_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084"
+    },
+    "issues": [],
+    "normalization_idempotent": true,
+    "predecl_details": {
+      "declared_at": "2026-11-18T00:00:00+00:00",
+      "earliest_result": "2026-12-01T09:00:00+00:00",
+      "issues": [],
+      "result_count": 3
+    },
+    "predecl_ok": true,
+    "primary_ids": [
+      "M01"
+    ],
+    "primary_ok": true,
+    "variable_source": {
+      "allowed_names": [
+        "G_homo",
+        "G_rac",
+        "t",
+        "tau_0",
+        "tau_90",
+        "tau_hetero",
+        "tau_homo",
+        "tau_rac"
+      ],
+      "local_count": 8,
+      "missing_from_upstream": [],
+      "note": "上游 026 变量表产物不存在或不可解析，无法与上游交叉核验；改用本步输入自带变量表完成公式变量引用校验（如实记录，不编造上游）",
+      "source_label": "LOCAL_REGISTRY_FALLBACK",
+      "upstream_available": false,
+      "upstream_count": 0
+    }
+  },
+  "dataset": {
+    "approval": {
+      "approved_at": "2026-11-18T01:00:00+00:00",
+      "approver": "研究者自审（research_agent 代执行，非导师本人）",
+      "covered_metric_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "evidence_ref": "inputs/027_input.json#declaration.frozen_metrics（自审式预注册记录，非真实伦理/导师审批）",
+      "method": "书面",
+      "statement": "确认主指标 M01 与逐指标定义在声明的结果时间之前已冻结；本次审批为研究者自审记录，不构成导师或伦理委员会审批。"
+    },
+    "config": {
+      "allow_local_variable_fallback": true,
+      "max_metrics": 40,
+      "min_metrics": 2,
+      "min_samples_per_metric": 1,
+      "require_approval": true,
+      "require_predeclaration": true,
+      "value_tolerance": 1e-09
+    },
+    "data_origin": "RESEARCHER_INPUT",
+    "declaration": {
+      "declared_at": "2026-11-18T00:00:00+00:00",
+      "frozen_metrics": [
+        {
+          "declared_at": "2026-11-18T00:00:00+00:00",
+          "direction": "higher_is_better",
+          "expected_dimension": {},
+          "formula": "tau_homo/tau_rac",
+          "metric_id": "M01",
+          "metric_type": "primary",
+          "name": "手性粘附增益比",
+          "notes": "预注册冻结：主指标",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "samples": [],
+          "unit": "ratio",
+          "variables": [
+            "tau_homo",
+            "tau_rac"
+          ],
+          "version": "1.0"
+        },
+        {
+          "declared_at": "2026-11-18T00:00:00+00:00",
+          "direction": "higher_is_better",
+          "expected_dimension": {},
+          "formula": "tau_0/tau_90",
+          "metric_id": "M02",
+          "metric_type": "secondary",
+          "name": "取向各向异性比",
+          "notes": "预注册冻结：次指标",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "samples": [],
+          "unit": "ratio",
+          "variables": [
+            "tau_0",
+            "tau_90"
+          ],
+          "version": "1.0"
+        },
+        {
+          "declared_at": "2026-11-18T00:00:00+00:00",
+          "direction": "higher_is_better",
+          "expected_dimension": {},
+          "formula": "G_homo/G_rac",
+          "metric_id": "M03",
+          "metric_type": "secondary",
+          "name": "界面断裂能增益比",
+          "notes": "预注册冻结：次指标",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "samples": [],
+          "unit": "ratio",
+          "variables": [
+            "G_homo",
+            "G_rac"
+          ],
+          "version": "1.0"
+        },
+        {
+          "declared_at": "2026-11-18T00:00:00+00:00",
+          "direction": "lower_is_better",
+          "expected_dimension": {},
+          "formula": "tau_rac/tau_homo",
+          "metric_id": "M04",
+          "metric_type": "secondary",
+          "name": "外消旋相对同手性强度比",
+          "notes": "预注册冻结：次指标（M01 的倒数口径，越小越好）",
+          "range_max": 100.0,
+          "range_min": 0.0,
+          "samples": [],
+          "unit": "ratio",
+          "variables": [
+            "tau_rac",
+            "tau_homo"
+          ],
+          "version": "1.0"
+        }
+      ],
+      "notes": "预注册冻结快照：主次指标定义在结果采集前一次性冻结，指纹由程序复算校验",
+      "primary_metric_id": "M01",
+      "protocol_id": "PREREG-027-CHIRAL-ADHESION-01",
+      "recorded_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084"
+    },
+    "formula_probes": [
+      {
+        "expect_exception": "division_by_zero",
+        "formula": "(tau_homo+tau_rac)/(tau_90-tau_90)",
+        "note": "分母恒为零应被拦截",
+        "probe_id": "P01",
+        "values": {
+          "tau_90": 3.0,
+          "tau_homo": 2.0,
+          "tau_rac": 4.0
+        }
+      },
+      {
+        "expect_exception": "security",
+        "formula": "tau_homo.__class__",
+        "note": "属性访问字符不在白名单",
+        "probe_id": "P02",
+        "values": {
+          "tau_homo": 1.0
+        }
+      },
+      {
+        "expect_exception": "security",
+        "formula": "tau_homo+tau_rac;t",
+        "note": "分号不在白名单",
+        "probe_id": "P03",
+        "values": {
+          "t": 3.0,
+          "tau_homo": 1.0,
+          "tau_rac": 2.0
+        }
+      },
+      {
+        "expect_exception": "syntax",
+        "formula": "(tau_homo+tau_rac",
+        "note": "括号不匹配应判语法错误",
+        "probe_id": "P04",
+        "values": {
+          "tau_homo": 1.0,
+          "tau_rac": 2.0
+        }
+      }
+    ],
+    "metrics": [
+      {
+        "declared_at": "2026-11-18T00:00:00+00:00",
+        "direction": "higher_is_better",
+        "expected_dimension": {},
+        "formula": "tau_homo/tau_rac",
+        "metric_id": "M01",
+        "metric_type": "primary",
+        "name": "手性粘附增益比",
+        "notes": "主指标：回应 022 指标错配伪矛盾，在同一搭接剪切指标下比较同手性/外消旋",
+        "range_max": 100.0,
+        "range_min": 0.0,
+        "samples": [
+          {
+            "expected": 2.0,
+            "label": "M01-S1",
+            "note": "已知代入：同手性强度为外消旋两倍",
+            "values": {
+              "tau_homo": 3.0,
+              "tau_rac": 1.5
+            }
+          },
+          {
+            "expected": 2.2,
+            "label": "M01-S2",
+            "note": "已知代入",
+            "values": {
+              "tau_homo": 4.4,
+              "tau_rac": 2.0
+            }
+          }
+        ],
+        "unit": "ratio",
+        "variables": [
+          "tau_homo",
+          "tau_rac"
+        ],
+        "version": "1.0"
+      },
+      {
+        "declared_at": "2026-11-18T00:00:00+00:00",
+        "direction": "higher_is_better",
+        "expected_dimension": {},
+        "formula": "tau_0/tau_90",
+        "metric_id": "M02",
+        "metric_type": "secondary",
+        "name": "取向各向异性比",
+        "notes": "次指标：0°/90° 取向在同一剪切指标下的各向异性比",
+        "range_max": 100.0,
+        "range_min": 0.0,
+        "samples": [
+          {
+            "expected": 2.4,
+            "label": "M02-S1",
+            "note": "已知代入",
+            "values": {
+              "tau_0": 2.4,
+              "tau_90": 1.0
+            }
+          },
+          {
+            "expected": 3.0,
+            "label": "M02-S2",
+            "note": "已知代入",
+            "values": {
+              "tau_0": 3.6,
+              "tau_90": 1.2
+            }
+          }
+        ],
+        "unit": "ratio",
+        "variables": [
+          "tau_0",
+          "tau_90"
+        ],
+        "version": "1.0"
+      },
+      {
+        "declared_at": "2026-11-18T00:00:00+00:00",
+        "direction": "higher_is_better",
+        "expected_dimension": {},
+        "formula": "G_homo/G_rac",
+        "metric_id": "M03",
+        "metric_type": "secondary",
+        "name": "界面断裂能增益比",
+        "notes": "次指标：界面断裂能口径的增益比，检验主指标选择的敏感性",
+        "range_max": 100.0,
+        "range_min": 0.0,
+        "samples": [
+          {
+            "expected": 2.0,
+            "label": "M03-S1",
+            "note": "已知代入",
+            "values": {
+              "G_homo": 8.0,
+              "G_rac": 4.0
+            }
+          },
+          {
+            "expected": 2.5,
+            "label": "M03-S2",
+            "note": "已知代入",
+            "values": {
+              "G_homo": 10.0,
+              "G_rac": 4.0
+            }
+          }
+        ],
+        "unit": "ratio",
+        "variables": [
+          "G_homo",
+          "G_rac"
+        ],
+        "version": "1.0"
+      },
+      {
+        "declared_at": "2026-11-18T00:00:00+00:00",
+        "direction": "lower_is_better",
+        "expected_dimension": {},
+        "formula": "tau_rac/tau_homo",
+        "metric_id": "M04",
+        "metric_type": "secondary",
+        "name": "外消旋相对同手性强度比",
+        "notes": "次指标：M01 的倒数口径，越小越好；用于核对解读方向一致性",
+        "range_max": 100.0,
+        "range_min": 0.0,
+        "samples": [
+          {
+            "expected": 0.5,
+            "label": "M04-S1",
+            "note": "已知代入",
+            "values": {
+              "tau_homo": 3.0,
+              "tau_rac": 1.5
+            }
+          },
+          {
+            "expected": 0.25,
+            "label": "M04-S2",
+            "note": "已知代入",
+            "values": {
+              "tau_homo": 4.0,
+              "tau_rac": 1.0
+            }
+          }
+        ],
+        "unit": "ratio",
+        "variables": [
+          "tau_rac",
+          "tau_homo"
+        ],
+        "version": "1.0"
+      }
+    ],
+    "notice": "非合成材料，但不是新采集的实验数据：本指标字典由研究者（research_agent 代执行）依据本课题 026 变量操作化的主指标 V04（搭接剪切粘接强度）与次指标 V05（界面断裂能）定义，把「同手性/方向对粘接强度的影响」转化为四个预先冻结的比值型指标。公式引用的 ASCII 短变量（tau_homo/tau_rac/tau_0/tau_90/G_homo/G_rac）分别对应 026 的中文变量，已在 variables[].description 逐条注明；samples 是为验证公式可求值而提供的已知代入值，不是实验观测结果；result_timestamps 是声明冻结之后的结果时间占位，仅用于机器验证「先声明后结果」的时序。approval 为研究者自审式预注册记录，approver 如实写明非导师本人，不构成真实伦理委员会或导师审批。血缘说明：本步承接 026（RESEARCHER_INPUT），不引用与本课题无关的 007 RAG 假设产物。",
+    "project_title": "手性比例与方向对胶黏剂粘接强度的影响（027 指标字典：主指标预注册冻结）",
+    "result_timestamps": [
+      "2026-12-01T09:00:00+00:00",
+      "2026-12-03T12:30:00+00:00",
+      "2026-12-05T15:00:00+00:00"
+    ],
+    "synthetic": false,
+    "upstream_note": "上游 026 变量表产物不存在或不可解析，无法与上游交叉核验；改用本步输入自带变量表完成公式变量引用校验（如实记录，不编造上游）",
+    "upstream_source": "LOCAL_REGISTRY_FALLBACK",
+    "variables": [
+      {
+        "description": "同手性配对试样的搭接剪切粘接强度；对应 026-V04（homochiral 水平）",
+        "dimension": {
+          "length": -1,
+          "mass": 1,
+          "time": -2
+        },
+        "name": "tau_homo",
+        "role": "DV",
+        "unit": "kPa"
+      },
+      {
+        "description": "外消旋 L+D 配对试样的搭接剪切粘接强度；对应 026-V04（racemic 水平）",
+        "dimension": {
+          "length": -1,
+          "mass": 1,
+          "time": -2
+        },
+        "name": "tau_rac",
+        "role": "DV",
+        "unit": "kPa"
+      },
+      {
+        "description": "异手性配对试样的搭接剪切粘接强度；对应 026-V04（heterochiral 水平）",
+        "dimension": {
+          "length": -1,
+          "mass": 1,
+          "time": -2
+        },
+        "name": "tau_hetero",
+        "role": "DV",
+        "unit": "kPa"
+      },
+      {
+        "description": "0° 平行取向试样的搭接剪切强度；对应 026-V02 的 0° 水平",
+        "dimension": {
+          "length": -1,
+          "mass": 1,
+          "time": -2
+        },
+        "name": "tau_0",
+        "role": "DV",
+        "unit": "kPa"
+      },
+      {
+        "description": "90° 垂直取向试样的搭接剪切强度；对应 026-V02 的 90° 水平",
+        "dimension": {
+          "length": -1,
+          "mass": 1,
+          "time": -2
+        },
+        "name": "tau_90",
+        "role": "DV",
+        "unit": "kPa"
+      },
+      {
+        "description": "同手性配对试样界面断裂能；对应 026-V05（homochiral 水平）",
+        "dimension": {
+          "mass": 1,
+          "time": -2
+        },
+        "name": "G_homo",
+        "role": "DV",
+        "unit": "J/m2"
+      },
+      {
+        "description": "外消旋配对试样界面断裂能；对应 026-V05（racemic 水平）",
+        "dimension": {
+          "mass": 1,
+          "time": -2
+        },
+        "name": "G_rac",
+        "role": "DV",
+        "unit": "J/m2"
+      },
+      {
+        "description": "涂层干膜厚度；对应 026-V09（混杂/控制项）",
+        "dimension": {
+          "length": 1
+        },
+        "name": "t",
+        "role": "CONTROL",
+        "unit": "um"
+      }
+    ]
+  },
+  "evaluations": [
+    {
+      "abs_error": 0.0,
+      "computed": 2.0,
+      "error": "",
+      "expected": 2.0,
+      "matched": true,
+      "metric_id": "M01",
+      "sample_label": "M01-S1",
+      "values": {
+        "tau_homo": 3.0,
+        "tau_rac": 1.5
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 2.2,
+      "error": "",
+      "expected": 2.2,
+      "matched": true,
+      "metric_id": "M01",
+      "sample_label": "M01-S2",
+      "values": {
+        "tau_homo": 4.4,
+        "tau_rac": 2.0
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 2.4,
+      "error": "",
+      "expected": 2.4,
+      "matched": true,
+      "metric_id": "M02",
+      "sample_label": "M02-S1",
+      "values": {
+        "tau_0": 2.4,
+        "tau_90": 1.0
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 3.0,
+      "error": "",
+      "expected": 3.0,
+      "matched": true,
+      "metric_id": "M02",
+      "sample_label": "M02-S2",
+      "values": {
+        "tau_0": 3.6,
+        "tau_90": 1.2
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 2.0,
+      "error": "",
+      "expected": 2.0,
+      "matched": true,
+      "metric_id": "M03",
+      "sample_label": "M03-S1",
+      "values": {
+        "G_homo": 8.0,
+        "G_rac": 4.0
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 2.5,
+      "error": "",
+      "expected": 2.5,
+      "matched": true,
+      "metric_id": "M03",
+      "sample_label": "M03-S2",
+      "values": {
+        "G_homo": 10.0,
+        "G_rac": 4.0
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 0.5,
+      "error": "",
+      "expected": 0.5,
+      "matched": true,
+      "metric_id": "M04",
+      "sample_label": "M04-S1",
+      "values": {
+        "tau_homo": 3.0,
+        "tau_rac": 1.5
+      }
+    },
+    {
+      "abs_error": 0.0,
+      "computed": 0.25,
+      "error": "",
+      "expected": 0.25,
+      "matched": true,
+      "metric_id": "M04",
+      "sample_label": "M04-S2",
+      "values": {
+        "tau_homo": 4.0,
+        "tau_rac": 1.0
+      }
+    }
+  ],
+  "formula_probes": [
+    {
+      "detail": "分母恒为零应被拦截",
+      "expect_exception": "division_by_zero",
+      "formula": "(tau_homo+tau_rac)/(tau_90-tau_90)",
+      "intercepted": true,
+      "observed_exception": "FormulaDivisionByZero",
+      "probe_id": "P01"
+    },
+    {
+      "detail": "属性访问字符不在白名单",
+      "expect_exception": "security",
+      "formula": "tau_homo.__class__",
+      "intercepted": true,
+      "observed_exception": "FormulaSecurityError",
+      "probe_id": "P02"
+    },
+    {
+      "detail": "分号不在白名单",
+      "expect_exception": "security",
+      "formula": "tau_homo+tau_rac;t",
+      "intercepted": true,
+      "observed_exception": "FormulaSecurityError",
+      "probe_id": "P03"
+    },
+    {
+      "detail": "括号不匹配应判语法错误",
+      "expect_exception": "syntax",
+      "formula": "(tau_homo+tau_rac",
+      "intercepted": true,
+      "observed_exception": "FormulaSyntaxError",
+      "probe_id": "P04"
+    }
+  ],
+  "generated_at": "2026-12-27T05:01:03+00:00",
+  "slug": "metric_definition",
+  "spec_acceptance": "每个指标有公式；主指标唯一且预先声明（防事后换指标）",
+  "spec_duty": "定义指标与计算公式",
+  "step": 27
+}

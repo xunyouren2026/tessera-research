@@ -1,0 +1,194 @@
+{
+  "blocking_codes": [],
+  "blocking_count": 0,
+  "categories": [
+    {
+      "category": "sample",
+      "category_label": "样本局限",
+      "citation_count": 3,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL1",
+        "SL2"
+      ],
+      "target": 1,
+      "weighted_severity": 5
+    },
+    {
+      "category": "scope",
+      "category_label": "范围局限",
+      "citation_count": 2,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL3",
+        "SL4"
+      ],
+      "target": 1,
+      "weighted_severity": 5
+    },
+    {
+      "category": "subjectivity",
+      "category_label": "主观性局限",
+      "citation_count": 2,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL5",
+        "SL6"
+      ],
+      "target": 1,
+      "weighted_severity": 3
+    },
+    {
+      "category": "version_dependency",
+      "category_label": "版本依赖局限",
+      "citation_count": 2,
+      "covered": true,
+      "limitation_count": 2,
+      "limitation_ids": [
+        "SL7",
+        "SL8"
+      ],
+      "target": 1,
+      "weighted_severity": 5
+    }
+  ],
+  "chain_check": {
+    "genesis": "49d5d67a0d0a370fed8e9bb85f337b2a98621aef332353dbaafb8d400f4ca378",
+    "head": "b06e74ed1c11b8263656e6c88102fa56f6d82d17cb8d1c0ded468e0313074522",
+    "length": 8,
+    "ok": true
+  },
+  "coverage": {
+    "categories_covered": 4,
+    "category_ratio": 1.0,
+    "category_total": 4,
+    "citation_total": 9,
+    "completeness_ratio": 1.0,
+    "evidence_density": 1.125,
+    "evidence_total": 9,
+    "evidence_used": 8,
+    "evidence_utilization": 0.8888888888888888,
+    "flag_absorbed": 5,
+    "flag_active": 5,
+    "flag_ratio": 1.0,
+    "flag_total": 6,
+    "limitation_complete": 8,
+    "limitation_ratio": 1.0,
+    "limitation_total": 8,
+    "meets_target": true,
+    "min_per_category": 1,
+    "question_answered": 6,
+    "question_ratio": 1.0,
+    "question_total": 6,
+    "target_ratio": 1.0,
+    "weighted_severity": 18
+  },
+  "detector_probes": {
+    "all_fired": true,
+    "fired_count": 4,
+    "probe_count": 4,
+    "probes": [
+      {
+        "blocking_count": 6,
+        "codes": [
+          "CATEGORY_MISSING",
+          "FLAG_UNABSORBED",
+          "QUESTION_LIMITATION_UNKNOWN"
+        ],
+        "expected_code": "CATEGORY_MISSING",
+        "fired": true,
+        "probe": "missing_category"
+      },
+      {
+        "blocking_count": 1,
+        "codes": [
+          "EVIDENCE_MISSING"
+        ],
+        "expected_code": "EVIDENCE_MISSING",
+        "fired": true,
+        "probe": "missing_evidence"
+      },
+      {
+        "blocking_count": 1,
+        "codes": [
+          "QUESTION_UNANSWERED"
+        ],
+        "expected_code": "QUESTION_UNANSWERED",
+        "fired": true,
+        "probe": "unanswered_question"
+      },
+      {
+        "blocking_count": 1,
+        "codes": [
+          "FLAG_UNABSORBED"
+        ],
+        "expected_code": "FLAG_UNABSORBED",
+        "fired": true,
+        "probe": "unabsorbed_flag"
+      }
+    ]
+  },
+  "generated_at": "2026-12-27T04:27:27+00:00",
+  "recompute_check": {
+    "checked_limitations": 8,
+    "checked_questions": 6,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "b06e74ed1c11b8263656e6c88102fa56f6d82d17cb8d1c0ded468e0313074522"
+  },
+  "self_test": {
+    "passed": 130,
+    "total": 130
+  },
+  "statement": "四类缺类、局限缺证据、必问项缺自答、激活 flag 未吸收，任一出现即阻断；全部核验项基于真实计算与产物内容",
+  "step": 77,
+  "upstream_cross_references": {
+    "available": 3,
+    "note": "上游缺失不作失败；未来步骤不可作为上游；只登记产物形态与哈希，不复制上游结论",
+    "records": [
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "f5fafbf1d703222dc2031398b456d34a0b8ab6047893394638679cb9f38ec529",
+        "shape": "json_object/28_keys",
+        "step": 72
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "e08243f720199ab7e1d33b62a5d296e70fe523f123928cfc664ec839dcbf39f5",
+        "shape": "# 步骤 074 · negative_result_interpretation · 阴性结果原因解释",
+        "step": 74
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "69d1f84b4f1207b767fa0a3b8f5b2b97d082f31d00bcd8c658bc6a484885bbde",
+        "shape": "# 步骤 075 · baseline_comparison · 基线对比表",
+        "step": 75
+      }
+    ],
+    "targets": [
+      72,
+      74,
+      75
+    ],
+    "unavailable": 0
+  },
+  "violation_summary": {
+    "EVIDENCE_UNUSED": 1
+  },
+  "warning_count": 1
+}

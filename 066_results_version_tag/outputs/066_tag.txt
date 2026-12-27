@@ -1,0 +1,73 @@
+========================================================================
+RESULTS VERSION TAG / 结果版本标签说明
+========================================================================
+tag_name         : v1.0-results
+semantic_version : 1.0.0
+created_at       : 2026-11-15T00:00:00Z
+content_sha256   : 130755da867074c80960fb05f1e631211bc81dfb4245f7741f5bd54545f9b836
+description      : 把结果集、运行环境快照与分析代码统一登记在同一标签下，并写明复现命令
+
+[1] RESULT FILES / 结果文件清单
+    count = 2
+    - path    : selftest_inputs/066_registered/result_metrics.txt
+      role    : result
+      sha256  : 71392abff8bddfa93bf94778faa6233f5df4ab434229ad01f66f9afd0488afda
+      status  : VERIFIED
+      note    : 结果指标登记项
+    - path    : selftest_inputs/066_registered/result_summary.txt
+      role    : result
+      sha256  : 876506c9f094b90d2f5e7b34bb700c32a2b17f829bb160c35733f5b92f990640
+      status  : VERIFIED
+      note    : 结果摘要登记项
+
+[2] ENVIRONMENT SNAPSHOT / 环境快照引用
+    snapshot_ref : selftest_inputs/066_registered/environment_snapshot.txt
+    sha256       : eb6f7b14da0117aa4973d64ef0e385755440142d0c7ab645bc85b8e13fd66334
+    captured_at  : 2026-11-15T00:00:00Z
+    toolchain    : {"os":"Windows 10 Education","platform":"win32","python":"3.13.12"}
+    status       : VERIFIED
+
+[3] CODE FILES / 代码文件清单
+    count = 2
+    - path    : selftest_inputs/066_registered/code_pipeline.py
+      role    : code
+      sha256  : dd23fad0d1e5ebfccb2b7bbfa35d7a6a099dd4207f9f6bd75fa208db4fcf7a9f
+      status  : VERIFIED
+    - path    : selftest_inputs/066_registered/code_config.py
+      role    : code
+      sha256  : a5c3121093cd37e13ffe3105d1f0906a3b51099b47185b9c0833b502111e3c76
+      status  : VERIFIED
+
+[4] RESULT + ENVIRONMENT + CODE UNDER ONE TAG / 三类同标签校验
+    result_count      : 2
+    environment_count : 1
+    code_count        : 2
+    all_resolved      : True
+    integrity_issues  : 0
+    worktree_state    : clean
+    tag_unique        : True
+    tagging_allowed   : True
+
+[5] REPRODUCTION COMMAND / 复现命令（标签说明核心）
+    command           : python -m research_agent run 66 --selftest && cat 066_results_version_tag/outputs/066_tag.txt
+    working_dir       : /e/research_project
+    expected_artifacts: 066_tag.txt, 066_tag.json, 066_manifest.jsonl
+    parameters        : {"mode":"selftest","seed":20261115,"step":66}
+    entrypoint_present: True
+    artifact_ref      : True
+    note              : 运行本步后复核主产物与三类清单登记
+
+[6] PREVIOUS TAGS / 前序标签
+    - v0.9-results
+    - v0.8-baseline
+    - v0.7-draft
+
+[7] INTERCEPTION PROBES / 程序化拦截记录
+    - path=selftest_inputs/066_registered/result_metrics.txt expected=hash_mismatch observed=hash_mismatch blocked=True match=True
+    - path=selftest_inputs/066_registered/does_not_exist.txt expected=missing_file observed=missing_file blocked=True match=True
+    - path=../outside_project.txt expected=unsafe_path observed=unsafe_path blocked=True match=True
+
+========================================================================
+DATA ORIGIN : SYNTHETIC_SELFTEST
+NOTICE      : SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE
+========================================================================

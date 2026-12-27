@@ -1,0 +1,1046 @@
+{
+  "cases": [
+    {
+      "actual": "pilot_run_outputs",
+      "expected": "pilot_run_outputs",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "052_run_outputs",
+      "expected": "052_run_outputs",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_contains_metadata",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "statuses_tuple_size",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dir_files_min_two",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "csv_fields_complete",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_matches",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "levenshtein_symmetric",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021,
+      "name": "normal_cdf_1p96",
+      "passed": true
+    },
+    {
+      "actual": 0.024997895148220373,
+      "expected": 0.0249979,
+      "name": "normal_cdf_neg",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "sigmoid_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sigmoid_bounded",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "sigmoid_large_positive_stable",
+      "passed": true
+    },
+    {
+      "actual": "a study of x",
+      "expected": "a study of x",
+      "name": "normalize_text_case_punct",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta",
+        "beta"
+      ],
+      "expected": [
+        "alpha",
+        "beta",
+        "beta"
+      ],
+      "name": "tokenize_basic",
+      "passed": true
+    },
+    {
+      "actual": 9987196321410553433,
+      "expected": 9987196321410553433,
+      "name": "fnv1a_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fnv1a_differs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stable_unit_range",
+      "passed": true
+    },
+    {
+      "actual": 0.914725877316963,
+      "expected": 0.914725877316963,
+      "name": "stable_unit_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stable_unit_seed_changes",
+      "passed": true
+    },
+    {
+      "actual": "7b2261223a312c2262223a322c226e6573746564223a7b2278223a312c2279223a327d7d",
+      "expected": "7b2261223a312c2262223a322c226e6573746564223a7b2278223a312c2279223a327d7d",
+      "name": "canonical_key_order_independent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "canonical_change_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "hex64_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "hex64_reject_short",
+      "passed": true
+    },
+    {
+      "actual": "f240e8ed440b2ee0b5453375fb7d2876e2bd2a2c4729227da58618275c80cf39",
+      "expected": "f240e8ed440b2ee0b5453375fb7d2876e2bd2a2c4729227da58618275c80cf39",
+      "name": "eval_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_fingerprint_order_sensitive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "eval_fingerprint_content_sensitive",
+      "passed": true
+    },
+    {
+      "actual": "02a79d82dea95c255ca0c168f511dad7b3bdda5fbbf6e047665c001e2e5d2fce",
+      "expected": "02a79d82dea95c255ca0c168f511dad7b3bdda5fbbf6e047665c001e2e5d2fce",
+      "name": "env_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "env_fingerprint_seed_sensitive",
+      "passed": true
+    },
+    {
+      "actual": "7511e76125987a941939882ba59090c271080778cb273a4b6f6bb30033b5c2f5",
+      "expected": "7511e76125987a941939882ba59090c271080778cb273a4b6f6bb30033b5c2f5",
+      "name": "system_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 1.1,
+      "expected": 1.1,
+      "name": "linear_combination_known",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "linear_combination_zip_short",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "score_perfect",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "score_clipped",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "score_none_expected",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "clip_lower",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "clip_upper",
+      "passed": true
+    },
+    {
+      "actual": 0.1234567891,
+      "expected": 0.1234567891,
+      "name": "round_fixed_stable",
+      "passed": true
+    },
+    {
+      "actual": "error",
+      "expected": "error",
+      "name": "classify_error",
+      "passed": true
+    },
+    {
+      "actual": "failure",
+      "expected": "failure",
+      "name": "classify_timeout",
+      "passed": true
+    },
+    {
+      "actual": "low_score",
+      "expected": "low_score",
+      "name": "classify_low",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "classify_ok",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "",
+        "duration_ms": 0.460675,
+        "output_sha256": "491fb536dc10415d8a712936faf4cb736fb480256d819f845718fd700681ba7c",
+        "raw_output": 0.5407222077,
+        "sample_id": "T001",
+        "score": 0.8092777923,
+        "status": "ok",
+        "system_id": "baseline"
+      },
+      "expected": {
+        "detail": "",
+        "duration_ms": 0.460675,
+        "output_sha256": "491fb536dc10415d8a712936faf4cb736fb480256d819f845718fd700681ba7c",
+        "raw_output": 0.5407222077,
+        "sample_id": "T001",
+        "score": 0.8092777923,
+        "status": "ok",
+        "system_id": "baseline"
+      },
+      "name": "compute_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compute_system_sensitive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compute_seed_used",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compute_env_sensitive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compute_digest_hex64",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compute_status_valid",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "error_sample_no_output",
+      "passed": true
+    },
+    {
+      "actual": "error",
+      "expected": "error",
+      "name": "error_sample_status",
+      "passed": true
+    },
+    {
+      "actual": "T004",
+      "expected": "T004",
+      "name": "error_sample_still_recorded",
+      "passed": true
+    },
+    {
+      "actual": "failure",
+      "expected": "failure",
+      "name": "timeout_sample_status",
+      "passed": true
+    },
+    {
+      "actual": 0.49,
+      "expected": 0.49,
+      "name": "cost_model_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cost_model_nonnegative",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "run_all_samples",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "run_contains_failure_samples",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "run_status_counts_complete",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_detects_drop",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "no_tamper_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "no_tamper_detects_modification",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "common_basis_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "common_basis_not_blocked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "common_basis_blocks_eval_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "common_basis_blocks_env_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "common_basis_blocks_python_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "determinism_identical",
+      "passed": true
+    },
+    {
+      "actual": "fbae62b0d5222c196d7cff6077f8a53192b07fa55b9f40607442ae2c25af7d61",
+      "expected": "fbae62b0d5222c196d7cff6077f8a53192b07fa55b9f40607442ae2c25af7d61",
+      "name": "determinism_sha_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "determinism_sha_hex64",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "byte_hash_detects_tamper",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "near_dup_found",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "near_dup_none",
+      "passed": true
+    },
+    {
+      "actual": {
+        "expected": 0.35,
+        "features": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "sample_id": "T001",
+        "tag": "typical",
+        "trigger": "none"
+      },
+      "expected": {
+        "expected": 0.35,
+        "features": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "sample_id": "T001",
+        "tag": "typical",
+        "trigger": "none"
+      },
+      "name": "roundtrip_sample",
+      "passed": true
+    },
+    {
+      "actual": {
+        "expected": null,
+        "features": [
+          1.0
+        ],
+        "sample_id": "Z",
+        "tag": "",
+        "trigger": "none"
+      },
+      "expected": {
+        "expected": null,
+        "features": [
+          1.0
+        ],
+        "sample_id": "Z",
+        "tag": "",
+        "trigger": "none"
+      },
+      "name": "roundtrip_sample_none_output",
+      "passed": true
+    },
+    {
+      "actual": {
+        "bias": 0.1,
+        "complexity": 1.25,
+        "system_id": "improved",
+        "weights": [
+          0.2,
+          0.3,
+          0.5
+        ]
+      },
+      "expected": {
+        "bias": 0.1,
+        "complexity": 1.25,
+        "system_id": "improved",
+        "weights": [
+          0.2,
+          0.3,
+          0.5
+        ]
+      },
+      "name": "roundtrip_system",
+      "passed": true
+    },
+    {
+      "actual": {
+        "machine": "AMD64",
+        "notes": "self-test environment",
+        "os_name": "Windows-10",
+        "platform": "win32",
+        "python_version": "3.13.12",
+        "seed": 20261115
+      },
+      "expected": {
+        "machine": "AMD64",
+        "notes": "self-test environment",
+        "os_name": "Windows-10",
+        "platform": "win32",
+        "python_version": "3.13.12",
+        "seed": 20261115
+      },
+      "name": "roundtrip_env",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "",
+        "duration_ms": 0.460675,
+        "output_sha256": "491fb536dc10415d8a712936faf4cb736fb480256d819f845718fd700681ba7c",
+        "raw_output": 0.5407222077,
+        "sample_id": "T001",
+        "score": 0.8092777923,
+        "status": "ok",
+        "system_id": "baseline"
+      },
+      "expected": {
+        "detail": "",
+        "duration_ms": 0.460675,
+        "output_sha256": "491fb536dc10415d8a712936faf4cb736fb480256d819f845718fd700681ba7c",
+        "raw_output": 0.5407222077,
+        "sample_id": "T001",
+        "score": 0.8092777923,
+        "status": "ok",
+        "system_id": "baseline"
+      },
+      "name": "roundtrip_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "system_raised_error",
+        "duration_ms": 0.460227,
+        "output_sha256": "ecfb040732896fd4cfe4e36846b2e417e7da7beaa9c480ab95e1976068b393c2",
+        "raw_output": null,
+        "sample_id": "T004",
+        "score": 0.0,
+        "status": "error",
+        "system_id": "baseline"
+      },
+      "expected": {
+        "detail": "system_raised_error",
+        "duration_ms": 0.460227,
+        "output_sha256": "ecfb040732896fd4cfe4e36846b2e417e7da7beaa9c480ab95e1976068b393c2",
+        "raw_output": null,
+        "sample_id": "T004",
+        "score": 0.0,
+        "status": "error",
+        "system_id": "baseline"
+      },
+      "name": "roundtrip_error_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "canonical_sha256": "fbae62b0d5222c196d7cff6077f8a53192b07fa55b9f40607442ae2c25af7d61",
+        "env_fingerprint": "02a79d82dea95c255ca0c168f511dad7b3bdda5fbbf6e047665c001e2e5d2fce",
+        "eval_fingerprint": "f240e8ed440b2ee0b5453375fb7d2876e2bd2a2c4729227da58618275c80cf39",
+        "platform": "win32-test",
+        "python_version": "3.13.12",
+        "records": [
+          {
+            "detail": "",
+            "duration_ms": 0.460675,
+            "output_sha256": "491fb536dc10415d8a712936faf4cb736fb480256d819f845718fd700681ba7c",
+            "raw_output": 0.5407222077,
+            "sample_id": "T001",
+            "score": 0.8092777923,
+            "status": "ok",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "",
+            "duration_ms": 0.519925,
+            "output_sha256": "4b13df647d2f1a71aea372cdb62c958944414ec8ca03ee04111d2c844e5c7222",
+            "raw_output": 0.6980649083,
+            "sample_id": "T002",
+            "score": 0.8980649083,
+            "status": "ok",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "",
+            "duration_ms": 0.470857,
+            "output_sha256": "2363aef54fd9e9a4f6a0c3bc7880dd7af24a3654d587f5e4bec29de0e4432654",
+            "raw_output": 0.6213654367,
+            "sample_id": "T003",
+            "score": 0.6313654367,
+            "status": "ok",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "system_raised_error",
+            "duration_ms": 0.460227,
+            "output_sha256": "ecfb040732896fd4cfe4e36846b2e417e7da7beaa9c480ab95e1976068b393c2",
+            "raw_output": null,
+            "sample_id": "T004",
+            "score": 0.0,
+            "status": "error",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "system_timeout",
+            "duration_ms": 0.362825,
+            "output_sha256": "453cbf356a19154d106e208bbd34ba6ed555dc0eb57c47ddec3218e933abb305",
+            "raw_output": null,
+            "sample_id": "T005",
+            "score": 0.0,
+            "status": "failure",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "score_below_threshold",
+            "duration_ms": 0.548702,
+            "output_sha256": "49f8ff55f79060a927f6bd5238180edff21f043612c84ebc0767704d3110f8a1",
+            "raw_output": 0.6670931216,
+            "sample_id": "T006",
+            "score": 0.3529068784,
+            "status": "low_score",
+            "system_id": "baseline"
+          }
+        ],
+        "status_counts": {
+          "error": 1,
+          "failure": 1,
+          "low_score": 1,
+          "ok": 3
+        },
+        "system_id": "baseline"
+      },
+      "expected": {
+        "canonical_sha256": "fbae62b0d5222c196d7cff6077f8a53192b07fa55b9f40607442ae2c25af7d61",
+        "env_fingerprint": "02a79d82dea95c255ca0c168f511dad7b3bdda5fbbf6e047665c001e2e5d2fce",
+        "eval_fingerprint": "f240e8ed440b2ee0b5453375fb7d2876e2bd2a2c4729227da58618275c80cf39",
+        "platform": "win32-test",
+        "python_version": "3.13.12",
+        "records": [
+          {
+            "detail": "",
+            "duration_ms": 0.460675,
+            "output_sha256": "491fb536dc10415d8a712936faf4cb736fb480256d819f845718fd700681ba7c",
+            "raw_output": 0.5407222077,
+            "sample_id": "T001",
+            "score": 0.8092777923,
+            "status": "ok",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "",
+            "duration_ms": 0.519925,
+            "output_sha256": "4b13df647d2f1a71aea372cdb62c958944414ec8ca03ee04111d2c844e5c7222",
+            "raw_output": 0.6980649083,
+            "sample_id": "T002",
+            "score": 0.8980649083,
+            "status": "ok",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "",
+            "duration_ms": 0.470857,
+            "output_sha256": "2363aef54fd9e9a4f6a0c3bc7880dd7af24a3654d587f5e4bec29de0e4432654",
+            "raw_output": 0.6213654367,
+            "sample_id": "T003",
+            "score": 0.6313654367,
+            "status": "ok",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "system_raised_error",
+            "duration_ms": 0.460227,
+            "output_sha256": "ecfb040732896fd4cfe4e36846b2e417e7da7beaa9c480ab95e1976068b393c2",
+            "raw_output": null,
+            "sample_id": "T004",
+            "score": 0.0,
+            "status": "error",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "system_timeout",
+            "duration_ms": 0.362825,
+            "output_sha256": "453cbf356a19154d106e208bbd34ba6ed555dc0eb57c47ddec3218e933abb305",
+            "raw_output": null,
+            "sample_id": "T005",
+            "score": 0.0,
+            "status": "failure",
+            "system_id": "baseline"
+          },
+          {
+            "detail": "score_below_threshold",
+            "duration_ms": 0.548702,
+            "output_sha256": "49f8ff55f79060a927f6bd5238180edff21f043612c84ebc0767704d3110f8a1",
+            "raw_output": 0.6670931216,
+            "sample_id": "T006",
+            "score": 0.3529068784,
+            "status": "low_score",
+            "system_id": "baseline"
+          }
+        ],
+        "status_counts": {
+          "error": 1,
+          "failure": 1,
+          "low_score": 1,
+          "ok": 3
+        },
+        "system_id": "baseline"
+      },
+      "name": "roundtrip_session",
+      "passed": true
+    },
+    {
+      "actual": {
+        "env_snapshot_ref": "052_run_outputs/environment.json",
+        "env_snapshot_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "eval_set_sha256": "f240e8ed440b2ee0b5453375fb7d2876e2bd2a2c4729227da58618275c80cf39",
+        "finished_at": "2026-01-01T00:00:01+00:00",
+        "machine": "AMD64",
+        "parameters": {
+          "cost_unit_ms": 0.35,
+          "jitter_scale": 0.02,
+          "low_score_threshold": 0.6
+        },
+        "platform": "win32",
+        "python_version": "3.13.12",
+        "seed": 20261115,
+        "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "started_at": "2026-01-01T00:00:00+00:00"
+      },
+      "expected": {
+        "env_snapshot_ref": "052_run_outputs/environment.json",
+        "env_snapshot_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "eval_set_sha256": "f240e8ed440b2ee0b5453375fb7d2876e2bd2a2c4729227da58618275c80cf39",
+        "finished_at": "2026-01-01T00:00:01+00:00",
+        "machine": "AMD64",
+        "parameters": {
+          "cost_unit_ms": 0.35,
+          "jitter_scale": 0.02,
+          "low_score_threshold": 0.6
+        },
+        "platform": "win32",
+        "python_version": "3.13.12",
+        "seed": 20261115,
+        "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "started_at": "2026-01-01T00:00:00+00:00"
+      },
+      "name": "roundtrip_metadata",
+      "passed": true
+    },
+    {
+      "actual": {
+        "blocked": false,
+        "env_match": true,
+        "eval_match": true,
+        "platform_match": true,
+        "python_match": true,
+        "reason": "同评估集同环境，校验通过"
+      },
+      "expected": {
+        "blocked": false,
+        "env_match": true,
+        "eval_match": true,
+        "platform_match": true,
+        "python_match": true,
+        "reason": "同评估集同环境，校验通过"
+      },
+      "name": "roundtrip_verdict",
+      "passed": true
+    },
+    {
+      "actual": 0.02,
+      "expected": 0.02,
+      "name": "effective_params_default",
+      "passed": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "effective_params_config_override",
+      "passed": true
+    },
+    {
+      "actual": 123,
+      "expected": 123,
+      "name": "effective_seed_from_payload",
+      "passed": true
+    },
+    {
+      "actual": 456,
+      "expected": 456,
+      "name": "effective_seed_config_override",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_payload_accepts_good",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_payload_rejects_bad_notice",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_payload_rejects_dup_id",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "render_jsonl_line_count",
+      "passed": true
+    },
+    {
+      "actual": "T001",
+      "expected": "T001",
+      "name": "render_jsonl_parseable",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "render_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "sample_id",
+        "system_id",
+        "raw_output",
+        "score",
+        "duration_ms",
+        "status",
+        "detail",
+        "output_sha256"
+      ],
+      "expected": [
+        "sample_id",
+        "system_id",
+        "raw_output",
+        "score",
+        "duration_ms",
+        "status",
+        "detail",
+        "output_sha256"
+      ],
+      "name": "render_csv_header",
+      "passed": true
+    },
+    {
+      "actual": "4f109dddb865e59bfd48d27458251bb7cdbc080cf3f7d39fff6b5319bf304806",
+      "expected": "4f109dddb865e59bfd48d27458251bb7cdbc080cf3f7d39fff6b5319bf304806",
+      "name": "render_json_content_hash",
+      "passed": true
+    },
+    {
+      "actual": "02a79d82dea95c255ca0c168f511dad7b3bdda5fbbf6e047665c001e2e5d2fce",
+      "expected": "02a79d82dea95c255ca0c168f511dad7b3bdda5fbbf6e047665c001e2e5d2fce",
+      "name": "environment_obj_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_eval_sha",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_both_systems",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_metadata_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "text_report_has_eval_sha",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "dir_payload_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dir_payload_min_two",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_has_index",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "index_file_count",
+      "passed": true
+    },
+    {
+      "actual": "sha256",
+      "expected": "sha256",
+      "name": "index_hash_algorithm",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_sha256_matches_bytes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_paths_present",
+      "passed": true
+    },
+    {
+      "actual": "7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3436303637352c20226f75747075745f736861323536223a202234393166623533366463313034313564386137313239333666616634636237333666623438303235366438313966383435373138666437303036383162613763222c20227261775f6f7574707574223a20302e353430373232323037372c202273616d706c655f6964223a202254303031222c202273636f7265223a20302e383039323737373932332c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3531393932352c20226f75747075745f736861323536223a202234623133646636343764326631613731616561333732636462363263393538393434343134656338636130336565303431313164326338343465356337323232222c20227261775f6f7574707574223a20302e363938303634393038332c202273616d706c655f6964223a202254303032222c202273636f7265223a20302e383938303634393038332c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3437303835372c20226f75747075745f736861323536223a202232333633616566353466643965396134663661306333626337383830646437616632346133363534643538376635653462656332396465306534343332363534222c20227261775f6f7574707574223a20302e363231333635343336372c202273616d706c655f6964223a202254303033222c202273636f7265223a20302e363331333635343336372c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a202273797374656d5f7261697365645f6572726f72222c20226475726174696f6e5f6d73223a20302e3436303232372c20226f75747075745f736861323536223a202265636662303430373332383936666434636665346533363834366232653431376537646137626561613963343830616239356531393736303638623339336332222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303034222c202273636f7265223a20302e302c2022737461747573223a20226572726f72222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a202273797374656d5f74696d656f7574222c20226475726174696f6e5f6d73223a20302e3336323832352c20226f75747075745f736861323536223a202234353363626633353661313931353464313036653230386262643334626136656435353564633065623537633437646465633332313865393333616262333035222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303035222c202273636f7265223a20302e302c2022737461747573223a20226661696c757265222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a202273636f72655f62656c6f775f7468726573686f6c64222c20226475726174696f6e5f6d73223a20302e3534383730322c20226f75747075745f736861323536223a202234396638666635356637393036306139323766366264353233383138306564666632316630343336313263383465626330373637373034643331313066386131222c20227261775f6f7574707574223a20302e363637303933313231362c202273616d706c655f6964223a202254303036222c202273636f7265223a20302e333532393036383738342c2022737461747573223a20226c6f775f73636f7265222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3635333531372c20226f75747075745f736861323536223a202266653231313363646161616463646331626137386264326532666265343832353831316235303732333237383638633835306435623530373361383338613330222c20227261775f6f7574707574223a20302e3538373530333231392c202273616d706c655f6964223a202254303031222c202273636f7265223a20302e3736323439363738312c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3637353633312c20226f75747075745f736861323536223a202232363665613633333936643736393039376236306366303166353062383661643961663337396134383864303065346663336131306634383133373836666436222c20227261775f6f7574707574223a20302e373131373533313538352c202273616d706c655f6964223a202254303032222c202273636f7265223a20302e393131373533313538352c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3635323832392c20226f75747075745f736861323536223a202239333738666335326162373931386632643532396631323933663762663939396339663163386366303939346637613664396461316266653366616461616432222c20227261775f6f7574707574223a20302e363531333630383237392c202273616d706c655f6964223a202254303033222c202273636f7265223a20302e363631333630383237392c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a202273797374656d5f7261697365645f6572726f72222c20226475726174696f6e5f6d73223a20302e353234312c20226f75747075745f736861323536223a202261636666363463613137313263396534646237303534363935623137326235363163663233393437356366613165653261353538653536363636343962313264222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303034222c202273636f7265223a20302e302c2022737461747573223a20226572726f72222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a202273797374656d5f74696d656f7574222c20226475726174696f6e5f6d73223a20302e3637303931352c20226f75747075745f736861323536223a202230623163666137366265356439393865306564656332633438633364353534376135613831346635323464356233386432396162633162396333393938623662222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303035222c202273636f7265223a20302e302c2022737461747573223a20226661696c757265222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a202273636f72655f62656c6f775f7468726573686f6c64222c20226475726174696f6e5f6d73223a20302e3630373935352c20226f75747075745f736861323536223a202232613931343234653030646561626338643131386639343930316235386264313061613565326263626661363735616335643135383730353237333333316432222c20227261775f6f7574707574223a20302e3638383832303431332c202273616d706c655f6964223a202254303036222c202273636f7265223a20302e3333313137393538372c2022737461747573223a20226c6f775f73636f7265222c202273797374656d5f6964223a2022696d70726f766564227d0a",
+      "expected": "7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3436303637352c20226f75747075745f736861323536223a202234393166623533366463313034313564386137313239333666616634636237333666623438303235366438313966383435373138666437303036383162613763222c20227261775f6f7574707574223a20302e353430373232323037372c202273616d706c655f6964223a202254303031222c202273636f7265223a20302e383039323737373932332c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3531393932352c20226f75747075745f736861323536223a202234623133646636343764326631613731616561333732636462363263393538393434343134656338636130336565303431313164326338343465356337323232222c20227261775f6f7574707574223a20302e363938303634393038332c202273616d706c655f6964223a202254303032222c202273636f7265223a20302e383938303634393038332c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3437303835372c20226f75747075745f736861323536223a202232333633616566353466643965396134663661306333626337383830646437616632346133363534643538376635653462656332396465306534343332363534222c20227261775f6f7574707574223a20302e363231333635343336372c202273616d706c655f6964223a202254303033222c202273636f7265223a20302e363331333635343336372c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a202273797374656d5f7261697365645f6572726f72222c20226475726174696f6e5f6d73223a20302e3436303232372c20226f75747075745f736861323536223a202265636662303430373332383936666434636665346533363834366232653431376537646137626561613963343830616239356531393736303638623339336332222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303034222c202273636f7265223a20302e302c2022737461747573223a20226572726f72222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a202273797374656d5f74696d656f7574222c20226475726174696f6e5f6d73223a20302e3336323832352c20226f75747075745f736861323536223a202234353363626633353661313931353464313036653230386262643334626136656435353564633065623537633437646465633332313865393333616262333035222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303035222c202273636f7265223a20302e302c2022737461747573223a20226661696c757265222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a202273636f72655f62656c6f775f7468726573686f6c64222c20226475726174696f6e5f6d73223a20302e3534383730322c20226f75747075745f736861323536223a202234396638666635356637393036306139323766366264353233383138306564666632316630343336313263383465626330373637373034643331313066386131222c20227261775f6f7574707574223a20302e363637303933313231362c202273616d706c655f6964223a202254303036222c202273636f7265223a20302e333532393036383738342c2022737461747573223a20226c6f775f73636f7265222c202273797374656d5f6964223a2022626173656c696e65227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3635333531372c20226f75747075745f736861323536223a202266653231313363646161616463646331626137386264326532666265343832353831316235303732333237383638633835306435623530373361383338613330222c20227261775f6f7574707574223a20302e3538373530333231392c202273616d706c655f6964223a202254303031222c202273636f7265223a20302e3736323439363738312c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3637353633312c20226f75747075745f736861323536223a202232363665613633333936643736393039376236306366303166353062383661643961663337396134383864303065346663336131306634383133373836666436222c20227261775f6f7574707574223a20302e373131373533313538352c202273616d706c655f6964223a202254303032222c202273636f7265223a20302e393131373533313538352c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a2022222c20226475726174696f6e5f6d73223a20302e3635323832392c20226f75747075745f736861323536223a202239333738666335326162373931386632643532396631323933663762663939396339663163386366303939346637613664396461316266653366616461616432222c20227261775f6f7574707574223a20302e363531333630383237392c202273616d706c655f6964223a202254303033222c202273636f7265223a20302e363631333630383237392c2022737461747573223a20226f6b222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a202273797374656d5f7261697365645f6572726f72222c20226475726174696f6e5f6d73223a20302e353234312c20226f75747075745f736861323536223a202261636666363463613137313263396534646237303534363935623137326235363163663233393437356366613165653261353538653536363636343962313264222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303034222c202273636f7265223a20302e302c2022737461747573223a20226572726f72222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a202273797374656d5f74696d656f7574222c20226475726174696f6e5f6d73223a20302e3637303931352c20226f75747075745f736861323536223a202230623163666137366265356439393865306564656332633438633364353534376135613831346635323464356233386432396162633162396333393938623662222c20227261775f6f7574707574223a206e756c6c2c202273616d706c655f6964223a202254303035222c202273636f7265223a20302e302c2022737461747573223a20226661696c757265222c202273797374656d5f6964223a2022696d70726f766564227d0a7b2264657461696c223a202273636f72655f62656c6f775f7468726573686f6c64222c20226475726174696f6e5f6d73223a20302e3630373935352c20226f75747075745f736861323536223a202232613931343234653030646561626338643131386639343930316235386264313061613565326263626661363735616335643135383730353237333333316432222c20227261775f6f7574707574223a20302e3638383832303431332c202273616d706c655f6964223a202254303036222c202273636f7265223a20302e3333313137393538372c2022737461747573223a20226c6f775f73636f7265222c202273797374656d5f6964223a2022696d70726f766564227d0a",
+      "name": "index_jsonl_bytes_match",
+      "passed": true
+    },
+    {
+      "actual": "73616d706c655f69642c73797374656d5f69642c7261775f6f75747075742c73636f72652c6475726174696f6e5f6d732c7374617475732c64657461696c2c6f75747075745f7368613235360a543030312c626173656c696e652c302e353430373232323037372c302e383039323737373932332c302e3436303637352c6f6b2c2c343931666235333664633130343135643861373132393336666166346362373336666234383032353664383139663834353731386664373030363831626137630a543030322c626173656c696e652c302e363938303634393038332c302e383938303634393038332c302e3531393932352c6f6b2c2c346231336466363437643266316137316165613337326364623632633935383934343431346563386361303365653034313131643263383434653563373232320a543030332c626173656c696e652c302e363231333635343336372c302e363331333635343336372c302e3437303835372c6f6b2c2c323336336165663534666439653961346636613063336263373838306464376166323461333635346435383766356534626563323964653065343433323635340a543030342c626173656c696e652c2c302e302c302e3436303232372c6572726f722c73797374656d5f7261697365645f6572726f722c656366623034303733323839366664346366653465333638343662326534313765376461376265616139633438306162393565313937363036386233393363320a543030352c626173656c696e652c2c302e302c302e3336323832352c6661696c7572652c73797374656d5f74696d656f75742c343533636266333536613139313534643130366532303862626433346261366564353535646330656235376334376464656333323138653933336162623330350a543030362c626173656c696e652c302e363637303933313231362c302e333532393036383738342c302e3534383730322c6c6f775f73636f72652c73636f72655f62656c6f775f7468726573686f6c642c343966386666353566373930363061393237663662643532333831383065646666323166303433363132633834656263303736373730346433313130663861310a543030312c696d70726f7665642c302e3538373530333231392c302e3736323439363738312c302e3635333531372c6f6b2c2c666532313133636461616164636463316261373862643265326662653438323538313162353037323332373836386338353064356235303733613833386133300a543030322c696d70726f7665642c302e373131373533313538352c302e393131373533313538352c302e3637353633312c6f6b2c2c323636656136333339366437363930393762363063663031663530623836616439616633373961343838643030653466633361313066343831333738366664360a543030332c696d70726f7665642c302e363531333630383237392c302e363631333630383237392c302e3635323832392c6f6b2c2c393337386663353261623739313866326435323966313239336637626639393963396631633863663039393466376136643964613162666533666164616164320a543030342c696d70726f7665642c2c302e302c302e353234312c6572726f722c73797374656d5f7261697365645f6572726f722c616366663634636131373132633965346462373035343639356231373262353631636632333934373563666131656532613535386535363636363439623132640a543030352c696d70726f7665642c2c302e302c302e3637303931352c6661696c7572652c73797374656d5f74696d656f75742c306231636661373662653564393938653065646563326334386333643535343761356138313466353234643562333864323961626331623963333939386236620a543030362c696d70726f7665642c302e3638383832303431332c302e3333313137393538372c302e3630373935352c6c6f775f73636f72652c73636f72655f62656c6f775f7468726573686f6c642c326139313432346530306465616263386431313866393439303162353862643130616135653262636266613637356163356431353837303532373333333164320a",
+      "expected": "73616d706c655f69642c73797374656d5f69642c7261775f6f75747075742c73636f72652c6475726174696f6e5f6d732c7374617475732c64657461696c2c6f75747075745f7368613235360a543030312c626173656c696e652c302e353430373232323037372c302e383039323737373932332c302e3436303637352c6f6b2c2c343931666235333664633130343135643861373132393336666166346362373336666234383032353664383139663834353731386664373030363831626137630a543030322c626173656c696e652c302e363938303634393038332c302e383938303634393038332c302e3531393932352c6f6b2c2c346231336466363437643266316137316165613337326364623632633935383934343431346563386361303365653034313131643263383434653563373232320a543030332c626173656c696e652c302e363231333635343336372c302e363331333635343336372c302e3437303835372c6f6b2c2c323336336165663534666439653961346636613063336263373838306464376166323461333635346435383766356534626563323964653065343433323635340a543030342c626173656c696e652c2c302e302c302e3436303232372c6572726f722c73797374656d5f7261697365645f6572726f722c656366623034303733323839366664346366653465333638343662326534313765376461376265616139633438306162393565313937363036386233393363320a543030352c626173656c696e652c2c302e302c302e3336323832352c6661696c7572652c73797374656d5f74696d656f75742c343533636266333536613139313534643130366532303862626433346261366564353535646330656235376334376464656333323138653933336162623330350a543030362c626173656c696e652c302e363637303933313231362c302e333532393036383738342c302e3534383730322c6c6f775f73636f72652c73636f72655f62656c6f775f7468726573686f6c642c343966386666353566373930363061393237663662643532333831383065646666323166303433363132633834656263303736373730346433313130663861310a543030312c696d70726f7665642c302e3538373530333231392c302e3736323439363738312c302e3635333531372c6f6b2c2c666532313133636461616164636463316261373862643265326662653438323538313162353037323332373836386338353064356235303733613833386133300a543030322c696d70726f7665642c302e373131373533313538352c302e393131373533313538352c302e3637353633312c6f6b2c2c323636656136333339366437363930393762363063663031663530623836616439616633373961343838643030653466633361313066343831333738366664360a543030332c696d70726f7665642c302e363531333630383237392c302e363631333630383237392c302e3635323832392c6f6b2c2c393337386663353261623739313866326435323966313239336637626639393963396631633863663039393466376136643964613162666533666164616164320a543030342c696d70726f7665642c2c302e302c302e353234312c6572726f722c73797374656d5f7261697365645f6572726f722c616366663634636131373132633965346462373035343639356231373262353631636632333934373563666131656532613535386535363636363439623132640a543030352c696d70726f7665642c2c302e302c302e3637303931352c6661696c7572652c73797374656d5f74696d656f75742c306231636661373662653564393938653065646563326334386333643535343761356138313466353234643562333864323961626331623963333939386236620a543030362c696d70726f7665642c302e3638383832303431332c302e3333313137393538372c302e3630373935352c6c6f775f73636f72652c73636f72655f62656c6f775f7468726573686f6c642c326139313432346530306465616263386431313866393439303162353862643130616135653262636266613637356163356431353837303532373333333164320a",
+      "name": "index_csv_bytes_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "source_sha_hex64",
+      "passed": true
+    }
+  ],
+  "passed": 116,
+  "total": 116
+}

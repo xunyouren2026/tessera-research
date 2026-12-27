@@ -1,0 +1,281 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "thresholds": {
+    "min_quote_chars": 6,
+    "high_gap": 2,
+    "require_rewrite": false,
+    "min_rewrite_chars": 4,
+    "duplicate_claim_jaccard": 0.92
+  },
+  "evidence": [
+    {
+      "evidence_id": "SE1",
+      "source_step": 76,
+      "locator": "table:syn-76-01/row:02",
+      "kind": "descriptive",
+      "max_strength": 3,
+      "description": "合成描述记录一"
+    },
+    {
+      "evidence_id": "SE2",
+      "source_step": 76,
+      "locator": "table:syn-76-01/row:05",
+      "kind": "association",
+      "max_strength": 3,
+      "description": "合成关联记录一"
+    },
+    {
+      "evidence_id": "SE3",
+      "source_step": 76,
+      "locator": "table:syn-76-02/row:01",
+      "kind": "comparison",
+      "max_strength": 2,
+      "description": "合成比较记录一"
+    },
+    {
+      "evidence_id": "SE4",
+      "source_step": 76,
+      "locator": "table:syn-76-02/row:03",
+      "kind": "comparison",
+      "max_strength": 2,
+      "description": "合成比较记录二"
+    },
+    {
+      "evidence_id": "SE5",
+      "source_step": 77,
+      "locator": "table:syn-77-01/row:02",
+      "kind": "annotation",
+      "max_strength": 2,
+      "description": "合成标注记录一"
+    },
+    {
+      "evidence_id": "SE6",
+      "source_step": 77,
+      "locator": "table:syn-77-01/row:04",
+      "kind": "causal_probe",
+      "max_strength": 4,
+      "description": "合成机制记录一"
+    },
+    {
+      "evidence_id": "SE7",
+      "source_step": 77,
+      "locator": "section:syn-77-02",
+      "kind": "robustness",
+      "max_strength": 3,
+      "description": "合成稳健性记录一"
+    },
+    {
+      "evidence_id": "SE8",
+      "source_step": 77,
+      "locator": "table:syn-77-03/row:01",
+      "kind": "sensitivity",
+      "max_strength": 1,
+      "description": "合成敏感性记录一"
+    },
+    {
+      "evidence_id": "SE9",
+      "source_step": 76,
+      "locator": "section:syn-76-04",
+      "kind": "descriptive",
+      "max_strength": 0,
+      "description": "合成记录一，故意不被引用"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "SC01",
+      "text": "合成表述一：合成分组的取值分布可用以描述合成记录。",
+      "location": {
+        "section": "结果",
+        "paragraph": 1,
+        "quote": "合成分组的取值分布",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE1"
+      ],
+      "asserted_strength": 1,
+      "limitation_ids": [],
+      "rewrite": "",
+      "disposition": "open",
+      "source_step": 76
+    },
+    {
+      "claim_id": "SC02",
+      "text": "合成表述二：合成分组与合成标记之间存在关联。",
+      "location": {
+        "section": "结果",
+        "paragraph": 2,
+        "quote": "合成分组与合成标记存在关联",
+        "char_start": 120,
+        "char_end": 133
+      },
+      "evidence_ids": [
+        "SE2"
+      ],
+      "asserted_strength": 2,
+      "limitation_ids": [],
+      "rewrite": "",
+      "disposition": "open",
+      "source_step": 76
+    },
+    {
+      "claim_id": "SC03",
+      "text": "合成表述三：合成干预导致合成结局发生变化。",
+      "location": {
+        "section": "讨论",
+        "paragraph": 1,
+        "quote": "合成干预导致合成结局变化",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE3"
+      ],
+      "asserted_strength": 4,
+      "limitation_ids": [
+        "SL7"
+      ],
+      "rewrite": "合成干预与合成结局存在关联，尚不能据此判断方向。",
+      "disposition": "open",
+      "source_step": 76
+    },
+    {
+      "claim_id": "SC04",
+      "text": "合成表述四：合成分组在合成指标上优于合成对照。",
+      "location": {
+        "section": "讨论",
+        "paragraph": 2,
+        "quote": "合成分组优于合成对照",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE4"
+      ],
+      "asserted_strength": 3,
+      "limitation_ids": [],
+      "rewrite": "合成分组与合成指标之间存在关联。",
+      "disposition": "open",
+      "source_step": 76
+    },
+    {
+      "claim_id": "SC05",
+      "text": "合成表述五：合成结论可推广到全部合成场景。",
+      "location": {
+        "section": "讨论",
+        "paragraph": 3,
+        "quote": "可推广到全部合成场景",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [],
+      "asserted_strength": 2,
+      "limitation_ids": [
+        "SL3"
+      ],
+      "rewrite": "合成结论目前只在合成子集内成立，未做外推验证。",
+      "disposition": "open",
+      "source_step": 77
+    },
+    {
+      "claim_id": "SC06",
+      "text": "合成表述六：合成效应由合成通路介导。",
+      "location": {
+        "section": "讨论",
+        "paragraph": 4,
+        "quote": "合成效应由合成通路介导",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE404"
+      ],
+      "asserted_strength": 3,
+      "limitation_ids": [
+        "SL1"
+      ],
+      "rewrite": "合成效应与合成通路标记同时出现，机制未验证。",
+      "disposition": "open",
+      "source_step": 77
+    },
+    {
+      "claim_id": "SC07",
+      "text": "合成表述七：合成评分与合成等级之间存在关联。",
+      "location": {
+        "section": "结果",
+        "paragraph": 3,
+        "quote": "合成评分与合成等级相关",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE5"
+      ],
+      "asserted_strength": 2,
+      "limitation_ids": [],
+      "rewrite": "",
+      "disposition": "open",
+      "source_step": 77
+    },
+    {
+      "claim_id": "SC08",
+      "text": "合成表述八：合成流程在合成条件下复现同一结果。",
+      "location": {
+        "section": "方法",
+        "paragraph": 2,
+        "quote": "在合成条件下复现同一结果",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE6"
+      ],
+      "asserted_strength": 4,
+      "limitation_ids": [],
+      "rewrite": "",
+      "disposition": "open",
+      "source_step": 77
+    },
+    {
+      "claim_id": "SC09",
+      "text": "合成表述九：合成分组间的合成差异在合成子集内保持一致。",
+      "location": {
+        "section": "结果",
+        "paragraph": 4,
+        "quote": "合成分组间的合成差异保持一致",
+        "char_start": 340,
+        "char_end": 354
+      },
+      "evidence_ids": [
+        "SE7"
+      ],
+      "asserted_strength": 3,
+      "limitation_ids": [],
+      "rewrite": "",
+      "disposition": "open",
+      "source_step": 77
+    },
+    {
+      "claim_id": "SC10",
+      "text": "合成表述十：所有合成子集都呈现同一合成趋势。",
+      "location": {
+        "section": "结论",
+        "paragraph": 1,
+        "quote": "所有合成子集都呈现同一合成趋势",
+        "char_start": null,
+        "char_end": null
+      },
+      "evidence_ids": [
+        "SE8"
+      ],
+      "asserted_strength": 2,
+      "limitation_ids": [],
+      "rewrite": "部分合成子集呈现同一合成趋势，其余子集未复现。",
+      "disposition": "open",
+      "source_step": 77
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "diff_block_binding": {
+    "diff_block_bound": 2,
+    "diff_block_coverage": 1.0,
+    "diff_block_total": 2
+  },
+  "field_change_binding": {
+    "field_change_bound": 2,
+    "field_change_coverage": 1.0,
+    "field_change_total": 2
+  },
+  "field_changes": [
+    {
+      "case_id": "EC-042-01",
+      "field": "chirality_pair",
+      "new": "rac",
+      "old": "",
+      "rule_id": "R-FILL-CHIRAL"
+    },
+    {
+      "case_id": "EC-042-02",
+      "field": "lap_shear_kpa",
+      "new": 124.3,
+      "old": "",
+      "rule_id": "R-FILL-LAPSHEAR"
+    }
+  ],
+  "rule_to_case": {
+    "R-FILL-CHIRAL": "EC-042-01",
+    "R-FILL-LAPSHEAR": "EC-042-02"
+  },
+  "validation": {
+    "bound_revisions": 2,
+    "case_bound": 2,
+    "case_coverage": 1.0,
+    "case_total": 2,
+    "problems": [],
+    "revision_coverage": 1.0,
+    "total_revisions": 2,
+    "valid": true
+  }
+}

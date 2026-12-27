@@ -1,0 +1,52 @@
+{
+  "boundary_config": {
+    "allowed_labels": [
+      "relevant",
+      "partial",
+      "irrelevant",
+      "undecidable"
+    ],
+    "boundary_labels": [
+      "partial",
+      "undecidable"
+    ],
+    "confidence_margin_threshold": 0.15
+  },
+  "categories": [
+    "annotation_error",
+    "system_defect",
+    "boundary_case"
+  ],
+  "predicates": [
+    "invalid_output_on_either_side",
+    "gold_label_conflict",
+    "both_valid_and_differ"
+  ],
+  "priority_semantics": "数值越小优先级越高；取首个命中规则",
+  "rules": [
+    {
+      "category": "system_defect",
+      "description": "任一侧状态失败、输出为空或标签越界，判为系统缺陷",
+      "enabled": true,
+      "predicate": "invalid_output_on_either_side",
+      "priority": 10,
+      "rule_id": "R1"
+    },
+    {
+      "category": "annotation_error",
+      "description": "金标准已知且两方均有效时恰有一方命中，判为标注错",
+      "enabled": true,
+      "predicate": "gold_label_conflict",
+      "priority": 20,
+      "rule_id": "R2"
+    },
+    {
+      "category": "boundary_case",
+      "description": "两方均有效但不一致，含边界标签或小置信度间隔，判为边界案例",
+      "enabled": true,
+      "predicate": "both_valid_and_differ",
+      "priority": 30,
+      "rule_id": "R3"
+    }
+  ]
+}

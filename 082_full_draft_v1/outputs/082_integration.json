@@ -1,0 +1,570 @@
+{
+  "acceptance_criteria": "术语表一致；图表编号连续；引用键全部解析",
+  "citations": {
+    "dangling": [],
+    "declared_unresolved": [],
+    "duplicate_refs": [],
+    "malformed_doi": [],
+    "numbers": {
+      "a2020": 1,
+      "b2021": 2
+    },
+    "order": [
+      "a2020",
+      "b2021"
+    ],
+    "reference_order": [
+      "a2020",
+      "b2021"
+    ],
+    "unresolved": []
+  },
+  "data_origins": [
+    {
+      "name": "082_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/082_input.json",
+      "rows": 1,
+      "sha256": "105c12a252c7b383ab42bcf11cb97126498a41827ede1c303e2506797c29513d"
+    },
+    {
+      "name": "upstream_067",
+      "origin": "UPSTREAM_STEP_067",
+      "path": "067_results_chapter/outputs/067_results_chapter.md",
+      "rows": 1,
+      "sha256": "bd4a002ced97d70626003f2069aafa0d30ff92a7f9d0cae6fabe3b358d618bd0"
+    },
+    {
+      "name": "upstream_076",
+      "origin": "UPSTREAM_STEP_076",
+      "path": "076_discussion_chapter/outputs/076_discussion.md",
+      "rows": 1,
+      "sha256": "6077c70feee52f375e0becccd939a274966434faaa685d184b3015228572b9a0"
+    },
+    {
+      "name": "upstream_077",
+      "origin": "UPSTREAM_STEP_077",
+      "path": "077_limitations_section/outputs/077_limitations.md",
+      "rows": 1,
+      "sha256": "1a4b8b21f6bc168e21495d1d13611e6a52c3da59d2fbc3881b3dd2272360e6f4"
+    },
+    {
+      "name": "upstream_081",
+      "origin": "UPSTREAM_STEP_081",
+      "path": "081_target_venue_selection/outputs/081_venue.md",
+      "rows": 1,
+      "sha256": "fcb3cd5b9df11ab95b2d43365e691f5027b61638f060e0856f2817410d2aaa62"
+    }
+  ],
+  "figure_numbering": {
+    "declared": [
+      1,
+      2
+    ],
+    "duplicates": [],
+    "gaps": [],
+    "id_number_mismatch": [],
+    "kind": "figure",
+    "mapping": {
+      "1": 1,
+      "2": 2
+    },
+    "ok": true,
+    "order_differs": false,
+    "prefix": "Figure",
+    "skipped": [],
+    "text_order": [
+      1,
+      2
+    ],
+    "unreferenced": [],
+    "unresolved": []
+  },
+  "figures": [
+    {
+      "caption": "流程结构示意（合成）",
+      "declared_number": 1,
+      "id": "Fig1",
+      "section_id": "methods"
+    },
+    {
+      "caption": "口径对齐曲线（合成）",
+      "declared_number": 2,
+      "id": "Fig2",
+      "section_id": "results"
+    }
+  ],
+  "fingerprint": "2c9572cd44121637317b6d8534bf54d7f9c76378dbe80ca1f06030c131cfaa6d",
+  "fingerprint_payload": {
+    "citation_numbers": {
+      "a2020": 1,
+      "b2021": 2
+    },
+    "figure_mapping": {
+      "1": 1,
+      "2": 2
+    },
+    "issue_triples": [
+      [
+        "warning",
+        "upstream_term_drift",
+        "venue_template"
+      ]
+    ],
+    "sections": [
+      {
+        "body_sha256": "72b134d6a678d1ba5b07dda173208f329915e1d1295fb4d32a7c716676c2e51f",
+        "id": "abstract",
+        "title": "摘要"
+      },
+      {
+        "body_sha256": "a611a8997a65d10f33950d1fda6aacb342bfe2c170bfc380ab541c34239c7a5a",
+        "id": "intro",
+        "title": "引言"
+      },
+      {
+        "body_sha256": "1992fe01ac946c3d514250b6b64a0825585ee3b7e7631fb22dcbd35e2f40683b",
+        "id": "methods",
+        "title": "方法"
+      },
+      {
+        "body_sha256": "ee13e4da9235f86beb76067579081f3383d08688970bcb3c31021449dec5cc37",
+        "id": "results",
+        "title": "结果"
+      },
+      {
+        "body_sha256": "32d2059a67fc25ac635cb8e451f1cc1db693c3c512871f28d3bfa89fb8fadbd7",
+        "id": "discussion",
+        "title": "讨论"
+      },
+      {
+        "body_sha256": "cde5737aed427287b4ac670888a79490bfc37ebd70fdf89e072fa3a6d97e67a9",
+        "id": "limitations",
+        "title": "局限"
+      }
+    ],
+    "table_mapping": {
+      "1": 1,
+      "2": 2
+    },
+    "variant_map": {
+      "DL": "深度学习",
+      "baseline model": "基线模型",
+      "医学图像分割": "医学影像分割",
+      "影像分割": "医学影像分割",
+      "深度学习 (DL)": "深度学习"
+    }
+  },
+  "generated_at": "2026-12-27T04:27:28+00:00",
+  "issues": [
+    {
+      "code": "upstream_term_drift",
+      "detail": "上游文本仍出现变体写法：DL",
+      "evidence": "082_verification.json",
+      "severity": "warning",
+      "subject": "venue_template"
+    }
+  ],
+  "manuscript": {
+    "language": "zh",
+    "title": "合成自检稿：分割流程全文整合",
+    "version": "v1"
+  },
+  "near_variants": [],
+  "references": [
+    {
+      "authors": "",
+      "doi": "10.1000/seg2020",
+      "key": "a2020",
+      "title": "影像分割综述（合成）",
+      "year": 2020
+    },
+    {
+      "authors": "",
+      "doi": "10.1000/eval2021",
+      "key": "b2021",
+      "title": "分割评测口径（合成）",
+      "year": 2021
+    }
+  ],
+  "replacements": {
+    "医学影像分割": 2,
+    "基线模型": 1,
+    "深度学习": 2
+  },
+  "residuals": {},
+  "sections": [
+    {
+      "body": "本稿整合一条分割流程（合成自检材料）。显著性水平取 α，阈值参数取 θ，两者均在方法章节定义。",
+      "id": "abstract",
+      "order": 1,
+      "source": "input",
+      "title": "摘要"
+    },
+    {
+      "body": "本文统一使用规范表述，早期稿件写作医学影像分割。相关工作见 [1]，对照设置见 Figure 1。",
+      "id": "intro",
+      "order": 2,
+      "source": "input",
+      "title": "引言"
+    },
+    {
+      "body": "整体流程使用 深度学习 框架，输入特征记作 x_i。结构见 Figure 1，超参数见 Table 1，对照采用 基线模型。",
+      "id": "methods",
+      "order": 3,
+      "source": "input",
+      "title": "方法"
+    },
+    {
+      "body": "定量明细见 Table 2，曲线见 Figure 2，口径与 [2] 对齐。",
+      "id": "results",
+      "order": 4,
+      "source": "input",
+      "title": "结果"
+    },
+    {
+      "body": "深度学习 流程的取舍与 [1] 一致，θ 的取值影响稳定性。",
+      "id": "discussion",
+      "order": 5,
+      "source": "input",
+      "title": "讨论"
+    },
+    {
+      "body": "本稿只整合结构，未覆盖外部验证；早期稿件也写作医学影像分割。相关限制见 [2]。",
+      "id": "limitations",
+      "order": 6,
+      "source": "input",
+      "title": "局限"
+    }
+  ],
+  "slug": "full_draft_v1",
+  "source_notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "source_sections": [
+    {
+      "body": "本稿整合一条分割流程（合成自检材料）。显著性水平取 α，阈值参数取 θ，两者均在方法章节定义。",
+      "id": "abstract",
+      "order": 1,
+      "source": "input",
+      "title": "摘要"
+    },
+    {
+      "body": "本文统一使用规范表述，早期稿件写作医学图像分割。相关工作见 a2020，对照设置见 Fig1。",
+      "id": "intro",
+      "order": 2,
+      "source": "input",
+      "title": "引言"
+    },
+    {
+      "body": "整体流程使用 DL 框架，输入特征记作 x_i。结构见 Fig1，超参数见 Tab1，对照采用 baseline model。",
+      "id": "methods",
+      "order": 3,
+      "source": "input",
+      "title": "方法"
+    },
+    {
+      "body": "定量明细见 Tab2，曲线见 Fig2，口径与 b2021 对齐。",
+      "id": "results",
+      "order": 4,
+      "source": "input",
+      "title": "结果"
+    },
+    {
+      "body": "深度学习 (DL) 流程的取舍与 a2020 一致，θ 的取值影响稳定性。",
+      "id": "discussion",
+      "order": 5,
+      "source": "input",
+      "title": "讨论"
+    },
+    {
+      "body": "本稿只整合结构，未覆盖外部验证；早期稿件也写作影像分割。相关限制见 b2021。",
+      "id": "limitations",
+      "order": 6,
+      "source": "input",
+      "title": "局限"
+    }
+  ],
+  "stats": {
+    "body_chars": 266,
+    "citation_count": 2,
+    "citation_rewrite_total": 4,
+    "citation_unresolved_total": 0,
+    "error_total": 0,
+    "figure_count": 2,
+    "figure_numbering_ok": true,
+    "figure_rewrite_total": 3,
+    "figure_unresolved_total": 0,
+    "info_total": 0,
+    "issue_total": 1,
+    "near_variant_total": 0,
+    "reference_count": 2,
+    "replacement_total": 5,
+    "residual_variant_total": 0,
+    "section_count": 6,
+    "symbol_count": 3,
+    "symbol_undefined_total": 0,
+    "table_count": 2,
+    "table_numbering_ok": true,
+    "table_rewrite_total": 2,
+    "table_unresolved_total": 0,
+    "term_count": 3,
+    "variant_count": 5,
+    "warning_total": 1
+  },
+  "step": "082",
+  "symbol_usage": [
+    {
+      "defined": true,
+      "meaning": "显著性水平",
+      "occurrences": 1,
+      "per_section": {
+        "abstract": 1
+      },
+      "scope": "全局",
+      "symbol": "α",
+      "unit": "无量纲",
+      "used": true
+    },
+    {
+      "defined": true,
+      "meaning": "阈值参数",
+      "occurrences": 2,
+      "per_section": {
+        "abstract": 1,
+        "discussion": 1
+      },
+      "scope": "methods",
+      "symbol": "θ",
+      "unit": "无量纲",
+      "used": true
+    },
+    {
+      "defined": true,
+      "meaning": "第 i 个样本特征",
+      "occurrences": 1,
+      "per_section": {
+        "methods": 1
+      },
+      "scope": "methods",
+      "symbol": "x_i",
+      "unit": "无量纲",
+      "used": true
+    }
+  ],
+  "symbols": [
+    {
+      "meaning": "显著性水平",
+      "scope": "全局",
+      "symbol": "α",
+      "unit": "无量纲"
+    },
+    {
+      "meaning": "阈值参数",
+      "scope": "methods",
+      "symbol": "θ",
+      "unit": "无量纲"
+    },
+    {
+      "meaning": "第 i 个样本特征",
+      "scope": "methods",
+      "symbol": "x_i",
+      "unit": "无量纲"
+    }
+  ],
+  "table_numbering": {
+    "declared": [
+      1,
+      2
+    ],
+    "duplicates": [],
+    "gaps": [],
+    "id_number_mismatch": [],
+    "kind": "table",
+    "mapping": {
+      "1": 1,
+      "2": 2
+    },
+    "ok": true,
+    "order_differs": false,
+    "prefix": "Table",
+    "skipped": [],
+    "text_order": [
+      1,
+      2
+    ],
+    "unreferenced": [],
+    "unresolved": []
+  },
+  "tables": [
+    {
+      "caption": "超参数清单（合成）",
+      "declared_number": 1,
+      "headers": [
+        "参数",
+        "取值"
+      ],
+      "id": "Tab1",
+      "rows": [
+        [
+          "θ",
+          "由输入给定"
+        ],
+        [
+          "轮数",
+          "由输入给定"
+        ]
+      ],
+      "section_id": "methods"
+    },
+    {
+      "caption": "结果口径（合成）",
+      "declared_number": 2,
+      "headers": [
+        "指标",
+        "来源"
+      ],
+      "id": "Tab2",
+      "rows": [
+        [
+          "分割一致性",
+          "b2021 口径"
+        ]
+      ],
+      "section_id": "results"
+    }
+  ],
+  "terms": [
+    {
+      "canonical": "深度学习",
+      "definition": "多层表示学习方法的统称",
+      "scope": [
+        "methods",
+        "discussion"
+      ],
+      "variants": [
+        "DL",
+        "深度学习 (DL)"
+      ]
+    },
+    {
+      "canonical": "医学影像分割",
+      "definition": "对医学影像逐像素归类",
+      "scope": [
+        "intro",
+        "limitations"
+      ],
+      "variants": [
+        "医学图像分割",
+        "影像分割"
+      ]
+    },
+    {
+      "canonical": "基线模型",
+      "definition": "对照用的参照方法",
+      "scope": [
+        "methods"
+      ],
+      "variants": [
+        "baseline model"
+      ]
+    }
+  ],
+  "upstream": {
+    "available": true,
+    "documents": {
+      "discussion_chapter": "# 步骤 076 · discussion_chapter · 讨论章节稿\n\n> 本稿由程序依据结构化假设、证据、发现、文献关系与机制记录渲染；所有陈述性内容均来自输入，程序只做分类、加权、拓扑与标注审计。\n\n| 字段 | 值 |\n|---|---|\n| 职责 | 写讨论：发现、与文献关系、机制、假设对应 |\n| 输入 | 069-075 |\n| 输出 | 讨论章节稿 |\n| 主产物 | 076_discussion.md |\n| 验收标准 | 发现回指假设；文献关系显式；机制标注为推测 |\n| 数据来源 | SYNTHETIC_SELFTEST |\n\n\n## 1. 论证结构与口径\n\n| 统计项 | 取值 |\n|---|---|\n| 假设条数 | 4 |\n| 发现条数 | 6 |\n| 证据条数 | 9 |\n| 文献关系条数 | 6 |\n| 机制条数 | 3 |\n| 回指完整条数 | 6 |\n| 关系分类完整条数 | 6 |\n| 机制覆盖发现数 | 3 |\n| 区间完整发现数 | 5 |\n| 论证完整率 | 1.000 |\n| 证据使用率 | 0.889 |\n| 阻断级缺陷 | 0 |\n| 提醒级缺陷 | 5 |\n\n\n口径说明：\n\n- 每条发现必须回指一个已登记的假设，并引用已登记的证据编号；任一条缺失即记为阻断级缺陷，整步判定不合格。\n- 每条发现必须且只能有一条文献关系，分类限定为三分类；标为一致或矛盾时必须给出引文键。\n- 机制性解释一律标注为推测，文本中必须有推测语气词，且不得出现断言词。\n- 假设层面的判定按发现方向与证据强度加权（强 3 / 中 2 / 弱 1），达到配置阈值才落到对应类别；程序只做聚合，不替研究者下判断。\n\n## 2. 主要发现\n\n### 2.1 F1 · delta_alpha\n\n| 字段 | 取值 |\n|---|---|\n| 回指假设 | H1 |\n| 假设预期方向 | 预期升高 |\n| 观测方向 | 升高 |\n| 判定方向 | 支持 |\n| 证据强度 | 强 |\n| 引用证据 | E1、E2 |\n| 估计值 | 0.072 |\n| 区间下界 | 0.031 |\n| 区间上界 | 0.114 |\n| 区间是否跨零 | 否 |\n| 来源步骤 | 70 |\n\n\n记录备注：合成发现一\n\n### 2.2 F2 · delta_alpha\n\n| 字段 | 取值 |\n|---|---|\n| 回指假设 | H1 |\n| 假设预期方向 | 预期升高 |\n| 观测方向 | 升高 |\n| 判定方向 | 支持 |\n| 证据强度 | 中 |\n| 引用证据 | E3 |\n| 估计值 | 0.028 |\n| 区间下界 | 0.004 |\n| 区间上界 | 0.061 |\n| 区间是否跨零 | 否 |\n| 来源步骤 | 69 |\n\n\n记录备注：合成发现二\n\n### 2.3 F3 · delta_beta\n\n| 字段 | 取值 |\n|---|---|\n| 回指假设 | H2 |\n| 假设预期方向 | 预期降低 |\n| 观测方向 | 降低 |\n| 判定方向 | 不支持 |\n| 证据强度 | 中 |\n| 引用证据 | E4 |\n| 估计值 | -0.051 |\n| 区间下界 | -0.088 |\n| 区间上界 | -0.021 |\n| 区间是否跨零 | 否 |\n| 来源步骤 | 70 |\n\n\n记录备注：合成发现三\n\n### 2.4 F4 · delta_beta\n\n| 字段 | 取值 |\n|---|---|\n| 回指假设 | H2 |\n| 假设预期方向 | 预期降低 |\n| 观测方向 | 未知 |\n| 判定方向 | 不确定 |\n| 证据强度 | 弱 |\n| 引用证据 | E5 |\n| 估计值 | — |\n| 区间下界 | — |\n| 区间上界 | — |\n| 区间是否跨零 | — |\n| 来源步骤 | 71 |\n\n\n记录备注：合成发现四，故意缺区间\n\n### 2.5 F5 · delta_gamma\n\n| 字段 | 取值 |\n|---|---|\n| 回指假设 | H3 |\n| 假设预期方向 | 预期无差异 |\n| 观测方向 | 无变化 |\n| 判定方向 | 支持 |\n| 证据强度 | 中 |\n| 引用证据 | E6、E7 |\n| 估计值 | 0.001 |\n| 区间下界 | -0.012 |\n| 区间上界 | 0.01 |\n| 区间是否跨零 | 是 |\n| 来源步骤 | 72 |\n\n\n记录备注：合成发现五\n\n### 2.6 F6 · delta_gamma\n\n| 字段 | 取值 |\n|---|---|\n| 回指假设 | H3 |\n| 假设预期方向 | 预期无差异 |\n| 观测方向 | 降低 |\n| 判定方向 | 方向不一致 |\n| 证据强度 | 弱 |\n| 引用证据 | E8 |\n| 估计值 | -0.014 |\n| 区间下界 | -0.05 |\n| 区间上界 | 0.02 |\n| 区间是否跨零 | 是 |\n| 来源步骤 | 73 |\n\n\n记录备注：合成发现六，故意使观测方向与假设预期不一致\n\n## 3. 与文献关系\n\n本节逐条给出每条发现与文献的关系；分类由输入显式给出，程序不做推断。三类关系分别对应一致、矛盾与无直接文献。\n\n### 3.1 F1 · 与文献一致\n\n| 字段 | 取值 |\n|---|---|\n| 关系编号 | LR1 |\n| 关系分类 | consistent（与文献一致） |\n| 引文键 | SYNTH-DOI-0001、SYNTH-DOI-0002 |\n| 关系陈述 | 合成文献条目一与本发现的方向一致（合成文本，非真实文献）。 |\n| 适用范围 | 合成范围说明：不同合成数据集之间的一致性 |\n\n\n### 3.2 F2 · 无直接文献\n\n| 字段 | 取值 |\n|---|---|\n| 关系编号 | LR2 |\n| 关系分类 | no_direct_literature（无直接文献） |\n| 引文键 | （无引文键） |\n| 关系陈述 | 合成检索未返回可直接对照的合成文献条目。 |\n| 适用范围 | 合成范围说明：该合成指标缺直接对照 |\n\n\n### 3.3 F3 · 与文献矛盾\n\n| 字段 | 取值 |\n|---|---|\n| 关系编号 | LR3 |\n| 关系分类 | conflicting（与文献矛盾） |\n| 引文键 | SYNTH-DOI-0003 |\n| 关系陈述 | 合成文献条目三与本发现的方向相反（合成文本，非真实文献）。 |\n| 适用范围 | 合成范围说明：合成条件层级不同 |\n\n\n### 3.4 F4 · 无直接文献\n\n| 字段 | 取值 |\n|---|---|\n| 关系编号 | LR4 |\n| 关系分类 | no_direct_literature（无直接文献） |\n| 引文键 | （无引文键） |\n| 关系陈述 | 合成检索未返回可对照的合成文献条目。 |\n| 适用范围 | 合成范围说明：该合成发现方向不确定，无法与文献对齐 |\n\n\n### 3.5 F5 · 与文献一致\n\n| 字段 | 取值 |\n|---|---|\n| 关系编号 | LR5 |\n| 关系分类 | consistent（与文献一致） |\n| 引文键 | SYNTH-DOI-0004 |\n| 关系陈述 | 合成文献条目四同样报告无差异（合成文本，非真实文献）。 |\n| 适用范围 | 合成范围说明：同一合成评估口径 |\n\n\n### 3.6 F6 · 与文献矛盾\n\n| 字段 | 取值 |\n|---|---|\n| 关系编号 | LR6 |\n| 关系分类 | conflicting（与文献矛盾） |\n| 引文键 | SYNTH-DOI-0005 |\n| 关系陈述 | 合成文献条目五报告了方向相反的合成变化（合成文本，非真实文献）。 |\n| 适用范围 | 合成范围说明：合成样本范围更窄 |\n\n\n## 4. 机制推测\n\n本节所有机制性解释均为推测，段首统一标注 【推测】；推测不等于已验证的因果机制。\n\n### 4.1 M1 · 对应发现 F1\n\n【推测】可能的合成机制:合成处理改变了合成中间量的分配比例,从而影响合成指标 delta_alpha。\n\n| 字段 | 取值 |\n|---|---|\n| 推测标记 | 已标注 |\n| 推测语气词 | 可能 |\n| 推测依据 | 该解释仅由合成发现的符号与合成敏感性记录间接提示，未做中介测量。 |\n| 可检验预测 | 若该合成机制成立，则合成中间量应随处理同步变化。 |\n| 备择解释 | 合成选择效应、合成测量口径差异 |\n\n\n### 4.2 M2 · 对应发现 F3\n\n【推测】尚不能排除的合成机制:合成条件层级差异使合成指标 delta_beta 的符号发生翻转。\n\n| 字段 | 取值 |\n|---|---|\n| 推测标记 | 已标注 |\n| 推测语气词 | 尚不能排除 |\n| 推测依据 | 该解释依赖合成分层记录，尚无合成直接证据。 |\n| 可检验预测 | 若该合成机制成立，则在合成同层比较中符号应消失。 |\n| 备择解释 | 合成样本量不足、合成区间估计偏窄 |\n\n\n### 4.3 M3 · 对应发现 F5\n\n【推测】有待检验的合成机制:两种合成条件在合成路径上互相抵消,使合成指标 delta_gamma 接近零。\n\n| 字段 | 取值 |\n|---|---|\n| 推测标记 | 已标注 |\n| 推测语气词 | 有待 |\n| 推测依据 | 该解释来自合成敏感性分析的方向提示，未做合成机制干预。 |\n| 可检验预测 | 若该合成机制成立，则单独关闭任一合成路径应出现非零变化。 |\n| 备择解释 | 合成指标分辨率不足 |\n\n\n## 5. 对假设的回答\n\n### 5.1 H1 · 支持\n\n| 字段 | 取值 |\n|---|---|\n| 假设陈述 | 合成假设一：处理组在合成指标 delta_alpha 上相对对照组的变化量为正。 |\n| 聚合判定 | supported（支持） |\n| 支持权重 | 5 |\n| 反向权重 | 0 |\n| 方向不一致权重 | 0 |\n| 支持发现 | F1、F2 |\n| 反向发现 | — |\n| 方向不一致发现 | — |\n| 不确定发现 | — |\n| 判定算式 | 支持权重 5、反向权重 0、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1 |\n\n\n### 5.2 H2 · 不支持\n\n| 字段 | 取值 |\n|---|---|\n| 假设陈述 | 合成假设二：处理组在合成指标 delta_beta 上的变化量为负。 |\n| 聚合判定 | not_supported（不支持） |\n| 支持权重 | 0 |\n| 反向权重 | 2 |\n| 方向不一致权重 | 0 |\n| 支持发现 | — |\n| 反向发现 | F3 |\n| 方向不一致发现 | — |\n| 不确定发现 | F4 |\n| 判定算式 | 支持权重 0、反向权重 2、方向不一致权重 0、不确定发现 1 条；阈值 min_support_weight=3、min_contradict_weight=1 |\n\n\n### 5.3 H3 · 证据方向不一致\n\n| 字段 | 取值 |\n|---|---|\n| 假设陈述 | 合成假设三：处理组在合成指标 delta_gamma 上与对照组无差异。 |\n| 聚合判定 | mixed_evidence（证据方向不一致） |\n| 支持权重 | 2 |\n| 反向权重 | 0 |\n| 方向不一致权重 | 1 |\n| 支持发现 | F5 |\n| 反向发现 | — |\n| 方向不一致发现 | F6 |\n| 不确定发现 | — |\n| 判定算式 | 支持权重 2、反向权重 0、方向不一致权重 1、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1 |\n\n\n### 5.4 H4 · 无发现回指\n\n| 字段 | 取值 |\n|---|---|\n| 假设陈述 | 合成假设四：合成指标 delta_delta 随合成条件层级单调变化。 |\n| 聚合判定 | not_addressed（无发现回指） |\n| 支持权重 | 0 |\n| 反向权重 | 0 |\n| 方向不一致权重 | 0 |\n| 支持发现 | — |\n| 反向发现 | — |\n| 方向不一致发现 | — |\n| 不确定发现 | — |\n| 判定算式 | 支持权重 0、反向权重 0、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1 |\n\n\n## 6. 回指映射表\n\n| 发现 | 回指假设 | 证据 | 判定方向 | 强度 | 观测方向 | 文献关系 | 引文键 | 机制 | 推测已标注 |\n|---|---|---|---|---|---|---|---|---|---|\n| F1 | H1 | E1、E2 | 支持 | 强 | 升高 | consistent | SYNTH-DOI-0001、SYNTH-DOI-0002 | M1 | 是 |\n| F2 | H1 | E3 | 支持 | 中 | 升高 | no_direct_literature |  | — | 否 |\n| F3 | H2 | E4 | 不支持 | 中 | 降低 | conflicting | SYNTH-DOI-0003 | M2 | 是 |\n| F4 | H2 | E5 | 不确定 | 弱 | 未知 | no_direct_literature |  | — | 否 |\n| F5 | H3 | E6、E7 | 支持 | 中 | 无变化 | consistent | SYNTH-DOI-0004 | M3 | 是 |\n| F6 | H3 | E8 | 方向不一致 | 弱 | 降低 | conflicting | SYNTH-DOI-0005 | — | 否 |\n\n\n## 7. 未回答假设与论证缺口\n\n未被任何发现回指的假设：\n\n| 假设编号 | 说明 |\n|---|---|\n| H4 | 假设 H4 没有任何发现回指，讨论中按未回答登记 |\n\n\n其他提醒级条目：\n\n| 代码 | 对象 | 说明 |\n|---|---|---|\n| EVIDENCE_UNUSED | E9 | 证据 E9 未被任何发现引用 |\n| FINDING_WITHOUT_MECHANISM | F2 | 发现 F2 没有机制性解释，讨论只能停在描述层面 |\n| FINDING_WITHOUT_MECHANISM | F4 | 发现 F4 没有机制性解释，讨论只能停在描述层面 |\n| FINDING_WITHOUT_MECHANISM | F6 | 发现 F6 没有机制性解释，讨论只能停在描述层面 |\n\n\n## 8. 复核与数据血缘\n\n| 复核项 | 结果 |\n|---|---|\n| 发现链长度 | 6 |\n| 发现链链头 | de892fe9aa7784426db7a9af392a09b9672d244e161a28c38ec8e0922ee62f2c |\n| 发现链校验 | 一致 |\n| 独立重算发现数 | 6 |\n| 独立重算判定数 | 4 |\n| 独立重算一致性 | 一致 |\n| 重算差异项 | 无 |\n| 论证图节点数 | 28 |\n| 论证图边数 | 23 |\n| 连通分量数 | 5 |\n| 最大连通分量 | 9 |\n| 孤立节点 | evidence:E9、hypothesis:H4 |\n| 假设可达发现数 | 6 |\n| 数据来源 | SYNTHETIC_SELFTEST |\n\n\n上游产物登记（069-075 全部按可选读取；缺失不影响本步执行）：\n\n| 步骤 | 可用 | 纳入血缘 | 原因 | 形态 | SHA-256(前16位) |\n|---|---|---|---|---|---|\n| 69 | 是 | 是 | upstream_artifact_present | csv_lines/17 | dfc679f1e29016d1… |\n| 70 | 是 | 是 | upstream_artifact_present | json_object/7_keys | 6f884ef8adb48b13… |\n| 71 | 是 | 是 | upstream_artifact_present | json_object/22_keys | 8aece6b47b33dbf8… |\n| 72 | 是 | 是 | upstream_artifact_present | json_object/28_keys | f5fafbf1d703222d… |\n| 73 | 是 | 是 | upstream_artifact_present | _index.json,cases_detail.csv,distribution.json,fig_by_catego | 11bfda99c259f02f… |\n| 74 | 是 | 是 | upstream_artifact_present | # 步骤 074 · negative_result_interpretation · 阴性结果原因解释 | e08243f720199ab7… |\n| 75 | 是 | 是 | upstream_artifact_present | # 步骤 075 · baseline_comparison · 基线对比表 | 69d1f84b4f1207b7… |\n\n\n| 输入 | 来源 | 路径 | SHA-256(前16位) |\n|---|---|---|---|\n| 076_input | SYNTHETIC_SELFTEST | selftest_inputs/076_input.json | 99b410fc721ad05f… |\n| upstream_069 | UPSTREAM_STEP_069 | 069_descriptive_stats/outputs/069_descriptive.csv | dfc679f1e29016d1… |\n| upstream_070 | UPSTREAM_STEP_070 | 070_hypothesis_testing/outputs/070_tests.json | 6f884ef8adb48b13… |\n| upstream_071 | UPSTREAM_STEP_071 | 071_assumption_checks/outputs/071_assumptions.json | 8aece6b47b33dbf8… |\n| upstream_072 | UPSTREAM_STEP_072 | 072_sensitivity_analysis/outputs/072_robustness.json | f5fafbf1d703222d… |\n| upstream_073 | UPSTREAM_STEP_073 | 073_failure_distribution/outputs/073_failure_figs | 11bfda99c259f02f… |\n| upstream_074 | UPSTREAM_STEP_074 | 074_negative_result_interpretation/outputs/074_negative.md | e08243f720199ab7… |\n| upstream_075 | UPSTREAM_STEP_075 | 075_baseline_comparison/outputs/075_baseline_table.md | 69d1f84b4f1207b7… |\n\n\n- 本稿只做结构化组织与标注审计，不替研究者撰写研究发现、文献判断或因果机制。\n- 机制段落一律标注为推测，程序不声称这些解释已被数据验证。\n- 自检模式使用明确标注 SYNTHETIC 的材料，其产物不是科研证据。\n",
+      "limitations_section": "# 步骤 077 · limitations_section · 局限性章节稿\n\n> 本稿由程序依据结构化局限条目、研究 flag、证据登记与审稿人必问项渲染；所有陈述性内容均来自输入，程序只做分类、计数、绑定校验与覆盖度计算。\n\n| 字段 | 值 |\n|---|---|\n| 职责 | 写局限性：样本、范围、主观性、版本依赖 |\n| 输入 | 072/074/075 + 全部 flag |\n| 输出 | 局限性章节 |\n| 主产物 | 077_limitations.md |\n| 验收标准 | 至少覆盖四类；每条局限对应证据；审稿人必问项先自答 |\n| 数据来源 | SYNTHETIC_SELFTEST |\n\n\n## 1. 口径与覆盖总览\n\n| 统计项 | 取值 |\n|---|---|\n| 局限条数 | 8 |\n| 四类覆盖 | 4/4 |\n| 每类下限 | 1 |\n| 局限完整数 | 8 |\n| 必问项条数 | 6 |\n| 必问项已自答 | 6 |\n| flag 条数 | 6 |\n| 激活 flag | 5 |\n| 已吸收激活 flag | 5 |\n| 证据登记数 | 9 |\n| 证据被引用数 | 8 |\n| 证据使用率 | 0.889 |\n| 证据引用总数 | 9 |\n| 引用密度（条/局限） | 1.125 |\n| 严重度加权和 | 18 |\n| 总完整率 | 1.000 |\n| 总完整率目标 | 1.000 |\n| 阻断级缺陷 | 0 |\n| 提醒级缺陷 | 1 |\n\n\n判定口径（程序只做覆盖计算与绑定校验，不代写局限内容）：\n\n- 样本、范围、主观性、版本依赖是固定四类；任何一类低于每类下限，整步判定为不合格。\n- 每条局限必须引用至少一条已登记证据；引用未登记编号即阻断。\n- 每个审稿人必问项必须有达到长度下限的答句，并回指已登记局限、引用已登记证据。\n- 激活状态的 flag 必须被至少一条局限通过 flag_ids 吸收；未激活 flag 只登记，不计入覆盖分母。\n- 总完整率 =（完整局限数 + 已自答必问项数 + 已吸收激活 flag 数）/（局限数 + 必问项数 + 激活 flag 数）。\n\n## 2. 样本局限\n\n本类登记 2 条局限，严重度加权和 5，证据引用 3 条；覆盖状态：达标。\n\n### 2.1 SL1 · 高\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | sample（样本局限） |\n| 严重度 | high（权重 3） |\n| 来源步骤 | 74 |\n| 关联 flag | SFL1 |\n| 引用证据 | SE1（table:syn-072-01/row:02）、SE3（table:syn-074-02/row:01） |\n| 缓解措施 | 在合成敏感性分析中重复合成筛选口径，并登记合成子集的构成差异。 |\n| 残余风险 | 合成残余风险：合成子集之外的合成人群仍未被覆盖。 |\n| 对应必问项 | SQ1、SQ6 |\n\n\n陈述：合成样本局限一：合成样本的纳入范围受合成筛选口径限制，合成子集的构成与合成总体不同。\n\n影响：合成样本层面的差异会限制把合成结果直接套用到更宽的合成人群。\n\n记录备注：合成局限，仅用于结构校验\n\n### 2.2 SL2 · 中\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | sample（样本局限） |\n| 严重度 | medium（权重 2） |\n| 来源步骤 | 72 |\n| 关联 flag | SFL2 |\n| 引用证据 | SE2（table:syn-072-01/row:05） |\n| 缓解措施 | 在合成报告中并列给出留一法的合成结果，并标注合成区间宽度。 |\n| 残余风险 | 合成残余风险：合成样本层面的波动未做合成再抽样扩展。 |\n| 对应必问项 | SQ1 |\n\n\n陈述：合成样本局限二：合成子集在合成留一法下出现方向变化，合成样本的稳定性有限。\n\n影响：合成样本层面的不稳定性使合成区间估计的宽度难以收窄。\n\n记录备注：合成局限，仅用于结构校验\n\n## 3. 范围局限\n\n本类登记 2 条局限，严重度加权和 5，证据引用 2 条；覆盖状态：达标。\n\n### 3.1 SL3 · 高\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | scope（范围局限） |\n| 严重度 | high（权重 3） |\n| 来源步骤 | 74 |\n| 关联 flag | SFL3 |\n| 引用证据 | SE4（section:syn-074-03） |\n| 缓解措施 | 在合成讨论中显式写出合成条件的适用边界，并列出未覆盖的合成层级。 |\n| 残余风险 | 合成残余风险：合成边界之外的合成场景未做合成验证。 |\n| 对应必问项 | SQ2、SQ6 |\n\n\n陈述：合成范围局限一：合成结论只在合成条件层级内成立，超出合成条件即缺少对照。\n\n影响：合成范围的外推边界受合成条件层级约束，跨层比较缺少合成对照。\n\n记录备注：合成局限，仅用于结构校验\n\n### 3.2 SL4 · 中\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | scope（范围局限） |\n| 严重度 | medium（权重 2） |\n| 来源步骤 | 74 |\n| 关联 flag | SFL3 |\n| 引用证据 | SE4（section:syn-074-03） |\n| 缓解措施 | 在合成附录列出合成测量口径清单，并标注未纳入的合成测量方式。 |\n| 残余风险 | 合成残余风险：合成构念的其他测量口径仍缺少合成对照。 |\n| 对应必问项 | SQ5 |\n\n\n陈述：合成范围局限二：合成指标只覆盖合成测量口径，合成口径之外的构念未被测量。\n\n影响：合成范围的收窄使合成结论不能覆盖同一构念的其他合成测量方式。\n\n记录备注：合成局限，仅用于结构校验\n\n## 4. 主观性局限\n\n本类登记 2 条局限，严重度加权和 3，证据引用 2 条；覆盖状态：达标。\n\n### 4.1 SL5 · 中\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | subjectivity（主观性局限） |\n| 严重度 | medium（权重 2） |\n| 来源步骤 | 75 |\n| 关联 flag | SFL4 |\n| 引用证据 | SE5（table:syn-075-01/row:03） |\n| 缓解措施 | 保留合成分歧条目清单，并在合成复核环节逐条登记判定理由。 |\n| 残余风险 | 合成残余风险：合成编码者的判断差异只能部分通过合成复核收敛。 |\n| 对应必问项 | SQ3、SQ6 |\n\n\n陈述：合成主观性局限一：合成编码判定依赖合成编码者的判断，合成分歧条目需要复核。\n\n影响：合成编码者的主观判断会影响合成分类结果的稳定性。\n\n记录备注：合成局限，仅用于结构校验\n\n### 4.2 SL6 · 低\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | subjectivity（主观性局限） |\n| 严重度 | low（权重 1） |\n| 来源步骤 | 75 |\n| 关联 flag | SFL4 |\n| 引用证据 | SE6（table:syn-075-02/row:02） |\n| 缓解措施 | 在合成编码手册中补充边界条目的合成判定规则，并留存合成讨论记录。 |\n| 残余风险 | 合成残余风险：合成手册无法穷尽所有合成边界情形。 |\n| 对应必问项 | — |\n\n\n陈述：合成主观性局限二：合成编码手册的规则留有解释空间，合成判定的一致性受解释口径影响。\n\n影响：合成解释口径的差异使合成判定在边界条目上不稳定。\n\n记录备注：合成局限，仅用于结构校验\n\n## 5. 版本依赖局限\n\n本类登记 2 条局限，严重度加权和 5，证据引用 2 条；覆盖状态：达标。\n\n### 5.1 SL7 · 高\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | version_dependency（版本依赖局限） |\n| 严重度 | high（权重 3） |\n| 来源步骤 | 71 |\n| 关联 flag | SFL5 |\n| 引用证据 | SE7（section:syn-071-env） |\n| 缓解措施 | 记录合成依赖版本与合成运行参数快照，并在合成附录给出合成环境清单。 |\n| 残余风险 | 合成残余风险：未在所有合成版本组合上做合成回归。 |\n| 对应必问项 | SQ4、SQ6 |\n\n\n陈述：合成版本依赖局限一：合成流程依赖合成工具链的特定版本，版本变化可能改变合成输出。\n\n影响：合成版本的差异会使合成结果在其他合成环境中难以逐字节复现。\n\n记录备注：合成局限，仅用于结构校验\n\n### 5.2 SL8 · 中\n\n| 字段 | 取值 |\n|---|---|\n| 类别 | version_dependency（版本依赖局限） |\n| 严重度 | medium（权重 2） |\n| 来源步骤 | 71 |\n| 关联 flag | SFL5 |\n| 引用证据 | SE8（section:syn-071-lock） |\n| 缓解措施 | 在合成锁定清单中补登间接依赖，并在合成复核时比对清单哈希。 |\n| 残余风险 | 合成残余风险：合成间接依赖的上游变更仍可能绕过合成锁定。 |\n| 对应必问项 | SQ4 |\n\n\n陈述：合成版本依赖局限二：合成锁定清单只覆盖合成主依赖，合成间接依赖的版本未被固定。\n\n影响：合成间接依赖的版本漂移可能改变合成数值的可复现性。\n\n记录备注：合成局限，仅用于结构校验\n\n## 6. 证据绑定表\n\n本节给出 9 条绑定关系，覆盖 8 条局限与 8 条证据。\n\n| 局限 | 类别 | 严重度 | 证据 | 来源步骤 | 定位符 | 证据类型 |\n|---|---|---|---|---|---|---|\n| SL1 | sample | high | SE1 | 72 | table:syn-072-01/row:02 | robustness |\n| SL1 | sample | high | SE3 | 74 | table:syn-074-02/row:01 | sensitivity |\n| SL2 | sample | medium | SE2 | 72 | table:syn-072-01/row:05 | robustness |\n| SL3 | scope | high | SE4 | 74 | section:syn-074-03 | sensitivity |\n| SL4 | scope | medium | SE4 | 74 | section:syn-074-03 | sensitivity |\n| SL5 | subjectivity | medium | SE5 | 75 | table:syn-075-01/row:03 | annotation |\n| SL6 | subjectivity | low | SE6 | 75 | table:syn-075-02/row:02 | annotation |\n| SL7 | version_dependency | high | SE7 | 71 | section:syn-071-env | environment |\n| SL8 | version_dependency | medium | SE8 | 71 | section:syn-071-lock | environment |\n\n\n## 7. 审稿人必问项自答\n\n本节逐条先答 6 个审稿人必问项；状态由答句长度、局限回指与证据引用三项校验共同决定。\n\n### 7.1 SQ1 · 优先级 高\n\n| 字段 | 取值 |\n|---|---|\n| 问题 | 合成审稿人必问项一：合成样本能否代表合成总体？ |\n| 自答 | 合成样本的纳入范围受合成筛选口径限制，合成子集构成与合成总体不同，因此只能限定在合成子集内解释。 |\n| 答句字数 | 48 |\n| 回指局限 | SL1、SL2 |\n| 引用证据 | SE1（table:syn-072-01/row:02）、SE3（table:syn-074-02/row:01） |\n| 状态 | answered |\n\n\n### 7.2 SQ2 · 优先级 高\n\n| 字段 | 取值 |\n|---|---|\n| 问题 | 合成审稿人必问项二：合成结论能否外推到其他合成条件？ |\n| 自答 | 合成结论只在合成条件层级内成立，跨层比较缺少合成对照，因此外推需要额外的合成验证。 |\n| 答句字数 | 41 |\n| 回指局限 | SL3 |\n| 引用证据 | SE4（section:syn-074-03） |\n| 状态 | answered |\n\n\n### 7.3 SQ3 · 优先级 高\n\n| 字段 | 取值 |\n|---|---|\n| 问题 | 合成审稿人必问项三：合成编码是否受合成编码者主观判断影响？ |\n| 自答 | 合成编码判定带有合成编码者的判断成分，合成分歧条目已登记并在合成复核中逐条讨论。 |\n| 答句字数 | 40 |\n| 回指局限 | SL5 |\n| 引用证据 | SE5（table:syn-075-01/row:03） |\n| 状态 | answered |\n\n\n### 7.4 SQ4 · 优先级 中\n\n| 字段 | 取值 |\n|---|---|\n| 问题 | 合成审稿人必问项四：更换合成工具版本后合成结果是否改变？ |\n| 自答 | 合成流程依赖特定合成版本，合成锁定清单只覆盖主依赖，换版本后需要重新跑合成回归。 |\n| 答句字数 | 40 |\n| 回指局限 | SL7、SL8 |\n| 引用证据 | SE7（section:syn-071-env）、SE8（section:syn-071-lock） |\n| 状态 | answered |\n\n\n### 7.5 SQ5 · 优先级 中\n\n| 字段 | 取值 |\n|---|---|\n| 问题 | 合成审稿人必问项五：合成测量口径之外是否还有未测构念？ |\n| 自答 | 合成指标只覆盖一种合成测量口径，合成口径之外的构念未被测量，已在合成附录列出未纳入项。 |\n| 答句字数 | 43 |\n| 回指局限 | SL4 |\n| 引用证据 | SE4（section:syn-074-03） |\n| 状态 | answered |\n\n\n### 7.6 SQ6 · 优先级 低\n\n| 字段 | 取值 |\n|---|---|\n| 问题 | 合成审稿人必问项六：合成局限是否都有对应的缓解措施？ |\n| 自答 | 每条合成局限都登记了合成缓解措施与合成残余风险，缓解措施不能消除局限本身。 |\n| 答句字数 | 37 |\n| 回指局限 | SL1、SL3、SL5、SL7 |\n| 引用证据 | SE1（table:syn-072-01/row:02）、SE4（section:syn-074-03）、SE5（table:syn-075-01/row:03）、SE7（section:syn-071-env） |\n| 状态 | answered |\n\n\n## 8. 研究 flag 归并情况\n\n本节登记 6 条研究 flag，其中激活 5 条、已吸收 5 条；未激活 flag 不计入覆盖分母。\n\n| flag | 来源步骤 | 类别 | 严重度 | 激活 | 吸收局限 | 已吸收 | 证据 | 陈述 |\n|---|---|---|---|---|---|---|---|---|\n| SFL1 | 74 | 样本 | 高 | 是 | SL1 | 是 | SE3 | 合成 flag：合成样本的纳入范围被合成筛选口径限制。 |\n| SFL2 | 72 | 样本 | 中 | 是 | SL2 | 是 | SE1 | 合成 flag：合成子集在留一法下方向发生变化。 |\n| SFL3 | 74 | 范围 | 高 | 是 | SL3、SL4 | 是 | SE4 | 合成 flag：合成结论只在合成条件下成立。 |\n| SFL4 | 75 | 主观性 | 中 | 是 | SL5、SL6 | 是 | SE5、SE6 | 合成 flag：合成编码判定带有合成编码者的判断成分。 |\n| SFL5 | 71 | 版本依赖 | 高 | 是 | SL7、SL8 | 是 | SE7、SE8 | 合成 flag：合成流程依赖合成工具链的特定版本。 |\n| SFL6 | 71 | 版本依赖 | 低 | 否 | — | 否 | SE8 | 合成 flag：已被合成复核关闭的历史合成提醒。 |\n\n\n## 9. 复核与数据血缘\n\n| 复核项 | 结果 |\n|---|---|\n| 局限链长度 | 8 |\n| 局限链链头 | b06e74ed1c11b8263656e6c88102fa56f6d82d17cb8d1c0ded468e0313074522 |\n| 局限链校验 | 一致 |\n| 独立重算局限数 | 8 |\n| 独立重算必问项数 | 6 |\n| 独立重算一致性 | 一致 |\n| 重算差异项 | 无 |\n| 四类覆盖 | 4/4 |\n| 总完整率 | 1.000 |\n| 数据来源 | SYNTHETIC_SELFTEST |\n\n\n上游产物登记（072/074/075 全部按可选读取；缺失不影响本步执行）：\n\n| 步骤 | 可用 | 纳入血缘 | 原因 | 形态 | SHA-256(前16位) |\n|---|---|---|---|---|---|\n| 72 | 是 | 是 | upstream_artifact_present | json_object/28_keys | f5fafbf1d703222d… |\n| 74 | 是 | 是 | upstream_artifact_present | # 步骤 074 · negative_result_interpretation · 阴性结果原因解释 | e08243f720199ab7… |\n| 75 | 是 | 是 | upstream_artifact_present | # 步骤 075 · baseline_comparison · 基线对比表 | 69d1f84b4f1207b7… |\n\n\n| 输入 | 来源 | 路径 | SHA-256(前16位) |\n|---|---|---|---|\n| 077_input | SYNTHETIC_SELFTEST | selftest_inputs/077_input.json | d3d02b81afa927a2… |\n| upstream_072 | UPSTREAM_STEP_072 | 072_sensitivity_analysis/outputs/072_robustness.json | f5fafbf1d703222d… |\n| upstream_074 | UPSTREAM_STEP_074 | 074_negative_result_interpretation/outputs/074_negative.md | e08243f720199ab7… |\n| upstream_075 | UPSTREAM_STEP_075 | 075_baseline_comparison/outputs/075_baseline_table.md | 69d1f84b4f1207b7… |\n\n\n- 本稿只做覆盖计算、证据绑定校验与文本组织，不替研究者撰写局限陈述或缓解措施。\n- 四类齐全且证据绑定成立，只说明结构合规，不代表局限分析充分；充分性仍需作者与审稿人判断。\n- 激活 flag 未吸收会阻断本步，避免局限章节漏掉研究过程中已登记的提醒。\n- 自检模式使用明确标注 SYNTHETIC 的材料，其产物不是科研证据。\n",
+      "results_chapter": "# 067 results_chapter · 结果章节\n\n> 本文件由步骤 067 依据 067_input.json 的真实登记内容渲染；章节正文原样保留，程序不代写研究结论。\n\n## 元信息\n\n| 字段 | 值 |\n|---|---|\n| 步骤 | 67/100 |\n| 职责 | 写结果章节：只陈述数字与事实 |\n| 验收标准 | 结果与讨论分离；每个数字可回溯到具体文件；阴性结果同样呈现 |\n| 版本标签 | RC-067-SELFTEST-v1 |\n| 输入指纹(SHA-256) | cf117f398a70a75e916bbba709db993d0f20a824acd7bfc1d0cdb63a7f340092 |\n| 数据来源 | SYNTHETIC_SELFTEST |\n| 材料声明 | SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE |\n| 数值容差 | 1e-06 |\n| 讨论标记词数 | 38 |\n\n## 结果章节稿\n\n### 3.1 （章节正文，结果段只陈述数字与事实）\n\n#### 3.1 总体指标 [results]\n\n对应假设编号：H1\n\n针对假设 @H1，在评测集上，基线方法准确率为 0.720 [@RF1:baseline_acc]，改进方法准确率为 0.860 [@RF1:improved_acc]；两者差值 0.140 [@RF1:acc_gain]。\n\n阳性对照 12 例 [@RF2:positive_count]，阴性对照 9 例 [@RF2:negative_count]，合计 21 例 [@RF2:total_count]。\n\n| 指标 | 基线 | 改进 | 差值 |\n|---|---|---|---|\n| 准确率 | 0.720 | 0.860 | 0.140 |\n\n| 对照 | 例数 |\n|---|---|\n| 阳性 | 12 |\n| 阴性 | 9 |\n| 合计 | 21 |\n\n#### 3.2 分层与敏感性 [results]\n\n对应假设编号：H2\n\n[NEG:N1] 针对假设 @H2，分层 A 上两组准确率差 0.030 [@RF3:h2_effect]，检验值 0.410 [@RF3:h2_pvalue]，差异未达显著。\n\n[NEG:N3] 子集 B 上改进方法相对基线无提升；阳性计数 12 [@RF2:positive_count]。\n\n| 分层 | 差值 | 检验值 |\n|---|---|---|\n| A | 0.030 | 0.410 |\n\n#### 3.3 低资源条件 [results]\n\n对应假设编号：H3\n\n[NEG:N2] 针对假设 @H3，低资源条件下改进方法准确率 0.610 [@RF4:low_resource_acc]，低于预设阈值 0.700 [@RF4:threshold]，未达标。\n\n[NEG:N3] 该条件下阴性对照 9 例 [@RF2:negative_count]。\n\n| 条件 | 准确率 | 阈值 |\n|---|---|---|\n| 低资源 | 0.610 | 0.700 |\n\n#### 4 讨论 [discussion]\n\n上述数值可能受样本分布影响；我们推测改进主要来自特征层面的调整，这一解释仍有待后续验证。\n\n后续工作可以解释为分布偏移的补偿，也可能存在其他潜在解释，需要补做分层复核。\n\n## 数字溯源摘要\n\n| 项目 | 数量 |\n|---|---|\n| 带来源键的数值陈述 | 12 |\n| 复算匹配(matched) | 12 |\n| 悬空引用键 | 0 |\n| 数值不符 | 0 |\n| 无键裸数字 | 0 |\n| 表格数字 | 10 |\n\n| 小节/段 | 数值 | 来源键 | 结果文件 | 登记值 | 复算值 | 判定 |\n|---|---|---|---|---|---|---|\n| 3.1/p1 | 0.720 | RF1:baseline_acc | 058_improved_full_run/outputs/058_metrics.json | 0.72 | 0.72 | matched |\n| 3.1/p1 | 0.860 | RF1:improved_acc | 058_improved_full_run/outputs/058_metrics.json | 0.86 | 0.86 | matched |\n| 3.1/p1 | 0.140 | RF1:acc_gain | 058_improved_full_run/outputs/058_metrics.json | 0.14 | 0.14 | matched |\n| 3.1/p2 | 12 | RF2:positive_count | 057_baseline_full_run/outputs/057_counts.json | 12 | 12 | matched |\n| 3.1/p2 | 9 | RF2:negative_count | 057_baseline_full_run/outputs/057_counts.json | 9 | 9 | matched |\n| 3.1/p2 | 21 | RF2:total_count | 057_baseline_full_run/outputs/057_counts.json | 21 | 21 | matched |\n| 3.2/p1 | 0.030 | RF3:h2_effect | 061_sensitivity_study/outputs/061_h2.json | 0.03 | 0.03 | matched |\n| 3.2/p1 | 0.410 | RF3:h2_pvalue | 061_sensitivity_study/outputs/061_h2.json | 0.41 | 0.41 | matched |\n| 3.2/p2 | 12 | RF2:positive_count | 057_baseline_full_run/outputs/057_counts.json | 12 | 12 | matched |\n| 3.3/p1 | 0.610 | RF4:low_resource_acc | 060_ablation_study/outputs/060_low_resource.json | 0.61 | 0.61 | matched |\n| 3.3/p1 | 0.700 | RF4:threshold | 060_ablation_study/outputs/060_low_resource.json | 0.7 | 0.7 | matched |\n| 3.3/p2 | 9 | RF2:negative_count | 057_baseline_full_run/outputs/057_counts.json | 9 | 9 | matched |\n\n## 阴性结果清单（同样呈现）\n\n| 编号 | 假设 | 类型 | 陈述 | 来源文件 | 正文出现 | 出现次数 |\n|---|---|---|---|---|---|---|\n| N1 | H2 | no_significant_difference | 分层 A 两组差异未达显著 | RF3 | 是 | 1 |\n| N2 | H3 | below_threshold | 低资源条件下改进方法未达阈值 | RF4 | 是 | 1 |\n| N3 | H1 | no_improvement | 子集 B 上改进方法相对基线无提升 | RF2 | 是 | 2 |\n\n登记 3 条，正文标记 4 处，遗漏 0 条；遗漏项：[]。\n\n## 扫描报告摘要\n\n| 维度 | 计数 |\n|---|---|\n| 结果段讨论词命中 | 0 |\n| 章节编号断点 | 0 |\n| 术语违规 | 0 |\n| 表格未覆盖数字 | 0 |\n| 假设遗漏 | 0 |\n| 假设悬空 | 0 |\n| 阴性遗漏 | 0 |\n| 违规合计 | 0 |\n\n本次扫描未发现违规项。\n\n## 验收断言逐条结果\n\n| 断言 | 通过 | 依据 | 证据文件 |\n|---|---|---|---|\n| results_discussion_separation | 是 | 结果段讨论/推测性表述命中 0 处 | 067_scan_report.json |\n| both_section_kinds_present | 是 | 结果段 3 个、讨论段 1 个 | 067_chapter.json |\n| every_number_has_source_key | 是 | 无来源引用键的裸数字 0 处 | 067_scan_report.json |\n| every_source_key_resolves | 是 | 悬空来源引用键 0 条 | 067_number_provenance.json |\n| every_number_recomputes_from_file | 是 | 复算匹配 12/12，不符 0 条 | 067_number_provenance.json |\n| provenance_csv_row_count_matches | 是 | CSV 行数应等于数值陈述数 12 | 067_number_provenance.csv |\n| all_negative_results_present | 是 | 登记 3 条，遗漏 0 条：[] | 067_negative_findings.json |\n| no_positive_only_bias | 是 | 阴性正文标记 4 处，登记 3 条 | 067_negative_findings.json |\n| negative_findings_json_complete | 是 | 阴性清单文件逐条留痕 3 条 | 067_negative_findings.json |\n| table_numbers_match_narrative | 是 | 表格未在正文覆盖的数字 {} | 067_scan_report.json |\n| hypothesis_ids_all_mapped | 是 | 假设遗漏 []、悬空 [] | 067_scan_report.json |\n| section_numbering_continuous | 是 | 编号 ['3.1', '3.2', '3.3', '4']，断点 0 处 | 067_scan_report.json |\n| terminology_consistent | 是 | 术语违规 0 处 | 067_scan_report.json |\n| version_fingerprint_recorded | 是 | 主产物声明输入指纹 cf117f398a70… 与版本标签 | 067_results_chapter.md |\n| markdown_contains_all_sections | 是 | 主产物含全部 4 个小节编号与标题 | 067_results_chapter.md |\n| scan_report_aggregates_all_dimensions | 是 | 扫描报告覆盖 8 个维度及 8 个聚合字段 | 067_scan_report.json |\n| module_self_test_all_passed | 是 | 内嵌自测 94/94 通过 | 067_self_test.json |\n| structured_chapter_json_roundtrip | 是 | 章节结构 JSON 往返一致 | 067_chapter.json |\n\n## 版本指纹与口径说明\n\n- 版本标签：`RC-067-SELFTEST-v1`；输入指纹：`cf117f398a70a75e916bbba709db993d0f20a824acd7bfc1d0cdb63a7f340092`。\n- 数字溯源采用公式真实复算（ratio/diff/sum/mean/percent/count/product/literal）与绝对容差比对，逐条留痕于 `067_number_provenance.csv`。\n- 结果与讨论分离由结果段讨论/推测性表述扫描判定；阴性结果由登记集合与正文 [NEG:编号] 集合比对判定。\n- 自检（selftest）模式使用明确标注 SYNTHETIC 的材料，其产物不是科研结论，仅用于验证代码路径真实可执行。\n- 真实（real）模式要求研究者录入的材料；缺输入时步骤被阻塞，程序不生成任何替代内容。\n",
+      "venue_template": "# 步骤 081 目标期刊/会议遴选 · target_venue_selection\n\n> 批次时间戳 `2026-12-27T04:27:28+00:00` · 数据基准日 `2026-11-16` · 数据来源 `SYNTHETIC_SELFTEST`\n> 本文件由程序按结构化结果拼装：venue 属性、关键词、格式要求与稿件能力全部来自输入材料；程序不新增研究句子，也不代替研究者做投稿决策。\n\n## 1. 口径与总览\n\n- 步骤：081/100 · `target_venue_selection`\n- 运行模式：`selftest`\n- 职责：确定目标期刊/会议，下载模板与指南\n- 输入：080 确认稿；本批读取 `081_input.json`\n- 输出：目标 venue + 模板 + 指南摘要\n- 验收：scope 匹配本研究成果；格式要求清单化；备选 venue 一个\n- 批次时间戳：`2026-12-27T04:27:28+00:00` · 数据基准日：`2026-11-16`\n- 数据来源：`SYNTHETIC_SELFTEST`（SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE）\n\n| 口径项 | 数值 |\n|---|---|\n| 候选 venue | 5 |\n| 其中期刊 / 会议 | 4 / 1 |\n| 合格候选 | 3 |\n| 不合格候选 | 2 |\n| scope 通过硬门槛 | 3 |\n| 类型兼容候选 | 4 |\n| 主投 venue | SYNV01 |\n| 备选 venue | SYNV03 |\n| 主备分差 | 0.183544 |\n| 主投必备格式项 | 3/5 |\n| 必备缺口 | 2 |\n| 格式清单条数 | 7 |\n| 核心关键词命中 | 4/4 |\n| 权重和 | 1 |\n| 提醒级缺陷 | 3 |\n| 阻断级缺陷 | 0 |\n\n门禁状态：`ready_with_mandatory_gaps` — 主备已选定，但主投必备格式项仍有缺口，须先补齐\n\n上游 080 确认稿：`可用` · 上游 080 记录可用，放行清单 2 条；输入未声明已放行主张编号，仅记录上游放行数量\n\n| 权重项 | 权重 | 口径 |\n|---|---|---|\n| scope | 0.42 | 范围匹配（核心覆盖 + TF-IDF 余弦） |\n| type | 0.12 | 稿件类型兼容 |\n| format | 0.18 | 格式要求可满足度 |\n| metrics | 0.16 | 计量指标（四分位 + 影响因子对数刻度） |\n| policy | 0.12 | 投稿政策（OA / 费用 / 截止） |\n\n| 阈值项 | 取值 | 用途 |\n|---|---|---|\n| min_scope_cosine | 0.1 | scope 余弦低于此值判为范围不匹配 |\n| min_core_coverage | 0.34 | 核心关键词覆盖率低于此值判为范围不匹配 |\n| min_candidates | 2 | 候选数量下限（含备选） |\n| prep_days_min | 45 | 固定截止日期距基准日的最小准备天数 |\n| max_primary_apc_usd | 2500 | 可承受 APC 上限（与稿件预算取较小者） |\n| optional_format_weight | 0.5 | 可选项在格式可满足度中的权重 |\n| idf_smoothing | 1 | TF-IDF 的 IDF 平滑系数 |\n| min_format_items | 3 | venue 至少列出的格式要求条数 |\n\n## 2. 稿件画像与主题关键词\n\n| 稿件项 | 值 |\n|---|---|\n| 稿件编号 | MS-SYN-081 |\n| 标题 | Synthetic profile for venue matching checks |\n| 主领域 | synthetic analytical science |\n| 成果类型 | research_article |\n| 正文词数 | 8400 |\n| 图 / 表 | 6 / 3 |\n| 参考文献 | 62 |\n| 偏好开放获取 | 是 |\n| APC 预算（USD） | 2500 |\n| 关键词数 / 核心词数 | 7 / 4 |\n\n主题关键词（权重与核心标记均由输入给出，程序不调整）：\n\n| 关键词 | 规范形 | 权重 | 核心 | 记号 |\n|---|---|---|---|---|\n| marker stability | marker stability | 0.95 | 是 | marker / stability |\n| chromatographic fingerprint | chromatographic fingerprint | 0.9 | 是 | chromatographic / fingerprint |\n| herbal matrix | herbal matrix | 0.8 | 是 | herbal / matrix |\n| storage condition | storage condition | 0.7 | 是 | condition / storage |\n| quality control | quality control | 0.65 | 否 | control / quality |\n| method validation | method validation | 0.55 | 否 | method / validation |\n| hplc | hplc | 0.6 | 否 | hplc |\n\n方法词（参与 TF-IDF 文档构造，不参与核心覆盖判定）：\n\nreversed phase separation、photodiode array detection\n\n稿件能力登记（格式清单逐项核对的依据；缺键按未确认处理）：\n\n| 能力键 | 当前值 |\n|---|---|\n| cover_letter | 具备 |\n| data_availability_statement | 具备 |\n| double_blind_manuscript | 不具备 |\n| figure_tiff_600dpi | 不具备 |\n| graphical_abstract | 不具备 |\n| reference_style_vancouver | 具备 |\n| structured_abstract | 具备 |\n| supplementary_material | 具备 |\n| word_limit_8000 | 具备 |\n\n## 3. 候选 venue 与资格判定\n\n候选资格先于打分：下表列出每个候选的硬门槛结论与原因代码。不合格候选不参与排序，但仍保留在打分表与 CSV 中备查。\n\n| 编号 | 名称 | 类型 | 领域 | 影响因子 | 分区 | 关键词 Jaccard | 资格 | 原因代码 |\n|---|---|---|---|---|---|---|---|---|\n| SYNV01 | Synthetic Journal of Separation Studies | journal | synthetic analytical science | 3.8 | Q2 | 0.928571 | 合格 | — |\n| SYNV02 | Synthetic Letters in Matrix Analysis | journal | synthetic natural product science | 2.4 | Q3 | 0.375 | 合格 | — |\n| SYNV03 | Synthetic Journal of Chemometric Methods | journal | synthetic chemometrics | 4.6 | Q1 | 0.333333 | 合格 | — |\n| SYNV04 | Synthetic Conference on Applied Measurement | conference | synthetic measurement science | 0 |  | 0.25 | 不合格 | ARTICLE_TYPE_INCOMPATIBLE、DEADLINE_TOO_SOON、SCOPE_MISMATCH |\n| SYNV05 | Synthetic Journal of Energy Systems | journal | synthetic energy systems | 5.2 | Q1 | 0 | 不合格 | SCOPE_MISMATCH |\n\n不合格候选 2 个，逐条原因：\n\n| 编号 | 原因代码 | 含义 | 对应数值 |\n|---|---|---|---|\n| SYNV04 | ARTICLE_TYPE_INCOMPATIBLE | 稿件类型不在该 venue 收稿类型内 | 余弦 0.193202 / 核心覆盖 0 / 类型分 0 |\n| SYNV04 | DEADLINE_TOO_SOON | 固定截止日期早于稿件准备窗 | 余弦 0.193202 / 核心覆盖 0 / 类型分 0 |\n| SYNV04 | SCOPE_MISMATCH | scope 余弦或核心关键词覆盖低于阈值 | 余弦 0.193202 / 核心覆盖 0 / 类型分 0 |\n| SYNV05 | SCOPE_MISMATCH | scope 余弦或核心关键词覆盖低于阈值 | 余弦 0 / 核心覆盖 0 / 类型分 1 |\n\n## 4. 匹配打分矩阵\n\n综合分 = Σ 权重 × 子分；子分均为 [0,1]。排序只作用于合格候选，排序键为总分降序、scope 余弦降序、必备项满足数降序、编号升序。\n\n| 名次 | 编号 | scope 余弦 | 核心覆盖 | 权重覆盖 | scope 分 | 类型分 | 格式分 | 指标分 | 政策分 | 总分 | 资格 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | SYNV01 | 0.672074 | 1 | 1 | 0.852433 | 1 | 0.583333 | 0.793891 | 1 | 0.830045 | 合格 |\n| 2 | SYNV03 | 0.25699 | 0.5 | 0.427184 | 0.390645 | 1 | 0.7 | 0.977686 | 0.666667 | 0.646501 | 合格 |\n| 3 | SYNV02 | 0.294323 | 0.5 | 0.466019 | 0.407445 | 1 | 0.777778 | 0.568291 | 0.666667 | 0.602054 | 合格 |\n| — | SYNV04 | 0.193202 | 0 | 0.23301 | 0.0869409 | 0 | 0.6 | 0 | 0.333333 | 0.184515 | 不合格 |\n| — | SYNV05 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 0.58 | 不合格 |\n\n主投候选的子分拆解（每一列都可从候选数据复算）：\n\n| 子分 | 组成 | 取值 |\n|---|---|---|\n| scope | 0.55 × 核心覆盖 + 0.45 × 余弦 | 0.852433 |\n| type | 类型精确命中=1，any=0.6，否则 0 | 1 |\n| format | 必备项权重 1、可选项按阈值加权 | 0.583333 |\n| metrics | 0.6 × 分区 + 0.4 × 影响因子对数刻度 | 0.793891 |\n| policy | OA / APC / 截止三项布尔均值 | 1 |\n| total | 五项加权和 | 0.830045 |\n\n| 政策分项 | 取值 | 口径 |\n|---|---|---|\n| OA 一致 | 1 | 稿件偏好 OA 时要求 venue 支持 OA |\n| APC 可承受 | 1 | venue APC 不超过预算与全局限额的较小者 |\n| 截止可行 | 1 | 固定截止需晚于基准日 + 45 天 |\n\n## 5. 主投与备选选择\n\n| 角色 | 编号 | 名称 | 总分 | 名次 |\n|---|---|---|---|---|\n| 主投 | SYNV01 | Synthetic Journal of Separation Studies | 0.830045 | 1 |\n| 备选 | SYNV03 | Synthetic Journal of Chemometric Methods | 0.646501 | 2 |\n\n主投选择依据（由数据直接生成，不含价值判断）：\n\n- scope 余弦 0.672074，核心关键词命中 4/4，权重覆盖 1\n- 命中的核心关键词：marker stability、chromatographic fingerprint、herbal matrix、storage condition\n- 类型分 1（稿件类型 `research_article`，venue 收稿类型 research_article、review）\n- 格式可满足度 0.583333，必备项满足 3/5\n- 计量子分 0.793891（分区 Q2，影响因子 3.8）\n- 政策子分 1（OA 一致 1、APC 可承受 1、截止可行 1）\n- 领先备选 SYNV03 总分 0.183544\n\n备选的用途：主投被拒或格式无法在截止前满足时按同一清单改投；备选的格式要求尚未展开为清单，切换前需重跑本步。\n\n## 6. 主投 venue 格式要求清单\n\n主投格式要求共 7 条（必备 5、可选 2）；必备项满足 3 条，缺口 2 条。\n\n| 序 | 编号 | 格式要求 | 类别 | 级别 | 能力键 | 当前状态 | 动作 |\n|---|---|---|---|---|---|---|---|\n| 1 | F01 | 双盲稿件正文 | review_model | 必备 | double_blind_manuscript | 未满足（能力标记为否） | 补齐能力 double_blind_manuscript 以满足 F01 |\n| 2 | F02 | 结构式摘要 250 词以内 | front_matter | 必备 | structured_abstract | 已满足（按稿件能力标记） | 保持现状，投稿前按官方模板复核一次 |\n| 3 | F03 | 正文 8000 词以内 | length | 必备 | word_limit_8000 | 已满足（按稿件能力标记） | 保持现状，投稿前按官方模板复核一次 |\n| 4 | F04 | 图件 600 dpi TIFF | figures | 必备 | figure_tiff_600dpi | 未满足（能力标记为否） | 补齐能力 figure_tiff_600dpi 以满足 F04 |\n| 5 | F05 | 数据可得性声明 | statements | 必备 | data_availability_statement | 已满足（按稿件能力标记） | 保持现状，投稿前按官方模板复核一次 |\n| 6 | F06 | Vancouver 参考文献格式 | references | 可选 | reference_style_vancouver | 已满足（按稿件能力标记） | 保持现状，投稿前按官方模板复核一次 |\n| 7 | F07 | 图文摘要 5×13 cm | figures | 可选 | graphical_abstract | 未满足（能力标记为否） | 补齐能力 graphical_abstract 以满足 F07 |\n\n必备项缺口（未满足即不能按该 venue 定稿）：\n\n| 编号 | 格式要求 | 状态 | 动作 |\n|---|---|---|---|\n| F01 | 双盲稿件正文 | 未满足（能力标记为否） | 补齐能力 double_blind_manuscript 以满足 F01 |\n| F04 | 图件 600 dpi TIFF | 未满足（能力标记为否） | 补齐能力 figure_tiff_600dpi 以满足 F04 |\n\n## 7. 模板与指南摘要\n\n指南摘要只汇总输入中给出的字段，不做任何联网抓取；摘要哈希用于确认下游引用的是同一版本登记。\n\n| 摘要项 | 值 |\n|---|---|\n| venue | SYNV01 / Synthetic Journal of Separation Studies |\n| 指南字段数 | 5 |\n| 指南字段 | abstract_limit_words、figure_format、reference_style、supplementary_allowed、word_limit |\n| 格式要求条数 | 7 |\n| 必备 / 可选 | 5 / 2 |\n| 要求类别 | figures、front_matter、length、references、review_model、statements |\n| 模板来源完整度 | 1 |\n| 摘要 SHA-256 | `174bba5aac0926dd6bcee057cf7a98881aeb591fc8e2fa1161ba4e19f97afae3` |\n\n指南字段明细：\n\n| 字段 | 值 |\n|---|---|\n| abstract_limit_words | 250 |\n| figure_format | TIFF 600 dpi |\n| reference_style | Vancouver |\n| supplementary_allowed | True |\n| word_limit | 8000 |\n\n模板来源登记：\n\n| 部件 | 来源标识 | 状态 |\n|---|---|---|\n| LaTeX 模板包 | synthetic://author-kit/latex | 已登记 |\n| Word 模板 | synthetic://author-kit/docx | 已登记 |\n| 作者指南 | synthetic://author-kit/guide | 已登记 |\n\n程序不联网下载模板：来源标识为输入原样登记，下载、版本与许可证核对必须由研究者按 venue 官方站点完成；本报告不声称模板已获取或已适配。\n\n## 8. 数据血缘与独立复核\n\n数据血缘（程序从这些文件读取数据，产物可追溯到具体字节）：\n\n| 来源 | 路径 | 行数 | SHA-256 | 类型 |\n|---|---|---|---|---|\n| 081_input | selftest_inputs/081_input.json | 1 | `19d03595e99881b45f51a89824f84c09640cc62b0167ec674baab741bfb6c7db` | SYNTHETIC_SELFTEST |\n| upstream_080 | 080_discussion_approval/outputs/080_approval.md | 1 | `6da08e4a8c1d5583459e56294de8fb4260f67f4e908155979b8fb14ef8ff83a5` | UPSTREAM_STEP_080 |\n\n| 上游项 | 值 |\n|---|---|\n| 步骤 | 80 |\n| 可用 | True |\n| 产物路径 | 080_discussion_approval/outputs/080_approval.md |\n| 记录可解析 | True |\n| 放行清单条数 | 2 |\n| 门禁状态 | evidence_mismatch |\n| 交叉核对 | False |\n| 说明 | 上游 080 记录可用，放行清单 2 条；输入未声明已放行主张编号，仅记录上游放行数量 |\n\n| 复核项 | 结果 |\n|---|---|\n| 独立重算 | True |\n| 重算差异条数 | 0 |\n| 重算候选数 | 5 |\n| 重算清单条数 | 7 |\n| 选择指纹 | `56886e14f0aa0fbd913a634ef96c9fc2c6e90c8d91c6bfeb6f1f99e7323a75b9` |\n| 指纹一致性 | True |\n\n记录级缺陷清单（由候选数据与产物状态算出，不写死）：\n\n| 代码 | 级别 | 对象 | 说明 |\n|---|---|---|---|\n| APC_OVER_BUDGET | warning | SYNV03 | venue SYNV03 的 APC 2900 超过可承受上限 2500 |\n| LOW_ACCEPTANCE_RATE | warning | SYNV05 | venue SYNV05 接收率 0.120 低于 0.15，仅作风险提示，不计入总分 |\n| QUARTILE_UNKNOWN | warning | SYNV04 | venue SYNV04 的分区 '' 不在 Q1/Q2/Q3/Q4 内，计量子分只按影响因子计算 |\n\n本次产物哈希（写入结构化记录，供下游核对）：\n\n| 产物 | SHA-256 |\n|---|---|\n| 081_candidate_scores.csv | `05ca8b288b3499d3144428abcc345a3e9145fb274bf4d36cacb7443a2a592029` |\n| 081_format_checklist.csv | `d108807a6fb5a3df9658d94acdc7eafc96390fa7b3d673e3689d784ceb5c2c14` |\n| 081_self_test.json | `80241de5d663c12f08043343bde49a8dac9d3815a57c7edc9604db49c445322a` |\n| 081_template_manifest.json | `ca8086da5d8e039a476cf062a4310e04e5ad7c0b583b7440a6eb8e2e283bbe2f` |\n\n## 9. 后续动作与人工职责\n\n共生成 4 条后续动作，按类型直接映射，不做模糊措辞。\n\n| 动作 | 类型 | 对象 | 责任人 | 说明 |\n|---|---|---|---|---|\n| AV-001 | format_gap | F01 | 作者 | 补齐能力 double_blind_manuscript 以满足 F01 |\n| AV-002 | format_gap | F04 | 作者 | 补齐能力 figure_tiff_600dpi 以满足 F04 |\n| AV-003 | format_optional | F07 | 作者 | 补齐能力 graphical_abstract 以满足 F07 |\n| AV-004 | backup_keep | SYNV03 | 作者 | 保留备选；若主投被拒或截止不可行，切换前需以该备选为输入重跑本步生成其格式清单 |\n\n人工职责边界：\n\n| 事项 | 由谁完成 | 程序做了什么 |\n|---|---|---|\n| 最终投哪一本 | 作者与导师 | 给出可复算排序、主备与分差，不代替决策 |\n| 获取模板与核对版本 | 作者 | 登记来源标识与缺失项，不联网、不伪造链接 |\n| 确认稿件是否满足格式项 | 作者 | 按能力键复算状态，缺键标未确认，不写成已满足 |\n| 向备选切换 | 作者 | 保留备选编号，切换后需重跑本步生成新清单 |\n\n## 10. 验收口径逐条自检\n\n| 验收口径 | 本批证据 | 结论 |\n|---|---|---|\n| scope 匹配本研究成果 | 主投余弦 0.672074（阈值 0.1）、核心覆盖 1（阈值 0.34）、命中核心词 4 个 | 达成 |\n| 格式要求清单化 | 清单 7 条，覆盖主投声明 7 条，每条带状态与动作 | 达成 |\n| 备选 venue 一个 | 备选 `SYNV03`（名次 2，总分 0.646501） | 达成 |\n\n本批门禁：`ready_with_mandatory_gaps` — 主备已选定，但主投必备格式项仍有缺口，须先补齐\n"
+    },
+    "scans": [
+      {
+        "char_count": 8422,
+        "citation_keys_seen": [],
+        "label": "discussion_chapter",
+        "residual_variants": [],
+        "undefined_symbol_hits": 0
+      },
+      {
+        "char_count": 8279,
+        "citation_keys_seen": [],
+        "label": "limitations_section",
+        "residual_variants": [],
+        "undefined_symbol_hits": 0
+      },
+      {
+        "char_count": 5322,
+        "citation_keys_seen": [
+          "RF1:baseline_acc",
+          "RF1:improved_acc",
+          "RF1:acc_gain",
+          "RF2:positive_count",
+          "RF2:negative_count",
+          "RF2:total_count",
+          "NEG:N1",
+          "RF3:h2_effect",
+          "RF3:h2_pvalue",
+          "NEG:N3",
+          "NEG:N2",
+          "RF4:low_resource_acc",
+          "RF4:threshold"
+        ],
+        "label": "results_chapter",
+        "residual_variants": [],
+        "undefined_symbol_hits": 0
+      },
+      {
+        "char_count": 10334,
+        "citation_keys_seen": [],
+        "label": "venue_template",
+        "residual_variants": [
+          "DL"
+        ],
+        "undefined_symbol_hits": 0
+      }
+    ],
+    "sources": [
+      {
+        "available": true,
+        "chars": 5322,
+        "label": "results_chapter",
+        "reason": "已读取文本用于术语/引用漂移扫描",
+        "sha256": "6b487d1147dabbcd38d4bfe7311cb815e5b5960dbced9892110482533a4fee1d",
+        "step": "067"
+      },
+      {
+        "available": true,
+        "chars": 8422,
+        "label": "discussion_chapter",
+        "reason": "已读取文本用于术语/引用漂移扫描",
+        "sha256": "6f0387df7df5c0822bc0a098de66c0a5d213effc3c8fbfa3e68925b1d86b8013",
+        "step": "076"
+      },
+      {
+        "available": true,
+        "chars": 8279,
+        "label": "limitations_section",
+        "reason": "已读取文本用于术语/引用漂移扫描",
+        "sha256": "e308b88c569b59df06384a6272eccddd74932eed194148052c668a8c35a77ad5",
+        "step": "077"
+      },
+      {
+        "available": true,
+        "chars": 10334,
+        "label": "venue_template",
+        "reason": "已读取文本用于术语/引用漂移扫描",
+        "sha256": "badf8df69b7542ce0e5b1ded1f3d651aab030a2b60b09d4ab8b9c93f81837df6",
+        "step": "081"
+      }
+    ]
+  },
+  "variant_chains": [],
+  "variant_conflicts": [],
+  "variant_cycles": [],
+  "variant_map": {
+    "DL": "深度学习",
+    "baseline model": "基线模型",
+    "医学图像分割": "医学影像分割",
+    "影像分割": "医学影像分割",
+    "深度学习 (DL)": "深度学习"
+  }
+}

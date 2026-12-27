@@ -1,0 +1,183 @@
+{
+  "dataset": {
+    "config": {
+      "hot_quantile": 0.75,
+      "log_base": 10.0,
+      "max_groups": 5,
+      "min_groups": 3,
+      "min_hits_for_coverage": 1,
+      "min_query_terms": 1,
+      "reference_window_years": 10,
+      "warm_quantile": 0.25
+    },
+    "data_origin": "RESEARCHER_INPUT",
+    "groups": [
+      {
+        "canonical_query": "(\"chirality\" OR \"enantioselective\") AND \"adhesion\" AND (\"enantiomeric ratio\" OR \"homochiral\" OR \"racemic\")",
+        "field_scope": "title-abstract-keywords",
+        "fingerprint": "c94fa093d07fa7f4",
+        "group_id": "G1",
+        "hits": [
+          {
+            "database": "Crossref",
+            "hit_count": 2,
+            "note": "按 DOI 反查确认存在：adma.73961、langmuir.5c06186（Crossref 单条记录命中，非检索式全量命中数）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          },
+          {
+            "database": "OpenAlex",
+            "hit_count": 2,
+            "note": "按 DOI 反查确认存在：adma.73961、langmuir.5c06186（OpenAlex 单条作品记录命中）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          }
+        ],
+        "keywords": [
+          "chirality",
+          "enantioselective adhesion",
+          "enantiomeric ratio",
+          "adhesive strength"
+        ],
+        "note": "",
+        "operator": "AND",
+        "query": "(\"chirality\" OR \"enantioselective\") AND \"adhesion\" AND (\"enantiomeric ratio\" OR \"homochiral\" OR \"racemic\")",
+        "time_window_raw": "2024-2026",
+        "window": {
+          "end_month": 12,
+          "end_year": 2026,
+          "granularity": "year",
+          "raw": "2024-2026",
+          "span_months": 36,
+          "start_month": 1,
+          "start_year": 2024
+        }
+      },
+      {
+        "canonical_query": "(\"directional adhesion\" OR \"adhesion anisotropy\") AND (\"peel\" OR \"lap shear\") AND (\"mesogen\" OR \"liquid crystalline\")",
+        "field_scope": "title-abstract-keywords",
+        "fingerprint": "8bc0b3a605ac5f73",
+        "group_id": "G2",
+        "hits": [
+          {
+            "database": "Crossref",
+            "hit_count": 1,
+            "note": "按 DOI 反查确认存在 acsami.6c06193（peel test + lap shear + homeotropic/planar 取向）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          },
+          {
+            "database": "OpenAlex",
+            "hit_count": 1,
+            "note": "按 DOI 反查确认存在 acsami.6c06193（OpenAlex 作品记录）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          }
+        ],
+        "keywords": [
+          "directional adhesion",
+          "anisotropy",
+          "peel",
+          "lap shear",
+          "mesogen alignment"
+        ],
+        "note": "",
+        "operator": "AND",
+        "query": "(\"directional adhesion\" OR \"adhesion anisotropy\") AND (\"peel\" OR \"lap shear\") AND (\"mesogen\" OR \"liquid crystalline\")",
+        "time_window_raw": "2024-2026",
+        "window": {
+          "end_month": 12,
+          "end_year": 2026,
+          "granularity": "year",
+          "raw": "2024-2026",
+          "span_months": 36,
+          "start_month": 1,
+          "start_year": 2024
+        }
+      },
+      {
+        "canonical_query": "(\"helical pitch\" OR \"helical periodicity\") AND (\"chirality\" OR \"supramolecular\") AND (\"adhesion\" OR \"cell adhesion\")",
+        "field_scope": "title-abstract-keywords",
+        "fingerprint": "76a97731df1858f4",
+        "group_id": "G3",
+        "hits": [
+          {
+            "database": "Crossref",
+            "hit_count": 1,
+            "note": "按 DOI 反查确认存在 smll.74236（螺距可编程→细胞粘附 3.21 倍调节）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          },
+          {
+            "database": "OpenAlex",
+            "hit_count": 1,
+            "note": "按 DOI 反查确认存在 smll.74236（OpenAlex 作品记录）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          }
+        ],
+        "keywords": [
+          "helical pitch",
+          "supramolecular chirality",
+          "cell adhesion",
+          "circular dichroism"
+        ],
+        "note": "",
+        "operator": "AND",
+        "query": "(\"helical pitch\" OR \"helical periodicity\") AND (\"chirality\" OR \"supramolecular\") AND (\"adhesion\" OR \"cell adhesion\")",
+        "time_window_raw": "2024-2026",
+        "window": {
+          "end_month": 12,
+          "end_year": 2026,
+          "granularity": "year",
+          "raw": "2024-2026",
+          "span_months": 36,
+          "start_month": 1,
+          "start_year": 2024
+        }
+      },
+      {
+        "canonical_query": "(\"cholesteric\" OR \"chiral nematic\") AND \"epoxy\" AND (\"film\" OR \"adhesive\")",
+        "field_scope": "title-abstract-keywords",
+        "fingerprint": "2c6b09b7aa6df2d7",
+        "group_id": "G4",
+        "hits": [
+          {
+            "database": "Crossref",
+            "hit_count": 1,
+            "note": "按 DOI 反查确认存在 chemistry8020024（手性添加剂制右旋螺旋环氧膜）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          },
+          {
+            "database": "OpenAlex",
+            "hit_count": 1,
+            "note": "按 DOI 反查确认存在 chemistry8020024（OpenAlex 作品记录）",
+            "retrieved_at": "2026-11-17T05:57:39Z"
+          }
+        ],
+        "keywords": [
+          "cholesteric",
+          "epoxy",
+          "chiral additive",
+          "adhesive"
+        ],
+        "note": "",
+        "operator": "AND",
+        "query": "(\"cholesteric\" OR \"chiral nematic\") AND (\"epoxy\") AND (\"film\" OR \"adhesive\")",
+        "time_window_raw": "2024-2026",
+        "window": {
+          "end_month": 12,
+          "end_year": 2026,
+          "granularity": "year",
+          "raw": "2024-2026",
+          "span_months": 36,
+          "start_month": 1,
+          "start_year": 2024
+        }
+      }
+    ],
+    "notice": "非合成材料：4 组检索式由 AI 侧真实 WebSearch 执行，hits 记录本次检索返回的命中页数（非数据库全量命中），检索时间见 retrieved_at。",
+    "project_title": "手性比例与上下左右方向对胶黏剂粘接强度的影响",
+    "reference_date": "2026-11-15",
+    "synthetic": false
+  },
+  "generated_at": "2026-12-27T04:58:26+00:00",
+  "slug": "preliminary_search",
+  "spec_acceptance": "每组关键词记录数据库、检索式、时间窗、命中量；命中量级可支撑判断冷热",
+  "spec_duty": "3-5 组关键词初步检索，记录检索式与命中量",
+  "step": 2
+}

@@ -1,0 +1,124 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "description": "步骤 046 improved_implementation 的合成自检材料：带标签文本样本、基线参数、改进参数、声明差异清单与研究问题清单。用于验证改进算法真实两阶段拟合/预测、差异点逐条绑定研究问题、以及未声明改进的程序化拦截。全部内容为合成材料，非科研证据。",
+  "label_noise_note": "末尾 2 条为刻意设置的标注噪声样本（标签与主导词表相反），用于检验改进算法是否真实计算而非写死全对；其预测结果允许为错。",
+  "labels": ["set_a", "set_b"],
+  "research_questions": [
+    {
+      "id": "RQ-01",
+      "title": "词频特征是否受常见词支配",
+      "statement": "基线使用原始词频作为特征，常见词与判别词的权重相同；本研究问题考察以 TF-IDF 加权替换原始词频能否改变特征分布。"
+    },
+    {
+      "id": "RQ-02",
+      "title": "类别经验先验是否需要均衡修正",
+      "statement": "基线使用按类文档数估计的经验先验；本研究问题考察把先验修正为类别均衡后对决策边界的影响。"
+    },
+    {
+      "id": "RQ-03",
+      "title": "决策阈值是否需要基于训练集校准",
+      "statement": "基线不含任何阈值校准；本研究问题考察在训练集上网格搜索出一个决策偏置并应用到逐条预测是否可行。"
+    },
+    {
+      "id": "RQ-04",
+      "title": "置信度是否需要温度缩放校准",
+      "statement": "基线用温度 1.0 的 softmax 输出置信度；本研究问题考察引入非单位温度缩放后置信度数值如何变化。"
+    }
+  ],
+  "declared_differences": [
+    {
+      "diff_id": "D1",
+      "description": "把原始词频特征替换为 TF-IDF 加权特征（平滑 IDF 乘次线性词频），影响拟合与预测两个阶段的特征权重。",
+      "research_question_id": "RQ-01",
+      "affected_field": "feature_weighting",
+      "before": "count",
+      "after": "tfidf",
+      "kind": "parameter_and_code_path"
+    },
+    {
+      "diff_id": "D2",
+      "description": "把按类文档数估计的经验先验修正为类别均衡先验（每个类别取 1/类别数 的对数）。",
+      "research_question_id": "RQ-02",
+      "affected_field": "prior_mode",
+      "before": "empirical",
+      "after": "balanced",
+      "kind": "parameter_and_code_path"
+    },
+    {
+      "diff_id": "D3",
+      "description": "在训练集上以固定候选网格搜索决策偏置并应用到逐条预测，基线不含任何阈值校准。",
+      "research_question_id": "RQ-03",
+      "affected_field": "calibration_mode",
+      "before": "none",
+      "after": "grid_search",
+      "kind": "parameter_and_code_path"
+    },
+    {
+      "diff_id": "D4",
+      "description": "把置信度 softmax 的温度由 1.0 改为 0.7，对对数分数做温度缩放后再归一化。",
+      "research_question_id": "RQ-04",
+      "affected_field": "confidence_temperature",
+      "before": 1.0,
+      "after": 0.7,
+      "kind": "parameter_and_code_path"
+    }
+  ],
+  "baseline_params": {
+    "seed": 4417,
+    "smoothing_alpha": 1.0,
+    "lowercase": true,
+    "remove_stopwords": true,
+    "min_token_len": 2,
+    "train_fraction": 0.7,
+    "max_features": 0,
+    "tie_break": "lexicographic"
+  },
+  "improved_params": {
+    "seed": 4417,
+    "smoothing_alpha": 1.0,
+    "lowercase": true,
+    "remove_stopwords": true,
+    "min_token_len": 2,
+    "train_fraction": 0.7,
+    "tie_break": "lexicographic",
+    "feature_weighting": "tfidf",
+    "prior_mode": "balanced",
+    "calibration_mode": "grid_search",
+    "confidence_temperature": 0.7,
+    "max_features": 0,
+    "binary_counts": false,
+    "length_norm": false,
+    "sublinear_tf": false,
+    "idf_smooth": true,
+    "grid_min": -1.0,
+    "grid_max": 1.0,
+    "grid_step": 0.1
+  },
+  "samples": [
+    {"id": "a01", "text": "signal stable clear gain robust the", "label": "set_a"},
+    {"id": "a02", "text": "coherent steady aligned signal a", "label": "set_a"},
+    {"id": "a03", "text": "robust clear stable coherent with", "label": "set_a"},
+    {"id": "a04", "text": "gain steady aligned robust is", "label": "set_a"},
+    {"id": "a05", "text": "signal clear coherent gain the", "label": "set_a"},
+    {"id": "a06", "text": "stable robust aligned steady in", "label": "set_a"},
+    {"id": "a07", "text": "clear gain signal coherent and", "label": "set_a"},
+    {"id": "a08", "text": "robust steady stable aligned of", "label": "set_a"},
+    {"id": "a09", "text": "coherent clear gain robust this", "label": "set_a"},
+    {"id": "a10", "text": "signal aligned steady stable that", "label": "set_a"},
+    {"id": "a11", "text": "stable clear coherent signal robust", "label": "set_a"},
+    {"id": "b01", "text": "noisy drift fuzzy loss fragile the", "label": "set_b"},
+    {"id": "b02", "text": "jitter sparse skewed noisy a", "label": "set_b"},
+    {"id": "b03", "text": "fragile loss drift jitter with", "label": "set_b"},
+    {"id": "b04", "text": "fuzzy sparse skewed fragile is", "label": "set_b"},
+    {"id": "b05", "text": "noisy jitter loss sparse the", "label": "set_b"},
+    {"id": "b06", "text": "drift fragile skewed fuzzy in", "label": "set_b"},
+    {"id": "b07", "text": "skewed loss noisy jitter and", "label": "set_b"},
+    {"id": "b08", "text": "sparse fuzzy drift fragile of", "label": "set_b"},
+    {"id": "b09", "text": "jitter skewed loss noisy this", "label": "set_b"},
+    {"id": "b10", "text": "noisy fuzzy sparse drift that", "label": "set_b"},
+    {"id": "b11", "text": "drift loss fragile jitter skewed", "label": "set_b"},
+    {"id": "x21", "text": "noisy drift fuzzy loss fragile", "label": "set_a"},
+    {"id": "x22", "text": "signal stable clear gain robust", "label": "set_b"}
+  ]
+}

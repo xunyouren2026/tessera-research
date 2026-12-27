@@ -1,0 +1,54 @@
+{
+  "cluster_count": 147,
+  "data_origin": "RESEARCHER_INPUT",
+  "duplicate_reasons": {
+    "doi_exact_match": 50,
+    "title_fingerprint_equal": 1
+  },
+  "generated_at": "2026-12-27T05:00:51+00:00",
+  "identity": {
+    "equation": "identified - duplicates_removed = deduplicated",
+    "holds": true,
+    "left_side": 147,
+    "right_side": 147
+  },
+  "preprint_link_count": 0,
+  "prisma": {
+    "by_reason": {
+      "doi_exact_match": 50,
+      "title_fingerprint_equal": 1
+    },
+    "deduplicated": 147,
+    "duplicates_removed": 51,
+    "identified": 198,
+    "identity_equation": "identified - duplicates_removed = deduplicated",
+    "identity_holds": true,
+    "stages": {
+      "deduplicated": 147,
+      "duplicates_removed": 51,
+      "identified": 198
+    }
+  },
+  "prisma_flow": {
+    "deduplicated": 147,
+    "identified": 198,
+    "removed_as_duplicate": 51
+  },
+  "slug": "deduplication",
+  "spec_acceptance": "记录 identified→deduplicated 数量；DOI/标题双重判重",
+  "spec_duty": "去重，记录前后数量",
+  "statement": "计数由输入记录实算；判重仅为标识符与题名字符串层面，不评价文献质量，也不声称已联网核实元数据。",
+  "step": 15,
+  "thresholds": {
+    "blocking_enabled": true,
+    "fingerprint_min_tokens": 2,
+    "jaccard_threshold": 0.75,
+    "jw_threshold": 0.92,
+    "jw_token_support": 0.4,
+    "lev_threshold": 0.9,
+    "max_prefix_len": 4,
+    "min_title_chars": 3,
+    "prefix_scale": 0.1,
+    "preprint_linking_enabled": true
+  }
+}

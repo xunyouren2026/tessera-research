@@ -1,0 +1,120 @@
+{
+  "bipartite": {
+    "by_gap": {
+      "G02": [
+        "P06"
+      ],
+      "G04": [
+        "P05"
+      ],
+      "G05": [
+        "P05"
+      ]
+    },
+    "by_ref": {
+      "P05": [
+        "G04",
+        "G05"
+      ],
+      "P06": [
+        "G02"
+      ]
+    },
+    "edge_count": 3,
+    "gap_degree": {
+      "G02": 1,
+      "G04": 1,
+      "G05": 1
+    },
+    "multi_gap_refs": [
+      "P05"
+    ],
+    "multi_supported_gaps": [],
+    "ref_degree": {
+      "P05": 2,
+      "P06": 1
+    }
+  },
+  "blank_score_formula": "0.30*negation + 0.25*basis + 0.20*citation + 0.15*min(1,len/40) + 0.10*min(1,overlap*3)",
+  "counts": {
+    "contradiction_count": 0,
+    "dangling_count": 0,
+    "duplicate_count": 0,
+    "edge_count": 3,
+    "gap_count": 4,
+    "reference_count": 2
+  },
+  "coverage": {
+    "coverage_count": 3,
+    "coverage_ratio": 1.0,
+    "dominant_type": "unexplored",
+    "entropy": 1.5,
+    "gap_total": 4,
+    "min_coverage_met": true,
+    "normalized_entropy": 0.946395,
+    "rare_type": "flawed",
+    "type_counts": {
+      "flawed": 1,
+      "new_scenario": 1,
+      "unexplored": 2
+    }
+  },
+  "coverage_formula": "type_distribution -> coverage_count/len(GAP_TYPES) -> Shannon_entropy(log2) / log2(3)",
+  "evidence_score_formula": "0.45*min(1,support/2) + 0.30*blank_score + 0.15*confidence_weight + 0.10*density",
+  "link_weights": {
+    "per_gap_total": {
+      "G02": 1.0,
+      "G04": 1.0,
+      "G05": 1.0
+    },
+    "reference_strength": {
+      "P05": 2.0,
+      "P06": 1.0
+    },
+    "weighted_edge_count": 3
+  },
+  "score_summary": {
+    "count": 4,
+    "max": 0.766,
+    "mean": 0.542156,
+    "min": 0.32325
+  },
+  "scores": [
+    {
+      "blank_score": 0.97,
+      "confidence_term": 1.0,
+      "density": 1.0,
+      "evidence_score": 0.766,
+      "gap_id": "G05",
+      "rank": 1,
+      "valid_support": 1
+    },
+    {
+      "blank_score": 0.98125,
+      "confidence_term": 0.6,
+      "density": 1.0,
+      "evidence_score": 0.709375,
+      "gap_id": "G02",
+      "rank": 2,
+      "valid_support": 1
+    },
+    {
+      "blank_score": 0.0,
+      "confidence_term": 0.3,
+      "density": 1.0,
+      "evidence_score": 0.37,
+      "gap_id": "G04",
+      "rank": 3,
+      "valid_support": 1
+    },
+    {
+      "blank_score": 0.7775,
+      "confidence_term": 0.6,
+      "density": 0.0,
+      "evidence_score": 0.32325,
+      "gap_id": "G03",
+      "rank": 4,
+      "valid_support": 0
+    }
+  ]
+}

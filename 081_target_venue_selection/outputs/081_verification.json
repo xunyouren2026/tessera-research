@@ -1,0 +1,65 @@
+{
+  "artifact_hashes": {
+    "081_candidate_scores.csv": "05ca8b288b3499d3144428abcc345a3e9145fb274bf4d36cacb7443a2a592029",
+    "081_format_checklist.csv": "d108807a6fb5a3df9658d94acdc7eafc96390fa7b3d673e3689d784ceb5c2c14",
+    "081_selection.json": "139dd2389e2267c6b4d89370a032640aad065541e3b13c7587a2a39c30a91b16",
+    "081_self_test.json": "80241de5d663c12f08043343bde49a8dac9d3815a57c7edc9604db49c445322a",
+    "081_template_manifest.json": "ca8086da5d8e039a476cf062a4310e04e5ad7c0b583b7440a6eb8e2e283bbe2f",
+    "081_venue.md": "badf8df69b7542ce0e5b1ded1f3d651aab030a2b60b09d4ab8b9c93f81837df6"
+  },
+  "as_of": "2026-11-16",
+  "backup_id": "SYNV03",
+  "blocking_count": 0,
+  "core_coverage_primary": 1.0,
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "eligible_total": 3,
+  "fingerprint": "56886e14f0aa0fbd913a634ef96c9fc2c6e90c8d91c6bfeb6f1f99e7323a75b9",
+  "gate_state": "ready_with_mandatory_gaps",
+  "mandatory_missing": 2,
+  "primary_id": "SYNV01",
+  "recompute_check": {
+    "checked_checklist": 7,
+    "checked_scores": 5,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_fingerprint": "56886e14f0aa0fbd913a634ef96c9fc2c6e90c8d91c6bfeb6f1f99e7323a75b9"
+  },
+  "run_ts": "2026-12-27T04:27:28+00:00",
+  "self_test": {
+    "passed": 123,
+    "total": 123
+  },
+  "slug": "target_venue_selection",
+  "step": 81,
+  "upstream": {
+    "approval_cross_check": {
+      "cross_checked": false,
+      "declared_total": 0,
+      "only_declared": [],
+      "only_upstream": [],
+      "reason": "输入未声明已放行主张编号，仅记录上游放行数量",
+      "upstream_total": 2
+    },
+    "artifact": "080_discussion_approval/outputs/080_approval.md",
+    "available": true,
+    "files": [
+      "080_approval.md"
+    ],
+    "gate_state": "evidence_mismatch",
+    "reason": "上游 080 记录可用，放行清单 2 条；输入未声明已放行主张编号，仅记录上游放行数量",
+    "record_parsed": true,
+    "released_claim_ids": [
+      "MC01",
+      "MC06"
+    ],
+    "released_total": 2,
+    "section_total": 9,
+    "step": 80
+  },
+  "violation_codes": {
+    "APC_OVER_BUDGET": 1,
+    "LOW_ACCEPTANCE_RATE": 1,
+    "QUARTILE_UNKNOWN": 1
+  },
+  "warning_count": 3
+}

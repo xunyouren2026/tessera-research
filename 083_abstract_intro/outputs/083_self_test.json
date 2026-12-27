@@ -1,0 +1,2577 @@
+{
+  "cases": [
+    {
+      "actual": "abstract_intro",
+      "expected": "abstract_intro",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "083_abstract_intro.md",
+      "expected": "083_abstract_intro.md",
+      "name": "artifact_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "abstract_roles_four",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "intro_roles_three",
+      "passed": true
+    },
+    {
+      "actual": [
+        "error",
+        "warning",
+        "info"
+      ],
+      "expected": [
+        "error",
+        "warning",
+        "info"
+      ],
+      "name": "severity_order_error_first",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "ABC123",
+      "expected": "ABC123",
+      "name": "fold_width_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "split_sentences_chinese",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "split_sentences_english",
+      "passed": true
+    },
+    {
+      "actual": [
+        "没有句末标点"
+      ],
+      "expected": [
+        "没有句末标点"
+      ],
+      "name": "split_sentences_no_terminator",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "split_sentences_empty",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "split_sentences_decimal",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "split_sentences_quoted",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "text_metrics_effective_known",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "text_metrics_cjk_known",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "text_metrics_latin_known",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_same",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "sequence_ratio_one_edit",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_both_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "分割",
+        "割一",
+        "一致",
+        "致性"
+      ],
+      "expected": [
+        "分割",
+        "割一",
+        "一致",
+        "致性"
+      ],
+      "name": "tokenize_cjk_bigrams",
+      "passed": true
+    },
+    {
+      "actual": [
+        "dice",
+        "score"
+      ],
+      "expected": [
+        "dice",
+        "score"
+      ],
+      "name": "tokenize_latin_stopwords",
+      "passed": true
+    },
+    {
+      "actual": "均值",
+      "expected": "均值",
+      "name": "normalize_metric_strips_tail",
+      "passed": true
+    },
+    {
+      "actual": "均值",
+      "expected": "均值",
+      "name": "normalize_metric_strips_direction",
+      "passed": true
+    },
+    {
+      "actual": "没有标点。",
+      "expected": "没有标点。",
+      "name": "ensure_terminator_adds",
+      "passed": true
+    },
+    {
+      "actual": "已有标点。",
+      "expected": "已有标点。",
+      "name": "ensure_terminator_keeps",
+      "passed": true
+    },
+    {
+      "actual": "甲。乙。",
+      "expected": "甲。乙。",
+      "name": "join_sentences_chinese",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "count_citations_numeric",
+      "passed": true
+    },
+    {
+      "actual": 0.83,
+      "expected": 0.83,
+      "name": "quantity_value_known",
+      "passed": true
+    },
+    {
+      "actual": "分割均值",
+      "expected": "分割均值",
+      "name": "quantity_metric_known",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5.0,
+      "name": "quantity_range_high",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "quantity_direction_sign",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "direction_conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": {
+        "key": "abstract.problem",
+        "order": 0,
+        "paragraph": 0,
+        "role": "problem",
+        "section": "abstract",
+        "source": "input.abstract",
+        "text": "一句合成陈述。"
+      },
+      "expected": {
+        "key": "abstract.problem",
+        "order": 0,
+        "paragraph": 0,
+        "role": "problem",
+        "section": "abstract",
+        "source": "input.abstract",
+        "text": "一句合成陈述。"
+      },
+      "name": "element_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "chars": 9,
+        "cjk": 7,
+        "classified_role": "problem",
+        "cue_hits": [
+          "问题"
+        ],
+        "cue_score": 1.0,
+        "digit_groups": 0,
+        "effective_length": 7,
+        "index": 1,
+        "keyword_hits": [
+          "合成"
+        ],
+        "latin_words": 0,
+        "quantity_count": 0,
+        "role": "problem",
+        "section": "abstract",
+        "sentence_index": 1,
+        "text": "一句合成陈述。"
+      },
+      "expected": {
+        "chars": 9,
+        "cjk": 7,
+        "classified_role": "problem",
+        "cue_hits": [
+          "问题"
+        ],
+        "cue_score": 1.0,
+        "digit_groups": 0,
+        "effective_length": 7,
+        "index": 1,
+        "keyword_hits": [
+          "合成"
+        ],
+        "latin_words": 0,
+        "quantity_count": 0,
+        "role": "problem",
+        "section": "abstract",
+        "sentence_index": 1,
+        "text": "一句合成陈述。"
+      },
+      "name": "sentence_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "chars": 6,
+        "citation_count": 0,
+        "effective_length": 4,
+        "element_keys": [
+          "introduction.importance"
+        ],
+        "heading": "研究重要性",
+        "index": 1,
+        "role": "importance",
+        "sentences": [
+          "甲。",
+          "乙。"
+        ],
+        "text": "甲。乙。"
+      },
+      "expected": {
+        "chars": 6,
+        "citation_count": 0,
+        "effective_length": 4,
+        "element_keys": [
+          "introduction.importance"
+        ],
+        "heading": "研究重要性",
+        "index": 1,
+        "role": "importance",
+        "sentences": [
+          "甲。",
+          "乙。"
+        ],
+        "text": "甲。乙。"
+      },
+      "name": "paragraph_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "abstract_too_long",
+        "detail": "长度超限",
+        "evidence": "083_abstract_intro.md",
+        "severity": "error",
+        "subject": "abstract"
+      },
+      "expected": {
+        "code": "abstract_too_long",
+        "detail": "长度超限",
+        "evidence": "083_abstract_intro.md",
+        "severity": "error",
+        "subject": "abstract"
+      },
+      "name": "issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract_max_effective": 360,
+        "abstract_min_effective": 130,
+        "abstract_sentence_count": 4,
+        "abstract_sentence_max_effective": 120,
+        "contribution_link_min": 0.15,
+        "duplicate_threshold": 0.6,
+        "intro_max_paragraph_effective": 480,
+        "intro_min_paragraph_effective": 50,
+        "keyword_coverage_min": 0.6,
+        "min_contributions": 2,
+        "min_prior_work": 2,
+        "quantity_value_tolerance": 0.0
+      },
+      "expected": {
+        "abstract_max_effective": 360,
+        "abstract_min_effective": 130,
+        "abstract_sentence_count": 4,
+        "abstract_sentence_max_effective": 120,
+        "contribution_link_min": 0.15,
+        "duplicate_threshold": 0.6,
+        "intro_max_paragraph_effective": 480,
+        "intro_min_paragraph_effective": 50,
+        "keyword_coverage_min": 0.6,
+        "min_contributions": 2,
+        "min_prior_work": 2,
+        "quantity_value_tolerance": 0.0
+      },
+      "name": "constraint_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "direction": "",
+        "high": null,
+        "metric": "分割均值",
+        "position": 7,
+        "role": "result",
+        "section": "abstract",
+        "sentence_index": 1,
+        "sign": 0,
+        "text": "0.83",
+        "unit": "",
+        "value": 0.83
+      },
+      "expected": {
+        "direction": "",
+        "high": null,
+        "metric": "分割均值",
+        "position": 7,
+        "role": "result",
+        "section": "abstract",
+        "sentence_index": 1,
+        "sign": 0,
+        "text": "0.83",
+        "unit": "",
+        "value": 0.83
+      },
+      "name": "quantity_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract_elements": [
+          {
+            "key": "abstract.problem",
+            "order": 0,
+            "paragraph": 0,
+            "role": "problem",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。"
+          },
+          {
+            "key": "abstract.method",
+            "order": 1,
+            "paragraph": 0,
+            "role": "method",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。"
+          },
+          {
+            "key": "abstract.result",
+            "order": 2,
+            "paragraph": 0,
+            "role": "result",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。"
+          },
+          {
+            "key": "abstract.conclusion",
+            "order": 3,
+            "paragraph": 0,
+            "role": "conclusion",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+          }
+        ],
+        "citation_marks": 2,
+        "constraints_raw": {
+          "abstract_max_effective": 360,
+          "abstract_min_effective": 130,
+          "abstract_sentence_max_effective": 120,
+          "contribution_link_min": 0.15,
+          "duplicate_threshold": 0.6,
+          "intro_max_paragraph_effective": 480,
+          "intro_min_paragraph_effective": 50,
+          "keyword_coverage_min": 0.6,
+          "min_contributions": 2,
+          "min_prior_work": 2,
+          "quantity_value_tolerance": 0.0
+        },
+        "cues_raw": {},
+        "intro_elements": [
+          {
+            "key": "introduction.importance",
+            "order": 4,
+            "paragraph": 1,
+            "role": "importance",
+            "section": "introduction",
+            "source": "input.introduction.importance",
+            "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+          },
+          {
+            "key": "introduction.prior_work.1",
+            "order": 5,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。"
+          },
+          {
+            "key": "introduction.prior_work.2",
+            "order": 6,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。"
+          },
+          {
+            "key": "introduction.limitation",
+            "order": 7,
+            "paragraph": 2,
+            "role": "limitation",
+            "section": "introduction",
+            "source": "input.introduction.limitation",
+            "text": "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+          },
+          {
+            "key": "introduction.contribution.1",
+            "order": 8,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。"
+          },
+          {
+            "key": "introduction.contribution.2",
+            "order": 9,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+          }
+        ],
+        "keywords": [
+          "半监督分割",
+          "标注稀缺",
+          "一致性正则"
+        ],
+        "manuscript": {
+          "language": "zh",
+          "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+          "synthetic": true,
+          "title": "合成自检：半监督分割流程的摘要与引言",
+          "venue": "自检用虚拟投稿模板",
+          "version": "v1"
+        }
+      },
+      "expected": {
+        "abstract_elements": [
+          {
+            "key": "abstract.problem",
+            "order": 0,
+            "paragraph": 0,
+            "role": "problem",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。"
+          },
+          {
+            "key": "abstract.method",
+            "order": 1,
+            "paragraph": 0,
+            "role": "method",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。"
+          },
+          {
+            "key": "abstract.result",
+            "order": 2,
+            "paragraph": 0,
+            "role": "result",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。"
+          },
+          {
+            "key": "abstract.conclusion",
+            "order": 3,
+            "paragraph": 0,
+            "role": "conclusion",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+          }
+        ],
+        "citation_marks": 2,
+        "constraints_raw": {
+          "abstract_max_effective": 360,
+          "abstract_min_effective": 130,
+          "abstract_sentence_max_effective": 120,
+          "contribution_link_min": 0.15,
+          "duplicate_threshold": 0.6,
+          "intro_max_paragraph_effective": 480,
+          "intro_min_paragraph_effective": 50,
+          "keyword_coverage_min": 0.6,
+          "min_contributions": 2,
+          "min_prior_work": 2,
+          "quantity_value_tolerance": 0.0
+        },
+        "cues_raw": {},
+        "intro_elements": [
+          {
+            "key": "introduction.importance",
+            "order": 4,
+            "paragraph": 1,
+            "role": "importance",
+            "section": "introduction",
+            "source": "input.introduction.importance",
+            "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+          },
+          {
+            "key": "introduction.prior_work.1",
+            "order": 5,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。"
+          },
+          {
+            "key": "introduction.prior_work.2",
+            "order": 6,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。"
+          },
+          {
+            "key": "introduction.limitation",
+            "order": 7,
+            "paragraph": 2,
+            "role": "limitation",
+            "section": "introduction",
+            "source": "input.introduction.limitation",
+            "text": "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+          },
+          {
+            "key": "introduction.contribution.1",
+            "order": 8,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。"
+          },
+          {
+            "key": "introduction.contribution.2",
+            "order": 9,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+          }
+        ],
+        "keywords": [
+          "半监督分割",
+          "标注稀缺",
+          "一致性正则"
+        ],
+        "manuscript": {
+          "language": "zh",
+          "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+          "synthetic": true,
+          "title": "合成自检：半监督分割流程的摘要与引言",
+          "venue": "自检用虚拟投稿模板",
+          "version": "v1"
+        }
+      },
+      "name": "parsed_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "parse_abstract_element_count",
+      "passed": true
+    },
+    {
+      "actual": "AbstractSchemaError",
+      "expected": "AbstractSchemaError",
+      "name": "raises_AbstractSchemaError_parse_payload",
+      "passed": true
+    },
+    {
+      "actual": "AbstractSchemaError",
+      "expected": "AbstractSchemaError",
+      "name": "raises_AbstractSchemaError_parse_payload",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_contribution_string_split",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "constraints_default_sentence_count",
+      "passed": true
+    },
+    {
+      "actual": "ConstraintError",
+      "expected": "ConstraintError",
+      "name": "raises_ConstraintError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": "ConstraintError",
+      "expected": "ConstraintError",
+      "name": "raises_ConstraintError_from_dict",
+      "passed": true
+    },
+    {
+      "actual": [
+        "稀缺"
+      ],
+      "expected": [
+        "稀缺"
+      ],
+      "name": "cues_override_applied",
+      "passed": true
+    },
+    {
+      "actual": "ConstraintError",
+      "expected": "ConstraintError",
+      "name": "raises_ConstraintError_parse_cues",
+      "passed": true
+    },
+    {
+      "actual": "method",
+      "expected": "method",
+      "name": "classify_method_sentence",
+      "passed": true
+    },
+    {
+      "actual": "conclusion",
+      "expected": "conclusion",
+      "name": "classify_conclusion_sentence",
+      "passed": true
+    },
+    {
+      "actual": "result",
+      "expected": "result",
+      "name": "classify_result_sentence",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "role_mismatch_warning",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "good_bundle_error_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "good_bundle_sentence_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "problem",
+        "method",
+        "result",
+        "conclusion"
+      ],
+      "expected": [
+        "problem",
+        "method",
+        "result",
+        "conclusion"
+      ],
+      "name": "good_bundle_role_sequence",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "good_bundle_keyword_coverage",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "good_bundle_paragraph_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "good_bundle_prior_work_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "good_bundle_contribution_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "good_bundle_all_constraints_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "good_bundle_issue_severities",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "multi_sentence_role_detected",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "multi_sentence_count_five",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "short_abstract_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "long_abstract_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "keyword_coverage_low_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "element_redundant_detected",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "duplicate_similarity_one",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numeric_conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "intro_missing_paragraph_detected",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "intro_missing_paragraph_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "prior_work_insufficient_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contribution_untraceable_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "contribution_weakly_linked_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "intro_paragraph_too_long_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_abstract_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_intro_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_author_gate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_lists_issues",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "markdown_abstract_block_sentences",
+      "passed": true
+    },
+    {
+      "actual": [
+        "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。",
+        "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。",
+        "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。",
+        "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+      ],
+      "expected": [
+        "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。",
+        "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。",
+        "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。",
+        "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+      ],
+      "name": "markdown_abstract_matches_bundle",
+      "passed": true
+    },
+    {
+      "actual": {
+        "contribution": 75,
+        "importance": 57,
+        "limitation": 100
+      },
+      "expected": {
+        "contribution": 75,
+        "importance": 57,
+        "limitation": 100
+      },
+      "name": "markdown_paragraph_lengths_match",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_provenance_section",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "element_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "sentence_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "issue_rows_match_bundle",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "issue_rows_sorted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "author_actions_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "author_actions_mentions_confirm",
+      "passed": true
+    },
+    {
+      "actual": "7428f33d771efd7e9bf7f72a8f4e9a5928450ae383cfe3c094264707a5265fc5",
+      "expected": "7428f33d771efd7e9bf7f72a8f4e9a5928450ae383cfe3c094264707a5265fc5",
+      "name": "fingerprint_reproducible",
+      "passed": true
+    },
+    {
+      "actual": "7428f33d771efd7e9bf7f72a8f4e9a5928450ae383cfe3c094264707a5265fc5",
+      "expected": "7428f33d771efd7e9bf7f72a8f4e9a5928450ae383cfe3c094264707a5265fc5",
+      "name": "fingerprint_matches_payload",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abstract": {
+          "classified_sequence": [
+            "problem",
+            "method",
+            "result",
+            "conclusion"
+          ],
+          "keyword_coverage": {
+            "coverage": 1.0,
+            "hit_count": 3,
+            "hits": [
+              "半监督分割",
+              "标注稀缺",
+              "一致性正则"
+            ],
+            "keywords": [
+              "半监督分割",
+              "标注稀缺",
+              "一致性正则"
+            ],
+            "missing": [],
+            "total": 3
+          },
+          "metrics": {
+            "chars": 181,
+            "cjk": 163,
+            "digit_groups": 1,
+            "effective_length": 164,
+            "latin_words": 0,
+            "punctuation_runs": 14
+          },
+          "role_sequence": [
+            "problem",
+            "method",
+            "result",
+            "conclusion"
+          ],
+          "sentence_count": 4,
+          "sentences": [
+            {
+              "chars": 51,
+              "cjk": 48,
+              "classified_role": "problem",
+              "cue_hits": [
+                "难以",
+                "稀缺"
+              ],
+              "cue_score": 2.0,
+              "digit_groups": 0,
+              "effective_length": 48,
+              "index": 1,
+              "keyword_hits": [
+                "标注稀缺"
+              ],
+              "latin_words": 0,
+              "quantity_count": 0,
+              "role": "problem",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。"
+            },
+            {
+              "chars": 47,
+              "cjk": 44,
+              "classified_role": "method",
+              "cue_hits": [
+                "框架",
+                "采用",
+                "构建",
+                "引入"
+              ],
+              "cue_score": 4.0,
+              "digit_groups": 0,
+              "effective_length": 44,
+              "index": 2,
+              "keyword_hits": [
+                "半监督分割",
+                "一致性正则"
+              ],
+              "latin_words": 0,
+              "quantity_count": 0,
+              "role": "method",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。"
+            },
+            {
+              "chars": 43,
+              "cjk": 35,
+              "classified_role": "result",
+              "cue_hits": [
+                "数据",
+                "指标",
+                "达到",
+                "均值"
+              ],
+              "cue_score": 4.0,
+              "digit_groups": 1,
+              "effective_length": 36,
+              "index": 3,
+              "keyword_hits": [],
+              "latin_words": 0,
+              "quantity_count": 1,
+              "role": "result",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。"
+            },
+            {
+              "chars": 40,
+              "cjk": 36,
+              "classified_role": "conclusion",
+              "cue_hits": [
+                "因此",
+                "可用",
+                "具备",
+                "可复现"
+              ],
+              "cue_score": 4.0,
+              "digit_groups": 0,
+              "effective_length": 36,
+              "index": 4,
+              "keyword_hits": [
+                "标注稀缺"
+              ],
+              "latin_words": 0,
+              "quantity_count": 0,
+              "role": "conclusion",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+            }
+          ],
+          "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+        },
+        "author_gate": {
+          "actions": [
+            "逐句确认摘要四要素的措辞与数值均由作者认可",
+            "确认引言三段（重要性/局限/贡献）与目标期刊结构要求一致",
+            "确认已有工作的引用编号与参考文献表一致"
+          ],
+          "requires_human": true,
+          "status": "pending_author_review"
+        },
+        "constraint_rows": [
+          {
+            "constraint": "abstract_sentence_count",
+            "lower": 4.0,
+            "measured": 4.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 4.0
+          },
+          {
+            "constraint": "abstract_effective_length",
+            "lower": 130.0,
+            "measured": 164.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 360.0
+          },
+          {
+            "constraint": "abstract_sentence_max_effective",
+            "lower": 0.0,
+            "measured": 48.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 120.0
+          },
+          {
+            "constraint": "abstract_keyword_coverage",
+            "lower": 0.6,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "keywords",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "abstract_duplicate_similarity",
+            "lower": 0.0,
+            "measured": 0.090909,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 0.6
+          },
+          {
+            "constraint": "abstract_quantity_conflict_count",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "intro_paragraph_effective_length[importance]",
+            "lower": 50.0,
+            "measured": 57.0,
+            "ok": true,
+            "scope": "importance",
+            "status": "ok",
+            "upper": 480.0
+          },
+          {
+            "constraint": "intro_paragraph_effective_length[limitation]",
+            "lower": 50.0,
+            "measured": 100.0,
+            "ok": true,
+            "scope": "limitation",
+            "status": "ok",
+            "upper": 480.0
+          },
+          {
+            "constraint": "intro_paragraph_effective_length[contribution]",
+            "lower": 50.0,
+            "measured": 75.0,
+            "ok": true,
+            "scope": "contribution",
+            "status": "ok",
+            "upper": 480.0
+          },
+          {
+            "constraint": "intro_prior_work_count",
+            "lower": 2.0,
+            "measured": 2.0,
+            "ok": true,
+            "scope": "limitation",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "intro_contribution_count",
+            "lower": 2.0,
+            "measured": 2.0,
+            "ok": true,
+            "scope": "contribution",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "contribution_linkage_min",
+            "lower": 0.15,
+            "measured": 0.384615,
+            "ok": true,
+            "scope": "contribution",
+            "status": "ok",
+            "upper": 1.0
+          }
+        ],
+        "constraints": {
+          "abstract_max_effective": 360,
+          "abstract_min_effective": 130,
+          "abstract_sentence_count": 4,
+          "abstract_sentence_max_effective": 120,
+          "contribution_link_min": 0.15,
+          "duplicate_threshold": 0.6,
+          "intro_max_paragraph_effective": 480,
+          "intro_min_paragraph_effective": 50,
+          "keyword_coverage_min": 0.6,
+          "min_contributions": 2,
+          "min_prior_work": 2,
+          "quantity_value_tolerance": 0.0
+        },
+        "cues": {
+          "conclusion": [
+            "因此",
+            "说明",
+            "表明",
+            "可用",
+            "适用",
+            "具备",
+            "推广",
+            "价值",
+            "可复现",
+            "结论"
+          ],
+          "contribution": [
+            "贡献",
+            "提供",
+            "给出",
+            "设计",
+            "实现",
+            "发布",
+            "复现",
+            "公开",
+            "首次",
+            "框架"
+          ],
+          "importance": [
+            "重要",
+            "关键",
+            "核心",
+            "意义",
+            "价值",
+            "基础",
+            "广泛"
+          ],
+          "limitation": [
+            "局限",
+            "不足",
+            "依赖",
+            "缺乏",
+            "难以",
+            "成本",
+            "偏差",
+            "受限于",
+            "空白",
+            "迁移"
+          ],
+          "method": [
+            "方法",
+            "框架",
+            "模型",
+            "算法",
+            "流程",
+            "策略",
+            "采用",
+            "构建",
+            "设计",
+            "引入",
+            "结合",
+            "实现"
+          ],
+          "problem": [
+            "问题",
+            "挑战",
+            "困难",
+            "瓶颈",
+            "不足",
+            "缺乏",
+            "难以",
+            "受限于",
+            "需求",
+            "稀缺",
+            "尚未"
+          ],
+          "result": [
+            "结果",
+            "数据",
+            "指标",
+            "达到",
+            "相比",
+            "对照",
+            "评测",
+            "实验",
+            "曲线",
+            "均值"
+          ]
+        },
+        "elements": [
+          {
+            "key": "abstract.problem",
+            "order": 0,
+            "paragraph": 0,
+            "role": "problem",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。"
+          },
+          {
+            "key": "abstract.method",
+            "order": 1,
+            "paragraph": 0,
+            "role": "method",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。"
+          },
+          {
+            "key": "abstract.result",
+            "order": 2,
+            "paragraph": 0,
+            "role": "result",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。"
+          },
+          {
+            "key": "abstract.conclusion",
+            "order": 3,
+            "paragraph": 0,
+            "role": "conclusion",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+          },
+          {
+            "key": "introduction.importance",
+            "order": 4,
+            "paragraph": 1,
+            "role": "importance",
+            "section": "introduction",
+            "source": "input.introduction.importance",
+            "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+          },
+          {
+            "key": "introduction.prior_work.1",
+            "order": 5,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。"
+          },
+          {
+            "key": "introduction.prior_work.2",
+            "order": 6,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。"
+          },
+          {
+            "key": "introduction.limitation",
+            "order": 7,
+            "paragraph": 2,
+            "role": "limitation",
+            "section": "introduction",
+            "source": "input.introduction.limitation",
+            "text": "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+          },
+          {
+            "key": "introduction.contribution.1",
+            "order": 8,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。"
+          },
+          {
+            "key": "introduction.contribution.2",
+            "order": 9,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+          }
+        ],
+        "fingerprint": "7428f33d771efd7e9bf7f72a8f4e9a5928450ae383cfe3c094264707a5265fc5",
+        "fingerprint_payload": {
+          "abstract_sha256": "5410b405e5cacae90057cc7f94b6d76e0360335abcf762d462bd7f9519c60b08",
+          "constraints": {
+            "abstract_max_effective": 360,
+            "abstract_min_effective": 130,
+            "abstract_sentence_count": 4,
+            "abstract_sentence_max_effective": 120,
+            "contribution_link_min": 0.15,
+            "duplicate_threshold": 0.6,
+            "intro_max_paragraph_effective": 480,
+            "intro_min_paragraph_effective": 50,
+            "keyword_coverage_min": 0.6,
+            "min_contributions": 2,
+            "min_prior_work": 2,
+            "quantity_value_tolerance": 0.0
+          },
+          "elements": [
+            {
+              "key": "abstract.problem",
+              "role": "problem",
+              "sha256": "05729a1566c92a0e0f594a38bd4c3fd3ccbb98e89c61c61d66a2f86d20aca2ca"
+            },
+            {
+              "key": "abstract.method",
+              "role": "method",
+              "sha256": "90254f7677d15c37fae2f8ebcb9826a0470b92cd3dc92249981ff826262d7f0d"
+            },
+            {
+              "key": "abstract.result",
+              "role": "result",
+              "sha256": "00727fe50ad52c8b1f22c37135e672a23eb36ccbad002f465f0f53d4395b7664"
+            },
+            {
+              "key": "abstract.conclusion",
+              "role": "conclusion",
+              "sha256": "b1d129dbdfc917db8ca7cfa7de33046773dadba3829d02cd6b76da34738985ca"
+            },
+            {
+              "key": "introduction.importance",
+              "role": "importance",
+              "sha256": "2cd527002fbe9b50a0ec5404b9c7179893228545b50c74cfa83609501fad57c9"
+            },
+            {
+              "key": "introduction.prior_work.1",
+              "role": "prior_work",
+              "sha256": "9eaf50734e931d39db7eb30aa250553ad8c2652b319958c3204f95f76ee5b27d"
+            },
+            {
+              "key": "introduction.prior_work.2",
+              "role": "prior_work",
+              "sha256": "b5c0c50b9115c9dc006011765f2c30216026bc35f09d7c854b45bba02292b5fc"
+            },
+            {
+              "key": "introduction.limitation",
+              "role": "limitation",
+              "sha256": "f23a968a0971902b65ce504658110884cda9e0242cfcd4cd34a897694f00afc9"
+            },
+            {
+              "key": "introduction.contribution.1",
+              "role": "contribution",
+              "sha256": "394c628455bb6e69db313094f47a60449825f7b87ff1f9f90b108c8c9900457a"
+            },
+            {
+              "key": "introduction.contribution.2",
+              "role": "contribution",
+              "sha256": "db704608c44d35dd40228d6a107b3e7f62492f4564a540c1b530093ddaa6dd80"
+            }
+          ],
+          "introduction_sha256": "bd46827e0f76bfe9b4eaac5662460b8414cafaea8af26fcfa9620b3173cc41d3",
+          "issues": [
+            {
+              "code": "notes_unavailable",
+              "detail": "未提供作者附注（可选输入），确认清单仅由实测结果推导",
+              "evidence": "083_structure.json",
+              "severity": "info",
+              "subject": "author_notes"
+            },
+            {
+              "code": "upstream_unavailable",
+              "detail": "自测未提供上游产物",
+              "evidence": "083_structure.json",
+              "severity": "info",
+              "subject": "step:082"
+            }
+          ],
+          "keywords": [
+            "半监督分割",
+            "标注稀缺",
+            "一致性正则"
+          ],
+          "manuscript": {
+            "language": "zh",
+            "title": "合成自检：半监督分割流程的摘要与引言",
+            "venue": "自检用虚拟投稿模板",
+            "version": "v1"
+          },
+          "stats": {
+            "abstract_chars": 181,
+            "abstract_duplicate_max": 0.090909,
+            "abstract_effective_length": 164,
+            "abstract_element_count": 4,
+            "abstract_role_mismatch_total": 0,
+            "abstract_sentence_count": 4,
+            "abstract_sentence_max_effective": 48,
+            "citation_total": 2,
+            "conflict_total": 0,
+            "constraint_failed": 0,
+            "constraint_total": 12,
+            "contribution_count": 2,
+            "contribution_link_min_observed": 0.384615,
+            "element_total": 10,
+            "error_total": 0,
+            "info_total": 2,
+            "intro_chars": 253,
+            "intro_effective_length": 232,
+            "intro_element_count": 6,
+            "intro_paragraph_count": 3,
+            "intro_sentence_total": 7,
+            "issue_total": 2,
+            "keyword_coverage": 1.0,
+            "keyword_hit_count": 3,
+            "keyword_total": 3,
+            "linked_contribution_count": 2,
+            "prior_work_count": 2,
+            "quantity_total": 1,
+            "upstream_available": false,
+            "upstream_number_found": 0,
+            "upstream_number_total": 1,
+            "warning_total": 0
+          },
+          "upstream_available": false,
+          "upstream_sha256": ""
+        },
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "introduction": {
+          "metrics": {
+            "chars": 253,
+            "cjk": 230,
+            "digit_groups": 2,
+            "effective_length": 232,
+            "latin_words": 0,
+            "punctuation_runs": 17
+          },
+          "paragraph_count": 3,
+          "paragraphs": [
+            {
+              "chars": 61,
+              "citation_count": 0,
+              "effective_length": 57,
+              "element_keys": [
+                "introduction.importance"
+              ],
+              "heading": "研究重要性与背景",
+              "index": 1,
+              "role": "importance",
+              "sentences": [
+                "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。",
+                "在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+              ],
+              "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+            },
+            {
+              "chars": 112,
+              "citation_count": 2,
+              "effective_length": 100,
+              "element_keys": [
+                "introduction.prior_work.1",
+                "introduction.prior_work.2",
+                "introduction.limitation"
+              ],
+              "heading": "已有工作与局限",
+              "index": 2,
+              "role": "limitation",
+              "sentences": [
+                "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。",
+                "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。",
+                "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+              ],
+              "text": "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+            },
+            {
+              "chars": 80,
+              "citation_count": 0,
+              "effective_length": 75,
+              "element_keys": [
+                "introduction.contribution.1",
+                "introduction.contribution.2"
+              ],
+              "heading": "本文贡献",
+              "index": 3,
+              "role": "contribution",
+              "sentences": [
+                "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。",
+                "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+              ],
+              "text": "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+            }
+          ],
+          "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+        },
+        "issues": [
+          {
+            "code": "notes_unavailable",
+            "detail": "未提供作者附注（可选输入），确认清单仅由实测结果推导",
+            "evidence": "083_structure.json",
+            "severity": "info",
+            "subject": "author_notes"
+          },
+          {
+            "code": "upstream_unavailable",
+            "detail": "自测未提供上游产物",
+            "evidence": "083_structure.json",
+            "severity": "info",
+            "subject": "step:082"
+          }
+        ],
+        "keywords": [
+          "半监督分割",
+          "标注稀缺",
+          "一致性正则"
+        ],
+        "manuscript": {
+          "language": "zh",
+          "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+          "synthetic": true,
+          "title": "合成自检：半监督分割流程的摘要与引言",
+          "venue": "自检用虚拟投稿模板",
+          "version": "v1"
+        },
+        "mode": "selftest",
+        "notes": {
+          "author": "",
+          "available": false,
+          "notes": [],
+          "notice": ""
+        },
+        "quantities": [
+          {
+            "direction": "",
+            "high": null,
+            "metric": "分割一致性指标的均值",
+            "position": 23,
+            "role": "result",
+            "section": "abstract",
+            "sentence_index": 3,
+            "sign": 0,
+            "text": "0.83",
+            "unit": "",
+            "value": 0.83
+          }
+        ],
+        "slug": "abstract_intro",
+        "stats": {
+          "abstract_chars": 181,
+          "abstract_duplicate_max": 0.090909,
+          "abstract_effective_length": 164,
+          "abstract_element_count": 4,
+          "abstract_role_mismatch_total": 0,
+          "abstract_sentence_count": 4,
+          "abstract_sentence_max_effective": 48,
+          "citation_total": 2,
+          "conflict_total": 0,
+          "constraint_failed": 0,
+          "constraint_total": 12,
+          "contribution_count": 2,
+          "contribution_link_min_observed": 0.384615,
+          "element_total": 10,
+          "error_total": 0,
+          "info_total": 2,
+          "intro_chars": 253,
+          "intro_effective_length": 232,
+          "intro_element_count": 6,
+          "intro_paragraph_count": 3,
+          "intro_sentence_total": 7,
+          "issue_total": 2,
+          "keyword_coverage": 1.0,
+          "keyword_hit_count": 3,
+          "keyword_total": 3,
+          "linked_contribution_count": 2,
+          "prior_work_count": 2,
+          "quantity_total": 1,
+          "upstream_available": false,
+          "upstream_number_found": 0,
+          "upstream_number_total": 1,
+          "warning_total": 0
+        },
+        "step": 83,
+        "upstream": {
+          "available": false,
+          "chars": 0,
+          "keyword_coverage": 0.0,
+          "keyword_found": 0,
+          "keyword_total": 3,
+          "main_artifact": "",
+          "missing_numbers": [],
+          "number_found": 0,
+          "number_total": 1,
+          "numbers": [
+            "0.83"
+          ],
+          "path": "",
+          "reason": "自测未提供上游产物",
+          "sha256": "",
+          "step": 82
+        }
+      },
+      "expected": {
+        "abstract": {
+          "classified_sequence": [
+            "problem",
+            "method",
+            "result",
+            "conclusion"
+          ],
+          "keyword_coverage": {
+            "coverage": 1.0,
+            "hit_count": 3,
+            "hits": [
+              "半监督分割",
+              "标注稀缺",
+              "一致性正则"
+            ],
+            "keywords": [
+              "半监督分割",
+              "标注稀缺",
+              "一致性正则"
+            ],
+            "missing": [],
+            "total": 3
+          },
+          "metrics": {
+            "chars": 181,
+            "cjk": 163,
+            "digit_groups": 1,
+            "effective_length": 164,
+            "latin_words": 0,
+            "punctuation_runs": 14
+          },
+          "role_sequence": [
+            "problem",
+            "method",
+            "result",
+            "conclusion"
+          ],
+          "sentence_count": 4,
+          "sentences": [
+            {
+              "chars": 51,
+              "cjk": 48,
+              "classified_role": "problem",
+              "cue_hits": [
+                "难以",
+                "稀缺"
+              ],
+              "cue_score": 2.0,
+              "digit_groups": 0,
+              "effective_length": 48,
+              "index": 1,
+              "keyword_hits": [
+                "标注稀缺"
+              ],
+              "latin_words": 0,
+              "quantity_count": 0,
+              "role": "problem",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。"
+            },
+            {
+              "chars": 47,
+              "cjk": 44,
+              "classified_role": "method",
+              "cue_hits": [
+                "框架",
+                "采用",
+                "构建",
+                "引入"
+              ],
+              "cue_score": 4.0,
+              "digit_groups": 0,
+              "effective_length": 44,
+              "index": 2,
+              "keyword_hits": [
+                "半监督分割",
+                "一致性正则"
+              ],
+              "latin_words": 0,
+              "quantity_count": 0,
+              "role": "method",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。"
+            },
+            {
+              "chars": 43,
+              "cjk": 35,
+              "classified_role": "result",
+              "cue_hits": [
+                "数据",
+                "指标",
+                "达到",
+                "均值"
+              ],
+              "cue_score": 4.0,
+              "digit_groups": 1,
+              "effective_length": 36,
+              "index": 3,
+              "keyword_hits": [],
+              "latin_words": 0,
+              "quantity_count": 1,
+              "role": "result",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。"
+            },
+            {
+              "chars": 40,
+              "cjk": 36,
+              "classified_role": "conclusion",
+              "cue_hits": [
+                "因此",
+                "可用",
+                "具备",
+                "可复现"
+              ],
+              "cue_score": 4.0,
+              "digit_groups": 0,
+              "effective_length": 36,
+              "index": 4,
+              "keyword_hits": [
+                "标注稀缺"
+              ],
+              "latin_words": 0,
+              "quantity_count": 0,
+              "role": "conclusion",
+              "section": "abstract",
+              "sentence_index": 1,
+              "text": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+            }
+          ],
+          "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+        },
+        "author_gate": {
+          "actions": [
+            "逐句确认摘要四要素的措辞与数值均由作者认可",
+            "确认引言三段（重要性/局限/贡献）与目标期刊结构要求一致",
+            "确认已有工作的引用编号与参考文献表一致"
+          ],
+          "requires_human": true,
+          "status": "pending_author_review"
+        },
+        "constraint_rows": [
+          {
+            "constraint": "abstract_sentence_count",
+            "lower": 4.0,
+            "measured": 4.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 4.0
+          },
+          {
+            "constraint": "abstract_effective_length",
+            "lower": 130.0,
+            "measured": 164.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 360.0
+          },
+          {
+            "constraint": "abstract_sentence_max_effective",
+            "lower": 0.0,
+            "measured": 48.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 120.0
+          },
+          {
+            "constraint": "abstract_keyword_coverage",
+            "lower": 0.6,
+            "measured": 1.0,
+            "ok": true,
+            "scope": "keywords",
+            "status": "ok",
+            "upper": 1.0
+          },
+          {
+            "constraint": "abstract_duplicate_similarity",
+            "lower": 0.0,
+            "measured": 0.090909,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 0.6
+          },
+          {
+            "constraint": "abstract_quantity_conflict_count",
+            "lower": 0.0,
+            "measured": 0.0,
+            "ok": true,
+            "scope": "abstract",
+            "status": "ok",
+            "upper": 0.0
+          },
+          {
+            "constraint": "intro_paragraph_effective_length[importance]",
+            "lower": 50.0,
+            "measured": 57.0,
+            "ok": true,
+            "scope": "importance",
+            "status": "ok",
+            "upper": 480.0
+          },
+          {
+            "constraint": "intro_paragraph_effective_length[limitation]",
+            "lower": 50.0,
+            "measured": 100.0,
+            "ok": true,
+            "scope": "limitation",
+            "status": "ok",
+            "upper": 480.0
+          },
+          {
+            "constraint": "intro_paragraph_effective_length[contribution]",
+            "lower": 50.0,
+            "measured": 75.0,
+            "ok": true,
+            "scope": "contribution",
+            "status": "ok",
+            "upper": 480.0
+          },
+          {
+            "constraint": "intro_prior_work_count",
+            "lower": 2.0,
+            "measured": 2.0,
+            "ok": true,
+            "scope": "limitation",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "intro_contribution_count",
+            "lower": 2.0,
+            "measured": 2.0,
+            "ok": true,
+            "scope": "contribution",
+            "status": "ok",
+            "upper": null
+          },
+          {
+            "constraint": "contribution_linkage_min",
+            "lower": 0.15,
+            "measured": 0.384615,
+            "ok": true,
+            "scope": "contribution",
+            "status": "ok",
+            "upper": 1.0
+          }
+        ],
+        "constraints": {
+          "abstract_max_effective": 360,
+          "abstract_min_effective": 130,
+          "abstract_sentence_count": 4,
+          "abstract_sentence_max_effective": 120,
+          "contribution_link_min": 0.15,
+          "duplicate_threshold": 0.6,
+          "intro_max_paragraph_effective": 480,
+          "intro_min_paragraph_effective": 50,
+          "keyword_coverage_min": 0.6,
+          "min_contributions": 2,
+          "min_prior_work": 2,
+          "quantity_value_tolerance": 0.0
+        },
+        "cues": {
+          "conclusion": [
+            "因此",
+            "说明",
+            "表明",
+            "可用",
+            "适用",
+            "具备",
+            "推广",
+            "价值",
+            "可复现",
+            "结论"
+          ],
+          "contribution": [
+            "贡献",
+            "提供",
+            "给出",
+            "设计",
+            "实现",
+            "发布",
+            "复现",
+            "公开",
+            "首次",
+            "框架"
+          ],
+          "importance": [
+            "重要",
+            "关键",
+            "核心",
+            "意义",
+            "价值",
+            "基础",
+            "广泛"
+          ],
+          "limitation": [
+            "局限",
+            "不足",
+            "依赖",
+            "缺乏",
+            "难以",
+            "成本",
+            "偏差",
+            "受限于",
+            "空白",
+            "迁移"
+          ],
+          "method": [
+            "方法",
+            "框架",
+            "模型",
+            "算法",
+            "流程",
+            "策略",
+            "采用",
+            "构建",
+            "设计",
+            "引入",
+            "结合",
+            "实现"
+          ],
+          "problem": [
+            "问题",
+            "挑战",
+            "困难",
+            "瓶颈",
+            "不足",
+            "缺乏",
+            "难以",
+            "受限于",
+            "需求",
+            "稀缺",
+            "尚未"
+          ],
+          "result": [
+            "结果",
+            "数据",
+            "指标",
+            "达到",
+            "相比",
+            "对照",
+            "评测",
+            "实验",
+            "曲线",
+            "均值"
+          ]
+        },
+        "elements": [
+          {
+            "key": "abstract.problem",
+            "order": 0,
+            "paragraph": 0,
+            "role": "problem",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "医学影像分割是临床辅助诊断的关键环节，但逐像素标注稀缺且成本高，使全监督流程在真实科室中难以稳定落地。"
+          },
+          {
+            "key": "abstract.method",
+            "order": 1,
+            "paragraph": 0,
+            "role": "method",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "本文构建半监督分割框架，采用一致性正则与伪标签筛选，并在训练中引入不确定性估计以抑制噪声累积。"
+          },
+          {
+            "key": "abstract.result",
+            "order": 2,
+            "paragraph": 0,
+            "role": "result",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "在三个合成数据集上，分割一致性指标的均值达到 0.83，标注比例降至一成时仍保持稳定。"
+          },
+          {
+            "key": "abstract.conclusion",
+            "order": 3,
+            "paragraph": 0,
+            "role": "conclusion",
+            "section": "abstract",
+            "source": "input.abstract",
+            "text": "因此，该框架在标注稀缺场景具备可用性，其训练结构与评测口径可复现，便于后续复核。"
+          },
+          {
+            "key": "introduction.importance",
+            "order": 4,
+            "paragraph": 1,
+            "role": "importance",
+            "section": "introduction",
+            "source": "input.introduction.importance",
+            "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+          },
+          {
+            "key": "introduction.prior_work.1",
+            "order": 5,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。"
+          },
+          {
+            "key": "introduction.prior_work.2",
+            "order": 6,
+            "paragraph": 2,
+            "role": "prior_work",
+            "section": "introduction",
+            "source": "input.introduction.prior_work",
+            "text": "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。"
+          },
+          {
+            "key": "introduction.limitation",
+            "order": 7,
+            "paragraph": 2,
+            "role": "limitation",
+            "section": "introduction",
+            "source": "input.introduction.limitation",
+            "text": "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+          },
+          {
+            "key": "introduction.contribution.1",
+            "order": 8,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。"
+          },
+          {
+            "key": "introduction.contribution.2",
+            "order": 9,
+            "paragraph": 3,
+            "role": "contribution",
+            "section": "introduction",
+            "source": "input.introduction.contribution",
+            "text": "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+          }
+        ],
+        "fingerprint": "7428f33d771efd7e9bf7f72a8f4e9a5928450ae383cfe3c094264707a5265fc5",
+        "fingerprint_payload": {
+          "abstract_sha256": "5410b405e5cacae90057cc7f94b6d76e0360335abcf762d462bd7f9519c60b08",
+          "constraints": {
+            "abstract_max_effective": 360,
+            "abstract_min_effective": 130,
+            "abstract_sentence_count": 4,
+            "abstract_sentence_max_effective": 120,
+            "contribution_link_min": 0.15,
+            "duplicate_threshold": 0.6,
+            "intro_max_paragraph_effective": 480,
+            "intro_min_paragraph_effective": 50,
+            "keyword_coverage_min": 0.6,
+            "min_contributions": 2,
+            "min_prior_work": 2,
+            "quantity_value_tolerance": 0.0
+          },
+          "elements": [
+            {
+              "key": "abstract.problem",
+              "role": "problem",
+              "sha256": "05729a1566c92a0e0f594a38bd4c3fd3ccbb98e89c61c61d66a2f86d20aca2ca"
+            },
+            {
+              "key": "abstract.method",
+              "role": "method",
+              "sha256": "90254f7677d15c37fae2f8ebcb9826a0470b92cd3dc92249981ff826262d7f0d"
+            },
+            {
+              "key": "abstract.result",
+              "role": "result",
+              "sha256": "00727fe50ad52c8b1f22c37135e672a23eb36ccbad002f465f0f53d4395b7664"
+            },
+            {
+              "key": "abstract.conclusion",
+              "role": "conclusion",
+              "sha256": "b1d129dbdfc917db8ca7cfa7de33046773dadba3829d02cd6b76da34738985ca"
+            },
+            {
+              "key": "introduction.importance",
+              "role": "importance",
+              "sha256": "2cd527002fbe9b50a0ec5404b9c7179893228545b50c74cfa83609501fad57c9"
+            },
+            {
+              "key": "introduction.prior_work.1",
+              "role": "prior_work",
+              "sha256": "9eaf50734e931d39db7eb30aa250553ad8c2652b319958c3204f95f76ee5b27d"
+            },
+            {
+              "key": "introduction.prior_work.2",
+              "role": "prior_work",
+              "sha256": "b5c0c50b9115c9dc006011765f2c30216026bc35f09d7c854b45bba02292b5fc"
+            },
+            {
+              "key": "introduction.limitation",
+              "role": "limitation",
+              "sha256": "f23a968a0971902b65ce504658110884cda9e0242cfcd4cd34a897694f00afc9"
+            },
+            {
+              "key": "introduction.contribution.1",
+              "role": "contribution",
+              "sha256": "394c628455bb6e69db313094f47a60449825f7b87ff1f9f90b108c8c9900457a"
+            },
+            {
+              "key": "introduction.contribution.2",
+              "role": "contribution",
+              "sha256": "db704608c44d35dd40228d6a107b3e7f62492f4564a540c1b530093ddaa6dd80"
+            }
+          ],
+          "introduction_sha256": "bd46827e0f76bfe9b4eaac5662460b8414cafaea8af26fcfa9620b3173cc41d3",
+          "issues": [
+            {
+              "code": "notes_unavailable",
+              "detail": "未提供作者附注（可选输入），确认清单仅由实测结果推导",
+              "evidence": "083_structure.json",
+              "severity": "info",
+              "subject": "author_notes"
+            },
+            {
+              "code": "upstream_unavailable",
+              "detail": "自测未提供上游产物",
+              "evidence": "083_structure.json",
+              "severity": "info",
+              "subject": "step:082"
+            }
+          ],
+          "keywords": [
+            "半监督分割",
+            "标注稀缺",
+            "一致性正则"
+          ],
+          "manuscript": {
+            "language": "zh",
+            "title": "合成自检：半监督分割流程的摘要与引言",
+            "venue": "自检用虚拟投稿模板",
+            "version": "v1"
+          },
+          "stats": {
+            "abstract_chars": 181,
+            "abstract_duplicate_max": 0.090909,
+            "abstract_effective_length": 164,
+            "abstract_element_count": 4,
+            "abstract_role_mismatch_total": 0,
+            "abstract_sentence_count": 4,
+            "abstract_sentence_max_effective": 48,
+            "citation_total": 2,
+            "conflict_total": 0,
+            "constraint_failed": 0,
+            "constraint_total": 12,
+            "contribution_count": 2,
+            "contribution_link_min_observed": 0.384615,
+            "element_total": 10,
+            "error_total": 0,
+            "info_total": 2,
+            "intro_chars": 253,
+            "intro_effective_length": 232,
+            "intro_element_count": 6,
+            "intro_paragraph_count": 3,
+            "intro_sentence_total": 7,
+            "issue_total": 2,
+            "keyword_coverage": 1.0,
+            "keyword_hit_count": 3,
+            "keyword_total": 3,
+            "linked_contribution_count": 2,
+            "prior_work_count": 2,
+            "quantity_total": 1,
+            "upstream_available": false,
+            "upstream_number_found": 0,
+            "upstream_number_total": 1,
+            "warning_total": 0
+          },
+          "upstream_available": false,
+          "upstream_sha256": ""
+        },
+        "generated_at": "2026-01-01T00:00:00+00:00",
+        "introduction": {
+          "metrics": {
+            "chars": 253,
+            "cjk": 230,
+            "digit_groups": 2,
+            "effective_length": 232,
+            "latin_words": 0,
+            "punctuation_runs": 17
+          },
+          "paragraph_count": 3,
+          "paragraphs": [
+            {
+              "chars": 61,
+              "citation_count": 0,
+              "effective_length": 57,
+              "element_keys": [
+                "introduction.importance"
+              ],
+              "heading": "研究重要性与背景",
+              "index": 1,
+              "role": "importance",
+              "sentences": [
+                "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。",
+                "在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+              ],
+              "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。"
+            },
+            {
+              "chars": 112,
+              "citation_count": 2,
+              "effective_length": 100,
+              "element_keys": [
+                "introduction.prior_work.1",
+                "introduction.prior_work.2",
+                "introduction.limitation"
+              ],
+              "heading": "已有工作与局限",
+              "index": 2,
+              "role": "limitation",
+              "sentences": [
+                "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。",
+                "部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。",
+                "这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+              ],
+              "text": "已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。"
+            },
+            {
+              "chars": 80,
+              "citation_count": 0,
+              "effective_length": 75,
+              "element_keys": [
+                "introduction.contribution.1",
+                "introduction.contribution.2"
+              ],
+              "heading": "本文贡献",
+              "index": 3,
+              "role": "contribution",
+              "sentences": [
+                "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。",
+                "本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+              ],
+              "text": "本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+            }
+          ],
+          "text": "医学影像分割是临床辅助诊断的基础环节，其质量影响后续判读流程。在标注资源有限的机构中，可复现的分割流程具有明确的现实需求。已有全监督分割工作依赖大规模像素级标注，在标注稀缺时性能波动明显 [1]。部分半监督工作引入一致性正则，但对伪标签噪声的抑制仍不充分 [2]。这些工作多在同一数据分布内评测，跨中心迁移与标注预算变化下的稳定性仍缺少系统比较。本文构建半监督分割框架，将一致性正则与不确定性筛选结合，形成可复现的训练流程。本文报告标注比例变化下的分割一致性走势，并公开训练配置与评测脚本以保证结果可复核。"
+        },
+        "issues": [
+          {
+            "code": "notes_unavailable",
+            "detail": "未提供作者附注（可选输入），确认清单仅由实测结果推导",
+            "evidence": "083_structure.json",
+            "severity": "info",
+            "subject": "author_notes"
+          },
+          {
+            "code": "upstream_unavailable",
+            "detail": "自测未提供上游产物",
+            "evidence": "083_structure.json",
+            "severity": "info",
+            "subject": "step:082"
+          }
+        ],
+        "keywords": [
+          "半监督分割",
+          "标注稀缺",
+          "一致性正则"
+        ],
+        "manuscript": {
+          "language": "zh",
+          "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+          "synthetic": true,
+          "title": "合成自检：半监督分割流程的摘要与引言",
+          "venue": "自检用虚拟投稿模板",
+          "version": "v1"
+        },
+        "mode": "selftest",
+        "notes": {
+          "author": "",
+          "available": false,
+          "notes": [],
+          "notice": ""
+        },
+        "quantities": [
+          {
+            "direction": "",
+            "high": null,
+            "metric": "分割一致性指标的均值",
+            "position": 23,
+            "role": "result",
+            "section": "abstract",
+            "sentence_index": 3,
+            "sign": 0,
+            "text": "0.83",
+            "unit": "",
+            "value": 0.83
+          }
+        ],
+        "slug": "abstract_intro",
+        "stats": {
+          "abstract_chars": 181,
+          "abstract_duplicate_max": 0.090909,
+          "abstract_effective_length": 164,
+          "abstract_element_count": 4,
+          "abstract_role_mismatch_total": 0,
+          "abstract_sentence_count": 4,
+          "abstract_sentence_max_effective": 48,
+          "citation_total": 2,
+          "conflict_total": 0,
+          "constraint_failed": 0,
+          "constraint_total": 12,
+          "contribution_count": 2,
+          "contribution_link_min_observed": 0.384615,
+          "element_total": 10,
+          "error_total": 0,
+          "info_total": 2,
+          "intro_chars": 253,
+          "intro_effective_length": 232,
+          "intro_element_count": 6,
+          "intro_paragraph_count": 3,
+          "intro_sentence_total": 7,
+          "issue_total": 2,
+          "keyword_coverage": 1.0,
+          "keyword_hit_count": 3,
+          "keyword_total": 3,
+          "linked_contribution_count": 2,
+          "prior_work_count": 2,
+          "quantity_total": 1,
+          "upstream_available": false,
+          "upstream_number_found": 0,
+          "upstream_number_total": 1,
+          "warning_total": 0
+        },
+        "step": 83,
+        "upstream": {
+          "available": false,
+          "chars": 0,
+          "keyword_coverage": 0.0,
+          "keyword_found": 0,
+          "keyword_total": 3,
+          "main_artifact": "",
+          "missing_numbers": [],
+          "number_found": 0,
+          "number_total": 1,
+          "numbers": [
+            "0.83"
+          ],
+          "path": "",
+          "reason": "自测未提供上游产物",
+          "sha256": "",
+          "step": 82
+        }
+      },
+      "name": "bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "pending_author_review",
+      "expected": "pending_author_review",
+      "name": "structure_payload_has_author_gate",
+      "passed": true
+    },
+    {
+      "actual": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "name": "self_test_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "constraint_names_complete",
+      "passed": true
+    },
+    {
+      "actual": "StructureBuildError",
+      "expected": "StructureBuildError",
+      "name": "raises_StructureBuildError_build_structure",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 100,
+  "slug": "abstract_intro",
+  "step": 83,
+  "total": 100
+}

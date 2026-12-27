@@ -1,0 +1,238 @@
+{
+  "checks": {
+    "compile": {
+      "files": 116,
+      "errors": [],
+      "ok": true,
+      "summary": "编译 116 个文件，错误 0"
+    },
+    "self_test": {
+      "ok": true,
+      "total": 79,
+      "passed": 79,
+      "failed": []
+    },
+    "step_execution": {
+      "step": 1,
+      "slug": "topic_scoping",
+      "passed": true,
+      "ok": true,
+      "blocked": false,
+      "error": "",
+      "note": "方向、动机、证据、导师确认均来自输入材料；程序只做结构化、核验与验收，不代写研究内容",
+      "artifacts": [
+        "001_directions.json",
+        "001_evidence.csv",
+        "001_scores.json",
+        "001_verification.json",
+        "001_self_test.json",
+        "001_directions.md"
+      ],
+      "metrics": {
+        "direction_count": 3,
+        "evidence_count": 7,
+        "self_test_passed": 79,
+        "self_test_total": 79,
+        "schema_warnings": 0,
+        "online_verifications": 0,
+        "duplicates_removed": 0,
+        "coverage_mean": 0.815104,
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "data_origins": [
+          {
+            "name": "001_directions",
+            "path": "selftest_inputs/001_directions.json",
+            "rows": 1,
+            "sha256": "317f0a808bffc6c22d7ff66d723fcf2e415a7aed8cbbbe2158cd5c65b2510962",
+            "origin": "SYNTHETIC_SELFTEST"
+          },
+          {
+            "name": "001_supervisor_confirmation",
+            "path": "selftest_inputs/001_supervisor_confirmation.json",
+            "rows": 1,
+            "sha256": "acd96d6dc7b77116aea36952b58917e15f3419a7e7e7d890806debddf70a9e52",
+            "origin": "SYNTHETIC_SELFTEST"
+          }
+        ],
+        "mode": "selftest"
+      },
+      "checks": [
+        {
+          "name": "direction_count_in_2_3",
+          "passed": true,
+          "detail": "实际方向数 3",
+          "evidence": "001_directions.json"
+        },
+        {
+          "name": "every_direction_has_motivation",
+          "passed": true,
+          "detail": "每个方向均有说明为什么现在值得做的动机文字",
+          "evidence": "001_directions.json"
+        },
+        {
+          "name": "every_direction_has_evidence",
+          "passed": true,
+          "detail": "证据数 [3, 2, 2]",
+          "evidence": "001_evidence.csv"
+        },
+        {
+          "name": "every_evidence_has_machine_readable_identifier",
+          "passed": true,
+          "detail": "7/7 条证据具备可机读标识",
+          "evidence": "001_evidence.csv"
+        },
+        {
+          "name": "every_evidence_within_recent_window",
+          "passed": true,
+          "detail": "7/7 条证据在 24 个月窗口内（参考日 2026-11-15）",
+          "evidence": "001_evidence.csv"
+        },
+        {
+          "name": "all_identifiers_format_valid",
+          "passed": true,
+          "detail": "全部标识符通过本地格式规则（不等于元数据已核实）",
+          "evidence": "001_verification.json"
+        },
+        {
+          "name": "no_false_metadata_verification_claim",
+          "passed": true,
+          "detail": "metadata_verified 仅在 Crossref 真实返回时置真",
+          "evidence": "001_verification.json"
+        },
+        {
+          "name": "supervisor_confirmation_complete",
+          "passed": true,
+          "detail": "导师确认校验问题 0 条",
+          "evidence": "001_directions.json"
+        },
+        {
+          "name": "confirmation_covers_all_directions",
+          "passed": true,
+          "detail": "覆盖 ['D1', 'D2', 'D3'] / 需要 ['D1', 'D2', 'D3']",
+          "evidence": "001_directions.json"
+        },
+        {
+          "name": "no_blocking_schema_errors",
+          "passed": true,
+          "detail": "schema 错误 0 条",
+          "evidence": "001_verification.json"
+        },
+        {
+          "name": "no_duplicate_or_conflicting_evidence",
+          "passed": true,
+          "detail": "冲突 0 组，判重移除 0 条",
+          "evidence": "001_verification.json"
+        },
+        {
+          "name": "module_self_test_all_passed",
+          "passed": true,
+          "detail": "内嵌自测 79/79 通过",
+          "evidence": "001_self_test.json"
+        },
+        {
+          "name": "structured_json_roundtrip",
+          "passed": true,
+          "detail": "方向记录 JSON 往返一致",
+          "evidence": "001_directions.json"
+        },
+        {
+          "name": "report_contains_all_directions",
+          "passed": true,
+          "detail": "Markdown 报告包含全部方向标题与 id",
+          "evidence": "001_directions.md"
+        },
+        {
+          "name": "report_declares_data_origin",
+          "passed": true,
+          "detail": "报告声明数据来源 SYNTHETIC_SELFTEST",
+          "evidence": "001_directions.md"
+        },
+        {
+          "name": "report_states_acceptance_criterion",
+          "passed": true,
+          "detail": "报告回写原始验收标准，便于人工复核",
+          "evidence": "001_directions.md"
+        },
+        {
+          "name": "evidence_csv_row_count_matches",
+          "passed": true,
+          "detail": "CSV 行数应等于证据数 7",
+          "evidence": "001_evidence.csv"
+        },
+        {
+          "name": "main_artifact_exists",
+          "passed": true,
+          "detail": "主产物 001_directions.md 存在",
+          "evidence": "001_topic_scoping/outputs/001_directions.md"
+        },
+        {
+          "name": "declared_artifacts_exist",
+          "passed": true,
+          "detail": "声明产物 6 个，实际存在 6 个",
+          "evidence": ""
+        },
+        {
+          "name": "no_placeholder_in_artifacts",
+          "passed": true,
+          "detail": "产物无占位符",
+          "evidence": ""
+        },
+        {
+          "name": "has_acceptance_checks",
+          "passed": true,
+          "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+          "evidence": ""
+        },
+        {
+          "name": "has_data_provenance",
+          "passed": true,
+          "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST']",
+          "evidence": "_result.json"
+        }
+      ],
+      "started_at": "2026-12-27T05:41:49+00:00",
+      "finished_at": "2026-12-27T05:41:49+00:00"
+    },
+    "static_for_001": {
+      "slug": "topic_scoping",
+      "path": "001_topic_scoping/s001_topic_scoping.py",
+      "exists": true,
+      "lines": 1986,
+      "issues": [],
+      "ok": true
+    },
+    "hardcode_for_001": {
+      "lines": 1986,
+      "issues": [],
+      "ok": true
+    },
+    "selftest_modules": {
+      "modules": 100,
+      "cases": 11787,
+      "passed": 11787,
+      "errors": [],
+      "ok": true,
+      "summary": "100 个模块内嵌自测，11787/11787 用例通过，错误 0"
+    },
+    "import_for_001": {
+      "ok": true,
+      "errors_for_001": [],
+      "total_imported": 100
+    }
+  },
+  "implementation_file": "001_topic_scoping/s001_topic_scoping.py",
+  "implementation_lines": 1986,
+  "in_own_folder": true,
+  "static_total_lines": 300350,
+  "static_modules_found": 100,
+  "directory_layout": {
+    "scripts_folder_exists": true,
+    "agent_contract_exists": true,
+    "step_code_outside_research_agent": true,
+    "step_document_exists": true,
+    "implementation_doc_exists": true,
+    "outputs_exist": true
+  },
+  "ok": true,
+  "generated_at": "2026-12-27T05:42:01+00:00"
+}

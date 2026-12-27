@@ -1,0 +1,614 @@
+{
+  "cases": [
+    {
+      "actual": "results_chapter",
+      "expected": "results_chapter",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "067_results_chapter.md",
+      "expected": "067_results_chapter.md",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_nonempty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "section_kinds_frozen",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "likely",
+      "expected": "likely",
+      "name": "fold_unicode",
+      "passed": true
+    },
+    {
+      "actual": "评测 集",
+      "expected": "评测 集",
+      "name": "normalize_term",
+      "passed": true
+    },
+    {
+      "actual": 0.72,
+      "expected": 0.72,
+      "name": "parse_number_decimal",
+      "passed": true
+    },
+    {
+      "actual": 21.0,
+      "expected": 21.0,
+      "name": "parse_number_integer",
+      "passed": true
+    },
+    {
+      "actual": -0.5,
+      "expected": -0.5,
+      "name": "parse_number_negative",
+      "passed": true
+    },
+    {
+      "actual": 87.0,
+      "expected": 87.0,
+      "name": "parse_number_percent",
+      "passed": true
+    },
+    {
+      "actual": 1234.5,
+      "expected": 1234.5,
+      "name": "parse_number_comma",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_number_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "approx_equal_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "approx_equal_false",
+      "passed": true
+    },
+    {
+      "actual": "0.72",
+      "expected": "0.72",
+      "name": "format_number",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_reference",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_reference",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "percentile_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_reference",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_canonical_order_independent",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "summarize_values_median",
+      "passed": true
+    },
+    {
+      "actual": 0.72,
+      "expected": 0.72,
+      "name": "formula_ratio",
+      "passed": true
+    },
+    {
+      "actual": 0.14,
+      "expected": 0.14,
+      "name": "formula_diff",
+      "passed": true
+    },
+    {
+      "actual": 12.0,
+      "expected": 12.0,
+      "name": "formula_sum",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "formula_mean",
+      "passed": true
+    },
+    {
+      "actual": 41.0,
+      "expected": 41.0,
+      "name": "formula_percent",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "formula_count",
+      "passed": true
+    },
+    {
+      "actual": 24.0,
+      "expected": 24.0,
+      "name": "formula_product",
+      "passed": true
+    },
+    {
+      "actual": 0.41,
+      "expected": 0.41,
+      "name": "formula_literal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formula_divzero_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formula_unknown_op_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formula_empty_mean_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "RF1",
+        "baseline_acc"
+      ],
+      "expected": [
+        "RF1",
+        "baseline_acc"
+      ],
+      "name": "parse_cite_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_cite_key_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "cite_re_statement_count",
+      "passed": true
+    },
+    {
+      "actual": "RF1",
+      "expected": "RF1",
+      "name": "cite_re_first_file",
+      "passed": true
+    },
+    {
+      "actual": "count",
+      "expected": "count",
+      "name": "cite_re_with_unit_gap",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bare_numbers_clean",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bare_numbers_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "cite_re_custom_gap",
+      "passed": true
+    },
+    {
+      "actual": [
+        "N1",
+        "N2"
+      ],
+      "expected": [
+        "N1",
+        "N2"
+      ],
+      "name": "extract_neg_tags",
+      "passed": true
+    },
+    {
+      "actual": [
+        "H1",
+        "H2"
+      ],
+      "expected": [
+        "H1",
+        "H2"
+      ],
+      "name": "extract_hyp_tags",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "discussion_marker_hit",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "discussion_marker_clean",
+      "passed": true
+    },
+    {
+      "actual": [
+        3,
+        2
+      ],
+      "expected": [
+        3,
+        2
+      ],
+      "name": "parse_section_number",
+      "passed": true
+    },
+    {
+      "actual": [
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "name": "parse_section_number_top",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_section_number_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "numbering_continuous",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numbering_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numbering_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "terminology_hit",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "terminology_clean",
+      "passed": true
+    },
+    {
+      "actual": "准确率",
+      "expected": "准确率",
+      "name": "nearest_canonical",
+      "passed": true
+    },
+    {
+      "actual": [
+        0.72
+      ],
+      "expected": [
+        0.72
+      ],
+      "name": "extract_table_numbers",
+      "passed": true
+    },
+    {
+      "actual": {
+        "9.0": 1
+      },
+      "expected": {
+        "9.0": 1
+      },
+      "name": "multiset_difference",
+      "passed": true
+    },
+    {
+      "actual": [
+        "H2"
+      ],
+      "expected": [
+        "H2"
+      ],
+      "name": "compare_id_sets_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        "H3"
+      ],
+      "expected": [
+        "H3"
+      ],
+      "name": "compare_id_sets_dangling",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "provenance_row_count",
+      "passed": true
+    },
+    {
+      "actual": "matched",
+      "expected": "matched",
+      "name": "provenance_matched",
+      "passed": true
+    },
+    {
+      "actual": "dangling",
+      "expected": "dangling",
+      "name": "provenance_dangling",
+      "passed": true
+    },
+    {
+      "actual": "mismatch",
+      "expected": "mismatch",
+      "name": "provenance_mismatch",
+      "passed": true
+    },
+    {
+      "actual": "058_x/outputs/metrics.json",
+      "expected": "058_x/outputs/metrics.json",
+      "name": "provenance_source_path",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_metric",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_result_file",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_term",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_hypothesis",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_negative",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_number_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_scan_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_provenance_row",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_chapter",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "roundtrip_chapter_input",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analyze_summary_keys",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analyze_dimensions",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "analyze_separation_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analyze_numbering_continuous",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "analyze_matched_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_provenance_rows",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_negative_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_scan_report_has_summary",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_fingerprint_keys",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_self_test_payload",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_heading",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_section_number",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_idempotent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_table_render",
+      "passed": true
+    }
+  ],
+  "passed": 94,
+  "total": 94
+}

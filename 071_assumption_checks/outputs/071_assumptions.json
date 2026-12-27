@@ -1,0 +1,757 @@
+{
+  "acceptance_criteria": "每条检验的前提有检查结论；不满足时换方法并说明",
+  "alpha": 0.05,
+  "assumption_matrix": [
+    {
+      "adopted_method": "welch_t",
+      "data_refs": [
+        "control",
+        "treatment"
+      ],
+      "measurement_level": "interval",
+      "method": "independent_t",
+      "overall": "violated",
+      "premises": [
+        {
+          "assumption": "normality",
+          "check_method": "jarque_bera(+ks_asymptotic_approx)",
+          "conclusion": "satisfied",
+          "criterion": "Jarque-Bera p >= alpha(0.05)",
+          "detail": "偏度=1.0181, 峰度=3.3345, JB=2.8389, 卡方 df=2 上尾 p=0.2418；KS 近似 D=0.3580, p≈0.0243",
+          "p_value": 0.24184725445600652,
+          "statistic": 2.838897864074438
+        },
+        {
+          "assumption": "variance_homogeneity",
+          "check_method": "levene_median_brown_forsythe",
+          "conclusion": "violated",
+          "criterion": "Levene W 的 F(df1=1,df2=14) 上尾 p >= alpha(0.05)",
+          "detail": "Brown-Forsythe W=38.2001, p=2.391e-05, df1=1, df2=14; 均值中心 W=38.5473（对照）",
+          "p_value": 2.391292311685627e-05,
+          "statistic": 38.20013108472611
+        },
+        {
+          "assumption": "independence",
+          "check_method": "wald_wolfowitz_runs(+lag1_autocorr)",
+          "conclusion": "violated",
+          "criterion": "游程正态近似双侧 p >= alpha(0.05)",
+          "detail": "游程 R=14(期望9.00,方差3.733) z=2.588 p=0.009661; 滞后一阶自相关 r1=-0.4538 (临界 0.4900)",
+          "p_value": 0.009660622997484958,
+          "statistic": 2.5877458475338284
+        },
+        {
+          "assumption": "sample_size",
+          "check_method": "power_based_required_n(normal_approx)",
+          "conclusion": "violated",
+          "criterion": "每组最少样本量 per_group_min >= required_per_group(63)",
+          "detail": "实际每组最少 8，达到 power=0.8 所需每组 63（正态近似）；残差自由度 df=14 为正",
+          "p_value": null,
+          "statistic": 8.0
+        },
+        {
+          "assumption": "measurement_level",
+          "check_method": "ordinal_level_comparison",
+          "conclusion": "satisfied",
+          "criterion": "actual_level(interval) >= required_level(interval)",
+          "detail": "方法 independent_t 要求最小层级 interval，输入声明 interval，层级差 0",
+          "p_value": null,
+          "statistic": 0.0
+        }
+      ],
+      "test_id": "T070_01"
+    },
+    {
+      "adopted_method": "wilcoxon_signed_rank",
+      "data_refs": [
+        "paired_a",
+        "paired_b"
+      ],
+      "measurement_level": "interval",
+      "method": "paired_t",
+      "overall": "violated",
+      "premises": [
+        {
+          "assumption": "normality",
+          "check_method": "jarque_bera(+ks_asymptotic_approx)",
+          "conclusion": "violated",
+          "criterion": "Jarque-Bera p >= alpha(0.05)",
+          "detail": "偏度=-2.2152, 峰度=6.0110, JB=9.5651, 卡方 df=2 上尾 p=0.008375；KS 近似 D=0.4509, p≈0.0531",
+          "p_value": 0.008374665939298923,
+          "statistic": 9.565088179822908
+        },
+        {
+          "assumption": "variance_homogeneity",
+          "check_method": "levene_median_brown_forsythe",
+          "conclusion": "satisfied",
+          "criterion": "Levene W 的 F(df1=1,df2=14) 上尾 p >= alpha(0.05)",
+          "detail": "Brown-Forsythe W=0.8674, p=0.3675, df1=1, df2=14; 均值中心 W=4.1849（对照）",
+          "p_value": 0.3674637634445165,
+          "statistic": 0.867383512544803
+        },
+        {
+          "assumption": "independence",
+          "check_method": "wald_wolfowitz_runs(+lag1_autocorr)",
+          "conclusion": "satisfied",
+          "criterion": "游程正态近似双侧 p >= alpha(0.05)",
+          "detail": "游程 R=4(期望4.75,方差1.473) z=-0.618 p=0.5366; 滞后一阶自相关 r1=0.0157 (临界 0.6930)",
+          "p_value": 0.5366317789686867,
+          "statistic": -0.6179143806533247
+        },
+        {
+          "assumption": "sample_size",
+          "check_method": "power_based_required_n(normal_approx)",
+          "conclusion": "violated",
+          "criterion": "每组最少样本量 per_group_min >= required_per_group(63)",
+          "detail": "实际每组最少 8，达到 power=0.8 所需每组 63（正态近似）；残差自由度 df=14 为正",
+          "p_value": null,
+          "statistic": 8.0
+        },
+        {
+          "assumption": "measurement_level",
+          "check_method": "ordinal_level_comparison",
+          "conclusion": "satisfied",
+          "criterion": "actual_level(interval) >= required_level(interval)",
+          "detail": "方法 paired_t 要求最小层级 interval，输入声明 interval，层级差 0",
+          "p_value": null,
+          "statistic": 0.0
+        }
+      ],
+      "test_id": "T070_02"
+    }
+  ],
+  "conclusion_levels": [
+    "satisfied",
+    "violated",
+    "insufficient_evidence"
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_provenance": {
+    "data_origins": [
+      {
+        "name": "071_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/071_input.json",
+        "rows": 1,
+        "sha256": "ede76d1d60af79f40a3c5357b860cadaffa84fd96fe7028df16a10cf61740250"
+      },
+      {
+        "name": "upstream_070",
+        "origin": "UPSTREAM_STEP_070",
+        "path": "070_hypothesis_testing/outputs/070_tests.json",
+        "rows": 1,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed"
+      }
+    ],
+    "linked_070_ids": [
+      "H3",
+      "H1"
+    ],
+    "mode": "selftest",
+    "n_linked_to_070": 2,
+    "required_input": "071_input",
+    "upstream_070_available": true,
+    "upstream_070_hypothesis_ids": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5"
+    ],
+    "upstream_070_n_tests": 5,
+    "upstream_070_note": "上游 070 产物可读，登记 5 个检验 ID 并纳入血缘"
+  },
+  "diagnostics": [
+    {
+      "category": "group_summary",
+      "method": "descriptive",
+      "name": "control",
+      "note": "n=8, mean=2.004",
+      "p_value": null,
+      "statistic": 8
+    },
+    {
+      "category": "normality",
+      "method": "jarque_bera",
+      "name": "control",
+      "note": "卡方 df=2 上尾 p",
+      "p_value": 0.902832245907331,
+      "statistic": 0.20443703402463168
+    },
+    {
+      "category": "normality",
+      "method": "kolmogorov_asymptotic_series",
+      "name": "control",
+      "note": "近似方法：Kolmogorov 渐近分布级数 Q(lambda)=2*sum((-1)^(j-1)*exp(-2*j^2*lambda^2))，并对 D 用 Stephens 有限样本修正 lambda=(sqrt(n)+0.12+0.11/sqrt(n))*D。适用边界：均值与标准差由同一样本估计，故该 p 值属于 Lilliefors 情形的保守近似而非精确分布；n>=30 时渐近近似较可靠，n<30 仅作参考，应优先采用 Jarque-Bera 或置换/精确检验。本步骤明确标注其为近似。",
+      "p_value": 0.9999954415703802,
+      "statistic": 0.097819087763715
+    },
+    {
+      "category": "outlier",
+      "method": "iqr_rule",
+      "name": "control",
+      "note": "Tukey 1.5*IQR 规则",
+      "p_value": null,
+      "statistic": 0.0
+    },
+    {
+      "category": "outlier",
+      "method": "mad_rule",
+      "name": "control",
+      "note": "MAD 修正 z 分数规则",
+      "p_value": null,
+      "statistic": 0.0
+    },
+    {
+      "category": "group_summary",
+      "method": "descriptive",
+      "name": "treatment",
+      "note": "n=8, mean=2.812",
+      "p_value": null,
+      "statistic": 8
+    },
+    {
+      "category": "normality",
+      "method": "jarque_bera",
+      "name": "treatment",
+      "note": "卡方 df=2 上尾 p",
+      "p_value": 0.7119507331417773,
+      "statistic": 0.6794931299796818
+    },
+    {
+      "category": "normality",
+      "method": "kolmogorov_asymptotic_series",
+      "name": "treatment",
+      "note": "近似方法：Kolmogorov 渐近分布级数 Q(lambda)=2*sum((-1)^(j-1)*exp(-2*j^2*lambda^2))，并对 D 用 Stephens 有限样本修正 lambda=(sqrt(n)+0.12+0.11/sqrt(n))*D。适用边界：均值与标准差由同一样本估计，故该 p 值属于 Lilliefors 情形的保守近似而非精确分布；n>=30 时渐近近似较可靠，n<30 仅作参考，应优先采用 Jarque-Bera 或置换/精确检验。本步骤明确标注其为近似。",
+      "p_value": 0.9518953221795277,
+      "statistic": 0.17311918046484742
+    },
+    {
+      "category": "outlier",
+      "method": "iqr_rule",
+      "name": "treatment",
+      "note": "Tukey 1.5*IQR 规则",
+      "p_value": null,
+      "statistic": 0.0
+    },
+    {
+      "category": "outlier",
+      "method": "mad_rule",
+      "name": "treatment",
+      "note": "MAD 修正 z 分数规则",
+      "p_value": null,
+      "statistic": 0.0
+    },
+    {
+      "category": "group_summary",
+      "method": "descriptive",
+      "name": "paired_a",
+      "note": "n=8, mean=5.05",
+      "p_value": null,
+      "statistic": 8
+    },
+    {
+      "category": "normality",
+      "method": "jarque_bera",
+      "name": "paired_a",
+      "note": "卡方 df=2 上尾 p",
+      "p_value": 0.8952485732978919,
+      "statistic": 0.22130772748056582
+    },
+    {
+      "category": "normality",
+      "method": "kolmogorov_asymptotic_series",
+      "name": "paired_a",
+      "note": "近似方法：Kolmogorov 渐近分布级数 Q(lambda)=2*sum((-1)^(j-1)*exp(-2*j^2*lambda^2))，并对 D 用 Stephens 有限样本修正 lambda=(sqrt(n)+0.12+0.11/sqrt(n))*D。适用边界：均值与标准差由同一样本估计，故该 p 值属于 Lilliefors 情形的保守近似而非精确分布；n>=30 时渐近近似较可靠，n<30 仅作参考，应优先采用 Jarque-Bera 或置换/精确检验。本步骤明确标注其为近似。",
+      "p_value": 0.9986504951514891,
+      "statistic": 0.12759444471133963
+    },
+    {
+      "category": "outlier",
+      "method": "iqr_rule",
+      "name": "paired_a",
+      "note": "Tukey 1.5*IQR 规则",
+      "p_value": null,
+      "statistic": 0.0
+    },
+    {
+      "category": "outlier",
+      "method": "mad_rule",
+      "name": "paired_a",
+      "note": "MAD 修正 z 分数规则",
+      "p_value": null,
+      "statistic": 0.0
+    },
+    {
+      "category": "group_summary",
+      "method": "descriptive",
+      "name": "paired_b",
+      "note": "n=8, mean=5.675",
+      "p_value": null,
+      "statistic": 8
+    },
+    {
+      "category": "normality",
+      "method": "jarque_bera",
+      "name": "paired_b",
+      "note": "卡方 df=2 上尾 p",
+      "p_value": 0.006859001185351768,
+      "statistic": 9.964386895295947
+    },
+    {
+      "category": "normality",
+      "method": "kolmogorov_asymptotic_series",
+      "name": "paired_b",
+      "note": "近似方法：Kolmogorov 渐近分布级数 Q(lambda)=2*sum((-1)^(j-1)*exp(-2*j^2*lambda^2))，并对 D 用 Stephens 有限样本修正 lambda=(sqrt(n)+0.12+0.11/sqrt(n))*D。适用边界：均值与标准差由同一样本估计，故该 p 值属于 Lilliefors 情形的保守近似而非精确分布；n>=30 时渐近近似较可靠，n<30 仅作参考，应优先采用 Jarque-Bera 或置换/精确检验。本步骤明确标注其为近似。",
+      "p_value": 0.030358854991471947,
+      "statistic": 0.484392119612726
+    },
+    {
+      "category": "outlier",
+      "method": "iqr_rule",
+      "name": "paired_b",
+      "note": "Tukey 1.5*IQR 规则",
+      "p_value": null,
+      "statistic": 1.0
+    },
+    {
+      "category": "outlier",
+      "method": "mad_rule",
+      "name": "paired_b",
+      "note": "MAD 修正 z 分数规则",
+      "p_value": null,
+      "statistic": 1.0
+    },
+    {
+      "category": "sample_size",
+      "method": "power_based_required_n",
+      "name": "all_groups",
+      "note": "每组所需 63，实际最少 8",
+      "p_value": null,
+      "statistic": 63.0
+    },
+    {
+      "category": "independence",
+      "method": "wald_wolfowitz_runs",
+      "name": "residuals",
+      "note": "残差中位数符号游程检验",
+      "p_value": 0.06927988322120203,
+      "statistic": 1.816590212458495
+    },
+    {
+      "category": "homogeneity",
+      "method": "levene_median_brown_forsythe",
+      "name": "all_groups",
+      "note": "F 分布 SF 求 p，含 df1/df2 自由度校验",
+      "p_value": 0.3674637634445165,
+      "statistic": 0.867383512544803
+    },
+    {
+      "category": "homogeneity",
+      "method": "levene_mean",
+      "name": "all_groups",
+      "note": "均值中心对照",
+      "p_value": 0.06005084174754662,
+      "statistic": 4.18491988689915
+    },
+    {
+      "category": "independence",
+      "method": "wald_wolfowitz_runs",
+      "name": "primary_series",
+      "note": "前提矩阵所用主序列游程检验",
+      "p_value": 0.5366317789686867,
+      "statistic": -0.6179143806533247
+    },
+    {
+      "category": "independence",
+      "method": "lag1_autocorrelation",
+      "name": "primary_series",
+      "note": "临界界 0.6930",
+      "p_value": null,
+      "statistic": 0.01572190523443319
+    },
+    {
+      "category": "multiple_comparison",
+      "method": "holm",
+      "name": "reported_pvalues",
+      "note": "逐步下降 Holm 校正",
+      "p_value": null,
+      "statistic": 5.0
+    }
+  ],
+  "group_summaries": {
+    "control": {
+      "iqr": 0.03499999999999992,
+      "iqr_outlier_indices": [],
+      "jb_p_value": 0.902832245907331,
+      "jb_statistic": 0.20443703402463168,
+      "ks_p_value": 0.9999954415703802,
+      "ks_statistic": 0.097819087763715,
+      "kurtosis": 2.4002421578503004,
+      "mad": 0.020000000000000018,
+      "mad_outlier_indices": [],
+      "maximum": 2.05,
+      "mean": 2.00375,
+      "median": 2.005,
+      "minimum": 1.95,
+      "n": 8,
+      "name": "control",
+      "q1": 1.9875,
+      "q3": 2.0225,
+      "skewness": -0.2517943768503534,
+      "stdev": 0.0311390888939104
+    },
+    "paired_a": {
+      "iqr": 0.15000000000000036,
+      "iqr_outlier_indices": [],
+      "jb_p_value": 0.8952485732978919,
+      "jb_statistic": 0.22130772748056582,
+      "ks_p_value": 0.9986504951514891,
+      "ks_statistic": 0.12759444471133963,
+      "kurtosis": 2.1851851851851873,
+      "mad": 0.09999999999999964,
+      "mad_outlier_indices": [],
+      "maximum": 5.3,
+      "mean": 5.05,
+      "median": 5.05,
+      "minimum": 4.8,
+      "n": 8,
+      "name": "paired_a",
+      "q1": 4.975,
+      "q3": 5.125,
+      "skewness": 2.2165911081925893e-15,
+      "stdev": 0.16035674514745457
+    },
+    "paired_b": {
+      "iqr": 0.20000000000000018,
+      "iqr_outlier_indices": [
+        7
+      ],
+      "jb_p_value": 0.006859001185351768,
+      "jb_statistic": 9.964386895295947,
+      "ks_p_value": 0.030358854991471947,
+      "ks_statistic": 0.484392119612726,
+      "kurtosis": 6.101558140679021,
+      "mad": 0.10000000000000009,
+      "mad_outlier_indices": [
+        7
+      ],
+      "maximum": 9.9,
+      "mean": 5.675,
+      "median": 5.1,
+      "minimum": 4.9,
+      "n": 8,
+      "name": "paired_b",
+      "q1": 5.0,
+      "q3": 5.2,
+      "skewness": 2.251305054067281,
+      "stdev": 1.710263137648707
+    },
+    "treatment": {
+      "iqr": 2.75,
+      "iqr_outlier_indices": [],
+      "jb_p_value": 0.7119507331417773,
+      "jb_statistic": 0.6794931299796818,
+      "ks_p_value": 0.9518953221795277,
+      "ks_statistic": 0.17311918046484742,
+      "kurtosis": 1.596484798000833,
+      "mad": 1.5,
+      "mad_outlier_indices": [],
+      "maximum": 5.5,
+      "mean": 2.8125,
+      "median": 2.75,
+      "minimum": 0.5,
+      "n": 8,
+      "name": "treatment",
+      "q1": 1.375,
+      "q3": 4.125,
+      "skewness": 0.1309813609796094,
+      "stdev": 1.8114220932736798
+    }
+  },
+  "homogeneity_check": {
+    "available": true,
+    "levene_by_test": {
+      "T070_01": {
+        "levene_mean": {
+          "N": 16,
+          "W": 38.54731414118656,
+          "center": "mean",
+          "degrees_of_freedom_valid": true,
+          "df1": 1,
+          "df2": 14,
+          "f_sf_recomputed": 2.2805350268689056e-05,
+          "k": 2,
+          "method": "levene_mean",
+          "p_value": 2.2805350268689056e-05
+        },
+        "levene_median": {
+          "N": 16,
+          "W": 38.20013108472611,
+          "center": "median",
+          "degrees_of_freedom_valid": true,
+          "df1": 1,
+          "df2": 14,
+          "f_sf_recomputed": 2.391292311685627e-05,
+          "k": 2,
+          "method": "levene_median_brown_forsythe",
+          "p_value": 2.391292311685627e-05
+        }
+      },
+      "T070_02": {
+        "levene_mean": {
+          "N": 16,
+          "W": 4.18491988689915,
+          "center": "mean",
+          "degrees_of_freedom_valid": true,
+          "df1": 1,
+          "df2": 14,
+          "f_sf_recomputed": 0.06005084174754662,
+          "k": 2,
+          "method": "levene_mean",
+          "p_value": 0.06005084174754662
+        },
+        "levene_median": {
+          "N": 16,
+          "W": 0.867383512544803,
+          "center": "median",
+          "degrees_of_freedom_valid": true,
+          "df1": 1,
+          "df2": 14,
+          "f_sf_recomputed": 0.3674637634445165,
+          "k": 2,
+          "method": "levene_median_brown_forsythe",
+          "p_value": 0.3674637634445165
+        }
+      }
+    },
+    "levene_mean": {
+      "N": 16,
+      "W": 4.18491988689915,
+      "center": "mean",
+      "degrees_of_freedom_valid": true,
+      "df1": 1,
+      "df2": 14,
+      "f_sf_recomputed": 0.06005084174754662,
+      "k": 2,
+      "method": "levene_mean",
+      "p_value": 0.06005084174754662
+    },
+    "levene_median": {
+      "N": 16,
+      "W": 0.867383512544803,
+      "center": "median",
+      "degrees_of_freedom_valid": true,
+      "df1": 1,
+      "df2": 14,
+      "f_sf_recomputed": 0.3674637634445165,
+      "k": 2,
+      "method": "levene_median_brown_forsythe",
+      "p_value": 0.3674637634445165
+    }
+  },
+  "independence_check": {
+    "available": true,
+    "durbin_watson": 2.7711678832116786,
+    "lag1": {
+      "critical_bound": 0.5658032638058332,
+      "method": "lag1_autocorrelation",
+      "r1": -0.44465081723625555,
+      "significant": false
+    },
+    "n": 12,
+    "runs": {
+      "N": 12,
+      "expected": 7.0,
+      "method": "wald_wolfowitz_runs",
+      "n1": 6,
+      "n2": 6,
+      "p_value": 0.06927988322120203,
+      "runs": 10,
+      "variance": 2.727272727272727,
+      "z": 1.816590212458495
+    }
+  },
+  "ks_approximation_note": "近似方法：Kolmogorov 渐近分布级数 Q(lambda)=2*sum((-1)^(j-1)*exp(-2*j^2*lambda^2))，并对 D 用 Stephens 有限样本修正 lambda=(sqrt(n)+0.12+0.11/sqrt(n))*D。适用边界：均值与标准差由同一样本估计，故该 p 值属于 Lilliefors 情形的保守近似而非精确分布；n>=30 时渐近近似较可靠，n<30 仅作参考，应优先采用 Jarque-Bera 或置换/精确检验。本步骤明确标注其为近似。",
+  "multiple_comparison": [
+    {
+      "adjusted_p": 0.032,
+      "alpha": 0.05,
+      "rank": 2,
+      "raw_p": 0.008,
+      "significant": true
+    },
+    {
+      "adjusted_p": 0.063,
+      "alpha": 0.05,
+      "rank": 3,
+      "raw_p": 0.021,
+      "significant": false
+    },
+    {
+      "adjusted_p": 0.086,
+      "alpha": 0.05,
+      "rank": 4,
+      "raw_p": 0.043,
+      "significant": false
+    },
+    {
+      "adjusted_p": 0.134,
+      "alpha": 0.05,
+      "rank": 5,
+      "raw_p": 0.134,
+      "significant": false
+    },
+    {
+      "adjusted_p": 0.01,
+      "alpha": 0.05,
+      "rank": 1,
+      "raw_p": 0.002,
+      "significant": true
+    }
+  ],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "premise_keys": [
+    "normality",
+    "variance_homogeneity",
+    "independence",
+    "sample_size",
+    "measurement_level"
+  ],
+  "sample_size_check": {
+    "achieved_n_total": 16,
+    "adequate": false,
+    "approximation_note": "两样本均数比较样本量为正态近似估计",
+    "available": true,
+    "df_residual": 14,
+    "df_valid": true,
+    "effect_size": 0.5,
+    "method": "normal_approximation",
+    "per_group_min": 8,
+    "required_per_group": 63,
+    "sizes": {
+      "control": 8,
+      "treatment": 8
+    },
+    "target_power": 0.8
+  },
+  "slug": "assumption_checks",
+  "step": 71,
+  "substitution_map": [
+    {
+      "alternative": "welch_t",
+      "id": "S1",
+      "original_method": "independent_t",
+      "reason": "方差齐性被违反时合并方差 t 检验的 I 类错误率失控，Welch 用分离方差与 Satterthwaite 自由度校正",
+      "trigger": "variance_homogeneity"
+    },
+    {
+      "alternative": "mann_whitney_u",
+      "id": "S2",
+      "original_method": "independent_t",
+      "reason": "正态性被违反且样本量不足以依赖中心极限定理时改用基于秩的 Mann-Whitney U",
+      "trigger": "normality"
+    },
+    {
+      "alternative": "wilcoxon_signed_rank",
+      "id": "S3",
+      "original_method": "paired_t",
+      "reason": "配对差非正态时配对 t 的分布假设不成立，改用 Wilcoxon 符号秩检验",
+      "trigger": "normality"
+    },
+    {
+      "alternative": "rank_based_test",
+      "id": "S4",
+      "original_method": "*",
+      "reason": "通用兜底：正态性不满足时改用基于秩的方法或置换检验",
+      "trigger": "normality"
+    },
+    {
+      "alternative": "welch_t_or_robust",
+      "id": "S5",
+      "original_method": "*",
+      "reason": "通用兜底：方差不齐改用 Welch 类或稳健标准误方法",
+      "trigger": "variance_homogeneity"
+    },
+    {
+      "alternative": "exact_test_or_collect_more",
+      "id": "S6",
+      "original_method": "*",
+      "reason": "样本量不足以达到目标功效时改用精确检验或补充样本，并如实报告功效不足",
+      "trigger": "sample_size"
+    },
+    {
+      "alternative": "mixed_model_or_cluster_robust",
+      "id": "S7",
+      "original_method": "*",
+      "reason": "独立性被违反时改用混合效应模型或聚类稳健标准误",
+      "trigger": "independence"
+    },
+    {
+      "alternative": "ordinal_or_categorical_test",
+      "id": "S8",
+      "original_method": "*",
+      "reason": "测量层级不足时改用适配该层级的秩检验或分类数据检验",
+      "trigger": "measurement_level"
+    }
+  ],
+  "substitution_map_sha256": "9d5b9d9dd260375c42ff8aaaca4b73feef97995aebd3806875b4eafd700ff79e",
+  "substitutions": [
+    {
+      "alternative": "welch_t",
+      "applied": true,
+      "closed": true,
+      "detail": "070 结果已改用 welch_t（adopted_method 与建议一致），前提 variance_homogeneity 被违反后的替代方法闭环已生效。",
+      "original_method": "independent_t",
+      "reason": "方差齐性被违反时合并方差 t 检验的 I 类错误率失控，Welch 用分离方差与 Satterthwaite 自由度校正",
+      "result_method": "welch_t",
+      "test_id": "T070_01",
+      "trigger_assumption": "variance_homogeneity"
+    },
+    {
+      "alternative": "mixed_model_or_cluster_robust",
+      "applied": false,
+      "closed": true,
+      "detail": "给出替代建议 mixed_model_or_cluster_robust 与理由；070 结果当前方法 welch_t 尚未改用，仅记录建议，待研究者确认。",
+      "original_method": "independent_t",
+      "reason": "独立性被违反时改用混合效应模型或聚类稳健标准误",
+      "result_method": "independent_t",
+      "test_id": "T070_01",
+      "trigger_assumption": "independence"
+    },
+    {
+      "alternative": "exact_test_or_collect_more",
+      "applied": false,
+      "closed": true,
+      "detail": "给出替代建议 exact_test_or_collect_more 与理由；070 结果当前方法 welch_t 尚未改用，仅记录建议，待研究者确认。",
+      "original_method": "independent_t",
+      "reason": "样本量不足以达到目标功效时改用精确检验或补充样本，并如实报告功效不足",
+      "result_method": "independent_t",
+      "test_id": "T070_01",
+      "trigger_assumption": "sample_size"
+    },
+    {
+      "alternative": "wilcoxon_signed_rank",
+      "applied": true,
+      "closed": true,
+      "detail": "070 结果已改用 wilcoxon_signed_rank（adopted_method 与建议一致），前提 normality 被违反后的替代方法闭环已生效。",
+      "original_method": "paired_t",
+      "reason": "配对差非正态时配对 t 的分布假设不成立，改用 Wilcoxon 符号秩检验",
+      "result_method": "wilcoxon_signed_rank",
+      "test_id": "T070_02",
+      "trigger_assumption": "normality"
+    },
+    {
+      "alternative": "exact_test_or_collect_more",
+      "applied": false,
+      "closed": true,
+      "detail": "给出替代建议 exact_test_or_collect_more 与理由；070 结果当前方法 wilcoxon_signed_rank 尚未改用，仅记录建议，待研究者确认。",
+      "original_method": "paired_t",
+      "reason": "样本量不足以达到目标功效时改用精确检验或补充样本，并如实报告功效不足",
+      "result_method": "paired_t",
+      "test_id": "T070_02",
+      "trigger_assumption": "sample_size"
+    }
+  ],
+  "target_power": 0.8,
+  "upstream_070_available": true
+}

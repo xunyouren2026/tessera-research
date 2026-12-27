@@ -1,0 +1,1114 @@
+{
+  "cases": [
+    {
+      "actual": "implementation_chapter",
+      "expected": "implementation_chapter",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "055_impl_chapter.md",
+      "expected": "055_impl_chapter.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode_accent",
+      "passed": true
+    },
+    {
+      "actual": "环境快照",
+      "expected": "环境快照",
+      "name": "canonical_term",
+      "passed": true
+    },
+    {
+      "actual": "cbf29ce484222325",
+      "expected": "cbf29ce484222325",
+      "name": "fnv1a64_empty",
+      "passed": true
+    },
+    {
+      "actual": "af63dc4c8601ec8c",
+      "expected": "af63dc4c8601ec8c",
+      "name": "fnv1a64_a",
+      "passed": true
+    },
+    {
+      "actual": "2335b9341ed0bf87",
+      "expected": "2335b9341ed0bf87",
+      "name": "fnv1a64_stable",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "tag",
+          "v0.1"
+        ],
+        [
+          "snap",
+          "env-2026-11-15"
+        ]
+      ],
+      "expected": [
+        [
+          "tag",
+          "v0.1"
+        ],
+        [
+          "snap",
+          "env-2026-11-15"
+        ]
+      ],
+      "name": "parse_ref_keys_mixed",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "tag",
+          "v0.1"
+        ]
+      ],
+      "expected": [
+        [
+          "tag",
+          "v0.1"
+        ]
+      ],
+      "name": "parse_ref_keys_dedup",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "parse_ref_keys_none",
+      "passed": true
+    },
+    {
+      "actual": "snap:env-x",
+      "expected": "snap:env-x",
+      "name": "reconstruct_ref_key",
+      "passed": true
+    },
+    {
+      "actual": "tag",
+      "expected": "tag",
+      "name": "classify_ref_key_tag",
+      "passed": true
+    },
+    {
+      "actual": "snap",
+      "expected": "snap",
+      "name": "classify_ref_key_snap",
+      "passed": true
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "name": "classify_ref_key_unknown",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "resolve_tag_ok",
+      "passed": true
+    },
+    {
+      "actual": "v0.1",
+      "expected": "v0.1",
+      "name": "resolve_tag_target",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "resolve_snap_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "resolve_tag_dangling",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "resolve_snap_dangling",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "resolve_dangling_detail",
+      "passed": true
+    },
+    {
+      "actual": [
+        "架构",
+        "环境快照"
+      ],
+      "expected": [
+        "架构",
+        "环境快照"
+      ],
+      "name": "parse_term_refs",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "parse_term_refs_empty",
+      "passed": true
+    },
+    {
+      "actual": "python -m train",
+      "expected": "python -m train",
+      "name": "normalize_command",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_command_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_command_bash",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_command_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_command_unknown_verb",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_command_trailing_space",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "fence_state_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fence_state_inside",
+      "passed": true
+    },
+    {
+      "actual": "python",
+      "expected": "python",
+      "name": "fence_state_lang",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "fence_state_after",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fence_report_has_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fence_report_has_command",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fence_report_balanced",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "fence_unclosed_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "allowed_span_parameter",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "allowed_span_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "allowed_span_date",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "span_cover_yes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "span_cover_no",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_has_violations",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_rules",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_has_original_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_has_location",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_reason_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_accuracy_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_pvalue_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_sample_size_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_effect_size_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_delta_hit",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "violating_sample_correlation_hit",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "compliant_sample_zero_violations",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compliant_sample_has_allowed_records",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compliant_sample_explainable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "compliant_summary_clean",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "violating_summary_not_clean",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "exempted_accuracy_threshold",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numbering_continuous",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "numbering_broken_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_complete",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "schema_missing_section",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "terminology_consistent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "terminology_missing_title",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "repro_full_passed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "repro_empty_failed",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "repro_missing_listed",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "resolve_all_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "resolve_all_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "resolve_all_resolved",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "resolve_all_dangling_recorded",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_sha_len",
+      "passed": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "fingerprint_fnv_len",
+      "passed": true
+    },
+    {
+      "actual": "934152fa26f4324ae61ddbacdc536adca8ba088b0c4080d0284a15415ee870e7",
+      "expected": "934152fa26f4324ae61ddbacdc536adca8ba088b0c4080d0284a15415ee870e7",
+      "name": "fingerprint_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes_on_edit",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "fingerprint_sections_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "body": "## 1. 架构\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+        "commands": [
+          "python -m run --seed 20261115"
+        ],
+        "key": "architecture",
+        "number": "1",
+        "parameters": [
+          {
+            "name": "lr",
+            "note": "",
+            "unit": "",
+            "value": "1e-3"
+          }
+        ],
+        "source_refs": [
+          "src/a.py"
+        ],
+        "title": "架构"
+      },
+      "expected": {
+        "body": "## 1. 架构\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+        "commands": [
+          "python -m run --seed 20261115"
+        ],
+        "key": "architecture",
+        "number": "1",
+        "parameters": [
+          {
+            "name": "lr",
+            "note": "",
+            "unit": "",
+            "value": "1e-3"
+          }
+        ],
+        "source_refs": [
+          "src/a.py"
+        ],
+        "title": "架构"
+      },
+      "name": "roundtrip_section",
+      "passed": true
+    },
+    {
+      "actual": {
+        "commit": "9f2c1a7",
+        "created_at": "2026-11-15",
+        "key": "tag:v0.1",
+        "message": "锁定",
+        "name": "v0.1",
+        "snapshot_key": "snap:env-1"
+      },
+      "expected": {
+        "commit": "9f2c1a7",
+        "created_at": "2026-11-15",
+        "key": "tag:v0.1",
+        "message": "锁定",
+        "name": "v0.1",
+        "snapshot_key": "snap:env-1"
+      },
+      "name": "roundtrip_tag",
+      "passed": true
+    },
+    {
+      "actual": {
+        "captured_at": "2026-11-15",
+        "dependencies": {
+          "numpy": "2.1.3"
+        },
+        "hardware": "x86_64",
+        "key": "snap:env-1",
+        "os": "Windows",
+        "python": "3.13.14",
+        "seed": 20261115
+      },
+      "expected": {
+        "captured_at": "2026-11-15",
+        "dependencies": {
+          "numpy": "2.1.3"
+        },
+        "hardware": "x86_64",
+        "key": "snap:env-1",
+        "os": "Windows",
+        "python": "3.13.14",
+        "seed": 20261115
+      },
+      "name": "roundtrip_snapshot",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "violation",
+        "col": 14,
+        "exempted_by": "",
+        "line_no": 1,
+        "matched_text": "实验在测试集上的准确率为 93.7%，p = 0.03，样本量 500，",
+        "reason": "百分比/百分点读数属于结论型结果数字",
+        "rule": "percent_value",
+        "section_key": "probe"
+      },
+      "expected": {
+        "category": "violation",
+        "col": 14,
+        "exempted_by": "",
+        "line_no": 1,
+        "matched_text": "实验在测试集上的准确率为 93.7%，p = 0.03，样本量 500，",
+        "reason": "百分比/百分点读数属于结论型结果数字",
+        "rule": "percent_value",
+        "section_key": "probe"
+      },
+      "name": "roundtrip_finding",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "解析到 Git 标签登记（commit=9f2c1a7）",
+        "kind": "tag",
+        "line_no": 1,
+        "ref_key": "tag:v0.1",
+        "resolved": true,
+        "section_key": "architecture",
+        "target_key": "tag:v0.1",
+        "target_name": "v0.1"
+      },
+      "expected": {
+        "detail": "解析到 Git 标签登记（commit=9f2c1a7）",
+        "kind": "tag",
+        "line_no": 1,
+        "ref_key": "tag:v0.1",
+        "resolved": true,
+        "section_key": "architecture",
+        "target_key": "tag:v0.1",
+        "target_name": "v0.1"
+      },
+      "name": "roundtrip_resolution",
+      "passed": true
+    },
+    {
+      "actual": {
+        "has_commands": false,
+        "has_parameters": false,
+        "has_source_refs": false,
+        "missing": [
+          "可操作参数",
+          "源码/产物引用",
+          "可执行的复现命令"
+        ],
+        "passed": false,
+        "section_key": "architecture"
+      },
+      "expected": {
+        "has_commands": false,
+        "has_parameters": false,
+        "has_source_refs": false,
+        "missing": [
+          "可操作参数",
+          "源码/产物引用",
+          "可执行的复现命令"
+        ],
+        "passed": false,
+        "section_key": "architecture"
+      },
+      "name": "roundtrip_verdict",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aliases": [],
+        "definition": "定义",
+        "term": "架构"
+      },
+      "expected": {
+        "aliases": [],
+        "definition": "定义",
+        "term": "架构"
+      },
+      "name": "roundtrip_glossary",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "min_body_chars": 40,
+          "min_command_length": 6,
+          "min_commands": 1,
+          "min_parameters": 1,
+          "min_source_refs": 1,
+          "required_section_count": 8
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "glossary": [
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "架构"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "数据"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "预处理"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "模型或算法"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "训练与参数"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "评估协议"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "复现步骤"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "依赖与环境"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "parameters": {
+          "lr": "1e-3"
+        },
+        "reference_date": "2026-11-15",
+        "reproduction_commands": [
+          {
+            "command": "python -m run",
+            "description": "运行",
+            "id": "cmd:x"
+          }
+        ],
+        "sections": [
+          {
+            "body": "## 1. 架构\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "architecture",
+            "number": "1",
+            "parameters": [],
+            "source_refs": [],
+            "title": "架构"
+          },
+          {
+            "body": "## 2. 数据\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "data",
+            "number": "2",
+            "parameters": [],
+            "source_refs": [],
+            "title": "数据"
+          },
+          {
+            "body": "## 3. 预处理\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "preprocessing",
+            "number": "3",
+            "parameters": [],
+            "source_refs": [],
+            "title": "预处理"
+          },
+          {
+            "body": "## 4. 模型或算法\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "model_or_algorithm",
+            "number": "4",
+            "parameters": [],
+            "source_refs": [],
+            "title": "模型或算法"
+          },
+          {
+            "body": "## 5. 训练与参数\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "training_and_params",
+            "number": "5",
+            "parameters": [],
+            "source_refs": [],
+            "title": "训练与参数"
+          },
+          {
+            "body": "## 6. 评估协议\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "evaluation_protocol",
+            "number": "6",
+            "parameters": [],
+            "source_refs": [],
+            "title": "评估协议"
+          },
+          {
+            "body": "## 7. 复现步骤\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "reproduction_steps",
+            "number": "7",
+            "parameters": [],
+            "source_refs": [],
+            "title": "复现步骤"
+          },
+          {
+            "body": "## 8. 依赖与环境\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "dependencies_and_env",
+            "number": "8",
+            "parameters": [],
+            "source_refs": [],
+            "title": "依赖与环境"
+          }
+        ],
+        "snapshots": [
+          {
+            "captured_at": "2026-11-15",
+            "dependencies": {
+              "numpy": "2.1.3"
+            },
+            "hardware": "x86_64",
+            "key": "snap:env-1",
+            "os": "Windows",
+            "python": "3.13.14",
+            "seed": 20261115
+          }
+        ],
+        "tags": [
+          {
+            "commit": "9f2c1a7",
+            "created_at": "2026-11-15",
+            "key": "tag:v0.1",
+            "message": "锁定",
+            "name": "v0.1",
+            "snapshot_key": "snap:env-1"
+          },
+          {
+            "commit": "1a0b2c3",
+            "created_at": "2026-11-01",
+            "key": "tag:v0.0",
+            "message": "初始化",
+            "name": "v0.0",
+            "snapshot_key": "snap:env-0"
+          }
+        ],
+        "title": "自检章节",
+        "version": "v0.1"
+      },
+      "expected": {
+        "config": {
+          "min_body_chars": 40,
+          "min_command_length": 6,
+          "min_commands": 1,
+          "min_parameters": 1,
+          "min_source_refs": 1,
+          "required_section_count": 8
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "glossary": [
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "架构"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "数据"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "预处理"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "模型或算法"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "训练与参数"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "评估协议"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "复现步骤"
+          },
+          {
+            "aliases": [],
+            "definition": "定义",
+            "term": "依赖与环境"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "parameters": {
+          "lr": "1e-3"
+        },
+        "reference_date": "2026-11-15",
+        "reproduction_commands": [
+          {
+            "command": "python -m run",
+            "description": "运行",
+            "id": "cmd:x"
+          }
+        ],
+        "sections": [
+          {
+            "body": "## 1. 架构\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "architecture",
+            "number": "1",
+            "parameters": [],
+            "source_refs": [],
+            "title": "架构"
+          },
+          {
+            "body": "## 2. 数据\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "data",
+            "number": "2",
+            "parameters": [],
+            "source_refs": [],
+            "title": "数据"
+          },
+          {
+            "body": "## 3. 预处理\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "preprocessing",
+            "number": "3",
+            "parameters": [],
+            "source_refs": [],
+            "title": "预处理"
+          },
+          {
+            "body": "## 4. 模型或算法\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "model_or_algorithm",
+            "number": "4",
+            "parameters": [],
+            "source_refs": [],
+            "title": "模型或算法"
+          },
+          {
+            "body": "## 5. 训练与参数\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "training_and_params",
+            "number": "5",
+            "parameters": [],
+            "source_refs": [],
+            "title": "训练与参数"
+          },
+          {
+            "body": "## 6. 评估协议\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "evaluation_protocol",
+            "number": "6",
+            "parameters": [],
+            "source_refs": [],
+            "title": "评估协议"
+          },
+          {
+            "body": "## 7. 复现步骤\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "reproduction_steps",
+            "number": "7",
+            "parameters": [],
+            "source_refs": [],
+            "title": "复现步骤"
+          },
+          {
+            "body": "## 8. 依赖与环境\n描述文字，足以通过最小正文长度校验，且不含结论读数。描述文字，足以通过最小正文长度校验，且不含结论读数。",
+            "commands": [],
+            "key": "dependencies_and_env",
+            "number": "8",
+            "parameters": [],
+            "source_refs": [],
+            "title": "依赖与环境"
+          }
+        ],
+        "snapshots": [
+          {
+            "captured_at": "2026-11-15",
+            "dependencies": {
+              "numpy": "2.1.3"
+            },
+            "hardware": "x86_64",
+            "key": "snap:env-1",
+            "os": "Windows",
+            "python": "3.13.14",
+            "seed": 20261115
+          }
+        ],
+        "tags": [
+          {
+            "commit": "9f2c1a7",
+            "created_at": "2026-11-15",
+            "key": "tag:v0.1",
+            "message": "锁定",
+            "name": "v0.1",
+            "snapshot_key": "snap:env-1"
+          },
+          {
+            "commit": "1a0b2c3",
+            "created_at": "2026-11-01",
+            "key": "tag:v0.0",
+            "message": "初始化",
+            "name": "v0.0",
+            "snapshot_key": "snap:env-0"
+          }
+        ],
+        "title": "自检章节",
+        "version": "v0.1"
+      },
+      "name": "roundtrip_dataset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_all_section_titles",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_data_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_free_of_forbidden_markers",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "scan_md_rule_table",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "scan_md_clean_verdict",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "sections_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "reference_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "finding_rows_match",
+      "passed": true
+    }
+  ],
+  "passed": 99,
+  "total": 99
+}

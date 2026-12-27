@@ -1,0 +1,494 @@
+{
+  "acknowledgement_metrics": {
+    "completeness": 1.0,
+    "element_rows": [
+      {
+        "element": "supervisors",
+        "entries": [
+          "Synthetic Supervisor S"
+        ],
+        "entry_total": 1,
+        "label": "指导教师",
+        "present": true
+      },
+      {
+        "element": "advisors",
+        "entries": [
+          "Synthetic Advisor A"
+        ],
+        "entry_total": 1,
+        "label": "合作导师/顾问",
+        "present": true
+      },
+      {
+        "element": "funding",
+        "entries": [
+          "Synthetic Grant G"
+        ],
+        "entry_total": 1,
+        "label": "经费资助",
+        "present": true
+      },
+      {
+        "element": "data_providers",
+        "entries": [
+          "Synthetic Data Depot D"
+        ],
+        "entry_total": 1,
+        "label": "数据与材料来源",
+        "present": true
+      },
+      {
+        "element": "family",
+        "entries": [
+          "Synthetic Family F"
+        ],
+        "entry_total": 1,
+        "label": "家人",
+        "present": true
+      },
+      {
+        "element": "colleagues",
+        "entries": [
+          "Synthetic Colleague C"
+        ],
+        "entry_total": 1,
+        "label": "同门与协作同学",
+        "present": true
+      }
+    ],
+    "extra_elements": [],
+    "missing_elements": [],
+    "missing_total": 0,
+    "present_elements": [
+      "supervisors",
+      "advisors",
+      "funding",
+      "data_providers",
+      "family",
+      "colleagues"
+    ],
+    "present_total": 6,
+    "required_total": 6
+  },
+  "acknowledgement_tag": "ACKNOWLEDGEMENT: ALL REQUIRED ELEMENTS MUST BE PRESENT AND NON-EMPTY",
+  "acknowledgements": {
+    "element_total": 6,
+    "elements": {
+      "advisors": [
+        "Synthetic Advisor A"
+      ],
+      "colleagues": [
+        "Synthetic Colleague C"
+      ],
+      "data_providers": [
+        "Synthetic Data Depot D"
+      ],
+      "family": [
+        "Synthetic Family F"
+      ],
+      "funding": [
+        "Synthetic Grant G"
+      ],
+      "supervisors": [
+        "Synthetic Supervisor S"
+      ]
+    },
+    "statement": "Synthetic acknowledgement statement.",
+    "statement_chars": 36
+  },
+  "candidate": "Synthetic Candidate A",
+  "chain_metrics": {
+    "break_pairs": [],
+    "break_total": 0,
+    "chain_integrity": 1.0,
+    "chapter_total": 3,
+    "keyword_similarity_max": 0.3333,
+    "keyword_similarity_mean": 0.3333,
+    "keyword_similarity_p50": 0.3333,
+    "keyword_similarity_std": 0.0,
+    "linked_transition_total": 2,
+    "problem_edge_pairs": [
+      [
+        "C1",
+        "C2"
+      ],
+      [
+        "C2",
+        "C3"
+      ]
+    ],
+    "problem_edge_total": 2,
+    "relation_counts": {
+      "broken": 0,
+      "inherits_question": 2,
+      "keyword_bridge": 0,
+      "shared_question": 0
+    },
+    "transition_total": 2
+  },
+  "chain_transitions": [
+    {
+      "detail": "章节「Synthetic Chapter One」→「Synthetic Chapter Two」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+      "from_chapter": "C1",
+      "index": 1,
+      "inherited_question_ids": [
+        "Q2"
+      ],
+      "keyword_similarity": 0.3333,
+      "linked": true,
+      "relation": "inherits_question",
+      "relation_label": "承接上一章的核心问题",
+      "shared_question_ids": [],
+      "to_chapter": "C2"
+    },
+    {
+      "detail": "章节「Synthetic Chapter Two」→「Synthetic Chapter Three」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+      "from_chapter": "C2",
+      "index": 2,
+      "inherited_question_ids": [
+        "Q3"
+      ],
+      "keyword_similarity": 0.3333,
+      "linked": true,
+      "relation": "inherits_question",
+      "relation_label": "承接上一章的核心问题",
+      "shared_question_ids": [],
+      "to_chapter": "C3"
+    }
+  ],
+  "chapters": [
+    {
+      "addresses_question_ids": [
+        "Q1"
+      ],
+      "body": "This synthetic chapter addresses core question Q1. It records the sampling plan, the registry conventions, and the frozen protocol reference used by every synthetic cohort.\n\nThe registration discipline is fixed before data collection begins, so later chapters can cite the same identifiers without renegotiation.",
+      "body_chars": 312,
+      "body_sha256": "fac5db6d6c803ebd72b55a86b4feb1c4589cef23ba15fc4f257c717804a313a9",
+      "chapter_id": "C1",
+      "keywords": [
+        "alpha"
+      ],
+      "number": "1",
+      "order": 1,
+      "origin": "manuscript",
+      "publication_status": "published",
+      "publication_status_label": "已发表",
+      "title": "Synthetic Chapter One",
+      "unpublished_note": ""
+    },
+    {
+      "addresses_question_ids": [
+        "Q2"
+      ],
+      "body": "This synthetic chapter addresses core question Q2 and carries the UNPUBLISHED marker for the sweep material that is not released yet.\n\nThe robustness sweep runs across three noise levels and keeps a deviation ledger for each synthetic run, where failed and incomplete runs are filed beside the successful ones.",
+      "body_chars": 310,
+      "body_sha256": "124fb2d4fc987484a94a02e34638de8a3048edb8b41c3e5934d16311ffaa3471",
+      "chapter_id": "C2",
+      "keywords": [
+        "gamma"
+      ],
+      "number": "2",
+      "order": 2,
+      "origin": "manuscript",
+      "publication_status": "unpublished",
+      "publication_status_label": "未发表",
+      "title": "Synthetic Chapter Two",
+      "unpublished_note": "Synthetic note: sweep material withheld."
+    },
+    {
+      "addresses_question_ids": [
+        "Q3"
+      ],
+      "body": "This synthetic chapter addresses core question Q3 and closes the handover plan toward the follow-up study.\n\nBoundary conditions are written out explicitly so that no later reader mistakes a narrow outcome for a general one, and the open questions stay listed until the follow-up work is actually finished.",
+      "body_chars": 305,
+      "body_sha256": "7f69bda44826d4687a51c19af329fb359cf0e93a0786f4497582f4df55bc32b9",
+      "chapter_id": "C3",
+      "keywords": [
+        "delta"
+      ],
+      "number": "3",
+      "order": 3,
+      "origin": "manuscript",
+      "publication_status": "published",
+      "publication_status_label": "已发表",
+      "title": "Synthetic Chapter Three",
+      "unpublished_note": ""
+    }
+  ],
+  "core_questions": [
+    {
+      "depends_on": [],
+      "keywords": [
+        "alpha",
+        "registry"
+      ],
+      "order": 1,
+      "question_id": "Q1",
+      "statement": "Synthetic primary question about the registry",
+      "statement_chars": 45,
+      "statement_sha256": "c1e3be1b6aadea3aae86648697756d4458efe41d2eb20c889bcd9f3789a3ef37"
+    },
+    {
+      "depends_on": [
+        "Q1"
+      ],
+      "keywords": [
+        "gamma",
+        "sweep"
+      ],
+      "order": 2,
+      "question_id": "Q2",
+      "statement": "Synthetic secondary question about the sweep",
+      "statement_chars": 44,
+      "statement_sha256": "cfc9b3b37d7ec660949b8ba069c736dc124602c029aad9901e179dc29f6b47b9"
+    },
+    {
+      "depends_on": [
+        "Q2"
+      ],
+      "keywords": [
+        "delta",
+        "handover"
+      ],
+      "order": 3,
+      "question_id": "Q3",
+      "statement": "Synthetic tertiary question about handover",
+      "statement_chars": 42,
+      "statement_sha256": "2fe7c5db46cfb6097a14ee8ff3646bf07eeb86cf0032ca37e00abacbeec2f7c6"
+    }
+  ],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "disclaimers": [
+    "本程序只做学位论文的**结构层整合核对**（叙事承接、核心问题回指、重复内容、未发表标注、致谢要素），不评价学术贡献本身，也不替作者与导师撰写研究结论。",
+    "上游 094 补充实验的可用性按实际读取情况如实记录：缺失时记为不可用，不以任何方式推断或补写其内容。",
+    "未发表工作按录入的发表状态如实标注，程序不代作者判断可否公开。",
+    "致谢要素只做齐备性检查，程序不代作者与导师签署致谢。",
+    "重复内容命中须由作者人工去重，程序不替作者改写正文。",
+    "自检模式使用合成材料，其产物不是研究证据。"
+  ],
+  "duplicate_findings": [],
+  "duplicate_metrics": {
+    "chapter_pair_flagged": 0,
+    "chapter_pair_total": 3,
+    "chapter_similarity_max": 0.2,
+    "chapter_similarity_mean": 0.1864,
+    "chapter_similarity_p50": 0.1803,
+    "chapter_threshold": 0.35,
+    "duplicate_finding_total": 0,
+    "paragraph_hit_total": 0,
+    "paragraph_threshold": 0.6,
+    "shingle_size": 3,
+    "uniqueness": 1.0
+  },
+  "duplicate_tag": "NOT-A-PAPER-SALAD: CROSS-CHAPTER DUPLICATE PARAGRAPHS MUST BE REMOVED",
+  "fingerprint": "f67489061bb964f6d4dc60235cdaed2eb980e8202cb83115de16b1ecf5e7ebe1",
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "human_gate_state": "confirmed",
+  "issues": [],
+  "mode": "selftest",
+  "narrative_score": 1.0,
+  "narrative_tag": "NARRATIVE-CHAIN: EVERY CHAPTER ADDRESSES A CORE QUESTION AND HANDS OVER TO THE NEXT",
+  "overall_state": "integrated",
+  "pdf_validation": {
+    "all_ok": true,
+    "ascii_decodable": true,
+    "catalog_ok": true,
+    "comment_ok": true,
+    "content_operators_ok": true,
+    "declared_size": 14,
+    "endobj_count": 13,
+    "endobj_count_matches": true,
+    "eof_ok": true,
+    "font_bold_ok": true,
+    "font_ok": true,
+    "header_ok": true,
+    "length_fields_consistent": true,
+    "nonempty": true,
+    "object_count": 13,
+    "object_offsets_valid": true,
+    "page_count_declared": 4,
+    "page_count_matches_streams": true,
+    "page_ok": true,
+    "pages_ok": true,
+    "size_matches": true,
+    "startxref_keyword_ok": true,
+    "startxref_offset_valid": true,
+    "startxref_value": 9986,
+    "stream_count": 4,
+    "stream_ok": true,
+    "text_operator_ok": true,
+    "trailer_ok": true,
+    "xref_entries_valid": true,
+    "xref_keyword_ok": true
+  },
+  "problem_edges": [
+    {
+      "depends_on_id": "Q1",
+      "from_chapter": "C1",
+      "question_id": "Q2",
+      "reason": "depends_on",
+      "to_chapter": "C2"
+    },
+    {
+      "depends_on_id": "Q2",
+      "from_chapter": "C2",
+      "question_id": "Q3",
+      "reason": "depends_on",
+      "to_chapter": "C3"
+    }
+  ],
+  "reference_bindings": [
+    {
+      "chapter_has_marker": true,
+      "chapter_id": "C1",
+      "chapter_number": "1",
+      "chapter_title": "Synthetic Chapter One",
+      "detail": "章节 C1 在正文中显式回指了核心问题 Q1",
+      "question_found": true,
+      "question_id": "Q1",
+      "question_statement": "Synthetic primary question about the registry"
+    },
+    {
+      "chapter_has_marker": true,
+      "chapter_id": "C2",
+      "chapter_number": "2",
+      "chapter_title": "Synthetic Chapter Two",
+      "detail": "章节 C2 在正文中显式回指了核心问题 Q2",
+      "question_found": true,
+      "question_id": "Q2",
+      "question_statement": "Synthetic secondary question about the sweep"
+    },
+    {
+      "chapter_has_marker": true,
+      "chapter_id": "C3",
+      "chapter_number": "3",
+      "chapter_title": "Synthetic Chapter Three",
+      "detail": "章节 C3 在正文中显式回指了核心问题 Q3",
+      "question_found": true,
+      "question_id": "Q3",
+      "question_statement": "Synthetic tertiary question about handover"
+    },
+    {
+      "chapter_has_marker": true,
+      "chapter_id": "S1",
+      "chapter_number": "S1",
+      "chapter_title": "Synthetic Supplement Section",
+      "detail": "章节 S1 在正文中显式回指了核心问题 Q3",
+      "question_found": true,
+      "question_id": "Q3",
+      "question_statement": "Synthetic tertiary question about handover"
+    }
+  ],
+  "reference_metrics": {
+    "binding_total": 3,
+    "chapter_total": 3,
+    "chapter_with_reference_total": 3,
+    "core_question_total": 3,
+    "covered_question_total": 3,
+    "dangling_binding_total": 0,
+    "marker_binding_total": 3,
+    "reference_rate": 1.0,
+    "resolved_binding_total": 3,
+    "uncovered_question_ids": []
+  },
+  "scope_statement": "本程序只做学位论文的**结构层整合核对**（叙事承接、核心问题回指、重复内容、未发表标注、致谢要素），不评价学术贡献本身，也不替作者与导师撰写研究结论。",
+  "spec": {
+    "acceptance": "统一叙事线索（不是论文拼盘）；每章回指核心问题；未发表工作如实标注",
+    "artifact_rel": "097_thesis_draft.pdf",
+    "duty": "整合学位论文：统一叙事、补未发表章节、致谢",
+    "inputs": "全部章节 + 094 补充",
+    "outputs": "学位论文整合稿",
+    "slug": "thesis_integration",
+    "step": 97
+  },
+  "supplement_tag": "SUPPLEMENT: STEP 094 ADDITIONAL EXPERIMENTS ARE INTEGRATED",
+  "supplementary_meta": {
+    "declared_closure_total": 4,
+    "notes": [
+      "Synthetic note: supplementary closure ledger size mirrors the upstream 094 commitment ledger.",
+      "Synthetic note: the extra measurement batch below is still under embargo."
+    ],
+    "present": true,
+    "section_total": 1,
+    "source_step": 94
+  },
+  "supplementary_sections": [
+    {
+      "addresses_question_ids": [
+        "Q3"
+      ],
+      "body": "This synthetic supplement addresses core question Q3 and is flagged UNPUBLISHED while the extra measurement batch is still under embargo.\n\nThe extra batch reuses the frozen instrumentation layout, so the archived measurements remain comparable with the earlier sweep outputs.",
+      "body_chars": 275,
+      "body_sha256": "3af2e2a518fcd290f7ccbb22013af2e69a4a8e22ecaa36a47366ac924a5cf2d6",
+      "chapter_id": "S1",
+      "keywords": [
+        "epsilon"
+      ],
+      "number": "S1",
+      "order": 1,
+      "origin": "supplementary",
+      "publication_status": "unpublished",
+      "publication_status_label": "未发表",
+      "title": "Synthetic Supplement Section",
+      "unpublished_note": "Synthetic note: extra batch embargoed."
+    }
+  ],
+  "thesis_title": "Synthetic Thesis On Integration",
+  "unpublished_metrics": {
+    "label_marker_vocabulary": [
+      "未发表",
+      "尚未发表",
+      "未公开发表",
+      "UNPUBLISHED",
+      "not yet published"
+    ],
+    "label_rows": [
+      {
+        "chapter_id": "C2",
+        "has_unpublished_note": true,
+        "label_markers": [
+          "UNPUBLISHED"
+        ],
+        "publication_status": "unpublished",
+        "title": "Synthetic Chapter Two"
+      },
+      {
+        "chapter_id": "S1",
+        "has_unpublished_note": true,
+        "label_markers": [
+          "UNPUBLISHED"
+        ],
+        "publication_status": "unpublished",
+        "title": "Synthetic Supplement Section"
+      }
+    ],
+    "labelled_chapter_total": 2,
+    "unlabelled_chapter_total": 0,
+    "unpublished_chapter_total": 2
+  },
+  "unpublished_tag": "UNPUBLISHED-WORK-LABEL: UNPUBLISHED CHAPTERS CARRY A VISIBLE LABEL",
+  "upstream": {
+    "artifact": "094_supplementary",
+    "available": true,
+    "closure_total": 4,
+    "detail": "目录型上游，含 8 个文件",
+    "file_count": 8,
+    "file_names": [
+      "_index.json",
+      "commitment_closure.csv",
+      "executions/SE-01.json",
+      "executions/SE-02.json",
+      "executions/SE-03.json",
+      "executions/SE-04.json",
+      "experiment_summary.json",
+      "protocol_environment_check.md"
+    ],
+    "label": "supplementary_experiments",
+    "path": "094_supplementary_experiments/outputs/094_supplementary",
+    "reason": "",
+    "sha256": "b67e46c74bfb0a42c0521516ab60e1daa980ed34a9eeb2df178fb2345f876351",
+    "step": 94
+  },
+  "upstream_statement": "上游 094 补充实验的可用性按实际读取情况如实记录：缺失时记为不可用，不以任何方式推断或补写其内容。"
+}

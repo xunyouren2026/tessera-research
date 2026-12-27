@@ -1,0 +1,295 @@
+{
+  "artifact_hashes": {
+    "080_approval.md": "2abb0b34d07565abf31872be6f3bd9ddd310543d162e1534d8c46a0aa05aeac5",
+    "080_approval_record.json": "8bd0bec575d528c028a452c70a897ff828ab81b01176b35321f18c391bfb85a3",
+    "080_claim_decisions.csv": "b870a032ecf2f6a8ba9d3b565b2691bd6ac13e61336465fe2b4b3d104f75bd69",
+    "080_confirmation_ledger.jsonl": "03f7623de425b822526e0a4e1236f816968c848409ab266b599fb7bc06a4f5d7",
+    "080_pending_actions.json": "9758b4cedac10f6496f21ecc294b4633890f2c3fc454cc50a1c02b4392c1709a",
+    "080_self_test.json": "376c11e41318b0bfd66faa4e3a1312d54f555b538a0c8077bc42fae29a81d2ca"
+  },
+  "blocking_count": 1,
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "detector_probes": {
+    "all_fired": true,
+    "fired_count": 9,
+    "probe_count": 9,
+    "probes": [
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "DECISION_DUPLICATE_IN_ROUND"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "DECISION_DUPLICATE_IN_ROUND"
+        ],
+        "expected_code": "DECISION_DUPLICATE_IN_ROUND",
+        "fired": true,
+        "gate_state": "record_invalid",
+        "probe": "duplicate_decision",
+        "released_count": 1,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "DECISION_DUPLICATE_IN_ROUND"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [],
+        "blocking_count": 0,
+        "codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "expected_code": "CLAIM_PENDING_CONFIRMATION",
+        "fired": true,
+        "gate_state": "pending_confirmation",
+        "probe": "missing_decision",
+        "released_count": 2,
+        "verdict_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "expected_code": "APPROVED_ABOVE_EVIDENCE",
+        "fired": true,
+        "gate_state": "evidence_mismatch",
+        "probe": "approved_above_evidence",
+        "released_count": 1,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CHECKED_EVIDENCE_UNKNOWN"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CHECKED_EVIDENCE_UNKNOWN",
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "expected_code": "CHECKED_EVIDENCE_UNKNOWN",
+        "fired": true,
+        "gate_state": "record_invalid",
+        "probe": "unknown_checked_evidence",
+        "released_count": 1,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CHECKED_EVIDENCE_UNKNOWN",
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "RATIONALE_MISSING"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "RATIONALE_MISSING"
+        ],
+        "expected_code": "RATIONALE_MISSING",
+        "fired": true,
+        "gate_state": "record_invalid",
+        "probe": "missing_rationale",
+        "released_count": 2,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "RATIONALE_MISSING"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "DECISION_TOKEN_INVALID"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "DECISION_TOKEN_INVALID"
+        ],
+        "expected_code": "DECISION_TOKEN_INVALID",
+        "fired": true,
+        "gate_state": "record_invalid",
+        "probe": "invalid_decision_token",
+        "released_count": 2,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "DECISION_TOKEN_INVALID"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "DECISION_CLAIM_UNKNOWN"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "DECISION_CLAIM_UNKNOWN"
+        ],
+        "expected_code": "DECISION_CLAIM_UNKNOWN",
+        "fired": true,
+        "gate_state": "evidence_mismatch",
+        "probe": "unknown_claim",
+        "released_count": 1,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CONFIRMED_BEFORE_SESSION"
+        ],
+        "blocking_count": 2,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "CONFIRMED_BEFORE_SESSION"
+        ],
+        "expected_code": "CONFIRMED_BEFORE_SESSION",
+        "fired": true,
+        "gate_state": "record_invalid",
+        "probe": "timestamp_before_session",
+        "released_count": 1,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "CONFIRMED_BEFORE_SESSION"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      },
+      {
+        "blocking_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CONFIRMER_NOT_REGISTERED"
+        ],
+        "blocking_count": 3,
+        "codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "CONFIRMER_NOT_REGISTERED"
+        ],
+        "expected_code": "CONFIRMER_NOT_REGISTERED",
+        "fired": true,
+        "gate_state": "record_invalid",
+        "probe": "unregistered_confirmer",
+        "released_count": 2,
+        "verdict_codes": [
+          "APPROVED_ABOVE_EVIDENCE",
+          "CLAIM_PENDING_CONFIRMATION",
+          "CONFIRMER_NOT_REGISTERED"
+        ],
+        "warning_codes": [
+          "CLAIM_PENDING_CONFIRMATION"
+        ]
+      }
+    ]
+  },
+  "excluded_total": 4,
+  "gate_state": "evidence_mismatch",
+  "ledger_check": {
+    "genesis": "5fb3713a87f2b6f21a767bce9fcd902076f5cbb63bd39f302bee3a402142da14",
+    "head": "9e566e416329f72426b13792c0489c8b482724b2ba1c74d8f091774f5a917c2b",
+    "length": 5,
+    "mismatches": [],
+    "ok": true
+  },
+  "matched_total": 2,
+  "recompute_check": {
+    "checked_claims": 6,
+    "checked_decisions": 5,
+    "checked_ledger_entries": 5,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "9e566e416329f72426b13792c0489c8b482724b2ba1c74d8f091774f5a917c2b"
+  },
+  "replay_check": {
+    "conflict_claims": [],
+    "mismatches": [],
+    "ok": true,
+    "replayed_claims": 5,
+    "round": 1
+  },
+  "run_ts": "2026-12-27T04:27:28+00:00",
+  "self_test": {
+    "passed": 152,
+    "total": 152
+  },
+  "slug": "discussion_approval",
+  "step": 80,
+  "upstream": {
+    "artifact": "079_claim_downgrade/outputs/079_downgrade_log.json",
+    "available": true,
+    "cross_checked": true,
+    "downgrade_count": 9,
+    "files": [
+      "079_downgrade_log.json"
+    ],
+    "grade_mismatches": [],
+    "overlap_claim_ids": [],
+    "reason": "上游 079 降级记录可用，但与本批主张编号无重叠，未发生实际强度比对",
+    "step": 79,
+    "upstream_claim_ids": [
+      "sc01",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sc05",
+      "sc06",
+      "sc07",
+      "sc08",
+      "sc09",
+      "sc10"
+    ]
+  },
+  "violation_codes": {
+    "APPROVED_ABOVE_EVIDENCE": 1,
+    "CLAIM_PENDING_CONFIRMATION": 1
+  },
+  "warning_count": 1
+}

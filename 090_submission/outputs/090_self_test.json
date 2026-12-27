@@ -1,0 +1,1525 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.6667,
+      "expected": 0.6667,
+      "name": "normalized_similarity_known",
+      "passed": true
+    },
+    {
+      "actual": 0.9611,
+      "expected": 0.9611,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_winkler_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaro_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "synth author a",
+      "expected": "synth author a",
+      "name": "normalize_name_lowercase",
+      "passed": true
+    },
+    {
+      "actual": "synth. author, a",
+      "expected": "synth. author, a",
+      "name": "normalize_name_strips_punctuation",
+      "passed": true
+    },
+    {
+      "actual": "synthauthora",
+      "expected": "synthauthora",
+      "name": "compact_text_removes_spaces",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "expected": [
+        "synth",
+        "作",
+        "者",
+        "a"
+      ],
+      "name": "name_tokens_mixed",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_true_text",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "as_bool_false_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_default",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "as_int_from_text",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "as_int_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "as_text_list_from_string",
+      "passed": true
+    },
+    {
+      "actual": "1 小时 1 分 1 秒",
+      "expected": "1 小时 1 分 1 秒",
+      "name": "format_duration_known",
+      "passed": true
+    },
+    {
+      "actual": "0 秒",
+      "expected": "0 秒",
+      "name": "format_duration_zero",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "timestamp_hour",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "timestamp_offset_hours",
+      "passed": true
+    },
+    {
+      "actual": "datetime.timezone.utc",
+      "expected": "datetime.timezone.utc",
+      "name": "timestamp_zulu_is_utc",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "timestamp_date_only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "timestamp_naive_is_naive",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "timestamp_minute_precision",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "timestamp_to_utc_shifts",
+      "passed": true
+    },
+    {
+      "actual": "TimestampParseError",
+      "expected": "TimestampParseError",
+      "name": "timestamp_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": "TimestampParseError",
+      "expected": "TimestampParseError",
+      "name": "timestamp_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": "TimestampParseError",
+      "expected": "TimestampParseError",
+      "name": "timestamp_bad_day_raises",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_author_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_contribution_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_material_count",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "parse_item_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": {
+        "correspondence_email": "author.a@example.invalid",
+        "finalized_at": "2026-11-14T18:20:00+08:00",
+        "human_confirmed_at": "",
+        "human_confirmed_by": "",
+        "human_note": "Awaiting manual confirmation by the submitter.",
+        "manuscript_number": "JSE-2026-000417",
+        "manuscript_title": "Synthetic Manuscript for Receipt Verification",
+        "notes": "",
+        "prior_numbers": [
+          "JSE-2026-000412"
+        ],
+        "receipt_id": "RCPT-20261115-0042",
+        "receipt_issued_at": "2026-11-15T09:45:00+08:00",
+        "status": "submitted",
+        "submitted_at": "2026-11-15T09:42:00+08:00",
+        "submitter": "Synth Author A",
+        "venue": "Journal of Synthetic Examples",
+        "venue_system": "Editorial Manager"
+      },
+      "expected": {
+        "correspondence_email": "author.a@example.invalid",
+        "finalized_at": "2026-11-14T18:20:00+08:00",
+        "human_confirmed_at": "",
+        "human_confirmed_by": "",
+        "human_note": "Awaiting manual confirmation by the submitter.",
+        "manuscript_number": "JSE-2026-000417",
+        "manuscript_title": "Synthetic Manuscript for Receipt Verification",
+        "notes": "",
+        "prior_numbers": [
+          "JSE-2026-000412"
+        ],
+        "receipt_id": "RCPT-20261115-0042",
+        "receipt_issued_at": "2026-11-15T09:45:00+08:00",
+        "status": "submitted",
+        "submitted_at": "2026-11-15T09:42:00+08:00",
+        "submitter": "Synth Author A",
+        "venue": "Journal of Synthetic Examples",
+        "venue_system": "Editorial Manager"
+      },
+      "name": "record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "affiliation": "Institute of Synthetic Studies",
+        "author_id": "A-01",
+        "corresponding": true,
+        "email": "author.a@example.invalid",
+        "name": "Synth Author A",
+        "order": 1,
+        "roles": [
+          "conceptualization",
+          "methodology"
+        ]
+      },
+      "expected": {
+        "affiliation": "Institute of Synthetic Studies",
+        "author_id": "A-01",
+        "corresponding": true,
+        "email": "author.a@example.invalid",
+        "name": "Synth Author A",
+        "order": 1,
+        "roles": [
+          "conceptualization",
+          "methodology"
+        ]
+      },
+      "name": "author_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "author_id": "A-01",
+        "author_name": "Synth Author A",
+        "entry_index": 0,
+        "roles": [
+          "conceptualization",
+          "methodology"
+        ],
+        "text": "Synth Author A: conceptualization, methodology."
+      },
+      "expected": {
+        "author_id": "A-01",
+        "author_name": "Synth Author A",
+        "entry_index": 0,
+        "roles": [
+          "conceptualization",
+          "methodology"
+        ],
+        "text": "Synth Author A: conceptualization, methodology."
+      },
+      "name": "contribution_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "name": "manuscript.md",
+        "note": "",
+        "present": true,
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "expected": {
+        "name": "manuscript.md",
+        "note": "",
+        "present": true,
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "name": "material_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "synthetic item",
+        "evidence": "",
+        "item_id": "manuscript_file",
+        "status": "provided"
+      },
+      "expected": {
+        "detail": "synthetic item",
+        "evidence": "",
+        "item_id": "manuscript_file",
+        "status": "provided"
+      },
+      "name": "item_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "finalized_at": "2026-11-14T18:20:00+08:00",
+        "gap_human": "15 小时 22 分 0 秒",
+        "gap_seconds": 55320,
+        "issues": [],
+        "receipt_after_submitted": true,
+        "receipt_issued_at": "2026-11-15T09:45:00+08:00",
+        "status": "ok",
+        "submitted_after_finalized": true,
+        "submitted_at": "2026-11-15T09:42:00+08:00"
+      },
+      "expected": {
+        "finalized_at": "2026-11-14T18:20:00+08:00",
+        "gap_human": "15 小时 22 分 0 秒",
+        "gap_seconds": 55320,
+        "issues": [],
+        "receipt_after_submitted": true,
+        "receipt_issued_at": "2026-11-15T09:45:00+08:00",
+        "status": "ok",
+        "submitted_after_finalized": true,
+        "submitted_at": "2026-11-15T09:42:00+08:00"
+      },
+      "name": "timeline_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "charset_ok": true,
+        "duplicate_of": [],
+        "has_digit": true,
+        "issues": [],
+        "length_ok": true,
+        "present": true,
+        "status": "ok",
+        "unique_ok": true,
+        "value": "JSE-2026-000417"
+      },
+      "expected": {
+        "charset_ok": true,
+        "duplicate_of": [],
+        "has_digit": true,
+        "issues": [],
+        "length_ok": true,
+        "present": true,
+        "status": "ok",
+        "unique_ok": true,
+        "value": "JSE-2026-000417"
+      },
+      "name": "number_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "evidence_unresolved": [],
+        "extra_ids": [],
+        "notes": [],
+        "pending_ids": [],
+        "pending_total": 0,
+        "provided_ids": [
+          "manuscript_file",
+          "figures",
+          "references",
+          "supplementary",
+          "cover_letter",
+          "author_metadata",
+          "contribution_statement",
+          "conflict_of_interest",
+          "data_availability",
+          "ethics_approval",
+          "receipt_confirmed"
+        ],
+        "provided_total": 11,
+        "required_ids": [
+          "manuscript_file",
+          "figures",
+          "references",
+          "supplementary",
+          "cover_letter",
+          "author_metadata",
+          "contribution_statement",
+          "conflict_of_interest",
+          "data_availability",
+          "ethics_approval",
+          "receipt_confirmed"
+        ],
+        "required_total": 11,
+        "status": "complete"
+      },
+      "expected": {
+        "evidence_unresolved": [],
+        "extra_ids": [],
+        "notes": [],
+        "pending_ids": [],
+        "pending_total": 0,
+        "provided_ids": [
+          "manuscript_file",
+          "figures",
+          "references",
+          "supplementary",
+          "cover_letter",
+          "author_metadata",
+          "contribution_statement",
+          "conflict_of_interest",
+          "data_availability",
+          "ethics_approval",
+          "receipt_confirmed"
+        ],
+        "provided_total": 11,
+        "required_ids": [
+          "manuscript_file",
+          "figures",
+          "references",
+          "supplementary",
+          "cover_letter",
+          "author_metadata",
+          "contribution_statement",
+          "conflict_of_interest",
+          "data_availability",
+          "ethics_approval",
+          "receipt_confirmed"
+        ],
+        "required_total": 11,
+        "status": "complete"
+      },
+      "name": "completeness_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "consistency_consistent",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_missing_empty",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_orphans_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "consistency_order_consistent",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A-01",
+        "A-02"
+      ],
+      "expected": [
+        "A-01",
+        "A-02"
+      ],
+      "name": "consistency_order_observed",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_all_names_in_text",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "consistency_role_gap_empty",
+      "passed": true
+    },
+    {
+      "actual": "matched",
+      "expected": "matched",
+      "name": "consistency_row_status",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "consistency_similarity_exact",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A-02"
+      ],
+      "expected": [
+        "A-02"
+      ],
+      "name": "consistency_missing_author_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "consistency_missing_author_not_consistent",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A-02"
+      ],
+      "expected": [
+        "A-02"
+      ],
+      "name": "consistency_absent_from_text",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "consistency_reversed_order_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "consistency_reversed_not_consistent",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A-02",
+        "A-01"
+      ],
+      "expected": [
+        "A-02",
+        "A-01"
+      ],
+      "name": "consistency_reversed_observed_order",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A-01"
+      ],
+      "expected": [
+        "A-01"
+      ],
+      "name": "consistency_role_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "methodology"
+      ],
+      "expected": [
+        "methodology"
+      ],
+      "name": "consistency_role_gap_roles",
+      "passed": true
+    },
+    {
+      "actual": "matched_fuzzy",
+      "expected": "matched_fuzzy",
+      "name": "consistency_fuzzy_matched",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A-02"
+      ],
+      "expected": [
+        "A-02"
+      ],
+      "name": "consistency_fuzzy_listed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "consistency_fuzzy_similarity_below_one",
+      "passed": true
+    },
+    {
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "name": "consistency_orphan_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "consistency_orphan_not_consistent",
+      "passed": true
+    },
+    {
+      "actual": "AuthorConsistencyError",
+      "expected": "AuthorConsistencyError",
+      "name": "duplicate_author_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "AuthorConsistencyError",
+      "expected": "AuthorConsistencyError",
+      "name": "duplicate_author_name_raises",
+      "passed": true
+    },
+    {
+      "actual": "AuthorConsistencyError",
+      "expected": "AuthorConsistencyError",
+      "name": "broken_author_order_raises",
+      "passed": true
+    },
+    {
+      "actual": "SubmissionSchemaError",
+      "expected": "SubmissionSchemaError",
+      "name": "missing_title_raises",
+      "passed": true
+    },
+    {
+      "actual": "SubmissionSchemaError",
+      "expected": "SubmissionSchemaError",
+      "name": "missing_venue_raises",
+      "passed": true
+    },
+    {
+      "actual": "SubmissionSchemaError",
+      "expected": "SubmissionSchemaError",
+      "name": "duplicate_material_raises",
+      "passed": true
+    },
+    {
+      "actual": "SubmissionSchemaError",
+      "expected": "SubmissionSchemaError",
+      "name": "duplicate_item_raises",
+      "passed": true
+    },
+    {
+      "actual": "AuthorConsistencyError",
+      "expected": "AuthorConsistencyError",
+      "name": "bad_threshold_raises",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "timeline_status_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_submitted_after_finalized",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_receipt_after_submitted",
+      "passed": true
+    },
+    {
+      "actual": 55320,
+      "expected": 55320,
+      "name": "timeline_gap_seconds",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "timeline_inverted_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "timeline_inverted_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timeline_inverted_issue_count",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "timeline_missing_submit_status",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "timeline_missing_submit_gap",
+      "passed": true
+    },
+    {
+      "actual": "ok",
+      "expected": "ok",
+      "name": "number_status_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "number_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "number_charset_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "number_unique_ok",
+      "passed": true
+    },
+    {
+      "actual": "missing",
+      "expected": "missing",
+      "name": "number_missing_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "number_missing_present",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "number_duplicate_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "number_duplicate_unique_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "JSE-2026-000412"
+      ],
+      "expected": [
+        "JSE-2026-000412"
+      ],
+      "name": "number_duplicate_of",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "number_bad_charset",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "number_bad_status",
+      "passed": true
+    },
+    {
+      "actual": "complete",
+      "expected": "complete",
+      "name": "completeness_status_complete",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "completeness_pending_empty",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "completeness_provided_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "cover_letter"
+      ],
+      "expected": [
+        "cover_letter"
+      ],
+      "name": "completeness_missing_item_pending",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "completeness_missing_item_status",
+      "passed": true
+    },
+    {
+      "actual": [
+        "manuscript_file"
+      ],
+      "expected": [
+        "manuscript_file"
+      ],
+      "name": "completeness_pending_branch",
+      "passed": true
+    },
+    {
+      "actual": [
+        "manuscript_file"
+      ],
+      "expected": [
+        "manuscript_file"
+      ],
+      "name": "completeness_unresolved_evidence",
+      "passed": true
+    },
+    {
+      "actual": [
+        "preprint"
+      ],
+      "expected": [
+        "preprint"
+      ],
+      "name": "completeness_extra_item_listed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "cross_matched_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "cross_missing_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "cross_all_matched",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "cross_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "cross_missing_not_all",
+      "passed": true
+    },
+    {
+      "actual": "complete",
+      "expected": "complete",
+      "name": "bundle_overall_complete",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": {
+        "author_total": 2,
+        "authors_absent_from_text": [],
+        "consistent": true,
+        "fuzzy_matches": [],
+        "matched_total": 2,
+        "missing_author_ids": [],
+        "order_consistent": true,
+        "order_observed": [
+          "A-01",
+          "A-02"
+        ],
+        "orphan_entry_indexes": [],
+        "role_gap_author_ids": [],
+        "rows": [
+          {
+            "author_id": "A-01",
+            "author_name": "Synth Author A",
+            "author_order": 1,
+            "corresponding": true,
+            "email_present": true,
+            "matched_author_name": "Synth Author A",
+            "matched_entry_index": 0,
+            "name_in_statement_text": true,
+            "roles_declared": [
+              "conceptualization",
+              "methodology"
+            ],
+            "roles_in_statement": [
+              "conceptualization",
+              "methodology"
+            ],
+            "roles_missing": [],
+            "similarity": 1.0,
+            "status": "matched"
+          },
+          {
+            "author_id": "A-02",
+            "author_name": "Synth Author B",
+            "author_order": 2,
+            "corresponding": false,
+            "email_present": true,
+            "matched_author_name": "Synth Author B",
+            "matched_entry_index": 1,
+            "name_in_statement_text": true,
+            "roles_declared": [
+              "data curation"
+            ],
+            "roles_in_statement": [
+              "data curation"
+            ],
+            "roles_missing": [],
+            "similarity": 1.0,
+            "status": "matched"
+          }
+        ]
+      },
+      "expected": {
+        "author_total": 2,
+        "authors_absent_from_text": [],
+        "consistent": true,
+        "fuzzy_matches": [],
+        "matched_total": 2,
+        "missing_author_ids": [],
+        "order_consistent": true,
+        "order_observed": [
+          "A-01",
+          "A-02"
+        ],
+        "orphan_entry_indexes": [],
+        "role_gap_author_ids": [],
+        "rows": [
+          {
+            "author_id": "A-01",
+            "author_name": "Synth Author A",
+            "author_order": 1,
+            "corresponding": true,
+            "email_present": true,
+            "matched_author_name": "Synth Author A",
+            "matched_entry_index": 0,
+            "name_in_statement_text": true,
+            "roles_declared": [
+              "conceptualization",
+              "methodology"
+            ],
+            "roles_in_statement": [
+              "conceptualization",
+              "methodology"
+            ],
+            "roles_missing": [],
+            "similarity": 1.0,
+            "status": "matched"
+          },
+          {
+            "author_id": "A-02",
+            "author_name": "Synth Author B",
+            "author_order": 2,
+            "corresponding": false,
+            "email_present": true,
+            "matched_author_name": "Synth Author B",
+            "matched_entry_index": 1,
+            "name_in_statement_text": true,
+            "roles_declared": [
+              "data curation"
+            ],
+            "roles_in_statement": [
+              "data curation"
+            ],
+            "roles_missing": [],
+            "similarity": 1.0,
+            "status": "matched"
+          }
+        ]
+      },
+      "name": "bundle_roundtrip_consistency",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "bundle_pending_without_number",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "bundle_invalid_on_time_order",
+      "passed": true
+    },
+    {
+      "actual": "invalid",
+      "expected": "invalid",
+      "name": "bundle_invalid_on_author_mismatch",
+      "passed": true
+    },
+    {
+      "actual": "awaiting_confirmation",
+      "expected": "awaiting_confirmation",
+      "name": "bundle_human_gate_pending",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "human_gate_confirmed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_header_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_eof_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_catalog",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_pages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_font",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_stream",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_offline_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_contains_manuscript_number",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ascii_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_object_offsets_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_startxref_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_size_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_length_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_matches_streams",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_positive",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 103,
+        "2": 152,
+        "3": 215,
+        "4": 312,
+        "5": 414,
+        "6": 615,
+        "7": 751,
+        "8": 887,
+        "9": 3974
+      },
+      "expected": {
+        "1": 103,
+        "2": 152,
+        "3": 215,
+        "4": 312,
+        "5": 414,
+        "6": 615,
+        "7": 751,
+        "8": 887,
+        "9": 3974
+      },
+      "name": "pdf_offsets_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_offsets_point_at_objects",
+      "passed": true
+    },
+    {
+      "actual": 5893,
+      "expected": 5893,
+      "name": "pdf_xref_offset_equals_startxref",
+      "passed": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "pdf_object_count_formula",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "pdf_size_formula",
+      "passed": true
+    },
+    {
+      "actual": "b'%PDF-1.4\\n% step090 submission receipt; stdlib-pdf-1.4; ascii-transliterated content; see companion .md\\n1 0 obj\\n<< /Type /Catalog /Pages 2 0 R >>\\nendobj\\n2 0 obj\\n<< /Type /Pages /Kids [6 0 R 7 0 R] /Count 2 >>\\nendobj\\n3 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>\\nendobj\\n4 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>\\nendobj\\n5 0 obj\\n<< /Title (Submission Receipt) /Author (Synth Author A) /Producer (research_agent stdlib pdf14 \\\\(step090 submission\\\\)) /Creator (Step090-Submission) /CreationDate (D:20261115100000Z) >>\\nendobj\\n6 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>\\nendobj\\n7 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>\\nendobj\\n8 0 obj\\n<< /Length 3035 >>\\nstream\\nBT\\n/F1 10 Tf\\n13 TL\\n1 0 0 1 54 744 Tm\\n/F2 10 Tf\\n(SUBMISSION RECEIPT / [U+6295][U+7A3F][U+56DE][U+6267]) Tj\\n/F1 10 Tf\\nT*\\n(Step 090 submission | Venue: Journal of Synthetic Examples) Tj\\nT*\\n(Submission system: Editorial Manager) Tj\\nT*\\n(Manuscript title: Synthetic Manuscript for Receipt Verification) Tj\\nT*\\n(Manuscript number: JSE-2026-000417) Tj\\nT*\\n(Receipt id: RCPT-20261115-0042) Tj\\nT*\\n(Submitted at: 2026-11-15T09:42:00+08:00) Tj\\nT*\\n(Material finalized at: 2026-11-14T18:20:00+08:00) Tj\\nT*\\n(Receipt issued at: 2026-11-15T09:45:00+08:00) Tj\\nT*\\n(Submitter: Synth Author A) Tj\\nT*\\n(Correspondence email: author.a@example.invalid) Tj\\nT*\\n(Submission status: submitted) Tj\\nT*\\n(Human gate: awaiting_confirmation) Tj\\nT*\\n(Data origin: SYNTHETIC_SELFTEST | Mode: selftest) Tj\\nT*\\n(Generated at: 2026-11-15T10:00:00+00:00) Tj\\nT*\\n(Fingerprint: 538979246215bbd4efd9e006961d8596744ce0cb2e06a89c0c1f8910f1dc696f) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(OFFLINE NOTICE / [U+79BB][U+7EBF][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(OFFLINE-SUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM) Tj\\nT*\\n([U+672C][U+7A0B][U+5E8F][U+672A][U+8054][U+7F51][U+6295][U+7A3F][U+FF1A][U+4EC5][U+5728][U+672) Tj\\nT*\\n(C][U+5730][U+5F52][U+6863][U+7814][U+7A76][U+8005][U+5F55][U+5165][U+7684][U+63D0][U+4EA4][U+8) Tj\\nT*\\n(BB0][U+5F55][U+4E0E][U+56DE][U+6267][U+5B57][U+6BB5][U+FF0C][U+6CA1][U+6709][U+8BBF][U+95EE][U) Tj\\nT*\\n(+4EFB][U+4F55][U+6295][U+7A3F][U+7CFB][U+7EDF][U+FF0C][U+4E5F][U+6CA1][U+6709][U+4EE3][U+66FF]) Tj\\nT*\\n([U+4F5C][U+8005][U+5B8C][U+6210][U+4EFB][U+4F55][U+63D0][U+4EA4][U+52A8][U+4F5C][U+3002]) Tj\\nT*\\n([U+672C][U+56DE][U+6267][U+7531][U+6B65][U+9AA4] 090 [U+5728][U+672C][U+5730][U+751F][U+6210][) Tj\\nT*\\n(U+FF0C][U+7528][U+4E8E][U+5F52][U+6863][U+6295][U+7A3F][U+8BB0][U+5F55][U+FF1B][U+5B83][U+8BC1) Tj\\nT*\\n(][U+660E][U+5F55][U+5165][U+6750][U+6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF0C][U+4E0D][U+7B) Tj\\nT*\\n(49][U+4E8E][U+6295][U+7A3F][U+5DF2][U+88AB][U+671F][U+520A][U+63A5][U+6536][U+FF0C][U+4E5F][U+) Tj\\nT*\\n(4E0D][U+4EE3][U+8868][U+5DF2][U+901A][U+8FC7][U+5BA1][U+7A3F][U+3002]) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(AUTHORS AND CONTRIBUTIONS / [U+4F5C][U+8005][U+4E0E][U+8D21][U+732E][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(Author total: 2 | Contribution entries: 2) Tj\\nT*\\n(Consistency verdict: consistent) Tj\\nT*\\n(Order observed: A-01, A-02) Tj\\nT*\\n(Order consistent: True) Tj\\nT*\\n(  [1] Synth Author A | matched | entry 0 | sim 1.0 | roles missing: none) Tj\\nT*\\n(  [2] Synth Author B | matched | entry 1 | sim 1.0 | roles missing: none) Tj\\nT*\\n(Authors absent from statement text: none) Tj\\nT*\\n(Orphan contribution entries: none) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(TIMELINE / [U+63D0][U+4EA4][U+65F6][U+5E8F]) Tj\\n/F1 10 Tf\\nT*\\n(Timeline status: ok) Tj\\nT*\\n(Submitted after finalized: True) Tj\\nT*\\n(Gap: 55320 s \\\\\\\\\\\\(15 [U+5C0F][U+65F6] 22 [U+5206] 0 [U+79D2]\\\\\\\\\\\\)) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(MANUSCRIPT NUMBER / [U+7A3F][U+4EF6][U+7F16][U+53F7]) Tj\\n/F1 10 Tf\\nT*\\n(Value: JSE-2026-000417) Tj\\nT*\\n(Charset ok: True | Length ok: True | Has digit: True) Tj\\nT*\\n(Unique: True) Tj\\nT*\\n( ) Tj\\nET\\nendstream\\nendobj\\n9 0 obj\\n<< /Length 1867 >>\\nstream\\nBT\\n/F1 10 Tf\\n13 TL\\n1 0 0 1 54 744 Tm\\n/F2 10 Tf\\n(REQUIRED SUBMISSION ITEMS / [U+5FC5][U+586B][U+63D0][U+4EA4][U+9879]) Tj\\n/F1 10 Tf\\nT*\\n(Completeness status: complete \\\\\\\\\\\\(11/11 provided\\\\\\\\\\\\)) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(MATERIALS / [U+968F][U+7A3F][U+6750][U+6599]) Tj\\n/F1 10 Tf\\nT*\\n(Material total: 2 | Hash formats valid: True) Tj\\nT*\\n(  - manuscript.md | present=True | sha256=aaaaaaaaaaaaaaaa...) Tj\\nT*\\n(  - references.md | present=True | sha256=bbbbbbbbbbbbbbbb...) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(UPSTREAM PACKAGE / [U+4E0A][U+6E38][U+6750][U+6599][U+5305]) Tj\\n/F1 10 Tf\\nT*\\n(Step 089 available: None) Tj\\nT*\\n(Path: not available) Tj\\nT*\\n(Cross check verifiable: True) Tj\\nT*\\n(Material names matched: 2 | missing: 0) Tj\\nT*\\n(Cross check detail: [U+5DF2][U+6309][U+4E0A][U+6E38][U+6750][U+6599][U+5305][U+6587][U+4EF6][U) Tj\\nT*\\n(+540D][U+9010][U+9879][U+5BF9][U+7167]) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(DISCLAIMERS / [U+8FB9][U+754C][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(1. [U+672C][U+7A0B][U+5E8F][U+6CA1][U+6709][U+66FF][U+4F5C][U+8005][U+6295][U+7A3F][U+FF0C][U+) Tj\\nT*\\n(4E5F][U+6CA1][U+6709][U+8054][U+7F51][U+8BBF][U+95EE][U+4EFB][U+4F55][U+6295][U+7A3F][U+7CFB][) Tj\\nT*\\n(U+7EDF][U+3002]) Tj\\nT*\\n(2. [U+7A3F][U+4EF6][U+7F16][U+53F7][U+4E0E][U+56DE][U+6267][U+5B57][U+6BB5][U+6765][U+81EA][U+) Tj\\nT*\\n(7814][U+7A76][U+8005][U+5F55][U+5165][U+FF0C][U+7A0B][U+5E8F][U+53EA][U+505A][U+6838][U+5BF9][) Tj\\nT*\\n(U+4E0E][U+5F52][U+6863][U+3002]) Tj\\nT*\\n(3. [U+4E00][U+81F4][U+6027][U+6838][U+5BF9][U+53EA][U+8BC1][U+660E][U+5F55][U+5165][U+6750][U+) Tj\\nT*\\n(6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF0C][U+4E0D][U+4EE3][U+8868][U+5DF2][U+901A][U+8FC7][) Tj\\nT*\\n(U+5BA1][U+7A3F][U+3002]) Tj\\nT*\\n(4. [U+4EBA][U+5DE5][U+95F8][U+95E8][U+72B6][U+6001][U+4EE5][U+7814][U+7A76][U+8005][U+7B7E][U+) Tj\\nT*\\n(8BA4][U+4E3A][U+51C6][U+FF0C][U+7A0B][U+5E8F][U+4E0D][U+4EE3][U+4E3A][U+6279][U+51C6][U+3002]) Tj\\nET\\nendstream\\nendobj\\nxref\\n0 10\\n0000000000 65535 f \\n0000000103 00000 n \\n0000000152 00000 n \\n0000000215 00000 n \\n0000000312 00000 n \\n0000000414 00000 n \\n0000000615 00000 n \\n0000000751 00000 n \\n0000000887 00000 n \\n0000003974 00000 n \\ntrailer\\n<< /Size 10 /Root 1 0 R /Info 5 0 R >>\\nstartxref\\n5893\\n%%EOF\\n'",
+      "expected": "b'%PDF-1.4\\n% step090 submission receipt; stdlib-pdf-1.4; ascii-transliterated content; see companion .md\\n1 0 obj\\n<< /Type /Catalog /Pages 2 0 R >>\\nendobj\\n2 0 obj\\n<< /Type /Pages /Kids [6 0 R 7 0 R] /Count 2 >>\\nendobj\\n3 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>\\nendobj\\n4 0 obj\\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>\\nendobj\\n5 0 obj\\n<< /Title (Submission Receipt) /Author (Synth Author A) /Producer (research_agent stdlib pdf14 \\\\(step090 submission\\\\)) /Creator (Step090-Submission) /CreationDate (D:20261115100000Z) >>\\nendobj\\n6 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>\\nendobj\\n7 0 obj\\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>\\nendobj\\n8 0 obj\\n<< /Length 3035 >>\\nstream\\nBT\\n/F1 10 Tf\\n13 TL\\n1 0 0 1 54 744 Tm\\n/F2 10 Tf\\n(SUBMISSION RECEIPT / [U+6295][U+7A3F][U+56DE][U+6267]) Tj\\n/F1 10 Tf\\nT*\\n(Step 090 submission | Venue: Journal of Synthetic Examples) Tj\\nT*\\n(Submission system: Editorial Manager) Tj\\nT*\\n(Manuscript title: Synthetic Manuscript for Receipt Verification) Tj\\nT*\\n(Manuscript number: JSE-2026-000417) Tj\\nT*\\n(Receipt id: RCPT-20261115-0042) Tj\\nT*\\n(Submitted at: 2026-11-15T09:42:00+08:00) Tj\\nT*\\n(Material finalized at: 2026-11-14T18:20:00+08:00) Tj\\nT*\\n(Receipt issued at: 2026-11-15T09:45:00+08:00) Tj\\nT*\\n(Submitter: Synth Author A) Tj\\nT*\\n(Correspondence email: author.a@example.invalid) Tj\\nT*\\n(Submission status: submitted) Tj\\nT*\\n(Human gate: awaiting_confirmation) Tj\\nT*\\n(Data origin: SYNTHETIC_SELFTEST | Mode: selftest) Tj\\nT*\\n(Generated at: 2026-11-15T10:00:00+00:00) Tj\\nT*\\n(Fingerprint: 538979246215bbd4efd9e006961d8596744ce0cb2e06a89c0c1f8910f1dc696f) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(OFFLINE NOTICE / [U+79BB][U+7EBF][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(OFFLINE-SUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM) Tj\\nT*\\n([U+672C][U+7A0B][U+5E8F][U+672A][U+8054][U+7F51][U+6295][U+7A3F][U+FF1A][U+4EC5][U+5728][U+672) Tj\\nT*\\n(C][U+5730][U+5F52][U+6863][U+7814][U+7A76][U+8005][U+5F55][U+5165][U+7684][U+63D0][U+4EA4][U+8) Tj\\nT*\\n(BB0][U+5F55][U+4E0E][U+56DE][U+6267][U+5B57][U+6BB5][U+FF0C][U+6CA1][U+6709][U+8BBF][U+95EE][U) Tj\\nT*\\n(+4EFB][U+4F55][U+6295][U+7A3F][U+7CFB][U+7EDF][U+FF0C][U+4E5F][U+6CA1][U+6709][U+4EE3][U+66FF]) Tj\\nT*\\n([U+4F5C][U+8005][U+5B8C][U+6210][U+4EFB][U+4F55][U+63D0][U+4EA4][U+52A8][U+4F5C][U+3002]) Tj\\nT*\\n([U+672C][U+56DE][U+6267][U+7531][U+6B65][U+9AA4] 090 [U+5728][U+672C][U+5730][U+751F][U+6210][) Tj\\nT*\\n(U+FF0C][U+7528][U+4E8E][U+5F52][U+6863][U+6295][U+7A3F][U+8BB0][U+5F55][U+FF1B][U+5B83][U+8BC1) Tj\\nT*\\n(][U+660E][U+5F55][U+5165][U+6750][U+6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF0C][U+4E0D][U+7B) Tj\\nT*\\n(49][U+4E8E][U+6295][U+7A3F][U+5DF2][U+88AB][U+671F][U+520A][U+63A5][U+6536][U+FF0C][U+4E5F][U+) Tj\\nT*\\n(4E0D][U+4EE3][U+8868][U+5DF2][U+901A][U+8FC7][U+5BA1][U+7A3F][U+3002]) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(AUTHORS AND CONTRIBUTIONS / [U+4F5C][U+8005][U+4E0E][U+8D21][U+732E][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(Author total: 2 | Contribution entries: 2) Tj\\nT*\\n(Consistency verdict: consistent) Tj\\nT*\\n(Order observed: A-01, A-02) Tj\\nT*\\n(Order consistent: True) Tj\\nT*\\n(  [1] Synth Author A | matched | entry 0 | sim 1.0 | roles missing: none) Tj\\nT*\\n(  [2] Synth Author B | matched | entry 1 | sim 1.0 | roles missing: none) Tj\\nT*\\n(Authors absent from statement text: none) Tj\\nT*\\n(Orphan contribution entries: none) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(TIMELINE / [U+63D0][U+4EA4][U+65F6][U+5E8F]) Tj\\n/F1 10 Tf\\nT*\\n(Timeline status: ok) Tj\\nT*\\n(Submitted after finalized: True) Tj\\nT*\\n(Gap: 55320 s \\\\\\\\\\\\(15 [U+5C0F][U+65F6] 22 [U+5206] 0 [U+79D2]\\\\\\\\\\\\)) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(MANUSCRIPT NUMBER / [U+7A3F][U+4EF6][U+7F16][U+53F7]) Tj\\n/F1 10 Tf\\nT*\\n(Value: JSE-2026-000417) Tj\\nT*\\n(Charset ok: True | Length ok: True | Has digit: True) Tj\\nT*\\n(Unique: True) Tj\\nT*\\n( ) Tj\\nET\\nendstream\\nendobj\\n9 0 obj\\n<< /Length 1867 >>\\nstream\\nBT\\n/F1 10 Tf\\n13 TL\\n1 0 0 1 54 744 Tm\\n/F2 10 Tf\\n(REQUIRED SUBMISSION ITEMS / [U+5FC5][U+586B][U+63D0][U+4EA4][U+9879]) Tj\\n/F1 10 Tf\\nT*\\n(Completeness status: complete \\\\\\\\\\\\(11/11 provided\\\\\\\\\\\\)) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(MATERIALS / [U+968F][U+7A3F][U+6750][U+6599]) Tj\\n/F1 10 Tf\\nT*\\n(Material total: 2 | Hash formats valid: True) Tj\\nT*\\n(  - manuscript.md | present=True | sha256=aaaaaaaaaaaaaaaa...) Tj\\nT*\\n(  - references.md | present=True | sha256=bbbbbbbbbbbbbbbb...) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(UPSTREAM PACKAGE / [U+4E0A][U+6E38][U+6750][U+6599][U+5305]) Tj\\n/F1 10 Tf\\nT*\\n(Step 089 available: None) Tj\\nT*\\n(Path: not available) Tj\\nT*\\n(Cross check verifiable: True) Tj\\nT*\\n(Material names matched: 2 | missing: 0) Tj\\nT*\\n(Cross check detail: [U+5DF2][U+6309][U+4E0A][U+6E38][U+6750][U+6599][U+5305][U+6587][U+4EF6][U) Tj\\nT*\\n(+540D][U+9010][U+9879][U+5BF9][U+7167]) Tj\\nT*\\n( ) Tj\\n/F2 10 Tf\\nT*\\n(DISCLAIMERS / [U+8FB9][U+754C][U+58F0][U+660E]) Tj\\n/F1 10 Tf\\nT*\\n(1. [U+672C][U+7A0B][U+5E8F][U+6CA1][U+6709][U+66FF][U+4F5C][U+8005][U+6295][U+7A3F][U+FF0C][U+) Tj\\nT*\\n(4E5F][U+6CA1][U+6709][U+8054][U+7F51][U+8BBF][U+95EE][U+4EFB][U+4F55][U+6295][U+7A3F][U+7CFB][) Tj\\nT*\\n(U+7EDF][U+3002]) Tj\\nT*\\n(2. [U+7A3F][U+4EF6][U+7F16][U+53F7][U+4E0E][U+56DE][U+6267][U+5B57][U+6BB5][U+6765][U+81EA][U+) Tj\\nT*\\n(7814][U+7A76][U+8005][U+5F55][U+5165][U+FF0C][U+7A0B][U+5E8F][U+53EA][U+505A][U+6838][U+5BF9][) Tj\\nT*\\n(U+4E0E][U+5F52][U+6863][U+3002]) Tj\\nT*\\n(3. [U+4E00][U+81F4][U+6027][U+6838][U+5BF9][U+53EA][U+8BC1][U+660E][U+5F55][U+5165][U+6750][U+) Tj\\nT*\\n(6599][U+5185][U+90E8][U+81EA][U+6D3D][U+FF0C][U+4E0D][U+4EE3][U+8868][U+5DF2][U+901A][U+8FC7][) Tj\\nT*\\n(U+5BA1][U+7A3F][U+3002]) Tj\\nT*\\n(4. [U+4EBA][U+5DE5][U+95F8][U+95E8][U+72B6][U+6001][U+4EE5][U+7814][U+7A76][U+8005][U+7B7E][U+) Tj\\nT*\\n(8BA4][U+4E3A][U+51C6][U+FF0C][U+7A0B][U+5E8F][U+4E0D][U+4EE3][U+4E3A][U+6279][U+51C6][U+3002]) Tj\\nET\\nendstream\\nendobj\\nxref\\n0 10\\n0000000000 65535 f \\n0000000103 00000 n \\n0000000152 00000 n \\n0000000215 00000 n \\n0000000312 00000 n \\n0000000414 00000 n \\n0000000615 00000 n \\n0000000751 00000 n \\n0000000887 00000 n \\n0000003974 00000 n \\ntrailer\\n<< /Size 10 /Root 1 0 R /Info 5 0 R >>\\nstartxref\\n5893\\n%%EOF\\n'",
+      "name": "pdf_document_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "pdf_layout_page_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_startxref",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_wrap_rejects_zero_width",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_paginate_rejects_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_build_rejects_empty_lines",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)c\\\\d",
+      "expected": "a\\(b\\)c\\\\d",
+      "name": "pdf_escape_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "[U+4E2D]",
+      "expected": "[U+4E2D]",
+      "name": "ascii_transliterate_cjk",
+      "passed": true
+    },
+    {
+      "actual": "投稿回执中文",
+      "expected": "投稿回执中文",
+      "name": "ascii_restore_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "D:20261115100000Z",
+      "expected": "D:20261115100000Z",
+      "name": "pdf_date_string_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_offline_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_number",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_offline_statement",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "checklist_row_count",
+      "passed": true
+    },
+    {
+      "actual": "manuscript_file",
+      "expected": "manuscript_file",
+      "name": "checklist_first_row_id",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "author_map_row_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "author_map_first_order",
+      "passed": true
+    },
+    {
+      "actual": "complete",
+      "expected": "complete",
+      "name": "json_payload_has_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": "complete",
+      "expected": "complete",
+      "name": "json_payload_roundtrip_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "timeline_missing_receipt_status",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "timeline_missing_receipt_flag",
+      "passed": true
+    },
+    {
+      "actual": [
+        "manuscript.md"
+      ],
+      "expected": [
+        "manuscript.md"
+      ],
+      "name": "materials_hash_invalid_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "materials_hash_all_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "materials_present_check_present",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bundle_without_upstream_available",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_without_upstream_reason_kept",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "bundle_without_upstream_cross_not_verifiable",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_without_upstream_cross_no_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_without_upstream_cross_detail_kept",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "cross_nested_suffix_match",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "cross_nested_suffix_mismatch",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "evidence_resolves_by_suffix",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "evidence_unresolved_returns_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "material_hash_format_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "material_hash_format_bad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "item_pending_not_provided",
+      "passed": true
+    },
+    {
+      "actual": "pending",
+      "expected": "pending",
+      "name": "item_unknown_status_falls_back_to_pending",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "receipt_lines_contain_key_facts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "receipt_lines_carry_page_sections",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 183,
+  "slug": "submission",
+  "step": 90,
+  "total": 183
+}

@@ -1,0 +1,145 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "设计审批门禁自检材料（合成）",
+  "approval_round": 2,
+  "prior_version_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_policy": {
+    "date_format": "YYYY-MM-DD",
+    "allowed_roles": ["advisor", "co_advisor", "committee_chair", "principal_investigator"],
+    "require_written_opinion": true,
+    "reference_date": "2026-11-15"
+  },
+  "reviewer": {
+    "name": "合成导师甲",
+    "role": "advisor",
+    "staff_id": "SUP-0001",
+    "email": "advisor@example.edu",
+    "affiliation": "合成研究院"
+  },
+  "approval_items": [
+    {
+      "item_id": "APR-001",
+      "category": "研究问题",
+      "content": "研究问题与待检验假设的对应关系（合成）",
+      "evidence_refs": ["037_method_chapter#sec-3.1", "design_matrix_v2#row-01"],
+      "mandatory": true,
+      "confirmed": true,
+      "confirmation": {
+        "confirmed_by": "合成导师甲",
+        "confirmed_on": "2026-10-20",
+        "written_opinion": "同意研究问题表述，可进入阶段四（合成书面意见）"
+      },
+      "severity_hint": "info"
+    },
+    {
+      "item_id": "APR-002",
+      "category": "样本与功效",
+      "content": "样本框架与功效分析口径（合成）",
+      "evidence_refs": ["037_method_chapter#sec-3.3", "power_analysis_v2#table-02"],
+      "mandatory": true,
+      "confirmed": true,
+      "confirmation": {
+        "confirmed_by": "合成导师甲",
+        "confirmed_on": "2026-10-21",
+        "written_opinion": "同意样本框架，按确定性种子复现（合成书面意见）"
+      },
+      "severity_hint": "info"
+    },
+    {
+      "item_id": "APR-003",
+      "category": "变量操作化",
+      "content": "自变量分箱与因变量定义（合成）",
+      "evidence_refs": ["037_method_chapter#sec-3.3"],
+      "mandatory": true,
+      "confirmed": true,
+      "confirmation": {
+        "confirmed_by": "合成导师甲",
+        "confirmed_on": "2026-10-22",
+        "written_opinion": ""
+      },
+      "severity_hint": "major"
+    },
+    {
+      "item_id": "APR-004",
+      "category": "数据分析方法",
+      "content": "分层交叉校验与多重比较校正（合成）",
+      "evidence_refs": ["037_method_chapter#sec-3.7"],
+      "mandatory": true,
+      "confirmed": true,
+      "confirmation": {
+        "confirmed_by": "",
+        "confirmed_on": "2026-10-23",
+        "written_opinion": "方法可行但须补充校正流程说明（合成书面意见）"
+      },
+      "severity_hint": "major"
+    },
+    {
+      "item_id": "APR-005",
+      "category": "伦理与数据合规",
+      "content": "数据来源只读留存与脱敏（合成）",
+      "evidence_refs": ["037_method_chapter#sec-3.2", "data_plan#sec-4"],
+      "mandatory": true,
+      "confirmed": true,
+      "confirmation": {
+        "confirmed_by": "合成导师甲",
+        "confirmed_on": "",
+        "written_opinion": "同意只读留存方案（合成书面意见）"
+      },
+      "severity_hint": "blocking"
+    },
+    {
+      "item_id": "APR-006",
+      "category": "预实验结论",
+      "content": "pilot 失败点修订是否覆盖全部设计决策（合成）",
+      "evidence_refs": ["pilot_log_v2#FP-02"],
+      "mandatory": true,
+      "confirmed": false,
+      "confirmation": {
+        "confirmed_by": "",
+        "confirmed_on": "",
+        "written_opinion": ""
+      },
+      "severity_hint": "blocking"
+    },
+    {
+      "item_id": "APR-007",
+      "category": "复现环境",
+      "content": "确定性种子与依赖版本锁定（合成）",
+      "evidence_refs": ["037_method_chapter#sec-3.8"],
+      "mandatory": true,
+      "confirmed": true,
+      "confirmation": {
+        "confirmed_by": "合成导师甲",
+        "confirmed_on": "2026-13-40",
+        "written_opinion": "须固化依赖版本清单（合成书面意见）"
+      },
+      "severity_hint": "minor"
+    },
+    {
+      "item_id": "APR-008",
+      "category": "排版与术语",
+      "content": "术语表与章节编号一致性（合成）",
+      "evidence_refs": ["037_method_chapter#glossary"],
+      "mandatory": false,
+      "confirmed": false,
+      "confirmation": {
+        "confirmed_by": "",
+        "confirmed_on": "",
+        "written_opinion": ""
+      },
+      "severity_hint": "info"
+    }
+  ],
+  "opinions": [
+    {"opinion_id": "OP-001", "item_id": "APR-001", "text": "研究问题表述清晰（合成）", "severity": "info", "author": "合成导师甲", "raised_on": "2026-10-20"},
+    {"opinion_id": "OP-002", "item_id": "APR-003", "text": "须补齐书面意见（合成）", "severity": "major", "author": "合成导师甲", "raised_on": "2026-10-22"},
+    {"opinion_id": "OP-003", "item_id": "APR-005", "text": "合规材料缺确认日期（合成）", "severity": "blocking", "author": "合成导师甲", "raised_on": "2026-10-23"},
+    {"opinion_id": "OP-004", "item_id": "APR-007", "text": "日期格式不合法（合成）", "severity": "minor", "author": "合成导师甲", "raised_on": "2026-10-24"},
+    {"opinion_id": "OP-005", "item_id": "APR-006", "text": "pilot 失败点未逐条闭环（合成）", "severity": "major", "author": "合成导师甲", "raised_on": "2026-10-24"}
+  ],
+  "phase4_actions": [
+    "进入阶段四：原始数据收集",
+    "进入阶段四：系统实现"
+  ]
+}

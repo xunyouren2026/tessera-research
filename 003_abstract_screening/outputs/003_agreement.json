@@ -1,0 +1,59 @@
+{
+  "agreement_rate": 0.925,
+  "categories": [
+    "relevant",
+    "possibly",
+    "irrelevant"
+  ],
+  "cohens_kappa": 0.833795,
+  "confusion_matrix": {
+    "irrelevant": {
+      "irrelevant": 6,
+      "possibly": 0,
+      "relevant": 0
+    },
+    "possibly": {
+      "irrelevant": 0,
+      "possibly": 27,
+      "relevant": 2
+    },
+    "relevant": {
+      "irrelevant": 0,
+      "possibly": 1,
+      "relevant": 4
+    }
+  },
+  "disagreement_count": 3,
+  "disagreements": [
+    {
+      "adjudicated": true,
+      "final_decision": "possibly",
+      "machine_decision": "possibly",
+      "record_id": "S06",
+      "reviewer_a": "possibly",
+      "reviewer_b": "relevant",
+      "rule_id": "R2"
+    },
+    {
+      "adjudicated": true,
+      "final_decision": "possibly",
+      "machine_decision": "possibly",
+      "record_id": "S14",
+      "reviewer_a": "relevant",
+      "reviewer_b": "possibly",
+      "rule_id": "R2"
+    },
+    {
+      "adjudicated": true,
+      "final_decision": "relevant",
+      "machine_decision": "relevant",
+      "record_id": "S21",
+      "reviewer_a": "possibly",
+      "reviewer_b": "relevant",
+      "rule_id": "R1"
+    }
+  ],
+  "expected_agreement": 0.54875,
+  "formula": "kappa = (po - pe) / (1 - pe); pe = sum(row[c]*col[c])/n^2",
+  "observed_agreement": 0.925
+}

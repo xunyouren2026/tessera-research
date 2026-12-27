@@ -1,0 +1,448 @@
+{
+  "blocking_codes": [],
+  "blocking_count": 0,
+  "chain_check": {
+    "genesis": "71cede9c97222ef357d5e0493d115640242f2f0196f2f773ea27e86c09c268d9",
+    "head": "de892fe9aa7784426db7a9af392a09b9672d244e161a28c38ec8e0922ee62f2c",
+    "length": 6,
+    "ok": true
+  },
+  "coverage": {
+    "argument_complete": 6,
+    "backref_complete": 6,
+    "ci_complete": 5,
+    "coverage_ratio": 1.0,
+    "evidence_total": 9,
+    "evidence_used": 8,
+    "evidence_utilization": 0.8888888888888888,
+    "finding_count": 6,
+    "mechanism_covered": 3,
+    "relation_complete": 6
+  },
+  "detector_probes": {
+    "all_fired": true,
+    "fired_count": 4,
+    "probe_count": 4,
+    "probes": [
+      {
+        "blocking_count": 1,
+        "codes": [
+          "BACKREF_MISSING"
+        ],
+        "expected_code": "BACKREF_MISSING",
+        "fired": true,
+        "probe": "missing_hypothesis_backref"
+      },
+      {
+        "blocking_count": 1,
+        "codes": [
+          "SPECULATION_UNLABELED"
+        ],
+        "expected_code": "SPECULATION_UNLABELED",
+        "fired": true,
+        "probe": "unlabeled_mechanism"
+      },
+      {
+        "blocking_count": 1,
+        "codes": [
+          "RELATION_MISSING"
+        ],
+        "expected_code": "RELATION_MISSING",
+        "fired": true,
+        "probe": "unclassified_relation"
+      },
+      {
+        "blocking_count": 1,
+        "codes": [
+          "SPECULATION_ASSERTIVE"
+        ],
+        "expected_code": "SPECULATION_ASSERTIVE",
+        "fired": true,
+        "probe": "assertive_speculation"
+      }
+    ]
+  },
+  "generated_at": "2026-12-27T05:44:01+00:00",
+  "graph": {
+    "component_count": 5,
+    "component_sizes": [
+      9,
+      9,
+      8,
+      1,
+      1
+    ],
+    "edge_count": 23,
+    "edges": [
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F1",
+        "target": "evidence:E1"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F1",
+        "target": "evidence:E2"
+      },
+      {
+        "edge_type": "finding_backref_hypothesis",
+        "source": "finding:F1",
+        "target": "hypothesis:H1"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F2",
+        "target": "evidence:E3"
+      },
+      {
+        "edge_type": "finding_backref_hypothesis",
+        "source": "finding:F2",
+        "target": "hypothesis:H1"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F3",
+        "target": "evidence:E4"
+      },
+      {
+        "edge_type": "finding_backref_hypothesis",
+        "source": "finding:F3",
+        "target": "hypothesis:H2"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F4",
+        "target": "evidence:E5"
+      },
+      {
+        "edge_type": "finding_backref_hypothesis",
+        "source": "finding:F4",
+        "target": "hypothesis:H2"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F5",
+        "target": "evidence:E6"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F5",
+        "target": "evidence:E7"
+      },
+      {
+        "edge_type": "finding_backref_hypothesis",
+        "source": "finding:F5",
+        "target": "hypothesis:H3"
+      },
+      {
+        "edge_type": "finding_cites_evidence",
+        "source": "finding:F6",
+        "target": "evidence:E8"
+      },
+      {
+        "edge_type": "finding_backref_hypothesis",
+        "source": "finding:F6",
+        "target": "hypothesis:H3"
+      },
+      {
+        "edge_type": "mechanism_explains_finding",
+        "source": "mechanism:M1",
+        "target": "finding:F1"
+      },
+      {
+        "edge_type": "mechanism_explains_finding",
+        "source": "mechanism:M2",
+        "target": "finding:F3"
+      },
+      {
+        "edge_type": "mechanism_explains_finding",
+        "source": "mechanism:M3",
+        "target": "finding:F5"
+      },
+      {
+        "edge_type": "relation_attached_to_finding",
+        "source": "relation:LR1",
+        "target": "finding:F1"
+      },
+      {
+        "edge_type": "relation_attached_to_finding",
+        "source": "relation:LR2",
+        "target": "finding:F2"
+      },
+      {
+        "edge_type": "relation_attached_to_finding",
+        "source": "relation:LR3",
+        "target": "finding:F3"
+      },
+      {
+        "edge_type": "relation_attached_to_finding",
+        "source": "relation:LR4",
+        "target": "finding:F4"
+      },
+      {
+        "edge_type": "relation_attached_to_finding",
+        "source": "relation:LR5",
+        "target": "finding:F5"
+      },
+      {
+        "edge_type": "relation_attached_to_finding",
+        "source": "relation:LR6",
+        "target": "finding:F6"
+      }
+    ],
+    "isolated_node_ids": [
+      "evidence:E9",
+      "hypothesis:H4"
+    ],
+    "largest_component": 9,
+    "node_count": 28,
+    "nodes": [
+      {
+        "label": "statistic",
+        "node_id": "evidence:E1",
+        "node_type": "evidence"
+      },
+      {
+        "label": "statistic",
+        "node_id": "evidence:E2",
+        "node_type": "evidence"
+      },
+      {
+        "label": "descriptive",
+        "node_id": "evidence:E3",
+        "node_type": "evidence"
+      },
+      {
+        "label": "statistic",
+        "node_id": "evidence:E4",
+        "node_type": "evidence"
+      },
+      {
+        "label": "diagnostic",
+        "node_id": "evidence:E5",
+        "node_type": "evidence"
+      },
+      {
+        "label": "sensitivity",
+        "node_id": "evidence:E6",
+        "node_type": "evidence"
+      },
+      {
+        "label": "sensitivity",
+        "node_id": "evidence:E7",
+        "node_type": "evidence"
+      },
+      {
+        "label": "distribution",
+        "node_id": "evidence:E8",
+        "node_type": "evidence"
+      },
+      {
+        "label": "negative-result",
+        "node_id": "evidence:E9",
+        "node_type": "evidence"
+      },
+      {
+        "label": "delta_alpha",
+        "node_id": "finding:F1",
+        "node_type": "finding"
+      },
+      {
+        "label": "delta_alpha",
+        "node_id": "finding:F2",
+        "node_type": "finding"
+      },
+      {
+        "label": "delta_beta",
+        "node_id": "finding:F3",
+        "node_type": "finding"
+      },
+      {
+        "label": "delta_beta",
+        "node_id": "finding:F4",
+        "node_type": "finding"
+      },
+      {
+        "label": "delta_gamma",
+        "node_id": "finding:F5",
+        "node_type": "finding"
+      },
+      {
+        "label": "delta_gamma",
+        "node_id": "finding:F6",
+        "node_type": "finding"
+      },
+      {
+        "label": "合成假设一：处理组在合成指标 delta_alpha 上相对对照组的变化量为正。",
+        "node_id": "hypothesis:H1",
+        "node_type": "hypothesis"
+      },
+      {
+        "label": "合成假设二：处理组在合成指标 delta_beta 上的变化量为负。",
+        "node_id": "hypothesis:H2",
+        "node_type": "hypothesis"
+      },
+      {
+        "label": "合成假设三：处理组在合成指标 delta_gamma 上与对照组无差异。",
+        "node_id": "hypothesis:H3",
+        "node_type": "hypothesis"
+      },
+      {
+        "label": "合成假设四：合成指标 delta_delta 随合成条件层级单调变化。",
+        "node_id": "hypothesis:H4",
+        "node_type": "hypothesis"
+      },
+      {
+        "label": "【推测】可能的合成机制：合成处理改变了合成中间量的分配比例，从而影响合成指标 d",
+        "node_id": "mechanism:M1",
+        "node_type": "mechanism"
+      },
+      {
+        "label": "【推测】尚不能排除的合成机制：合成条件层级差异使合成指标 delta_beta ",
+        "node_id": "mechanism:M2",
+        "node_type": "mechanism"
+      },
+      {
+        "label": "【推测】有待检验的合成机制：两种合成条件在合成路径上互相抵消，使合成指标 del",
+        "node_id": "mechanism:M3",
+        "node_type": "mechanism"
+      },
+      {
+        "label": "consistent",
+        "node_id": "relation:LR1",
+        "node_type": "relation"
+      },
+      {
+        "label": "no_direct_literature",
+        "node_id": "relation:LR2",
+        "node_type": "relation"
+      },
+      {
+        "label": "conflicting",
+        "node_id": "relation:LR3",
+        "node_type": "relation"
+      },
+      {
+        "label": "no_direct_literature",
+        "node_id": "relation:LR4",
+        "node_type": "relation"
+      },
+      {
+        "label": "consistent",
+        "node_id": "relation:LR5",
+        "node_type": "relation"
+      },
+      {
+        "label": "conflicting",
+        "node_id": "relation:LR6",
+        "node_type": "relation"
+      }
+    ],
+    "reachable_finding_count": 6
+  },
+  "recompute_check": {
+    "checked_findings": 6,
+    "checked_verdicts": 4,
+    "mismatches": [],
+    "ok": true,
+    "recomputed_head": "de892fe9aa7784426db7a9af392a09b9672d244e161a28c38ec8e0922ee62f2c"
+  },
+  "self_test": {
+    "passed": 99,
+    "total": 99
+  },
+  "statement": "回指缺失、文献关系未分类、机制未标注推测，任一出现即阻断；核验项全部基于真实计算与产物内容",
+  "step": 76,
+  "upstream_cross_references": {
+    "available": 7,
+    "note": "上游缺失不作失败；未来步骤不可作为上游；只登记产物形态与哈希，不复制上游结论",
+    "records": [
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "dfc679f1e29016d17b3580380ef51cb0077f639f144ba622ed5cec1811452ea2",
+        "shape": "csv_lines/17",
+        "step": 69
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "a73c699916d5968f3d2a711ccfadb2397ebc1b670713c782bb2bd4275ac22810",
+        "shape": "json_object/7_keys",
+        "step": 70
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "8aece6b47b33dbf89de0e3a84af56d0aa870b4efee08bc777e56ddfe1c3999b5",
+        "shape": "json_object/22_keys",
+        "step": 71
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "f5fafbf1d703222dc2031398b456d34a0b8ab6047893394638679cb9f38ec529",
+        "shape": "json_object/28_keys",
+        "step": 72
+      },
+      {
+        "available": true,
+        "files": 7,
+        "kind": "directory",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "11bfda99c259f02fbf345aa0d1c20497f48a93d355cdfb4e290b97458abdd758",
+        "shape": "_index.json,cases_detail.csv,distribution.json,fig_by_category.svg,fig_by_severity.svg",
+        "step": 73
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "e08243f720199ab7e1d33b62a5d296e70fe523f123928cfc664ec839dcbf39f5",
+        "shape": "# 步骤 074 · negative_result_interpretation · 阴性结果原因解释",
+        "step": 74
+      },
+      {
+        "available": true,
+        "files": 1,
+        "kind": "file",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "69d1f84b4f1207b767fa0a3b8f5b2b97d082f31d00bcd8c658bc6a484885bbde",
+        "shape": "# 步骤 075 · baseline_comparison · 基线对比表",
+        "step": 75
+      }
+    ],
+    "targets": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "unavailable": 0
+  },
+  "violation_summary_probe": {
+    "EVIDENCE_UNUSED": 1,
+    "FINDING_WITHOUT_MECHANISM": 3,
+    "HYPOTHESIS_UNANSWERED": 1
+  },
+  "warning_count": 5
+}

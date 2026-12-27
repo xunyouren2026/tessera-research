@@ -1,0 +1,604 @@
+{
+  "dataset": {
+    "changes": [
+      {
+        "after_value": 0.0005,
+        "applicant": "researcher_a",
+        "approved_at": "2026-11-10T13:50:00Z",
+        "approver": "pi_chen",
+        "before_value": 0.001,
+        "change_id": "CHG-001",
+        "change_magnitude": 0,
+        "field": "parameters.learning_rate.value",
+        "intercept_reason": "",
+        "reason": "依据预实验记录下调学习率以稳定收敛，避免训练过程震荡",
+        "status": "pending",
+        "timestamp": "2026-11-10T14:00:00Z"
+      },
+      {
+        "after_value": 64,
+        "applicant": "researcher_b",
+        "approved_at": "2026-11-10T14:50:00Z",
+        "approver": "pi_chen",
+        "before_value": 32,
+        "change_id": "CHG-002",
+        "change_magnitude": 0,
+        "field": "parameters.batch_size.value",
+        "intercept_reason": "",
+        "reason": "",
+        "status": "pending",
+        "timestamp": "2026-11-10T15:00:00Z"
+      },
+      {
+        "after_value": 200,
+        "applicant": "researcher_a",
+        "approved_at": "2026-11-10T15:50:00Z",
+        "approver": "pi_li",
+        "before_value": 180,
+        "change_id": "CHG-003",
+        "change_magnitude": 0,
+        "field": "stopping_conditions.1.threshold_minutes",
+        "intercept_reason": "",
+        "reason": "为长尾样本补充运行时间余量，避免提前触发墙钟停止条件",
+        "status": "pending",
+        "timestamp": "2026-11-10T16:00:00Z"
+      }
+    ],
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "entries": {
+      "dataset_and_split": {
+        "test": {
+          "path": "data/test_v3.jsonl",
+          "ratio": 0.1,
+          "seed": 20261115
+        },
+        "train": {
+          "path": "data/train_v3.jsonl",
+          "ratio": 0.7,
+          "seed": 20261115
+        },
+        "val": {
+          "path": "data/val_v3.jsonl",
+          "ratio": 0.2,
+          "seed": 20261115
+        }
+      },
+      "evaluation_metrics": [
+        "exact_match",
+        "f1",
+        "latency_ms"
+      ],
+      "parameters": {
+        "batch_size": {
+          "derivation": "32",
+          "unit": "samples",
+          "value": 32
+        },
+        "conditions": {
+          "derivation": "3",
+          "unit": "count",
+          "value": 3
+        },
+        "learning_rate": {
+          "derivation": "0.001",
+          "unit": "-",
+          "value": 0.001
+        },
+        "max_attempts_per_sample": {
+          "derivation": "3 + 1",
+          "unit": "count",
+          "value": 4
+        },
+        "rounds": {
+          "derivation": "5",
+          "unit": "count",
+          "value": 5
+        },
+        "samples_per_condition": {
+          "derivation": "100",
+          "unit": "count",
+          "value": 100
+        },
+        "total_runs": {
+          "derivation": "rounds * conditions * samples_per_condition",
+          "unit": "count",
+          "value": 1500
+        }
+      },
+      "run_order": [
+        "load_dataset",
+        "init_seed",
+        "warmup",
+        "run_condition",
+        "collect",
+        "finalize"
+      ],
+      "seed": 20261115,
+      "stopping_conditions": [
+        {
+          "condition": "max_rounds_reached",
+          "threshold": 5
+        },
+        {
+          "condition": "wall_clock_budget",
+          "threshold_minutes": 180
+        }
+      ],
+      "system_inventory": [
+        {
+          "component": "runner",
+          "version": "2.4.1"
+        },
+        {
+          "component": "model",
+          "version": "0.9.3"
+        },
+        {
+          "component": "tokenizer",
+          "version": "1.2.0"
+        }
+      ],
+      "version": "1.4.0"
+    },
+    "executions": [
+      {
+        "attempt": 1,
+        "duration_seconds": 270.0,
+        "ended_at_raw": "2026-11-10T10:04:30Z",
+        "ended_at_utc": "2026-11-10T10:04:30+00:00",
+        "error_category": "",
+        "explicit_tz": true,
+        "offset_minutes": 0,
+        "record_id": "EXEC-001",
+        "retry_class": "unknown",
+        "sample_id": "S-001",
+        "started_at_raw": "2026-11-10T10:00:00Z",
+        "started_at_utc": "2026-11-10T10:00:00+00:00",
+        "status": "ok"
+      },
+      {
+        "attempt": 1,
+        "duration_seconds": 360.0,
+        "ended_at_raw": "2026-11-10T18:36:00+08:00",
+        "ended_at_utc": "2026-11-10T10:36:00+00:00",
+        "error_category": "",
+        "explicit_tz": true,
+        "offset_minutes": 480,
+        "record_id": "EXEC-002",
+        "retry_class": "unknown",
+        "sample_id": "S-002",
+        "started_at_raw": "2026-11-10T18:30:00+08:00",
+        "started_at_utc": "2026-11-10T10:30:00+00:00",
+        "status": "ok"
+      },
+      {
+        "attempt": 2,
+        "duration_seconds": 120.0,
+        "ended_at_raw": "2026-11-10T11:02:00",
+        "ended_at_utc": "2026-11-10T11:02:00+00:00",
+        "error_category": "timeout",
+        "explicit_tz": false,
+        "offset_minutes": 0,
+        "record_id": "EXEC-003",
+        "retry_class": "retryable",
+        "sample_id": "S-003",
+        "started_at_raw": "2026-11-10T11:00:00",
+        "started_at_utc": "2026-11-10T11:00:00+00:00",
+        "status": "ok"
+      },
+      {
+        "attempt": 1,
+        "duration_seconds": 30.0,
+        "ended_at_raw": "2026-11-10T12:16:00Z",
+        "ended_at_utc": "2026-11-10T12:16:00+00:00",
+        "error_category": "rate_limit",
+        "explicit_tz": true,
+        "offset_minutes": 0,
+        "record_id": "EXEC-004",
+        "retry_class": "retryable",
+        "sample_id": "S-004",
+        "started_at_raw": "2026-11-10T12:15:30Z",
+        "started_at_utc": "2026-11-10T12:15:30+00:00",
+        "status": "failed"
+      }
+    ],
+    "frozen_at": "2026-11-10T09:00:00Z",
+    "inputs_notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+    "params": [
+      {
+        "derivation": "0.001",
+        "key": "learning_rate",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 0.001,
+        "unit": "-",
+        "value": 0.001
+      },
+      {
+        "derivation": "32",
+        "key": "batch_size",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 32,
+        "unit": "samples",
+        "value": 32
+      },
+      {
+        "derivation": "5",
+        "key": "rounds",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 5,
+        "unit": "count",
+        "value": 5
+      },
+      {
+        "derivation": "3",
+        "key": "conditions",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 3,
+        "unit": "count",
+        "value": 3
+      },
+      {
+        "derivation": "100",
+        "key": "samples_per_condition",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 100,
+        "unit": "count",
+        "value": 100
+      },
+      {
+        "derivation": "rounds * conditions * samples_per_condition",
+        "key": "total_runs",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 1500,
+        "unit": "count",
+        "value": 1500
+      },
+      {
+        "derivation": "3 + 1",
+        "key": "max_attempts_per_sample",
+        "recompute_error": "",
+        "recompute_match": true,
+        "recomputed": 4,
+        "unit": "count",
+        "value": 4
+      }
+    ],
+    "retry": {
+      "backoff_base_seconds": 2.0,
+      "backoff_multiplier": 2.0,
+      "backoff_strategy": "exponential",
+      "continue_on_failure": true,
+      "failure_record_fields": [
+        "record_id",
+        "timestamp",
+        "sample_id",
+        "attempt",
+        "error_category",
+        "status",
+        "message",
+        "stack_digest"
+      ],
+      "max_retries": 3,
+      "max_total_attempts": 4,
+      "non_retryable_categories": [
+        "invalid_input",
+        "schema_mismatch",
+        "permission_denied"
+      ],
+      "retryable_categories": [
+        "timeout",
+        "rate_limit",
+        "transient_network",
+        "resource_busy"
+      ]
+    },
+    "sections_present": [
+      "version",
+      "freeze_timestamp",
+      "dataset_and_split",
+      "parameters",
+      "seed",
+      "evaluation_metrics",
+      "system_inventory",
+      "run_order",
+      "stopping_conditions"
+    ],
+    "version": "1.4.0"
+  },
+  "effective_payload": {
+    "dataset_and_split": {
+      "test": {
+        "path": "data/test_v3.jsonl",
+        "ratio": 0.1,
+        "seed": 20261115
+      },
+      "train": {
+        "path": "data/train_v3.jsonl",
+        "ratio": 0.7,
+        "seed": 20261115
+      },
+      "val": {
+        "path": "data/val_v3.jsonl",
+        "ratio": 0.2,
+        "seed": 20261115
+      }
+    },
+    "evaluation_metrics": [
+      "exact_match",
+      "f1",
+      "latency_ms"
+    ],
+    "parameters": {
+      "batch_size": {
+        "derivation": "32",
+        "unit": "samples",
+        "value": 32
+      },
+      "conditions": {
+        "derivation": "3",
+        "unit": "count",
+        "value": 3
+      },
+      "learning_rate": {
+        "derivation": "0.001",
+        "unit": "-",
+        "value": 0.0005
+      },
+      "max_attempts_per_sample": {
+        "derivation": "3 + 1",
+        "unit": "count",
+        "value": 4
+      },
+      "rounds": {
+        "derivation": "5",
+        "unit": "count",
+        "value": 5
+      },
+      "samples_per_condition": {
+        "derivation": "100",
+        "unit": "count",
+        "value": 100
+      },
+      "total_runs": {
+        "derivation": "rounds * conditions * samples_per_condition",
+        "unit": "count",
+        "value": 1500
+      }
+    },
+    "run_order": [
+      "load_dataset",
+      "init_seed",
+      "warmup",
+      "run_condition",
+      "collect",
+      "finalize"
+    ],
+    "seed": 20261115,
+    "stopping_conditions": [
+      {
+        "condition": "max_rounds_reached",
+        "threshold": 5
+      },
+      {
+        "condition": "wall_clock_budget",
+        "threshold_minutes": 200
+      }
+    ],
+    "system_inventory": [
+      {
+        "component": "runner",
+        "version": "2.4.1"
+      },
+      {
+        "component": "model",
+        "version": "0.9.3"
+      },
+      {
+        "component": "tokenizer",
+        "version": "1.2.0"
+      }
+    ],
+    "version": "1.4.0"
+  },
+  "frozen_payload": {
+    "dataset_and_split": {
+      "test": {
+        "path": "data/test_v3.jsonl",
+        "ratio": 0.1,
+        "seed": 20261115
+      },
+      "train": {
+        "path": "data/train_v3.jsonl",
+        "ratio": 0.7,
+        "seed": 20261115
+      },
+      "val": {
+        "path": "data/val_v3.jsonl",
+        "ratio": 0.2,
+        "seed": 20261115
+      }
+    },
+    "evaluation_metrics": [
+      "exact_match",
+      "f1",
+      "latency_ms"
+    ],
+    "parameters": {
+      "batch_size": {
+        "derivation": "32",
+        "unit": "samples",
+        "value": 32
+      },
+      "conditions": {
+        "derivation": "3",
+        "unit": "count",
+        "value": 3
+      },
+      "learning_rate": {
+        "derivation": "0.001",
+        "unit": "-",
+        "value": 0.001
+      },
+      "max_attempts_per_sample": {
+        "derivation": "3 + 1",
+        "unit": "count",
+        "value": 4
+      },
+      "rounds": {
+        "derivation": "5",
+        "unit": "count",
+        "value": 5
+      },
+      "samples_per_condition": {
+        "derivation": "100",
+        "unit": "count",
+        "value": 100
+      },
+      "total_runs": {
+        "derivation": "rounds * conditions * samples_per_condition",
+        "unit": "count",
+        "value": 1500
+      }
+    },
+    "run_order": [
+      "load_dataset",
+      "init_seed",
+      "warmup",
+      "run_condition",
+      "collect",
+      "finalize"
+    ],
+    "seed": 20261115,
+    "stopping_conditions": [
+      {
+        "condition": "max_rounds_reached",
+        "threshold": 5
+      },
+      {
+        "condition": "wall_clock_budget",
+        "threshold_minutes": 180
+      }
+    ],
+    "system_inventory": [
+      {
+        "component": "runner",
+        "version": "2.4.1"
+      },
+      {
+        "component": "model",
+        "version": "0.9.3"
+      },
+      {
+        "component": "tokenizer",
+        "version": "1.2.0"
+      }
+    ],
+    "version": "1.4.0"
+  },
+  "generated_at": "2026-12-27T04:27:25+00:00",
+  "observation": {
+    "dataset_and_split": {
+      "test": {
+        "path": "data/test_v3.jsonl",
+        "ratio": 0.1,
+        "seed": 20261115
+      },
+      "train": {
+        "path": "data/train_v3.jsonl",
+        "ratio": 0.7,
+        "seed": 20261115
+      },
+      "val": {
+        "path": "data/val_v3.jsonl",
+        "ratio": 0.2,
+        "seed": 20261115
+      }
+    },
+    "evaluation_metrics": [
+      "exact_match",
+      "f1",
+      "latency_ms"
+    ],
+    "parameters": {
+      "batch_size": {
+        "derivation": "32",
+        "unit": "samples",
+        "value": 32
+      },
+      "conditions": {
+        "derivation": "3",
+        "unit": "count",
+        "value": 3
+      },
+      "learning_rate": {
+        "derivation": "0.001",
+        "unit": "-",
+        "value": 0.0005
+      },
+      "max_attempts_per_sample": {
+        "derivation": "3 + 1",
+        "unit": "count",
+        "value": 4
+      },
+      "rounds": {
+        "derivation": "5",
+        "unit": "count",
+        "value": 5
+      },
+      "samples_per_condition": {
+        "derivation": "100",
+        "unit": "count",
+        "value": 100
+      },
+      "total_runs": {
+        "derivation": "rounds * conditions * samples_per_condition",
+        "unit": "count",
+        "value": 1500
+      }
+    },
+    "run_order": [
+      "load_dataset",
+      "init_seed",
+      "warmup",
+      "run_condition",
+      "collect",
+      "finalize"
+    ],
+    "seed": 99999999,
+    "stopping_conditions": [
+      {
+        "condition": "max_rounds_reached",
+        "threshold": 5
+      },
+      {
+        "condition": "wall_clock_budget",
+        "threshold_minutes": 200
+      }
+    ],
+    "system_inventory": [
+      {
+        "component": "runner",
+        "version": "2.4.1"
+      },
+      {
+        "component": "model",
+        "version": "0.9.3"
+      },
+      {
+        "component": "tokenizer",
+        "version": "1.2.0"
+      }
+    ],
+    "version": "1.4.0"
+  },
+  "slug": "experiment_protocol",
+  "spec_acceptance": "协议先于执行冻结；重试/失败规则成文；协议变更需记录理由",
+  "spec_duty": "确认实验协议：轮次、条件、重试规则",
+  "step": 56
+}

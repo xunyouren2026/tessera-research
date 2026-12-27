@@ -1,0 +1,595 @@
+{
+  "bipartite_index": {
+    "by_gap": {
+      "G02": [
+        "P06"
+      ],
+      "G04": [
+        "P05"
+      ],
+      "G05": [
+        "P05"
+      ]
+    },
+    "by_ref": {
+      "P05": [
+        "G04",
+        "G05"
+      ],
+      "P06": [
+        "G02"
+      ]
+    },
+    "edge_count": 3,
+    "gap_degree": {
+      "G02": 1,
+      "G04": 1,
+      "G05": 1
+    },
+    "multi_gap_refs": [
+      "P05"
+    ],
+    "multi_supported_gaps": [],
+    "ref_degree": {
+      "P05": 2,
+      "P06": 1
+    }
+  },
+  "blank_assessments": [
+    {
+      "basis_hits": [
+        "方法",
+        "评估",
+        "现有",
+        "标注"
+      ],
+      "char_length": 35,
+      "gap_id": "G02",
+      "has_citation": true,
+      "missing_signals": [],
+      "negation_hits": [
+        "未",
+        "缺",
+        "缺乏"
+      ],
+      "score": 0.98125,
+      "statement_overlap": 0.441176,
+      "sufficient": true
+    },
+    {
+      "basis_hits": [
+        "评测",
+        "协议",
+        "现有",
+        "设置"
+      ],
+      "char_length": 34,
+      "gap_id": "G03",
+      "has_citation": false,
+      "missing_signals": [
+        "no_reference_citation"
+      ],
+      "negation_hits": [
+        "无",
+        "尚"
+      ],
+      "score": 0.7775,
+      "statement_overlap": 0.4375,
+      "sufficient": true
+    },
+    {
+      "basis_hits": [
+        "评测",
+        "工作",
+        "现有",
+        "基线"
+      ],
+      "char_length": 32,
+      "gap_id": "G05",
+      "has_citation": true,
+      "missing_signals": [],
+      "negation_hits": [
+        "未",
+        "未公开"
+      ],
+      "score": 0.97,
+      "statement_overlap": 0.387097,
+      "sufficient": true
+    }
+  ],
+  "contradiction_records": [],
+  "coverage": {
+    "coverage_count": 3,
+    "coverage_ratio": 1.0,
+    "dominant_type": "unexplored",
+    "entropy": 1.5,
+    "gap_total": 4,
+    "min_coverage_met": true,
+    "normalized_entropy": 0.946395,
+    "rare_type": "flawed",
+    "type_counts": {
+      "flawed": 1,
+      "new_scenario": 1,
+      "unexplored": 2
+    }
+  },
+  "dangling_references": [],
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "dataset_roundtrip": {
+    "config": {
+      "blank_score_threshold": 0.5,
+      "duplicate_similarity": 0.85,
+      "min_blank_chars": 12,
+      "min_statement_chars": 8,
+      "min_type_coverage": 2
+    },
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "gaps": [
+      {
+        "blank_argument": "现有原子事实拆分方法（P06）未评估标注者间一致性，主观性缺乏量化依据",
+        "classification_source": "declared",
+        "confidence": "medium",
+        "gap_id": "G02",
+        "gap_type": "flawed",
+        "keyword_scores": {
+          "flawed": 3,
+          "new_scenario": 0,
+          "unexplored": 0
+        },
+        "keywords": [
+          "原子事实",
+          "主观性"
+        ],
+        "rationale": "",
+        "raw_type": "flawed",
+        "statement": "现有事实性度量依赖人工原子事实拆分，其主观性未被量化",
+        "supporting_refs": [
+          "P06"
+        ],
+        "type_tension": false
+      },
+      {
+        "blank_argument": "尚无针对多智能体协作场景的溯源评测集，现有协议仅在单智能体设置下验证",
+        "classification_source": "declared",
+        "confidence": "medium",
+        "gap_id": "G03",
+        "gap_type": "new_scenario",
+        "keyword_scores": {
+          "flawed": 0,
+          "new_scenario": 3,
+          "unexplored": 0
+        },
+        "keywords": [
+          "溯源",
+          "新场景"
+        ],
+        "rationale": "",
+        "raw_type": "new_scenario",
+        "statement": "多智能体协作产出的论断溯源协议尚未在新场景验证",
+        "supporting_refs": [],
+        "type_tension": false
+      },
+      {
+        "blank_argument": "",
+        "classification_source": "declared",
+        "confidence": "low",
+        "gap_id": "G04",
+        "gap_type": "unexplored",
+        "keyword_scores": {
+          "flawed": 1,
+          "new_scenario": 1,
+          "unexplored": 1
+        },
+        "keywords": [
+          "引文去重"
+        ],
+        "rationale": "",
+        "raw_type": "没人做过",
+        "statement": "非英文文献的引文去重方法研究不足",
+        "supporting_refs": [
+          "P05"
+        ],
+        "type_tension": false
+      },
+      {
+        "blank_argument": "现有去重工作（P05）未公开跨库语义级去重的统一评测集与基线实现",
+        "classification_source": "declared",
+        "confidence": "high",
+        "gap_id": "G05",
+        "gap_type": "unexplored",
+        "keyword_scores": {
+          "flawed": 0,
+          "new_scenario": 1,
+          "unexplored": 1
+        },
+        "keywords": [
+          "语义去重",
+          "基线"
+        ],
+        "rationale": "",
+        "raw_type": "unexplored",
+        "statement": "跨库检索结果的语义级去重缺乏公开可复现基线",
+        "supporting_refs": [
+          "P05"
+        ],
+        "type_tension": false
+      }
+    ],
+    "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+    "project_title": "科研智能体可验证流程（合成自检材料）",
+    "references": [
+      {
+        "doi": "10.1000/jes2022p02",
+        "note": "综述流程复盘",
+        "ref_id": "P02",
+        "source_page": "p.5",
+        "tags": [
+          "screening"
+        ],
+        "title": "Reproducibility of Literature Reviews",
+        "venue": "J. Evidence Synthesis",
+        "year": 6073
+      },
+      {
+        "doi": "10.1000/tt2023p03",
+        "note": "论断与证据图谱比对",
+        "ref_id": "P03",
+        "source_page": "p.2",
+        "tags": [
+          "evidence"
+        ],
+        "title": "Claim Verification for Scientific Text",
+        "venue": "Proc. TextTrust",
+        "year": 6076
+      },
+      {
+        "doi": "10.1000/ae2024p04",
+        "note": "含检索与无检索对照",
+        "ref_id": "P04",
+        "source_page": "p.7",
+        "tags": [
+          "baseline"
+        ],
+        "title": "Retrieval-Augmented Research Agents",
+        "venue": "Proc. AgentEval",
+        "year": 6079
+      },
+      {
+        "doi": "10.1000/ijb2021p05",
+        "note": "DOI 与标题双重规范化",
+        "ref_id": "P05",
+        "source_page": "p.4",
+        "tags": [
+          "doi"
+        ],
+        "title": "Citation Graph Deduplication",
+        "venue": "Int. J. Bibliometrics",
+        "year": 6070
+      },
+      {
+        "doi": "10.1000/tt2023p06",
+        "note": "原子事实逐条核查",
+        "ref_id": "P06",
+        "source_page": "p.6",
+        "tags": [
+          "metric"
+        ],
+        "title": "Measuring Factuality in Summaries",
+        "venue": "Proc. TextTrust",
+        "year": 6076
+      },
+      {
+        "doi": "10.1000/jta2025p07",
+        "note": "引用链追踪",
+        "ref_id": "P07",
+        "source_page": "p.1",
+        "tags": [
+          "audit"
+        ],
+        "title": "Evidence Audit of Agent Outputs",
+        "venue": "J. Trustworthy Agents",
+        "year": 6082
+      },
+      {
+        "doi": "10.1000/ae2025p08",
+        "note": "分段检测与位置分析",
+        "ref_id": "P08",
+        "source_page": "p.9",
+        "tags": [
+          "longform"
+        ],
+        "title": "Hallucination in Long-Form Generation",
+        "venue": "Proc. AgentEval",
+        "year": 6082
+      }
+    ],
+    "synthetic": false
+  },
+  "duplicate_records": [],
+  "evidence_links": [
+    {
+      "gap_id": "G02",
+      "kind": "support",
+      "ref_id": "P06",
+      "valid": true,
+      "weight": 1.0
+    },
+    {
+      "gap_id": "G04",
+      "kind": "support",
+      "ref_id": "P05",
+      "valid": true,
+      "weight": 1.0
+    },
+    {
+      "gap_id": "G05",
+      "kind": "support",
+      "ref_id": "P05",
+      "valid": true,
+      "weight": 1.0
+    }
+  ],
+  "gap_type_labels": {
+    "flawed": "做过有缺陷",
+    "new_scenario": "新场景未验证",
+    "unexplored": "没人做过"
+  },
+  "gap_types": [
+    "unexplored",
+    "flawed",
+    "new_scenario"
+  ],
+  "gaps": [
+    {
+      "blank_argument": "现有去重工作（P05）未公开跨库语义级去重的统一评测集与基线实现",
+      "blank_assessment": {
+        "basis_hits": [
+          "评测",
+          "工作",
+          "现有",
+          "基线"
+        ],
+        "char_length": 32,
+        "gap_id": "G05",
+        "has_citation": true,
+        "missing_signals": [],
+        "negation_hits": [
+          "未",
+          "未公开"
+        ],
+        "score": 0.97,
+        "statement_overlap": 0.387097,
+        "sufficient": true
+      },
+      "classification_source": "declared",
+      "confidence": "high",
+      "evidence_score": 0.766,
+      "evidence_sufficient": true,
+      "gap_id": "G05",
+      "gap_type": "unexplored",
+      "keyword_scores": {
+        "flawed": 0,
+        "new_scenario": 1,
+        "unexplored": 1
+      },
+      "rank": 1,
+      "raw_type": "unexplored",
+      "statement": "跨库检索结果的语义级去重缺乏公开可复现基线",
+      "supporting_refs": [
+        "P05"
+      ],
+      "type_label": "没人做过",
+      "type_tension": false,
+      "valid_support_refs": [
+        "P05"
+      ]
+    },
+    {
+      "blank_argument": "现有原子事实拆分方法（P06）未评估标注者间一致性，主观性缺乏量化依据",
+      "blank_assessment": {
+        "basis_hits": [
+          "方法",
+          "评估",
+          "现有",
+          "标注"
+        ],
+        "char_length": 35,
+        "gap_id": "G02",
+        "has_citation": true,
+        "missing_signals": [],
+        "negation_hits": [
+          "未",
+          "缺",
+          "缺乏"
+        ],
+        "score": 0.98125,
+        "statement_overlap": 0.441176,
+        "sufficient": true
+      },
+      "classification_source": "declared",
+      "confidence": "medium",
+      "evidence_score": 0.709375,
+      "evidence_sufficient": true,
+      "gap_id": "G02",
+      "gap_type": "flawed",
+      "keyword_scores": {
+        "flawed": 3,
+        "new_scenario": 0,
+        "unexplored": 0
+      },
+      "rank": 2,
+      "raw_type": "flawed",
+      "statement": "现有事实性度量依赖人工原子事实拆分，其主观性未被量化",
+      "supporting_refs": [
+        "P06"
+      ],
+      "type_label": "做过有缺陷",
+      "type_tension": false,
+      "valid_support_refs": [
+        "P06"
+      ]
+    },
+    {
+      "blank_argument": "",
+      "blank_assessment": null,
+      "classification_source": "declared",
+      "confidence": "low",
+      "evidence_score": 0.37,
+      "evidence_sufficient": true,
+      "gap_id": "G04",
+      "gap_type": "unexplored",
+      "keyword_scores": {
+        "flawed": 1,
+        "new_scenario": 1,
+        "unexplored": 1
+      },
+      "rank": 3,
+      "raw_type": "没人做过",
+      "statement": "非英文文献的引文去重方法研究不足",
+      "supporting_refs": [
+        "P05"
+      ],
+      "type_label": "没人做过",
+      "type_tension": false,
+      "valid_support_refs": [
+        "P05"
+      ]
+    },
+    {
+      "blank_argument": "尚无针对多智能体协作场景的溯源评测集，现有协议仅在单智能体设置下验证",
+      "blank_assessment": {
+        "basis_hits": [
+          "评测",
+          "协议",
+          "现有",
+          "设置"
+        ],
+        "char_length": 34,
+        "gap_id": "G03",
+        "has_citation": false,
+        "missing_signals": [
+          "no_reference_citation"
+        ],
+        "negation_hits": [
+          "无",
+          "尚"
+        ],
+        "score": 0.7775,
+        "statement_overlap": 0.4375,
+        "sufficient": true
+      },
+      "classification_source": "declared",
+      "confidence": "medium",
+      "evidence_score": 0.32325,
+      "evidence_sufficient": true,
+      "gap_id": "G03",
+      "gap_type": "new_scenario",
+      "keyword_scores": {
+        "flawed": 0,
+        "new_scenario": 3,
+        "unexplored": 0
+      },
+      "rank": 4,
+      "raw_type": "new_scenario",
+      "statement": "多智能体协作产出的论断溯源协议尚未在新场景验证",
+      "supporting_refs": [],
+      "type_label": "新场景未验证",
+      "type_tension": false,
+      "valid_support_refs": []
+    }
+  ],
+  "generated_at": "2026-12-27T05:43:34+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可验证流程（合成自检材料）",
+  "references": [
+    {
+      "doi": "10.1000/jes2022p02",
+      "note": "综述流程复盘",
+      "ref_id": "P02",
+      "source_page": "p.5",
+      "tags": [
+        "screening"
+      ],
+      "title": "Reproducibility of Literature Reviews",
+      "venue": "J. Evidence Synthesis",
+      "year": 6073
+    },
+    {
+      "doi": "10.1000/tt2023p03",
+      "note": "论断与证据图谱比对",
+      "ref_id": "P03",
+      "source_page": "p.2",
+      "tags": [
+        "evidence"
+      ],
+      "title": "Claim Verification for Scientific Text",
+      "venue": "Proc. TextTrust",
+      "year": 6076
+    },
+    {
+      "doi": "10.1000/ae2024p04",
+      "note": "含检索与无检索对照",
+      "ref_id": "P04",
+      "source_page": "p.7",
+      "tags": [
+        "baseline"
+      ],
+      "title": "Retrieval-Augmented Research Agents",
+      "venue": "Proc. AgentEval",
+      "year": 6079
+    },
+    {
+      "doi": "10.1000/ijb2021p05",
+      "note": "DOI 与标题双重规范化",
+      "ref_id": "P05",
+      "source_page": "p.4",
+      "tags": [
+        "doi"
+      ],
+      "title": "Citation Graph Deduplication",
+      "venue": "Int. J. Bibliometrics",
+      "year": 6070
+    },
+    {
+      "doi": "10.1000/tt2023p06",
+      "note": "原子事实逐条核查",
+      "ref_id": "P06",
+      "source_page": "p.6",
+      "tags": [
+        "metric"
+      ],
+      "title": "Measuring Factuality in Summaries",
+      "venue": "Proc. TextTrust",
+      "year": 6076
+    },
+    {
+      "doi": "10.1000/jta2025p07",
+      "note": "引用链追踪",
+      "ref_id": "P07",
+      "source_page": "p.1",
+      "tags": [
+        "audit"
+      ],
+      "title": "Evidence Audit of Agent Outputs",
+      "venue": "J. Trustworthy Agents",
+      "year": 6082
+    },
+    {
+      "doi": "10.1000/ae2025p08",
+      "note": "分段检测与位置分析",
+      "ref_id": "P08",
+      "source_page": "p.9",
+      "tags": [
+        "longform"
+      ],
+      "title": "Hallucination in Long-Form Generation",
+      "venue": "Proc. AgentEval",
+      "year": 6082
+    }
+  ],
+  "slug": "gap_identification",
+  "spec_acceptance": "每条 gap 有支撑文献或明确的空白论证；三类中至少覆盖两类",
+  "spec_duty": "归纳三类 gap：没人做过/做过有缺陷/新场景未验证",
+  "step": 5,
+  "synthetic": false
+}

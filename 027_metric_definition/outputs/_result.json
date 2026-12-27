@@ -1,0 +1,244 @@
+{
+  "acceptance_criteria": "每个指标有公式；主指标唯一且预先声明（防事后换指标）",
+  "artifacts": [
+    "027_metrics.json",
+    "027_metrics.csv",
+    "027_evaluations.csv",
+    "027_formula_probes.csv",
+    "027_freeze.json",
+    "027_verification.json",
+    "027_self_test.json",
+    "027_metrics.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "4/4 个指标有公式且可解析出变量",
+      "evidence": "027_metrics.csv",
+      "name": "every_metric_has_parseable_formula",
+      "passed": true
+    },
+    {
+      "detail": "变量引用问题 0 条；可用变量表来源 LOCAL_REGISTRY_FALLBACK，变量数 8",
+      "evidence": "027_verification.json",
+      "name": "formula_variables_in_registry",
+      "passed": true
+    },
+    {
+      "detail": "primary 数量 1：['M01']",
+      "evidence": "027_metrics.json",
+      "name": "primary_metric_exactly_one",
+      "passed": true
+    },
+    {
+      "detail": "当前主指标 ['M01']，声明主指标 M01",
+      "evidence": "027_freeze.json",
+      "name": "primary_matches_preregistration",
+      "passed": true
+    },
+    {
+      "detail": "预先声明成立 True，结果时间戳 3 个",
+      "evidence": "027_verification.json",
+      "name": "predeclaration_before_all_results",
+      "passed": true
+    },
+    {
+      "detail": "冻结 42955d683b9c / 当前 42955d683b9c",
+      "evidence": "027_freeze.json",
+      "name": "frozen_fingerprint_equals_current",
+      "passed": true
+    },
+    {
+      "detail": "归档 42955d683b9c / 冻结复算 42955d683b9c",
+      "evidence": "027_freeze.json",
+      "name": "recorded_fingerprint_equals_frozen",
+      "passed": true
+    },
+    {
+      "detail": "事后变更 0 处，冻结/当前指标数 4/4",
+      "evidence": "027_freeze.json",
+      "name": "no_posthoc_definition_changes",
+      "passed": true
+    },
+    {
+      "detail": "8/8 组代入值与参考值一致",
+      "evidence": "027_evaluations.csv",
+      "name": "all_evaluations_match_reference",
+      "passed": true
+    },
+    {
+      "detail": "4/4 条安全/除零探针按预期拦截",
+      "evidence": "027_formula_probes.csv",
+      "name": "security_probes_all_intercepted",
+      "passed": true
+    },
+    {
+      "detail": "量纲不一致 0 条",
+      "evidence": "027_verification.json",
+      "name": "dimension_consistency_all_metrics",
+      "passed": true
+    },
+    {
+      "detail": "4/4 个指标方向合法",
+      "evidence": "027_verification.json",
+      "name": "direction_enum_all_valid",
+      "passed": true
+    },
+    {
+      "detail": "规范化幂等 True",
+      "evidence": "027_verification.json",
+      "name": "formula_normalization_idempotent",
+      "passed": true
+    },
+    {
+      "detail": "等价重复组 0，分组数 4",
+      "evidence": "027_verification.json",
+      "name": "no_duplicate_metric_definitions",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "027_metrics.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 4 应等于指标数 4",
+      "evidence": "027_metrics.csv",
+      "name": "metric_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 8 应等于复算记录数 8",
+      "evidence": "027_evaluations.csv",
+      "name": "evaluation_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部指标 ID",
+      "evidence": "027_metrics.md",
+      "name": "markdown_lists_all_metrics",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告明确写出预先声明的主指标",
+      "evidence": "027_metrics.md",
+      "name": "markdown_names_primary_metric",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "027_metrics.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "027_metrics.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告声明变量表来源 LOCAL_REGISTRY_FALLBACK",
+      "evidence": "027_metrics.md",
+      "name": "report_declares_variable_source",
+      "passed": true
+    },
+    {
+      "detail": "人工审批记录校验问题 0 条",
+      "evidence": "027_verification.json",
+      "name": "approval_record_complete",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 100/100 通过",
+      "evidence": "027_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "schema 错误 0 条",
+      "evidence": "027_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "主产物 027_metrics.md 存在",
+      "evidence": "027_metric_definition/outputs/027_metrics.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 25 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_026']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:03+00:00",
+  "metrics": {
+    "current_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084",
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "027_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/027_input.json",
+        "rows": 1,
+        "sha256": "ef754987fc56b98ecf740c5a176f658c26dc21c75ee9efd97f76c9e0e01abf11"
+      },
+      {
+        "name": "upstream_026",
+        "origin": "UPSTREAM_STEP_026",
+        "path": "026_operationalization/outputs/026_variables.json",
+        "rows": 1,
+        "sha256": "5792d978f105287f9beb9f577ee0a6b8513c6d0de453cce1e18adfbd2769fe10"
+      }
+    ],
+    "duplicate_group_count": 0,
+    "evaluation_count": 8,
+    "evaluation_matched": 8,
+    "freeze_clean": true,
+    "frozen_fingerprint": "42955d683b9c03ca1003d9903c63b5560c076f6f242d227eb3a018f3d75ce084",
+    "metric_count": 4,
+    "mode": "real",
+    "posthoc_change_count": 0,
+    "predeclaration_ok": true,
+    "primary_metric_id": "M01",
+    "primary_unique": true,
+    "probe_count": 4,
+    "probe_intercepted": 4,
+    "schema_error_count": 0,
+    "self_test_passed": 100,
+    "self_test_total": 100,
+    "upstream_available": false,
+    "variable_source": "LOCAL_REGISTRY_FALLBACK"
+  },
+  "mode": "real",
+  "note": "指标定义、公式、代入值与预注册声明均来自输入材料；程序只做解析、安全求值、指纹冻结与验收，不代写研究判断",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "metric_definition",
+  "started_at": "2026-12-27T05:01:03+00:00",
+  "step": 27
+}

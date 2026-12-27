@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-12-27T04:27:27+00:00",
+  "hash_chain": {
+    "genesis": "943d85c2f015f495e442b4c72c6f30dfec835bf0d86e5444dd16f341243df363",
+    "head": "8a7b71c28358465a15c4ffcd15fbf07b2b2159916d0a4776677f9b8ac15e1f09",
+    "length": 6,
+    "mismatches": [],
+    "ok": true
+  },
+  "limitation_coverage": {
+    "actual_entries": 3,
+    "duplicates": [],
+    "expected_entries": 3,
+    "field_ok": true,
+    "missing": [],
+    "note": "逐条核对每个失败 / 翻转变体均有议程条目且字段齐全",
+    "ok": true,
+    "required": true
+  },
+  "limitations_required": true,
+  "manifest_fingerprint_recheck_ok": true,
+  "recompute_check": {
+    "checked": 6,
+    "mismatches": [],
+    "note": "独立第二遍重算指标与三条件",
+    "ok": true
+  },
+  "robustness": 0.5,
+  "self_test": {
+    "passed": 132,
+    "total": 132
+  },
+  "statement": "所有核验项均基于真实计算与产物内容，缺一即判不合格",
+  "step": 72,
+  "undeclared_variant_intercept": {
+    "blocked": true,
+    "declared_ids": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06"
+    ],
+    "detail": "运行期拦截：变体 'UNDECLARED_GHOST_VARIANT' 未出现在冻结声明清单 （清单含 ['V01', 'V02', 'V03', 'V04', 'V05', 'V06']）",
+    "probe_id": "UNDECLARED_GHOST_VARIANT"
+  },
+  "upstream_cross_references": {
+    "available": 2,
+    "future_steps_skipped": [
+      77
+    ],
+    "note": "上游缺失不作失败；未来步骤不可作为上游，如实记录不可用",
+    "records": [
+      {
+        "available": true,
+        "path": "E:/research_project/061_sensitivity_study/outputs/061_sensitivity.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "2d5b20693b0fbbe0dc6fd84202541cc8cc8cd502f6e1aab96571d20d950d13c5",
+        "step": 61
+      },
+      {
+        "available": true,
+        "path": "E:/research_project/067_results_chapter/outputs/067_results_chapter.md",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "bd4a002ced97d70626003f2069aafa0d30ff92a7f9d0cae6fabe3b358d618bd0",
+        "step": 67
+      },
+      {
+        "available": false,
+        "path": "",
+        "reason": "future_or_self_step_cannot_be_upstream",
+        "referenced": false,
+        "sha256": "",
+        "step": 77
+      }
+    ],
+    "targets": [
+      61,
+      67,
+      77
+    ],
+    "unavailable": 1
+  },
+  "variant_total": 6
+}

@@ -1,0 +1,201 @@
+{
+  "acceptance_criteria": "脚本可重跑（同输入同输出）；输出格式有 schema",
+  "artifacts": [
+    "040_structured/_index.json",
+    "040_structured/failures.jsonl",
+    "040_structured/parse_stats.json",
+    "040_structured/records.csv",
+    "040_structured/records.json",
+    "040_structured/records.jsonl",
+    "040_structured/records.md",
+    "040_structured/records_delimited.txt",
+    "040_structured/records_fixed_width.txt",
+    "040_structured/repro_fingerprint.json",
+    "040_structured/rerun_verification.json",
+    "040_structured/schema.json",
+    "040_structured/validation_issues.json",
+    "040_self_test.json",
+    "040_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "schema_version=1.0.0 fields=9",
+      "evidence": "040_structured/schema.json",
+      "name": "schema_defined_with_version_and_fingerprint",
+      "passed": true
+    },
+    {
+      "detail": "recomputed=ea0d2523486a9062bb8a0e2a767f21256e279c0f276e5c121d2985d1faa36de6",
+      "evidence": "040_structured/schema.json",
+      "name": "schema_fingerprint_matches_recompute",
+      "passed": true
+    },
+    {
+      "detail": "success_records=6 rechecked_clean=True",
+      "evidence": "040_structured/records.json",
+      "name": "success_records_pass_schema_recheck",
+      "passed": true
+    },
+    {
+      "detail": "listed=0 expected=0",
+      "evidence": "040_structured/validation_issues.json",
+      "name": "violations_explicitly_listed",
+      "passed": false
+    },
+    {
+      "detail": "per_source_conserved=True global_conserved=True",
+      "evidence": "040_structured/parse_stats.json",
+      "name": "parse_stats_conservation",
+      "passed": true
+    },
+    {
+      "detail": "failed_records=0 detail_lines=0",
+      "evidence": "040_structured/failures.jsonl",
+      "name": "failure_details_cover_all_failures",
+      "passed": false
+    },
+    {
+      "detail": "two_run_identical=True third_recompute_disk_equal=True",
+      "evidence": "040_structured/rerun_verification.json",
+      "name": "rerun_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "scanned=13 hits=[]",
+      "evidence": "040_structured/_index.json",
+      "name": "no_timestamp_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "indexed_files=12",
+      "evidence": "040_structured/_index.json",
+      "name": "index_lists_files_with_sha256",
+      "passed": true
+    },
+    {
+      "detail": "verified=12 files",
+      "evidence": "040_structured/_index.json",
+      "name": "index_sha256_matches_disk",
+      "passed": true
+    },
+    {
+      "detail": "json=6 csv=6 jsonl=6 expected=6",
+      "evidence": "040_structured/records.json",
+      "name": "multi_format_record_counts_consistent",
+      "passed": true
+    },
+    {
+      "detail": "script_sha=cbda2070f945",
+      "evidence": "040_structured/repro_fingerprint.json",
+      "name": "repro_fingerprint_matches_script_and_params",
+      "passed": true
+    },
+    {
+      "detail": "field_names=['chirality_pair', 'orientation_deg', 'catechol_molpct', 'lap_shear_kpa', 'interface_energy_jm2', 'substrate_ra_um', 'cure_temp_c', 'ambient_humidity_pct', 'dry_film_um']",
+      "evidence": "040_structured/records.json",
+      "name": "field_mapping_applied",
+      "passed": true
+    },
+    {
+      "detail": "checked=6 float_scores",
+      "evidence": "040_structured/records.json",
+      "name": "typed_values_are_native_types",
+      "passed": false
+    },
+    {
+      "detail": "fingerprint=bacb52cff4be",
+      "evidence": "040_structured/records.json",
+      "name": "content_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "selftest=104/104",
+      "evidence": "040_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 040_structured 存在",
+      "evidence": "040_structuring_script/outputs/040_structured",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 13",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 15 个，实际存在 15 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 16 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_039']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:42+00:00",
+  "metrics": {
+    "artifact_file_count": 13,
+    "content_fingerprint": "bacb52cff4be1085e657d4815c29ef51209757b99bb3c661b78e75c642ecd936",
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "040_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/040_input.json",
+        "rows": 1,
+        "sha256": "8a3afbde5cd93f2b1fcbfd4f83360433d9d3cf9f601ed4c550262f3be659d2a9"
+      },
+      {
+        "name": "upstream_039",
+        "origin": "UPSTREAM_STEP_039",
+        "path": "039_raw_data_collection/outputs/039_raw_data",
+        "rows": 4,
+        "sha256": "6b2dae30f7e09cee4db921c818724f5f40f363621c9ba7f70a916774f3751c22"
+      }
+    ],
+    "failed_count": 0,
+    "failure_detail_count": 0,
+    "mode": "real",
+    "nondeterminism_hits": 0,
+    "record_count": 6,
+    "rerun_byte_identical": true,
+    "rerun_overall_sha": "de7d6593f1d3091a8588717c88ee595dc97d59c7735f0737ffe2615e95fa8c49",
+    "schema_fingerprint": "ea0d2523486a9062bb8a0e2a767f21256e279c0f276e5c121d2985d1faa36de6",
+    "schema_version": "1.0.0",
+    "self_test_passed": 104,
+    "self_test_total": 104,
+    "skipped_count": 0,
+    "stats_conserved": true,
+    "success_count": 6,
+    "upstream_039_available": true
+  },
+  "mode": "real",
+  "note": "统一记录、schema、失败明细与重跑证据均由输入材料经纯函数派生；程序只做结构化解析与确定性验证，不代写研究内容",
+  "ok": false,
+  "passed": false,
+  "requires_human": false,
+  "slug": "structuring_script",
+  "started_at": "2026-12-27T04:37:42+00:00",
+  "step": 40
+}

@@ -1,0 +1,142 @@
+{
+  "canonical_databases": [
+    "Semantic Scholar",
+    "OpenAlex",
+    "arXiv",
+    "Crossref",
+    "PubMed",
+    "Scopus",
+    "Web of Science",
+    "IEEE Xplore",
+    "ACM Digital Library",
+    "Google Scholar",
+    "dblp",
+    "CNKI"
+  ],
+  "database_normalization": [
+    {
+      "databases": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "group_id": "G1"
+    },
+    {
+      "databases": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "group_id": "G2"
+    },
+    {
+      "databases": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "group_id": "G3"
+    },
+    {
+      "databases": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "group_id": "G4"
+    }
+  ],
+  "dedupe": {
+    "fingerprints": [
+      "c94fa093d07fa7f4",
+      "8bc0b3a605ac5f73",
+      "76a97731df1858f4",
+      "2c6b09b7aa6df2d7"
+    ],
+    "input_count": 4,
+    "removed": [],
+    "removed_count": 0,
+    "unique": [
+      "(\"chirality\" OR \"enantioselective\") AND \"adhesion\" AND (\"enantiomeric ratio\" OR \"homochiral\" OR \"racemic\")",
+      "(\"directional adhesion\" OR \"adhesion anisotropy\") AND (\"peel\" OR \"lap shear\") AND (\"mesogen\" OR \"liquid crystalline\")",
+      "(\"helical pitch\" OR \"helical periodicity\") AND (\"chirality\" OR \"supramolecular\") AND (\"adhesion\" OR \"cell adhesion\")",
+      "(\"cholesteric\" OR \"chiral nematic\") AND \"epoxy\" AND (\"film\" OR \"adhesive\")"
+    ],
+    "unique_count": 4
+  },
+  "query_fingerprints": [
+    {
+      "canonical_query": "(\"chirality\" OR \"enantioselective\") AND \"adhesion\" AND (\"enantiomeric ratio\" OR \"homochiral\" OR \"racemic\")",
+      "fingerprint": "c94fa093d07fa7f4",
+      "group_id": "G1"
+    },
+    {
+      "canonical_query": "(\"directional adhesion\" OR \"adhesion anisotropy\") AND (\"peel\" OR \"lap shear\") AND (\"mesogen\" OR \"liquid crystalline\")",
+      "fingerprint": "8bc0b3a605ac5f73",
+      "group_id": "G2"
+    },
+    {
+      "canonical_query": "(\"helical pitch\" OR \"helical periodicity\") AND (\"chirality\" OR \"supramolecular\") AND (\"adhesion\" OR \"cell adhesion\")",
+      "fingerprint": "76a97731df1858f4",
+      "group_id": "G3"
+    },
+    {
+      "canonical_query": "(\"cholesteric\" OR \"chiral nematic\") AND \"epoxy\" AND (\"film\" OR \"adhesive\")",
+      "fingerprint": "2c6b09b7aa6df2d7",
+      "group_id": "G4"
+    }
+  ],
+  "schema_issues": [],
+  "statement": "命中量来自输入录入值；检索式仅做语法解析与规范化，不代表已在数据库执行；分级为可复算指标，需人工判读。",
+  "time_windows": [
+    {
+      "group_id": "G1",
+      "raw": "2024-2026",
+      "window": {
+        "end_month": 12,
+        "end_year": 2026,
+        "granularity": "year",
+        "raw": "2024-2026",
+        "span_months": 36,
+        "start_month": 1,
+        "start_year": 2024
+      }
+    },
+    {
+      "group_id": "G2",
+      "raw": "2024-2026",
+      "window": {
+        "end_month": 12,
+        "end_year": 2026,
+        "granularity": "year",
+        "raw": "2024-2026",
+        "span_months": 36,
+        "start_month": 1,
+        "start_year": 2024
+      }
+    },
+    {
+      "group_id": "G3",
+      "raw": "2024-2026",
+      "window": {
+        "end_month": 12,
+        "end_year": 2026,
+        "granularity": "year",
+        "raw": "2024-2026",
+        "span_months": 36,
+        "start_month": 1,
+        "start_year": 2024
+      }
+    },
+    {
+      "group_id": "G4",
+      "raw": "2024-2026",
+      "window": {
+        "end_month": 12,
+        "end_year": 2026,
+        "granularity": "year",
+        "raw": "2024-2026",
+        "span_months": 36,
+        "start_month": 1,
+        "start_year": 2024
+      }
+    }
+  ]
+}

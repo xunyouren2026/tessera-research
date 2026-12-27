@@ -1,0 +1,57 @@
+    def _analyze(self) -> None:
+        """真实执行：解析每个批次 -> 守恒判定 -> 重复/缺失/跨库 -> 状态机。"""
+        registry = self.registry
+        assert registry is not None
+        max_records = int(self.config["max_records_per_batch"])
+        for batch in registry.batches:
+            try:
+                batch.records = materialize_batch(batch, max_records)
+                batch.parsed_count = len(batch.records)
+                parse_failed = False
+            except RecordParseError as exc:
+                batch.parsed_count = 0
+                parse_failed = True
+                batch.issues.append(BatchIssue(
+                    batch_id=batch.batch_id, code="parse_error",
+                    severity="error", message=str(exc)))
+
+        duplicate_groups = detect_duplicate_batches(registry.batches)
+        registry.duplicate_groups = duplicate_groups
+        duplicate_ids: set[str] = set()
+        for group in duplicate_groups:
+            for batch_id in group.batch_ids:
+                if batch_id != group.representative_id:
+                    duplicate_ids.add(batch_id)
+
+        for batch in registry.batches:
+            is_duplicate = batch.batch_id in duplicate_ids
+            batch.is_duplicate_export = is_duplicate
+            for record in batch.records:
+                record.duplicate_export = is_duplicate
+            conserved = verify_count_conservation(batch)
+            parse_failed = any(i.code == "parse_error" for i in batch.issues)
+            apply_batch_lifecycle(batch, conserved=conserved,
+                                  is_duplicate=is_duplicate,
+                                  parse_failed=parse_failed)
+            if not conserved and not parse_failed:
+                batch.issues.append(BatchIssue(
+                    batch_id=batch.batch_id, code="count_mismatch",
+                    severity="error",
+                    message=(f"声明命中 {batch.declared_hits} 与实际解析 "
+                             f"{batch.parsed_count} 不守恒")))
+
+        missing = find_missing_databases(registry.expected_databases,
+                                         registry.batches)
+        registry.missing_databases = missing
+        for index, database in enumerate(missing, 1):
+            registry.batches.append(flag_missing_batch(
+                f"MISSING-{index:02d}", database, registry.execution_date))
+
+        all_records = [r for b in registry.batches for r in b.records]
+        registry.cross_db_clusters = detect_cross_database_records(all_records)
+        real_for_totals = [b for b in registry.batches
+                           if b.state != "missing"]
+        registry.effective_batch_ids = effective_batch_ids(real_for_totals)
+        totals = compute_parsed_totals(real_for_totals)
+        registry.grand_total_raw = totals["grand_total_raw"]
+        registry.grand_total_effective = totals["grand_total_effective"]

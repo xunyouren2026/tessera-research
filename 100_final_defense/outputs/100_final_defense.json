@@ -1,0 +1,548 @@
+{
+  "archive": {
+    "duplicate_numbers": [],
+    "highest_prior_version": "1.1",
+    "issues": [],
+    "not_before_defense": true,
+    "not_before_finalization": true,
+    "number_present": true,
+    "number_status": "ok",
+    "number_unique": true,
+    "pending_fields": [],
+    "status": "ok",
+    "submitted_at_present": true,
+    "system_present": true,
+    "system_ref_present": true,
+    "version": "2",
+    "version_monotonic": true,
+    "version_raw": "v2.0"
+  },
+  "artifacts": [
+    {
+      "path": "100_final_thesis.pdf",
+      "sha256": "723e9be02115d7b05b520ed06f2d2174dc48a4244c3a6e8f90b80349fdd99a71",
+      "size_bytes": 23411
+    },
+    {
+      "path": "100_final_thesis.md",
+      "sha256": "3a3e025ca842e589b83b7de02223e57d55c4268d8d2096975d80c39faadae879",
+      "size_bytes": 8318
+    },
+    {
+      "path": "100_defense_receipt.md",
+      "sha256": "e403ffc99c96a9bdf04307f1cd972608fc92184e38e71ce3e6853b6da15df620",
+      "size_bytes": 4232
+    },
+    {
+      "path": "100_defense_record.csv",
+      "sha256": "de13c3308a7a69f89ab2bab87fffd02b70c22c030fc5fbc0c2eebc0bc7e2b4a0",
+      "size_bytes": 1012
+    },
+    {
+      "path": "100_revision_closure.csv",
+      "sha256": "69a51e0b0791f710279fabdea1e73a71d4601c09a4c9ec887dd84c2f76b8d50f",
+      "size_bytes": 810
+    },
+    {
+      "path": "100_leftover_closure.csv",
+      "sha256": "5bb278c5d257fb0075a55264b63e5a9ac03adeb84ef8661f20c053b6416a7371",
+      "size_bytes": 861
+    }
+  ],
+  "chain_verification": {
+    "consistent": true,
+    "detail": "链长 3 条，链头摘要 38afa2b08c8cf2ff…，不一致条目 0 条",
+    "head_sha256": "38afa2b08c8cf2ff1b46f4103dcc79e73cbc1ca43f70955f09950a7f5eeb98c0",
+    "length": 3,
+    "mismatched_seqs": []
+  },
+  "coverage": {
+    "closed_total": 3,
+    "closure_ratio": 1.0,
+    "consistent": true,
+    "detail": "会议纪要登记 3 问，本步记录 3 问，其中已闭环 3 问，差集 0 条",
+    "difference_ids": [],
+    "difference_total": 0,
+    "extra_total": 0,
+    "invalid_total": 0,
+    "minutes_total": 3,
+    "missing_total": 0,
+    "pending_total": 0,
+    "recorded_total": 3
+  },
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "defense": {
+    "defended_at": "2026-11-16T14:00:00+08:00",
+    "minutes_total": 3,
+    "panel": [
+      {
+        "judge_id": "J1",
+        "name": "合成评委甲",
+        "role": "主席"
+      },
+      {
+        "judge_id": "J2",
+        "name": "合成评委乙",
+        "role": "委员"
+      },
+      {
+        "judge_id": "J3",
+        "name": "合成评委丙",
+        "role": "委员"
+      }
+    ],
+    "question_total": 3,
+    "venue": "合成答辩室"
+  },
+  "disclaimers": [
+    "本程序未联网提交学位论文终稿：仅在本地核对答辩记录、修订闭环与遗留项处置，并登记、归档提交回执；没有访问任何学校学位系统，也没有代替作者完成任何提交动作。",
+    "本程序未代替评委提问：评委问题的文本只能由研究者在答辩现场如实录入，程序只做逐条记录、差集核对与归档，不生成、不推断任何提问内容。",
+    "本归档由步骤 100 在本地生成，用于记录正式答辩、终稿修订闭环与学校系统提交回执；它证明录入材料内部自洽，不等于学位系统已经受理或学位委员会已经作出评定。",
+    "缺少真实提交记录、人工确认或上游证据时，相关字段一律记为 pending：程序不代填提交时间、稿件编号、版本号、系统受理号或遗留项处置结论。",
+    "自检模式使用标注为 SYNTHETIC 的合成材料，其产物只用于验证代码路径真实可执行，不构成任何研究证据。"
+  ],
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "human_confirmed_at": "2026-11-16T22:00:00+08:00",
+  "human_confirmed_by": "合成指导教师",
+  "human_gate_state": "confirmed",
+  "human_note": "合成确认：答辩记录与终稿版本已由指导教师核对",
+  "issues": [],
+  "leftover_closure": [
+    {
+      "anchor": "登记口径已按冻结协议固化",
+      "closure_label": "已由修订落实",
+      "closure_state": "closed_by_revision",
+      "detail": "已在终稿中定位到对应段落；锚点文本出现在该章节正文中",
+      "disposition": "absorbed",
+      "disposition_label": "已在终稿消化",
+      "leftover_id": "L-01",
+      "locate_label": "命中章节正文锚点",
+      "locate_status": "matched_anchor_text",
+      "located_section_id": "C1",
+      "note": "合成处置一：并入第一章登记口径说明",
+      "section_id": "C1",
+      "source_question_id": "Q-01",
+      "summary": "合成遗留一：登记口径的复算示例需补齐"
+    },
+    {
+      "anchor": "替代证据一并登记",
+      "closure_label": "已由修订落实",
+      "closure_state": "closed_by_revision",
+      "detail": "已在终稿中定位到对应段落；锚点文本出现在该章节正文中",
+      "disposition": "transferred",
+      "disposition_label": "转入终稿",
+      "leftover_id": "L-02",
+      "locate_label": "命中章节正文锚点",
+      "locate_status": "matched_anchor_text",
+      "located_section_id": "C2",
+      "note": "合成处置二：转入第二章受限条件段落",
+      "section_id": "C2",
+      "source_question_id": "Q-02",
+      "summary": "合成遗留二：受限条件下的替代证据需补齐"
+    }
+  ],
+  "manifest_checks": [
+    {
+      "declared_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "declared_size": 469,
+      "issues": [],
+      "name": "100_final_thesis_body.md",
+      "recomputed_sha256": "35fa615757be7a99991b2afcd3454e7df77a27a726f8b05b786935c8eb21a379",
+      "recomputed_size": 469,
+      "required_role": true,
+      "role": "final_thesis_body",
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "declared_sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "declared_size": 143,
+      "issues": [],
+      "name": "100_defense_minutes.md",
+      "recomputed_sha256": "977fc415d343cc0a32220f38d2630f913568645c84141f71358fd178a420d8ec",
+      "recomputed_size": 143,
+      "required_role": false,
+      "role": "defense_minutes",
+      "sha256_match": true,
+      "size_match": true
+    }
+  ],
+  "manifest_cross": {
+    "body_file_name": "100_final_thesis_body.md",
+    "body_file_present": true,
+    "consistent": true,
+    "detail": "已用清单中终稿正文复算 2 条修订锚点，未命中 0 条",
+    "missing_anchor_ids": [],
+    "verifiable": true
+  },
+  "metrics": {
+    "issue_total": 0,
+    "leftover_closed_total": 2,
+    "leftover_total": 2,
+    "manifest_matched_total": 2,
+    "manifest_total": 2,
+    "minutes_total": 3,
+    "question_closed_total": 3,
+    "question_difference_total": 0,
+    "question_total": 3,
+    "question_unclosed_total": 0,
+    "revision_closed_total": 2,
+    "revision_total": 2,
+    "submission_chain_length": 3,
+    "thesis_section_total": 3,
+    "upstream_draft_available": true,
+    "upstream_simulation_available": true
+  },
+  "mode": "selftest",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "overall_state": "archived",
+  "pdf_validation": {
+    "all_ok": true,
+    "ascii_decodable": true,
+    "catalog_ok": true,
+    "comment_ok": true,
+    "content_operators_ok": true,
+    "declared_size": 22,
+    "endobj_count": 21,
+    "endobj_count_matches": true,
+    "eof_ok": true,
+    "font_bold_ok": true,
+    "font_ok": true,
+    "header_ok": true,
+    "length_fields_consistent": true,
+    "nonempty": true,
+    "object_count": 21,
+    "object_offsets_valid": true,
+    "offsets_match_scan": true,
+    "page_count_declared": 8,
+    "page_count_matches_streams": true,
+    "page_ok": true,
+    "pages_ok": true,
+    "scanned_object_total": 21,
+    "size_matches": true,
+    "startxref_keyword_ok": true,
+    "startxref_offset_valid": true,
+    "startxref_value": 22892,
+    "stream_count": 8,
+    "stream_ok": true,
+    "text_operator_ok": true,
+    "trailer_ok": true,
+    "xref_entries_valid": true,
+    "xref_keyword_ok": true
+  },
+  "prior_submissions": [
+    {
+      "manuscript_number": "SYNTH-THESIS-0000",
+      "note": "合成历史提交一：初稿",
+      "submitted_at": "2026-06-15T10:00:00+08:00",
+      "version": "1",
+      "version_raw": "v1.0"
+    },
+    {
+      "manuscript_number": "SYNTH-THESIS-0000-R1",
+      "note": "合成历史提交二：校样稿",
+      "submitted_at": "2026-09-20T10:00:00+08:00",
+      "version": "1.1",
+      "version_raw": "v1.1"
+    }
+  ],
+  "question_ledger": [
+    {
+      "answer": "合成答复一：登记口径已按冻结协议固化",
+      "closure_label": "已由修订落实",
+      "closure_state": "closed_by_revision",
+      "decision": "revise",
+      "detail": "已由修订 R-01 落实",
+      "judge_id": "J1",
+      "judge_name": "合成评委甲",
+      "not_revise_reason": "",
+      "opinion_type": "methodology",
+      "opinion_type_label": "方法",
+      "question_id": "Q-01",
+      "question_text": "合成提问一：登记口径如何复算？",
+      "related_chapters": [
+        "C1"
+      ],
+      "requirement": "在第一章补充登记口径的可复算说明",
+      "revision_ids": [
+        "R-01"
+      ],
+      "revision_total": 1
+    },
+    {
+      "answer": "合成答复二：受限因素已在第二章说明",
+      "closure_label": "已由修订落实",
+      "closure_state": "closed_by_revision",
+      "decision": "revise",
+      "detail": "已由修订 R-02 落实",
+      "judge_id": "J2",
+      "judge_name": "合成评委乙",
+      "not_revise_reason": "",
+      "opinion_type": "data",
+      "opinion_type_label": "数据",
+      "question_id": "Q-02",
+      "question_text": "合成提问二：对照设置如何成立？",
+      "related_chapters": [
+        "C2"
+      ],
+      "requirement": "在第二章补充受限条件下的对照说明",
+      "revision_ids": [
+        "R-02"
+      ],
+      "revision_total": 1
+    },
+    {
+      "answer": "合成答复三：编号已在校样阶段统一",
+      "closure_label": "已登记不修订理由",
+      "closure_state": "closed_by_explicit_reason",
+      "decision": "not_revise",
+      "detail": "已登记明确的不修订理由",
+      "judge_id": "J1",
+      "judge_name": "合成评委甲",
+      "not_revise_reason": "合成理由：该事项已在 096 校样阶段完成",
+      "opinion_type": "writing",
+      "opinion_type_label": "文字",
+      "question_id": "Q-03",
+      "question_text": "合成提问三：编号是否已经统一？",
+      "related_chapters": [
+        "C3"
+      ],
+      "requirement": "",
+      "revision_ids": [],
+      "revision_total": 0
+    }
+  ],
+  "revision_closure": [
+    {
+      "anchor": "登记口径已按冻结协议固化",
+      "change_summary": "合成修改一：在第一章补入登记口径说明",
+      "closure_label": "已由修订落实",
+      "closure_state": "closed_by_revision",
+      "detail": "已定位到终稿实际修改；锚点文本出现在该章节正文中",
+      "locate_label": "命中章节正文锚点",
+      "locate_status": "matched_anchor_text",
+      "located_section_id": "C1",
+      "question_id": "Q-01",
+      "question_known": true,
+      "requirement": "在第一章补充登记口径的可复算说明",
+      "revision_id": "R-01",
+      "section_id": "C1",
+      "section_known": true
+    },
+    {
+      "anchor": "受限因素已在第二章说明",
+      "change_summary": "合成修改二：在第二章补入受限条件段落",
+      "closure_label": "已由修订落实",
+      "closure_state": "closed_by_revision",
+      "detail": "已定位到终稿实际修改；锚点文本出现在该章节正文中",
+      "locate_label": "命中章节正文锚点",
+      "locate_status": "matched_anchor_text",
+      "located_section_id": "C2",
+      "question_id": "Q-02",
+      "question_known": true,
+      "requirement": "在第二章补充受限条件下的对照说明",
+      "revision_id": "R-02",
+      "section_id": "C2",
+      "section_known": true
+    }
+  ],
+  "scope_statement": "步骤 100 只做记录、核对与归档：不替人答辩、不替评委提问、不联网提交、不替评委决定是否采纳意见，也不评价论文的学术结论。",
+  "slug": "final_defense",
+  "spec": {
+    "acceptance": "评委问题逐条记录；修订项闭环；终稿按学校系统提交并存档",
+    "artifact": "outputs/100_final_thesis.pdf",
+    "duty": "正式答辩，记录评委问题；修订并提交学位论文终稿",
+    "inputs": "099 + 097",
+    "outputs": "答辩记录 + 论文终稿提交回执",
+    "rk": "H4"
+  },
+  "step": 100,
+  "submission": {
+    "manuscript_number": "SYNTH-THESIS-0001",
+    "operator": "合成提交人",
+    "receipt_note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+    "status": "submitted",
+    "submitted_at": "2026-11-16T21:00:00+08:00",
+    "system": "合成学位系统",
+    "system_ref": "SYNTH-SYS-0001",
+    "version": "2",
+    "version_raw": "v2.0"
+  },
+  "submission_chain": [
+    {
+      "kind": "prior_submission",
+      "manuscript_number": "SYNTH-THESIS-0000",
+      "note": "合成历史提交一：初稿",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_sha256": "2816a416332ad428a69bd9176a945f477900b377618759cebcc79f143f7b7a1e",
+      "seq": 1,
+      "submitted_at": "2026-06-15T10:00:00+08:00",
+      "version": "1"
+    },
+    {
+      "kind": "prior_submission",
+      "manuscript_number": "SYNTH-THESIS-0000-R1",
+      "note": "合成历史提交二：校样稿",
+      "prev_hash": "2816a416332ad428a69bd9176a945f477900b377618759cebcc79f143f7b7a1e",
+      "record_sha256": "af008250f12a129dfcffb791ab4ab7d2b2117f92920311381decc41d0097f9cb",
+      "seq": 2,
+      "submitted_at": "2026-09-20T10:00:00+08:00",
+      "version": "1.1"
+    },
+    {
+      "kind": "final_thesis_submission",
+      "manuscript_number": "SYNTH-THESIS-0001",
+      "note": "合成回执：系统返回受理号 SYNTH-SYS-0001",
+      "prev_hash": "af008250f12a129dfcffb791ab4ab7d2b2117f92920311381decc41d0097f9cb",
+      "record_sha256": "38afa2b08c8cf2ff1b46f4103dcc79e73cbc1ca43f70955f09950a7f5eeb98c0",
+      "seq": 3,
+      "submitted_at": "2026-11-16T21:00:00+08:00",
+      "version": "2"
+    }
+  ],
+  "synthetic": true,
+  "tags": {
+    "archive": "ARCHIVE: VERSION IS MONOTONIC, SUBMISSION TIME IS NOT EARLIER THAN THE DEFENSE, MANIFEST SHA-256 IS RECOMPUTED",
+    "leftover": "LEFTOVER-DIGESTION: EVERY SIMULATED-DEFENSE LEFTOVER IS ABSORBED OR EXPLICITLY CARRIED INTO THE FINAL THESIS",
+    "no_judge": "NO-JUDGE-SUBSTITUTION: THE PROGRAM DID NOT ASK THE COMMITTEE ANY QUESTION",
+    "offline": "OFFLINE-SUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM",
+    "question": "QUESTION-LEDGER: EVERY COMMITTEE QUESTION IS RECORDED AND EVERY REQUIREMENT IS CLOSED BY A REVISION OR BY AN EXPLICIT REASON",
+    "revision": "REVISION-CLOSURE: EVERY REVISION REQUIREMENT IS LOCATED IN THE FINAL THESIS BY A STRING ANCHOR"
+  },
+  "thesis": {
+    "candidate": "合成作者 B",
+    "core_question_refs": [
+      {
+        "chapters": [
+          "C1"
+        ],
+        "question_id": "Q1",
+        "statement": "合成核心问题一：登记口径"
+      },
+      {
+        "chapters": [
+          "C2"
+        ],
+        "question_id": "Q2",
+        "statement": "合成核心问题二：对照设置"
+      },
+      {
+        "chapters": [
+          "C3"
+        ],
+        "question_id": "Q3",
+        "statement": "合成核心问题三：适用范围"
+      }
+    ],
+    "finalized_at": "2026-11-16T20:30:00+08:00",
+    "section_total": 3,
+    "sections": [
+      {
+        "addresses_question_ids": [
+          "Q1"
+        ],
+        "body": "本章说明合成研究的登记口径与冻结协议。登记口径已按冻结协议固化，可由同一登记表逐项复算。",
+        "body_chars": 44,
+        "body_sha256": "f9636bfa50aa5ef3d61a4d1934b8ad1ba61f6d62321f7c9e656d54030b61beb8",
+        "number": "1",
+        "order": 1,
+        "section_id": "C1",
+        "title": "合成第一章 登记口径"
+      },
+      {
+        "addresses_question_ids": [
+          "Q2"
+        ],
+        "body": "本章说明合成研究的对照设置与偏差控制。受限因素已在第二章说明，替代证据一并登记。",
+        "body_chars": 40,
+        "body_sha256": "a070e6d71d02477e0e13e7782919ef99eef4543081789ee9cac89d2ec8243a2b",
+        "number": "2",
+        "order": 2,
+        "section_id": "C2",
+        "title": "合成第二章 对照设置"
+      },
+      {
+        "addresses_question_ids": [
+          "Q3"
+        ],
+        "body": "本章说明合成研究的适用范围与局限。方向相反读数已逐条登记方向性读数及其处理方式。",
+        "body_chars": 40,
+        "body_sha256": "706a5ee9603ca15907bcdeecfc5ecc8b7d0319d6351540d91e583d99ce4d0fe9",
+        "number": "3",
+        "order": 3,
+        "section_id": "C3",
+        "title": "合成第三章 适用范围"
+      }
+    ],
+    "title": "合成终稿题目：可复算流程的登记与归档",
+    "version": "2",
+    "version_raw": "v2.0"
+  },
+  "upstream_chapter_coverage": {
+    "consistent": true,
+    "detail": "上游 097 整合稿 3 章，终稿覆盖 3 章，缺章 0 章",
+    "matched_total": 3,
+    "missing_titles": [],
+    "upstream_chapter_total": 3,
+    "verifiable": true
+  },
+  "upstream_draft": {
+    "artifact": "097_thesis_draft.pdf",
+    "available": true,
+    "chapter_total": 3,
+    "chapters": [
+      {
+        "chapter_id": "C1",
+        "number": "1",
+        "title": "Synthetic Chapter One"
+      },
+      {
+        "chapter_id": "C2",
+        "number": "2",
+        "title": "Synthetic Chapter Two"
+      },
+      {
+        "chapter_id": "C3",
+        "number": "3",
+        "title": "Synthetic Chapter Three"
+      }
+    ],
+    "detail": "主产物 10344 字节；结构化报告登记章节 3 章",
+    "label": "thesis_integration",
+    "overall_state": "integrated",
+    "path": "097_thesis_integration/outputs/097_thesis_draft.pdf",
+    "reason": "",
+    "sha256": "5b73681c39bdad1cb5c8d21155155508776249090bfdd619da1eb7858cd29160",
+    "step": 97
+  },
+  "upstream_leftover_check": {
+    "consistent": true,
+    "detail": "上游 099 未闭环义务 0 条，本步登记遗留项 2 条，未登记 0 条，来源不可追溯 0 条",
+    "local_leftover_total": 2,
+    "unregistered_ids": [],
+    "untraceable_source_ids": [],
+    "upstream_obligation_total": 6,
+    "upstream_unclosed_keys": [],
+    "upstream_unclosed_total": 0,
+    "verifiable": true
+  },
+  "upstream_simulation": {
+    "artifact": "099_mock_defense.md",
+    "available": true,
+    "detail": "主产物 14903 字节；结构化报告登记义务 6 条，未闭环 0 条",
+    "label": "mock_defense",
+    "obligation_question_ids": [
+      "Q-01",
+      "Q-02",
+      "Q-03",
+      "Q-02R"
+    ],
+    "obligation_total": 6,
+    "overall_state": "ready_for_final_defense",
+    "path": "099_mock_defense/outputs/099_mock_defense.md",
+    "reason": "",
+    "sha256": "b801bcb8c0afbd9425fdd8725821912cee7265029f3b6f0b3f82ae40157937a2",
+    "step": 99,
+    "unclosed_obligation_keys": []
+  }
+}

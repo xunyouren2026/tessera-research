@@ -1,0 +1,132 @@
+{
+  "artifact_count": 9,
+  "artifacts": [
+    {
+      "path": "096_resubmission.pdf",
+      "sha256": "43f3379cd2944d998ff6cea0c32a7bf9f9638a3934c8f4f5c8ccccb6b7f1ebd1",
+      "size_bytes": 8702
+    },
+    {
+      "path": "096_resubmission.md",
+      "sha256": "74a18f71dd6808963e797b03dbbf9d32102dcfa727488cd484f33dea661e3ed9",
+      "size_bytes": 7626
+    },
+    {
+      "path": "096_resubmission.json",
+      "sha256": "4279147d4e3814444382f47c7ae62c759602d8c62f16876fcbf291af9f56d478",
+      "size_bytes": 18640
+    },
+    {
+      "path": "096_correspondence.csv",
+      "sha256": "4b44aea4cdba63ebe969e9c4da6e33e6d3a557767897f2b8ba696137e37152e1",
+      "size_bytes": 622
+    },
+    {
+      "path": "096_submission_archive.csv",
+      "sha256": "0b3ac449529622b6adb0aa55c7654d9349731611caaaa0bf23cb702e5867c664",
+      "size_bytes": 566
+    },
+    {
+      "path": "096_file_manifest.csv",
+      "sha256": "53ea5ed588506abd6228391c81e728799f3427a273e93a802f67661daec76974",
+      "size_bytes": 621
+    },
+    {
+      "path": "096_archive_ledger.jsonl",
+      "sha256": "a1ff9f4989be4ddd36fdb0ac8efcac09c104f48c39033f65625a0142913fe4f2",
+      "size_bytes": 741
+    },
+    {
+      "path": "096_pdf_layout.json",
+      "sha256": "38f1b3c30edd20131aa8850030262e25d604931e08c192ffd4f1b3ec2eb62bf7",
+      "size_bytes": 1552
+    },
+    {
+      "path": "096_self_test.json",
+      "sha256": "4e90d422a0e429fb134e4062f17cf9a9d4642a04b07faa16107a6e67a0ad080f",
+      "size_bytes": 58596
+    }
+  ],
+  "human_gate_state": "confirmed",
+  "note": "本步只做返修稿与回复信的对应核对与提交记录归档：没有联网、没有代替作者提交、没有编造稿件编号或提交时间；所有结论均可由本文件与产物复算得到，最终决定仍属期刊流程。",
+  "offline": true,
+  "offline_tag": "OFFLINE-RESUBMISSION: NO ONLINE SUBMISSION WAS PERFORMED BY THIS PROGRAM",
+  "overall_state": "complete",
+  "recomputed": {
+    "checks": [
+      {
+        "detail": "读回 096_resubmission.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "从产物读回的一一对应结论与重新计算一致",
+        "name": "coverage_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "提交记录存档核对结论重新计算一致",
+        "name": "archive_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "文件清单复算结论重新计算一致",
+        "name": "manifest_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "磁盘上的 PDF 字节结构校验 all_ok=True",
+        "name": "pdf_bytes_valid_on_disk",
+        "ok": true
+      },
+      {
+        "detail": "中文全文含离线声明标记与说明",
+        "name": "markdown_carries_offline_notice",
+        "ok": true
+      },
+      {
+        "detail": "对应核对表 4 行 / 回复条目 4 条",
+        "name": "correspondence_csv_row_count_matches",
+        "ok": true
+      }
+    ],
+    "consistent": true,
+    "overall_state": "complete",
+    "pdf_validation": {
+      "all_ok": true,
+      "ascii_decodable": true,
+      "catalog_ok": true,
+      "comment_ok": true,
+      "content_operators_ok": true,
+      "declared_size": 12,
+      "endobj_count": 11,
+      "endobj_count_matches": true,
+      "eof_ok": true,
+      "font_bold_ok": true,
+      "font_ok": true,
+      "header_ok": true,
+      "length_fields_consistent": true,
+      "nonempty": true,
+      "object_count": 11,
+      "object_offsets_valid": true,
+      "page_count_declared": 3,
+      "page_count_matches_streams": true,
+      "page_objects": 3,
+      "page_ok": true,
+      "pages_ok": true,
+      "size_matches": true,
+      "startxref_keyword_ok": true,
+      "startxref_offset_valid": true,
+      "startxref_value": 8384,
+      "stream_count": 3,
+      "stream_ok": true,
+      "text_operator_ok": true,
+      "trailer_ok": true,
+      "xref_entries_valid": true,
+      "xref_keyword_ok": true
+    }
+  },
+  "requires_human": true,
+  "slug": "resubmission",
+  "step": 96
+}

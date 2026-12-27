@@ -1,0 +1,40 @@
+{
+  "binding_level": "BOUND_TO_UPSTREAM_026",
+  "confounder_declarations": [
+    {
+      "confounder_id": "CF01",
+      "control_strategy": "测试舱湿度纳入协变量并按湿度区间分层随机化；对应 026-V08",
+      "name": "环境湿度",
+      "source": "INPUT_DECLARED"
+    },
+    {
+      "confounder_id": "CF02",
+      "control_strategy": "膜厚仪逐片抽检并作为协变量；对应 026-V09",
+      "name": "涂层厚度",
+      "source": "INPUT_DECLARED"
+    },
+    {
+      "confounder_id": "CF03",
+      "control_strategy": "同一抛光工艺固定 Ra 窄区间并抽检；对应 026-V06",
+      "name": "基底表面粗糙度",
+      "source": "INPUT_DECLARED"
+    }
+  ],
+  "error_count": 0,
+  "info_count": 0,
+  "issues": [],
+  "method_parameters": {
+    "balance_tolerance_ratio": 0.15,
+    "block_repeats": 2,
+    "min_confounder_notes": 1,
+    "min_reason_chars": 6
+  },
+  "statement": "标识符/格式合规不等于混杂已真实控制；上游缺失按输入框声明绑定并如实标注",
+  "upstream_status": {
+    "confounder_source": "",
+    "detail": "",
+    "upstream_026": "present",
+    "upstream_027": "present"
+  },
+  "warning_count": 0
+}

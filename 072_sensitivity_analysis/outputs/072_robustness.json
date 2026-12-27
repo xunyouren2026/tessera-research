@@ -1,0 +1,684 @@
+{
+  "artifact": "072_robustness.json",
+  "base_seed": 20261115,
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "data_origins": [
+    {
+      "name": "072_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/072_input.json",
+      "rows": 1,
+      "sha256": "6a7786c2566f1e3c1c474c21a79eb2538f0958850e74c18d6a32622a561a1530"
+    },
+    {
+      "name": "upstream_061",
+      "origin": "UPSTREAM_STEP_061",
+      "path": "061_sensitivity_study/outputs/061_sensitivity.json",
+      "rows": 1,
+      "sha256": "2d5b20693b0fbbe0dc6fd84202541cc8cc8cd502f6e1aab96571d20d950d13c5"
+    },
+    {
+      "name": "upstream_067",
+      "origin": "UPSTREAM_STEP_067",
+      "path": "067_results_chapter/outputs/067_results_chapter.md",
+      "rows": 1,
+      "sha256": "bd4a002ced97d70626003f2069aafa0d30ff92a7f9d0cae6fabe3b358d618bd0"
+    }
+  ],
+  "evaluation_set": [
+    {
+      "baseline": 0.0,
+      "id": "e01",
+      "stratum": "A",
+      "treatment": 6.0,
+      "weight": 1.0
+    },
+    {
+      "baseline": 0.0,
+      "id": "e02",
+      "stratum": "A",
+      "treatment": 7.0,
+      "weight": 1.0
+    },
+    {
+      "baseline": 0.0,
+      "id": "e03",
+      "stratum": "A",
+      "treatment": 8.0,
+      "weight": 1.2
+    },
+    {
+      "baseline": 0.0,
+      "id": "e04",
+      "stratum": "A",
+      "treatment": 7.0,
+      "weight": 0.9
+    },
+    {
+      "baseline": 0.0,
+      "id": "e05",
+      "stratum": "A",
+      "treatment": 6.0,
+      "weight": 0.8
+    },
+    {
+      "baseline": 10.0,
+      "id": "e06",
+      "stratum": "B",
+      "treatment": 6.0,
+      "weight": 1.0
+    },
+    {
+      "baseline": 10.0,
+      "id": "e07",
+      "stratum": "B",
+      "treatment": 5.0,
+      "weight": 1.1
+    },
+    {
+      "baseline": 10.0,
+      "id": "e08",
+      "stratum": "B",
+      "treatment": 7.0,
+      "weight": 1.0
+    }
+  ],
+  "generated_at": "2026-12-27T04:27:26+00:00",
+  "hash_chain": {
+    "genesis": "943d85c2f015f495e442b4c72c6f30dfec835bf0d86e5444dd16f341243df363",
+    "head": "8a7b71c28358465a15c4ffcd15fbf07b2b2159916d0a4776677f9b8ac15e1f09",
+    "length": 6,
+    "mismatches": [],
+    "ok": true
+  },
+  "limitation_agenda": [
+    {
+      "dimension": "subset",
+      "entry_id": "LIM-001",
+      "evidence_file": "072_variants.jsonl",
+      "failed_conditions": [
+        "significant"
+      ],
+      "observed": {
+        "direction": "+",
+        "effect": 6.8,
+        "p_two_sided": 5.390835815683444e-05,
+        "significant": true,
+        "threshold_met": true
+      },
+      "primary": {
+        "direction": "+",
+        "significant": false,
+        "threshold_met": true
+      },
+      "recommended_text": "变体 V03（维度 subset，取值 stratum:A）在条件 significant 上与主实验结论不一致；建议于讨论章节局限性部分披露该评估口径及其主指标观测值，由 discussion-chapter-owner 复核后闭环。",
+      "robustness": 0.5,
+      "status": "open_for_writeup",
+      "value": "stratum:A",
+      "variant_id": "V03"
+    },
+    {
+      "dimension": "subset",
+      "entry_id": "LIM-002",
+      "evidence_file": "072_variants.jsonl",
+      "failed_conditions": [
+        "direction",
+        "significant"
+      ],
+      "observed": {
+        "direction": "-",
+        "effect": -4.0,
+        "p_two_sided": 0.020204102886728796,
+        "significant": true,
+        "threshold_met": true
+      },
+      "primary": {
+        "direction": "+",
+        "significant": false,
+        "threshold_met": true
+      },
+      "recommended_text": "变体 V04（维度 subset，取值 stratum:B）在条件 direction、significant 上与主实验结论不一致；建议于讨论章节局限性部分披露该评估口径及其主指标观测值，由 discussion-chapter-owner 复核后闭环。",
+      "robustness": 0.5,
+      "status": "open_for_writeup",
+      "value": "stratum:B",
+      "variant_id": "V04"
+    },
+    {
+      "dimension": "perturbation",
+      "entry_id": "LIM-003",
+      "evidence_file": "072_variants.jsonl",
+      "failed_conditions": [
+        "threshold_met"
+      ],
+      "observed": {
+        "direction": "+",
+        "effect": 0.55,
+        "p_two_sided": 0.21107047931242406,
+        "significant": false,
+        "threshold_met": false
+      },
+      "primary": {
+        "direction": "+",
+        "significant": false,
+        "threshold_met": true
+      },
+      "recommended_text": "变体 V05（维度 perturbation，取值 scale:0.2）在条件 threshold_met 上与主实验结论不一致；建议于讨论章节局限性部分披露该评估口径及其主指标观测值，由 discussion-chapter-owner 复核后闭环。",
+      "robustness": 0.5,
+      "status": "open_for_writeup",
+      "value": "scale:0.2",
+      "variant_id": "V05"
+    }
+  ],
+  "limitation_coverage": {
+    "actual_entries": 3,
+    "duplicates": [],
+    "expected_entries": 3,
+    "field_ok": true,
+    "missing": [],
+    "note": "逐条核对每个失败 / 翻转变体均有议程条目且字段齐全",
+    "ok": true,
+    "required": true
+  },
+  "limitations_required": true,
+  "manifest_fingerprint_recheck_ok": true,
+  "methodology": "口径与判定（本段文字与阈值同写入主产物，供人工复核）：\n1) 评估集：每条观测由基线值 baseline 与处理值 treatment 构成，逐样本差值 delta = treatment - baseline；主指标为按变体口径聚合后的 delta 综合值 effect。聚合口径含算术均值 mean、中位数 median、对称截尾均值 trimmed_mean、加权均值 weighted_mean，以及对固定种子 bootstrap 重采样均值的估计。\n2) 变体预先声明：每个变体含唯一 id、单一变更维度、取值、声明时间；声明时间必须严格早于运行时间戳；声明内容计算冻结 SHA-256 指纹，整份清单再生成一个清单指纹作为哈希链链头；运行期守卫仅放行清单内变体，任何未声明变体立即拦截。\n3) 三条件结论：方向 direction 由 sign(effect) 以 direction_epsilon 判定为正、负或零；显著性 significant 由配对 t 双侧检验，概率值低于 alpha 判为真，样本不足或方差退化时如实标注不可判定；阈值达标 threshold_met 由 |effect| 不低于 practical_threshold 判定。\n4) 结论保持：变体的三条件与主实验重算得到的三条件逐项一致才算保持；任一条件不一致即记入结论翻转清单，并列出不一致的条件名。\n5) robustness 量化：定义为保持主结论的变体数除以变体总数；同时报告主指标极差、总体标准差、变异系数（均值近零时记为不可定义）、与主实验指标偏离最大的最坏变体。目标阈值为 robustness_target，当 robustness 低于该目标时，必须为每个失败或翻转变体生成局限性议程条目并逐条核对覆盖；达到目标时如实标注无需新增条目。\n6) 可复核：逐变体记录以 SHA-256 串成哈希链，另用底层内核独立第二遍重算指标与三条件并比对，全部一致才算可复核。\n",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "primary_experiment": {
+    "applied": {
+      "metric": "mean",
+      "perturbation": "none",
+      "subset": "all",
+      "weighting": "weight"
+    },
+    "condition": {
+      "df": 7,
+      "direction": "+",
+      "effect": 2.75,
+      "n_samples": 8,
+      "p_two_sided": 0.21107047931242395,
+      "significance_testable": true,
+      "significant": false,
+      "t_stat": 1.3765371720842683,
+      "threshold_met": true
+    },
+    "declaration_check": {
+      "direction": {
+        "declared": "+",
+        "match": true,
+        "recomputed": "+"
+      },
+      "significant": {
+        "declared": false,
+        "match": true,
+        "recomputed": false
+      },
+      "threshold_met": {
+        "declared": true,
+        "match": true,
+        "recomputed": true
+      }
+    },
+    "declared_conclusion": {
+      "direction": "+",
+      "significant": false,
+      "threshold_met": true
+    }
+  },
+  "recompute_check": {
+    "checked": 6,
+    "mismatches": [],
+    "note": "独立第二遍重算指标与三条件",
+    "ok": true
+  },
+  "robustness": {
+    "flipped_variant_ids": [
+      "V03",
+      "V04",
+      "V05"
+    ],
+    "metric_cv": 1.454285560173831,
+    "metric_max": 6.8,
+    "metric_mean": 2.4613020833333334,
+    "metric_min": -4.0,
+    "metric_range": 10.8,
+    "metric_std": 3.5794360790174338,
+    "robustness": 0.5,
+    "variant_kept": 3,
+    "variant_total": 6,
+    "worst_abs_deviation": 6.75,
+    "worst_variant": "V04"
+  },
+  "robustness_definition": {
+    "alpha": 0.05,
+    "conclusion_conditions": [
+      "direction",
+      "significant",
+      "threshold_met"
+    ],
+    "conclusion_kept_rule": "三条件逐项与主实验重算结果一致",
+    "direction_rule": "sign(effect)，以 direction_epsilon 判定正/负/零",
+    "dispersion_metrics": [
+      "metric_range",
+      "metric_std",
+      "metric_cv",
+      "worst_variant",
+      "flipped_variant_ids"
+    ],
+    "limitation_closure": "每个失败/翻转变体恰有一条议程条目且字段齐全",
+    "limitation_trigger": "robustness < robustness_target",
+    "practical_threshold": 1.0,
+    "robustness_formula": "保持主结论的变体数 / 变体总数",
+    "robustness_target": 1.0,
+    "significance_rule": "配对 t 双侧检验，概率值 < alpha 判显著",
+    "threshold_rule": "|effect| >= practical_threshold 判达标"
+  },
+  "run_timestamp": "2026-11-15T09:00:00+00:00",
+  "slug": "sensitivity_analysis",
+  "spec_acceptance": "变体预先声明；robustness 量化；<1.0 时必须进局限性",
+  "spec_duty": "换评估口径/子集，检验结论稳健性",
+  "step": 72,
+  "synthetic": true,
+  "thresholds": {
+    "alpha": 0.05,
+    "bootstrap_replications": 400,
+    "direction_epsilon": 1e-09,
+    "min_samples_for_significance": 2,
+    "practical_threshold": 1.0,
+    "robustness_target": 1.0,
+    "trim_fraction": 0.1
+  },
+  "upstream_cross_references": {
+    "available": 2,
+    "future_steps_skipped": [
+      77
+    ],
+    "note": "上游缺失不作失败；未来步骤不可作为上游，如实记录不可用",
+    "records": [
+      {
+        "available": true,
+        "path": "E:/research_project/061_sensitivity_study/outputs/061_sensitivity.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "2d5b20693b0fbbe0dc6fd84202541cc8cc8cd502f6e1aab96571d20d950d13c5",
+        "step": 61
+      },
+      {
+        "available": true,
+        "path": "E:/research_project/067_results_chapter/outputs/067_results_chapter.md",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "bd4a002ced97d70626003f2069aafa0d30ff92a7f9d0cae6fabe3b358d618bd0",
+        "step": 67
+      },
+      {
+        "available": false,
+        "path": "",
+        "reason": "future_or_self_step_cannot_be_upstream",
+        "referenced": false,
+        "sha256": "",
+        "step": 77
+      }
+    ],
+    "targets": [
+      61,
+      67,
+      77
+    ],
+    "unavailable": 1
+  },
+  "variant_declaration_manifest": {
+    "count": 6,
+    "declarations": [
+      {
+        "declared_at": "2026-11-14T08:00:00+00:00",
+        "dimension": "metric",
+        "fingerprint": "d784014658ab26b9d36d46bd04e7fa8dd491bd78e28298adc144968fbb66bd96",
+        "value": "mean",
+        "variant_id": "V01"
+      },
+      {
+        "declared_at": "2026-11-14T08:05:00+00:00",
+        "dimension": "metric",
+        "fingerprint": "5ab0807ac826f2cd53401d2cbd51d9c3852b9a82da2ce9597d53ef19daac69eb",
+        "value": "median",
+        "variant_id": "V02"
+      },
+      {
+        "declared_at": "2026-11-14T08:10:00+00:00",
+        "dimension": "subset",
+        "fingerprint": "17c4e04ec41e31b99f3884f6a078888fc90e45cdcacf725052ce922b84af6778",
+        "value": "stratum:A",
+        "variant_id": "V03"
+      },
+      {
+        "declared_at": "2026-11-14T08:15:00+00:00",
+        "dimension": "subset",
+        "fingerprint": "c18185c527883b520558d3133dc96236514e65e8d070555c779986f264a3b812",
+        "value": "stratum:B",
+        "variant_id": "V04"
+      },
+      {
+        "declared_at": "2026-11-14T08:20:00+00:00",
+        "dimension": "perturbation",
+        "fingerprint": "14957f6e7fac6a9cb416fb20189b3f9597e6a8110dd6bb5fb4a7441acf12b001",
+        "value": "scale:0.2",
+        "variant_id": "V05"
+      },
+      {
+        "declared_at": "2026-11-14T08:25:00+00:00",
+        "dimension": "seed",
+        "fingerprint": "75dadb86a343a98301d5334926143c37155ade5fce0961fbf480a06c3f261192",
+        "value": "seed:7777",
+        "variant_id": "V06"
+      }
+    ],
+    "frozen_at": "2026-11-15T09:00:00+00:00",
+    "manifest_fingerprint": "943d85c2f015f495e442b4c72c6f30dfec835bf0d86e5444dd16f341243df363",
+    "policy": "declared_before_run_timestamp;sha256_frozen"
+  },
+  "variants": [
+    {
+      "applied": {
+        "metric": "mean",
+        "perturbation": "none",
+        "sample_ids": [
+          "e01",
+          "e02",
+          "e03",
+          "e04",
+          "e05",
+          "e06",
+          "e07",
+          "e08"
+        ],
+        "subset": "all",
+        "weighting": "weight"
+      },
+      "conclusion_kept": true,
+      "condition_comparison": {
+        "direction": {
+          "primary": "+",
+          "same": true,
+          "variant": "+"
+        },
+        "significant": {
+          "primary": false,
+          "same": true,
+          "variant": false
+        },
+        "threshold_met": {
+          "primary": true,
+          "same": true,
+          "variant": true
+        }
+      },
+      "dimension": "metric",
+      "direction": "+",
+      "effect": 2.75,
+      "failed_conditions": [],
+      "fingerprint": "d784014658ab26b9d36d46bd04e7fa8dd491bd78e28298adc144968fbb66bd96",
+      "n_samples": 8,
+      "p_two_sided": 0.21107047931242395,
+      "prev_hash": "943d85c2f015f495e442b4c72c6f30dfec835bf0d86e5444dd16f341243df363",
+      "record_hash": "85e53525a035a4198f8017477b613eb0e44fe9c192f76c520e60b147fd843dc6",
+      "seed": 2035750782,
+      "significant": false,
+      "threshold_met": true,
+      "value": "mean",
+      "variant_id": "V01"
+    },
+    {
+      "applied": {
+        "metric": "median",
+        "perturbation": "none",
+        "sample_ids": [
+          "e01",
+          "e02",
+          "e03",
+          "e04",
+          "e05",
+          "e06",
+          "e07",
+          "e08"
+        ],
+        "subset": "all",
+        "weighting": "weight"
+      },
+      "conclusion_kept": true,
+      "condition_comparison": {
+        "direction": {
+          "primary": "+",
+          "same": true,
+          "variant": "+"
+        },
+        "significant": {
+          "primary": false,
+          "same": true,
+          "variant": false
+        },
+        "threshold_met": {
+          "primary": true,
+          "same": true,
+          "variant": true
+        }
+      },
+      "dimension": "metric",
+      "direction": "+",
+      "effect": 6.0,
+      "failed_conditions": [],
+      "fingerprint": "5ab0807ac826f2cd53401d2cbd51d9c3852b9a82da2ce9597d53ef19daac69eb",
+      "n_samples": 8,
+      "p_two_sided": 0.21107047931242395,
+      "prev_hash": "85e53525a035a4198f8017477b613eb0e44fe9c192f76c520e60b147fd843dc6",
+      "record_hash": "794f0259d56bfbcc8defa6e40a65d47f56cd06f7a76f8de13e0ecba08a6a95af",
+      "seed": 546245294,
+      "significant": false,
+      "threshold_met": true,
+      "value": "median",
+      "variant_id": "V02"
+    },
+    {
+      "applied": {
+        "metric": "mean",
+        "perturbation": "none",
+        "sample_ids": [
+          "e01",
+          "e02",
+          "e03",
+          "e04",
+          "e05"
+        ],
+        "subset": "stratum:A",
+        "weighting": "weight"
+      },
+      "conclusion_kept": false,
+      "condition_comparison": {
+        "direction": {
+          "primary": "+",
+          "same": true,
+          "variant": "+"
+        },
+        "significant": {
+          "primary": false,
+          "same": false,
+          "variant": true
+        },
+        "threshold_met": {
+          "primary": true,
+          "same": true,
+          "variant": true
+        }
+      },
+      "dimension": "subset",
+      "direction": "+",
+      "effect": 6.8,
+      "failed_conditions": [
+        "significant"
+      ],
+      "fingerprint": "17c4e04ec41e31b99f3884f6a078888fc90e45cdcacf725052ce922b84af6778",
+      "n_samples": 5,
+      "p_two_sided": 5.390835815683444e-05,
+      "prev_hash": "794f0259d56bfbcc8defa6e40a65d47f56cd06f7a76f8de13e0ecba08a6a95af",
+      "record_hash": "b8277d6306f003f02d4bfade5b44dadf506fdcd8d93515f56a219e5767eb973a",
+      "seed": 966610958,
+      "significant": true,
+      "threshold_met": true,
+      "value": "stratum:A",
+      "variant_id": "V03"
+    },
+    {
+      "applied": {
+        "metric": "mean",
+        "perturbation": "none",
+        "sample_ids": [
+          "e06",
+          "e07",
+          "e08"
+        ],
+        "subset": "stratum:B",
+        "weighting": "weight"
+      },
+      "conclusion_kept": false,
+      "condition_comparison": {
+        "direction": {
+          "primary": "+",
+          "same": false,
+          "variant": "-"
+        },
+        "significant": {
+          "primary": false,
+          "same": false,
+          "variant": true
+        },
+        "threshold_met": {
+          "primary": true,
+          "same": true,
+          "variant": true
+        }
+      },
+      "dimension": "subset",
+      "direction": "-",
+      "effect": -4.0,
+      "failed_conditions": [
+        "direction",
+        "significant"
+      ],
+      "fingerprint": "c18185c527883b520558d3133dc96236514e65e8d070555c779986f264a3b812",
+      "n_samples": 3,
+      "p_two_sided": 0.020204102886728796,
+      "prev_hash": "b8277d6306f003f02d4bfade5b44dadf506fdcd8d93515f56a219e5767eb973a",
+      "record_hash": "55becf63771c96962a0d474c1b63688e4e7381b2bbd3a8f909be426c7b065c1e",
+      "seed": 1603488869,
+      "significant": true,
+      "threshold_met": true,
+      "value": "stratum:B",
+      "variant_id": "V04"
+    },
+    {
+      "applied": {
+        "metric": "mean",
+        "perturbation": "scale:0.2",
+        "sample_ids": [
+          "e01",
+          "e02",
+          "e03",
+          "e04",
+          "e05",
+          "e06",
+          "e07",
+          "e08"
+        ],
+        "subset": "all",
+        "weighting": "weight"
+      },
+      "conclusion_kept": false,
+      "condition_comparison": {
+        "direction": {
+          "primary": "+",
+          "same": true,
+          "variant": "+"
+        },
+        "significant": {
+          "primary": false,
+          "same": true,
+          "variant": false
+        },
+        "threshold_met": {
+          "primary": true,
+          "same": false,
+          "variant": false
+        }
+      },
+      "dimension": "perturbation",
+      "direction": "+",
+      "effect": 0.55,
+      "failed_conditions": [
+        "threshold_met"
+      ],
+      "fingerprint": "14957f6e7fac6a9cb416fb20189b3f9597e6a8110dd6bb5fb4a7441acf12b001",
+      "n_samples": 8,
+      "p_two_sided": 0.21107047931242406,
+      "prev_hash": "55becf63771c96962a0d474c1b63688e4e7381b2bbd3a8f909be426c7b065c1e",
+      "record_hash": "f77cb2db73e28a83685a8ed65ff91ba17cef99655f843ad4ecb7de4a535ed30a",
+      "seed": 1634113870,
+      "significant": false,
+      "threshold_met": false,
+      "value": "scale:0.2",
+      "variant_id": "V05"
+    },
+    {
+      "applied": {
+        "metric": "mean",
+        "perturbation": "none",
+        "sample_ids": [
+          "e01",
+          "e02",
+          "e03",
+          "e04",
+          "e05",
+          "e06",
+          "e07",
+          "e08"
+        ],
+        "subset": "all",
+        "weighting": "weight"
+      },
+      "conclusion_kept": true,
+      "condition_comparison": {
+        "direction": {
+          "primary": "+",
+          "same": true,
+          "variant": "+"
+        },
+        "significant": {
+          "primary": false,
+          "same": true,
+          "variant": false
+        },
+        "threshold_met": {
+          "primary": true,
+          "same": true,
+          "variant": true
+        }
+      },
+      "dimension": "seed",
+      "direction": "+",
+      "effect": 2.6678125,
+      "failed_conditions": [],
+      "fingerprint": "75dadb86a343a98301d5334926143c37155ade5fce0961fbf480a06c3f261192",
+      "n_samples": 8,
+      "p_two_sided": 0.21107047931242395,
+      "prev_hash": "f77cb2db73e28a83685a8ed65ff91ba17cef99655f843ad4ecb7de4a535ed30a",
+      "record_hash": "8a7b71c28358465a15c4ffcd15fbf07b2b2159916d0a4776677f9b8ac15e1f09",
+      "seed": 1160249964,
+      "significant": false,
+      "threshold_met": true,
+      "value": "seed:7777",
+      "variant_id": "V06"
+    }
+  ],
+  "verification_files": [
+    "072_verification.json",
+    "072_self_test.json"
+  ]
+}

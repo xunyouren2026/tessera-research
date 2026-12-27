@@ -1,0 +1,44 @@
+{
+  "boundary_formula": "0.55*has_boundary + 0.20*min(1,scopes/4) + 0.25*overreach_free",
+  "error_count": 0,
+  "falsifiability_formula": "0.25*measurable + 0.25*comparable + 0.15*interrogative + 0.20*three_elements + 0.15*overreach_free",
+  "metrics": {
+    "boundary_hit_count": 8,
+    "boundary_score": 1.0,
+    "falsifiability_score": 1.0,
+    "gap_overlap": 0.189655,
+    "overreach_hit_count": 0,
+    "pico_present_count": 4,
+    "pico_required_present": true,
+    "question_char_length": 63,
+    "question_token_count": 47,
+    "variable_count": 2,
+    "version_count": 3
+  },
+  "pico_completeness": {
+    "missing_required": [],
+    "present_count": 4,
+    "present_roles": [
+      "population",
+      "intervention",
+      "comparator",
+      "outcome"
+    ],
+    "required_present": true
+  },
+  "warning_count": 0,
+  "weights": {
+    "boundary": {
+      "declared_scopes": 0.2,
+      "has_boundary": 0.55,
+      "overreach_free": 0.25
+    },
+    "falsifiability": {
+      "comparable": 0.25,
+      "interrogative": 0.15,
+      "measurable": 0.25,
+      "overreach_free": 0.15,
+      "three_elements": 0.2
+    }
+  }
+}

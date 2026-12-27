@@ -1,0 +1,134 @@
+{
+  "artifact_count": 6,
+  "artifacts": [
+    {
+      "path": "098_slides.pdf",
+      "sha256": "bc0b9faad2c8175cbe4c24c7feff788920576ee0d73961a030bddb153b2dd4c3",
+      "size_bytes": 4202
+    },
+    {
+      "path": "098_slides.md",
+      "sha256": "e9c2891e7997a3e5d280d2f982cc956add08628a66a3b5e697c2835c953cf26e",
+      "size_bytes": 4625
+    },
+    {
+      "path": "098_defense_slides.json",
+      "sha256": "51be7f2c7114a11e3daecd755999969ad7c1db81215211558a9abb73b69c3c20",
+      "size_bytes": 14257
+    },
+    {
+      "path": "098_slide_timing.csv",
+      "sha256": "fa70bada72e730bcb9152900047519d3ccf250a8e76c2c3e6ca0bb5989a898f2",
+      "size_bytes": 509
+    },
+    {
+      "path": "098_structure_audit.csv",
+      "sha256": "edf204dd7fb695af8552700b03fe46b6f5018471d17790690bf8dcfc456fdf3d",
+      "size_bytes": 529
+    },
+    {
+      "path": "098_self_test.json",
+      "sha256": "fc8ec9ae9f046e72f71326f4ff7c8d6969ebc3075629b6cf6d42ba0a99488432",
+      "size_bytes": 58751
+    }
+  ],
+  "error_finding_total": 0,
+  "estimated_total_minutes": 0.4,
+  "human_gate_state": "confirmed",
+  "note": "本步只做答辩稿的结构层核对与时长估算：四段式、一页一事、局限单独成页与时长上限全部由输入材料与上游产物复算得到；不评价学术贡献、不代写研究结论、不代替作者上台答辩。",
+  "offline": true,
+  "overall_state": "ready_for_defense",
+  "recomputed": {
+    "checks": [
+      {
+        "detail": "读回 098_defense_slides.json",
+        "name": "json_readable",
+        "ok": true
+      },
+      {
+        "detail": "从磁盘材料重新计算的答辩稿核对结论与内存结果一致",
+        "name": "deck_recomputed_matches",
+        "ok": true
+      },
+      {
+        "detail": "磁盘上的 PDF 字节结构校验 all_ok=True",
+        "name": "pdf_bytes_valid_on_disk",
+        "ok": true
+      },
+      {
+        "detail": "从磁盘 PDF 字节解析出 13 个对象偏移，逐个指向对应 'N 0 obj'=True",
+        "name": "pdf_xref_offsets_point_at_objects",
+        "ok": true
+      },
+      {
+        "detail": "PDF 内声明页数 4，内容流 4 个，幻灯片 4 张",
+        "name": "pdf_page_count_equals_slide_total",
+        "ok": true
+      },
+      {
+        "detail": "中文全文含全部机器可检索核对标记",
+        "name": "markdown_carries_declarations",
+        "ok": true
+      },
+      {
+        "detail": "讲稿全文的逐页小节 4 个 / 幻灯片 4 张",
+        "name": "markdown_page_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "时长表 4 行 / 幻灯片 4 张",
+        "name": "timing_csv_row_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "结构核对表 4 行 / 幻灯片 4 张",
+        "name": "structure_csv_row_count_matches",
+        "ok": true
+      },
+      {
+        "detail": "产物记录估算总用时 0.4 分钟，页数 4",
+        "name": "timing_metrics_match",
+        "ok": true
+      }
+    ],
+    "consistent": true,
+    "overall_state": "ready_for_defense",
+    "pdf_validation": {
+      "all_ok": true,
+      "ascii_decodable": true,
+      "catalog_ok": true,
+      "comment_ok": true,
+      "content_operators_ok": true,
+      "declared_size": 14,
+      "endobj_count": 13,
+      "endobj_count_matches": true,
+      "eof_ok": true,
+      "font_bold_ok": true,
+      "font_ok": true,
+      "header_ok": true,
+      "length_fields_consistent": true,
+      "nonempty": true,
+      "object_count": 13,
+      "object_offsets_valid": true,
+      "page_count_declared": 4,
+      "page_count_matches_streams": true,
+      "page_ok": true,
+      "pages_ok": true,
+      "size_matches": true,
+      "startxref_keyword_ok": true,
+      "startxref_offset_valid": true,
+      "startxref_value": 3844,
+      "stream_count": 4,
+      "stream_ok": true,
+      "text_operator_ok": true,
+      "trailer_ok": true,
+      "xref_entries_valid": true,
+      "xref_keyword_ok": true
+    }
+  },
+  "requires_human": true,
+  "slide_total": 4,
+  "slug": "defense_slides",
+  "step": 98,
+  "warning_finding_total": 0
+}

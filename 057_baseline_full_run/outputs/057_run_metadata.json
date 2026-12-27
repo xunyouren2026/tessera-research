@@ -1,0 +1,130 @@
+{
+  "artifact": "057_run_metadata.json",
+  "artifacts_with_sha256": [
+    {
+      "file": "057_aggregation.json",
+      "sha256": "bb28ff4c92ba9bcfb5e64c02b047e09047914590f445c625cceefff2ab2d4c92",
+      "size_bytes": 975
+    },
+    {
+      "file": "057_baseline_records.csv",
+      "sha256": "bdbd3cb0915d5ac87b4edea0d6bc7c30219adbacf0f76b15cb5bae08f355c764",
+      "size_bytes": 11434
+    },
+    {
+      "file": "057_baseline_records.jsonl",
+      "sha256": "bd3f4fa77a4f551129dc65401d19df755485af976a32e909b6e3a4a565e117f5",
+      "size_bytes": 17069
+    },
+    {
+      "file": "057_baseline_report.md",
+      "sha256": "a3f92bd610bea0816caa3a0970b6eda36b1eee706ddb4de86d75afa192d89bd7",
+      "size_bytes": 7186
+    },
+    {
+      "file": "057_baseline_results.json",
+      "sha256": "ea21c9e3f026cae0e6d3f7d131c3728e3fbc68099b5180197aae2d023cdecedd",
+      "size_bytes": 27226
+    },
+    {
+      "file": "057_self_test.json",
+      "sha256": "1aee010cd2b47561b5e2f6b0eb1b437c2fc8756c27e05f3a219fb38dcbf05d50",
+      "size_bytes": 48663
+    },
+    {
+      "file": "057_verification.json",
+      "sha256": "a2a115d8aa5c93e256686465661c1c1c9965693c06dcd4da71b04f944f95bbf1",
+      "size_bytes": 2639
+    }
+  ],
+  "conservation": {
+    "equation": "total = success + failed",
+    "equation_holds": true,
+    "failed_count": 4,
+    "failed_retained": 4,
+    "full_run_no_sampling": true,
+    "input_sample_count": 24,
+    "result_record_count": 24,
+    "success_count": 20
+  },
+  "coverage": {
+    "all_result_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024"
+    ],
+    "all_sample_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024"
+    ],
+    "extra_ids": [],
+    "full_coverage": true,
+    "missing_ids": [],
+    "no_duplicate_input_ids": true,
+    "no_duplicate_result_ids": true
+  },
+  "determinism": {
+    "duration_source": "deterministic_cost_model",
+    "jitter_source": "stable_sha256(seed,token,label)",
+    "note": "固定种子下重跑逐字节一致；所有时间/耗时/引用均来自输入登记或确定性派生",
+    "seed": 20261115,
+    "timestamp_source": "input_run_registry (no wall-clock in results)",
+    "wall_clock_used_in_results": false
+  },
+  "generated_at_utc": "2026-11-15T09:42:17Z",
+  "results_integrity": {
+    "hash_scope": "sha256(canonical_json(records)) where canonical_json=sort_keys+compact",
+    "record_count": 24,
+    "results_sha256": "ab5b63377f550dfc99052d85b2b1f06b2500d463b0ba1bdacd1eb28fc805e3ba"
+  },
+  "source_references": {
+    "environment_snapshot_ref": "ENV-057-CPU-01",
+    "protocol_ref": "PROTO-057-FROZEN-01",
+    "source_fingerprint_ref": "SRC-057-BASELINE-01",
+    "upstream_056_available": true
+  },
+  "step": 57
+}

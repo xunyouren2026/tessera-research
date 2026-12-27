@@ -1,0 +1,204 @@
+{
+  "acceptance_criteria": "分类体系先定义后归类；每类有计数与代表案例",
+  "artifacts": [
+    "063_failure_distribution.csv",
+    "063_failure_distribution.json",
+    "063_classification_detail.jsonl",
+    "063_taxonomy_definition.json",
+    "063_parent_aggregation.json",
+    "063_verification.json",
+    "063_self_test.json",
+    "063_failure_distribution.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 063_failure_distribution.csv 存在",
+      "evidence": "063_failure_distribution.csv",
+      "name": "csv_main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 5 / 叶子类 5",
+      "evidence": "063_failure_distribution.csv",
+      "name": "csv_rowcount_equals_leaf_categories",
+      "passed": true
+    },
+    {
+      "detail": "CSV 复算计数和 11 == 案例总数 11",
+      "evidence": "063_failure_distribution.csv",
+      "name": "csv_counts_conserve_total_cases",
+      "passed": true
+    },
+    {
+      "detail": "占比之和 1.000000000 应约为 1.0",
+      "evidence": "063_failure_distribution.csv",
+      "name": "csv_proportions_sum_to_one",
+      "passed": true
+    },
+    {
+      "detail": "分布表覆盖叶子类 ['C_FORMAT', 'C_KNOWLEDGE', 'C_REASONING', 'C_TIMEOUT', 'C_TOOL']",
+      "evidence": "063_failure_distribution.csv",
+      "name": "every_leaf_category_has_count_row",
+      "passed": true
+    },
+    {
+      "detail": "空类显式列出 ['C_FORMAT']，期望 ['C_FORMAT']",
+      "evidence": "063_failure_distribution.csv",
+      "name": "empty_categories_explicitly_listed_with_zero",
+      "passed": true
+    },
+    {
+      "detail": "代表案例按确定性规则重算与 CSV 一致（无随机）",
+      "evidence": "063_failure_distribution.csv",
+      "name": "representative_cases_deterministic_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "明细 11 行 / 案例 11 条",
+      "evidence": "063_classification_detail.jsonl",
+      "name": "detail_rowcount_matches_cases",
+      "passed": true
+    },
+    {
+      "detail": "逐条明细均含归类理由与命中证据",
+      "evidence": "063_classification_detail.jsonl",
+      "name": "every_detail_has_reason_and_evidence",
+      "passed": true
+    },
+    {
+      "detail": "每条明细显式列出多命中 / 零命中标志与命中类别列表",
+      "evidence": "063_classification_detail.jsonl",
+      "name": "multi_and_zero_hit_flags_explicit",
+      "passed": true
+    },
+    {
+      "detail": "零命中案例 []；验收要求未归类即判不合格",
+      "evidence": "063_verification.json",
+      "name": "no_unclassified_cases",
+      "passed": true
+    },
+    {
+      "detail": "体系定义时间 2025-01-05T00:00:00Z 严格早于全部归类时间戳",
+      "evidence": "063_taxonomy_definition.json",
+      "name": "scheme_defined_before_all_classifications",
+      "passed": true
+    },
+    {
+      "detail": "冻结指纹 b43bf68604bb… 与体系定义、逐条明细一致",
+      "evidence": "063_taxonomy_definition.json",
+      "name": "frozen_fingerprint_stable_and_bound_to_details",
+      "passed": true
+    },
+    {
+      "detail": "归类使用的全部类别 ID 均存在于冻结体系（悬空即拦截）",
+      "evidence": "063_taxonomy_definition.json",
+      "name": "no_dangling_category_ids",
+      "passed": true
+    },
+    {
+      "detail": "从 CSV 计数复算 H=1.980825936 与 JSON 声明一致",
+      "evidence": "063_failure_distribution.json",
+      "name": "shannon_entropy_recomputable_from_csv",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "063_failure_distribution.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部叶子类 ID",
+      "evidence": "063_failure_distribution.md",
+      "name": "markdown_contains_all_categories",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "063_failure_distribution.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 96/96 通过",
+      "evidence": "063_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 063_failure_distribution.csv 存在",
+      "evidence": "063_failure_classification/outputs/063_failure_distribution.csv",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 8 个，实际存在 8 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 19 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_062']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "classified_cases": 11,
+    "conservation_balanced": true,
+    "data_origins": [
+      {
+        "name": "063_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/063_input.json",
+        "rows": 1,
+        "sha256": "a63903e20750c56d618ed855d5da19b399696ce062a11b704bc9692d77d58b19"
+      },
+      {
+        "name": "upstream_062",
+        "origin": "UPSTREAM_STEP_062",
+        "path": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+        "rows": 1,
+        "sha256": "e39f7f8bd9264c5b44c02df609a16f2bac5bbd228aca942a98982d82e1316916"
+      }
+    ],
+    "empty_categories": 1,
+    "frozen_fingerprint": "b43bf68604bb85ec63c21de46c38b0471b5c0eec51f8453a6776fa5f0d8ccb3f",
+    "herfindahl_index": 0.256198347107438,
+    "mode": "selftest",
+    "multi_hit_cases": 1,
+    "n_cases": 11,
+    "n_categories": 7,
+    "n_leaf_categories": 5,
+    "representative_strategy": "most_severe",
+    "self_test_passed": 96,
+    "self_test_total": 96,
+    "shannon_entropy": 1.9808259362290785,
+    "upstream_062_available": true,
+    "zero_hit_cases": 0
+  },
+  "mode": "selftest",
+  "note": "分类体系先定义冻结后逐条归类；计数、占比与代表案例全部由输入案例实时统计，守恒与指纹可复算",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "failure_classification",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 63
+}

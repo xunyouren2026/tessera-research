@@ -1,0 +1,2137 @@
+{
+  "cases": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_equal",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_left",
+      "passed": true
+    },
+    {
+      "actual": 0.6667,
+      "expected": 0.6667,
+      "name": "normalized_similarity_known",
+      "passed": true
+    },
+    {
+      "actual": 0.3333,
+      "expected": 0.3333,
+      "name": "jaccard_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_empty_union",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "containment_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "containment_empty",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "shingle_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shingle_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "cosine_similarity_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "cosine_similarity_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_text_known",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sha256_obj_key_order_invariant",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "1 2 method control",
+      "expected": "1 2 method control",
+      "name": "normalize_title_strips_punctuation",
+      "passed": true
+    },
+    {
+      "actual": "q1a",
+      "expected": "q1a",
+      "name": "compact_text_removes_spaces",
+      "passed": true
+    },
+    {
+      "actual": [
+        "alpha",
+        "beta"
+      ],
+      "expected": [
+        "alpha",
+        "beta"
+      ],
+      "name": "token_set_latin",
+      "passed": true
+    },
+    {
+      "actual": [
+        "乙",
+        "甲"
+      ],
+      "expected": [
+        "乙",
+        "甲"
+      ],
+      "name": "token_set_cjk_single_chars",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "term_frequencies_counts",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "split_paragraphs_two",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "split_paragraphs_single",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "percentile_empty",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "mean_known",
+      "passed": true
+    },
+    {
+      "actual": 2.1381,
+      "expected": 2.1381,
+      "name": "sample_std_known",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "sample_std_single",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "timestamp_hour",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_has_timezone",
+      "passed": true
+    },
+    {
+      "actual": "ValueError",
+      "expected": "ValueError",
+      "name": "timestamp_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": [
+        "未发表"
+      ],
+      "expected": [
+        "未发表"
+      ],
+      "name": "contains_any_marker_hit",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "contains_any_marker_miss",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_true_text",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "as_bool_default",
+      "passed": true
+    },
+    {
+      "actual": 42,
+      "expected": 42,
+      "name": "as_int_from_text",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "as_int_bad_text",
+      "passed": true
+    },
+    {
+      "actual": 1.5,
+      "expected": 1.5,
+      "name": "as_float_from_text",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "as_float_bad_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "name": "as_text_list_from_string",
+      "passed": true
+    },
+    {
+      "actual": {
+        "depends_on": [],
+        "keywords": [
+          "alpha",
+          "registry"
+        ],
+        "order": 1,
+        "question_id": "Q1",
+        "statement": "Synthetic primary question about the registry",
+        "statement_chars": 45,
+        "statement_sha256": "c1e3be1b6aadea3aae86648697756d4458efe41d2eb20c889bcd9f3789a3ef37"
+      },
+      "expected": {
+        "depends_on": [],
+        "keywords": [
+          "alpha",
+          "registry"
+        ],
+        "order": 1,
+        "question_id": "Q1",
+        "statement": "Synthetic primary question about the registry",
+        "statement_chars": 45,
+        "statement_sha256": "c1e3be1b6aadea3aae86648697756d4458efe41d2eb20c889bcd9f3789a3ef37"
+      },
+      "name": "question_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "addresses_question_ids": [
+          "Q1"
+        ],
+        "body": "This synthetic chapter addresses core question Q1. It records the sampling plan, the registry conventions, and the frozen protocol reference used by every synthetic cohort.\n\nThe registration discipline is fixed before data collection begins, so later chapters can cite the same identifiers without renegotiation.",
+        "body_chars": 312,
+        "body_sha256": "fac5db6d6c803ebd72b55a86b4feb1c4589cef23ba15fc4f257c717804a313a9",
+        "chapter_id": "C1",
+        "keywords": [
+          "alpha"
+        ],
+        "number": "1",
+        "order": 1,
+        "origin": "manuscript",
+        "publication_status": "published",
+        "publication_status_label": "已发表",
+        "title": "Synthetic Chapter One",
+        "unpublished_note": ""
+      },
+      "expected": {
+        "addresses_question_ids": [
+          "Q1"
+        ],
+        "body": "This synthetic chapter addresses core question Q1. It records the sampling plan, the registry conventions, and the frozen protocol reference used by every synthetic cohort.\n\nThe registration discipline is fixed before data collection begins, so later chapters can cite the same identifiers without renegotiation.",
+        "body_chars": 312,
+        "body_sha256": "fac5db6d6c803ebd72b55a86b4feb1c4589cef23ba15fc4f257c717804a313a9",
+        "chapter_id": "C1",
+        "keywords": [
+          "alpha"
+        ],
+        "number": "1",
+        "order": 1,
+        "origin": "manuscript",
+        "publication_status": "published",
+        "publication_status_label": "已发表",
+        "title": "Synthetic Chapter One",
+        "unpublished_note": ""
+      },
+      "name": "chapter_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "element_total": 6,
+        "elements": {
+          "advisors": [
+            "Synthetic Advisor A"
+          ],
+          "colleagues": [
+            "Synthetic Colleague C"
+          ],
+          "data_providers": [
+            "Synthetic Data Depot D"
+          ],
+          "family": [
+            "Synthetic Family F"
+          ],
+          "funding": [
+            "Synthetic Grant G"
+          ],
+          "supervisors": [
+            "Synthetic Supervisor S"
+          ]
+        },
+        "statement": "Synthetic acknowledgement statement.",
+        "statement_chars": 36
+      },
+      "expected": {
+        "element_total": 6,
+        "elements": {
+          "advisors": [
+            "Synthetic Advisor A"
+          ],
+          "colleagues": [
+            "Synthetic Colleague C"
+          ],
+          "data_providers": [
+            "Synthetic Data Depot D"
+          ],
+          "family": [
+            "Synthetic Family F"
+          ],
+          "funding": [
+            "Synthetic Grant G"
+          ],
+          "supervisors": [
+            "Synthetic Supervisor S"
+          ]
+        },
+        "statement": "Synthetic acknowledgement statement.",
+        "statement_chars": 36
+      },
+      "name": "acknowledgement_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "chapter_has_marker": false,
+        "chapter_id": "C1",
+        "chapter_number": "",
+        "chapter_title": "",
+        "detail": "",
+        "question_found": true,
+        "question_id": "Q1",
+        "question_statement": ""
+      },
+      "expected": {
+        "chapter_has_marker": false,
+        "chapter_id": "C1",
+        "chapter_number": "",
+        "chapter_title": "",
+        "detail": "",
+        "question_found": true,
+        "question_id": "Q1",
+        "question_statement": ""
+      },
+      "name": "binding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "",
+        "from_chapter": "C1",
+        "index": 1,
+        "inherited_question_ids": [],
+        "keyword_similarity": 0.0,
+        "linked": true,
+        "relation": "shared_question",
+        "relation_label": "共享同一核心问题",
+        "shared_question_ids": [],
+        "to_chapter": "C2"
+      },
+      "expected": {
+        "detail": "",
+        "from_chapter": "C1",
+        "index": 1,
+        "inherited_question_ids": [],
+        "keyword_similarity": 0.0,
+        "linked": true,
+        "relation": "shared_question",
+        "relation_label": "共享同一核心问题",
+        "shared_question_ids": [],
+        "to_chapter": "C2"
+      },
+      "name": "transition_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "depends_on_id": "Q1",
+        "from_chapter": "C1",
+        "question_id": "Q2",
+        "reason": "depends_on",
+        "to_chapter": "C2"
+      },
+      "expected": {
+        "depends_on_id": "Q1",
+        "from_chapter": "C1",
+        "question_id": "Q2",
+        "reason": "depends_on",
+        "to_chapter": "C2"
+      },
+      "name": "problem_edge_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "detail": "",
+        "excerpt": "",
+        "finding_id": "DUP-P-001",
+        "kind": "duplicate_paragraph",
+        "left_chapter": "C1",
+        "left_locator": "",
+        "right_chapter": "C2",
+        "right_locator": "",
+        "similarity": 0.75
+      },
+      "expected": {
+        "detail": "",
+        "excerpt": "",
+        "finding_id": "DUP-P-001",
+        "kind": "duplicate_paragraph",
+        "left_chapter": "C1",
+        "left_locator": "",
+        "right_chapter": "C2",
+        "right_locator": "",
+        "similarity": 0.75
+      },
+      "name": "duplicate_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "NARRATIVE_CHAIN_BREAK",
+        "detail": "",
+        "evidence": "",
+        "severity": "error",
+        "subject": "C1->C2"
+      },
+      "expected": {
+        "code": "NARRATIVE_CHAIN_BREAK",
+        "detail": "",
+        "evidence": "",
+        "severity": "error",
+        "subject": "C1->C2"
+      },
+      "name": "issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_question_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "parse_chapter_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_supplementary_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_synthetic_flag",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "parse_notice_kept",
+      "passed": true
+    },
+    {
+      "actual": "Synthetic Thesis On Integration",
+      "expected": "Synthetic Thesis On Integration",
+      "name": "parse_thesis_title",
+      "passed": true
+    },
+    {
+      "actual": "CoreQuestionError",
+      "expected": "CoreQuestionError",
+      "name": "duplicate_question_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "CoreQuestionError",
+      "expected": "CoreQuestionError",
+      "name": "missing_question_statement_raises",
+      "passed": true
+    },
+    {
+      "actual": "CoreQuestionError",
+      "expected": "CoreQuestionError",
+      "name": "dangling_dependency_raises",
+      "passed": true
+    },
+    {
+      "actual": "ChapterStructureError",
+      "expected": "ChapterStructureError",
+      "name": "duplicate_chapter_id_raises",
+      "passed": true
+    },
+    {
+      "actual": "ChapterStructureError",
+      "expected": "ChapterStructureError",
+      "name": "missing_chapter_title_raises",
+      "passed": true
+    },
+    {
+      "actual": "ChapterStructureError",
+      "expected": "ChapterStructureError",
+      "name": "empty_chapter_body_raises",
+      "passed": true
+    },
+    {
+      "actual": "CoreQuestionError",
+      "expected": "CoreQuestionError",
+      "name": "empty_questions_raises",
+      "passed": true
+    },
+    {
+      "actual": "AcknowledgementError",
+      "expected": "AcknowledgementError",
+      "name": "bad_acknowledgement_type_raises",
+      "passed": true
+    },
+    {
+      "actual": "ThesisSchemaError",
+      "expected": "ThesisSchemaError",
+      "name": "non_object_input_raises",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "bundle_chapter_total",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "bundle_binding_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_transition_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_problem_edge_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_duplicate_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_reference_rate",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_chain_integrity",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_break_total",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_narrative_score",
+      "passed": true
+    },
+    {
+      "actual": "integrated",
+      "expected": "integrated",
+      "name": "bundle_overall_integrated",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "bundle_no_error_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bundle_warning_issue_present",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_unpublished_total",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_unpublished_labelled",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "bundle_ack_completeness",
+      "passed": true
+    },
+    {
+      "actual": "confirmed",
+      "expected": "confirmed",
+      "name": "bundle_human_gate_confirmed",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "bundle_fingerprint_length",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "bundle_relation_counts_shared",
+      "passed": true
+    },
+    {
+      "actual": {
+        "acknowledgement_metrics": {
+          "completeness": 1.0,
+          "element_rows": [
+            {
+              "element": "supervisors",
+              "entries": [
+                "Synthetic Supervisor S"
+              ],
+              "entry_total": 1,
+              "label": "指导教师",
+              "present": true
+            },
+            {
+              "element": "advisors",
+              "entries": [
+                "Synthetic Advisor A"
+              ],
+              "entry_total": 1,
+              "label": "合作导师/顾问",
+              "present": true
+            },
+            {
+              "element": "funding",
+              "entries": [
+                "Synthetic Grant G"
+              ],
+              "entry_total": 1,
+              "label": "经费资助",
+              "present": true
+            },
+            {
+              "element": "data_providers",
+              "entries": [
+                "Synthetic Data Depot D"
+              ],
+              "entry_total": 1,
+              "label": "数据与材料来源",
+              "present": true
+            },
+            {
+              "element": "family",
+              "entries": [
+                "Synthetic Family F"
+              ],
+              "entry_total": 1,
+              "label": "家人",
+              "present": true
+            },
+            {
+              "element": "colleagues",
+              "entries": [
+                "Synthetic Colleague C"
+              ],
+              "entry_total": 1,
+              "label": "同门与协作同学",
+              "present": true
+            }
+          ],
+          "extra_elements": [],
+          "missing_elements": [],
+          "missing_total": 0,
+          "present_elements": [
+            "supervisors",
+            "advisors",
+            "funding",
+            "data_providers",
+            "family",
+            "colleagues"
+          ],
+          "present_total": 6,
+          "required_total": 6
+        },
+        "acknowledgements": {
+          "element_total": 6,
+          "elements": {
+            "advisors": [
+              "Synthetic Advisor A"
+            ],
+            "colleagues": [
+              "Synthetic Colleague C"
+            ],
+            "data_providers": [
+              "Synthetic Data Depot D"
+            ],
+            "family": [
+              "Synthetic Family F"
+            ],
+            "funding": [
+              "Synthetic Grant G"
+            ],
+            "supervisors": [
+              "Synthetic Supervisor S"
+            ]
+          },
+          "statement": "Synthetic acknowledgement statement.",
+          "statement_chars": 36
+        },
+        "candidate": "Synthetic Candidate A",
+        "chain_metrics": {
+          "break_pairs": [],
+          "break_total": 0,
+          "chain_integrity": 1.0,
+          "chapter_total": 3,
+          "keyword_similarity_max": 0.3333,
+          "keyword_similarity_mean": 0.3333,
+          "keyword_similarity_p50": 0.3333,
+          "keyword_similarity_std": 0.0,
+          "linked_transition_total": 2,
+          "problem_edge_pairs": [
+            [
+              "C1",
+              "C2"
+            ],
+            [
+              "C2",
+              "C3"
+            ]
+          ],
+          "problem_edge_total": 2,
+          "relation_counts": {
+            "broken": 0,
+            "inherits_question": 2,
+            "keyword_bridge": 0,
+            "shared_question": 0
+          },
+          "transition_total": 2
+        },
+        "chain_transitions": [
+          {
+            "detail": "章节「Synthetic Chapter One」→「Synthetic Chapter Two」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+            "from_chapter": "C1",
+            "index": 1,
+            "inherited_question_ids": [
+              "Q2"
+            ],
+            "keyword_similarity": 0.3333,
+            "linked": true,
+            "relation": "inherits_question",
+            "relation_label": "承接上一章的核心问题",
+            "shared_question_ids": [],
+            "to_chapter": "C2"
+          },
+          {
+            "detail": "章节「Synthetic Chapter Two」→「Synthetic Chapter Three」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+            "from_chapter": "C2",
+            "index": 2,
+            "inherited_question_ids": [
+              "Q3"
+            ],
+            "keyword_similarity": 0.3333,
+            "linked": true,
+            "relation": "inherits_question",
+            "relation_label": "承接上一章的核心问题",
+            "shared_question_ids": [],
+            "to_chapter": "C3"
+          }
+        ],
+        "chapters": [
+          {
+            "addresses_question_ids": [
+              "Q1"
+            ],
+            "body": "This synthetic chapter addresses core question Q1. It records the sampling plan, the registry conventions, and the frozen protocol reference used by every synthetic cohort.\n\nThe registration discipline is fixed before data collection begins, so later chapters can cite the same identifiers without renegotiation.",
+            "body_chars": 312,
+            "body_sha256": "fac5db6d6c803ebd72b55a86b4feb1c4589cef23ba15fc4f257c717804a313a9",
+            "chapter_id": "C1",
+            "keywords": [
+              "alpha"
+            ],
+            "number": "1",
+            "order": 1,
+            "origin": "manuscript",
+            "publication_status": "published",
+            "publication_status_label": "已发表",
+            "title": "Synthetic Chapter One",
+            "unpublished_note": ""
+          },
+          {
+            "addresses_question_ids": [
+              "Q2"
+            ],
+            "body": "This synthetic chapter addresses core question Q2 and carries the UNPUBLISHED marker for the sweep material that is not released yet.\n\nThe robustness sweep runs across three noise levels and keeps a deviation ledger for each synthetic run, where failed and incomplete runs are filed beside the successful ones.",
+            "body_chars": 310,
+            "body_sha256": "124fb2d4fc987484a94a02e34638de8a3048edb8b41c3e5934d16311ffaa3471",
+            "chapter_id": "C2",
+            "keywords": [
+              "gamma"
+            ],
+            "number": "2",
+            "order": 2,
+            "origin": "manuscript",
+            "publication_status": "unpublished",
+            "publication_status_label": "未发表",
+            "title": "Synthetic Chapter Two",
+            "unpublished_note": "Synthetic note: sweep material withheld."
+          },
+          {
+            "addresses_question_ids": [
+              "Q3"
+            ],
+            "body": "This synthetic chapter addresses core question Q3 and closes the handover plan toward the follow-up study.\n\nBoundary conditions are written out explicitly so that no later reader mistakes a narrow outcome for a general one, and the open questions stay listed until the follow-up work is actually finished.",
+            "body_chars": 305,
+            "body_sha256": "7f69bda44826d4687a51c19af329fb359cf0e93a0786f4497582f4df55bc32b9",
+            "chapter_id": "C3",
+            "keywords": [
+              "delta"
+            ],
+            "number": "3",
+            "order": 3,
+            "origin": "manuscript",
+            "publication_status": "published",
+            "publication_status_label": "已发表",
+            "title": "Synthetic Chapter Three",
+            "unpublished_note": ""
+          }
+        ],
+        "core_questions": [
+          {
+            "depends_on": [],
+            "keywords": [
+              "alpha",
+              "registry"
+            ],
+            "order": 1,
+            "question_id": "Q1",
+            "statement": "Synthetic primary question about the registry",
+            "statement_chars": 45,
+            "statement_sha256": "c1e3be1b6aadea3aae86648697756d4458efe41d2eb20c889bcd9f3789a3ef37"
+          },
+          {
+            "depends_on": [
+              "Q1"
+            ],
+            "keywords": [
+              "gamma",
+              "sweep"
+            ],
+            "order": 2,
+            "question_id": "Q2",
+            "statement": "Synthetic secondary question about the sweep",
+            "statement_chars": 44,
+            "statement_sha256": "cfc9b3b37d7ec660949b8ba069c736dc124602c029aad9901e179dc29f6b47b9"
+          },
+          {
+            "depends_on": [
+              "Q2"
+            ],
+            "keywords": [
+              "delta",
+              "handover"
+            ],
+            "order": 3,
+            "question_id": "Q3",
+            "statement": "Synthetic tertiary question about handover",
+            "statement_chars": 42,
+            "statement_sha256": "2fe7c5db46cfb6097a14ee8ff3646bf07eeb86cf0032ca37e00abacbeec2f7c6"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "duplicate_findings": [],
+        "duplicate_metrics": {
+          "chapter_pair_flagged": 0,
+          "chapter_pair_total": 3,
+          "chapter_similarity_max": 0.2,
+          "chapter_similarity_mean": 0.1864,
+          "chapter_similarity_p50": 0.1803,
+          "chapter_threshold": 0.35,
+          "duplicate_finding_total": 0,
+          "paragraph_hit_total": 0,
+          "paragraph_threshold": 0.6,
+          "shingle_size": 3,
+          "uniqueness": 1.0
+        },
+        "fingerprint": "b892d6fce4a2ac24238bb627dd3631d4099d1570ba444e7440e422a3cff092dc",
+        "generated_at": "2026-11-16T10:00:00+00:00",
+        "human_gate_state": "confirmed",
+        "issues": [
+          {
+            "code": "UPSTREAM_SUPPLEMENT_UNAVAILABLE",
+            "detail": "上游 094 补充实验产物不可用：selftest: upstream intentionally absent；本次未据此推断任何补充实验内容",
+            "evidence": "097_thesis_integration.json",
+            "severity": "warning",
+            "subject": "upstream_094"
+          }
+        ],
+        "mode": "selftest",
+        "narrative_score": 1.0,
+        "overall_state": "integrated",
+        "problem_edges": [
+          {
+            "depends_on_id": "Q1",
+            "from_chapter": "C1",
+            "question_id": "Q2",
+            "reason": "depends_on",
+            "to_chapter": "C2"
+          },
+          {
+            "depends_on_id": "Q2",
+            "from_chapter": "C2",
+            "question_id": "Q3",
+            "reason": "depends_on",
+            "to_chapter": "C3"
+          }
+        ],
+        "reference_bindings": [
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "C1",
+            "chapter_number": "1",
+            "chapter_title": "Synthetic Chapter One",
+            "detail": "章节 C1 在正文中显式回指了核心问题 Q1",
+            "question_found": true,
+            "question_id": "Q1",
+            "question_statement": "Synthetic primary question about the registry"
+          },
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "C2",
+            "chapter_number": "2",
+            "chapter_title": "Synthetic Chapter Two",
+            "detail": "章节 C2 在正文中显式回指了核心问题 Q2",
+            "question_found": true,
+            "question_id": "Q2",
+            "question_statement": "Synthetic secondary question about the sweep"
+          },
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "C3",
+            "chapter_number": "3",
+            "chapter_title": "Synthetic Chapter Three",
+            "detail": "章节 C3 在正文中显式回指了核心问题 Q3",
+            "question_found": true,
+            "question_id": "Q3",
+            "question_statement": "Synthetic tertiary question about handover"
+          },
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "S1",
+            "chapter_number": "S1",
+            "chapter_title": "Synthetic Supplement Section",
+            "detail": "章节 S1 在正文中显式回指了核心问题 Q3",
+            "question_found": true,
+            "question_id": "Q3",
+            "question_statement": "Synthetic tertiary question about handover"
+          }
+        ],
+        "reference_metrics": {
+          "binding_total": 3,
+          "chapter_total": 3,
+          "chapter_with_reference_total": 3,
+          "core_question_total": 3,
+          "covered_question_total": 3,
+          "dangling_binding_total": 0,
+          "marker_binding_total": 3,
+          "reference_rate": 1.0,
+          "resolved_binding_total": 3,
+          "uncovered_question_ids": []
+        },
+        "supplementary_meta": {
+          "declared_closure_total": 1,
+          "notes": [
+            "Synthetic note: one supplementary commitment closed."
+          ],
+          "present": true,
+          "section_total": 1,
+          "source_step": 94
+        },
+        "supplementary_sections": [
+          {
+            "addresses_question_ids": [
+              "Q3"
+            ],
+            "body": "This synthetic supplement addresses core question Q3 and is flagged UNPUBLISHED while the extra measurement batch is still under embargo.\n\nThe extra batch reuses the frozen instrumentation layout, so the archived measurements remain comparable with the earlier sweep outputs.",
+            "body_chars": 275,
+            "body_sha256": "3af2e2a518fcd290f7ccbb22013af2e69a4a8e22ecaa36a47366ac924a5cf2d6",
+            "chapter_id": "S1",
+            "keywords": [
+              "epsilon"
+            ],
+            "number": "S1",
+            "order": 1,
+            "origin": "supplementary",
+            "publication_status": "unpublished",
+            "publication_status_label": "未发表",
+            "title": "Synthetic Supplement Section",
+            "unpublished_note": "Synthetic note: extra batch embargoed."
+          }
+        ],
+        "thesis_title": "Synthetic Thesis On Integration",
+        "unpublished_metrics": {
+          "label_marker_vocabulary": [
+            "未发表",
+            "尚未发表",
+            "未公开发表",
+            "UNPUBLISHED",
+            "not yet published"
+          ],
+          "label_rows": [
+            {
+              "chapter_id": "C2",
+              "has_unpublished_note": true,
+              "label_markers": [
+                "UNPUBLISHED"
+              ],
+              "publication_status": "unpublished",
+              "title": "Synthetic Chapter Two"
+            },
+            {
+              "chapter_id": "S1",
+              "has_unpublished_note": true,
+              "label_markers": [
+                "UNPUBLISHED"
+              ],
+              "publication_status": "unpublished",
+              "title": "Synthetic Supplement Section"
+            }
+          ],
+          "labelled_chapter_total": 2,
+          "unlabelled_chapter_total": 0,
+          "unpublished_chapter_total": 2
+        },
+        "upstream": {
+          "available": false,
+          "closure_total": 0,
+          "path": "",
+          "reason": "selftest: upstream intentionally absent",
+          "step": 94
+        }
+      },
+      "expected": {
+        "acknowledgement_metrics": {
+          "completeness": 1.0,
+          "element_rows": [
+            {
+              "element": "supervisors",
+              "entries": [
+                "Synthetic Supervisor S"
+              ],
+              "entry_total": 1,
+              "label": "指导教师",
+              "present": true
+            },
+            {
+              "element": "advisors",
+              "entries": [
+                "Synthetic Advisor A"
+              ],
+              "entry_total": 1,
+              "label": "合作导师/顾问",
+              "present": true
+            },
+            {
+              "element": "funding",
+              "entries": [
+                "Synthetic Grant G"
+              ],
+              "entry_total": 1,
+              "label": "经费资助",
+              "present": true
+            },
+            {
+              "element": "data_providers",
+              "entries": [
+                "Synthetic Data Depot D"
+              ],
+              "entry_total": 1,
+              "label": "数据与材料来源",
+              "present": true
+            },
+            {
+              "element": "family",
+              "entries": [
+                "Synthetic Family F"
+              ],
+              "entry_total": 1,
+              "label": "家人",
+              "present": true
+            },
+            {
+              "element": "colleagues",
+              "entries": [
+                "Synthetic Colleague C"
+              ],
+              "entry_total": 1,
+              "label": "同门与协作同学",
+              "present": true
+            }
+          ],
+          "extra_elements": [],
+          "missing_elements": [],
+          "missing_total": 0,
+          "present_elements": [
+            "supervisors",
+            "advisors",
+            "funding",
+            "data_providers",
+            "family",
+            "colleagues"
+          ],
+          "present_total": 6,
+          "required_total": 6
+        },
+        "acknowledgements": {
+          "element_total": 6,
+          "elements": {
+            "advisors": [
+              "Synthetic Advisor A"
+            ],
+            "colleagues": [
+              "Synthetic Colleague C"
+            ],
+            "data_providers": [
+              "Synthetic Data Depot D"
+            ],
+            "family": [
+              "Synthetic Family F"
+            ],
+            "funding": [
+              "Synthetic Grant G"
+            ],
+            "supervisors": [
+              "Synthetic Supervisor S"
+            ]
+          },
+          "statement": "Synthetic acknowledgement statement.",
+          "statement_chars": 36
+        },
+        "candidate": "Synthetic Candidate A",
+        "chain_metrics": {
+          "break_pairs": [],
+          "break_total": 0,
+          "chain_integrity": 1.0,
+          "chapter_total": 3,
+          "keyword_similarity_max": 0.3333,
+          "keyword_similarity_mean": 0.3333,
+          "keyword_similarity_p50": 0.3333,
+          "keyword_similarity_std": 0.0,
+          "linked_transition_total": 2,
+          "problem_edge_pairs": [
+            [
+              "C1",
+              "C2"
+            ],
+            [
+              "C2",
+              "C3"
+            ]
+          ],
+          "problem_edge_total": 2,
+          "relation_counts": {
+            "broken": 0,
+            "inherits_question": 2,
+            "keyword_bridge": 0,
+            "shared_question": 0
+          },
+          "transition_total": 2
+        },
+        "chain_transitions": [
+          {
+            "detail": "章节「Synthetic Chapter One」→「Synthetic Chapter Two」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+            "from_chapter": "C1",
+            "index": 1,
+            "inherited_question_ids": [
+              "Q2"
+            ],
+            "keyword_similarity": 0.3333,
+            "linked": true,
+            "relation": "inherits_question",
+            "relation_label": "承接上一章的核心问题",
+            "shared_question_ids": [],
+            "to_chapter": "C2"
+          },
+          {
+            "detail": "章节「Synthetic Chapter Two」→「Synthetic Chapter Three」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+            "from_chapter": "C2",
+            "index": 2,
+            "inherited_question_ids": [
+              "Q3"
+            ],
+            "keyword_similarity": 0.3333,
+            "linked": true,
+            "relation": "inherits_question",
+            "relation_label": "承接上一章的核心问题",
+            "shared_question_ids": [],
+            "to_chapter": "C3"
+          }
+        ],
+        "chapters": [
+          {
+            "addresses_question_ids": [
+              "Q1"
+            ],
+            "body": "This synthetic chapter addresses core question Q1. It records the sampling plan, the registry conventions, and the frozen protocol reference used by every synthetic cohort.\n\nThe registration discipline is fixed before data collection begins, so later chapters can cite the same identifiers without renegotiation.",
+            "body_chars": 312,
+            "body_sha256": "fac5db6d6c803ebd72b55a86b4feb1c4589cef23ba15fc4f257c717804a313a9",
+            "chapter_id": "C1",
+            "keywords": [
+              "alpha"
+            ],
+            "number": "1",
+            "order": 1,
+            "origin": "manuscript",
+            "publication_status": "published",
+            "publication_status_label": "已发表",
+            "title": "Synthetic Chapter One",
+            "unpublished_note": ""
+          },
+          {
+            "addresses_question_ids": [
+              "Q2"
+            ],
+            "body": "This synthetic chapter addresses core question Q2 and carries the UNPUBLISHED marker for the sweep material that is not released yet.\n\nThe robustness sweep runs across three noise levels and keeps a deviation ledger for each synthetic run, where failed and incomplete runs are filed beside the successful ones.",
+            "body_chars": 310,
+            "body_sha256": "124fb2d4fc987484a94a02e34638de8a3048edb8b41c3e5934d16311ffaa3471",
+            "chapter_id": "C2",
+            "keywords": [
+              "gamma"
+            ],
+            "number": "2",
+            "order": 2,
+            "origin": "manuscript",
+            "publication_status": "unpublished",
+            "publication_status_label": "未发表",
+            "title": "Synthetic Chapter Two",
+            "unpublished_note": "Synthetic note: sweep material withheld."
+          },
+          {
+            "addresses_question_ids": [
+              "Q3"
+            ],
+            "body": "This synthetic chapter addresses core question Q3 and closes the handover plan toward the follow-up study.\n\nBoundary conditions are written out explicitly so that no later reader mistakes a narrow outcome for a general one, and the open questions stay listed until the follow-up work is actually finished.",
+            "body_chars": 305,
+            "body_sha256": "7f69bda44826d4687a51c19af329fb359cf0e93a0786f4497582f4df55bc32b9",
+            "chapter_id": "C3",
+            "keywords": [
+              "delta"
+            ],
+            "number": "3",
+            "order": 3,
+            "origin": "manuscript",
+            "publication_status": "published",
+            "publication_status_label": "已发表",
+            "title": "Synthetic Chapter Three",
+            "unpublished_note": ""
+          }
+        ],
+        "core_questions": [
+          {
+            "depends_on": [],
+            "keywords": [
+              "alpha",
+              "registry"
+            ],
+            "order": 1,
+            "question_id": "Q1",
+            "statement": "Synthetic primary question about the registry",
+            "statement_chars": 45,
+            "statement_sha256": "c1e3be1b6aadea3aae86648697756d4458efe41d2eb20c889bcd9f3789a3ef37"
+          },
+          {
+            "depends_on": [
+              "Q1"
+            ],
+            "keywords": [
+              "gamma",
+              "sweep"
+            ],
+            "order": 2,
+            "question_id": "Q2",
+            "statement": "Synthetic secondary question about the sweep",
+            "statement_chars": 44,
+            "statement_sha256": "cfc9b3b37d7ec660949b8ba069c736dc124602c029aad9901e179dc29f6b47b9"
+          },
+          {
+            "depends_on": [
+              "Q2"
+            ],
+            "keywords": [
+              "delta",
+              "handover"
+            ],
+            "order": 3,
+            "question_id": "Q3",
+            "statement": "Synthetic tertiary question about handover",
+            "statement_chars": 42,
+            "statement_sha256": "2fe7c5db46cfb6097a14ee8ff3646bf07eeb86cf0032ca37e00abacbeec2f7c6"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "duplicate_findings": [],
+        "duplicate_metrics": {
+          "chapter_pair_flagged": 0,
+          "chapter_pair_total": 3,
+          "chapter_similarity_max": 0.2,
+          "chapter_similarity_mean": 0.1864,
+          "chapter_similarity_p50": 0.1803,
+          "chapter_threshold": 0.35,
+          "duplicate_finding_total": 0,
+          "paragraph_hit_total": 0,
+          "paragraph_threshold": 0.6,
+          "shingle_size": 3,
+          "uniqueness": 1.0
+        },
+        "fingerprint": "b892d6fce4a2ac24238bb627dd3631d4099d1570ba444e7440e422a3cff092dc",
+        "generated_at": "2026-11-16T10:00:00+00:00",
+        "human_gate_state": "confirmed",
+        "issues": [
+          {
+            "code": "UPSTREAM_SUPPLEMENT_UNAVAILABLE",
+            "detail": "上游 094 补充实验产物不可用：selftest: upstream intentionally absent；本次未据此推断任何补充实验内容",
+            "evidence": "097_thesis_integration.json",
+            "severity": "warning",
+            "subject": "upstream_094"
+          }
+        ],
+        "mode": "selftest",
+        "narrative_score": 1.0,
+        "overall_state": "integrated",
+        "problem_edges": [
+          {
+            "depends_on_id": "Q1",
+            "from_chapter": "C1",
+            "question_id": "Q2",
+            "reason": "depends_on",
+            "to_chapter": "C2"
+          },
+          {
+            "depends_on_id": "Q2",
+            "from_chapter": "C2",
+            "question_id": "Q3",
+            "reason": "depends_on",
+            "to_chapter": "C3"
+          }
+        ],
+        "reference_bindings": [
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "C1",
+            "chapter_number": "1",
+            "chapter_title": "Synthetic Chapter One",
+            "detail": "章节 C1 在正文中显式回指了核心问题 Q1",
+            "question_found": true,
+            "question_id": "Q1",
+            "question_statement": "Synthetic primary question about the registry"
+          },
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "C2",
+            "chapter_number": "2",
+            "chapter_title": "Synthetic Chapter Two",
+            "detail": "章节 C2 在正文中显式回指了核心问题 Q2",
+            "question_found": true,
+            "question_id": "Q2",
+            "question_statement": "Synthetic secondary question about the sweep"
+          },
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "C3",
+            "chapter_number": "3",
+            "chapter_title": "Synthetic Chapter Three",
+            "detail": "章节 C3 在正文中显式回指了核心问题 Q3",
+            "question_found": true,
+            "question_id": "Q3",
+            "question_statement": "Synthetic tertiary question about handover"
+          },
+          {
+            "chapter_has_marker": true,
+            "chapter_id": "S1",
+            "chapter_number": "S1",
+            "chapter_title": "Synthetic Supplement Section",
+            "detail": "章节 S1 在正文中显式回指了核心问题 Q3",
+            "question_found": true,
+            "question_id": "Q3",
+            "question_statement": "Synthetic tertiary question about handover"
+          }
+        ],
+        "reference_metrics": {
+          "binding_total": 3,
+          "chapter_total": 3,
+          "chapter_with_reference_total": 3,
+          "core_question_total": 3,
+          "covered_question_total": 3,
+          "dangling_binding_total": 0,
+          "marker_binding_total": 3,
+          "reference_rate": 1.0,
+          "resolved_binding_total": 3,
+          "uncovered_question_ids": []
+        },
+        "supplementary_meta": {
+          "declared_closure_total": 1,
+          "notes": [
+            "Synthetic note: one supplementary commitment closed."
+          ],
+          "present": true,
+          "section_total": 1,
+          "source_step": 94
+        },
+        "supplementary_sections": [
+          {
+            "addresses_question_ids": [
+              "Q3"
+            ],
+            "body": "This synthetic supplement addresses core question Q3 and is flagged UNPUBLISHED while the extra measurement batch is still under embargo.\n\nThe extra batch reuses the frozen instrumentation layout, so the archived measurements remain comparable with the earlier sweep outputs.",
+            "body_chars": 275,
+            "body_sha256": "3af2e2a518fcd290f7ccbb22013af2e69a4a8e22ecaa36a47366ac924a5cf2d6",
+            "chapter_id": "S1",
+            "keywords": [
+              "epsilon"
+            ],
+            "number": "S1",
+            "order": 1,
+            "origin": "supplementary",
+            "publication_status": "unpublished",
+            "publication_status_label": "未发表",
+            "title": "Synthetic Supplement Section",
+            "unpublished_note": "Synthetic note: extra batch embargoed."
+          }
+        ],
+        "thesis_title": "Synthetic Thesis On Integration",
+        "unpublished_metrics": {
+          "label_marker_vocabulary": [
+            "未发表",
+            "尚未发表",
+            "未公开发表",
+            "UNPUBLISHED",
+            "not yet published"
+          ],
+          "label_rows": [
+            {
+              "chapter_id": "C2",
+              "has_unpublished_note": true,
+              "label_markers": [
+                "UNPUBLISHED"
+              ],
+              "publication_status": "unpublished",
+              "title": "Synthetic Chapter Two"
+            },
+            {
+              "chapter_id": "S1",
+              "has_unpublished_note": true,
+              "label_markers": [
+                "UNPUBLISHED"
+              ],
+              "publication_status": "unpublished",
+              "title": "Synthetic Supplement Section"
+            }
+          ],
+          "labelled_chapter_total": 2,
+          "unlabelled_chapter_total": 0,
+          "unpublished_chapter_total": 2
+        },
+        "upstream": {
+          "available": false,
+          "closure_total": 0,
+          "path": "",
+          "reason": "selftest: upstream intentionally absent",
+          "step": 94
+        }
+      },
+      "name": "bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_missing_reference_detected",
+      "passed": true
+    },
+    {
+      "actual": 0.6667,
+      "expected": 0.6667,
+      "name": "branch_missing_reference_rate",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_missing_reference_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unknown_reference_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_uncovered_question_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_chain_break_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_chain_break_code",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_chain_break_state",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "branch_chain_integrity_dropped",
+      "passed": true
+    },
+    {
+      "actual": [
+        "C1->C2"
+      ],
+      "expected": [
+        "C1->C2"
+      ],
+      "name": "branch_chain_break_pair",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_duplicate_chapter_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_duplicate_paragraph_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_duplicate_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_duplicate_uniqueness_below_one",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_duplicate_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_unpublished_unlabelled_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_unpublished_code",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_unpublished_state",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_unpublished_note_only_still_fails",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "branch_ack_missing_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "funding"
+      ],
+      "expected": [
+        "funding"
+      ],
+      "name": "branch_ack_missing_element",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_ack_code",
+      "passed": true
+    },
+    {
+      "actual": "needs_rework",
+      "expected": "needs_rework",
+      "name": "branch_ack_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_number_gap_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_number_gap_is_warning",
+      "passed": true
+    },
+    {
+      "actual": "integrated",
+      "expected": "integrated",
+      "name": "branch_number_gap_not_blocking",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "branch_no_supplement_sections",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_no_supplement_meta_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_supplement_without_reference_code",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "upstream_available_no_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_count_mismatch_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "upstream_unavailable_code",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_header_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_eof_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_xref",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_catalog",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_pages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_page_object",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_font",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_stream",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_text_operator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_narrative_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_has_unpublished_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ascii_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_validation_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_object_offsets_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_startxref_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_size_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_length_consistent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_matches_streams",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_positive",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 118,
+        "10": 1225,
+        "11": 4366,
+        "12": 6891,
+        "13": 9739,
+        "2": 167,
+        "3": 242,
+        "4": 339,
+        "5": 441,
+        "6": 677,
+        "7": 814,
+        "8": 951,
+        "9": 1088
+      },
+      "expected": {
+        "1": 118,
+        "10": 1225,
+        "11": 4366,
+        "12": 6891,
+        "13": 9739,
+        "2": 167,
+        "3": 242,
+        "4": 339,
+        "5": 441,
+        "6": 677,
+        "7": 814,
+        "8": 951,
+        "9": 1088
+      },
+      "name": "pdf_offsets_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_offsets_point_at_objects",
+      "passed": true
+    },
+    {
+      "actual": 10218,
+      "expected": 10218,
+      "name": "pdf_xref_offset_equals_startxref",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "pdf_object_count_formula",
+      "passed": true
+    },
+    {
+      "actual": 14,
+      "expected": 14,
+      "name": "pdf_size_formula",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "pdf_layout_page_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_extractable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_carries_title",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_startxref",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_validation_detects_bad_offset",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_wrap_rejects_small_width",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_paginate_rejects_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_build_rejects_empty_lines",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)c\\\\d",
+      "expected": "a\\(b\\)c\\\\d",
+      "name": "pdf_escape_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "[U+4E2D]",
+      "expected": "[U+4E2D]",
+      "name": "ascii_transliterate_cjk",
+      "passed": true
+    },
+    {
+      "actual": "学位论文整合稿",
+      "expected": "学位论文整合稿",
+      "name": "ascii_restore_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "D:20261116100000Z",
+      "expected": "D:20261116100000Z",
+      "name": "pdf_date_string_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "split_oversized_keeps_marker_intact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_narrative_tag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_unpublished_prefix",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_scope_statement",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_no_unresolved_marker",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_chapter_titles",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "reference_rows_count",
+      "passed": true
+    },
+    {
+      "actual": "C1",
+      "expected": "C1",
+      "name": "reference_rows_first_chapter",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "reference_rows_found_flag",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "duplicate_rows_empty",
+      "passed": true
+    },
+    {
+      "actual": "integrated",
+      "expected": "integrated",
+      "name": "json_payload_state",
+      "passed": true
+    },
+    {
+      "actual": 97,
+      "expected": 97,
+      "name": "json_payload_has_spec",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_block_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "json_payload_disclaimers",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "chain_json_node_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "chain_json_adjacency_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "chain_json_problem_edge_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_json_has_metrics",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "selftest_payload_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_lines_contain_key_facts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_lines_carry_sections",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 170,
+  "slug": "thesis_integration",
+  "step": 97,
+  "total": 170
+}

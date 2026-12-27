@@ -1,0 +1,245 @@
+{
+  "acceptance_criteria": "端到端跑通；每步有日志；失败有记录（不静默）",
+  "artifacts": [
+    "034_pilot_logs/034_run_log.jsonl",
+    "034_pilot_logs/034_stage_records.csv",
+    "034_pilot_logs/034_pipeline_dag.json",
+    "034_pilot_logs/034_stage_report.md",
+    "034_pilot_logs/034_failures.json",
+    "034_pilot_logs/034_hash_chain.json",
+    "034_pilot_logs/034_run_summary.json",
+    "034_pilot_logs/034_resume_state.json",
+    "034_pilot_logs/_index.json",
+    "034_self_test.json",
+    "034_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "目录型产物 034_pilot_logs 存在",
+      "evidence": "034_pilot_logs/_index.json",
+      "name": "artifact_dir_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录内真实文件 9 个并含 _index.json",
+      "evidence": "034_pilot_logs/_index.json",
+      "name": "artifact_dir_has_min_files_and_index",
+      "passed": true
+    },
+    {
+      "detail": "_index.json 列出 8 个文件且 SHA-256 逐一复算一致",
+      "evidence": "034_pilot_logs/_index.json",
+      "name": "index_sha256_matches_every_file",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 行数 6 应等于日志条数 6",
+      "evidence": "034_pilot_logs/034_run_log.jsonl",
+      "name": "run_log_line_count_matches_stages",
+      "passed": true
+    },
+    {
+      "detail": "每个阶段恰有一条日志且无重复阶段",
+      "evidence": "034_pilot_logs/034_run_log.jsonl",
+      "name": "every_stage_has_exactly_one_log",
+      "passed": true
+    },
+    {
+      "detail": "守恒：执行 6 = 成功 5 + 失败 1",
+      "evidence": "034_pilot_logs/034_run_summary.json",
+      "name": "log_conservation_balanced",
+      "passed": true
+    },
+    {
+      "detail": "SHA-256 哈希链逐条复算：intact",
+      "evidence": "034_pilot_logs/034_hash_chain.json",
+      "name": "hash_chain_intact",
+      "passed": true
+    },
+    {
+      "detail": "首条 prev_hash 等于起点，后续 prev_hash 等于上一条 record_hash",
+      "evidence": "034_pilot_logs/034_hash_chain.json",
+      "name": "chain_links_connected",
+      "passed": true
+    },
+    {
+      "detail": "失败日志 1 条与失败明细 1 条、汇总一致",
+      "evidence": "034_pilot_logs/034_failures.json",
+      "name": "failures_explicitly_recorded",
+      "passed": true
+    },
+    {
+      "detail": "每条失败明细含异常类型、阶段、原因与完整上下文",
+      "evidence": "034_pilot_logs/034_failures.json",
+      "name": "failure_entries_have_type_stage_reason_context",
+      "passed": true
+    },
+    {
+      "detail": "全部日志状态合法，失败条目含类型与原因（无静默）",
+      "evidence": "034_pilot_logs/034_run_log.jsonl",
+      "name": "no_silent_failure",
+      "passed": true
+    },
+    {
+      "detail": "阶段依赖 DAG 拓扑序经复算合法且含依赖边",
+      "evidence": "034_pilot_logs/034_pipeline_dag.json",
+      "name": "dag_topologically_valid",
+      "passed": true
+    },
+    {
+      "detail": "六阶段全部执行 6/6，端到端跑通",
+      "evidence": "034_pilot_logs/034_run_summary.json",
+      "name": "end_to_end_all_stages_executed",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 6 应等于日志条数 6",
+      "evidence": "034_pilot_logs/034_stage_records.csv",
+      "name": "csv_row_count_matches_logs",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告逐条列出全部阶段",
+      "evidence": "034_pilot_logs/034_stage_report.md",
+      "name": "markdown_contains_all_stages",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "034_pilot_logs/034_stage_report.md",
+      "name": "markdown_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准便于人工复核",
+      "evidence": "034_pilot_logs/034_stage_report.md",
+      "name": "markdown_restates_acceptance",
+      "passed": true
+    },
+    {
+      "detail": "断点状态链头与续跑点与本次执行真实复算一致",
+      "evidence": "034_pilot_logs/034_resume_state.json",
+      "name": "resume_state_consistent",
+      "passed": true
+    },
+    {
+      "detail": "全部输入输出/链哈希为 64 位 SHA-256 十六进制",
+      "evidence": "034_pilot_logs/034_run_log.jsonl",
+      "name": "all_hashes_are_sha256_hex",
+      "passed": true
+    },
+    {
+      "detail": "逐条日志 JSON 往返一致",
+      "evidence": "034_pilot_logs/034_run_log.jsonl",
+      "name": "log_entries_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 116/116 通过",
+      "evidence": "034_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 034_pilot_logs 存在",
+      "evidence": "034_pilot_experiment/outputs/034_pilot_logs",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 9",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 21 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_029', 'UPSTREAM_STEP_033']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:29+00:00",
+  "metrics": {
+    "chain_intact": true,
+    "conservation_balanced": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "034_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/034_input.json",
+        "rows": 1,
+        "sha256": "27c3875f9b385c9c2046adb4d81c742831bcb8d9fb666a4bb2fe4873418484cc"
+      },
+      {
+        "name": "upstream_033",
+        "origin": "UPSTREAM_STEP_033",
+        "path": "033_annotation_protocol_v2/outputs/033_annotation_v2.md",
+        "rows": 1,
+        "sha256": "f9d5514e699fe42bb11d1ea6465300eab1dde729aefb42867f847fe567186edc"
+      },
+      {
+        "name": "upstream_029",
+        "origin": "UPSTREAM_STEP_029",
+        "path": "029_data_source_design/outputs/029_data_plan.md",
+        "rows": 1,
+        "sha256": "12daf94299a1312652a928424ad3084c52d24c682400131f8dd064fbbf3a9ff4"
+      }
+    ],
+    "end_to_end_reached": true,
+    "executed_stages": 6,
+    "failed_logs": 1,
+    "failure_count": 1,
+    "mode": "real",
+    "resumed_from_breakpoint": false,
+    "self_test_passed": 116,
+    "self_test_total": 116,
+    "success_logs": 5,
+    "total_stages": 6,
+    "upstream_sources": {
+      "29": {
+        "available": true,
+        "files": 1,
+        "names": [
+          "029_data_plan.md"
+        ]
+      },
+      "33": {
+        "available": true,
+        "files": 1,
+        "names": [
+          "033_annotation_v2.md"
+        ]
+      }
+    }
+  },
+  "mode": "real",
+  "note": "六阶段真实执行并逐阶段留日志；异常显式捕获登记、不静默跳过；确定性时钟保证可复现，wall_ms 为真实测量值",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "pilot_experiment",
+  "started_at": "2026-12-27T04:37:29+00:00",
+  "step": 34
+}

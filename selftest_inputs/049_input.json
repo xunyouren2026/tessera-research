@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "评估集标注自检材料",
+  "reference_time": "2026-01-10T00:00:00Z",
+  "manual": {
+    "manual_id": "EVAL-ANNOTATION-MANUAL-2026",
+    "version": "1.2.0",
+    "effective_from": "2026-01-01T00:00:00Z",
+    "label_enum": ["entailment", "contradiction", "neutral", "abstain"],
+    "rules": [
+      {"rule_id": "R01", "description": "假设与文本证据方向一致且被直接支持时取蕴含", "expected_label": "entailment", "scope": "direct_support"},
+      {"rule_id": "R02", "description": "文本复述了假设的关键要素且无否定词时取蕴含", "expected_label": "entailment", "scope": "paraphrase_support"},
+      {"rule_id": "R03", "description": "文本明确否定假设或与假设互斥时取矛盾", "expected_label": "contradiction", "scope": "explicit_negation"},
+      {"rule_id": "R04", "description": "文本与假设相关但不足以判断真伪时取中立", "expected_label": "neutral", "scope": "insufficient_evidence"},
+      {"rule_id": "R05", "description": "样本缺字段或不可判读时取弃标", "expected_label": "abstain", "scope": "unreadable"},
+      {"rule_id": "R06", "description": "数值或时间与假设直接冲突时取矛盾", "expected_label": "contradiction", "scope": "numeric_conflict"}
+    ]
+  },
+  "annotators": [
+    {"annotator_id": "ANN-01", "display_name": "标注员甲", "role": "primary", "trained_manual_version": "1.2.0", "active": true, "independence_group": "G1"},
+    {"annotator_id": "ANN-02", "display_name": "标注员乙", "role": "primary", "trained_manual_version": "1.2.0", "active": true, "independence_group": "G2"}
+  ],
+  "samples": [
+    {"sample_id": "S001", "content": "样本零一：证据与假设方向一致", "source_ref": "048_eval_raw/item_0001"},
+    {"sample_id": "S002", "content": "样本零二：证据复述关键要素", "source_ref": "048_eval_raw/item_0002"},
+    {"sample_id": "S003", "content": "样本零三：证据明确否定假设", "source_ref": "048_eval_raw/item_0003"},
+    {"sample_id": "S004", "content": "样本零四：数值与假设冲突", "source_ref": "048_eval_raw/item_0004"},
+    {"sample_id": "S005", "content": "样本零五：证据不足", "source_ref": "048_eval_raw/item_0005"},
+    {"sample_id": "S006", "content": "样本零六：字段缺失不可判读", "source_ref": "048_eval_raw/item_0006"},
+    {"sample_id": "S007", "content": "样本零七：存在回避约束的直接支持", "source_ref": "048_eval_raw/item_0007", "exclude_annotators": ["ANN-02"]},
+    {"sample_id": "S008", "content": "样本零八：证据部分相关", "source_ref": "048_eval_raw/item_0008"},
+    {"sample_id": "S009", "content": "样本零九：置信偏低的边界材料", "source_ref": "048_eval_raw/item_0009"},
+    {"sample_id": "S010", "content": "样本一零：可援引两条同向规则", "source_ref": "048_eval_raw/item_0010"},
+    {"sample_id": "S011", "content": "样本一一：两条规则预期不一致", "source_ref": "048_eval_raw/item_0011"},
+    {"sample_id": "S012", "content": "样本一二：标注者主动标记需裁决", "source_ref": "048_eval_raw/item_0012"}
+  ],
+  "annotations": [
+    {"annotation_id": "AN-0001", "sample_id": "S001", "label": "entailment", "annotator_id": "ANN-01", "manual_version": "1.2.0", "timestamp": "2026-01-05T09:00:00Z", "sequence": 1, "rule_refs": ["R01"], "evidence_ref": "S001::span:1-12", "confidence": 0.95, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0002", "sample_id": "S002", "label": "entailment", "annotator_id": "ANN-02", "manual_version": "1.2.0", "timestamp": "2026-01-05T09:10:00Z", "sequence": 2, "rule_refs": ["R02"], "evidence_ref": "S002::span:2-9", "confidence": 0.90, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0003", "sample_id": "S003", "label": "contradiction", "annotator_id": "ANN-01", "manual_version": "1.2.0", "timestamp": "2026-01-05T09:20:00Z", "sequence": 3, "rule_refs": ["R03"], "evidence_ref": "S003::span:1-15", "confidence": 0.93, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0004", "sample_id": "S004", "label": "contradiction", "annotator_id": "ANN-02", "manual_version": "1.2.0", "timestamp": "2026-01-05T09:30:00Z", "sequence": 4, "rule_refs": ["R06"], "evidence_ref": "S004::span:3-11", "confidence": 0.88, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0005", "sample_id": "S005", "label": "neutral", "annotator_id": "ANN-01", "manual_version": "1.2.0", "timestamp": "2026-01-05T09:40:00Z", "sequence": 5, "rule_refs": ["R04"], "evidence_ref": "S005::span:1-8", "confidence": 0.86, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0006", "sample_id": "S006", "label": "abstain", "annotator_id": "ANN-02", "manual_version": "1.2.0", "timestamp": "2026-01-05T09:50:00Z", "sequence": 6, "rule_refs": ["R05"], "evidence_ref": "S006::span:absent", "confidence": 0.91, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0007", "sample_id": "S007", "label": "entailment", "annotator_id": "ANN-01", "manual_version": "1.2.0", "timestamp": "2026-01-05T10:00:00Z", "sequence": 7, "rule_refs": ["R01"], "evidence_ref": "S007::span:1-10", "confidence": 0.89, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0008", "sample_id": "S008", "label": "neutral", "annotator_id": "ANN-02", "manual_version": "1.2.0", "timestamp": "2026-01-05T10:10:00Z", "sequence": 8, "rule_refs": ["R04"], "evidence_ref": "S008::span:2-7", "confidence": 0.84, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0009", "sample_id": "S009", "label": "neutral", "annotator_id": "ANN-01", "manual_version": "1.2.0", "timestamp": "2026-01-05T10:20:00Z", "sequence": 9, "rule_refs": ["R04"], "evidence_ref": "S009::span:1-6", "confidence": 0.40, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0010", "sample_id": "S010", "label": "entailment", "annotator_id": "ANN-02", "manual_version": "1.2.0", "timestamp": "2026-01-05T10:30:00Z", "sequence": 10, "rule_refs": ["R01", "R02"], "evidence_ref": "S010::span:1-14", "confidence": 0.90, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0011", "sample_id": "S011", "label": "entailment", "annotator_id": "ANN-01", "manual_version": "1.2.0", "timestamp": "2026-01-05T10:40:00Z", "sequence": 11, "rule_refs": ["R01", "R03"], "evidence_ref": "S011::span:1-16", "confidence": 0.87, "status": "submitted", "ambiguity_flag": false},
+    {"annotation_id": "AN-0012", "sample_id": "S012", "label": "contradiction", "annotator_id": "ANN-02", "manual_version": "1.2.0", "timestamp": "2026-01-05T10:50:00Z", "sequence": 12, "rule_refs": ["R04"], "evidence_ref": "S012::span:1-9", "confidence": 0.92, "status": "flagged", "ambiguity_flag": true}
+  ],
+  "config_override": {}
+}

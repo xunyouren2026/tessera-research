@@ -1,0 +1,1593 @@
+{
+  "cases": [
+    {
+      "actual": "discussion_chapter",
+      "expected": "discussion_chapter",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "076_discussion.md",
+      "expected": "076_discussion.md",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": 76,
+      "expected": 76,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "three_relation_kinds",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "four_directions",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "five_verdict_values",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "four_required_sections",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_key_order",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_known_abc",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_text_collapses_space",
+      "passed": true
+    },
+    {
+      "actual": "f01x",
+      "expected": "f01x",
+      "name": "normalize_token_strips_separators",
+      "passed": true
+    },
+    {
+      "actual": 0.333333,
+      "expected": 0.333333,
+      "name": "jaccard_known_value",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_empty",
+      "passed": true
+    },
+    {
+      "actual": 0.125,
+      "expected": 0.125,
+      "name": "parse_number_percent",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "parse_number_invalid",
+      "passed": true
+    },
+    {
+      "actual": [
+        "可能"
+      ],
+      "expected": [
+        "可能"
+      ],
+      "name": "hedge_marker_found",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "hedge_marker_none",
+      "passed": true
+    },
+    {
+      "actual": [
+        "必然"
+      ],
+      "expected": [
+        "必然"
+      ],
+      "name": "assertive_marker_found",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "speculation_prefix_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "speculation_prefix_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_hash_is_sha256",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "dsu_component_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "name": "dsu_component_sizes",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dsu_union_idempotent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dsu_after_merge",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dsu_merged_component_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "expected_direction": "increase",
+        "hypothesis_id": "SH1",
+        "note": "",
+        "source_step": 70,
+        "statement": "自测合成假设一"
+      },
+      "expected": {
+        "expected_direction": "increase",
+        "hypothesis_id": "SH1",
+        "note": "",
+        "source_step": 70,
+        "statement": "自测合成假设一"
+      },
+      "name": "hypothesis_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "自测合成证据一",
+        "evidence_id": "SE1",
+        "kind": "statistic",
+        "locator": "t1/r1",
+        "source_step": 70
+      },
+      "expected": {
+        "description": "自测合成证据一",
+        "evidence_id": "SE1",
+        "kind": "statistic",
+        "locator": "t1/r1",
+        "source_step": 70
+      },
+      "name": "evidence_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "ci_high": 0.09,
+        "ci_low": 0.01,
+        "direction": "supports",
+        "estimate": 0.05,
+        "evidence_ids": [
+          "SE1"
+        ],
+        "finding_id": "SF1",
+        "hypothesis_id": "SH1",
+        "note": "",
+        "observed_direction": "increase",
+        "quantity": "sq1",
+        "source_step": 70,
+        "strength": "strong"
+      },
+      "expected": {
+        "ci_high": 0.09,
+        "ci_low": 0.01,
+        "direction": "supports",
+        "estimate": 0.05,
+        "evidence_ids": [
+          "SE1"
+        ],
+        "finding_id": "SF1",
+        "hypothesis_id": "SH1",
+        "note": "",
+        "observed_direction": "increase",
+        "quantity": "sq1",
+        "source_step": 70,
+        "strength": "strong"
+      },
+      "name": "finding_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "citation_keys": [
+          "SD1"
+        ],
+        "finding_id": "SF1",
+        "relation": "consistent",
+        "relation_id": "SR1",
+        "scope_note": "自测范围一",
+        "statement": "自测合成关系一"
+      },
+      "expected": {
+        "citation_keys": [
+          "SD1"
+        ],
+        "finding_id": "SF1",
+        "relation": "consistent",
+        "relation_id": "SR1",
+        "scope_note": "自测范围一",
+        "statement": "自测合成关系一"
+      },
+      "name": "relation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "alternative_explanations": [
+          "自测备择一"
+        ],
+        "basis": "自测合成依据",
+        "finding_id": "SF1",
+        "is_speculative": true,
+        "mechanism_id": "SM1",
+        "mechanism_text": "【推测】可能的自测合成机制说明。",
+        "testable_prediction": "自测合成预测"
+      },
+      "expected": {
+        "alternative_explanations": [
+          "自测备择一"
+        ],
+        "basis": "自测合成依据",
+        "finding_id": "SF1",
+        "is_speculative": true,
+        "mechanism_id": "SM1",
+        "mechanism_text": "【推测】可能的自测合成机制说明。",
+        "testable_prediction": "自测合成预测"
+      },
+      "name": "mechanism_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "contradict_weight": 0,
+        "hypothesis_id": "SH1",
+        "inconclusive_finding_ids": [],
+        "mixed_finding_ids": [],
+        "mixed_weight": 0,
+        "opposing_finding_ids": [],
+        "reasoning": "支持权重 3、反向权重 0、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1",
+        "support_weight": 3,
+        "supporting_finding_ids": [
+          "SF1"
+        ],
+        "verdict": "supported",
+        "verdict_label": "支持"
+      },
+      "expected": {
+        "contradict_weight": 0,
+        "hypothesis_id": "SH1",
+        "inconclusive_finding_ids": [],
+        "mixed_finding_ids": [],
+        "mixed_weight": 0,
+        "opposing_finding_ids": [],
+        "reasoning": "支持权重 3、反向权重 0、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1",
+        "support_weight": 3,
+        "supporting_finding_ids": [
+          "SF1"
+        ],
+        "verdict": "supported",
+        "verdict_label": "支持"
+      },
+      "name": "verdict_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "component_count": 3,
+        "component_sizes": [
+          5,
+          4,
+          1
+        ],
+        "edge_count": 7,
+        "edges": [
+          {
+            "edge_type": "finding_cites_evidence",
+            "source": "finding:SF1",
+            "target": "evidence:SE1"
+          },
+          {
+            "edge_type": "finding_backref_hypothesis",
+            "source": "finding:SF1",
+            "target": "hypothesis:SH1"
+          },
+          {
+            "edge_type": "finding_cites_evidence",
+            "source": "finding:SF2",
+            "target": "evidence:SE2"
+          },
+          {
+            "edge_type": "finding_backref_hypothesis",
+            "source": "finding:SF2",
+            "target": "hypothesis:SH2"
+          },
+          {
+            "edge_type": "mechanism_explains_finding",
+            "source": "mechanism:SM1",
+            "target": "finding:SF1"
+          },
+          {
+            "edge_type": "relation_attached_to_finding",
+            "source": "relation:SR1",
+            "target": "finding:SF1"
+          },
+          {
+            "edge_type": "relation_attached_to_finding",
+            "source": "relation:SR2",
+            "target": "finding:SF2"
+          }
+        ],
+        "isolated_node_ids": [
+          "evidence:SE3"
+        ],
+        "largest_component": 5,
+        "node_count": 10,
+        "nodes": [
+          {
+            "label": "statistic",
+            "node_id": "evidence:SE1",
+            "node_type": "evidence"
+          },
+          {
+            "label": "statistic",
+            "node_id": "evidence:SE2",
+            "node_type": "evidence"
+          },
+          {
+            "label": "diagnostic",
+            "node_id": "evidence:SE3",
+            "node_type": "evidence"
+          },
+          {
+            "label": "sq1",
+            "node_id": "finding:SF1",
+            "node_type": "finding"
+          },
+          {
+            "label": "sq2",
+            "node_id": "finding:SF2",
+            "node_type": "finding"
+          },
+          {
+            "label": "自测合成假设一",
+            "node_id": "hypothesis:SH1",
+            "node_type": "hypothesis"
+          },
+          {
+            "label": "自测合成假设二",
+            "node_id": "hypothesis:SH2",
+            "node_type": "hypothesis"
+          },
+          {
+            "label": "【推测】可能的自测合成机制说明。",
+            "node_id": "mechanism:SM1",
+            "node_type": "mechanism"
+          },
+          {
+            "label": "consistent",
+            "node_id": "relation:SR1",
+            "node_type": "relation"
+          },
+          {
+            "label": "no_direct_literature",
+            "node_id": "relation:SR2",
+            "node_type": "relation"
+          }
+        ],
+        "reachable_finding_count": 2
+      },
+      "expected": {
+        "component_count": 3,
+        "component_sizes": [
+          5,
+          4,
+          1
+        ],
+        "edge_count": 7,
+        "edges": [
+          {
+            "edge_type": "finding_cites_evidence",
+            "source": "finding:SF1",
+            "target": "evidence:SE1"
+          },
+          {
+            "edge_type": "finding_backref_hypothesis",
+            "source": "finding:SF1",
+            "target": "hypothesis:SH1"
+          },
+          {
+            "edge_type": "finding_cites_evidence",
+            "source": "finding:SF2",
+            "target": "evidence:SE2"
+          },
+          {
+            "edge_type": "finding_backref_hypothesis",
+            "source": "finding:SF2",
+            "target": "hypothesis:SH2"
+          },
+          {
+            "edge_type": "mechanism_explains_finding",
+            "source": "mechanism:SM1",
+            "target": "finding:SF1"
+          },
+          {
+            "edge_type": "relation_attached_to_finding",
+            "source": "relation:SR1",
+            "target": "finding:SF1"
+          },
+          {
+            "edge_type": "relation_attached_to_finding",
+            "source": "relation:SR2",
+            "target": "finding:SF2"
+          }
+        ],
+        "isolated_node_ids": [
+          "evidence:SE3"
+        ],
+        "largest_component": 5,
+        "node_count": 10,
+        "nodes": [
+          {
+            "label": "statistic",
+            "node_id": "evidence:SE1",
+            "node_type": "evidence"
+          },
+          {
+            "label": "statistic",
+            "node_id": "evidence:SE2",
+            "node_type": "evidence"
+          },
+          {
+            "label": "diagnostic",
+            "node_id": "evidence:SE3",
+            "node_type": "evidence"
+          },
+          {
+            "label": "sq1",
+            "node_id": "finding:SF1",
+            "node_type": "finding"
+          },
+          {
+            "label": "sq2",
+            "node_id": "finding:SF2",
+            "node_type": "finding"
+          },
+          {
+            "label": "自测合成假设一",
+            "node_id": "hypothesis:SH1",
+            "node_type": "hypothesis"
+          },
+          {
+            "label": "自测合成假设二",
+            "node_id": "hypothesis:SH2",
+            "node_type": "hypothesis"
+          },
+          {
+            "label": "【推测】可能的自测合成机制说明。",
+            "node_id": "mechanism:SM1",
+            "node_type": "mechanism"
+          },
+          {
+            "label": "consistent",
+            "node_id": "relation:SR1",
+            "node_type": "relation"
+          },
+          {
+            "label": "no_direct_literature",
+            "node_id": "relation:SR2",
+            "node_type": "relation"
+          }
+        ],
+        "reachable_finding_count": 2
+      },
+      "name": "graph_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "argument_complete": 2,
+        "backref_complete": 2,
+        "ci_complete": 2,
+        "coverage_ratio": 1.0,
+        "evidence_total": 3,
+        "evidence_used": 2,
+        "evidence_utilization": 0.6666666666666666,
+        "finding_count": 2,
+        "mechanism_covered": 1,
+        "relation_complete": 2
+      },
+      "expected": {
+        "argument_complete": 2,
+        "backref_complete": 2,
+        "ci_complete": 2,
+        "coverage_ratio": 1.0,
+        "evidence_total": 3,
+        "evidence_used": 2,
+        "evidence_utilization": 0.6666666666666666,
+        "finding_count": 2,
+        "mechanism_covered": 1,
+        "relation_complete": 2
+      },
+      "name": "coverage_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "EVIDENCE_UNUSED",
+        "detail": "证据 SE3 未被任何发现引用",
+        "severity": "warning",
+        "subject_id": "SE3"
+      },
+      "expected": {
+        "code": "EVIDENCE_UNUSED",
+        "detail": "证据 SE3 未被任何发现引用",
+        "severity": "warning",
+        "subject_id": "SE3"
+      },
+      "name": "violation_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "chain_check": {
+          "genesis": "2e85c1155b4bc4286f94e981b3b6d43d13620b186c9f64a2ab2af4ab6917b5ad",
+          "head": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36",
+          "length": 2,
+          "ok": true,
+          "records": [
+            {
+              "finding_id": "SF1",
+              "prev_hash": "2e85c1155b4bc4286f94e981b3b6d43d13620b186c9f64a2ab2af4ab6917b5ad",
+              "record_hash": "61050f35c52194974e1ea1b73f099a91125395698937d4f3ed9c044f0a432ffa"
+            },
+            {
+              "finding_id": "SF2",
+              "prev_hash": "61050f35c52194974e1ea1b73f099a91125395698937d4f3ed9c044f0a432ffa",
+              "record_hash": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36"
+            }
+          ]
+        },
+        "config": {
+          "duplicate_mechanism_jaccard": 0.9,
+          "min_argument_coverage": 1.0,
+          "min_contradict_weight": 1,
+          "min_support_weight": 3
+        },
+        "coverage": {
+          "argument_complete": 2,
+          "backref_complete": 2,
+          "ci_complete": 2,
+          "coverage_ratio": 1.0,
+          "evidence_total": 3,
+          "evidence_used": 2,
+          "evidence_utilization": 0.6666666666666666,
+          "finding_count": 2,
+          "mechanism_covered": 1,
+          "relation_complete": 2
+        },
+        "evidence": [
+          {
+            "description": "自测合成证据一",
+            "evidence_id": "SE1",
+            "kind": "statistic",
+            "locator": "t1/r1",
+            "source_step": 70
+          },
+          {
+            "description": "自测合成证据二",
+            "evidence_id": "SE2",
+            "kind": "statistic",
+            "locator": "t1/r2",
+            "source_step": 70
+          },
+          {
+            "description": "自测合成证据三（不被引用）",
+            "evidence_id": "SE3",
+            "kind": "diagnostic",
+            "locator": "t2/r1",
+            "source_step": 71
+          }
+        ],
+        "findings": [
+          {
+            "ci_high": 0.09,
+            "ci_low": 0.01,
+            "direction": "supports",
+            "estimate": 0.05,
+            "evidence_ids": [
+              "SE1"
+            ],
+            "finding_id": "SF1",
+            "hypothesis_id": "SH1",
+            "note": "",
+            "observed_direction": "increase",
+            "quantity": "sq1",
+            "source_step": 70,
+            "strength": "strong"
+          },
+          {
+            "ci_high": 0.05,
+            "ci_low": -0.01,
+            "direction": "contradicts",
+            "estimate": 0.02,
+            "evidence_ids": [
+              "SE2"
+            ],
+            "finding_id": "SF2",
+            "hypothesis_id": "SH2",
+            "note": "",
+            "observed_direction": "increase",
+            "quantity": "sq2",
+            "source_step": 70,
+            "strength": "moderate"
+          }
+        ],
+        "graph": {
+          "component_count": 3,
+          "component_sizes": [
+            5,
+            4,
+            1
+          ],
+          "edge_count": 7,
+          "edges": [
+            {
+              "edge_type": "finding_cites_evidence",
+              "source": "finding:SF1",
+              "target": "evidence:SE1"
+            },
+            {
+              "edge_type": "finding_backref_hypothesis",
+              "source": "finding:SF1",
+              "target": "hypothesis:SH1"
+            },
+            {
+              "edge_type": "finding_cites_evidence",
+              "source": "finding:SF2",
+              "target": "evidence:SE2"
+            },
+            {
+              "edge_type": "finding_backref_hypothesis",
+              "source": "finding:SF2",
+              "target": "hypothesis:SH2"
+            },
+            {
+              "edge_type": "mechanism_explains_finding",
+              "source": "mechanism:SM1",
+              "target": "finding:SF1"
+            },
+            {
+              "edge_type": "relation_attached_to_finding",
+              "source": "relation:SR1",
+              "target": "finding:SF1"
+            },
+            {
+              "edge_type": "relation_attached_to_finding",
+              "source": "relation:SR2",
+              "target": "finding:SF2"
+            }
+          ],
+          "isolated_node_ids": [
+            "evidence:SE3"
+          ],
+          "largest_component": 5,
+          "node_count": 10,
+          "nodes": [
+            {
+              "label": "statistic",
+              "node_id": "evidence:SE1",
+              "node_type": "evidence"
+            },
+            {
+              "label": "statistic",
+              "node_id": "evidence:SE2",
+              "node_type": "evidence"
+            },
+            {
+              "label": "diagnostic",
+              "node_id": "evidence:SE3",
+              "node_type": "evidence"
+            },
+            {
+              "label": "sq1",
+              "node_id": "finding:SF1",
+              "node_type": "finding"
+            },
+            {
+              "label": "sq2",
+              "node_id": "finding:SF2",
+              "node_type": "finding"
+            },
+            {
+              "label": "自测合成假设一",
+              "node_id": "hypothesis:SH1",
+              "node_type": "hypothesis"
+            },
+            {
+              "label": "自测合成假设二",
+              "node_id": "hypothesis:SH2",
+              "node_type": "hypothesis"
+            },
+            {
+              "label": "【推测】可能的自测合成机制说明。",
+              "node_id": "mechanism:SM1",
+              "node_type": "mechanism"
+            },
+            {
+              "label": "consistent",
+              "node_id": "relation:SR1",
+              "node_type": "relation"
+            },
+            {
+              "label": "no_direct_literature",
+              "node_id": "relation:SR2",
+              "node_type": "relation"
+            }
+          ],
+          "reachable_finding_count": 2
+        },
+        "hypotheses": [
+          {
+            "expected_direction": "increase",
+            "hypothesis_id": "SH1",
+            "note": "",
+            "source_step": 70,
+            "statement": "自测合成假设一"
+          },
+          {
+            "expected_direction": "decrease",
+            "hypothesis_id": "SH2",
+            "note": "",
+            "source_step": 70,
+            "statement": "自测合成假设二"
+          }
+        ],
+        "mechanisms": [
+          {
+            "alternative_explanations": [
+              "自测备择一"
+            ],
+            "basis": "自测合成依据",
+            "finding_id": "SF1",
+            "is_speculative": true,
+            "mechanism_id": "SM1",
+            "mechanism_text": "【推测】可能的自测合成机制说明。",
+            "testable_prediction": "自测合成预测"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "recompute_check": {
+          "checked_findings": 2,
+          "checked_verdicts": 2,
+          "mismatches": [],
+          "ok": true,
+          "recomputed_head": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36"
+        },
+        "relations": [
+          {
+            "citation_keys": [
+              "SD1"
+            ],
+            "finding_id": "SF1",
+            "relation": "consistent",
+            "relation_id": "SR1",
+            "scope_note": "自测范围一",
+            "statement": "自测合成关系一"
+          },
+          {
+            "citation_keys": [],
+            "finding_id": "SF2",
+            "relation": "no_direct_literature",
+            "relation_id": "SR2",
+            "scope_note": "自测范围二",
+            "statement": "自测合成关系二"
+          }
+        ],
+        "synthetic": true,
+        "verdicts": [
+          {
+            "contradict_weight": 0,
+            "hypothesis_id": "SH1",
+            "inconclusive_finding_ids": [],
+            "mixed_finding_ids": [],
+            "mixed_weight": 0,
+            "opposing_finding_ids": [],
+            "reasoning": "支持权重 3、反向权重 0、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1",
+            "support_weight": 3,
+            "supporting_finding_ids": [
+              "SF1"
+            ],
+            "verdict": "supported",
+            "verdict_label": "支持"
+          },
+          {
+            "contradict_weight": 2,
+            "hypothesis_id": "SH2",
+            "inconclusive_finding_ids": [],
+            "mixed_finding_ids": [],
+            "mixed_weight": 0,
+            "opposing_finding_ids": [
+              "SF2"
+            ],
+            "reasoning": "支持权重 0、反向权重 2、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1",
+            "support_weight": 0,
+            "supporting_finding_ids": [],
+            "verdict": "not_supported",
+            "verdict_label": "不支持"
+          }
+        ],
+        "violations": [
+          {
+            "code": "EVIDENCE_UNUSED",
+            "detail": "证据 SE3 未被任何发现引用",
+            "severity": "warning",
+            "subject_id": "SE3"
+          },
+          {
+            "code": "EXPECTED_DIRECTION_MISMATCH",
+            "detail": "发现 SF2 的观测方向 increase 与假设 SH2 的预期方向 decrease 不一致",
+            "severity": "warning",
+            "subject_id": "SF2"
+          },
+          {
+            "code": "FINDING_WITHOUT_MECHANISM",
+            "detail": "发现 SF2 没有机制性解释，讨论只能停在描述层面",
+            "severity": "warning",
+            "subject_id": "SF2"
+          }
+        ]
+      },
+      "expected": {
+        "chain_check": {
+          "genesis": "2e85c1155b4bc4286f94e981b3b6d43d13620b186c9f64a2ab2af4ab6917b5ad",
+          "head": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36",
+          "length": 2,
+          "ok": true,
+          "records": [
+            {
+              "finding_id": "SF1",
+              "prev_hash": "2e85c1155b4bc4286f94e981b3b6d43d13620b186c9f64a2ab2af4ab6917b5ad",
+              "record_hash": "61050f35c52194974e1ea1b73f099a91125395698937d4f3ed9c044f0a432ffa"
+            },
+            {
+              "finding_id": "SF2",
+              "prev_hash": "61050f35c52194974e1ea1b73f099a91125395698937d4f3ed9c044f0a432ffa",
+              "record_hash": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36"
+            }
+          ]
+        },
+        "config": {
+          "duplicate_mechanism_jaccard": 0.9,
+          "min_argument_coverage": 1.0,
+          "min_contradict_weight": 1,
+          "min_support_weight": 3
+        },
+        "coverage": {
+          "argument_complete": 2,
+          "backref_complete": 2,
+          "ci_complete": 2,
+          "coverage_ratio": 1.0,
+          "evidence_total": 3,
+          "evidence_used": 2,
+          "evidence_utilization": 0.6666666666666666,
+          "finding_count": 2,
+          "mechanism_covered": 1,
+          "relation_complete": 2
+        },
+        "evidence": [
+          {
+            "description": "自测合成证据一",
+            "evidence_id": "SE1",
+            "kind": "statistic",
+            "locator": "t1/r1",
+            "source_step": 70
+          },
+          {
+            "description": "自测合成证据二",
+            "evidence_id": "SE2",
+            "kind": "statistic",
+            "locator": "t1/r2",
+            "source_step": 70
+          },
+          {
+            "description": "自测合成证据三（不被引用）",
+            "evidence_id": "SE3",
+            "kind": "diagnostic",
+            "locator": "t2/r1",
+            "source_step": 71
+          }
+        ],
+        "findings": [
+          {
+            "ci_high": 0.09,
+            "ci_low": 0.01,
+            "direction": "supports",
+            "estimate": 0.05,
+            "evidence_ids": [
+              "SE1"
+            ],
+            "finding_id": "SF1",
+            "hypothesis_id": "SH1",
+            "note": "",
+            "observed_direction": "increase",
+            "quantity": "sq1",
+            "source_step": 70,
+            "strength": "strong"
+          },
+          {
+            "ci_high": 0.05,
+            "ci_low": -0.01,
+            "direction": "contradicts",
+            "estimate": 0.02,
+            "evidence_ids": [
+              "SE2"
+            ],
+            "finding_id": "SF2",
+            "hypothesis_id": "SH2",
+            "note": "",
+            "observed_direction": "increase",
+            "quantity": "sq2",
+            "source_step": 70,
+            "strength": "moderate"
+          }
+        ],
+        "graph": {
+          "component_count": 3,
+          "component_sizes": [
+            5,
+            4,
+            1
+          ],
+          "edge_count": 7,
+          "edges": [
+            {
+              "edge_type": "finding_cites_evidence",
+              "source": "finding:SF1",
+              "target": "evidence:SE1"
+            },
+            {
+              "edge_type": "finding_backref_hypothesis",
+              "source": "finding:SF1",
+              "target": "hypothesis:SH1"
+            },
+            {
+              "edge_type": "finding_cites_evidence",
+              "source": "finding:SF2",
+              "target": "evidence:SE2"
+            },
+            {
+              "edge_type": "finding_backref_hypothesis",
+              "source": "finding:SF2",
+              "target": "hypothesis:SH2"
+            },
+            {
+              "edge_type": "mechanism_explains_finding",
+              "source": "mechanism:SM1",
+              "target": "finding:SF1"
+            },
+            {
+              "edge_type": "relation_attached_to_finding",
+              "source": "relation:SR1",
+              "target": "finding:SF1"
+            },
+            {
+              "edge_type": "relation_attached_to_finding",
+              "source": "relation:SR2",
+              "target": "finding:SF2"
+            }
+          ],
+          "isolated_node_ids": [
+            "evidence:SE3"
+          ],
+          "largest_component": 5,
+          "node_count": 10,
+          "nodes": [
+            {
+              "label": "statistic",
+              "node_id": "evidence:SE1",
+              "node_type": "evidence"
+            },
+            {
+              "label": "statistic",
+              "node_id": "evidence:SE2",
+              "node_type": "evidence"
+            },
+            {
+              "label": "diagnostic",
+              "node_id": "evidence:SE3",
+              "node_type": "evidence"
+            },
+            {
+              "label": "sq1",
+              "node_id": "finding:SF1",
+              "node_type": "finding"
+            },
+            {
+              "label": "sq2",
+              "node_id": "finding:SF2",
+              "node_type": "finding"
+            },
+            {
+              "label": "自测合成假设一",
+              "node_id": "hypothesis:SH1",
+              "node_type": "hypothesis"
+            },
+            {
+              "label": "自测合成假设二",
+              "node_id": "hypothesis:SH2",
+              "node_type": "hypothesis"
+            },
+            {
+              "label": "【推测】可能的自测合成机制说明。",
+              "node_id": "mechanism:SM1",
+              "node_type": "mechanism"
+            },
+            {
+              "label": "consistent",
+              "node_id": "relation:SR1",
+              "node_type": "relation"
+            },
+            {
+              "label": "no_direct_literature",
+              "node_id": "relation:SR2",
+              "node_type": "relation"
+            }
+          ],
+          "reachable_finding_count": 2
+        },
+        "hypotheses": [
+          {
+            "expected_direction": "increase",
+            "hypothesis_id": "SH1",
+            "note": "",
+            "source_step": 70,
+            "statement": "自测合成假设一"
+          },
+          {
+            "expected_direction": "decrease",
+            "hypothesis_id": "SH2",
+            "note": "",
+            "source_step": 70,
+            "statement": "自测合成假设二"
+          }
+        ],
+        "mechanisms": [
+          {
+            "alternative_explanations": [
+              "自测备择一"
+            ],
+            "basis": "自测合成依据",
+            "finding_id": "SF1",
+            "is_speculative": true,
+            "mechanism_id": "SM1",
+            "mechanism_text": "【推测】可能的自测合成机制说明。",
+            "testable_prediction": "自测合成预测"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "recompute_check": {
+          "checked_findings": 2,
+          "checked_verdicts": 2,
+          "mismatches": [],
+          "ok": true,
+          "recomputed_head": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36"
+        },
+        "relations": [
+          {
+            "citation_keys": [
+              "SD1"
+            ],
+            "finding_id": "SF1",
+            "relation": "consistent",
+            "relation_id": "SR1",
+            "scope_note": "自测范围一",
+            "statement": "自测合成关系一"
+          },
+          {
+            "citation_keys": [],
+            "finding_id": "SF2",
+            "relation": "no_direct_literature",
+            "relation_id": "SR2",
+            "scope_note": "自测范围二",
+            "statement": "自测合成关系二"
+          }
+        ],
+        "synthetic": true,
+        "verdicts": [
+          {
+            "contradict_weight": 0,
+            "hypothesis_id": "SH1",
+            "inconclusive_finding_ids": [],
+            "mixed_finding_ids": [],
+            "mixed_weight": 0,
+            "opposing_finding_ids": [],
+            "reasoning": "支持权重 3、反向权重 0、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1",
+            "support_weight": 3,
+            "supporting_finding_ids": [
+              "SF1"
+            ],
+            "verdict": "supported",
+            "verdict_label": "支持"
+          },
+          {
+            "contradict_weight": 2,
+            "hypothesis_id": "SH2",
+            "inconclusive_finding_ids": [],
+            "mixed_finding_ids": [],
+            "mixed_weight": 0,
+            "opposing_finding_ids": [
+              "SF2"
+            ],
+            "reasoning": "支持权重 0、反向权重 2、方向不一致权重 0、不确定发现 0 条；阈值 min_support_weight=3、min_contradict_weight=1",
+            "support_weight": 0,
+            "supporting_finding_ids": [],
+            "verdict": "not_supported",
+            "verdict_label": "不支持"
+          }
+        ],
+        "violations": [
+          {
+            "code": "EVIDENCE_UNUSED",
+            "detail": "证据 SE3 未被任何发现引用",
+            "severity": "warning",
+            "subject_id": "SE3"
+          },
+          {
+            "code": "EXPECTED_DIRECTION_MISMATCH",
+            "detail": "发现 SF2 的观测方向 increase 与假设 SH2 的预期方向 decrease 不一致",
+            "severity": "warning",
+            "subject_id": "SF2"
+          },
+          {
+            "code": "FINDING_WITHOUT_MECHANISM",
+            "detail": "发现 SF2 没有机制性解释，讨论只能停在描述层面",
+            "severity": "warning",
+            "subject_id": "SF2"
+          }
+        ]
+      },
+      "name": "bundle_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "normal_blocking_count",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normal_coverage_ratio",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "normal_backref_complete",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "normal_relation_complete",
+      "passed": true
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.666667,
+      "name": "normal_evidence_utilization",
+      "passed": true
+    },
+    {
+      "actual": "supported",
+      "expected": "supported",
+      "name": "normal_verdict_supported",
+      "passed": true
+    },
+    {
+      "actual": "not_supported",
+      "expected": "not_supported",
+      "name": "normal_verdict_not_supported",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "graph_node_count",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "graph_edge_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "graph_component_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "graph_largest_component",
+      "passed": true
+    },
+    {
+      "actual": [
+        "evidence:SE3"
+      ],
+      "expected": [
+        "evidence:SE3"
+      ],
+      "name": "graph_isolated_nodes",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "graph_reachable_findings",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "chain_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_head_is_sha256",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "recompute_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_backref_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_backref_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unclassified_relation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unclassified_relation_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unlabeled_speculation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unlabeled_speculation_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "assertive_speculation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unhedged_speculation_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_hypothesis_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unknown_evidence_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "citation_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ci_inconsistent_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ci_partial_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "no_findings_detected",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "verdict_supported_weight",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "verdict_not_supported_weight",
+      "passed": true
+    },
+    {
+      "actual": "inconclusive",
+      "expected": "inconclusive",
+      "name": "verdict_threshold_raises_bar",
+      "passed": true
+    },
+    {
+      "actual": "not_addressed",
+      "expected": "not_addressed",
+      "name": "verdict_not_addressed",
+      "passed": true
+    },
+    {
+      "actual": "mixed_evidence",
+      "expected": "mixed_evidence",
+      "name": "verdict_mixed_evidence",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "verdict_mixed_keeps_both_ids",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "coverage_ci_complete",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "coverage_mechanism_covered",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "warnings_present",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_has_all_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_has_required_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_lists_every_finding",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "document_marks_speculation_once",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "document_states_data_origin",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "backref_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "backref_rows_have_hypothesis",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "backref_fields_complete",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "speculation_records_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "speculation_records_hedged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "speculation_records_no_assertive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probes_all_fired",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "probes_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "chain_verify_ok",
+      "passed": true
+    },
+    {
+      "actual": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36",
+      "expected": "7e78d1ba4b42e514ed7fff0a1eb5e4b8872302b70898de998e60ccd9c9ecab36",
+      "name": "chain_verify_head_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_threshold_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_coverage_target_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_expected_direction_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_finding_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "invalid_direction_detected",
+      "passed": true
+    }
+  ],
+  "passed": 99,
+  "step": 76,
+  "total": 99
+}

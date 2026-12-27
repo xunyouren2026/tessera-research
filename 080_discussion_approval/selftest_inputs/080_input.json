@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "batch_label": "步骤080合成自检确认批次",
+  "approval_round": 1,
+  "thresholds": {
+    "min_rationale_chars": 8,
+    "min_claim_text_chars": 4,
+    "require_rationale": true,
+    "require_checked_evidence_for_approval": true,
+    "require_timezone": true,
+    "allow_empty_checked_evidence_for_rejection": true,
+    "approval_round": 1,
+    "allowed_roles": ["导师", "supervisor"],
+    "mentor_role_marker": "导师",
+    "max_decision_per_claim_per_round": 1
+  },
+  "session": {
+    "session_id": "SS-080-01",
+    "session_name": "合成自检讨论确认会",
+    "started_at": "2026-05-01T00:00:00+00:00",
+    "deadline": "2026-05-31T00:00:00+00:00",
+    "location": "合成自检线上会议室"
+  },
+  "approvers": [
+    {"name": "合成导师甲", "role": "导师", "affiliation": "合成自检单位"},
+    {"name": "合成导师乙", "role": "导师", "affiliation": "合成自检单位"}
+  ],
+  "evidence": [
+    {"evidence_id": "ME01", "max_supported_grade": "C", "design": "合成观察性记录", "source": "合成自检材料"},
+    {"evidence_id": "ME02", "max_supported_grade": "C", "design": "合成重复观察", "source": "合成自检材料"},
+    {"evidence_id": "ME03", "max_supported_grade": "C", "design": "合成对照观察", "source": "合成自检材料"},
+    {"evidence_id": "ME04", "max_supported_grade": "B", "design": "合成对照实验", "source": "合成自检材料"},
+    {"evidence_id": "ME05", "max_supported_grade": "D", "design": "合成描述记录", "source": "合成自检材料"},
+    {"evidence_id": "ME06", "max_supported_grade": "C", "design": "合成重复测量", "source": "合成自检材料"},
+    {"evidence_id": "ME07", "max_supported_grade": "B", "design": "合成对照记录", "source": "合成自检材料"}
+  ],
+  "claims": [
+    {"claim_id": "MC01", "claim_grade": "C", "text": "合成表述一：合成分组与合成标记之间可能存在关联。", "evidence_ids": ["ME01", "ME02"], "section": "合成讨论段", "downgraded_by": "079", "note": ""},
+    {"claim_id": "MC02", "claim_grade": "B", "text": "合成表述二：合成分组的合成读数高于合成对照。", "evidence_ids": ["ME03"], "section": "合成讨论段", "downgraded_by": "", "note": ""},
+    {"claim_id": "MC03", "claim_grade": "C", "text": "合成表述三：合成指标与合成分组呈单调关系。", "evidence_ids": ["ME04"], "section": "合成讨论段", "downgraded_by": "079", "note": ""},
+    {"claim_id": "MC04", "claim_grade": "D", "text": "合成表述四：合成样本中观察到合成副产物。", "evidence_ids": ["ME05"], "section": "合成讨论段", "downgraded_by": "079", "note": ""},
+    {"claim_id": "MC05", "claim_grade": "C", "text": "合成表述五：合成条件改变时合成读数同步变化。", "evidence_ids": ["ME06"], "section": "合成讨论段", "downgraded_by": "", "note": ""},
+    {"claim_id": "MC06", "claim_grade": "E", "text": "合成表述六：合成副产物目前仅作观察记录。", "evidence_ids": ["ME07"], "section": "合成讨论段", "downgraded_by": "079", "note": ""}
+  ],
+  "decisions": [
+    {"decision_id": "MD01", "claim_id": "MC01", "decision": "approved", "confirmer": "合成导师甲", "confirmer_role": "导师", "confirmed_at": "2026-05-10T09:00:00+00:00", "rationale": "合成自检理由：主张强度与合成观察记录的上限一致。", "checked_evidence_ids": ["ME01", "ME02"], "requested_change": "", "round_no": 1, "note": ""},
+    {"decision_id": "MD02", "claim_id": "MC02", "decision": "approved", "confirmer": "合成导师甲", "confirmer_role": "导师", "confirmed_at": "2026-05-10T09:05:00+00:00", "rationale": "合成自检理由：记录照录，用于核对超证据拦截是否生效。", "checked_evidence_ids": ["ME03"], "requested_change": "", "round_no": 1, "note": ""},
+    {"decision_id": "MD03", "claim_id": "MC03", "decision": "needs_revision", "confirmer": "合成导师乙", "confirmer_role": "导师", "confirmed_at": "2026-05-10T09:10:00+00:00", "rationale": "合成自检理由：合成关联的措辞需要补充范围限定。", "checked_evidence_ids": ["ME04"], "requested_change": "补写合成子集范围与不确定性限定后重新提交确认。", "round_no": 1, "note": ""},
+    {"decision_id": "MD04", "claim_id": "MC04", "decision": "rejected", "confirmer": "合成导师乙", "confirmer_role": "导师", "confirmed_at": "2026-05-10T09:15:00+00:00", "rationale": "合成自检理由：合成描述记录不足以支撑该表述的适用范围。", "checked_evidence_ids": ["ME05"], "requested_change": "", "round_no": 1, "note": ""},
+    {"decision_id": "MD05", "claim_id": "MC06", "decision": "approved", "confirmer": "合成导师甲", "confirmer_role": "导师", "confirmed_at": "2026-05-10T09:20:00+00:00", "rationale": "合成自检理由：仅记录级表述与合成对照记录相符。", "checked_evidence_ids": ["ME07"], "requested_change": "", "round_no": 1, "note": ""}
+  ]
+}

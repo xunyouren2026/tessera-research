@@ -1,0 +1,19 @@
+{
+  "acceptance_criteria": "三类用例齐全；异常用例必须断言报错（防假绿）；通过率 100%",
+  "artifacts": [],
+  "blocked": false,
+  "checks": [],
+  "error": "UnitTestInputError: 047_input.json 必须显式标注 synthetic=true",
+  "finished_at": "2026-12-27T05:44:00+00:00",
+  "metrics": {
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\research_project\\research_agent\\core.py\", line 527, in execute\n    result = self.run()\n  File \"E:\\research_project\\047_unit_tests\\s047_unit_tests.py\", line 2229, in run\n    self._load()\n    ~~~~~~~~~~^^\n  File \"E:\\research_project\\047_unit_tests\\s047_unit_tests.py\", line 2097, in _load\n    self.input_payload = load_payload(self.ctx)\n                         ~~~~~~~~~~~~^^^^^^^^^^\n  File \"E:\\research_project\\047_unit_tests\\s047_unit_tests.py\", line 1726, in load_payload\n    data = validate_input_payload(raw)\n  File \"E:\\research_project\\047_unit_tests\\s047_unit_tests.py\", line 1664, in validate_input_payload\n    raise UnitTestInputError(\"047_input.json 必须显式标注 synthetic=true\")\n_probe_047.UnitTestInputError: 047_input.json 必须显式标注 synthetic=true\n"
+  },
+  "mode": "selftest",
+  "note": "执行异常",
+  "ok": false,
+  "passed": false,
+  "requires_human": false,
+  "slug": "unit_tests",
+  "started_at": "2026-12-27T05:44:00+00:00",
+  "step": 47
+}

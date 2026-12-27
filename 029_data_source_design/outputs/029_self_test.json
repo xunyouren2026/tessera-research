@@ -1,0 +1,1166 @@
+{
+  "cases": [
+    {
+      "actual": "data_source_design",
+      "expected": "data_source_design",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "029_data_plan.md",
+      "expected": "029_data_plan.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "allowed_licenses_nonempty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "name": "reliability_tiers_order",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "whitespace_fold",
+      "passed": true
+    },
+    {
+      "actual": "cafe",
+      "expected": "cafe",
+      "name": "fold_unicode_accent",
+      "passed": true
+    },
+    {
+      "actual": "a of study x",
+      "expected": "a of study x",
+      "name": "normalize_key_stable",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_reference",
+      "passed": true
+    },
+    {
+      "actual": "47ad998d0d8cc039",
+      "expected": "47ad998d0d8cc039",
+      "name": "fnv1a_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fnv1a_is_hex16",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fnv1a_differs",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-01",
+      "expected": "2025-03-01",
+      "name": "date_month",
+      "passed": true
+    },
+    {
+      "actual": "2025-01-01",
+      "expected": "2025-01-01",
+      "name": "date_year",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_cn",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": "CC-BY-4.0",
+      "expected": "CC-BY-4.0",
+      "name": "license_ccby",
+      "passed": true
+    },
+    {
+      "actual": "CC-BY-4.0",
+      "expected": "CC-BY-4.0",
+      "name": "license_spaced",
+      "passed": true
+    },
+    {
+      "actual": "internal-approved",
+      "expected": "internal-approved",
+      "name": "license_internal",
+      "passed": true
+    },
+    {
+      "actual": "CC0-1.0",
+      "expected": "CC0-1.0",
+      "name": "license_cc0_alias",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "license_check_allowed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "license_check_rejected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "license_check_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ethics_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ethics_iacuc_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ethics_invalid_short",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ethics_invalid_plain",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "id_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "id_invalid_space",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "retention_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "retention_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "acquisition_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "acquisition_invalid",
+      "passed": true
+    },
+    {
+      "actual": "%",
+      "expected": "%",
+      "name": "unit_percent",
+      "passed": true
+    },
+    {
+      "actual": "年",
+      "expected": "年",
+      "name": "unit_years",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "unit_empty",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "unit_unitless",
+      "passed": true
+    },
+    {
+      "actual": "int|0|100|",
+      "expected": "int|0|100|",
+      "name": "range_signature_equal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "range_signature_diff",
+      "passed": true
+    },
+    {
+      "actual": "enum|||baseline,improved",
+      "expected": "enum|||baseline,improved",
+      "name": "range_signature_enum_order_insensitive",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "trigger_none",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "trigger_none_requires",
+      "passed": true
+    },
+    {
+      "actual": [
+        "HUMAN_SUBJECTS"
+      ],
+      "expected": [
+        "HUMAN_SUBJECTS"
+      ],
+      "name": "trigger_human",
+      "passed": true
+    },
+    {
+      "actual": [
+        "HUMAN_SUBJECTS",
+        "PRIVACY_LEGAL_BASIS",
+        "SENSITIVE_DATA"
+      ],
+      "expected": [
+        "HUMAN_SUBJECTS",
+        "PRIVACY_LEGAL_BASIS",
+        "SENSITIVE_DATA"
+      ],
+      "name": "trigger_multi_sorted",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ANIMAL"
+      ],
+      "expected": [
+        "ANIMAL"
+      ],
+      "name": "trigger_animal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "PRIVACY_LEGAL_BASIS"
+      ],
+      "expected": [
+        "PRIVACY_LEGAL_BASIS"
+      ],
+      "name": "trigger_privacy",
+      "passed": true
+    },
+    {
+      "actual": "compliant",
+      "expected": "compliant",
+      "name": "legality_good_status",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "legality_good_no_violations",
+      "passed": true
+    },
+    {
+      "actual": "non_compliant",
+      "expected": "non_compliant",
+      "name": "legality_bad_license",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LICENSE_NOT_ALLOWED"
+      ],
+      "expected": [
+        "LICENSE_NOT_ALLOWED"
+      ],
+      "name": "legality_bad_license_code",
+      "passed": true
+    },
+    {
+      "actual": "non_compliant",
+      "expected": "non_compliant",
+      "name": "legality_ethics_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ETHICS_APPROVAL_MISSING"
+      ],
+      "expected": [
+        "ETHICS_APPROVAL_MISSING"
+      ],
+      "name": "legality_ethics_code",
+      "passed": true
+    },
+    {
+      "actual": "compliant",
+      "expected": "compliant",
+      "name": "legality_ethics_satisfied",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mapping_one_to_one",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "mapping_no_missing",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "mapping_no_extra",
+      "passed": true
+    },
+    {
+      "actual": [
+        "V01",
+        "V02"
+      ],
+      "expected": [
+        "V01",
+        "V02"
+      ],
+      "name": "mapping_aligned",
+      "passed": true
+    },
+    {
+      "actual": [
+        "V03"
+      ],
+      "expected": [
+        "V03"
+      ],
+      "name": "mapping_missing_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "V99"
+      ],
+      "expected": [
+        "V99"
+      ],
+      "name": "mapping_extra_detected",
+      "passed": true
+    },
+    {
+      "actual": {
+        "V01": 2
+      },
+      "expected": {
+        "V01": 2
+      },
+      "name": "mapping_duplicate_target",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "consistency_unit_mismatch",
+      "passed": true
+    },
+    {
+      "actual": "unit",
+      "expected": "unit",
+      "name": "consistency_mismatch_dim",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_exact",
+      "passed": true
+    },
+    {
+      "actual": "duplicate_fingerprint",
+      "expected": "duplicate_fingerprint",
+      "name": "dedup_reason",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_fuzzy",
+      "passed": true
+    },
+    {
+      "actual": "fuzzy_duplicate",
+      "expected": "fuzzy_duplicate",
+      "name": "dedup_fuzzy_reason",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "dedup_none",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "reliability_full_score",
+      "passed": true
+    },
+    {
+      "actual": "A",
+      "expected": "A",
+      "name": "reliability_full_tier",
+      "passed": true
+    },
+    {
+      "actual": 0.12,
+      "expected": 0.12,
+      "name": "reliability_low_score",
+      "passed": true
+    },
+    {
+      "actual": "D",
+      "expected": "D",
+      "name": "reliability_low_tier",
+      "passed": true
+    },
+    {
+      "actual": "A",
+      "expected": "A",
+      "name": "tier_boundary_a",
+      "passed": true
+    },
+    {
+      "actual": "B",
+      "expected": "B",
+      "name": "tier_boundary_b",
+      "passed": true
+    },
+    {
+      "actual": "C",
+      "expected": "C",
+      "name": "tier_boundary_c",
+      "passed": true
+    },
+    {
+      "actual": "D",
+      "expected": "D",
+      "name": "tier_boundary_d",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "reliability_score_bounded",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "sampling_plan_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sampling_plan_missing_method",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "sampling_plan_bad_fraction",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "desens_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "desens_required_flagged",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allowed_values": [],
+        "data_type": "int",
+        "description": "",
+        "measurement": "操作化测量定义",
+        "name": "变量V01",
+        "role": "DV",
+        "unit": "条",
+        "value_range": {},
+        "variable_id": "V01"
+      },
+      "expected": {
+        "allowed_values": [],
+        "data_type": "int",
+        "description": "",
+        "measurement": "操作化测量定义",
+        "name": "变量V01",
+        "role": "DV",
+        "unit": "条",
+        "value_range": {},
+        "variable_id": "V01"
+      },
+      "name": "roundtrip_variabledef",
+      "passed": true
+    },
+    {
+      "actual": {
+        "allowed_values": [],
+        "data_type": "int",
+        "description": "",
+        "field_id": "F01",
+        "maps_to": "V01",
+        "name": "字段F01",
+        "nullable": false,
+        "pii_flag": false,
+        "source_id": "DS01",
+        "unit": "条",
+        "value_range": {}
+      },
+      "expected": {
+        "allowed_values": [],
+        "data_type": "int",
+        "description": "",
+        "field_id": "F01",
+        "maps_to": "V01",
+        "name": "字段F01",
+        "nullable": false,
+        "pii_flag": false,
+        "source_id": "DS01",
+        "unit": "条",
+        "value_range": {}
+      },
+      "name": "roundtrip_fielddef",
+      "passed": true
+    },
+    {
+      "actual": {
+        "acquisition_method": "REST API",
+        "contains_animal_data": false,
+        "contains_human_subjects": false,
+        "contains_sensitive_data": false,
+        "desensitization_plan": {
+          "fields": [],
+          "method": "not-required"
+        },
+        "ethics_approval_no": "",
+        "fields": [
+          {
+            "allowed_values": [],
+            "data_type": "int",
+            "description": "",
+            "field_id": "F01",
+            "maps_to": "V01",
+            "name": "字段F01",
+            "nullable": false,
+            "pii_flag": false,
+            "source_id": "DS01",
+            "unit": "条",
+            "value_range": {}
+          }
+        ],
+        "id": "DS01",
+        "license_id": "CC-BY-4.0",
+        "name": "合成来源",
+        "notes": "",
+        "privacy_basis": "none",
+        "provider": "合成提供方",
+        "retention_period": "P5Y",
+        "sampling_plan": {
+          "fraction": 1.0,
+          "method": "full_census",
+          "seed": 7
+        },
+        "type": "public_dataset",
+        "update_frequency": "weekly",
+        "verifiable_ref": "https://example.org/ds01"
+      },
+      "expected": {
+        "acquisition_method": "REST API",
+        "contains_animal_data": false,
+        "contains_human_subjects": false,
+        "contains_sensitive_data": false,
+        "desensitization_plan": {
+          "fields": [],
+          "method": "not-required"
+        },
+        "ethics_approval_no": "",
+        "fields": [
+          {
+            "allowed_values": [],
+            "data_type": "int",
+            "description": "",
+            "field_id": "F01",
+            "maps_to": "V01",
+            "name": "字段F01",
+            "nullable": false,
+            "pii_flag": false,
+            "source_id": "DS01",
+            "unit": "条",
+            "value_range": {}
+          }
+        ],
+        "id": "DS01",
+        "license_id": "CC-BY-4.0",
+        "name": "合成来源",
+        "notes": "",
+        "privacy_basis": "none",
+        "provider": "合成提供方",
+        "retention_period": "P5Y",
+        "sampling_plan": {
+          "fraction": 1.0,
+          "method": "full_census",
+          "seed": 7
+        },
+        "type": "public_dataset",
+        "update_frequency": "weekly",
+        "verifiable_ref": "https://example.org/ds01"
+      },
+      "name": "roundtrip_datasource",
+      "passed": true
+    },
+    {
+      "actual": {
+        "approval_present": false,
+        "approval_valid": false,
+        "rationale": "命中特征 HUMAN_SUBJECTS, PRIVACY_LEGAL_BASIS, SENSITIVE_DATA；缺审批号",
+        "requires_approval": true,
+        "source_id": "DS01",
+        "triggered": [
+          "HUMAN_SUBJECTS",
+          "PRIVACY_LEGAL_BASIS",
+          "SENSITIVE_DATA"
+        ]
+      },
+      "expected": {
+        "approval_present": false,
+        "approval_valid": false,
+        "rationale": "命中特征 HUMAN_SUBJECTS, PRIVACY_LEGAL_BASIS, SENSITIVE_DATA；缺审批号",
+        "requires_approval": true,
+        "source_id": "DS01",
+        "triggered": [
+          "HUMAN_SUBJECTS",
+          "PRIVACY_LEGAL_BASIS",
+          "SENSITIVE_DATA"
+        ]
+      },
+      "name": "roundtrip_ethicstrigger",
+      "passed": true
+    },
+    {
+      "actual": {
+        "ethics_approval_present": false,
+        "ethics_approval_valid": false,
+        "ethics_required": false,
+        "ethics_valid": true,
+        "license_allowed": false,
+        "license_normalized": "proprietary-unknown",
+        "license_raw": "proprietary-unknown",
+        "source_id": "DS01",
+        "status": "non_compliant",
+        "violations": [
+          {
+            "code": "LICENSE_NOT_ALLOWED",
+            "message": "许可证 'proprietary-unknown'（归一为 'proprietary-unknown'）不在允许枚举内",
+            "severity": "error"
+          }
+        ]
+      },
+      "expected": {
+        "ethics_approval_present": false,
+        "ethics_approval_valid": false,
+        "ethics_required": false,
+        "ethics_valid": true,
+        "license_allowed": false,
+        "license_normalized": "proprietary-unknown",
+        "license_raw": "proprietary-unknown",
+        "source_id": "DS01",
+        "status": "non_compliant",
+        "violations": [
+          {
+            "code": "LICENSE_NOT_ALLOWED",
+            "message": "许可证 'proprietary-unknown'（归一为 'proprietary-unknown'）不在允许枚举内",
+            "severity": "error"
+          }
+        ]
+      },
+      "name": "roundtrip_compliancerecord",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aligned": [
+          "V01",
+          "V02"
+        ],
+        "duplicate_targets": {},
+        "extra": [
+          "V99"
+        ],
+        "field_targets": [
+          "V01",
+          "V02",
+          "V99"
+        ],
+        "missing": [],
+        "one_to_one": false,
+        "variable_ids": [
+          "V01",
+          "V02"
+        ]
+      },
+      "expected": {
+        "aligned": [
+          "V01",
+          "V02"
+        ],
+        "duplicate_targets": {},
+        "extra": [
+          "V99"
+        ],
+        "field_targets": [
+          "V01",
+          "V02",
+          "V99"
+        ],
+        "missing": [],
+        "one_to_one": false,
+        "variable_ids": [
+          "V01",
+          "V02"
+        ]
+      },
+      "name": "roundtrip_mappingresult",
+      "passed": true
+    },
+    {
+      "actual": {
+        "breakdown": {
+          "ethics_governance": 0.15,
+          "license_score": 0.25,
+          "source_type_base": 0.3,
+          "total": 1.0,
+          "update_score": 0.2,
+          "verifiable_reference": 0.1
+        },
+        "score": 1.0,
+        "source_id": "DS01",
+        "tier": "A"
+      },
+      "expected": {
+        "breakdown": {
+          "ethics_governance": 0.15,
+          "license_score": 0.25,
+          "source_type_base": 0.3,
+          "total": 1.0,
+          "update_score": 0.2,
+          "verifiable_reference": 0.1
+        },
+        "score": 1.0,
+        "source_id": "DS01",
+        "tier": "A"
+      },
+      "name": "roundtrip_reliabilitygrade",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_mapping_one_to_one",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "mini_all_compliant",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "mini_no_unresolved",
+      "passed": true
+    },
+    {
+      "actual": {
+        "config": {
+          "dedup_similarity_threshold": 0.92,
+          "reliability_tier_a": 0.8,
+          "reliability_tier_b": 0.62,
+          "reliability_tier_c": 0.42
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检项目",
+        "sources": [
+          {
+            "acquisition_method": "REST API",
+            "contains_animal_data": false,
+            "contains_human_subjects": false,
+            "contains_sensitive_data": false,
+            "desensitization_plan": {
+              "fields": [],
+              "method": "not-required"
+            },
+            "ethics_approval_no": "",
+            "fields": [
+              {
+                "allowed_values": [],
+                "data_type": "int",
+                "description": "",
+                "field_id": "F01",
+                "maps_to": "V01",
+                "name": "字段F01",
+                "nullable": false,
+                "pii_flag": false,
+                "source_id": "DS01",
+                "unit": "条",
+                "value_range": {}
+              },
+              {
+                "allowed_values": [],
+                "data_type": "int",
+                "description": "",
+                "field_id": "F02",
+                "maps_to": "V02",
+                "name": "字段F02",
+                "nullable": false,
+                "pii_flag": false,
+                "source_id": "DS01",
+                "unit": "条",
+                "value_range": {}
+              }
+            ],
+            "id": "DS01",
+            "license_id": "CC-BY-4.0",
+            "name": "合成来源",
+            "notes": "",
+            "privacy_basis": "none",
+            "provider": "合成提供方",
+            "retention_period": "P5Y",
+            "sampling_plan": {
+              "fraction": 1.0,
+              "method": "full_census",
+              "seed": 7
+            },
+            "type": "public_dataset",
+            "update_frequency": "weekly",
+            "verifiable_ref": "https://example.org/ds01"
+          }
+        ],
+        "upstream_status": {
+          "step_026_variables": {
+            "available": false,
+            "note": "缺失"
+          },
+          "step_028_conditions": {
+            "available": false,
+            "note": "缺失"
+          }
+        },
+        "variables": [
+          {
+            "allowed_values": [],
+            "data_type": "int",
+            "description": "",
+            "measurement": "操作化测量定义",
+            "name": "变量V01",
+            "role": "DV",
+            "unit": "条",
+            "value_range": {},
+            "variable_id": "V01"
+          },
+          {
+            "allowed_values": [],
+            "data_type": "int",
+            "description": "",
+            "measurement": "操作化测量定义",
+            "name": "变量V02",
+            "role": "DV",
+            "unit": "条",
+            "value_range": {},
+            "variable_id": "V02"
+          }
+        ]
+      },
+      "expected": {
+        "config": {
+          "dedup_similarity_threshold": 0.92,
+          "reliability_tier_a": 0.8,
+          "reliability_tier_b": 0.62,
+          "reliability_tier_c": 0.42
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检项目",
+        "sources": [
+          {
+            "acquisition_method": "REST API",
+            "contains_animal_data": false,
+            "contains_human_subjects": false,
+            "contains_sensitive_data": false,
+            "desensitization_plan": {
+              "fields": [],
+              "method": "not-required"
+            },
+            "ethics_approval_no": "",
+            "fields": [
+              {
+                "allowed_values": [],
+                "data_type": "int",
+                "description": "",
+                "field_id": "F01",
+                "maps_to": "V01",
+                "name": "字段F01",
+                "nullable": false,
+                "pii_flag": false,
+                "source_id": "DS01",
+                "unit": "条",
+                "value_range": {}
+              },
+              {
+                "allowed_values": [],
+                "data_type": "int",
+                "description": "",
+                "field_id": "F02",
+                "maps_to": "V02",
+                "name": "字段F02",
+                "nullable": false,
+                "pii_flag": false,
+                "source_id": "DS01",
+                "unit": "条",
+                "value_range": {}
+              }
+            ],
+            "id": "DS01",
+            "license_id": "CC-BY-4.0",
+            "name": "合成来源",
+            "notes": "",
+            "privacy_basis": "none",
+            "provider": "合成提供方",
+            "retention_period": "P5Y",
+            "sampling_plan": {
+              "fraction": 1.0,
+              "method": "full_census",
+              "seed": 7
+            },
+            "type": "public_dataset",
+            "update_frequency": "weekly",
+            "verifiable_ref": "https://example.org/ds01"
+          }
+        ],
+        "upstream_status": {
+          "step_026_variables": {
+            "available": false,
+            "note": "缺失"
+          },
+          "step_028_conditions": {
+            "available": false,
+            "note": "缺失"
+          }
+        },
+        "variables": [
+          {
+            "allowed_values": [],
+            "data_type": "int",
+            "description": "",
+            "measurement": "操作化测量定义",
+            "name": "变量V01",
+            "role": "DV",
+            "unit": "条",
+            "value_range": {},
+            "variable_id": "V01"
+          },
+          {
+            "allowed_values": [],
+            "data_type": "int",
+            "description": "",
+            "measurement": "操作化测量定义",
+            "name": "变量V02",
+            "role": "DV",
+            "unit": "条",
+            "value_range": {},
+            "variable_id": "V02"
+          }
+        ]
+      },
+      "name": "roundtrip_dataplan",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_source_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_variable_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_declares_origin",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "field_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "source_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "self_test_payload_total",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "checklist_payload_shape",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_payload_one_to_one",
+      "passed": true
+    }
+  ],
+  "passed": 110,
+  "total": 110
+}

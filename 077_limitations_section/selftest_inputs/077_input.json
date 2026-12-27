@@ -1,0 +1,291 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "material_note": "本文件仅用于验证步骤 077 的代码路径可执行：局限性条目、flag、证据与审稿人必问项全部为合成标识与合成文本，不代表任何真实研究缺陷、真实样本或真实文献判断。",
+  "thresholds": {
+    "min_limitations_per_category": 1,
+    "min_evidence_per_limitation": 1,
+    "min_answer_chars": 12,
+    "min_statement_chars": 6,
+    "min_impact_chars": 4,
+    "duplicate_statement_jaccard": 0.9,
+    "min_completeness_ratio": 1.0
+  },
+  "evidence": [
+    {
+      "evidence_id": "SE1",
+      "source_step": 72,
+      "locator": "table:syn-072-01/row:02",
+      "kind": "robustness",
+      "description": "合成稳健性记录：留一法在合成子集上的方向变化"
+    },
+    {
+      "evidence_id": "SE2",
+      "source_step": 72,
+      "locator": "table:syn-072-01/row:05",
+      "kind": "robustness",
+      "description": "合成稳健性记录：参数扰动后合成指标的区间宽度"
+    },
+    {
+      "evidence_id": "SE3",
+      "source_step": 74,
+      "locator": "table:syn-074-02/row:01",
+      "kind": "sensitivity",
+      "description": "合成敏感性记录：合成筛选口径变化下的条目数"
+    },
+    {
+      "evidence_id": "SE4",
+      "source_step": 74,
+      "locator": "section:syn-074-03",
+      "kind": "sensitivity",
+      "description": "合成敏感性记录：合成排除规则调整后的分层计数"
+    },
+    {
+      "evidence_id": "SE5",
+      "source_step": 75,
+      "locator": "table:syn-075-01/row:03",
+      "kind": "annotation",
+      "description": "合成标注记录：两名合成编码者的分歧条目清单"
+    },
+    {
+      "evidence_id": "SE6",
+      "source_step": 75,
+      "locator": "table:syn-075-02/row:02",
+      "kind": "annotation",
+      "description": "合成标注记录：合成编码手册的判定规则条目"
+    },
+    {
+      "evidence_id": "SE7",
+      "source_step": 71,
+      "locator": "section:syn-071-env",
+      "kind": "environment",
+      "description": "合成环境记录：合成依赖版本与合成运行参数快照"
+    },
+    {
+      "evidence_id": "SE8",
+      "source_step": 71,
+      "locator": "section:syn-071-lock",
+      "kind": "environment",
+      "description": "合成环境记录：合成锁定清单与合成工具链标识"
+    },
+    {
+      "evidence_id": "SE9",
+      "source_step": 73,
+      "locator": "table:syn-073-04/row:07",
+      "kind": "descriptive",
+      "description": "合成描述记录，故意不被任何局限或必问项引用，用于验证未使用证据的登记"
+    }
+  ],
+  "flags": [
+    {
+      "flag_id": "SFL1",
+      "source_step": 74,
+      "category": "sample",
+      "severity": "high",
+      "statement": "合成 flag：合成样本的纳入范围被合成筛选口径限制。",
+      "evidence_ids": ["SE3"],
+      "active": true
+    },
+    {
+      "flag_id": "SFL2",
+      "source_step": 72,
+      "category": "sample",
+      "severity": "medium",
+      "statement": "合成 flag：合成子集在留一法下方向发生变化。",
+      "evidence_ids": ["SE1"],
+      "active": true
+    },
+    {
+      "flag_id": "SFL3",
+      "source_step": 74,
+      "category": "scope",
+      "severity": "high",
+      "statement": "合成 flag：合成结论只在合成条件下成立。",
+      "evidence_ids": ["SE4"],
+      "active": true
+    },
+    {
+      "flag_id": "SFL4",
+      "source_step": 75,
+      "category": "subjectivity",
+      "severity": "medium",
+      "statement": "合成 flag：合成编码判定带有合成编码者的判断成分。",
+      "evidence_ids": ["SE5", "SE6"],
+      "active": true
+    },
+    {
+      "flag_id": "SFL5",
+      "source_step": 71,
+      "category": "version_dependency",
+      "severity": "high",
+      "statement": "合成 flag：合成流程依赖合成工具链的特定版本。",
+      "evidence_ids": ["SE7", "SE8"],
+      "active": true
+    },
+    {
+      "flag_id": "SFL6",
+      "source_step": 71,
+      "category": "version_dependency",
+      "severity": "low",
+      "statement": "合成 flag：已被合成复核关闭的历史合成提醒。",
+      "evidence_ids": ["SE8"],
+      "active": false
+    }
+  ],
+  "limitations": [
+    {
+      "limitation_id": "SL1",
+      "category": "sample",
+      "statement": "合成样本局限一：合成样本的纳入范围受合成筛选口径限制，合成子集的构成与合成总体不同。",
+      "impact": "合成样本层面的差异会限制把合成结果直接套用到更宽的合成人群。",
+      "evidence_ids": ["SE1", "SE3"],
+      "mitigation": "在合成敏感性分析中重复合成筛选口径，并登记合成子集的构成差异。",
+      "residual_risk": "合成残余风险：合成子集之外的合成人群仍未被覆盖。",
+      "severity": "high",
+      "source_step": 74,
+      "flag_ids": ["SFL1"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL2",
+      "category": "sample",
+      "statement": "合成样本局限二：合成子集在合成留一法下出现方向变化，合成样本的稳定性有限。",
+      "impact": "合成样本层面的不稳定性使合成区间估计的宽度难以收窄。",
+      "evidence_ids": ["SE2"],
+      "mitigation": "在合成报告中并列给出留一法的合成结果，并标注合成区间宽度。",
+      "residual_risk": "合成残余风险：合成样本层面的波动未做合成再抽样扩展。",
+      "severity": "medium",
+      "source_step": 72,
+      "flag_ids": ["SFL2"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL3",
+      "category": "scope",
+      "statement": "合成范围局限一：合成结论只在合成条件层级内成立，超出合成条件即缺少对照。",
+      "impact": "合成范围的外推边界受合成条件层级约束，跨层比较缺少合成对照。",
+      "evidence_ids": ["SE4"],
+      "mitigation": "在合成讨论中显式写出合成条件的适用边界，并列出未覆盖的合成层级。",
+      "residual_risk": "合成残余风险：合成边界之外的合成场景未做合成验证。",
+      "severity": "high",
+      "source_step": 74,
+      "flag_ids": ["SFL3"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL4",
+      "category": "scope",
+      "statement": "合成范围局限二：合成指标只覆盖合成测量口径，合成口径之外的构念未被测量。",
+      "impact": "合成范围的收窄使合成结论不能覆盖同一构念的其他合成测量方式。",
+      "evidence_ids": ["SE4"],
+      "mitigation": "在合成附录列出合成测量口径清单，并标注未纳入的合成测量方式。",
+      "residual_risk": "合成残余风险：合成构念的其他测量口径仍缺少合成对照。",
+      "severity": "medium",
+      "source_step": 74,
+      "flag_ids": ["SFL3"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL5",
+      "category": "subjectivity",
+      "statement": "合成主观性局限一：合成编码判定依赖合成编码者的判断，合成分歧条目需要复核。",
+      "impact": "合成编码者的主观判断会影响合成分类结果的稳定性。",
+      "evidence_ids": ["SE5"],
+      "mitigation": "保留合成分歧条目清单，并在合成复核环节逐条登记判定理由。",
+      "residual_risk": "合成残余风险：合成编码者的判断差异只能部分通过合成复核收敛。",
+      "severity": "medium",
+      "source_step": 75,
+      "flag_ids": ["SFL4"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL6",
+      "category": "subjectivity",
+      "statement": "合成主观性局限二：合成编码手册的规则留有解释空间，合成判定的一致性受解释口径影响。",
+      "impact": "合成解释口径的差异使合成判定在边界条目上不稳定。",
+      "evidence_ids": ["SE6"],
+      "mitigation": "在合成编码手册中补充边界条目的合成判定规则，并留存合成讨论记录。",
+      "residual_risk": "合成残余风险：合成手册无法穷尽所有合成边界情形。",
+      "severity": "low",
+      "source_step": 75,
+      "flag_ids": ["SFL4"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL7",
+      "category": "version_dependency",
+      "statement": "合成版本依赖局限一：合成流程依赖合成工具链的特定版本，版本变化可能改变合成输出。",
+      "impact": "合成版本的差异会使合成结果在其他合成环境中难以逐字节复现。",
+      "evidence_ids": ["SE7"],
+      "mitigation": "记录合成依赖版本与合成运行参数快照，并在合成附录给出合成环境清单。",
+      "residual_risk": "合成残余风险：未在所有合成版本组合上做合成回归。",
+      "severity": "high",
+      "source_step": 71,
+      "flag_ids": ["SFL5"],
+      "note": "合成局限，仅用于结构校验"
+    },
+    {
+      "limitation_id": "SL8",
+      "category": "version_dependency",
+      "statement": "合成版本依赖局限二：合成锁定清单只覆盖合成主依赖，合成间接依赖的版本未被固定。",
+      "impact": "合成间接依赖的版本漂移可能改变合成数值的可复现性。",
+      "evidence_ids": ["SE8"],
+      "mitigation": "在合成锁定清单中补登间接依赖，并在合成复核时比对清单哈希。",
+      "residual_risk": "合成残余风险：合成间接依赖的上游变更仍可能绕过合成锁定。",
+      "severity": "medium",
+      "source_step": 71,
+      "flag_ids": ["SFL5"],
+      "note": "合成局限，仅用于结构校验"
+    }
+  ],
+  "reviewer_questions": [
+    {
+      "question_id": "SQ1",
+      "question": "合成审稿人必问项一：合成样本能否代表合成总体？",
+      "answer": "合成样本的纳入范围受合成筛选口径限制，合成子集构成与合成总体不同，因此只能限定在合成子集内解释。",
+      "limitation_ids": ["SL1", "SL2"],
+      "evidence_ids": ["SE1", "SE3"],
+      "priority": "high"
+    },
+    {
+      "question_id": "SQ2",
+      "question": "合成审稿人必问项二：合成结论能否外推到其他合成条件？",
+      "answer": "合成结论只在合成条件层级内成立，跨层比较缺少合成对照，因此外推需要额外的合成验证。",
+      "limitation_ids": ["SL3"],
+      "evidence_ids": ["SE4"],
+      "priority": "high"
+    },
+    {
+      "question_id": "SQ3",
+      "question": "合成审稿人必问项三：合成编码是否受合成编码者主观判断影响？",
+      "answer": "合成编码判定带有合成编码者的判断成分，合成分歧条目已登记并在合成复核中逐条讨论。",
+      "limitation_ids": ["SL5"],
+      "evidence_ids": ["SE5"],
+      "priority": "high"
+    },
+    {
+      "question_id": "SQ4",
+      "question": "合成审稿人必问项四：更换合成工具版本后合成结果是否改变？",
+      "answer": "合成流程依赖特定合成版本，合成锁定清单只覆盖主依赖，换版本后需要重新跑合成回归。",
+      "limitation_ids": ["SL7", "SL8"],
+      "evidence_ids": ["SE7", "SE8"],
+      "priority": "medium"
+    },
+    {
+      "question_id": "SQ5",
+      "question": "合成审稿人必问项五：合成测量口径之外是否还有未测构念？",
+      "answer": "合成指标只覆盖一种合成测量口径，合成口径之外的构念未被测量，已在合成附录列出未纳入项。",
+      "limitation_ids": ["SL4"],
+      "evidence_ids": ["SE4"],
+      "priority": "medium"
+    },
+    {
+      "question_id": "SQ6",
+      "question": "合成审稿人必问项六：合成局限是否都有对应的缓解措施？",
+      "answer": "每条合成局限都登记了合成缓解措施与合成残余风险，缓解措施不能消除局限本身。",
+      "limitation_ids": ["SL1", "SL3", "SL5", "SL7"],
+      "evidence_ids": ["SE1", "SE4", "SE5", "SE7"],
+      "priority": "low"
+    }
+  ]
+}

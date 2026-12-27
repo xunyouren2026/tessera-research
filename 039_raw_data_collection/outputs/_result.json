@@ -1,0 +1,238 @@
+{
+  "acceptance_criteria": "原始文件只读留存；清洗脚本与原始数据分离；记录数据字典",
+  "artifacts": [
+    "039_raw_data/_index.json",
+    "039_cleaning_scripts/clean_and_summarize.py",
+    "039_cleaning_scripts/README.md",
+    "039_collection_register.json",
+    "039_data_dictionary.csv",
+    "039_integrity.jsonl",
+    "039_duplicate_report.json",
+    "039_verification.json",
+    "039_self_test.json",
+    "039_batch_fingerprint.txt",
+    "039_collection_report.md",
+    "039_raw_data",
+    "039_cleaning_scripts"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "3 个原始文件权限位无写位且哈希/大小与索引一致",
+      "evidence": "039_raw_data/_index.json",
+      "name": "post_write_readonly_seal_and_hash",
+      "passed": true
+    },
+    {
+      "detail": "写盘后重算 SHA-256 与登记期望值逐项一致",
+      "evidence": "039_raw_data/_index.json",
+      "name": "post_write_sha256_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "写盘后重算字节数与登记期望值逐项一致",
+      "evidence": "039_integrity.jsonl",
+      "name": "post_write_size_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "原始数据目录 3 个文件，脚本类违规 0 个（含 .py 后缀检查）",
+      "evidence": "039_verification.json",
+      "name": "raw_dir_contains_no_script",
+      "passed": true
+    },
+    {
+      "detail": "原始目录 039_raw_data 与脚本目录 039_cleaning_scripts 不重叠，脚本文件 True",
+      "evidence": "039_cleaning_scripts/clean_and_summarize.py",
+      "name": "cleaning_scripts_physically_separated",
+      "passed": true
+    },
+    {
+      "detail": "索引列出 3 个文件且 SHA-256 均为 64 位十六进制",
+      "evidence": "039_raw_data/_index.json",
+      "name": "index_lists_every_file_sha256",
+      "passed": true
+    },
+    {
+      "detail": "目录型主产物含 3 个真实数据文件 + _index.json",
+      "evidence": "039_raw_data/_index.json",
+      "name": "directory_artifact_min_two_files",
+      "passed": true
+    },
+    {
+      "detail": "数据字典 18 字段，schema 问题 0 条",
+      "evidence": "039_data_dictionary.csv",
+      "name": "dictionary_all_fields_valid",
+      "passed": true
+    },
+    {
+      "detail": "字典 CSV 行数 18 应等于字段数 18",
+      "evidence": "039_data_dictionary.csv",
+      "name": "dictionary_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "表头每列有字典定义、字典每字段出现在表头",
+      "evidence": "039_verification.json",
+      "name": "dictionary_header_bidirectional",
+      "passed": true
+    },
+    {
+      "detail": "登记 3 个，落盘 3 个",
+      "evidence": "039_collection_register.json",
+      "name": "collection_manifest_conservation",
+      "passed": true
+    },
+    {
+      "detail": "按来源标识/内容哈希/来源URI 检测重复，发现 0 组",
+      "evidence": "039_duplicate_report.json",
+      "name": "no_duplicate_sources",
+      "passed": true
+    },
+    {
+      "detail": "按文件溯源字段重算批次指纹与索引记录一致",
+      "evidence": "039_batch_fingerprint.txt",
+      "name": "batch_fingerprint_reproducible",
+      "passed": true
+    },
+    {
+      "detail": "许可表 1 条，引用问题 0 条",
+      "evidence": "039_collection_register.json",
+      "name": "licenses_declared_for_all_files",
+      "passed": true
+    },
+    {
+      "detail": "CSV 数据逐值复核，越界 0 条",
+      "evidence": "039_verification.json",
+      "name": "values_within_dictionary_ranges",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 99/99 通过",
+      "evidence": "039_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "JSON/CSV/JSONL/MD/TXT 多格式产物齐全",
+      "evidence": "039_collection_register.json",
+      "name": "multi_format_artifacts_present",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据血缘 RESEARCHER_INPUT",
+      "evidence": "039_collection_report.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准，便于人工复核",
+      "evidence": "039_collection_report.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告登记清单包含全部原始文件名",
+      "evidence": "039_collection_report.md",
+      "name": "report_lists_all_raw_files",
+      "passed": true
+    },
+    {
+      "detail": "采集批次数据模型 JSON 往返一致",
+      "evidence": "039_collection_register.json",
+      "name": "collection_batch_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条",
+      "evidence": "_result.json",
+      "name": "input_provenance_recorded",
+      "passed": true
+    },
+    {
+      "detail": "主产物 039_raw_data 存在",
+      "evidence": "039_raw_data_collection/outputs/039_raw_data",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "目录型产物内真实文件数 4",
+      "evidence": "",
+      "name": "artifact_dir_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 13 个，实际存在 13 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_029']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:37:42+00:00",
+  "metrics": {
+    "batch_fingerprint": "3b8c29a14bca6c0295182b3f1564dd5902fc287f2f287f1f9ef2c845e17027ad",
+    "csv_count": 2,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "039_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/039_input.json",
+        "rows": 1,
+        "sha256": "37776f915ad4d5009784d348d6fac36673de64465092295a362691fa7a7ee069"
+      },
+      {
+        "name": "upstream_029",
+        "origin": "UPSTREAM_STEP_029",
+        "path": "029_data_source_design/outputs/029_data_plan.md",
+        "rows": 1,
+        "sha256": "12daf94299a1312652a928424ad3084c52d24c682400131f8dd064fbbf3a9ff4"
+      }
+    ],
+    "dictionary_field_count": 18,
+    "dictionary_issues": 0,
+    "duplicates_found": 0,
+    "file_count": 3,
+    "header_consistent": true,
+    "license_count": 1,
+    "license_issues": 0,
+    "manifest_conservation_ok": true,
+    "misplaced_script_count": 0,
+    "mode": "real",
+    "physical_separation": true,
+    "post_write_hash_matches": 3,
+    "readonly_sealed_count": 3,
+    "self_test_passed": 99,
+    "self_test_total": 99,
+    "upstream_029_available": true,
+    "upstream_029_files": 1,
+    "value_violations": 0
+  },
+  "mode": "real",
+  "note": "原始文件按登记字节只读封存，清洗脚本物理分离，数据字典逐字段登记并与表头双向核对；程序不改写原始内容、不判定许可合规、不代写研究结论",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "raw_data_collection",
+  "started_at": "2026-12-27T04:37:42+00:00",
+  "step": 39
+}

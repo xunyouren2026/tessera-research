@@ -1,0 +1,255 @@
+{
+  "acceptance_criteria": "失败案例只增不减；每条含输入/期望/实际/环境引用",
+  "artifacts": [
+    "062_failure_cases.jsonl",
+    "062_failure_library.json",
+    "062_failure_cases.csv",
+    "062_failure_cases.md",
+    "062_chain_verification.json",
+    "062_clusters.json",
+    "062_rejected_cases.json",
+    "062_append_log.json",
+    "062_idempotency.json",
+    "062_traceability.json",
+    "062_self_test.json",
+    "062_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 062_failure_cases.jsonl 存在且为文件",
+      "evidence": "062_failure_cases.jsonl",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "全部 8 条均含输入/期望/实际/环境引用四要素",
+      "evidence": "062_failure_cases.jsonl",
+      "name": "every_case_has_four_elements",
+      "passed": true
+    },
+    {
+      "detail": "8/8 条环境引用解析到输入登记",
+      "evidence": "062_traceability.json",
+      "name": "every_env_ref_resolves_to_registry",
+      "passed": true
+    },
+    {
+      "detail": "第一次 8->8、第二次 8->8 均单调不减",
+      "evidence": "062_append_log.json",
+      "name": "library_only_increases",
+      "passed": true
+    },
+    {
+      "detail": "追加前后历史行字节逐行一致（未整体重写覆盖）",
+      "evidence": "062_append_log.json",
+      "name": "history_lines_byte_identical",
+      "passed": true
+    },
+    {
+      "detail": "行数增量 0 等于追加数 0",
+      "evidence": "062_append_log.json",
+      "name": "row_increment_matches_appended",
+      "passed": true
+    },
+    {
+      "detail": "哈希链 8 行全部有效，断链索引 []",
+      "evidence": "062_chain_verification.json",
+      "name": "hash_chain_intact",
+      "passed": true
+    },
+    {
+      "detail": "每行 record_hash 均可由 seq+prev_hash+核心字段重算复现",
+      "evidence": "062_chain_verification.json",
+      "name": "record_hash_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "每行内容指纹均可由记录字段重算复现",
+      "evidence": "062_failure_library.json",
+      "name": "content_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "第二次追加 appended_count=0",
+      "evidence": "062_idempotency.json",
+      "name": "second_append_is_noop",
+      "passed": true
+    },
+    {
+      "detail": "第一次结束 5745 字节，第二次前后 5745/5745 字节不变",
+      "evidence": "062_idempotency.json",
+      "name": "main_artifact_bytes_unchanged_on_second",
+      "passed": true
+    },
+    {
+      "detail": "2 条不合格候选均登记具体判定原因",
+      "evidence": "062_rejected_cases.json",
+      "name": "invalid_candidates_rejected_with_reasons",
+      "passed": true
+    },
+    {
+      "detail": "主库每条的严重度/类别/来源步骤均落在允许枚举内",
+      "evidence": "062_failure_library.json",
+      "name": "library_contains_only_valid_cases",
+      "passed": true
+    },
+    {
+      "detail": "CSV 8 行 == 主库 8 行",
+      "evidence": "062_failure_cases.csv",
+      "name": "csv_row_count_matches_library",
+      "passed": true
+    },
+    {
+      "detail": "链校验记录 8 行 == 主库 8 行",
+      "evidence": "062_chain_verification.json",
+      "name": "chain_verification_row_count",
+      "passed": true
+    },
+    {
+      "detail": "聚类 7 簇，主库 8 条",
+      "evidence": "062_clusters.json",
+      "name": "cluster_count_bounded",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告回写主产物名与原始验收标准",
+      "evidence": "062_failure_cases.md",
+      "name": "markdown_states_artifact_and_criterion",
+      "passed": true
+    },
+    {
+      "detail": "严重度分布合计 8 == 主库 8",
+      "evidence": "062_failure_library.json",
+      "name": "severity_distribution_sums_to_rows",
+      "passed": true
+    },
+    {
+      "detail": "每行均可由 ChainRecord.from_dict/to_dict 无损往返",
+      "evidence": "062_failure_library.json",
+      "name": "chain_records_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 115/115 通过",
+      "evidence": "062_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 062_failure_cases.jsonl 存在",
+      "evidence": "062_failure_case_library/outputs/062_failure_cases.jsonl",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 12 个，实际存在 12 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 6 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_057', 'UPSTREAM_STEP_058', 'UPSTREAM_STEP_059', 'UPSTREAM_STEP_060', 'UPSTREAM_STEP_061']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:25+00:00",
+  "metrics": {
+    "accepted_count": 9,
+    "appended_count_first": 0,
+    "appended_count_second": 0,
+    "candidate_count": 11,
+    "case_count": 8,
+    "chain_rows": 8,
+    "chain_valid": true,
+    "cluster_count": 7,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "062_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/062_input.json",
+        "rows": 1,
+        "sha256": "d29434a4feaa9f2f28eff8a80fdd3e74221610734d12b799ea5ed1be9998445c"
+      },
+      {
+        "name": "upstream_057",
+        "origin": "UPSTREAM_STEP_057",
+        "path": "057_baseline_full_run/outputs/057_baseline_results.json",
+        "rows": 1,
+        "sha256": "39da0cf1c556dae4f55efa3d7400a073b52e086a00e9454645400be8606bfb5f"
+      },
+      {
+        "name": "upstream_058",
+        "origin": "UPSTREAM_STEP_058",
+        "path": "058_improved_full_run/outputs/058_improved_results.json",
+        "rows": 1,
+        "sha256": "a5275ad89af728fc9da5bbbc2866a50c4f947097e5814eb38a19626009317618"
+      },
+      {
+        "name": "upstream_059",
+        "origin": "UPSTREAM_STEP_059",
+        "path": "059_discrepancy_review/outputs/059_discrepancy_review.md",
+        "rows": 1,
+        "sha256": "b18e00e0fbf1148a78488ad4c147192cbe7f39151e6117ee334f5f2629c1c230"
+      },
+      {
+        "name": "upstream_060",
+        "origin": "UPSTREAM_STEP_060",
+        "path": "060_ablation_study/outputs/060_ablation.json",
+        "rows": 1,
+        "sha256": "1164e93a03851ced52e5f79fcec3324e3b8384c44c1864e5e3e5b252404959ec"
+      },
+      {
+        "name": "upstream_061",
+        "origin": "UPSTREAM_STEP_061",
+        "path": "061_sensitivity_study/outputs/061_sensitivity.json",
+        "rows": 1,
+        "sha256": "2d5b20693b0fbbe0dc6fd84202541cc8cc8cd502f6e1aab96571d20d950d13c5"
+      }
+    ],
+    "duplicate_count_first": 9,
+    "idempotent": true,
+    "mode": "selftest",
+    "rejected_count": 2,
+    "self_test_passed": 115,
+    "self_test_total": 115,
+    "severity_distribution": {
+      "critical": 2,
+      "high": 2,
+      "low": 1,
+      "medium": 3
+    },
+    "upstream_available": [
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "upstream_unavailable": []
+  },
+  "mode": "selftest",
+  "note": "失败案例库 append-only 追加；四要素校验与环境引用解析；SHA-256 哈希链；同批候选两次追加幂等证明",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "failure_case_library",
+  "started_at": "2026-12-27T04:27:25+00:00",
+  "step": 62
+}

@@ -1,0 +1,426 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "formatting_meta": {
+    "manuscript_id": "MS-001",
+    "venue_name": "合成示例期刊",
+    "prepared_by": "自检夹具"
+  },
+  "policy": {
+    "min_manuscript_chars": 200,
+    "min_supplement_chars": 60,
+    "min_statement_chars": 20,
+    "min_abstract_chars": 30,
+    "min_keywords": 3,
+    "min_figures": 1,
+    "min_tables": 1,
+    "min_supplements": 1,
+    "reference_sort": "citation_key",
+    "citation_style": "numeric",
+    "required_reference_fields": [
+      "authors",
+      "year",
+      "title"
+    ],
+    "required_data_fields": [
+      "repository",
+      "identifier",
+      "license",
+      "contact"
+    ],
+    "required_contribution_categories": [
+      "conceptualization",
+      "methodology"
+    ],
+    "required_supplement_sections": [
+      "概述",
+      "数据说明"
+    ]
+  },
+  "venue_rules": [
+    {
+      "rule_id": "VR-01",
+      "check_item": "正文非空",
+      "rule": "稿件正文必须存在且非空",
+      "required": true,
+      "target": "manuscript.full_text",
+      "rule_type": "presence",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-02",
+      "check_item": "摘要长度",
+      "rule": "摘要不少于 30 字符",
+      "required": true,
+      "target": "manuscript.abstract",
+      "rule_type": "min_length",
+      "params": {
+        "min_chars": 30
+      }
+    },
+    {
+      "rule_id": "VR-03",
+      "check_item": "关键词数量",
+      "rule": "关键词至少 3 个",
+      "required": true,
+      "target": "manuscript.keywords",
+      "rule_type": "count_min",
+      "params": {
+        "min_count": 3
+      }
+    },
+    {
+      "rule_id": "VR-04",
+      "check_item": "文献条目数",
+      "rule": "参考文献至少 3 条",
+      "required": true,
+      "target": "references.entries",
+      "rule_type": "count_min",
+      "params": {
+        "min_count": 3
+      }
+    },
+    {
+      "rule_id": "VR-05",
+      "check_item": "文献 DOI 格式",
+      "rule": "每条文献须有 10.xxxx/xxx 形式的 DOI",
+      "required": true,
+      "target": "references.doi",
+      "rule_type": "regex",
+      "params": {
+        "pattern": "^10\\.\\d{4,9}/\\S+$"
+      }
+    },
+    {
+      "rule_id": "VR-06",
+      "check_item": "图题注齐全",
+      "rule": "每张图必须有题注",
+      "required": true,
+      "target": "figures.captions",
+      "rule_type": "presence",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-07",
+      "check_item": "表列定义",
+      "rule": "每张表必须定义列",
+      "required": true,
+      "target": "tables.columns",
+      "rule_type": "presence",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-08",
+      "check_item": "补充材料自带说明",
+      "rule": "每份补充材料必须自带可独立打开的说明",
+      "required": true,
+      "target": "supplements.standalone_notes",
+      "rule_type": "presence",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-09",
+      "check_item": "数据声明必备字段",
+      "rule": "数据可用性声明必须写明仓储、标识、许可与联系方式",
+      "required": true,
+      "target": "data_availability.fields",
+      "rule_type": "presence",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-10",
+      "check_item": "贡献声明非空",
+      "rule": "每条贡献声明必须有描述",
+      "required": true,
+      "target": "contributions.descriptions",
+      "rule_type": "presence",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-11",
+      "check_item": "图归属分节可解析",
+      "rule": "图引用的分节编号必须在正文中登记",
+      "required": true,
+      "target": "figures.sections",
+      "rule_type": "cross_reference",
+      "params": {
+        "registry": "sections"
+      }
+    },
+    {
+      "rule_id": "VR-12",
+      "check_item": "正文引用可解析",
+      "rule": "正文引用标记必须能落到文献条目",
+      "required": true,
+      "target": "manuscript.citations",
+      "rule_type": "cross_reference",
+      "params": {
+        "registry": "references"
+      }
+    },
+    {
+      "rule_id": "VR-13",
+      "check_item": "文献引用键唯一",
+      "rule": "文献引用键不得重复",
+      "required": true,
+      "target": "references.doi",
+      "rule_type": "unique_keys",
+      "params": {}
+    },
+    {
+      "rule_id": "VR-14",
+      "check_item": "补充材料数量",
+      "rule": "至少 1 份补充材料",
+      "required": true,
+      "target": "supplements.titles",
+      "rule_type": "count_min",
+      "params": {
+        "min_count": 1
+      }
+    },
+    {
+      "rule_id": "VR-15",
+      "check_item": "图数量",
+      "rule": "至少 1 张图",
+      "required": true,
+      "target": "figures.captions",
+      "rule_type": "count_min",
+      "params": {
+        "min_count": 1
+      }
+    },
+    {
+      "rule_id": "VR-16",
+      "check_item": "关键词上限",
+      "rule": "关键词不超过 8 个",
+      "required": false,
+      "target": "manuscript.keywords",
+      "rule_type": "count_max",
+      "params": {
+        "max_count": 8
+      }
+    }
+  ],
+  "manuscript": {
+    "manuscript_id": "MS-001",
+    "title": "合成示例稿件：格式化流程核对",
+    "abstract": "本段为合成摘要，用于验证格式化与格式核对的代码路径，不对应任何真实研究结论或投稿材料。",
+    "keywords": [
+      "格式化",
+      "参考文献",
+      "补充材料"
+    ],
+    "version": "v1",
+    "target_venue": "合成示例期刊",
+    "language": "zh",
+    "sections": [
+      {
+        "section_id": "sec_intro",
+        "heading": "引言",
+        "body": "合成引言段落，说明本例只用于验证格式核对逻辑，不承载任何研究主张；正文引用标记与文献条目的对应关系在方法章节统一说明。",
+        "order": 1
+      },
+      {
+        "section_id": "sec_method",
+        "heading": "方法",
+        "body": "合成方法段落，记录格式化规则如何逐条求值，并按 venue 清单给出通过与失败的证据；每条判定都带实测值与阈值，可由读者独立复算。",
+        "order": 2
+      },
+      {
+        "section_id": "sec_result",
+        "heading": "结果",
+        "body": "合成结果段落，列出规则求值汇总与文献条目核对结果，并引用已有条目 [ref_a]；失败项按规则编号逐条列出，不做任何汇总性评价。",
+        "order": 3
+      }
+    ]
+  },
+  "references": [
+    {
+      "ref_key": "ref_a",
+      "authors": [
+        {
+          "family": "Alpha",
+          "given": "Ann"
+        },
+        {
+          "family": "Beta",
+          "given": "Bob"
+        }
+      ],
+      "year": 2019,
+      "title": "合成条目一：格式化清单结构",
+      "container": "合成期刊甲",
+      "volume": "12",
+      "issue": "3",
+      "pages": "101-115",
+      "doi": "10.1234/synthetic.alpha",
+      "kind": "article"
+    },
+    {
+      "ref_key": "ref_b",
+      "authors": [
+        {
+          "family": "Gamma",
+          "given": "Cara"
+        }
+      ],
+      "year": 2020,
+      "title": "合成条目二：补充材料独立打开",
+      "container": "合成期刊乙",
+      "volume": "5",
+      "issue": "1",
+      "pages": "20-33",
+      "doi": "10.1234/synthetic.gamma",
+      "kind": "article"
+    },
+    {
+      "ref_key": "ref_c",
+      "authors": [
+        {
+          "family": "Delta",
+          "given": "Dan"
+        }
+      ],
+      "year": 2021,
+      "title": "合成条目三：数据可用性声明写法",
+      "container": "合成期刊丙",
+      "volume": "8",
+      "issue": "4",
+      "pages": "200-219",
+      "doi": "10.1234/synthetic.delta",
+      "kind": "article"
+    }
+  ],
+  "figures": [
+    {
+      "figure_id": "fig_1",
+      "caption": "合成图一：venue 规则逐条求值流程",
+      "file": "fig_1.svg",
+      "section_id": "sec_method",
+      "width": 1200,
+      "height": 800,
+      "alt_text": "合成示意图：规则清单自上而下逐条求值并汇总"
+    },
+    {
+      "figure_id": "fig_2",
+      "caption": "合成图二：参考文献表排序结果",
+      "file": "fig_2.svg",
+      "section_id": "sec_result",
+      "width": 1200,
+      "height": 800,
+      "alt_text": "合成示意图：文献表按引用键排序后的分布"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "tab_1",
+      "caption": "合成表一：venue 规则判定结果",
+      "columns": [
+        "规则编号",
+        "检查项",
+        "结论",
+        "实测"
+      ],
+      "row_count": 16,
+      "section_id": "sec_result",
+      "file": "tab_1.csv"
+    },
+    {
+      "table_id": "tab_2",
+      "caption": "合成表二：文献字段完整性核对",
+      "columns": [
+        "引用键",
+        "缺失字段",
+        "完整"
+      ],
+      "row_count": 3,
+      "section_id": "sec_result",
+      "file": "tab_2.csv"
+    }
+  ],
+  "supplements": [
+    {
+      "supplement_id": "sup_a",
+      "title": "合成补充材料一：格式规则明细",
+      "standalone_note": "本文件是自包含的合成补充材料，单独打开即可阅读全部规则明细，无需打开材料包内其他文件。",
+      "blocks": [
+        {
+          "section_id": "sup_a_overview",
+          "heading": "概述",
+          "body": "本补充材料逐条列出合成 venue 规则清单的检查项、判据与实测结果，供格式核对流程复核。",
+          "order": 1
+        },
+        {
+          "section_id": "sup_a_data",
+          "heading": "数据说明",
+          "body": "表 S1 汇总每条规则的目标、阈值与通过状态；表 S2 汇总文献字段完整性核对结果。",
+          "order": 2
+        }
+      ],
+      "resources": [
+        "表 S1：规则明细",
+        "表 S2：字段完整性明细"
+      ],
+      "file": "sup_a.md"
+    },
+    {
+      "supplement_id": "sup_b",
+      "title": "合成补充材料二：声明字段清单",
+      "standalone_note": "本文件是自包含的合成补充材料，单独打开即可阅读声明字段清单，无需打开材料包内其他文件。",
+      "blocks": [
+        {
+          "section_id": "sup_b_overview",
+          "heading": "概述",
+          "body": "本补充材料列出数据可用性声明与贡献声明的必备字段，供声明齐全性核对使用。",
+          "order": 1
+        },
+        {
+          "section_id": "sup_b_data",
+          "heading": "数据说明",
+          "body": "表 S3 列出每个声明字段的取值与是否填齐，缺失项在汇总行标出。",
+          "order": 2
+        }
+      ],
+      "resources": [
+        "表 S3：声明字段清单"
+      ],
+      "file": "sup_b.md"
+    }
+  ],
+  "data_availability": {
+    "statement": "合成数据可用性声明：本步使用的全部数据与材料均为合成自检材料，不代表任何真实研究数据；仓储、标识、许可与联系方式见下表。",
+    "fields": {
+      "repository": "合成仓储 A",
+      "identifier": "合成标识 SYN-2026-001",
+      "license": "合成许可 CC-BY-4.0",
+      "contact": "合成联系人（自检用）"
+    },
+    "repository": "合成仓储 A",
+    "identifier": "合成标识 SYN-2026-001",
+    "license": "合成许可 CC-BY-4.0",
+    "restrictions": "仅限自检使用"
+  },
+  "contributions": [
+    {
+      "contribution_id": "c_1",
+      "author_id": "a_1",
+      "author_name": "合成作者甲",
+      "category": "conceptualization",
+      "description": "合成贡献描述：提出格式化核对流程的总体框架与判据划分口径。"
+    },
+    {
+      "contribution_id": "c_2",
+      "author_id": "a_1",
+      "author_name": "合成作者甲",
+      "category": "methodology",
+      "description": "合成贡献描述：设计 venue 规则清单的求值方法与参考文献排序口径的选取办法。"
+    },
+    {
+      "contribution_id": "c_3",
+      "author_id": "a_2",
+      "author_name": "合成作者乙",
+      "category": "data curation",
+      "description": "合成贡献描述：整理自检输入材料并核对字段完整性，登记缺失项。"
+    }
+  ]
+}

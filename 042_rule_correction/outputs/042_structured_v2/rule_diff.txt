@@ -1,0 +1,8 @@
+--- v1
++++ v2
+@@ -1,3 +1,3 @@
+ R-BASE-ALL|v1|true|identity|chirality_pair|orientation_deg|catechol_molpct|lap_shear_kpa|interface_energy_jm2|substrate_ra_um|cure_temp_c|ambient_humidity_pct|dry_film_um|040_structuring_script/outputs/040_structured/records.jsonl|{}
+-R-FILL-CHIRAL|v1|field == 'chirality_pair' AND is_blank(value)|identity|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{}
+-R-FILL-LAPSHEAR|v1|field == 'lap_shear_kpa' AND is_blank(value)|identity|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{}
++R-FILL-CHIRAL|v2|field == 'chirality_pair' AND is_blank(value)|set_default|chirality_pair|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-01|{"value": "rac"}
++R-FILL-LAPSHEAR|v2|field == 'lap_shear_kpa' AND is_blank(value)|set_default|lap_shear_kpa|041_manual_spotcheck/outputs/041_error_details.csv#EC-042-02|{"value": 124.3}

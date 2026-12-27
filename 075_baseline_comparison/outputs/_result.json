@@ -1,0 +1,203 @@
+{
+  "acceptance_criteria": "同条件对比声明；缺基线时明说「无法比较」而非暗示更优",
+  "artifacts": [
+    "075_baseline_table.md",
+    "075_comparison.json",
+    "075_comparability_matrix.json",
+    "075_verdicts.jsonl",
+    "075_self_test.json",
+    "075_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "结构化 JSON 含 10/10 个必需字段",
+      "evidence": "075_comparison.json",
+      "name": "structured_json_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "主产物含 10/10 个规定章节",
+      "evidence": "075_baseline_table.md",
+      "name": "report_sections_complete",
+      "passed": true
+    },
+    {
+      "detail": "JSONL 含链头/链尾与 5 条判定记录",
+      "evidence": "075_verdicts.jsonl",
+      "name": "verdict_jsonl_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "可比性矩阵 5 行与逐条判定一一对应",
+      "evidence": "075_comparability_matrix.json",
+      "name": "matrix_rows_match_verdicts",
+      "passed": true
+    },
+    {
+      "detail": "2 条同条件判定均覆盖四维度且给出差值",
+      "evidence": "075_comparison.json",
+      "name": "same_condition_pairs_fully_checked",
+      "passed": true
+    },
+    {
+      "detail": "3 条无法比较判定均含原因字段与明确措辞",
+      "evidence": "075_comparison.json",
+      "name": "incomparable_pairs_state_reason",
+      "passed": true
+    },
+    {
+      "detail": "所有无法比较条目均不携带差值与概率",
+      "evidence": "075_comparison.json",
+      "name": "no_values_for_incomparable_pairs",
+      "passed": true
+    },
+    {
+      "detail": "专门的缺基线探针输出无法比较且不给差值",
+      "evidence": "075_verification.json",
+      "name": "missing_baseline_probe_incomparable",
+      "passed": true
+    },
+    {
+      "detail": "从产物重算 2 个差值全部一致",
+      "evidence": "075_verdicts.jsonl",
+      "name": "deltas_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "从产物重算 2 个双侧概率全部一致",
+      "evidence": "075_verification.json",
+      "name": "significance_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "哈希链 5 条，链头链尾与重算一致",
+      "evidence": "075_verdicts.jsonl",
+      "name": "hash_chain_valid",
+      "passed": true
+    },
+    {
+      "detail": "独立重算 5/5 条一致",
+      "evidence": "075_verification.json",
+      "name": "independent_recompute_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物声明仅对同条件条目比较并给出差值",
+      "evidence": "075_baseline_table.md",
+      "name": "report_states_same_condition_comparison",
+      "passed": true
+    },
+    {
+      "detail": "主产物逐条列出 3 条无法比较原因",
+      "evidence": "075_baseline_table.md",
+      "name": "report_lists_incomparable_reasons",
+      "passed": true
+    },
+    {
+      "detail": "主产物不出现任何方向性或优劣性措辞",
+      "evidence": "075_baseline_table.md",
+      "name": "report_has_no_directional_claim",
+      "passed": true
+    },
+    {
+      "detail": "主产物如实声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "075_baseline_table.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "上游 2 个目标均登记可用/不可用状态",
+      "evidence": "075_comparison.json",
+      "name": "upstream_cross_references_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 80/80 通过",
+      "evidence": "075_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 075_baseline_table.md 存在",
+      "evidence": "075_baseline_comparison/outputs/075_baseline_table.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_022', 'UPSTREAM_STEP_070']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:27+00:00",
+  "metrics": {
+    "baseline_records": 5,
+    "chain_ok": true,
+    "comparable_count": 2,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "075_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/075_input.json",
+        "rows": 1,
+        "sha256": "248135584327de859e04f0b9067e36f1ad55f2b7c1558557f3e8a43d4e97943a"
+      },
+      {
+        "name": "upstream_070",
+        "origin": "UPSTREAM_STEP_070",
+        "path": "070_hypothesis_testing/outputs/070_tests.json",
+        "rows": 1,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed"
+      },
+      {
+        "name": "upstream_022",
+        "origin": "UPSTREAM_STEP_022",
+        "path": "022_contradiction_identification/outputs/022_contradictions.json",
+        "rows": 1,
+        "sha256": "6f1c83bfca7d4a16fa080b84153d4f9f1782e28a81f0bf0f39215d30ad52ad35"
+      }
+    ],
+    "incomparable_count": 3,
+    "mismatch_count": 1,
+    "missing_baseline_count": 1,
+    "missing_baseline_probe_proved": true,
+    "missing_condition_count": 1,
+    "mode": "selftest",
+    "recompute_ok": true,
+    "self_test_passed": 80,
+    "self_test_total": 80,
+    "significance_testable_count": 2,
+    "upstream_available": 2,
+    "upstream_unavailable": 0
+  },
+  "mode": "selftest",
+  "note": "四维度全部同条件才计算差值与显著性；缺基线/缺条件/条件不一致均输出无法比较并列出原因，不输出方向性判断",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "baseline_comparison",
+  "started_at": "2026-12-27T04:27:27+00:00",
+  "step": 75
+}

@@ -1,0 +1,6 @@
+decision_id,statement,provenance_kind,ref_id,origin_step,bound_section,rationale,from_failure_point
+D01,将每条件规划样本量由 24 上调为 64（主对比总样本 128）,failure_point,DES-0002,36,S5,pilot 失败点 DES-0002（030 功效反解：Cohen's d=0.5 规划下每条件 24 例功效不足）导致此变更设计；依 030 n=64/组上调，为规划值非实测。,1
+D02,断口标注一致性 kappa 未达标按接受风险处理，待真人复标重测,failure_point,DES-0003,36,S6,pilot 失败点 DES-0003（032 演练 kappa=0.6226 未达 0.7，且 role_a/role_b 非真人）导致此接受风险决策；不伪造虚高信度。,1
+D03,输入校验强制 record_id 唯一且 value 必为数值，失败显式登记不静默,failure_point,FP-0001,35,S6,pilot 失败点 FP-0001（承接 034 FAIL-002-validate，演练样本 record_id 重复、value 非数值）导致此输入校验规则变更。,1
+D04,采用手性×取向×儿茶酚单因子阶梯五条件对照矩阵并控制混杂,original_design,OD-01,0,S5,原始设计（028）即确定单因子阶梯以隔离各机制效应；各条件绑定湿度、膜厚、基底粗糙度的混杂控制，属研究者规划的原始设计。,0
+D05,主指标 M01=tau_homo/tau_rac 在结果采集前预注册冻结,original_design,OD-02,0,S4,原始设计（027）即确定主次指标预注册冻结以防事后换指标；declared_at 2026-11-18，指纹由程序复算校验。,0

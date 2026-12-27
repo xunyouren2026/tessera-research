@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>025 导师审阅记录</title></head><body>
+<h1>025 导师审阅综述记录</h1>
+<p>会话：SESS-025-CHIRAL-ADHESION-2026-11 ｜ 审阅人：研究者自审（research_agent 代执行，非导师本人） ｜ 参考日期：2026-11-15 ｜ 数据来源：RESEARCHER_INPUT</p>
+<p>requires_human=True；本页仅为结构化记录，不替代导师评审。</p>
+<h2>评审意见</h2>
+<table border="1"><tr><th>编号</th><th>严重度</th><th>章节</th><th>状态</th><th>审阅人</th><th>日期</th></tr>
+<tr><td>RC-001</td><td>blocker</td><td>矛盾与分歧（含指标错配的伪矛盾）</td><td>resolved</td><td>研究者自审（research_agent 代执行，非导师本人）</td><td>2026-11-14</td></tr>
+<tr><td>RC-002</td><td>major</td><td>研究空白</td><td>acknowledged</td><td>研究者自审（research_agent 代执行，非导师本人）</td><td>2026-11-14</td></tr>
+<tr><td>RC-003</td><td>major</td><td>领域共识</td><td>resolved</td><td>研究者自审（research_agent 代执行，非导师本人）</td><td>2026-11-14</td></tr>
+<tr><td>RC-004</td><td>minor</td><td>研究问题与分析脉络</td><td>pending</td><td>研究者自审（research_agent 代执行，非导师本人）</td><td>2026-11-14</td></tr>
+<tr><td>RC-005</td><td>suggestion</td><td>矛盾与分歧（含指标错配的伪矛盾）</td><td>pending</td><td>研究者自审（research_agent 代执行，非导师本人）</td><td>2026-11-14</td></tr>
+</table>
+<h2>075 讨论议程</h2>
+<table border="1"><tr><th>议程项</th><th>来源矛盾</th><th>优先级</th><th>守恒成立</th></tr>
+<tr><td>AG-075-e3a5a2cdef</td><td>orientation-vs-adhesion-anisotropy::f03::f04::adhesion-force|tack-energy</td><td>P2</td><td>True</td></tr>
+</table>
+<p>意见 5 条，未闭环 3 条；矛盾根源 2 个，未解决 1 个；议程项 1 个。</p>
+<h2>验收断言</h2><ul>
+<li>review_comments_nonempty：通过 — 实际评审意见 5 条</li>
+<li>every_comment_schema_valid：通过 — schema/绑定错误 0 条</li>
+<li>comment_state_machine_consistent：通过 — 逐条意见状态合法且动作历史重放终态与声明一致</li>
+<li>terminal_state_rejects_actions：通过 — 终态 resolved 对 [&#x27;acknowledge&#x27;, &#x27;resolve&#x27;] 均拒绝</li>
+<li>contradiction_roots_nonempty：通过 — 矛盾根源条目 2 个</li>
+<li>confirmed_roots_have_full_triple：通过 — checked 1 条 confirmed 记录的确认人/日期</li>
+<li>mentor_understanding_confirmation_present：通过 — 完整确认 1/2 条</li>
+<li>unresolved_contradictions_enter_075_agenda：通过 — 守恒=True, 未解决=1, 议程项=1</li>
+<li>agenda_items_deduplicated：通过 — 议程主来源 1 个，去重后 1 个</li>
+<li>agenda_items_have_valid_priority：通过 — 议程项编号与优先级符合枚举</li>
+<li>severity_stats_total_matches_comments：通过 — 严重度合计 5、状态合计 5、意见数 5</li>
+<li>unclosed_detection_count_consistent：通过 — 未闭环 3 条</li>
+<li>unresolved_root_count_consistent：通过 — 未解决矛盾 1 个</li>
+<li>comment_section_citation_bindings_valid：通过 — 绑定错误 0 条</li>
+<li>structured_json_roundtrip：通过 — 意见/矛盾根源/议程项 JSON 往返一致</li>
+<li>report_contains_all_ids：通过 — Markdown 报告含全部意见编号与议程项编号</li>
+<li>report_declares_origin_and_human：通过 — 报告声明数据来源 RESEARCHER_INPUT 与人工参与</li>
+<li>report_states_acceptance_criterion：通过 — 报告回写原始验收标准，便于人工复核</li>
+<li>comments_csv_row_count_matches：通过 — CSV 行数 5 应等于意见数 5</li>
+<li>agenda_csv_row_count_matches：通过 — 议程 CSV 行数 1 应等于议程项数 1</li>
+<li>module_self_test_all_passed：通过 — 内嵌自测 115/115 通过</li>
+<li>transition_jsonl_count_matches：通过 — JSONL 记录 5 应等于意见数 5</li>
+</ul></body></html>

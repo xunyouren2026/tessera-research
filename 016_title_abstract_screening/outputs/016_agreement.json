@@ -1,0 +1,32 @@
+{
+  "recompute_note": "可从主产物 CSV 的 reviewer_a/reviewer_b 两列复算 列联表、kappa、po、pe 与百分比一致率",
+  "report": {
+    "agreement_count": 109,
+    "categories": [
+      "include",
+      "exclude"
+    ],
+    "ci_high": 0.436735,
+    "ci_low": 0.012029,
+    "cohens_kappa": 0.224382,
+    "confidence": 0.95,
+    "confusion": {
+      "exclude": {
+        "exclude": 101,
+        "include": 38
+      },
+      "include": {
+        "exclude": 0,
+        "include": 8
+      }
+    },
+    "disagreement_count": 38,
+    "expected_agreement": 0.666713,
+    "formula": "kappa=(po-pe)/(1-pe); po=diag/n; pe=sum(row[c]*col[c])/n^2; se≈sqrt(po(1-po)/(n(1-pe)^2))",
+    "kappa_standard_error": 0.108345,
+    "observed_agreement": 0.741497,
+    "percent_agreement": 0.741497,
+    "total": 147
+  },
+  "step": 16
+}

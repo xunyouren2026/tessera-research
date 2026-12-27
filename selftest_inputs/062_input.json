@@ -1,0 +1,211 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "run_ref": "RUN-062-SELFTEST-0001",
+  "environments": [
+    {
+      "env_id": "ENV-057-A",
+      "os": "Windows-10-Education",
+      "runtime": "CPython-3.13",
+      "python_version": "3.13.14",
+      "seed": 20261115,
+      "config_digest": "cfg-057-a",
+      "note": "实验运行登记 A"
+    },
+    {
+      "env_id": "ENV-059-B",
+      "os": "Linux-5.15",
+      "runtime": "CPython-3.13",
+      "python_version": "3.13.14",
+      "seed": 20261115,
+      "config_digest": "cfg-059-b",
+      "note": "实验运行登记 B"
+    },
+    {
+      "env_id": "ENV-061-C",
+      "os": "Windows-10-Education",
+      "runtime": "CPython-3.13",
+      "python_version": "3.13.14",
+      "seed": 20261117,
+      "config_digest": "cfg-061-c",
+      "note": "实验运行登记 C"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "FC-0001",
+      "input_snapshot": {
+        "query": "run batch 1",
+        "params": {"replication": 3, "seed": 20261115}
+      },
+      "expected": "a numeric vector of length 12",
+      "actual": "an empty vector of length 0",
+      "env_ref": "ENV-057-A",
+      "source_step": 57,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "data_missing",
+      "severity": "high",
+      "timestamp": "2026-11-10T09:00:00+00:00",
+      "evidence_ref": "057_run_log.jsonl#L4"
+    },
+    {
+      "case_id": "FC-0002",
+      "input_snapshot": {
+        "query": "fetch shard 2",
+        "params": {"timeout_s": 30}
+      },
+      "expected": "shard payload returned within 30 seconds",
+      "actual": "request timed out after 30s",
+      "env_ref": "ENV-057-A",
+      "source_step": 57,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "timeout",
+      "severity": "medium",
+      "timestamp": "2026-11-10T09:01:00+00:00",
+      "evidence_ref": "057_run_log.jsonl#L7"
+    },
+    {
+      "case_id": "FC-0003",
+      "input_snapshot": {
+        "query": "recompute metric",
+        "params": {"tolerance": 0.001}
+      },
+      "expected": "metric within declared tolerance band",
+      "actual": "metric 0.812 versus expected 0.807",
+      "env_ref": "ENV-059-B",
+      "source_step": 59,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "numeric_divergence",
+      "severity": "critical",
+      "timestamp": "2026-11-10T09:02:00+00:00",
+      "evidence_ref": "059_metric_log.jsonl#L2"
+    },
+    {
+      "case_id": "FC-0004",
+      "input_snapshot": {
+        "query": "validate row schema",
+        "params": {"row": 7}
+      },
+      "expected": "row 7 passes schema validation",
+      "actual": "assertion raised on row 7",
+      "env_ref": "ENV-059-B",
+      "source_step": 59,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "assertion_mismatch",
+      "severity": "low",
+      "timestamp": "2026-11-10T09:03:00+00:00",
+      "evidence_ref": "059_validation_log.jsonl#L9"
+    },
+    {
+      "case_id": "FC-0005",
+      "input_snapshot": {
+        "query": "open results shard 3",
+        "params": {"shard": 3}
+      },
+      "expected": "results shard 3 opens for reading",
+      "actual": "cannot open results shard 3",
+      "env_ref": "ENV-061-C",
+      "source_step": 61,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "io_error",
+      "severity": "high",
+      "timestamp": "2026-11-10T09:04:00+00:00",
+      "evidence_ref": "061_shard_log.jsonl#L1"
+    },
+    {
+      "case_id": "FC-0006",
+      "input_snapshot": {
+        "query": "load run config",
+        "params": {"seed": 20261115}
+      },
+      "expected": "run config seed matches declared seed",
+      "actual": "seed mismatch in run config",
+      "env_ref": "ENV-061-C",
+      "source_step": 60,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "config_error",
+      "severity": "medium",
+      "timestamp": "2026-11-10T09:05:00+00:00",
+      "evidence_ref": "060_config_log.jsonl#L5"
+    },
+    {
+      "case_id": "FC-0007",
+      "input_snapshot": {
+        "query": "dispatch worker 4",
+        "params": {"worker": 4}
+      },
+      "expected": "worker 4 exits with status 0",
+      "actual": "worker exited with signal 9",
+      "env_ref": "ENV-057-A",
+      "source_step": 58,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "crash",
+      "severity": "critical",
+      "timestamp": "2026-11-10T09:06:00+00:00",
+      "evidence_ref": "058_worker_log.jsonl#L3"
+    },
+    {
+      "case_id": "FC-0008",
+      "input_snapshot": {
+        "query": "dispatch worker 4",
+        "params": {"worker": 4}
+      },
+      "expected": "worker 4 exits with status 0",
+      "actual": "worker exited with signal 9",
+      "env_ref": "ENV-057-A",
+      "source_step": 58,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "crash",
+      "severity": "critical",
+      "timestamp": "2026-11-10T09:06:00+00:00",
+      "evidence_ref": "058_worker_log.jsonl#L3"
+    },
+    {
+      "case_id": "FC-0009",
+      "input_snapshot": {
+        "query": "fetch shard 2",
+        "params": {"timeout_s": 30}
+      },
+      "expected": "shard payload returned within 30 seconds",
+      "actual": "request timed out after 31s",
+      "env_ref": "ENV-057-A",
+      "source_step": 57,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "timeout",
+      "severity": "medium",
+      "timestamp": "2026-11-10T09:07:00+00:00",
+      "evidence_ref": "057_run_log.jsonl#L8"
+    },
+    {
+      "case_id": "FC-0901",
+      "input_snapshot": {
+        "query": "probe missing expected",
+        "params": {}
+      },
+      "actual": "no expected value supplied",
+      "env_ref": "ENV-057-A",
+      "source_step": 57,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "data_missing",
+      "severity": "low",
+      "timestamp": "2026-11-10T09:08:00+00:00",
+      "evidence_ref": "062_review_log.jsonl#L1"
+    },
+    {
+      "case_id": "FC-0902",
+      "input_snapshot": {
+        "query": "probe dangling env",
+        "params": {}
+      },
+      "expected": "case resolves to a registered environment",
+      "actual": "env_ref points to an unregistered id",
+      "env_ref": "ENV-GHOST-Z",
+      "source_step": 61,
+      "run_ref": "RUN-062-SELFTEST-0001",
+      "failure_category": "config_error",
+      "severity": "medium",
+      "timestamp": "2026-11-10T09:09:00+00:00",
+      "evidence_ref": "062_review_log.jsonl#L2"
+    }
+  ]
+}

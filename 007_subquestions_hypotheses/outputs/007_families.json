@@ -1,0 +1,89 @@
+{
+  "bijection": {
+    "duplicate_links": [],
+    "duplicate_subquestion_ids": [],
+    "hypothesis_count": 3,
+    "hypothesis_links": [
+      "SQ1",
+      "SQ2",
+      "SQ3"
+    ],
+    "is_bijective": true,
+    "missing_hypothesis_for": [],
+    "orphan_hypothesis_links": [],
+    "subquestion_count": 3,
+    "subquestion_ids": [
+      "SQ1",
+      "SQ2",
+      "SQ3"
+    ]
+  },
+  "families": [
+    {
+      "bonferroni_alpha": 0.025,
+      "correction": "holm",
+      "family_alpha": 0.05,
+      "family_id": "FAM-01",
+      "holm_thresholds": [
+        0.025,
+        0.05
+      ],
+      "member_count": 2,
+      "member_ids": [
+        "H1",
+        "H2"
+      ],
+      "per_hypothesis_alpha": 0.025,
+      "sidak_alpha": 0.025320565519103666,
+      "source_family": "F-EFFECT"
+    },
+    {
+      "bonferroni_alpha": 0.05,
+      "correction": "holm",
+      "family_alpha": 0.05,
+      "family_id": "FAM-02",
+      "holm_thresholds": [
+        0.05
+      ],
+      "member_count": 1,
+      "member_ids": [
+        "H3"
+      ],
+      "per_hypothesis_alpha": 0.05,
+      "sidak_alpha": 0.050000000000000044,
+      "source_family": "F-SAFETY"
+    }
+  ],
+  "multiple_correction": {
+    "bonferroni_alphas": [
+      0.025,
+      0.05
+    ],
+    "family_count": 2,
+    "holm_threshold_lengths": [
+      2,
+      1
+    ],
+    "per_family_alpha": [
+      0.025,
+      0.05
+    ],
+    "reference_bh_adjusted": [
+      0.04,
+      0.04,
+      0.04,
+      0.04
+    ],
+    "reference_holm_adjusted": [
+      0.04,
+      0.06,
+      0.06,
+      0.06
+    ],
+    "sidak_alphas": [
+      0.02532057,
+      0.05
+    ],
+    "total_hypotheses": 3
+  }
+}

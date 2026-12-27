@@ -1,0 +1,508 @@
+{
+  "aggregate": {
+    "accuracy": 1.0,
+    "correct": 12,
+    "failed": 3,
+    "failure_reasons": {
+      "dimension_mismatch": 1,
+      "empty_feature_vector": 1,
+      "missing_feature_vector": 1
+    },
+    "incorrect": 0,
+    "mean_confidence": 0.822997,
+    "per_output": {
+      "irrelevant": 2,
+      "partial": 3,
+      "relevant": 4,
+      "undecidable": 3
+    },
+    "success": 12,
+    "total": 15
+  },
+  "algorithm": {
+    "feature_dim": 4,
+    "label_enum": [
+      "relevant",
+      "irrelevant",
+      "partial",
+      "undecidable"
+    ],
+    "name": "improved_linear_softmax_v2",
+    "score_threshold": 0.0,
+    "seed_delta_scale": 0.05,
+    "strategy": "seed_calibrated_bias",
+    "temperature": 1.0
+  },
+  "baseline_condition_source": "input_declared_baseline",
+  "baseline_conditions": {
+    "environment_snapshot_id": "ENV-057-CPU-01",
+    "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "protocol_version": "PROTO-057-FROZEN-01",
+    "seed": 20261115,
+    "system_id": "baseline_system_v1"
+  },
+  "condition_parity": {
+    "baseline_source": "input_declared_baseline",
+    "compared_fields": [
+      "seed",
+      "environment_snapshot_id",
+      "evaluation_set_sha256",
+      "protocol_version"
+    ],
+    "comparisons": [
+      {
+        "baseline_value": "20261115",
+        "field": "seed",
+        "improved_value": "20261115",
+        "match": true
+      },
+      {
+        "baseline_value": "ENV-057-CPU-01",
+        "field": "environment_snapshot_id",
+        "improved_value": "ENV-057-CPU-01",
+        "match": true
+      },
+      {
+        "baseline_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+        "field": "evaluation_set_sha256",
+        "improved_value": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+        "match": true
+      },
+      {
+        "baseline_value": "PROTO-057-FROZEN-01",
+        "field": "protocol_version",
+        "improved_value": "PROTO-057-FROZEN-01",
+        "match": true
+      }
+    ],
+    "mismatch_fields": [],
+    "ok": true
+  },
+  "conservation": {
+    "expected_total": 15,
+    "failed": 3,
+    "input_hash_mismatches": [],
+    "issues": [],
+    "ok": true,
+    "success": 12,
+    "total": 15,
+    "unique_ids": 15
+  },
+  "determinism": {
+    "byte_identical": true,
+    "first_core_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+    "reruns": 2,
+    "second_core_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+    "seed": 20261115
+  },
+  "environment_reference": {
+    "captured_at_utc": "2026-11-15T08:00:00Z",
+    "executor": "researchkit execution.runner E1",
+    "platform": "win32",
+    "python_version": "3.13.12",
+    "snapshot_sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9"
+  },
+  "evaluation_set_id": "EVAL-SET-051-FROZEN-v1",
+  "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+  "evaluation_set_size": 15,
+  "expected_failures_declared": 3,
+  "generated_at_utc": "2026-12-27T04:27:25+00:00",
+  "hash_chain": [
+    {
+      "hash": "d24cfed6648e8565ed403297d78475519799a8183f14557b53646926c5f07ec4",
+      "prev_hash": "",
+      "sample_id": "S001"
+    },
+    {
+      "hash": "eee918feb7aed65043027fcad472ec91cfaed2471ba6782dceeb542af4e0b598",
+      "prev_hash": "d24cfed6648e8565ed403297d78475519799a8183f14557b53646926c5f07ec4",
+      "sample_id": "S002"
+    },
+    {
+      "hash": "f966f45a1c8eb13b3c66d1904e3b13f8b8096059ab33fe801b1c5a12cb53b511",
+      "prev_hash": "eee918feb7aed65043027fcad472ec91cfaed2471ba6782dceeb542af4e0b598",
+      "sample_id": "S003"
+    },
+    {
+      "hash": "e0689dfd6ccc7dfad64426d850b1c684757f2375e42370d569f61217becf2191",
+      "prev_hash": "f966f45a1c8eb13b3c66d1904e3b13f8b8096059ab33fe801b1c5a12cb53b511",
+      "sample_id": "S004"
+    },
+    {
+      "hash": "6b765e3507dd0a6ff6e63214cb6f1331f6a4e8aface2203517479ef01c58e522",
+      "prev_hash": "e0689dfd6ccc7dfad64426d850b1c684757f2375e42370d569f61217becf2191",
+      "sample_id": "S005"
+    },
+    {
+      "hash": "4516528fd7df3eb7614615968ed0a3bf8fdf6cf596dacbfd6d430988c2aeb544",
+      "prev_hash": "6b765e3507dd0a6ff6e63214cb6f1331f6a4e8aface2203517479ef01c58e522",
+      "sample_id": "S006"
+    },
+    {
+      "hash": "f58ae6954f4d112488396d4a26d129dece43fcfc85a38ae689302faaa0857afd",
+      "prev_hash": "4516528fd7df3eb7614615968ed0a3bf8fdf6cf596dacbfd6d430988c2aeb544",
+      "sample_id": "S007"
+    },
+    {
+      "hash": "9a4664b40407c16c6aa16d88b4720925409f7a9d38a313bfc36feea275406907",
+      "prev_hash": "f58ae6954f4d112488396d4a26d129dece43fcfc85a38ae689302faaa0857afd",
+      "sample_id": "S008"
+    },
+    {
+      "hash": "1d95f44c3728444b9693f37be91da7bc85473544477fe35c7a3a62e7b8b837e5",
+      "prev_hash": "9a4664b40407c16c6aa16d88b4720925409f7a9d38a313bfc36feea275406907",
+      "sample_id": "S009"
+    },
+    {
+      "hash": "bbbdaae63465c08fcd165c1757787b47d1cb4f94d69af9c350a6320ab666027f",
+      "prev_hash": "1d95f44c3728444b9693f37be91da7bc85473544477fe35c7a3a62e7b8b837e5",
+      "sample_id": "S010"
+    },
+    {
+      "hash": "3b961b5e3f8f1b47ebd199fbe6212cb11fcb4b129f004774a991e565b65b6d7e",
+      "prev_hash": "bbbdaae63465c08fcd165c1757787b47d1cb4f94d69af9c350a6320ab666027f",
+      "sample_id": "S011"
+    },
+    {
+      "hash": "fff9d061c568f69d391e985a1bd25e72bc58ae0329b26a55e526838371355229",
+      "prev_hash": "3b961b5e3f8f1b47ebd199fbe6212cb11fcb4b129f004774a991e565b65b6d7e",
+      "sample_id": "S012"
+    },
+    {
+      "hash": "be07d50c8efb292d478aa4a629b7bf2bdf5dfc0093540c3a87e517be61ab0e4e",
+      "prev_hash": "fff9d061c568f69d391e985a1bd25e72bc58ae0329b26a55e526838371355229",
+      "sample_id": "S013"
+    },
+    {
+      "hash": "f3d1da94cb7a71b1c7ebeda26837865ee7cbb1d71b38d426c8925cc7bc4899ac",
+      "prev_hash": "be07d50c8efb292d478aa4a629b7bf2bdf5dfc0093540c3a87e517be61ab0e4e",
+      "sample_id": "S014"
+    },
+    {
+      "hash": "8fc6a9b0ecdc773638db31ce974fe247a32aead26ded6fe62adb1e4cfb4b8520",
+      "prev_hash": "f3d1da94cb7a71b1c7ebeda26837865ee7cbb1d71b38d426c8925cc7bc4899ac",
+      "sample_id": "S015"
+    }
+  ],
+  "improved_run_conditions": {
+    "environment_snapshot_id": "ENV-057-CPU-01",
+    "evaluation_set_sha256": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+    "protocol_version": "PROTO-057-FROZEN-01",
+    "seed": 20261115,
+    "system_id": "improved_system_v2"
+  },
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "protocol_reference": {
+    "failure_policy": "失败样本保留并计数；总数 = 成功 + 失败",
+    "frozen_at_utc": "2026-11-14T23:00:00Z",
+    "retry_policy": "no_retry_keep_failure；无效特征向量直接判失败样本并保留",
+    "rounds": 1,
+    "sampling_policy": "full_census_no_sampling"
+  },
+  "results": [
+    {
+      "correct": true,
+      "elapsed_ms": 0.0346,
+      "error": "",
+      "input_sha256": "bd1aa5eafe00c30a1fb71100c9404810d49065466321fdb849b69c6966d0de5a",
+      "output": "relevant",
+      "probabilities": [
+        0.996206,
+        0.000924,
+        0.001378,
+        0.001492
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S001",
+      "score": 0.996206,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0275,
+      "error": "",
+      "input_sha256": "6229cc6216f5fdd90344115a4465bed3b25d5f88b0319c6bdd28dffc709c9cab",
+      "output": "irrelevant",
+      "probabilities": [
+        0.000695,
+        0.996212,
+        0.00167,
+        0.001423
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S002",
+      "score": 0.996212,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0248,
+      "error": "",
+      "input_sha256": "af93ae74fce08cd13e23ed967e8c6d2bab5aa3862ee0140b9eab429ab663c51e",
+      "output": "partial",
+      "probabilities": [
+        0.000921,
+        0.001545,
+        0.996271,
+        0.001263
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S003",
+      "score": 0.996271,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0235,
+      "error": "",
+      "input_sha256": "a563385dd5b935060dacc8dee389957c3d10c43591a9f0d289372ac0e98926e2",
+      "output": "undecidable",
+      "probabilities": [
+        0.001267,
+        0.001656,
+        0.002145,
+        0.994932
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S004",
+      "score": 0.994932,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.025,
+      "error": "",
+      "input_sha256": "7bd2d8d9ddfc231daad50e7881ea3f9a92ab961d7247ad8730835ca09433e062",
+      "output": "relevant",
+      "probabilities": [
+        0.981528,
+        0.004082,
+        0.00872,
+        0.00567
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S005",
+      "score": 0.981528,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0245,
+      "error": "",
+      "input_sha256": "4430c2dd6634f9834dda55441e2f7ca66107c188d1e215707c16b99d08e0c18e",
+      "output": "irrelevant",
+      "probabilities": [
+        0.002406,
+        0.98789,
+        0.005337,
+        0.004367
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S006",
+      "score": 0.98789,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0211,
+      "error": "",
+      "input_sha256": "d039414bb080bfdf44e2e2fa1c82a71027fab28fbc8d9c1c7742571996c268b0",
+      "output": "partial",
+      "probabilities": [
+        0.002252,
+        0.003779,
+        0.990785,
+        0.003184
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S007",
+      "score": 0.990785,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0211,
+      "error": "",
+      "input_sha256": "8d7271077062476bfc8d85d8a5b8b882104885979278cb0fd84872c8535d9a05",
+      "output": "undecidable",
+      "probabilities": [
+        0.002368,
+        0.003094,
+        0.004091,
+        0.990447
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S008",
+      "score": 0.990447,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0207,
+      "error": "",
+      "input_sha256": "8d8fd46397c9a96e6806abd8cf10c2914cefb656590239bcc9f0eea008810169",
+      "output": "relevant",
+      "probabilities": [
+        0.523832,
+        0.415157,
+        0.029598,
+        0.031412
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S009",
+      "score": 0.523832,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0205,
+      "error": "",
+      "input_sha256": "79c78a377f6e6a708ca122c25ca37e821dbf2184efc6408926767c848d242f66",
+      "output": "partial",
+      "probabilities": [
+        0.013722,
+        0.360136,
+        0.599165,
+        0.026978
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S010",
+      "score": 0.599165,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0213,
+      "error": "",
+      "input_sha256": "6148916321594f1652e101b4e9a7f4a2f53e9d4c094ce8a74348ea056ea3f063",
+      "output": "relevant",
+      "probabilities": [
+        0.307711,
+        0.243873,
+        0.238818,
+        0.209597
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S011",
+      "score": 0.307711,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": true,
+      "elapsed_ms": 0.0214,
+      "error": "",
+      "input_sha256": "98db45c61ec347f75bcf446db36f61e93643b9d682ca29b5788296d028ff164f",
+      "output": "undecidable",
+      "probabilities": [
+        0.478336,
+        0.004211,
+        0.006468,
+        0.510984
+      ],
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S012",
+      "score": 0.510984,
+      "status": "success",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": null,
+      "elapsed_ms": 0.0033,
+      "error": "missing_feature_vector",
+      "input_sha256": "ad818759b053f7178adeb9e862a1c12d00b9ec4f687b6feb52b57a8ec1aa8493",
+      "output": null,
+      "probabilities": null,
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S013",
+      "score": null,
+      "status": "failed",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": null,
+      "elapsed_ms": 0.0025,
+      "error": "empty_feature_vector",
+      "input_sha256": "af94ae59e1dc4918f48e10542d5bf074676620ddb97b3f30880ac76f923c32e7",
+      "output": null,
+      "probabilities": null,
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S014",
+      "score": null,
+      "status": "failed",
+      "system_id": "improved_system_v2"
+    },
+    {
+      "correct": null,
+      "elapsed_ms": 0.0019,
+      "error": "dimension_mismatch",
+      "input_sha256": "364ddfd01ca3ddd87ead90e2ebc378296d536b0b69b77cec1d4ecf771d693999",
+      "output": null,
+      "probabilities": null,
+      "recorded_at_utc": "2026-12-27T04:27:25+00:00",
+      "sample_id": "S015",
+      "score": null,
+      "status": "failed",
+      "system_id": "improved_system_v2"
+    }
+  ],
+  "results_sha256": "4953516300021a092d3d1cd821b83b26567f1f1f871937d5f5cf6c823dd99abd",
+  "slug": "improved_full_run",
+  "spec_acceptance": "同 057；两系统运行条件一致（同种子/同环境）",
+  "spec_duty": "改进完整跑测试集，记录结果",
+  "step": 58,
+  "system_id": "improved_system_v2",
+  "upstream_057_available": true,
+  "upstream_cross_check": {
+    "all_observed_match": true,
+    "comparisons": [
+      {
+        "declared": "20261115",
+        "field": "seed",
+        "observed": "20261115",
+        "status": "match"
+      },
+      {
+        "declared": "ENV-057-CPU-01",
+        "field": "environment_snapshot_id",
+        "observed": "ENV-057-CPU-01",
+        "status": "match"
+      },
+      {
+        "declared": "PROTO-057-FROZEN-01",
+        "field": "protocol_version",
+        "observed": "PROTO-057-FROZEN-01",
+        "status": "match"
+      },
+      {
+        "declared": "e977f29cf7507915f7624724b6426e0ffeee3d6c1f0236d37416fa4a7e7d5328",
+        "field": "evaluation_set_sha256",
+        "observed": null,
+        "status": "upstream_does_not_expose_eval_set_sha256_declared_authoritative"
+      }
+    ],
+    "evaluation_set_sha256_source": "input_declared_baseline",
+    "mismatches": [],
+    "upstream_available": true
+  },
+  "upstream_cross_check_notes": [
+    "上游 057 未提供结构化 run_conditions 块；权威基线条件取输入声明，交叉核对结果如实记录"
+  ],
+  "upstream_observations": {
+    "environment_snapshot_id": "ENV-057-CPU-01",
+    "exposes_evaluation_set_sha256": false,
+    "protocol_version": "PROTO-057-FROZEN-01",
+    "results_sha256": "ab5b63377f550dfc99052d85b2b1f06b2500d463b0ba1bdacd1eb28fc805e3ba",
+    "seed": 20261115
+  }
+}

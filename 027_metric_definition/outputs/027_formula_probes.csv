@@ -1,0 +1,5 @@
+probe_id,formula,expect_exception,intercepted,observed_exception,detail
+P01,(tau_homo+tau_rac)/(tau_90-tau_90),division_by_zero,1,FormulaDivisionByZero,分母恒为零应被拦截
+P02,tau_homo.__class__,security,1,FormulaSecurityError,属性访问字符不在白名单
+P03,tau_homo+tau_rac;t,security,1,FormulaSecurityError,分号不在白名单
+P04,(tau_homo+tau_rac,syntax,1,FormulaSyntaxError,括号不匹配应判语法错误

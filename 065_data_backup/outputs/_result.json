@@ -1,0 +1,247 @@
+{
+  "acceptance_criteria": "备份后哈希比对一致；异地/异介质一份；校验和登记",
+  "artifacts": [
+    "065_backup_manifest.json",
+    "065_backup_entries.csv",
+    "065_backup_entries.jsonl",
+    "065_checksums.sha256",
+    "065_checksums.json",
+    "065_archives.json",
+    "065_verification.json",
+    "065_self_test.json",
+    "065_backup_report.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 JSON 可解析且步骤号/slug 正确",
+      "evidence": "065_backup_manifest.json",
+      "name": "main_artifact_parses",
+      "passed": true
+    },
+    {
+      "detail": "清单含 sources/media/entries/checksums/archives/restore_drills/conservation/integrity/data_origin",
+      "evidence": "065_backup_manifest.json",
+      "name": "manifest_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "每条含 ID/源路径/备份路径/介质/字节数/双 SHA-256/时间/状态且哈希为 64 位",
+      "evidence": "065_backup_manifest.json",
+      "name": "entry_schema_nine_fields",
+      "passed": true
+    },
+    {
+      "detail": "源文件数 5 与输入一致",
+      "evidence": "065_backup_manifest.json",
+      "name": "source_count_matches_input",
+      "passed": true
+    },
+    {
+      "detail": "每个源文件真实存在于磁盘",
+      "evidence": "065_backup_manifest.json",
+      "name": "source_files_materialized_on_disk",
+      "passed": true
+    },
+    {
+      "detail": "源文件分块重算 SHA-256 与登记一致",
+      "evidence": "065_verification.json",
+      "name": "source_hashes_recompute_match",
+      "passed": true
+    },
+    {
+      "detail": "复制后源与备份 SHA-256 逐条相等",
+      "evidence": "065_backup_entries.csv",
+      "name": "all_backup_hashes_equal_source",
+      "passed": true
+    },
+    {
+      "detail": "备份副本分块重算 SHA-256 与登记一致",
+      "evidence": "065_verification.json",
+      "name": "backup_hashes_recompute_match",
+      "passed": true
+    },
+    {
+      "detail": "无哈希不一致条目（不一致即判不合格并列出）",
+      "evidence": "065_verification.json",
+      "name": "no_hash_mismatch_entries",
+      "passed": true
+    },
+    {
+      "detail": "介质/位置副本 3 份（要求 >= 2）",
+      "evidence": "065_backup_manifest.json",
+      "name": "media_count_ge_two",
+      "passed": true
+    },
+    {
+      "detail": "介质标识互异且归一化距离足够",
+      "evidence": "065_backup_manifest.json",
+      "name": "media_identifiers_distinct",
+      "passed": true
+    },
+    {
+      "detail": "至少一份异地副本，备份文件真实存在且数量守恒",
+      "evidence": "065_backup_manifest.json",
+      "name": "offsite_copy_registered_and_present",
+      "passed": true
+    },
+    {
+      "detail": "每个介质的每个备份文件真实存在",
+      "evidence": "065_backup_entries.csv",
+      "name": "each_media_backups_exist",
+      "passed": true
+    },
+    {
+      "detail": "备份守恒：源文件数 = 每份备份文件数",
+      "evidence": "065_backup_manifest.json",
+      "name": "conservation_source_equals_each_media",
+      "passed": true
+    },
+    {
+      "detail": "每个副本校验和逐条可由磁盘重算复核",
+      "evidence": "065_checksums.json",
+      "name": "checksum_registration_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "聚合清单指纹可由读回条目确定性重算",
+      "evidence": "065_checksums.json",
+      "name": "aggregate_fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "校验和文件每行 hash 与磁盘重算一致",
+      "evidence": "065_checksums.sha256",
+      "name": "sha256sum_file_matches_disk",
+      "passed": true
+    },
+    {
+      "detail": "tar.gz 归档可被标准解析器读回且成员/哈希一致",
+      "evidence": "065_archives.json",
+      "name": "tar_gz_archives_readable",
+      "passed": true
+    },
+    {
+      "detail": "zip 归档可被标准解析器读回且成员/哈希一致",
+      "evidence": "065_archives.json",
+      "name": "zip_archives_readable",
+      "passed": true
+    },
+    {
+      "detail": "恢复演练从归档解包并逐文件比对哈希一致",
+      "evidence": "065_archives.json",
+      "name": "restore_drills_all_match",
+      "passed": true
+    },
+    {
+      "detail": "备份内容被改后复算判不一致、删源判缺失",
+      "evidence": "065_verification.json",
+      "name": "tamper_and_missing_detection",
+      "passed": true
+    },
+    {
+      "detail": "磁盘状态核验无缺源/损坏/篡改问题",
+      "evidence": "065_verification.json",
+      "name": "disk_state_no_integrity_issues",
+      "passed": true
+    },
+    {
+      "detail": "JSON 主产物 + CSV/JSONL/Markdown + 校验和文件均存在且可解析",
+      "evidence": "065_backup_entries.csv",
+      "name": "multi_format_artifacts_parse",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 >= 40 且全部通过",
+      "evidence": "065_self_test.json",
+      "name": "embedded_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物声明数据来源且运行期存在输入血缘",
+      "evidence": "065_backup_manifest.json",
+      "name": "data_provenance_declared",
+      "passed": true
+    },
+    {
+      "detail": "主产物 065_backup_manifest.json 存在",
+      "evidence": "065_data_backup/outputs/065_backup_manifest.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 25 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_064']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:26+00:00",
+  "metrics": {
+    "aggregate_fingerprint": "6d73753c8ba1fc1939b706bc1cdd8d8efd57c9d0a57e76c79c251ab2bd93a6de",
+    "archive_count": 6,
+    "archive_formats": [
+      "tar.gz",
+      "zip"
+    ],
+    "backup_entry_count": 15,
+    "checksum_record_count": 15,
+    "conservation_all_equal": true,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "065_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/065_input.json",
+        "rows": 1,
+        "sha256": "55c0d10773e2b7340cc1b55190c8b7fdeea366365e2cb567ed2ef6a9a9a98cca"
+      },
+      {
+        "name": "upstream_064",
+        "origin": "UPSTREAM_STEP_064",
+        "path": "064_record_integrity_check/outputs/064_integrity_report.json",
+        "rows": 1,
+        "sha256": "ca1e4e47af067d0c6d7d22401c6ddad919883936cbfbbd92a06ae482417218bf"
+      }
+    ],
+    "disk_issue_count": 0,
+    "hash_mismatch_count": 0,
+    "media_count": 3,
+    "mode": "selftest",
+    "offsite_copies": 2,
+    "recompute_issue_count": 0,
+    "restore_drill_count": 3,
+    "self_test_passed": 98,
+    "self_test_total": 98,
+    "source_count": 5,
+    "upstream_064_available": true,
+    "upstream_064_used": true
+  },
+  "mode": "selftest",
+  "note": "源文件、备份副本、介质标识、校验和均来自真实读盘复制与分块重算；程序只做备份、核验与登记，不代写研究内容",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "data_backup",
+  "started_at": "2026-12-27T04:27:26+00:00",
+  "step": 65
+}

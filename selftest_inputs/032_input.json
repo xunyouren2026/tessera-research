@@ -1,0 +1,83 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "pilot_id": "PILOT-032-SYNTHETIC",
+  "annotation_manual_ref": "031_annotation_v1.md",
+  "categories": ["neg", "neu", "pos"],
+  "category_values": {"neg": 0.0, "neu": 1.0, "pos": 2.0},
+  "raters": ["rater_1", "rater_2", "rater_3"],
+  "missing_policy": "explicit",
+  "target_kappa": 0.7,
+  "items": [
+    {"item_id": "I001", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neg"}},
+    {"item_id": "I002", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neg"}},
+    {"item_id": "I003", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neu"}},
+    {"item_id": "I004", "labels": {"rater_1": "neg", "rater_2": "neu", "rater_3": "neg"}},
+    {"item_id": "I005", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neg"}},
+    {"item_id": "I006", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neu"}},
+    {"item_id": "I007", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neg"}},
+    {"item_id": "I008", "labels": {"rater_1": "neu", "rater_2": "neg", "rater_3": "neu"}},
+    {"item_id": "I009", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neu"}},
+    {"item_id": "I010", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neu"}},
+    {"item_id": "I011", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I012", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I013", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "neu"}},
+    {"item_id": "I014", "labels": {"rater_1": "pos", "rater_2": "neu", "rater_3": "pos"}},
+    {"item_id": "I015", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I016", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neg"}},
+    {"item_id": "I017", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neu"}},
+    {"item_id": "I018", "labels": {"rater_1": "neg", "rater_2": "neu", "rater_3": "neg"}},
+    {"item_id": "I019", "labels": {"rater_1": "neu", "rater_2": "neg", "rater_3": "neu"}},
+    {"item_id": "I020", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neu"}},
+    {"item_id": "I021", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I022", "labels": {"rater_1": "pos", "rater_2": "neu", "rater_3": "pos"}},
+    {"item_id": "I023", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I024", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "neu"}},
+    {"item_id": "I025", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": "neg"}},
+    {"item_id": "I026", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neu"}},
+    {"item_id": "I027", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I028", "labels": {"rater_1": "neg", "rater_2": "neu", "rater_3": "neu"}},
+    {"item_id": "I029", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": "neg"}},
+    {"item_id": "I030", "labels": {"rater_1": "pos", "rater_2": "pos", "rater_3": "pos"}},
+    {"item_id": "I031", "labels": {"rater_1": "neg", "rater_2": "neg", "rater_3": null}},
+    {"item_id": "I032", "labels": {"rater_1": "neu", "rater_2": "neu", "rater_3": null}}
+  ],
+  "revision_plan": {
+    "summary": "试点未达阈值：针对低一致性标签补充边界规则、正例与反例，并安排复标；程序仅校验计划结构，不代人工批准。",
+    "actions": [
+      {
+        "action_id": "R1",
+        "target_label": "neg",
+        "issue": "neg 与 neu 的边界判定不一致，主要出现在弱否定语气的样本上",
+        "proposed_rule": "在手册 v2 中为 neg 增加「弱否定词 + 明确对象」的正例与反例，并规定与 neu 的裁决顺序",
+        "evidence_item_ids": ["I004", "I018", "I028"],
+        "owner": "标注负责人",
+        "status": "open",
+        "created_at": "2026-11-15",
+        "reviewer": ""
+      },
+      {
+        "action_id": "R2",
+        "target_label": "neu",
+        "issue": "neu 被过度使用，与 neg / pos 均出现混淆，逐标签一致性最低",
+        "proposed_rule": "收紧 neu 的适用条件，列出必须判为 neu 的三种结构与必须排除的两类情况",
+        "evidence_item_ids": ["I004", "I008", "I014", "I018", "I019", "I022", "I028"],
+        "owner": "标注负责人",
+        "status": "open",
+        "created_at": "2026-11-15",
+        "reviewer": ""
+      },
+      {
+        "action_id": "R3",
+        "target_label": "pos",
+        "issue": "pos 与 neu 在含转折结构的样本上存在少量分歧",
+        "proposed_rule": "补充 pos 在转折句中的判定示例，明确转折后主句为判定依据",
+        "evidence_item_ids": ["I014", "I022"],
+        "owner": "标注负责人",
+        "status": "open",
+        "created_at": "2026-11-15",
+        "reviewer": ""
+      }
+    ]
+  }
+}

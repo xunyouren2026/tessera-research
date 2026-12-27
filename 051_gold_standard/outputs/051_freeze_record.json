@@ -1,0 +1,60 @@
+{
+  "changelog": [
+    {
+      "change_type": "initial_freeze",
+      "new_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "note": "上一轮金标准冻结记录，供本轮语义化版本递增与变更日志累积对照使用",
+      "previous_fingerprint": "",
+      "seq": 1,
+      "timestamp": "2026-11-10T08:00:00+00:00",
+      "version": "1.0.0"
+    },
+    {
+      "change_type": "content_revision",
+      "new_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633",
+      "note": "冻结内容相对上一版本发生变化，按语义化版本递增并登记新指纹",
+      "previous_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "seq": 2,
+      "timestamp": "2026-12-27T04:27:24+00:00",
+      "version": "1.0.1"
+    }
+  ],
+  "fingerprint_algorithm": "sha256/canonical-json/gold-records",
+  "freeze_policy": "冻结后对 gold_records 的任何变更（改标签 / 删条目 / 加条目）都会改变重算指纹，与冻结指纹比对不一致即判违规",
+  "frozen_at": "2026-12-27T04:27:24+00:00",
+  "frozen_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633",
+  "integrity": {
+    "control_not_detected": true,
+    "current_set_match": true,
+    "current_set_violation": false,
+    "frozen_equals_recomputed": true,
+    "probes_all_mutations_detected": true,
+    "recomputed_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633",
+    "registered_fingerprint": "9788bc6e449180433aeefabb884fb6b2b43ee464c1314c068e425ca8a3512633"
+  },
+  "item_count": 12,
+  "tamper_probes": [
+    {
+      "detected": true,
+      "fingerprint_changed": true,
+      "mutation": "label_edit"
+    },
+    {
+      "detected": true,
+      "fingerprint_changed": true,
+      "mutation": "record_drop"
+    },
+    {
+      "detected": true,
+      "fingerprint_changed": true,
+      "mutation": "record_add"
+    },
+    {
+      "detected": false,
+      "fingerprint_changed": false,
+      "mutation": "unchanged_control"
+    }
+  ],
+  "version": "1.0.1",
+  "version_id": "gold-standard-1.0.1"
+}

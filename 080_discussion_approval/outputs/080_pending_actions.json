@@ -1,0 +1,62 @@
+{
+  "action_total": 4,
+  "actions": [
+    {
+      "action": "downgrade_or_withdraw_claim",
+      "action_id": "PA-001",
+      "action_label": "把主张降到证据上限以内或撤回该主张",
+      "claim_id": "MC02",
+      "detail": "状态 approved_above_evidence（批准但强度超证据）；当前强度 B、证据上限 C、原因代码 APPROVED_ABOVE_EVIDENCE",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "作者",
+      "reason_code": "APPROVED_ABOVE_EVIDENCE"
+    },
+    {
+      "action": "author_revise_then_reconfirm",
+      "action_id": "PA-002",
+      "action_label": "按返修要求修改主张后重新提交确认",
+      "claim_id": "MC03",
+      "detail": "状态 needs_revision（需返修）；当前强度 C、证据上限 B、原因代码 revision_requested；返修要求：补写合成子集范围与不确定性限定后重新提交确认。",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "作者",
+      "reason_code": "revision_requested"
+    },
+    {
+      "action": "withdraw_rejected_claim",
+      "action_id": "PA-003",
+      "action_label": "接受驳回结论，该主张不写入投稿稿",
+      "claim_id": "MC04",
+      "detail": "状态 rejected（已驳回）；当前强度 D、证据上限 D、原因代码 mentor_rejected",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "作者",
+      "reason_code": "mentor_rejected"
+    },
+    {
+      "action": "request_mentor_decision",
+      "action_id": "PA-004",
+      "action_label": "请导师逐条录入确认决定",
+      "claim_id": "MC05",
+      "detail": "状态 pending（待导师确认）；当前强度 C、证据上限 C、原因代码 not_confirmed",
+      "due": "2026-05-31T00:00:00+00:00",
+      "owner": "导师",
+      "reason_code": "not_confirmed"
+    }
+  ],
+  "approval_round": 1,
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "excluded_claim_ids": [
+    "MC02",
+    "MC03",
+    "MC04",
+    "MC05"
+  ],
+  "gate_state": "evidence_mismatch",
+  "manuscript_claim_ids": [
+    "MC01",
+    "MC06"
+  ],
+  "requires_human": true,
+  "run_ts": "2026-12-27T04:27:28+00:00",
+  "slug": "discussion_approval",
+  "step": 80
+}

@@ -1,0 +1,317 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "manuscript": {
+    "title": "合成自检：四层数字一致性输入",
+    "venue": "自检用虚拟刊物",
+    "language": "zh",
+    "version": "v1",
+    "draft_ref": "082_full_draft_v1/outputs/082_draft_v1.pdf"
+  },
+  "policy": {
+    "tol_abs": 1e-09,
+    "tol_rel": 0.001,
+    "major_rel": 0.01,
+    "critical_rel": 0.05,
+    "rel_floor": 1e-09,
+    "reference_mode": "priority",
+    "priority": [
+      "table",
+      "figure",
+      "body",
+      "abstract"
+    ],
+    "require_four_layers": true,
+    "max_repair_rounds": 6,
+    "max_residual_inconsistency": 0,
+    "max_unverifiable": 0,
+    "max_residual_critical": 0,
+    "max_residual_major": 0,
+    "max_info_issues": 24,
+    "max_issue_total": 80,
+    "min_metrics": 1,
+    "min_records": 4,
+    "min_metric_consistent_rate": 1.0,
+    "min_patch_coverage": 1.0
+  },
+  "metric_aliases": {
+    "分割重合": "overlap_index"
+  },
+  "records": [
+    {
+      "record_id": "r01",
+      "metric": "overlap_index",
+      "metric_label": "分割重合指标",
+      "layer": "table",
+      "value": "0.841",
+      "unit": "ratio",
+      "location": "Tab1 第2行 第3列",
+      "section": "results",
+      "context": "表格给出的重合指标"
+    },
+    {
+      "record_id": "r02",
+      "metric": "overlap_index",
+      "metric_label": "分割重合指标",
+      "layer": "figure",
+      "value": "0.841",
+      "unit": "ratio",
+      "location": "Fig1 柱A 标注",
+      "section": "results",
+      "context": "柱状图标注值"
+    },
+    {
+      "record_id": "r03",
+      "metric": "overlap_index",
+      "metric_label": "分割重合指标",
+      "layer": "body",
+      "value": "0.84",
+      "unit": "ratio",
+      "location": "正文 results 节 第2段",
+      "section": "results",
+      "context": "结果段复述"
+    },
+    {
+      "record_id": "r04",
+      "metric": "overlap_index",
+      "metric_label": "分割重合指标",
+      "layer": "abstract",
+      "value": "0.84",
+      "unit": "ratio",
+      "location": "摘要 第4句",
+      "section": "abstract",
+      "context": "摘要复述"
+    },
+    {
+      "record_id": "r05",
+      "metric": "sensitivity_index",
+      "metric_label": "灵敏度指标",
+      "layer": "table",
+      "value": "91.2%",
+      "unit": "percent",
+      "location": "Tab1 第3行 第3列",
+      "section": "results",
+      "context": "表格给出的灵敏度"
+    },
+    {
+      "record_id": "r06",
+      "metric": "sensitivity_index",
+      "metric_label": "灵敏度指标",
+      "layer": "figure",
+      "value": "91.2%",
+      "unit": "percent",
+      "location": "Fig1 柱B 标注",
+      "section": "results",
+      "context": "柱状图标注值"
+    },
+    {
+      "record_id": "r07",
+      "metric": "sensitivity_index",
+      "metric_label": "灵敏度指标",
+      "layer": "body",
+      "value": "91.4%",
+      "unit": "percent",
+      "location": "正文 results 节 第3段",
+      "section": "results",
+      "context": "结果段复述（与表格差 0.2 个百分点）"
+    },
+    {
+      "record_id": "r08",
+      "metric": "sensitivity_index",
+      "metric_label": "灵敏度指标",
+      "layer": "abstract",
+      "value": "91.2%",
+      "unit": "percent",
+      "location": "摘要 第5句",
+      "section": "abstract",
+      "context": "摘要复述"
+    },
+    {
+      "record_id": "r09",
+      "metric": "case_count",
+      "metric_label": "纳入例数",
+      "layer": "table",
+      "value": "1240",
+      "unit": "count",
+      "location": "Tab2 合计行",
+      "section": "results",
+      "context": "表格合计"
+    },
+    {
+      "record_id": "r10",
+      "metric": "case_count",
+      "metric_label": "纳入例数",
+      "layer": "figure",
+      "value": "1.24",
+      "unit": "千",
+      "location": "Fig2 柱A 标注",
+      "section": "results",
+      "context": "柱状图以千为单位标注"
+    },
+    {
+      "record_id": "r11",
+      "metric": "case_count",
+      "metric_label": "纳入例数",
+      "layer": "body",
+      "value": "1,240",
+      "unit": "count",
+      "location": "正文 results 节 第1段",
+      "section": "results",
+      "context": "结果段带千分位逗号"
+    },
+    {
+      "record_id": "r12",
+      "metric": "case_count",
+      "metric_label": "纳入例数",
+      "layer": "abstract",
+      "value": "1240",
+      "unit": "count",
+      "location": "摘要 第2句",
+      "section": "abstract",
+      "context": "摘要复述"
+    },
+    {
+      "record_id": "r13",
+      "metric": "processing_time",
+      "metric_label": "单例处理耗时",
+      "layer": "table",
+      "value": "820",
+      "unit": "ms",
+      "location": "Tab2 第2行 第2列",
+      "section": "results",
+      "context": "表格以毫秒给出"
+    },
+    {
+      "record_id": "r14",
+      "metric": "processing_time",
+      "metric_label": "单例处理耗时",
+      "layer": "figure",
+      "value": "0.82",
+      "unit": "s",
+      "location": "Fig2 柱B 标注",
+      "section": "results",
+      "context": "柱状图以秒标注"
+    },
+    {
+      "record_id": "r15",
+      "metric": "processing_time",
+      "metric_label": "单例处理耗时",
+      "layer": "body",
+      "value": "0.95",
+      "unit": "s",
+      "location": "正文 results 节 第4段",
+      "section": "results",
+      "context": "结果段复述（与表格差 0.13 s）"
+    },
+    {
+      "record_id": "r16",
+      "metric": "processing_time",
+      "metric_label": "单例处理耗时",
+      "layer": "abstract",
+      "value": "0.82",
+      "unit": "s",
+      "location": "摘要 第6句",
+      "section": "abstract",
+      "context": "摘要复述"
+    },
+    {
+      "record_id": "r17",
+      "metric": "dose_level",
+      "metric_label": "给药剂量",
+      "layer": "table",
+      "value": "12.5",
+      "unit": "mg",
+      "location": "Tab2 第3行 第2列",
+      "section": "results",
+      "context": "表格以毫克给出"
+    },
+    {
+      "record_id": "r18",
+      "metric": "dose_level",
+      "metric_label": "给药剂量",
+      "layer": "figure",
+      "value": "12500",
+      "unit": "μg",
+      "location": "Fig2 柱C 标注",
+      "section": "results",
+      "context": "柱状图以微克标注"
+    },
+    {
+      "record_id": "r19",
+      "metric": "dose_level",
+      "metric_label": "给药剂量",
+      "layer": "body",
+      "value": "12.5",
+      "unit": "mg",
+      "location": "正文 methods 节 第2段",
+      "section": "methods",
+      "context": "方法段复述"
+    },
+    {
+      "record_id": "r20",
+      "metric": "dose_level",
+      "metric_label": "给药剂量",
+      "layer": "abstract",
+      "value": "12.5",
+      "unit": "mg",
+      "location": "摘要 第7句",
+      "section": "abstract",
+      "context": "摘要复述"
+    },
+    {
+      "record_id": "r21",
+      "metric": "specificity_index",
+      "metric_label": "特异度指标",
+      "layer": "table",
+      "value": "76.8%",
+      "unit": "percent",
+      "location": "Tab1 第4行 第3列",
+      "section": "results",
+      "context": "表格给出的特异度"
+    },
+    {
+      "record_id": "r22",
+      "metric": "specificity_index",
+      "metric_label": "特异度指标",
+      "layer": "figure",
+      "value": "76.8%",
+      "unit": "percent",
+      "location": "Fig1 柱C 标注",
+      "section": "results",
+      "context": "柱状图标注值"
+    },
+    {
+      "record_id": "r23",
+      "metric": "specificity_index",
+      "metric_label": "特异度指标",
+      "layer": "body",
+      "value": "76.8%",
+      "unit": "percent",
+      "location": "正文 results 节 第5段",
+      "section": "results",
+      "context": "结果段第一次复述"
+    },
+    {
+      "record_id": "r24",
+      "metric": "specificity_index",
+      "metric_label": "特异度指标",
+      "layer": "body",
+      "value": "77.4%",
+      "unit": "percent",
+      "location": "正文 results 节 第6段",
+      "section": "results",
+      "context": "结果段第二次复述（与同层另一处矛盾）"
+    },
+    {
+      "record_id": "r25",
+      "metric": "specificity_index",
+      "metric_label": "特异度指标",
+      "layer": "abstract",
+      "value": "76.8%",
+      "unit": "percent",
+      "location": "摘要 第8句",
+      "section": "abstract",
+      "context": "摘要复述"
+    }
+  ]
+}

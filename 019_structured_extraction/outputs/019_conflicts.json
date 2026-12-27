@@ -1,0 +1,31 @@
+{
+  "conflicts": [],
+  "review_states": [
+    "disputed",
+    "pending",
+    "resolved",
+    "verified"
+  ],
+  "review_transitions": {
+    "disputed": [
+      "pending",
+      "resolved"
+    ],
+    "pending": [
+      "disputed",
+      "verified"
+    ],
+    "resolved": [
+      "disputed"
+    ],
+    "verified": [
+      "disputed"
+    ]
+  },
+  "statement": "冲突值保留双方取值与规范化值，程序不裁决；复核状态机只登记 pending/verified/disputed/resolved",
+  "summary": {
+    "by_state": {},
+    "total": 0,
+    "unresolved": 0
+  }
+}

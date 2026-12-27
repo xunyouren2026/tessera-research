@@ -1,0 +1,19 @@
+{
+  "acceptance_criteria": "分布图与原始库可对应；解读不超数据（禁过度归因）",
+  "artifacts": [],
+  "blocked": false,
+  "checks": [],
+  "error": "DistributionInputError: selftest 模式输入必须显式标注 synthetic=true",
+  "finished_at": "2026-12-27T05:44:01+00:00",
+  "metrics": {
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\research_project\\research_agent\\core.py\", line 527, in execute\n    result = self.run()\n  File \"E:\\research_project\\073_failure_distribution\\s073_failure_distribution.py\", line 1369, in run\n    self._load()\n    ~~~~~~~~~~^^\n  File \"E:\\research_project\\073_failure_distribution\\s073_failure_distribution.py\", line 1355, in _load\n    self.payload, self.config = load_input(self.ctx)\n                                ~~~~~~~~~~^^^^^^^^^^\n  File \"E:\\research_project\\073_failure_distribution\\s073_failure_distribution.py\", line 851, in load_input\n    raise DistributionInputError(\n        \"selftest 模式输入必须显式标注 synthetic=true\")\n_probe_073.DistributionInputError: selftest 模式输入必须显式标注 synthetic=true\n"
+  },
+  "mode": "selftest",
+  "note": "执行异常",
+  "ok": false,
+  "passed": false,
+  "requires_human": false,
+  "slug": "failure_distribution",
+  "started_at": "2026-12-27T05:44:01+00:00",
+  "step": 73
+}

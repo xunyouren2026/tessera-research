@@ -1,0 +1,245 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 8,
+    "slug": "feasibility_assessment",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "四维评分、风险等级、合规清单、资源组合均由输入数值计算得到；程序不代写可行性结论，不代替伦理审批，不声称资源已落实",
+    "artifacts": [
+      "008_feasibility.json",
+      "008_dimension_scores.csv",
+      "008_risk_register.csv",
+      "008_records.jsonl",
+      "008_feasibility.html",
+      "008_risk_matrix.json",
+      "008_ethics_checklist.json",
+      "008_alternatives.json",
+      "008_resource_solution.json",
+      "008_sensitivity.json",
+      "008_self_test.json",
+      "008_feasibility.md",
+      "008_verification.json"
+    ],
+    "metrics": {
+      "dimension_count": 4,
+      "indicator_count": 10,
+      "overall_score": 0.856979,
+      "overall_verdict": "above_high_reference",
+      "risk_count": 6,
+      "high_risk_count": 4,
+      "closed_high_risk_count": 4,
+      "fired_trigger_count": 1,
+      "checklist_count": 3,
+      "mandatory_recorded": 0,
+      "exact_value": 160.0,
+      "greedy_value": 160.0,
+      "upper_bound": 171.0,
+      "sensitivity_flip_count": 0,
+      "risk_concentration": 0.347015,
+      "self_test_passed": 80,
+      "self_test_total": 80,
+      "data_origin": "RESEARCHER_INPUT",
+      "upstream_probe": {
+        "step006_present": true,
+        "step007_present": true
+      },
+      "data_origins": [
+        {
+          "name": "upstream_006",
+          "path": "006_research_question/outputs/006_research_question.md",
+          "rows": 1,
+          "sha256": "6c79ba1fc3ee7e8b560c30f35cd7476ecdcf6994c1c154eab124447b288eb77a",
+          "origin": "UPSTREAM_STEP_006"
+        },
+        {
+          "name": "upstream_007",
+          "path": "007_subquestions_hypotheses/outputs/007_hypotheses.json",
+          "rows": 1,
+          "sha256": "bcbbedaffd74fcb1eae3b0d6638c45759ce3cfbf3527c85cdfd9ace818098634",
+          "origin": "UPSTREAM_STEP_007"
+        },
+        {
+          "name": "008_input",
+          "path": "inputs/008_input.json",
+          "rows": 1,
+          "sha256": "41c89844889f72fed165995227e45d83d8d0a5b39be650a3e2eb2b6a35c2e35e",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "primary_artifact_name_matches_spec",
+        "passed": true,
+        "detail": "主产物名 008_feasibility.md 与规格一致",
+        "evidence": "008_feasibility.md"
+      },
+      {
+        "name": "primary_artifact_nonempty_markdown",
+        "passed": true,
+        "detail": "主 Markdown 存在且含四维/风险/合规章节",
+        "evidence": "008_feasibility.md"
+      },
+      {
+        "name": "four_dimensions_scored",
+        "passed": true,
+        "detail": "四维得分 [('data', 0.675), ('compute', 0.96875), ('time', 0.9625), ('ethics', 0.933333)]",
+        "evidence": "008_feasibility.json"
+      },
+      {
+        "name": "weights_sum_to_one",
+        "passed": true,
+        "detail": "维度权重与各维指标权重均和为 1",
+        "evidence": "008_feasibility.json"
+      },
+      {
+        "name": "weighted_score_recomputable",
+        "passed": true,
+        "detail": "复算总体 0.856979 与存储 0.856979 一致",
+        "evidence": "008_feasibility.json"
+      },
+      {
+        "name": "indicator_normalization_recomputable",
+        "passed": true,
+        "detail": "每个指标归一化值可由原始值复算",
+        "evidence": "008_dimension_scores.csv"
+      },
+      {
+        "name": "risk_matrix_recomputable",
+        "passed": true,
+        "detail": "风险分与等级可复算，矩阵单元合计 6",
+        "evidence": "008_risk_matrix.json"
+      },
+      {
+        "name": "high_risk_have_alternatives",
+        "passed": true,
+        "detail": "高风险/临界风险 4 项均绑定替代路径",
+        "evidence": "008_alternatives.json"
+      },
+      {
+        "name": "alternative_closure_verified",
+        "passed": true,
+        "detail": "高风险闭环 4/4",
+        "evidence": "008_alternatives.json"
+      },
+      {
+        "name": "ethics_triggers_fired_when_flagged",
+        "passed": true,
+        "detail": "命中触发器 ['E09']",
+        "evidence": "008_ethics_checklist.json"
+      },
+      {
+        "name": "compliance_checklist_bound_to_triggers",
+        "passed": true,
+        "detail": "合规清单 3 条覆盖 3 个规格条目",
+        "evidence": "008_ethics_checklist.json"
+      },
+      {
+        "name": "compliance_status_honest",
+        "passed": true,
+        "detail": "清单状态仅含已录证据/待补，未声称审批通过",
+        "evidence": "008_ethics_checklist.json"
+      },
+      {
+        "name": "resource_solution_feasible",
+        "passed": true,
+        "detail": "精确解通过独立可行性复核",
+        "evidence": "008_resource_solution.json"
+      },
+      {
+        "name": "resource_solution_value_le_upper_bound",
+        "passed": true,
+        "detail": "精确值 160.0 <= 上界 171.0",
+        "evidence": "008_resource_solution.json"
+      },
+      {
+        "name": "exact_at_least_greedy",
+        "passed": true,
+        "detail": "精确 160.0 >= 贪心 160.0",
+        "evidence": "008_resource_solution.json"
+      },
+      {
+        "name": "self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 80/80 通过",
+        "evidence": "008_self_test.json"
+      },
+      {
+        "name": "csv_row_counts_match",
+        "passed": true,
+        "detail": "评分 CSV 5 行，风险 CSV 6 行",
+        "evidence": "008_dimension_scores.csv"
+      },
+      {
+        "name": "markdown_contains_all_dimensions",
+        "passed": true,
+        "detail": "报告含全部四维名称",
+        "evidence": "008_feasibility.md"
+      },
+      {
+        "name": "sensitivity_record_present_and_deterministic",
+        "passed": true,
+        "detail": "敏感性记录 8 条且可复算一致",
+        "evidence": "008_sensitivity.json"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "结构化 JSON 可完整往返",
+        "evidence": "008_feasibility.json"
+      },
+      {
+        "name": "data_origin_declared",
+        "passed": true,
+        "detail": "产物声明数据来源 RESEARCHER_INPUT",
+        "evidence": "008_feasibility.md"
+      },
+      {
+        "name": "acceptance_criterion_restated",
+        "passed": true,
+        "detail": "主产物与结构化 JSON 回写原始验收标准",
+        "evidence": "008_feasibility.md"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 008_feasibility.md 存在",
+        "evidence": "008_feasibility_assessment/outputs/008_feasibility.md"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 13 个，实际存在 13 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 22 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_006', 'UPSTREAM_STEP_007']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:33:54+00:00",
+    "finished_at": "2026-11-17T06:33:56+00:00",
+    "mode": "real"
+  }
+}

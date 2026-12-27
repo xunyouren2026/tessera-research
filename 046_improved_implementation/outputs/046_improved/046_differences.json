@@ -1,0 +1,131 @@
+{
+  "analysis": {
+    "actual_ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "added_funcs": [
+      "balanced_log_prior",
+      "calibrate_threshold",
+      "compute_idf",
+      "fingerprint_of",
+      "fit_improved_model",
+      "predict_weighted",
+      "score_weighted",
+      "temperature_softmax",
+      "tfidf_weighted_counts"
+    ],
+    "blocked": false,
+    "code_path_diff_text": "--- 044_baseline_cli.py\n+++ improved_program.py\n@@ -1,18 +1,21 @@\n-def build_vocabulary(train_samples, params)\n+def balanced_log_prior(labels, class_doc_count, n_train, alpha, mode)\n+def calibrate_threshold(model, train_samples, params, labels)\n def compute(samples, params)\n+def compute_idf(train_samples, params)\n def deterministic_split(samples, params)\n-def fingerprint(model, result, code_path)\n-def fit_model(train_samples, labels, params)\n+def fingerprint_of(model, result)\n+def fit_improved_model(train_samples, labels, params)\n def main(argv)\n def normalize_text(text, lowercase)\n-def predict_tokens(model, tokens, tie_break)\n+def predict_weighted(model, tokens, params)\n def render_csv(records)\n def render_jsonl(records)\n def render_md(result)\n-def score_tokens(model, tokens, label)\n+def score_weighted(model, tokens, label)\n def serialize(obj)\n def sha256_bytes(payload)\n-def softmax(log_scores)\n+def temperature_softmax(log_scores, temperature)\n+def tfidf_weighted_counts(tokens, idf)\n def token_counts(tokens)\n def tokenize(text, params)\n-def write_all(out_dir, result, model, code_path)\n+def write_all(out_dir, result, model)",
+    "conservation_ok": true,
+    "coverage_ratio": 1.0,
+    "declared_ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "mismatch_ids": [],
+    "orphan_ids": [],
+    "over_declared_ids": [],
+    "param_diff": [
+      {
+        "after": "grid_search",
+        "before": "none",
+        "diff_id": "D3",
+        "field": "calibration_mode"
+      },
+      {
+        "after": 0.8,
+        "before": 1.0,
+        "diff_id": "D4",
+        "field": "confidence_temperature"
+      },
+      {
+        "after": "tfidf",
+        "before": "count",
+        "diff_id": "D1",
+        "field": "feature_weighting"
+      },
+      {
+        "after": "balanced",
+        "before": "empirical",
+        "diff_id": "D2",
+        "field": "prior_mode"
+      }
+    ],
+    "removed_funcs": [
+      "build_vocabulary",
+      "fingerprint",
+      "fit_model",
+      "predict_tokens",
+      "score_tokens",
+      "softmax"
+    ],
+    "undeclared_ids": [],
+    "valid": true
+  },
+  "artifact": "046_improved",
+  "declared": [
+    {
+      "affected_field": "feature_weighting",
+      "after": "tfidf",
+      "before": "count",
+      "description": "在 044 基线原始词频(multinomial count)特征上引入平滑 IDF×次线性词频的 TF-IDF 加权（feature_weighting: count→tfidf），使 043 corpus 中判别性术语（同手性/外消旋/儿茶酚等）权重高于常见词；FIT 与 PREDICT 两阶段同时生效；新增 compute_idf/tfidf_weighted_counts 代码路径。",
+      "diff_id": "D1",
+      "kind": "parameter_and_code_path",
+      "research_question_id": "RQ-01"
+    },
+    {
+      "affected_field": "prior_mode",
+      "after": "balanced",
+      "before": "empirical",
+      "description": "把按类文档数估计的经验先验改为类别均衡先验（prior_mode: empirical→balanced，每类取 ln(1/类别数)），缓解 chinese_claim 相对 english_ref 的多数类偏斜；对应 κ 未达标后对类别不平衡的改善演练；新增 balanced_log_prior 代码路径。",
+      "diff_id": "D2",
+      "kind": "parameter_and_code_path",
+      "research_question_id": "RQ-04"
+    },
+    {
+      "affected_field": "calibration_mode",
+      "after": "grid_search",
+      "before": "none",
+      "description": "在训练集固定候选网格上搜索决策偏置并作用于逐条打分（calibration_mode: none→grid_search），基线不含任何阈值校准；演练方向性表述判别边界的可校准性；新增 calibrate_threshold 代码路径。",
+      "diff_id": "D3",
+      "kind": "parameter_and_code_path",
+      "research_question_id": "RQ-02"
+    },
+    {
+      "affected_field": "confidence_temperature",
+      "after": 0.8,
+      "before": 1.0,
+      "description": "把置信度 softmax 温度由 1.0 调为 0.8（confidence_temperature: 1.0→0.8），对 log 分数先做温度缩放再稳定归一化，演练共识主张判别置信度的表达；新增 temperature_softmax 代码路径。",
+      "diff_id": "D4",
+      "kind": "parameter_and_code_path",
+      "research_question_id": "RQ-03"
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "RQ-01",
+      "statement": "本课题核心可证伪问题：在自建胶原基粘接材料搭接剪切试片规划样本上，同手性配对(homo)相对异手性/外消旋(hetero/rac)是否抬高主因变量搭接剪切粘接强度；对应 027 预注册冻结主指标 M01=τ_homo/τ_rac（越高越好），036 设计 v2 每条件 24→64 例以提升 030 功效。本步在阶段四演进语境下以 D1（TF-IDF 加权）演练改善对含同手性/异手性/外消旋/对映选择性等判别术语的本课题主张文本的加权表征，服务于该主效应证据文本的归类演练；此为算法演练，不构成对该物理假设的检验。",
+      "title": "手性配对比例对搭接剪切粘接强度的主效应能否被检出"
+    },
+    {
+      "id": "RQ-02",
+      "statement": "承接 021 c05 与 027 冻结次指标 M02=τ_0/τ_90（取向各向异性比），考察 0/45/90 度相对取向对粘接强度的方向性调制（平行更强、垂直更弱）。本步以 D3（训练集网格搜索决策偏置校准）演练改善对平行/垂直/取向/对准等方向性表述的判别边界可校准性，属文本归类能力演练，不直接测量取向-强度关系。",
+      "title": "相对取向角对粘接各向异性的影响"
+    },
+    {
+      "id": "RQ-03",
+      "statement": "承接 021 c03 共识（两条独立实验证据同向支持、无反对证据）：儿茶酚/多巴胺官能化与超分子交联可增强软材料的水下/组织粘附。本步以 D4（温度缩放置信）演练表达分类器对含儿茶酚/多巴胺/交联/水下粘附等共识主张的判别置信度，属证据文本处理能力演练，不构成对该增强作用的实证检验。",
+      "title": "儿茶酚/多巴胺官能化对水下-组织粘附的增强作用"
+    },
+    {
+      "id": "RQ-04",
+      "statement": "032 dry-run 的 Cohen κ=0.622642<0.7 目标，revision_required=true；033 已做 v2 手册分析性修订，036 DES-0003 规划性接受该风险、待真人标注员独立复标后重测 κ（不伪造虚高 κ）。044 样本中 chinese_claim（多数）与 english_ref（少数）类别不平衡，本步以 D2（类别均衡先验）演练缓解先验偏斜对少数类的影响，为 κ 改善提供文本归类层面的能力演练，不冒充真人复标或团队共识。",
+      "title": "断口标注一致性 κ 未达标后的协议改进"
+    }
+  ]
+}

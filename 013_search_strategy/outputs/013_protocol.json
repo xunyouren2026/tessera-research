@@ -1,0 +1,360 @@
+{
+  "acceptance_criterion": "检索式逐库可复现；纳入/排除标准先于检索冻结；协议可写入综述方法章节",
+  "ast": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "children": [
+                                  {
+                                    "children": [
+                                      {
+                                        "children": [],
+                                        "kind": "FIELDTERM",
+                                        "value": {
+                                          "field": "title_abstract",
+                                          "is_phrase": true,
+                                          "term": "chiral"
+                                        }
+                                      },
+                                      {
+                                        "children": [],
+                                        "kind": "FIELDTERM",
+                                        "value": {
+                                          "field": "title_abstract",
+                                          "is_phrase": true,
+                                          "term": "chirality"
+                                        }
+                                      }
+                                    ],
+                                    "kind": "OR",
+                                    "value": null
+                                  },
+                                  {
+                                    "children": [],
+                                    "kind": "FIELDTERM",
+                                    "value": {
+                                      "field": "title_abstract",
+                                      "is_phrase": true,
+                                      "term": "enantiomer"
+                                    }
+                                  }
+                                ],
+                                "kind": "OR",
+                                "value": null
+                              },
+                              {
+                                "children": [],
+                                "kind": "FIELDTERM",
+                                "value": {
+                                  "field": "title_abstract",
+                                  "is_phrase": true,
+                                  "term": "enantioselective"
+                                }
+                              }
+                            ],
+                            "kind": "OR",
+                            "value": null
+                          },
+                          {
+                            "children": [],
+                            "kind": "FIELDTERM",
+                            "value": {
+                              "field": "title_abstract",
+                              "is_phrase": true,
+                              "term": "homochiral"
+                            }
+                          }
+                        ],
+                        "kind": "OR",
+                        "value": null
+                      },
+                      {
+                        "children": [],
+                        "kind": "FIELDTERM",
+                        "value": {
+                          "field": "title_abstract",
+                          "is_phrase": true,
+                          "term": "heterochiral"
+                        }
+                      }
+                    ],
+                    "kind": "OR",
+                    "value": null
+                  },
+                  {
+                    "children": [],
+                    "kind": "FIELDTERM",
+                    "value": {
+                      "field": "title_abstract",
+                      "is_phrase": true,
+                      "term": "racemic"
+                    }
+                  }
+                ],
+                "kind": "OR",
+                "value": null
+              },
+              {
+                "children": [],
+                "kind": "FIELDTERM",
+                "value": {
+                  "field": "title_abstract",
+                  "is_phrase": true,
+                  "term": "helical"
+                }
+              }
+            ],
+            "kind": "OR",
+            "value": null
+          },
+          {
+            "children": [],
+            "kind": "FIELDTERM",
+            "value": {
+              "field": "title_abstract",
+              "is_phrase": true,
+              "term": "cholesteric"
+            }
+          }
+        ],
+        "kind": "OR",
+        "value": null
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "children": [],
+                                "kind": "FIELDTERM",
+                                "value": {
+                                  "field": "title_abstract",
+                                  "is_phrase": true,
+                                  "term": "adhesion"
+                                }
+                              },
+                              {
+                                "children": [],
+                                "kind": "FIELDTERM",
+                                "value": {
+                                  "field": "title_abstract",
+                                  "is_phrase": true,
+                                  "term": "adhesive"
+                                }
+                              }
+                            ],
+                            "kind": "OR",
+                            "value": null
+                          },
+                          {
+                            "children": [],
+                            "kind": "FIELDTERM",
+                            "value": {
+                              "field": "title_abstract",
+                              "is_phrase": true,
+                              "term": "peel strength"
+                            }
+                          }
+                        ],
+                        "kind": "OR",
+                        "value": null
+                      },
+                      {
+                        "children": [],
+                        "kind": "FIELDTERM",
+                        "value": {
+                          "field": "title_abstract",
+                          "is_phrase": true,
+                          "term": "lap shear"
+                        }
+                      }
+                    ],
+                    "kind": "OR",
+                    "value": null
+                  },
+                  {
+                    "children": [],
+                    "kind": "FIELDTERM",
+                    "value": {
+                      "field": "title_abstract",
+                      "is_phrase": true,
+                      "term": "shear strength"
+                    }
+                  }
+                ],
+                "kind": "OR",
+                "value": null
+              },
+              {
+                "children": [],
+                "kind": "FIELDTERM",
+                "value": {
+                  "field": "title_abstract",
+                  "is_phrase": true,
+                  "term": "work of adhesion"
+                }
+              }
+            ],
+            "kind": "OR",
+            "value": null
+          },
+          {
+            "children": [],
+            "kind": "FIELDTERM",
+            "value": {
+              "field": "title_abstract",
+              "is_phrase": true,
+              "term": "tack"
+            }
+          }
+        ],
+        "kind": "OR",
+        "value": null
+      }
+    ],
+    "kind": "AND",
+    "value": null
+  },
+  "ast_tree": "AND\n  OR\n    OR\n      OR\n        OR\n          OR\n            OR\n              OR\n                OR\n                  FIELDTERM(title_abstract:chiral)\n                  FIELDTERM(title_abstract:chirality)\n                FIELDTERM(title_abstract:enantiomer)\n              FIELDTERM(title_abstract:enantioselective)\n            FIELDTERM(title_abstract:homochiral)\n          FIELDTERM(title_abstract:heterochiral)\n        FIELDTERM(title_abstract:racemic)\n      FIELDTERM(title_abstract:helical)\n    FIELDTERM(title_abstract:cholesteric)\n  OR\n    OR\n      OR\n        OR\n          OR\n            OR\n              FIELDTERM(title_abstract:adhesion)\n              FIELDTERM(title_abstract:adhesive)\n            FIELDTERM(title_abstract:peel strength)\n          FIELDTERM(title_abstract:lap shear)\n        FIELDTERM(title_abstract:shear strength)\n      FIELDTERM(title_abstract:work of adhesion)\n    FIELDTERM(title_abstract:tack)",
+  "canonical_query": "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")",
+  "canonical_query_stable": "(title_abstract:\"chiral\" OR title_abstract:\"chirality\" OR title_abstract:\"enantiomer\" OR title_abstract:\"enantioselective\" OR title_abstract:\"homochiral\" OR title_abstract:\"heterochiral\" OR title_abstract:\"racemic\" OR title_abstract:\"helical\" OR title_abstract:\"cholesteric\") AND (title_abstract:\"adhesion\" OR title_abstract:\"adhesive\" OR title_abstract:\"peel strength\" OR title_abstract:\"lap shear\" OR title_abstract:\"shear strength\" OR title_abstract:\"work of adhesion\" OR title_abstract:\"tack\")",
+  "data_origin": "RESEARCHER_INPUT",
+  "fields": [
+    "title_abstract"
+  ],
+  "notice": "检索式与纳排标准于 2026-11-17T09:00+08:00 冻结，先于任何检索执行。PRISMA 计划数为计划值，不是实测命中数，推导规则如下：records_total = 282 = OpenAlex 实测 52（filter=title_and_abstract.search:chiral,title_and_abstract.search:adhesion,from_publication_date:2024-11-15,to_publication_date:2026-11-15,has_abstract:true，2026-11-17 实测）+ Crossref 相关性截断上限 200 + arXiv 计划 30；duplicates_removed 按跨库重复率 30% 估（282×0.30≈85），依据是 OpenAlex 大量吸收 Crossref DOI；full_text_assessed 取 60、studies_included 取 15，与 004 精读矩阵 10–15 篇的规模一致。Crossref 不支持严格布尔，其 28,199 条模糊命中不可作为筛查集，故只取相关性前 200 条并注明为补充通道；arXiv 与 Semantic Scholar 在 2026-11-17 抓取时返回 429，本协议仍保留 arXiv 作为计划库，执行结果在 014 如实记录成功或失败，不预设成功。另须说明一项实现限制：本步只对 PubMed/IEEE Xplore/ACM/CNKI/Web of Science 提供库专属语法，OpenAlex/Crossref/arXiv 回退为同一套通用语法（TITLE_ABSTRACT/YEAR/LANG 通用字段代号），因此 CSV 中三库检索串字形相同；执行前须由研究者手工翻译为各库真实 API 语法（OpenAlex 用 filter=title_and_abstract.search:… 逗号即 AND；Crossref 用 query.bibliographic 加 from-pub-date/until-pub-date；arXiv 用 all:… AND all:…），翻译后的实际检索串与命中数在 014 原样记录，不以本步的通用串冒充可执行串。",
+  "operators": [
+    "AND",
+    "OR"
+  ],
+  "query_terms": [
+    "chiral",
+    "chirality",
+    "enantiomer",
+    "enantioselective",
+    "homochiral",
+    "heterochiral",
+    "racemic",
+    "helical",
+    "cholesteric",
+    "adhesion",
+    "adhesive",
+    "peel strength",
+    "lap shear",
+    "shear strength",
+    "work of adhesion",
+    "tack"
+  ],
+  "slug": "search_strategy",
+  "step": 13,
+  "strategy": {
+    "boolean_operator": "AND",
+    "concepts": [
+      {
+        "field": "title_abstract",
+        "name": "手性",
+        "synonyms": [
+          "chiral",
+          "chirality",
+          "enantiomer",
+          "enantioselective",
+          "homochiral",
+          "heterochiral",
+          "racemic",
+          "helical",
+          "cholesteric"
+        ]
+      },
+      {
+        "field": "title_abstract",
+        "name": "粘附",
+        "synonyms": [
+          "adhesion",
+          "adhesive",
+          "peel strength",
+          "lap shear",
+          "shear strength",
+          "work of adhesion",
+          "tack"
+        ]
+      }
+    ],
+    "criteria_frozen": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "databases": [
+      "OpenAlex",
+      "Crossref",
+      "arXiv"
+    ],
+    "exclusion": [
+      "E1 主题为对映体分离、色谱固定相或不对称催化，未测粘接强度",
+      "E2 只报细胞粘附或蛋白吸附，缺材料层间强度数据",
+      "E3 题录残缺或无摘要，无法判定相关性",
+      "E4 同一工作预印本与正式版并存时只留正式版",
+      "E5 非英文且非中文、无译本可读"
+    ],
+    "frozen_at": "2026-11-17T09:00:00+08:00",
+    "frozen_by": "本人（研究者；冻结先于任何检索执行，冻结后不得因检索结果修改标准）",
+    "inclusion": [
+      "I1 原始研究，检验对映体组成、手性构型或螺旋结构与材料层间粘接性能之间的关系",
+      "I2 报告至少一项可量化强度指标：剥离力、搭接剪切强度、粘附功或拉伸粘接强度",
+      "I3 材料体系为聚合物、超分子组装体或软物质胶层，允许含基底表面改性",
+      "I4 发表于 2024-11-15 至 2026-11-15，英文或中文，且有可读摘要",
+      "I5 综述仅在给出未见于原始研究的新定量数据时纳入，并单独标注类型"
+    ],
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "notice": "检索式与纳排标准于 2026-11-17T09:00+08:00 冻结，先于任何检索执行。PRISMA 计划数为计划值，不是实测命中数，推导规则如下：records_total = 282 = OpenAlex 实测 52（filter=title_and_abstract.search:chiral,title_and_abstract.search:adhesion,from_publication_date:2024-11-15,to_publication_date:2026-11-15,has_abstract:true，2026-11-17 实测）+ Crossref 相关性截断上限 200 + arXiv 计划 30；duplicates_removed 按跨库重复率 30% 估（282×0.30≈85），依据是 OpenAlex 大量吸收 Crossref DOI；full_text_assessed 取 60、studies_included 取 15，与 004 精读矩阵 10–15 篇的规模一致。Crossref 不支持严格布尔，其 28,199 条模糊命中不可作为筛查集，故只取相关性前 200 条并注明为补充通道；arXiv 与 Semantic Scholar 在 2026-11-17 抓取时返回 429，本协议仍保留 arXiv 作为计划库，执行结果在 014 如实记录成功或失败，不预设成功。另须说明一项实现限制：本步只对 PubMed/IEEE Xplore/ACM/CNKI/Web of Science 提供库专属语法，OpenAlex/Crossref/arXiv 回退为同一套通用语法（TITLE_ABSTRACT/YEAR/LANG 通用字段代号），因此 CSV 中三库检索串字形相同；执行前须由研究者手工翻译为各库真实 API 语法（OpenAlex 用 filter=title_and_abstract.search:… 逗号即 AND；Crossref 用 query.bibliographic 加 from-pub-date/until-pub-date；arXiv 用 all:… AND all:…），翻译后的实际检索串与命中数在 014 原样记录，不以本步的通用串冒充可执行串。",
+    "prisma_plan": {
+      "eligibility": {
+        "full_text_assessed": 60,
+        "full_text_excluded": 45
+      },
+      "identification": {
+        "databases": 3,
+        "duplicates_removed": 85,
+        "records_total": 282,
+        "registers": 0
+      },
+      "included": {
+        "studies_included": 15
+      },
+      "screening": {
+        "records_excluded": 137,
+        "records_screened": 197
+      }
+    },
+    "research_question": "在膜厚 20 ± 2 μm、基材同批等离子处理的玻璃—玻璃与钛—玻璃接头上，胶层对映体过量 ee 由 0% 增至 100%（9 个等距水平）时，界面粘接强度是否随 ee 非单调变化，且法向 90° 剥离与面内搭接剪切两种加载几何之间是否出现方向不一致。",
+    "strategy_version": "1.0.0",
+    "synthetic": false,
+    "time_window": {
+      "end": 2026,
+      "range": "2024-2026",
+      "start": 2024
+    }
+  },
+  "strategy_fingerprint": "3c052acb899cea566b05260488cf38aa7246e59abdb4d4d434b71340654a0022",
+  "version": "1.0.0",
+  "version_fingerprint": "e453479e62083358c57d63cb0e463d9040d76af11e53d7036d0dc6ed393c4bd2"
+}

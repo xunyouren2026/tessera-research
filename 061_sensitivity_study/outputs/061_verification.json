@@ -1,0 +1,144 @@
+{
+  "enumeration": {
+    "conserved": true,
+    "expected": 27,
+    "generated": 27,
+    "unique": 27
+  },
+  "flip_detection": {
+    "all_flips_have_thresholds": true,
+    "count": 22,
+    "ids": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V006",
+      "V008",
+      "V009",
+      "V010",
+      "V011",
+      "V012",
+      "V016",
+      "V017",
+      "V018",
+      "V019",
+      "V020",
+      "V021",
+      "V022",
+      "V023",
+      "V024",
+      "V026",
+      "V027"
+    ],
+    "thresholds": {
+      "alpha": 0.05,
+      "bootstrap_ci_level": 0.95,
+      "metric": "accuracy",
+      "min_effect": 0.02,
+      "null_reference": 0.5,
+      "pass_threshold": 0.82
+    }
+  },
+  "hash_chain": {
+    "chain_head": "c4f4263e84321ba340be1e70bc0a30f7eed8f600572c8a3c81913ef4914bcb60",
+    "chain_verified": true,
+    "genesis": "9fbbb1fa4e82040d1469647dae26e535f539b44324127547d9f0211a673ec047",
+    "n_records": 27,
+    "recomputation_verified": true
+  },
+  "predeclaration": {
+    "freeze_fingerprint": "341b8336f2b53e09e7c7e832c63e9e3ef72ddf0717a2fc133b2539054eac80c2",
+    "gap_seconds": 100800.0,
+    "valid": true
+  },
+  "recompute": {
+    "chain_recomputation_match": true,
+    "freeze_fingerprint_match": true,
+    "max_abs_metric_error": 0.0,
+    "metric_recomputation_match": true,
+    "n_recomputed": 27,
+    "recomputed_values": [
+      0.704545454545,
+      0.613636363636,
+      0.5,
+      0.863636363636,
+      0.772727272727,
+      0.659090909091,
+      0.931818181818,
+      0.863636363636,
+      0.772727272727,
+      0.818181818182,
+      0.818181818182,
+      0.818181818182,
+      0.931818181818,
+      0.931818181818,
+      0.931818181818,
+      0.954545454545,
+      0.954545454545,
+      0.954545454545,
+      0.75,
+      0.568181818182,
+      0.5,
+      0.886363636364,
+      0.795454545455,
+      0.636363636364,
+      0.931818181818,
+      0.886363636364,
+      0.795454545455
+    ]
+  },
+  "robustness": {
+    "best_variant_id": "V016",
+    "cv": 0.17562797698271151,
+    "flip_count": 22,
+    "flip_rate": 0.8148148148148148,
+    "flip_variant_ids": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V006",
+      "V008",
+      "V009",
+      "V010",
+      "V011",
+      "V012",
+      "V016",
+      "V017",
+      "V018",
+      "V019",
+      "V020",
+      "V021",
+      "V022",
+      "V023",
+      "V024",
+      "V026",
+      "V027"
+    ],
+    "metric_range": 0.4545454545454546,
+    "stdev": 0.14014757759226476,
+    "worst_variant_id": "V003"
+  },
+  "runtime_guard": {
+    "declared_ids": [
+      "D1_threshold",
+      "D2_feature_weight",
+      "D3_temperature"
+    ],
+    "guard_passed": true,
+    "n_observations": 2,
+    "observed_ids": [
+      "D1_threshold",
+      "D2_feature_weight"
+    ],
+    "undeclared_blocked": []
+  },
+  "self_test": {
+    "all_passed": true,
+    "passed": 137,
+    "total": 137
+  }
+}

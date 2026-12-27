@@ -1,0 +1,299 @@
+{
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "hypotheses": [
+    {
+      "hypothesis_id": "H1",
+      "statement": "改进方法在整体准确率上高于基线"
+    },
+    {
+      "hypothesis_id": "H2",
+      "statement": "改进方法在分层 A 上存在可检出差异"
+    },
+    {
+      "hypothesis_id": "H3",
+      "statement": "改进方法在低资源条件下达到预设阈值"
+    }
+  ],
+  "input_fingerprint": "cf117f398a70a75e916bbba709db993d0f20a824acd7bfc1d0cdb63a7f340092",
+  "negative_results": [
+    {
+      "finding_id": "N1",
+      "hypothesis_id": "H2",
+      "kind": "no_significant_difference",
+      "marker": "NEG:N1",
+      "source_file": "RF3",
+      "statement": "分层 A 两组差异未达显著"
+    },
+    {
+      "finding_id": "N2",
+      "hypothesis_id": "H3",
+      "kind": "below_threshold",
+      "marker": "NEG:N2",
+      "source_file": "RF4",
+      "statement": "低资源条件下改进方法未达阈值"
+    },
+    {
+      "finding_id": "N3",
+      "hypothesis_id": "H1",
+      "kind": "no_improvement",
+      "marker": "NEG:N3",
+      "source_file": "RF2",
+      "statement": "子集 B 上改进方法相对基线无提升"
+    }
+  ],
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "result_files": [
+    {
+      "file_id": "RF1",
+      "metrics": [
+        {
+          "formula": {
+            "denominator": 100,
+            "numerator": 72,
+            "op": "ratio"
+          },
+          "key": "baseline_acc",
+          "note": "",
+          "unit": "",
+          "value": 0.72
+        },
+        {
+          "formula": {
+            "denominator": 100,
+            "numerator": 86,
+            "op": "ratio"
+          },
+          "key": "improved_acc",
+          "note": "",
+          "unit": "",
+          "value": 0.86
+        },
+        {
+          "formula": {
+            "left": 0.86,
+            "op": "diff",
+            "right": 0.72
+          },
+          "key": "acc_gain",
+          "note": "",
+          "unit": "",
+          "value": 0.14
+        }
+      ],
+      "note": "整体准确率与差值登记",
+      "path": "058_improved_full_run/outputs/058_metrics.json",
+      "sha256": "9f2c1e6ab4d80573f0c1a6d2e4b7c90a13d5e8f260b4c7d1a93e5f6082b4c7d1a9"
+    },
+    {
+      "file_id": "RF2",
+      "metrics": [
+        {
+          "formula": {
+            "items": [
+              5,
+              7
+            ],
+            "op": "sum"
+          },
+          "key": "positive_count",
+          "note": "",
+          "unit": "例",
+          "value": 12.0
+        },
+        {
+          "formula": {
+            "items": [
+              4,
+              5
+            ],
+            "op": "sum"
+          },
+          "key": "negative_count",
+          "note": "",
+          "unit": "例",
+          "value": 9.0
+        },
+        {
+          "formula": {
+            "items": [
+              12,
+              9
+            ],
+            "op": "sum"
+          },
+          "key": "total_count",
+          "note": "",
+          "unit": "例",
+          "value": 21.0
+        }
+      ],
+      "note": "对照例数登记",
+      "path": "057_baseline_full_run/outputs/057_counts.json",
+      "sha256": "3a7d0b95e2c1f4806db73e5c90a1f2b4d6e8c0a3579b1d4e6f80a2c5b7d9e1f304"
+    },
+    {
+      "file_id": "RF3",
+      "metrics": [
+        {
+          "formula": {
+            "op": "literal",
+            "value": 0.41
+          },
+          "key": "h2_pvalue",
+          "note": "",
+          "unit": "",
+          "value": 0.41
+        },
+        {
+          "formula": {
+            "left": 0.515,
+            "op": "diff",
+            "right": 0.485
+          },
+          "key": "h2_effect",
+          "note": "",
+          "unit": "",
+          "value": 0.03
+        }
+      ],
+      "note": "分层 A 检验登记，p 值以逐字匹配方式登记",
+      "path": "061_sensitivity_study/outputs/061_h2.json",
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    },
+    {
+      "file_id": "RF4",
+      "metrics": [
+        {
+          "formula": {
+            "denominator": 100,
+            "numerator": 61,
+            "op": "ratio"
+          },
+          "key": "low_resource_acc",
+          "note": "",
+          "unit": "",
+          "value": 0.61
+        },
+        {
+          "formula": {
+            "op": "literal",
+            "value": 0.7
+          },
+          "key": "threshold",
+          "note": "",
+          "unit": "",
+          "value": 0.7
+        }
+      ],
+      "note": "低资源条件准确率与阈值登记",
+      "path": "060_ablation_study/outputs/060_low_resource.json",
+      "sha256": "7d1f3a5b9c02e4681ad3f6b8c0e2a4d7f91b3c5e6082a4d7f90b1c3e5a7d9f2b4c"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "总体指标",
+      "hypothesis_ids": [
+        "H1"
+      ],
+      "kind": "results",
+      "number": "3.1",
+      "paragraphs": [
+        "针对假设 @H1，在评测集上，基线方法准确率为 0.720 [@RF1:baseline_acc]，改进方法准确率为 0.860 [@RF1:improved_acc]；两者差值 0.140 [@RF1:acc_gain]。",
+        "阳性对照 12 例 [@RF2:positive_count]，阴性对照 9 例 [@RF2:negative_count]，合计 21 例 [@RF2:total_count]。"
+      ],
+      "tables": [
+        "| 指标 | 基线 | 改进 | 差值 |\n|---|---|---|---|\n| 准确率 | 0.720 | 0.860 | 0.140 |",
+        "| 对照 | 例数 |\n|---|---|\n| 阳性 | 12 |\n| 阴性 | 9 |\n| 合计 | 21 |"
+      ]
+    },
+    {
+      "heading": "分层与敏感性",
+      "hypothesis_ids": [
+        "H2"
+      ],
+      "kind": "results",
+      "number": "3.2",
+      "paragraphs": [
+        "[NEG:N1] 针对假设 @H2，分层 A 上两组准确率差 0.030 [@RF3:h2_effect]，检验值 0.410 [@RF3:h2_pvalue]，差异未达显著。",
+        "[NEG:N3] 子集 B 上改进方法相对基线无提升；阳性计数 12 [@RF2:positive_count]。"
+      ],
+      "tables": [
+        "| 分层 | 差值 | 检验值 |\n|---|---|---|\n| A | 0.030 | 0.410 |"
+      ]
+    },
+    {
+      "heading": "低资源条件",
+      "hypothesis_ids": [
+        "H3"
+      ],
+      "kind": "results",
+      "number": "3.3",
+      "paragraphs": [
+        "[NEG:N2] 针对假设 @H3，低资源条件下改进方法准确率 0.610 [@RF4:low_resource_acc]，低于预设阈值 0.700 [@RF4:threshold]，未达标。",
+        "[NEG:N3] 该条件下阴性对照 9 例 [@RF2:negative_count]。"
+      ],
+      "tables": [
+        "| 条件 | 准确率 | 阈值 |\n|---|---|---|\n| 低资源 | 0.610 | 0.700 |"
+      ]
+    },
+    {
+      "heading": "讨论",
+      "hypothesis_ids": [],
+      "kind": "discussion",
+      "number": "4",
+      "paragraphs": [
+        "上述数值可能受样本分布影响；我们推测改进主要来自特征层面的调整，这一解释仍有待后续验证。",
+        "后续工作可以解释为分布偏移的补偿，也可能存在其他潜在解释，需要补做分层复核。"
+      ],
+      "tables": []
+    }
+  ],
+  "slug": "results_chapter",
+  "step": 67,
+  "summary": {
+    "bare_number_count": 0,
+    "dangling_key_count": 0,
+    "discussion_marker_hits_in_results": 0,
+    "discussion_section_count": 1,
+    "hypothesis_dangling": 0,
+    "hypothesis_missing": 0,
+    "issue_total": 0,
+    "matched_count": 12,
+    "mismatch_count": 0,
+    "negative_missing": 0,
+    "negative_registered": 3,
+    "number_statement_count": 12,
+    "numbering_issue_count": 0,
+    "result_section_count": 3,
+    "section_count": 4,
+    "table_number_count": 10,
+    "terminology_issue_count": 0,
+    "uncited_table_number_count": 0
+  },
+  "terminology": [
+    {
+      "canonical": "准确率",
+      "forbidden_aliases": [
+        "正确率",
+        "准确度"
+      ]
+    },
+    {
+      "canonical": "评测集",
+      "forbidden_aliases": [
+        "测试集",
+        "验证集"
+      ]
+    },
+    {
+      "canonical": "改进方法",
+      "forbidden_aliases": [
+        "新模型",
+        "改良方法"
+      ]
+    }
+  ],
+  "title": "3.1",
+  "version_tag": "RC-067-SELFTEST-v1"
+}

@@ -1,0 +1,13 @@
+annotation_id,sample_id,label,annotator_id,manual_version,timestamp,sequence,rule_refs,evidence_ref,confidence,submitted_status,compliance_status,terminal_state,reasons
+AN-0001,S001,entailment,ANN-01,1.2.0,2026-01-05T09:00:00Z,1,R01,S001::span:1-12,0.95,submitted,compliant,decided,
+AN-0002,S002,entailment,ANN-02,1.2.0,2026-01-05T09:10:00Z,2,R02,S002::span:2-9,0.9,submitted,compliant,decided,
+AN-0003,S003,contradiction,ANN-01,1.2.0,2026-01-05T09:20:00Z,3,R03,S003::span:1-15,0.93,submitted,compliant,decided,
+AN-0004,S004,contradiction,ANN-02,1.2.0,2026-01-05T09:30:00Z,4,R06,S004::span:3-11,0.88,submitted,compliant,decided,
+AN-0005,S005,neutral,ANN-01,1.2.0,2026-01-05T09:40:00Z,5,R04,S005::span:1-8,0.86,submitted,compliant,decided,
+AN-0006,S006,abstain,ANN-02,1.2.0,2026-01-05T09:50:00Z,6,R05,S006::span:absent,0.91,submitted,compliant,decided,
+AN-0007,S007,entailment,ANN-01,1.2.0,2026-01-05T10:00:00Z,7,R01,S007::span:1-10,0.89,submitted,compliant,decided,
+AN-0008,S008,neutral,ANN-02,1.2.0,2026-01-05T10:10:00Z,8,R04,S008::span:2-7,0.84,submitted,compliant,decided,
+AN-0009,S009,neutral,ANN-01,1.2.0,2026-01-05T10:20:00Z,9,R04,S009::span:1-6,0.4,submitted,compliant,queued,low_confidence
+AN-0010,S010,entailment,ANN-02,1.2.0,2026-01-05T10:30:00Z,10,R01;R02,S010::span:1-14,0.9,submitted,compliant,queued,multi_rule_hit
+AN-0011,S011,entailment,ANN-01,1.2.0,2026-01-05T10:40:00Z,11,R01;R03,S011::span:1-16,0.87,submitted,compliant,queued,multi_rule_hit;rule_label_conflict
+AN-0012,S012,contradiction,ANN-02,1.2.0,2026-01-05T10:50:00Z,12,R04,S012::span:1-9,0.92,flagged,compliant,queued,rule_label_conflict;annotator_flag

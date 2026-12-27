@@ -1,0 +1,129 @@
+{
+  "adjacency": [
+    {
+      "detail": "章节「Synthetic Chapter One」→「Synthetic Chapter Two」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+      "from_chapter": "C1",
+      "index": 1,
+      "inherited_question_ids": [
+        "Q2"
+      ],
+      "keyword_similarity": 0.3333,
+      "linked": true,
+      "relation": "inherits_question",
+      "relation_label": "承接上一章的核心问题",
+      "shared_question_ids": [],
+      "to_chapter": "C2"
+    },
+    {
+      "detail": "章节「Synthetic Chapter Two」→「Synthetic Chapter Three」的承接关系为承接上一章的核心问题（关键词相似度 0.3333）",
+      "from_chapter": "C2",
+      "index": 2,
+      "inherited_question_ids": [
+        "Q3"
+      ],
+      "keyword_similarity": 0.3333,
+      "linked": true,
+      "relation": "inherits_question",
+      "relation_label": "承接上一章的核心问题",
+      "shared_question_ids": [],
+      "to_chapter": "C3"
+    }
+  ],
+  "generated_at": "2026-12-27T05:44:02+00:00",
+  "metrics": {
+    "break_pairs": [],
+    "break_total": 0,
+    "chain_integrity": 1.0,
+    "chapter_total": 3,
+    "keyword_similarity_max": 0.3333,
+    "keyword_similarity_mean": 0.3333,
+    "keyword_similarity_p50": 0.3333,
+    "keyword_similarity_std": 0.0,
+    "linked_transition_total": 2,
+    "problem_edge_pairs": [
+      [
+        "C1",
+        "C2"
+      ],
+      [
+        "C2",
+        "C3"
+      ]
+    ],
+    "problem_edge_total": 2,
+    "relation_counts": {
+      "broken": 0,
+      "inherits_question": 2,
+      "keyword_bridge": 0,
+      "shared_question": 0
+    },
+    "transition_total": 2
+  },
+  "narrative_score": 1.0,
+  "nodes": [
+    {
+      "addresses_question_ids": [
+        "Q1"
+      ],
+      "id": "C1",
+      "number": "1",
+      "order": 1,
+      "origin": "manuscript",
+      "publication_status": "published",
+      "title": "Synthetic Chapter One"
+    },
+    {
+      "addresses_question_ids": [
+        "Q2"
+      ],
+      "id": "C2",
+      "number": "2",
+      "order": 2,
+      "origin": "manuscript",
+      "publication_status": "unpublished",
+      "title": "Synthetic Chapter Two"
+    },
+    {
+      "addresses_question_ids": [
+        "Q3"
+      ],
+      "id": "C3",
+      "number": "3",
+      "order": 3,
+      "origin": "manuscript",
+      "publication_status": "published",
+      "title": "Synthetic Chapter Three"
+    },
+    {
+      "addresses_question_ids": [
+        "Q3"
+      ],
+      "id": "S1",
+      "number": "S1",
+      "order": 1,
+      "origin": "supplementary",
+      "publication_status": "unpublished",
+      "title": "Synthetic Supplement Section"
+    }
+  ],
+  "overall_state": "integrated",
+  "problem_edges": [
+    {
+      "depends_on_id": "Q1",
+      "from_chapter": "C1",
+      "question_id": "Q2",
+      "reason": "depends_on",
+      "to_chapter": "C2"
+    },
+    {
+      "depends_on_id": "Q2",
+      "from_chapter": "C2",
+      "question_id": "Q3",
+      "reason": "depends_on",
+      "to_chapter": "C3"
+    }
+  ],
+  "slug": "thesis_integration",
+  "statement": "NARRATIVE-CHAIN: EVERY CHAPTER ADDRESSES A CORE QUESTION AND HANDS OVER TO THE NEXT",
+  "step": 97
+}

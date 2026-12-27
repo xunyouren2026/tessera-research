@@ -1,0 +1,71 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 65,
+  "slug": "data_backup",
+  "description": "待备份原始数据的内嵌内容（合成自检材料），介质/位置标识与目标目录声明。程序据此物化源文件、复制多份备份、逐条比对哈希并登记校验和。",
+  "source_root": "source",
+  "backup_root": "backups",
+  "archive_root": "archives",
+  "restore_root": "restore",
+  "chunk_size_bytes": 65536,
+  "min_media_copies": 2,
+  "media": [
+    {
+      "media_id": "MEDIA_LOCAL_DISK_A",
+      "label": "本地磁盘阵列 A",
+      "location": "onprem/rack-01/ssd-a",
+      "kind": "ssd",
+      "offsite": false,
+      "target_dir": "backups/MEDIA_LOCAL_DISK_A"
+    },
+    {
+      "media_id": "MEDIA_OFFSITE_TAPE_B",
+      "label": "异地磁带库 B",
+      "location": "offsite/dc-02/tape-b",
+      "kind": "lto-tape",
+      "offsite": true,
+      "target_dir": "backups/MEDIA_OFFSITE_TAPE_B"
+    },
+    {
+      "media_id": "MEDIA_CLOUD_OBJECT_C",
+      "label": "对象存储桶 C",
+      "location": "cloud/region-03/bucket-c",
+      "kind": "object-storage",
+      "offsite": true,
+      "target_dir": "backups/MEDIA_CLOUD_OBJECT_C"
+    }
+  ],
+  "files": [
+    {
+      "entry_id": "SRC-001",
+      "rel_path": "raw/measurements_001.csv",
+      "encoding": "utf-8",
+      "content": "sample_id,replicate,absorbance,unit\nA01,1,0.412,AU\nA01,2,0.418,AU\nA02,1,0.773,AU\nA02,2,0.769,AU\nB01,1,1.204,AU\nB01,2,1.211,AU\n"
+    },
+    {
+      "entry_id": "SRC-002",
+      "rel_path": "raw/field_notes_002.md",
+      "encoding": "utf-8",
+      "content": "# 采集记录（合成）\n批次：SYN-BATCH-07\n环境：恒温 22 摄氏度，避光。\n备注：仪器零点在每轮前后各校准一次；记录完整，无缺测。\n"
+    },
+    {
+      "entry_id": "SRC-003",
+      "rel_path": "raw/spectra_003.bin",
+      "encoding": "base64",
+      "content": "AAECAwoN/4BBQkM="
+    },
+    {
+      "entry_id": "SRC-004",
+      "rel_path": "raw/run_config_004.json",
+      "encoding": "utf-8",
+      "content": "{\"instrument\":\"synthetic-spectrometer\",\"gain\":2.5,\"averages\":16,\"wavelengths\":[340,405,450,540,620]}\n"
+    },
+    {
+      "entry_id": "SRC-005",
+      "rel_path": "raw/seed_bytes_005.hex",
+      "encoding": "hex",
+      "content": "000102030a0dff80414243"
+    }
+  ]
+}

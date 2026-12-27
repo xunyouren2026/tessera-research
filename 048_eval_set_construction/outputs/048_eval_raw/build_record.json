@@ -1,0 +1,102 @@
+{
+  "apportioned_quotas": {
+    "adversarial": 3,
+    "boundary": 5,
+    "typical": 8
+  },
+  "canonical_byte_length": 11754,
+  "canonical_sha256": "f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885",
+  "declared_quotas": {
+    "adversarial": 3,
+    "boundary": 5,
+    "typical": 8
+  },
+  "input_sources": [
+    {
+      "name": "048_input",
+      "origin": "SYNTHETIC_SELFTEST",
+      "path": "selftest_inputs/048_input.json",
+      "rows": 1,
+      "sha256": "7f268e857f9126af8bdbbc3d983ff32e83fe66dec992287d6b79f999b846653c"
+    },
+    {
+      "name": "upstream_044",
+      "origin": "UPSTREAM_STEP_044",
+      "path": "044_baseline_implementation/outputs/044_baseline",
+      "rows": 11,
+      "sha256": "fd7177d7219dce44cd427691ff0ef4aef6243b006f0cc37e70dae326f5aa8116"
+    },
+    {
+      "name": "upstream_027",
+      "origin": "UPSTREAM_STEP_027",
+      "path": "027_metric_definition/outputs/027_metrics.md",
+      "rows": 1,
+      "sha256": "b70dc9cb9838fbc5bcfdfee1bdf0d0e6aba9ad4eba972838755ca7bcb8b12760"
+    }
+  ],
+  "layer_sizes": {
+    "adversarial": 6,
+    "boundary": 8,
+    "typical": 11
+  },
+  "parameters": {
+    "difficulty_high": 0.75,
+    "difficulty_low": 0.45,
+    "edit_similarity": 0.92,
+    "jaro_winkler": 0.94,
+    "jaro_winkler_max_prefix": 4,
+    "jaro_winkler_prefix_scale": 0.1,
+    "min_per_category": 1,
+    "ood_boundary_threshold": 0.6,
+    "seed": 48048,
+    "stratify_by": "category",
+    "token_jaccard": 0.9,
+    "total_size": 16
+  },
+  "rebuild_first_sha256": "f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885",
+  "rebuild_identical": true,
+  "rebuild_second_sha256": "f75aba079797f6340ca28b6a4ecf04513e12950df1a298fcd7750863f03fa885",
+  "sampling_log": [
+    {
+      "category": "typical",
+      "layer_size": 11,
+      "picked_ids": [
+        "c001",
+        "c002",
+        "c004",
+        "c005",
+        "c006",
+        "c007",
+        "c008",
+        "c011"
+      ],
+      "quota": 8,
+      "taken": 8
+    },
+    {
+      "category": "boundary",
+      "layer_size": 8,
+      "picked_ids": [
+        "c014",
+        "c016",
+        "c018",
+        "c019",
+        "c020"
+      ],
+      "quota": 5,
+      "taken": 5
+    },
+    {
+      "category": "adversarial",
+      "layer_size": 6,
+      "picked_ids": [
+        "c023",
+        "c024",
+        "c025"
+      ],
+      "quota": 3,
+      "taken": 3
+    }
+  ],
+  "source_sha256": "313370a00212e0cd6c46775d6001d6fab96d82d93f3662b8dc3f9bf80d3ff2f8"
+}

@@ -1,0 +1,1250 @@
+{
+  "cases": [
+    {
+      "actual": "pilot_experiment",
+      "expected": "pilot_experiment",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_artifact_is_dir",
+      "passed": true
+    },
+    {
+      "actual": "034_pilot_logs",
+      "expected": "034_pilot_logs",
+      "name": "spec_artifact_rel",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "default_stage_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "load",
+        "validate",
+        "structure",
+        "annotate",
+        "review",
+        "aggregate"
+      ],
+      "expected": [
+        "load",
+        "validate",
+        "structure",
+        "annotate",
+        "review",
+        "aggregate"
+      ],
+      "name": "default_stage_ids",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "levenshtein_flaw",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021048517796,
+      "expected": 0.9750021048517795,
+      "name": "normal_cdf_1_96",
+      "passed": true
+    },
+    {
+      "actual": 0.5,
+      "expected": 0.5,
+      "name": "normal_cdf_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.024997895148220373,
+      "expected": 0.024997895148220435,
+      "name": "normal_cdf_neg",
+      "passed": true
+    },
+    {
+      "actual": 0.049999964833747405,
+      "expected": 0.05,
+      "name": "chi2_sf_df1",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": "d8497d9d82770a70729261095aa98f7ef5154d7af499f8037b6ca250296785a6",
+      "expected": "d8497d9d82770a70729261095aa98f7ef5154d7af499f8037b6ca250296785a6",
+      "name": "canonical_hash_key_order",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_sha256_hex_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_sha256_hex_false",
+      "passed": true
+    },
+    {
+      "actual": {
+        "depends_on": [
+          "load"
+        ],
+        "kind": "check",
+        "label": "校验",
+        "note": "n",
+        "stage_id": "validate"
+      },
+      "expected": {
+        "depends_on": [
+          "load"
+        ],
+        "kind": "check",
+        "label": "校验",
+        "note": "n",
+        "stage_id": "validate"
+      },
+      "name": "stagespec_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "depends_on": [
+          "load"
+        ],
+        "kind": "check",
+        "label": "校验",
+        "note": "n",
+        "stage_id": "validate"
+      },
+      "expected": {
+        "depends_on": [
+          "load"
+        ],
+        "kind": "check",
+        "label": "校验",
+        "note": "n",
+        "stage_id": "validate"
+      },
+      "name": "stagespec_json_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "context": {
+          "k": "v"
+        },
+        "elapsed_ms": 7.0,
+        "error_type": "",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "label": "输入装载",
+        "message": "ok",
+        "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+        "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "reason": "",
+        "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+        "seq": 1,
+        "stage_id": "load",
+        "status": "success",
+        "ts": "2026-01-01T09:00:00.000+00:00",
+        "wall_ms": 0.5
+      },
+      "expected": {
+        "context": {
+          "k": "v"
+        },
+        "elapsed_ms": 7.0,
+        "error_type": "",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "label": "输入装载",
+        "message": "ok",
+        "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+        "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "reason": "",
+        "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+        "seq": 1,
+        "stage_id": "load",
+        "status": "success",
+        "ts": "2026-01-01T09:00:00.000+00:00",
+        "wall_ms": 0.5
+      },
+      "name": "logentry_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "context": {
+          "k": "v"
+        },
+        "elapsed_ms": 7.0,
+        "error_type": "",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "label": "输入装载",
+        "message": "ok",
+        "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+        "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "reason": "",
+        "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+        "seq": 1,
+        "stage_id": "load",
+        "status": "success",
+        "ts": "2026-01-01T09:00:00.000+00:00",
+        "wall_ms": 0.5
+      },
+      "expected": {
+        "context": {
+          "k": "v"
+        },
+        "elapsed_ms": 7.0,
+        "error_type": "",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "label": "输入装载",
+        "message": "ok",
+        "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+        "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "reason": "",
+        "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+        "seq": 1,
+        "stage_id": "load",
+        "status": "success",
+        "ts": "2026-01-01T09:00:00.000+00:00",
+        "wall_ms": 0.5
+      },
+      "name": "logentry_json_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "logentry_chain_core_excludes_wall",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "logentry_chain_core_excludes_record_hash",
+      "passed": true
+    },
+    {
+      "actual": {
+        "context": {
+          "violations": [
+            {
+              "record_id": "a"
+            }
+          ]
+        },
+        "error_type": "StageValidationError",
+        "failure_id": "FAIL-001",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "reason": "不合规",
+        "seq": 1,
+        "stage_id": "validate",
+        "ts": "t"
+      },
+      "expected": {
+        "context": {
+          "violations": [
+            {
+              "record_id": "a"
+            }
+          ]
+        },
+        "error_type": "StageValidationError",
+        "failure_id": "FAIL-001",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "reason": "不合规",
+        "seq": 1,
+        "stage_id": "validate",
+        "ts": "t"
+      },
+      "name": "failurerecord_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "context": {
+          "violations": [
+            {
+              "record_id": "a"
+            }
+          ]
+        },
+        "error_type": "StageValidationError",
+        "failure_id": "FAIL-001",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "reason": "不合规",
+        "seq": 1,
+        "stage_id": "validate",
+        "ts": "t"
+      },
+      "expected": {
+        "context": {
+          "violations": [
+            {
+              "record_id": "a"
+            }
+          ]
+        },
+        "error_type": "StageValidationError",
+        "failure_id": "FAIL-001",
+        "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+        "reason": "不合规",
+        "seq": 1,
+        "stage_id": "validate",
+        "ts": "t"
+      },
+      "name": "failurerecord_json_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "can_resume": true,
+        "chain_head": "aaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+        "completed": [
+          "load"
+        ],
+        "resume_point": "validate",
+        "seed": 42,
+        "updated_at": "t"
+      },
+      "expected": {
+        "can_resume": true,
+        "chain_head": "aaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+        "completed": [
+          "load"
+        ],
+        "resume_point": "validate",
+        "seed": 42,
+        "updated_at": "t"
+      },
+      "name": "runstate_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "load"
+        ],
+        "f998fe06afa0cfbe73e0449dc2b1698309e1b5714960f027b2858312b152c275"
+      ],
+      "expected": [
+        [
+          "load"
+        ],
+        "f998fe06afa0cfbe73e0449dc2b1698309e1b5714960f027b2858312b152c275"
+      ],
+      "name": "runstate_mark_done",
+      "passed": true
+    },
+    {
+      "actual": {
+        "degraded": false,
+        "digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+        "field_count": 4,
+        "record_count": 5,
+        "stage_id": "load",
+        "status": "success"
+      },
+      "expected": {
+        "degraded": false,
+        "digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+        "field_count": 4,
+        "record_count": 5,
+        "stage_id": "load",
+        "status": "success"
+      },
+      "name": "stageoutcome_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "base_time": "t",
+        "data_origin": "INLINE",
+        "failures": [
+          {
+            "context": {
+              "violations": [
+                {
+                  "record_id": "a"
+                }
+              ]
+            },
+            "error_type": "StageValidationError",
+            "failure_id": "FAIL-001",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "reason": "不合规",
+            "seq": 1,
+            "stage_id": "validate",
+            "ts": "t"
+          }
+        ],
+        "genesis": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "logs": [
+          {
+            "context": {
+              "k": "v"
+            },
+            "elapsed_ms": 7.0,
+            "error_type": "",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "label": "输入装载",
+            "message": "ok",
+            "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+            "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+            "reason": "",
+            "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+            "seq": 1,
+            "stage_id": "load",
+            "status": "success",
+            "ts": "2026-01-01T09:00:00.000+00:00",
+            "wall_ms": 0.5
+          }
+        ],
+        "order": [
+          "load"
+        ],
+        "outcomes": [
+          {
+            "degraded": false,
+            "digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+            "field_count": 4,
+            "record_count": 5,
+            "stage_id": "load",
+            "status": "success"
+          }
+        ],
+        "pilot_id": "p",
+        "seed": 1,
+        "state": {
+          "can_resume": true,
+          "chain_head": "aaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+          "completed": [
+            "load"
+          ],
+          "resume_point": "validate",
+          "seed": 42,
+          "updated_at": "t"
+        },
+        "summary": {
+          "a": 1
+        }
+      },
+      "expected": {
+        "base_time": "t",
+        "data_origin": "INLINE",
+        "failures": [
+          {
+            "context": {
+              "violations": [
+                {
+                  "record_id": "a"
+                }
+              ]
+            },
+            "error_type": "StageValidationError",
+            "failure_id": "FAIL-001",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "reason": "不合规",
+            "seq": 1,
+            "stage_id": "validate",
+            "ts": "t"
+          }
+        ],
+        "genesis": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "logs": [
+          {
+            "context": {
+              "k": "v"
+            },
+            "elapsed_ms": 7.0,
+            "error_type": "",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "label": "输入装载",
+            "message": "ok",
+            "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+            "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+            "reason": "",
+            "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+            "seq": 1,
+            "stage_id": "load",
+            "status": "success",
+            "ts": "2026-01-01T09:00:00.000+00:00",
+            "wall_ms": 0.5
+          }
+        ],
+        "order": [
+          "load"
+        ],
+        "outcomes": [
+          {
+            "degraded": false,
+            "digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+            "field_count": 4,
+            "record_count": 5,
+            "stage_id": "load",
+            "status": "success"
+          }
+        ],
+        "pilot_id": "p",
+        "seed": 1,
+        "state": {
+          "can_resume": true,
+          "chain_head": "aaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+          "completed": [
+            "load"
+          ],
+          "resume_point": "validate",
+          "seed": 42,
+          "updated_at": "t"
+        },
+        "summary": {
+          "a": 1
+        }
+      },
+      "name": "pilotrun_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "base_time": "t",
+        "data_origin": "INLINE",
+        "failures": [
+          {
+            "context": {
+              "violations": [
+                {
+                  "record_id": "a"
+                }
+              ]
+            },
+            "error_type": "StageValidationError",
+            "failure_id": "FAIL-001",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "reason": "不合规",
+            "seq": 1,
+            "stage_id": "validate",
+            "ts": "t"
+          }
+        ],
+        "genesis": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "logs": [
+          {
+            "context": {
+              "k": "v"
+            },
+            "elapsed_ms": 7.0,
+            "error_type": "",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "label": "输入装载",
+            "message": "ok",
+            "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+            "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+            "reason": "",
+            "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+            "seq": 1,
+            "stage_id": "load",
+            "status": "success",
+            "ts": "2026-01-01T09:00:00.000+00:00",
+            "wall_ms": 0.5
+          }
+        ],
+        "order": [
+          "load"
+        ],
+        "outcomes": [
+          {
+            "degraded": false,
+            "digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+            "field_count": 4,
+            "record_count": 5,
+            "stage_id": "load",
+            "status": "success"
+          }
+        ],
+        "pilot_id": "p",
+        "seed": 1,
+        "state": {
+          "can_resume": true,
+          "chain_head": "aaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+          "completed": [
+            "load"
+          ],
+          "resume_point": "validate",
+          "seed": 42,
+          "updated_at": "t"
+        },
+        "summary": {
+          "a": 1
+        }
+      },
+      "expected": {
+        "base_time": "t",
+        "data_origin": "INLINE",
+        "failures": [
+          {
+            "context": {
+              "violations": [
+                {
+                  "record_id": "a"
+                }
+              ]
+            },
+            "error_type": "StageValidationError",
+            "failure_id": "FAIL-001",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "reason": "不合规",
+            "seq": 1,
+            "stage_id": "validate",
+            "ts": "t"
+          }
+        ],
+        "genesis": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+        "logs": [
+          {
+            "context": {
+              "k": "v"
+            },
+            "elapsed_ms": 7.0,
+            "error_type": "",
+            "input_hash": "de7d1b721a1e0632b7cf04edf5032c8ecffa9f9a08492152b926f1a5a7e765d7",
+            "label": "输入装载",
+            "message": "ok",
+            "output_hash": "65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2",
+            "prev_hash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+            "reason": "",
+            "record_hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+            "seq": 1,
+            "stage_id": "load",
+            "status": "success",
+            "ts": "2026-01-01T09:00:00.000+00:00",
+            "wall_ms": 0.5
+          }
+        ],
+        "order": [
+          "load"
+        ],
+        "outcomes": [
+          {
+            "degraded": false,
+            "digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+            "field_count": 4,
+            "record_count": 5,
+            "stage_id": "load",
+            "status": "success"
+          }
+        ],
+        "pilot_id": "p",
+        "seed": 1,
+        "state": {
+          "can_resume": true,
+          "chain_head": "aaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+          "completed": [
+            "load"
+          ],
+          "resume_point": "validate",
+          "seed": 42,
+          "updated_at": "t"
+        },
+        "summary": {
+          "a": 1
+        }
+      },
+      "name": "pilotrun_json_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_stages_count",
+      "passed": true
+    },
+    {
+      "actual": "check",
+      "expected": "check",
+      "name": "parse_stages_kind",
+      "passed": true
+    },
+    {
+      "actual": [
+        "load",
+        "validate",
+        "structure",
+        "annotate",
+        "review",
+        "aggregate"
+      ],
+      "expected": [
+        "load",
+        "validate",
+        "structure",
+        "annotate",
+        "review",
+        "aggregate"
+      ],
+      "name": "topological_order_expected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dag_is_valid_default",
+      "passed": true
+    },
+    {
+      "actual": [
+        "annotate",
+        "load",
+        "structure",
+        "validate"
+      ],
+      "expected": [
+        "annotate",
+        "load",
+        "structure",
+        "validate"
+      ],
+      "name": "dependency_closure_review",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "dependency_closure_load",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dag_cycle_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dag_unknown_dep_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dag_duplicate_raises",
+      "passed": true
+    },
+    {
+      "actual": "load_2",
+      "expected": "load_2",
+      "name": "normalize_stage_id_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "normalize_stage_id_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": "1f01e933e0ccee4534802cb55f130b728fdfc8cbcfeb1a214fea25fdf2b47a1e",
+      "expected": "1f01e933e0ccee4534802cb55f130b728fdfc8cbcfeb1a214fea25fdf2b47a1e",
+      "name": "genesis_deterministic",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "genesis_diff_seed",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "chain_hash_diff_prev",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_chain_intact",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "verify_chain_checked",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_chain_tamper_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "verify_chain_broken_link",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verify_chain_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conservation_normal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_missing_log",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "conservation_bad_status",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "count_by_status",
+      "passed": true
+    },
+    {
+      "actual": "load",
+      "expected": "load",
+      "name": "resume_point_empty",
+      "passed": true
+    },
+    {
+      "actual": "structure",
+      "expected": "structure",
+      "name": "resume_point_partial",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "resume_point_complete",
+      "passed": true
+    },
+    {
+      "actual": "validate",
+      "expected": "validate",
+      "name": "resume_point_unordered",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "remaining_length",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "remaining_all",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "stage_load_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_load_digest_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_load_empty_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_validate_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_validate_violations",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "stage_validate_clean_count",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "stage_structure_count",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A": 2,
+        "B": 2
+      },
+      "expected": {
+        "A": 2,
+        "B": 2
+      },
+      "name": "stage_structure_buckets",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "stage_annotate_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "stage_annotate_thresholds",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_review_ok",
+      "passed": true
+    },
+    {
+      "actual": 10.0,
+      "expected": 10.0,
+      "name": "stage_aggregate_sum",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "pipeline_log_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_end_to_end",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pipeline_has_failure",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_conservation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_chain_intact",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pipeline_failure_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_failure_context",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_no_silent",
+      "passed": true
+    },
+    {
+      "actual": [
+        "d3a6e646032165518f99ca66debd5af21aeae092f1ef32f83d5981cd9a9f19a3",
+        "2c8d65ee39aad885e64fce108d99a91290d079b09a2e6b9d21fbe87b55a8eb1d",
+        "8dd052a3a8a749d1e9e18907408f8be760bf0691202a3ccc6c6429a6fd37339b",
+        "8a912dfffc014cb12a2dbff3fe5cd2900ddc103185beea3f32b14b7a954c799b",
+        "2d745487ba73aa8e2fe3cf248d0eaed4b1f83f518903f0f88c6fad2903d32838",
+        "a4f5676f731df23ffca9cb73e4873a0e21bb12819e8b9a391e0692f3b73c30a6"
+      ],
+      "expected": [
+        "d3a6e646032165518f99ca66debd5af21aeae092f1ef32f83d5981cd9a9f19a3",
+        "2c8d65ee39aad885e64fce108d99a91290d079b09a2e6b9d21fbe87b55a8eb1d",
+        "8dd052a3a8a749d1e9e18907408f8be760bf0691202a3ccc6c6429a6fd37339b",
+        "8a912dfffc014cb12a2dbff3fe5cd2900ddc103185beea3f32b14b7a954c799b",
+        "2d745487ba73aa8e2fe3cf248d0eaed4b1f83f518903f0f88c6fad2903d32838",
+        "a4f5676f731df23ffca9cb73e4873a0e21bb12819e8b9a391e0692f3b73c30a6"
+      ],
+      "name": "pipeline_deterministic_chain",
+      "passed": true
+    },
+    {
+      "actual": "1c6626facf325dfa86c27413da88a2b6908b1ac5e024e364d6bfca8e6c23fd65",
+      "expected": "1c6626facf325dfa86c27413da88a2b6908b1ac5e024e364d6bfca8e6c23fd65",
+      "name": "pipeline_first_prev_is_genesis",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_links_connected",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "pipeline_outcomes_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "pipeline_state_complete",
+      "passed": true
+    },
+    {
+      "actual": "input_validation",
+      "expected": "input_validation",
+      "name": "classify_exception_input",
+      "passed": true
+    },
+    {
+      "actual": "graph",
+      "expected": "graph",
+      "name": "classify_exception_graph",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_exception_unexpected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "safe_message_truncates",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "safe_message_flat",
+      "passed": true
+    },
+    {
+      "actual": 12.5,
+      "expected": 12.5,
+      "name": "stage_elapsed_deterministic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_elapsed_increases",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "stage_timestamp_ordered",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "degrade_has_violations",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "degrade_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "merge_contains_dep_digest",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "merge_contains_records",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_all_stages",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_origin",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_csv_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_csv_text_parseable",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_jsonl_line_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_jsonl_parseable",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_failures_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_chain_links",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_chain_verification_ok",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_resume_completed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_dag_valid",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "render_dag_edge_count",
+      "passed": true
+    },
+    {
+      "actual": 34,
+      "expected": 34,
+      "name": "render_summary_payload_step",
+      "passed": true
+    },
+    {
+      "actual": 34,
+      "expected": 34,
+      "name": "render_verification_payload_step",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "render_selftest_payload_total",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "build_index_empty",
+      "passed": true
+    }
+  ],
+  "passed": 116,
+  "total": 116
+}

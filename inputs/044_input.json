@@ -1,0 +1,39 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE（此行为实现强制的合成材料标记，非对下列真实文本来源的否定；完整诚信范式见本字段后文）。【044 基线实现诚信范式】本基线由研究者（research_agent 代执行）用本课题 021-037 真实文本构成的带标签样本集做确定性拟合/预测演练：18 条真实文本逐字取自 inputs/043_input.json 的 corpus（C021-c01..c05 五条候选主张、C024-Q1/C1/C3/X1 四条综述主张句、C037-3.1/3.3/3.8 三条方法章节正文、REF-P01/P02/P05/P06/P07/P08 六条经 Crossref 核验真实存在的文献题名），另加 2 条以真实文本为素材、标签被研究者故意错置的演练噪声探针（见 label_noise_note）。标签 chinese_claim/english_ref 基于可核验的字面属性（中文主张文本 vs 英文文献题名）由研究者做分析性归类，非真人标注、非文献自带标签。本演练用途是验证基线可一键重跑、独立成目录 044_baseline/、确定性输出（两次 SHA-256 一致）；预测表现由程序对样本真实计算得出，不构成科研结论，不声称本基线优于任何改进方法。前置披露：038 design_approval 人工闸门 gate=BLOCKED（8 项必审 0 确认），阶段四为能力地图演练语境，本基线为 dry-run 演练，不冒充真实生产系统或科研结论，不声称已通过导师审批。上游诚信：007 产物实为 RAG 主题与本课题无关、血缘一律引用本课题 021-043 不冒充 007；027 变量交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false）；所有确认与自审均为研究者自审（research_agent 代执行，非导师本人）。",
+  "description": "供步骤 044 基线算法的带标签文本样本集：18 条真实文本逐字取自本课题 inputs/043_input.json 的 corpus（C021/C024/C037 中文主张文本 + REF 英文文献题名），按可核验字面属性二分类（中文主张 chinese_claim vs 英文文献题名 english_ref）；另含 2 条研究者构造的演练噪声探针（真实文本、标签故意与文本主导特征相反），用于检验基线真实计算而非写死全对。性质为 038 BLOCKED 下阶段四能力地图演练的 dry-run，非真实标注数据、非科研证据。",
+  "label_noise_note": "末尾 2 条（S-CONTRA-E01 / S-CONTRA-C01）为研究者构造的演练噪声探针：其 text 逐字取自 043 corpus 的真实文本（前者为英文文献题名 REF-P02，后者为中文主张 C021-c01），但 label 被故意设置为与文本主导字面特征相反（英文题名标 chinese_claim、中文主张标 english_ref）。这是演练用对照探针，非真实数据标注错误、非真人标注、非文献自带标签；其预测结果允许为错，用于检验基线程序真实计算而非写死全对。",
+  "labels": ["chinese_claim", "english_ref"],
+  "baseline_params": {
+    "seed": 4417,
+    "smoothing_alpha": 1.0,
+    "lowercase": true,
+    "remove_stopwords": true,
+    "min_token_len": 2,
+    "train_fraction": 0.7,
+    "max_features": 0,
+    "tie_break": "lexicographic"
+  },
+  "samples": [
+    {"id": "S-C021-c01", "text": "同手性配对在界面粘附中显著强于异手性或外消旋配对（对映选择性粘附）", "label": "chinese_claim"},
+    {"id": "S-C021-c02", "text": "分子手性可向介观/超分子结构传递并调控细胞行为", "label": "chinese_claim"},
+    {"id": "S-C021-c03", "text": "儿茶酚/多巴胺官能化与超分子交联可增强软材料的水下/组织粘附", "label": "chinese_claim"},
+    {"id": "S-C021-c04", "text": "分子手性的绝对左右方向（L/D 或 left/right）本身即可跨体系普适预测粘接强度大小", "label": "chinese_claim"},
+    {"id": "S-C021-c05", "text": "上下左右方向对胶黏剂宏观粘接强度存在单调影响", "label": "chinese_claim"},
+    {"id": "S-C024-Q1", "text": "本问题聚焦手性比例（同手性-异手性配对）如何改变界面粘接强度，宏观测量的选择直接决定结论表达", "label": "chinese_claim"},
+    {"id": "S-C024-C1", "text": "在同手性膜体系中，同手性配对的界面粘附显著强于异手性或外消旋配对，且经宏观实验与显微验证", "label": "chinese_claim"},
+    {"id": "S-C024-C3", "text": "取向或对准状态能够显著调制粘附，平行构型通常给出更强粘附、垂直构型更弱", "label": "chinese_claim"},
+    {"id": "S-C024-X1", "text": "同手性被报告为强粘附，而外消旋被报告为结合能与模量增加；二者方向相反但测量对象不同，构成指标错配的伪矛盾而非真对立", "label": "chinese_claim"},
+    {"id": "S-C037-3.1", "text": "本研究对象为胶原基粘接材料搭接剪切试片，属自建实验的规划样本（非实测）。核心自变量为手性配对类型与相对取向角，主因变量为搭接剪切粘接强度（kPa），次因变量为界面断裂能。", "label": "chinese_claim"},
+    {"id": "S-C037-3.3", "text": "变量与操作化承接 026 的 9 个变量：手性配对类型（三水平 homo/rac/hetero）、相对取向角（三档 0/45/90 度）、儿茶酚交联密度（摩尔百分比）为自变量；搭接剪切粘接强度（主）与界面断裂能为因变量", "label": "chinese_claim"},
+    {"id": "S-C037-3.8", "text": "复现环境为 python 3.13.12、stdlib-only（无第三方科学计算依赖），固定随机种子 20261118，章节号 3。", "label": "chinese_claim"},
+    {"id": "S-REF-P01", "text": "Chirality-Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films", "label": "english_ref"},
+    {"id": "S-REF-P02", "text": "Solvent-Driven Competition of Chirality Transfer in Cyanostilbene-Based Dipeptide Amphiphiles and Correlating Supramolecular Helicity with Cell Proliferation", "label": "english_ref"},
+    {"id": "S-REF-P05", "text": "Colloidal Supramolecular Cross-Linkers: A Versatile Platform for Physical Condensation of Oligopeptide Segments into All-Underwater Adhesives", "label": "english_ref"},
+    {"id": "S-REF-P06", "text": "Strain-engineered fabrication of high-density aligned graphene-based nanoscrolls via UV-tunable adhesive tapes", "label": "english_ref"},
+    {"id": "S-REF-P07", "text": "Single-Helical Dopamine-g-Curdlan Hydrogels Showing High Adhesiveness and Injectability", "label": "english_ref"},
+    {"id": "S-REF-P08", "text": "Transient chirality in the gelation of adhesive spinner monolayers", "label": "english_ref"},
+    {"id": "S-CONTRA-E01", "text": "Solvent-Driven Competition of Chirality Transfer in Cyanostilbene-Based Dipeptide Amphiphiles and Correlating Supramolecular Helicity with Cell Proliferation", "label": "chinese_claim"},
+    {"id": "S-CONTRA-C01", "text": "同手性配对在界面粘附中显著强于异手性或外消旋配对（对映选择性粘附）", "label": "english_ref"}
+  ]
+}

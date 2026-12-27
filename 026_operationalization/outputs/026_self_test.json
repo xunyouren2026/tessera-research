@@ -1,0 +1,2244 @@
+{
+  "cases": [
+    {
+      "actual": "operationalization",
+      "expected": "operationalization",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "026_variables.json",
+      "expected": "026_variables.json",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "role_enum_four",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "levels_four",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "operational_fields_four",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "reaction time ms",
+      "expected": "reaction time ms",
+      "name": "normalize_name_case_punct",
+      "passed": true
+    },
+    {
+      "actual": "post-test-score-v03",
+      "expected": "post-test-score-v03",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "normalized_sim_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_valid_id_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_valid_id_bad",
+      "passed": true
+    },
+    {
+      "actual": "T^1",
+      "expected": "T^1",
+      "name": "dim_T",
+      "passed": true
+    },
+    {
+      "actual": "L^1*T^-1",
+      "expected": "L^1*T^-1",
+      "name": "dim_L_over_T",
+      "passed": true
+    },
+    {
+      "actual": "L^1*T^-2",
+      "expected": "L^1*T^-2",
+      "name": "dim_LT_neg2",
+      "passed": true
+    },
+    {
+      "actual": "L^1*T^-1",
+      "expected": "L^1*T^-1",
+      "name": "dim_commutative",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": "1",
+      "name": "dim_dimensionless",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dim_empty_is_dimensionless",
+      "passed": true
+    },
+    {
+      "actual": "L^1*T^-1",
+      "expected": "L^1*T^-1",
+      "name": "canonical_stable",
+      "passed": true
+    },
+    {
+      "actual": "L^1*T^-1",
+      "expected": "L^1*T^-1",
+      "name": "dimvec_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "T^1",
+      "expected": "T^1",
+      "name": "unit_h_dimension",
+      "passed": true
+    },
+    {
+      "actual": "L^1",
+      "expected": "L^1",
+      "name": "unit_km_dimension",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unit_percent_dimensionless",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dimensions_equal_h_min",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dimensions_equal_m_s",
+      "passed": true
+    },
+    {
+      "actual": 3600.0,
+      "expected": 3600.0,
+      "name": "convert_1h_to_s",
+      "passed": true
+    },
+    {
+      "actual": 1000.0,
+      "expected": 1000.0,
+      "name": "convert_1km_to_m",
+      "passed": true
+    },
+    {
+      "actual": 0.0254,
+      "expected": 0.0254,
+      "name": "convert_1inch_to_m",
+      "passed": true
+    },
+    {
+      "actual": 60.0,
+      "expected": 60.0,
+      "name": "convert_1min_to_s",
+      "passed": true
+    },
+    {
+      "actual": 24.0,
+      "expected": 24.0,
+      "name": "convert_1day_to_h",
+      "passed": true
+    },
+    {
+      "actual": 1000.0,
+      "expected": 1000.0,
+      "name": "convert_1kg_to_g",
+      "passed": true
+    },
+    {
+      "actual": 273.15,
+      "expected": 273.15,
+      "name": "convert_0degC_to_K",
+      "passed": true
+    },
+    {
+      "actual": 373.15,
+      "expected": 373.15,
+      "name": "convert_100degC_to_K",
+      "passed": true
+    },
+    {
+      "actual": 0.01,
+      "expected": 0.01,
+      "name": "convert_percent_to_ratio",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "convert_roundtrip_h_s_h",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_dimension_mismatch_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_unknown_unit_raises",
+      "passed": true
+    },
+    {
+      "actual": 21,
+      "expected": 21,
+      "name": "unit_table_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "unit_table_example_1h_3600s",
+      "passed": true
+    },
+    {
+      "actual": 604800.0,
+      "expected": 604800.0,
+      "name": "effective_unit_table_override",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "nominal_forbids_mean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ratio_allows_cv",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ordinal_allows_median",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "interval_forbids_cv",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "nominal_ops_subset_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "level_compat_nominal_categorical",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "level_compat_nominal_continuous",
+      "passed": true
+    },
+    {
+      "actual": "mean",
+      "expected": "mean",
+      "name": "aggregation_ratio",
+      "passed": true
+    },
+    {
+      "actual": "mode",
+      "expected": "mode",
+      "name": "aggregation_nominal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "operational_full",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "operational_missing_unit",
+      "passed": true
+    },
+    {
+      "actual": [
+        "unit"
+      ],
+      "expected": [
+        "unit"
+      ],
+      "name": "operational_missing_field_list",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "operational_all_ok",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "operational_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "operational_missing_one_fails",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "role_coverage_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "name": "role_coverage_counts",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "role_coverage_missing_dv",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "id_uniqueness_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        "V01"
+      ],
+      "expected": [
+        "V01"
+      ],
+      "name": "id_uniqueness_duplicate",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "role_conflict_none",
+      "passed": true
+    },
+    {
+      "actual": "iv_dv_conflict",
+      "expected": "iv_dv_conflict",
+      "name": "role_conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dimension_consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dimension_mismatch_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "range_inversion_detected",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "level_var_type_clean",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "direction_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "operations_all_allowed",
+      "passed": true
+    },
+    {
+      "actual": "operation_not_allowed_for_level",
+      "expected": "operation_not_allowed_for_level",
+      "name": "operations_nominal_mean_violation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "primary_metric_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "primary_metric_not_dv",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "primary_metric_missing",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "pearson_perfect_positive",
+      "passed": true
+    },
+    {
+      "actual": -1.0,
+      "expected": -1.0,
+      "name": "pearson_perfect_negative",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pearson_length_mismatch_raises",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "range_overlap_third",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "range_overlap_disjoint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_similar_name_detected",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "duplicate_none_in_full",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "collinearity_matrix_complete",
+      "passed": true
+    },
+    {
+      "actual": 28,
+      "expected": 28,
+      "name": "collinearity_pair_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "collinearity_flags_v07_v08",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "collinearity_flag_has_recommendation",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "causal_graph_no_cycle",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "causal_graph_v01_outdegree",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "causal_graph_v03_indegree",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "causal_graph_mermaid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "detect_cycles_acyclic",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "detect_cycles_cyclic",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "causal_edges_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "causal_edge_wrong_direction_detected",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "bridge_count_matches",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "bridge_primary_marked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bridge_all_have_metric_key",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "bridge_formula_deferred",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aggregation": "mean",
+        "dimension": "T^1",
+        "downstream_step": "027",
+        "formula_ref": "REF-V01",
+        "formula_status": "deferred_to_step_027",
+        "interpretation_direction": "higher_is_better",
+        "is_primary": false,
+        "level": "ratio",
+        "method": "累计在线时长",
+        "metric_key": "metric_metric",
+        "primary_metric_candidate": false,
+        "range_max": 24.0,
+        "range_min": 0.0,
+        "role": "IV",
+        "source": "平台日志",
+        "timepoint": "T0",
+        "unit": "h",
+        "variable_id": "V01"
+      },
+      "expected": {
+        "aggregation": "mean",
+        "dimension": "T^1",
+        "downstream_step": "027",
+        "formula_ref": "REF-V01",
+        "formula_status": "deferred_to_step_027",
+        "interpretation_direction": "higher_is_better",
+        "is_primary": false,
+        "level": "ratio",
+        "method": "累计在线时长",
+        "metric_key": "metric_metric",
+        "primary_metric_candidate": false,
+        "range_max": 24.0,
+        "range_min": 0.0,
+        "role": "IV",
+        "source": "平台日志",
+        "timepoint": "T0",
+        "unit": "h",
+        "variable_id": "V01"
+      },
+      "name": "bridge_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category_count": 0,
+        "dimension": "T",
+        "formula_ref": "REF-V01",
+        "instrument": "自检量表",
+        "level": "ratio",
+        "method": "累计在线时长",
+        "range_max": 24.0,
+        "range_min": 0.0,
+        "source": "平台日志",
+        "timepoint": "T0",
+        "unit": "h"
+      },
+      "expected": {
+        "category_count": 0,
+        "dimension": "T",
+        "formula_ref": "REF-V01",
+        "instrument": "自检量表",
+        "level": "ratio",
+        "method": "累计在线时长",
+        "range_max": 24.0,
+        "range_min": 0.0,
+        "source": "平台日志",
+        "timepoint": "T0",
+        "unit": "h"
+      },
+      "name": "roundtrip_measurement",
+      "passed": true
+    },
+    {
+      "actual": {
+        "control_strategy": "不适用",
+        "description": "学习时长 的操作性定义",
+        "direction": "higher_is_better",
+        "extra_roles": [],
+        "hypothesis_ref": "H-026",
+        "id": "V01",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "T",
+          "formula_ref": "REF-V01",
+          "instrument": "自检量表",
+          "level": "ratio",
+          "method": "累计在线时长",
+          "range_max": 24.0,
+          "range_min": 0.0,
+          "source": "平台日志",
+          "timepoint": "T0",
+          "unit": "h"
+        },
+        "name": "学习时长",
+        "probe": [
+          3.1,
+          4.7,
+          2.2,
+          5.9,
+          4.0,
+          6.3,
+          3.8
+        ],
+        "role": "IV",
+        "var_type": "continuous"
+      },
+      "expected": {
+        "control_strategy": "不适用",
+        "description": "学习时长 的操作性定义",
+        "direction": "higher_is_better",
+        "extra_roles": [],
+        "hypothesis_ref": "H-026",
+        "id": "V01",
+        "measurement": {
+          "category_count": 0,
+          "dimension": "T",
+          "formula_ref": "REF-V01",
+          "instrument": "自检量表",
+          "level": "ratio",
+          "method": "累计在线时长",
+          "range_max": 24.0,
+          "range_min": 0.0,
+          "source": "平台日志",
+          "timepoint": "T0",
+          "unit": "h"
+        },
+        "name": "学习时长",
+        "probe": [
+          3.1,
+          4.7,
+          2.2,
+          5.9,
+          4.0,
+          6.3,
+          3.8
+        ],
+        "role": "IV",
+        "var_type": "continuous"
+      },
+      "name": "roundtrip_variable",
+      "passed": true
+    },
+    {
+      "actual": {
+        "edge_id": "E1",
+        "from_id": "V01",
+        "kind": "causal",
+        "note": "",
+        "to_id": "V03"
+      },
+      "expected": {
+        "edge_id": "E1",
+        "from_id": "V01",
+        "kind": "causal",
+        "note": "",
+        "to_id": "V03"
+      },
+      "name": "roundtrip_causal_edge",
+      "passed": true
+    },
+    {
+      "actual": {
+        "binding_id": "B1",
+        "confounder_id": "V07",
+        "dv_id": "V03",
+        "iv_id": "V01",
+        "mechanism": "共同原因"
+      },
+      "expected": {
+        "binding_id": "B1",
+        "confounder_id": "V07",
+        "dv_id": "V03",
+        "iv_id": "V01",
+        "mechanism": "共同原因"
+      },
+      "name": "roundtrip_binding",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "m",
+        "path": "p",
+        "severity": "warning"
+      },
+      "expected": {
+        "message": "m",
+        "path": "p",
+        "severity": "warning"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "causal_edges": [
+          {
+            "edge_id": "E1",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E2",
+            "from_id": "V02",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E3",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V04"
+          }
+        ],
+        "config": {
+          "collinearity_threshold": 0.9
+        },
+        "confounder_bindings": [
+          {
+            "binding_id": "B1",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B2",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V02",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B3",
+            "confounder_id": "V08",
+            "dv_id": "V04",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "declared_operations": [
+          {
+            "operation": "mean",
+            "variable_id": "V01"
+          },
+          {
+            "operation": "cv",
+            "variable_id": "V03"
+          },
+          {
+            "operation": "mode",
+            "variable_id": "V05"
+          },
+          {
+            "operation": "median",
+            "variable_id": "V06"
+          },
+          {
+            "operation": "pearson",
+            "variable_id": "V02"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "primary_metric_variable": "V03",
+        "project_title": "自检项目",
+        "unit_overrides": {},
+        "variables": [
+          {
+            "control_strategy": "不适用",
+            "description": "学习时长 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V01",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V01",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "累计在线时长",
+              "range_max": 24.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "h"
+            },
+            "name": "学习时长",
+            "probe": [
+              3.1,
+              4.7,
+              2.2,
+              5.9,
+              4.0,
+              6.3,
+              3.8
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "前测成绩 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V02",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V02",
+              "instrument": "自检量表",
+              "level": "interval",
+              "method": "标准化前测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T0",
+              "unit": "score"
+            },
+            "name": "前测成绩",
+            "probe": [
+              7.2,
+              6.1,
+              8.4,
+              5.0,
+              7.9,
+              6.6,
+              8.1
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "后测成绩 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V03",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V03",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "标准化后测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T1",
+              "unit": "score"
+            },
+            "name": "后测成绩",
+            "probe": [
+              12.0,
+              18.0,
+              11.0,
+              21.0,
+              15.0,
+              23.0,
+              14.0
+            ],
+            "role": "DV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "错误次数 的操作性定义",
+            "direction": "lower_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V04",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V04",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "任务内错误计数",
+              "range_max": 50.0,
+              "range_min": 0.0,
+              "source": "实验记录",
+              "timepoint": "T1",
+              "unit": "count"
+            },
+            "name": "错误次数",
+            "probe": [
+              1.0,
+              0.0,
+              2.0,
+              1.0,
+              0.0,
+              3.0,
+              1.0
+            ],
+            "role": "DV",
+            "var_type": "count"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "分组标签 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V05",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V05",
+              "instrument": "自检量表",
+              "level": "nominal",
+              "method": "随机分组编码",
+              "range_max": 3.0,
+              "range_min": 0.0,
+              "source": "随机化表",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "分组标签",
+            "probe": [
+              0.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "role": "CONTROL",
+            "var_type": "categorical"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "年级 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V06",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V06",
+              "instrument": "自检量表",
+              "level": "ordinal",
+              "method": "年级序号",
+              "range_max": 4.0,
+              "range_min": 1.0,
+              "source": "学籍库",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "年级",
+            "probe": [
+              1.0,
+              2.0,
+              2.0,
+              3.0,
+              2.0,
+              3.0,
+              3.0
+            ],
+            "role": "CONTROL",
+            "var_type": "ordinal"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "体重 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V07",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "M",
+              "formula_ref": "REF-V07",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "电子秤读数",
+              "range_max": 150.0,
+              "range_min": 30.0,
+              "source": "体检表",
+              "timepoint": "T0",
+              "unit": "kg"
+            },
+            "name": "体重",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "基线活跃度 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V08",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V08",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "基线会话时长",
+              "range_max": 120.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "min"
+            },
+            "name": "基线活跃度",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          }
+        ]
+      },
+      "expected": {
+        "causal_edges": [
+          {
+            "edge_id": "E1",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E2",
+            "from_id": "V02",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E3",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V04"
+          }
+        ],
+        "config": {
+          "collinearity_threshold": 0.9
+        },
+        "confounder_bindings": [
+          {
+            "binding_id": "B1",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B2",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V02",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B3",
+            "confounder_id": "V08",
+            "dv_id": "V04",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "declared_operations": [
+          {
+            "operation": "mean",
+            "variable_id": "V01"
+          },
+          {
+            "operation": "cv",
+            "variable_id": "V03"
+          },
+          {
+            "operation": "mode",
+            "variable_id": "V05"
+          },
+          {
+            "operation": "median",
+            "variable_id": "V06"
+          },
+          {
+            "operation": "pearson",
+            "variable_id": "V02"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "primary_metric_variable": "V03",
+        "project_title": "自检项目",
+        "unit_overrides": {},
+        "variables": [
+          {
+            "control_strategy": "不适用",
+            "description": "学习时长 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V01",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V01",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "累计在线时长",
+              "range_max": 24.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "h"
+            },
+            "name": "学习时长",
+            "probe": [
+              3.1,
+              4.7,
+              2.2,
+              5.9,
+              4.0,
+              6.3,
+              3.8
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "前测成绩 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V02",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V02",
+              "instrument": "自检量表",
+              "level": "interval",
+              "method": "标准化前测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T0",
+              "unit": "score"
+            },
+            "name": "前测成绩",
+            "probe": [
+              7.2,
+              6.1,
+              8.4,
+              5.0,
+              7.9,
+              6.6,
+              8.1
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "后测成绩 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V03",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V03",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "标准化后测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T1",
+              "unit": "score"
+            },
+            "name": "后测成绩",
+            "probe": [
+              12.0,
+              18.0,
+              11.0,
+              21.0,
+              15.0,
+              23.0,
+              14.0
+            ],
+            "role": "DV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "错误次数 的操作性定义",
+            "direction": "lower_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V04",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V04",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "任务内错误计数",
+              "range_max": 50.0,
+              "range_min": 0.0,
+              "source": "实验记录",
+              "timepoint": "T1",
+              "unit": "count"
+            },
+            "name": "错误次数",
+            "probe": [
+              1.0,
+              0.0,
+              2.0,
+              1.0,
+              0.0,
+              3.0,
+              1.0
+            ],
+            "role": "DV",
+            "var_type": "count"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "分组标签 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V05",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V05",
+              "instrument": "自检量表",
+              "level": "nominal",
+              "method": "随机分组编码",
+              "range_max": 3.0,
+              "range_min": 0.0,
+              "source": "随机化表",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "分组标签",
+            "probe": [
+              0.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "role": "CONTROL",
+            "var_type": "categorical"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "年级 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V06",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V06",
+              "instrument": "自检量表",
+              "level": "ordinal",
+              "method": "年级序号",
+              "range_max": 4.0,
+              "range_min": 1.0,
+              "source": "学籍库",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "年级",
+            "probe": [
+              1.0,
+              2.0,
+              2.0,
+              3.0,
+              2.0,
+              3.0,
+              3.0
+            ],
+            "role": "CONTROL",
+            "var_type": "ordinal"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "体重 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V07",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "M",
+              "formula_ref": "REF-V07",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "电子秤读数",
+              "range_max": 150.0,
+              "range_min": 30.0,
+              "source": "体检表",
+              "timepoint": "T0",
+              "unit": "kg"
+            },
+            "name": "体重",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "基线活跃度 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V08",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V08",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "基线会话时长",
+              "range_max": 120.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "min"
+            },
+            "name": "基线活跃度",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          }
+        ]
+      },
+      "name": "roundtrip_variableset",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "analysis_no_blocking_errors",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analysis_coverage_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "analysis_operational_ok",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "render_variable_rows",
+      "passed": true
+    },
+    {
+      "actual": "026_variables.json",
+      "expected": "026_variables.json",
+      "name": "main_payload_artifact",
+      "passed": true
+    },
+    {
+      "actual": {
+        "causal_edges": [
+          {
+            "edge_id": "E1",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E2",
+            "from_id": "V02",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E3",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V04"
+          }
+        ],
+        "config": {
+          "collinearity_threshold": 0.9
+        },
+        "confounder_bindings": [
+          {
+            "binding_id": "B1",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B2",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V02",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B3",
+            "confounder_id": "V08",
+            "dv_id": "V04",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "declared_operations": [
+          {
+            "operation": "mean",
+            "variable_id": "V01"
+          },
+          {
+            "operation": "cv",
+            "variable_id": "V03"
+          },
+          {
+            "operation": "mode",
+            "variable_id": "V05"
+          },
+          {
+            "operation": "median",
+            "variable_id": "V06"
+          },
+          {
+            "operation": "pearson",
+            "variable_id": "V02"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "primary_metric_variable": "V03",
+        "project_title": "自检项目",
+        "unit_overrides": {},
+        "variables": [
+          {
+            "control_strategy": "不适用",
+            "description": "学习时长 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V01",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V01",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "累计在线时长",
+              "range_max": 24.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "h"
+            },
+            "name": "学习时长",
+            "probe": [
+              3.1,
+              4.7,
+              2.2,
+              5.9,
+              4.0,
+              6.3,
+              3.8
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "前测成绩 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V02",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V02",
+              "instrument": "自检量表",
+              "level": "interval",
+              "method": "标准化前测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T0",
+              "unit": "score"
+            },
+            "name": "前测成绩",
+            "probe": [
+              7.2,
+              6.1,
+              8.4,
+              5.0,
+              7.9,
+              6.6,
+              8.1
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "后测成绩 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V03",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V03",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "标准化后测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T1",
+              "unit": "score"
+            },
+            "name": "后测成绩",
+            "probe": [
+              12.0,
+              18.0,
+              11.0,
+              21.0,
+              15.0,
+              23.0,
+              14.0
+            ],
+            "role": "DV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "错误次数 的操作性定义",
+            "direction": "lower_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V04",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V04",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "任务内错误计数",
+              "range_max": 50.0,
+              "range_min": 0.0,
+              "source": "实验记录",
+              "timepoint": "T1",
+              "unit": "count"
+            },
+            "name": "错误次数",
+            "probe": [
+              1.0,
+              0.0,
+              2.0,
+              1.0,
+              0.0,
+              3.0,
+              1.0
+            ],
+            "role": "DV",
+            "var_type": "count"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "分组标签 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V05",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V05",
+              "instrument": "自检量表",
+              "level": "nominal",
+              "method": "随机分组编码",
+              "range_max": 3.0,
+              "range_min": 0.0,
+              "source": "随机化表",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "分组标签",
+            "probe": [
+              0.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "role": "CONTROL",
+            "var_type": "categorical"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "年级 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V06",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V06",
+              "instrument": "自检量表",
+              "level": "ordinal",
+              "method": "年级序号",
+              "range_max": 4.0,
+              "range_min": 1.0,
+              "source": "学籍库",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "年级",
+            "probe": [
+              1.0,
+              2.0,
+              2.0,
+              3.0,
+              2.0,
+              3.0,
+              3.0
+            ],
+            "role": "CONTROL",
+            "var_type": "ordinal"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "体重 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V07",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "M",
+              "formula_ref": "REF-V07",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "电子秤读数",
+              "range_max": 150.0,
+              "range_min": 30.0,
+              "source": "体检表",
+              "timepoint": "T0",
+              "unit": "kg"
+            },
+            "name": "体重",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "基线活跃度 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V08",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V08",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "基线会话时长",
+              "range_max": 120.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "min"
+            },
+            "name": "基线活跃度",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          }
+        ]
+      },
+      "expected": {
+        "causal_edges": [
+          {
+            "edge_id": "E1",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E2",
+            "from_id": "V02",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V03"
+          },
+          {
+            "edge_id": "E3",
+            "from_id": "V01",
+            "kind": "causal",
+            "note": "",
+            "to_id": "V04"
+          }
+        ],
+        "config": {
+          "collinearity_threshold": 0.9
+        },
+        "confounder_bindings": [
+          {
+            "binding_id": "B1",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B2",
+            "confounder_id": "V07",
+            "dv_id": "V03",
+            "iv_id": "V02",
+            "mechanism": "共同原因"
+          },
+          {
+            "binding_id": "B3",
+            "confounder_id": "V08",
+            "dv_id": "V04",
+            "iv_id": "V01",
+            "mechanism": "共同原因"
+          }
+        ],
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "declared_operations": [
+          {
+            "operation": "mean",
+            "variable_id": "V01"
+          },
+          {
+            "operation": "cv",
+            "variable_id": "V03"
+          },
+          {
+            "operation": "mode",
+            "variable_id": "V05"
+          },
+          {
+            "operation": "median",
+            "variable_id": "V06"
+          },
+          {
+            "operation": "pearson",
+            "variable_id": "V02"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "primary_metric_variable": "V03",
+        "project_title": "自检项目",
+        "unit_overrides": {},
+        "variables": [
+          {
+            "control_strategy": "不适用",
+            "description": "学习时长 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V01",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V01",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "累计在线时长",
+              "range_max": 24.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "h"
+            },
+            "name": "学习时长",
+            "probe": [
+              3.1,
+              4.7,
+              2.2,
+              5.9,
+              4.0,
+              6.3,
+              3.8
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "前测成绩 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V02",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V02",
+              "instrument": "自检量表",
+              "level": "interval",
+              "method": "标准化前测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T0",
+              "unit": "score"
+            },
+            "name": "前测成绩",
+            "probe": [
+              7.2,
+              6.1,
+              8.4,
+              5.0,
+              7.9,
+              6.6,
+              8.1
+            ],
+            "role": "IV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "后测成绩 的操作性定义",
+            "direction": "higher_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V03",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V03",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "标准化后测得分",
+              "range_max": 100.0,
+              "range_min": 0.0,
+              "source": "教务系统",
+              "timepoint": "T1",
+              "unit": "score"
+            },
+            "name": "后测成绩",
+            "probe": [
+              12.0,
+              18.0,
+              11.0,
+              21.0,
+              15.0,
+              23.0,
+              14.0
+            ],
+            "role": "DV",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "不适用",
+            "description": "错误次数 的操作性定义",
+            "direction": "lower_is_better",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V04",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V04",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "任务内错误计数",
+              "range_max": 50.0,
+              "range_min": 0.0,
+              "source": "实验记录",
+              "timepoint": "T1",
+              "unit": "count"
+            },
+            "name": "错误次数",
+            "probe": [
+              1.0,
+              0.0,
+              2.0,
+              1.0,
+              0.0,
+              3.0,
+              1.0
+            ],
+            "role": "DV",
+            "var_type": "count"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "分组标签 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V05",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V05",
+              "instrument": "自检量表",
+              "level": "nominal",
+              "method": "随机分组编码",
+              "range_max": 3.0,
+              "range_min": 0.0,
+              "source": "随机化表",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "分组标签",
+            "probe": [
+              0.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "role": "CONTROL",
+            "var_type": "categorical"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "年级 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V06",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "1",
+              "formula_ref": "REF-V06",
+              "instrument": "自检量表",
+              "level": "ordinal",
+              "method": "年级序号",
+              "range_max": 4.0,
+              "range_min": 1.0,
+              "source": "学籍库",
+              "timepoint": "T0",
+              "unit": "category"
+            },
+            "name": "年级",
+            "probe": [
+              1.0,
+              2.0,
+              2.0,
+              3.0,
+              2.0,
+              3.0,
+              3.0
+            ],
+            "role": "CONTROL",
+            "var_type": "ordinal"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "体重 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V07",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "M",
+              "formula_ref": "REF-V07",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "电子秤读数",
+              "range_max": 150.0,
+              "range_min": 30.0,
+              "source": "体检表",
+              "timepoint": "T0",
+              "unit": "kg"
+            },
+            "name": "体重",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          },
+          {
+            "control_strategy": "阻断",
+            "description": "基线活跃度 的操作性定义",
+            "direction": "neutral",
+            "extra_roles": [],
+            "hypothesis_ref": "H-026",
+            "id": "V08",
+            "measurement": {
+              "category_count": 0,
+              "dimension": "T",
+              "formula_ref": "REF-V08",
+              "instrument": "自检量表",
+              "level": "ratio",
+              "method": "基线会话时长",
+              "range_max": 120.0,
+              "range_min": 0.0,
+              "source": "平台日志",
+              "timepoint": "T0",
+              "unit": "min"
+            },
+            "name": "基线活跃度",
+            "probe": [
+              60.5,
+              62.1,
+              59.8,
+              63.4,
+              61.0,
+              64.2,
+              60.9
+            ],
+            "role": "CONFOUNDER",
+            "var_type": "continuous"
+          }
+        ]
+      },
+      "name": "main_payload_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_all_ids",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_contains_data_origin",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "verification_counts",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "self_test_payload",
+      "passed": true
+    }
+  ],
+  "passed": 115,
+  "total": 115
+}

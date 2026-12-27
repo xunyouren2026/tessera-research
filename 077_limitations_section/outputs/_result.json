@@ -1,0 +1,215 @@
+{
+  "acceptance_criteria": "至少覆盖四类；每条局限对应证据；审稿人必问项先自答",
+  "artifacts": [
+    "077_limitations.md",
+    "077_coverage_matrix.json",
+    "077_evidence_bindings.csv",
+    "077_reviewer_qa.jsonl",
+    "077_self_test.json",
+    "077_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "覆盖矩阵含 12/12 个必需字段，局限 8 条、必问项 6 条",
+      "evidence": "077_coverage_matrix.json",
+      "name": "coverage_matrix_schema_complete",
+      "passed": true
+    },
+    {
+      "detail": "章节稿含 9/9 个规定章节，四类小节齐全=True",
+      "evidence": "077_limitations.md",
+      "name": "limitations_document_sections_complete",
+      "passed": true
+    },
+    {
+      "detail": "四类覆盖 4/4，每类下限 1 条",
+      "evidence": "077_coverage_matrix.json",
+      "name": "four_categories_covered",
+      "passed": true
+    },
+    {
+      "detail": "8 条局限全部引用已登记证据，完整局限复算 8 条",
+      "evidence": "077_coverage_matrix.json",
+      "name": "every_limitation_has_registered_evidence",
+      "passed": true
+    },
+    {
+      "detail": "绑定表 9 行，与 JSON 的 9 对（局限, 证据）逐条一致，定位符一致=True",
+      "evidence": "077_evidence_bindings.csv",
+      "name": "evidence_binding_csv_matches_registry",
+      "passed": true
+    },
+    {
+      "detail": "6 个必问项复算已自答 6 个，答句下限 12 字",
+      "evidence": "077_coverage_matrix.json",
+      "name": "reviewer_questions_all_answered",
+      "passed": true
+    },
+    {
+      "detail": "必问项审计 6 条，哈希链一致，全部状态 answered=True",
+      "evidence": "077_reviewer_qa.jsonl",
+      "name": "reviewer_qa_chain_verified",
+      "passed": true
+    },
+    {
+      "detail": "章节稿逐条列出 8 条局限与 6 个必问项编号",
+      "evidence": "077_limitations.md",
+      "name": "document_lists_every_record",
+      "passed": true
+    },
+    {
+      "detail": "阻断级缺陷 0 条，提醒级 1 条，违规计数一致=True",
+      "evidence": "077_verification.json",
+      "name": "no_blocking_defects_remain",
+      "passed": true
+    },
+    {
+      "detail": "局限链 8 条，链头重算一致",
+      "evidence": "077_coverage_matrix.json",
+      "name": "limitation_chain_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "独立重算 8 条局限、6 个必问项，差异 0 项",
+      "evidence": "077_coverage_matrix.json",
+      "name": "independent_recompute_passed",
+      "passed": true
+    },
+    {
+      "detail": "4/4 个破坏性探针均触发预期阻断代码",
+      "evidence": "077_verification.json",
+      "name": "detector_probes_all_fired",
+      "passed": true
+    },
+    {
+      "detail": "上游 3 个目标登记可用 3 / 不可用 0",
+      "evidence": "077_coverage_matrix.json",
+      "name": "upstream_references_recorded",
+      "passed": true
+    },
+    {
+      "detail": "章节稿与 JSON 一致声明数据来源 SYNTHETIC_SELFTEST",
+      "evidence": "077_limitations.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "从产物重算四类覆盖 4/4、总完整率 1.000、证据使用率 0.889",
+      "evidence": "077_coverage_matrix.json",
+      "name": "coverage_recomputed_from_artifact",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 130/130 通过",
+      "evidence": "077_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 077_limitations.md 存在",
+      "evidence": "077_limitations_section/outputs/077_limitations.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 16 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 4 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_072', 'UPSTREAM_STEP_074', 'UPSTREAM_STEP_075']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:27+00:00",
+  "metrics": {
+    "blocking_count": 0,
+    "categories_covered": 4,
+    "category_ratio": 1.0,
+    "category_total": 4,
+    "chain_length": 8,
+    "chain_ok": true,
+    "citation_total": 9,
+    "completeness_ratio": 1.0,
+    "data_origin": "SYNTHETIC_SELFTEST",
+    "data_origins": [
+      {
+        "name": "077_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/077_input.json",
+        "rows": 1,
+        "sha256": "d3d02b81afa927a28f8c538c307d357a295610fbe05091b94b17c7cc7b80168f"
+      },
+      {
+        "name": "upstream_072",
+        "origin": "UPSTREAM_STEP_072",
+        "path": "072_sensitivity_analysis/outputs/072_robustness.json",
+        "rows": 1,
+        "sha256": "f5fafbf1d703222dc2031398b456d34a0b8ab6047893394638679cb9f38ec529"
+      },
+      {
+        "name": "upstream_074",
+        "origin": "UPSTREAM_STEP_074",
+        "path": "074_negative_result_interpretation/outputs/074_negative.md",
+        "rows": 1,
+        "sha256": "e08243f720199ab7e1d33b62a5d296e70fe523f123928cfc664ec839dcbf39f5"
+      },
+      {
+        "name": "upstream_075",
+        "origin": "UPSTREAM_STEP_075",
+        "path": "075_baseline_comparison/outputs/075_baseline_table.md",
+        "rows": 1,
+        "sha256": "69d1f84b4f1207b767fa0a3b8f5b2b97d082f31d00bcd8c658bc6a484885bbde"
+      }
+    ],
+    "detector_probes_fired": true,
+    "evidence_density": 1.125,
+    "evidence_total": 9,
+    "evidence_used": 8,
+    "evidence_utilization": 0.888889,
+    "flag_absorbed": 5,
+    "flag_active": 5,
+    "flag_count": 6,
+    "flag_ratio": 1.0,
+    "limitation_complete": 8,
+    "limitation_count": 8,
+    "meets_target": true,
+    "mode": "selftest",
+    "question_answered": 6,
+    "question_count": 6,
+    "question_ratio": 1.0,
+    "recompute_ok": true,
+    "requires_human_review": true,
+    "self_test_passed": 130,
+    "self_test_total": 130,
+    "upstream_available": 3,
+    "upstream_unavailable": 0,
+    "warning_count": 1,
+    "weighted_severity": 18
+  },
+  "mode": "selftest",
+  "note": "四类局限必须齐全、每条局限必须有已登记证据、每个必问项必须先自答、激活 flag 必须被吸收；任一条不满足即阻断。生成的章节稿仍需作者确认，程序不代写局限判断",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "limitations_section",
+  "started_at": "2026-12-27T04:27:27+00:00",
+  "step": 77
+}

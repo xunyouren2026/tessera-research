@@ -1,0 +1,73 @@
+{
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "entries": [
+    {
+      "boolean_query": "(\"research agent\" AND \"hallucination detection\")",
+      "database": "semantic_scholar",
+      "field_scope": "all",
+      "group_id": "G01",
+      "hit_count": 1240,
+      "keywords": [
+        "research agent",
+        "hallucination detection"
+      ],
+      "magnitude": "hot",
+      "note": "核心方向，命中量偏高",
+      "operator": "AND",
+      "time_window": "2020-2026"
+    },
+    {
+      "boolean_query": "(\"deduplication\"[title] OR \"citation graph\"[title])",
+      "database": "openalex",
+      "field_scope": "title",
+      "group_id": "G02",
+      "hit_count": 180,
+      "keywords": [
+        "deduplication",
+        "citation graph"
+      ],
+      "magnitude": "warm",
+      "note": "中等热度",
+      "operator": "OR",
+      "time_window": "2018-2026"
+    },
+    {
+      "boolean_query": "(\"claim verification\"[abstract] AND \"evidence audit\"[abstract])",
+      "database": "arxiv",
+      "field_scope": "abstract",
+      "group_id": "G03",
+      "hit_count": 23,
+      "keywords": [
+        "claim verification",
+        "evidence audit"
+      ],
+      "magnitude": "cold",
+      "note": "较冷门，待进一步评估",
+      "operator": "AND",
+      "time_window": "2021-2026"
+    }
+  ],
+  "entry_count": 3,
+  "generated_at": "2026-11-15T06:37:51+00:00",
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "可信科研智能体自检项目",
+  "reference_date": "2026-01-15",
+  "slug": "preliminary_search",
+  "source_file": "002_input",
+  "spec_acceptance": "每组关键词记录数据库、检索式、时间窗、命中量；命中量级可支撑判断冷热",
+  "spec_duty": "3-5 组关键词初步检索，记录检索式与命中量",
+  "step": 2,
+  "summary": {
+    "by_magnitude": {
+      "cold": 1,
+      "hot": 1,
+      "warm": 1
+    },
+    "has_cold": true,
+    "has_hot": true,
+    "max_hits": 1240,
+    "min_hits": 23,
+    "total_entries": 3,
+    "total_hits": 1443
+  }
+}

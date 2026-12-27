@@ -1,0 +1,186 @@
+{
+  "acceptance_criteria": "每篇有 include/exclude 之一及理由；排除理由可归类统计",
+  "artifacts": [
+    "016_screening_ta.csv",
+    "016_screening_ta.json",
+    "016_reasons.json",
+    "016_agreement.json",
+    "016_prisma.json",
+    "016_disagreements.csv",
+    "016_verification.json",
+    "016_self_test.json",
+    "016_screening_report.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 016_screening_ta.csv 存在且等于 spec artifact_rel",
+      "evidence": "016_screening_ta.csv",
+      "name": "main_artifact_is_spec_path",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 147 / 待筛记录 147",
+      "evidence": "016_screening_ta.csv",
+      "name": "csv_row_count_matches_records",
+      "passed": true
+    },
+    {
+      "detail": "合法决定 147/147",
+      "evidence": "016_screening_ta.csv",
+      "name": "every_row_has_valid_decision",
+      "passed": true
+    },
+    {
+      "detail": "理由非空 147/147",
+      "evidence": "016_screening_ta.csv",
+      "name": "every_row_has_nonempty_reason",
+      "passed": true
+    },
+    {
+      "detail": "逐条理由校验违规 0 条",
+      "evidence": "016_reasons.json",
+      "name": "reason_nonempty_internal_check",
+      "passed": true
+    },
+    {
+      "detail": "理由代码均可归类（词表 6 项）",
+      "evidence": "016_reasons.json",
+      "name": "exclusion_reasons_categorized",
+      "passed": true
+    },
+    {
+      "detail": "两阶段绑定成功 143 条，违规 0 条",
+      "evidence": "016_prisma.json",
+      "name": "stage_binding_valid",
+      "passed": true
+    },
+    {
+      "detail": "待筛=147 = 纳入28 + 排除21 + 待定98",
+      "evidence": "016_prisma.json",
+      "name": "prisma_conservation_holds",
+      "passed": true
+    },
+    {
+      "detail": "从 CSV 双人标记复算 kappa=0.224382，产物记录 0.224382",
+      "evidence": "016_agreement.json",
+      "name": "kappa_recomputable_from_csv",
+      "passed": true
+    },
+    {
+      "detail": "复算百分比一致率=0.741497，产物记录 0.741497",
+      "evidence": "016_agreement.json",
+      "name": "percent_agreement_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "筛查员独立性违规 0 条",
+      "evidence": "016_verification.json",
+      "name": "reviewers_independent",
+      "passed": true
+    },
+    {
+      "detail": "分歧 38 条，状态均在合法集合",
+      "evidence": "016_disagreements.csv",
+      "name": "every_disagreement_has_valid_state",
+      "passed": true
+    },
+    {
+      "detail": "未仲裁检测=38，CSV 中未决行=38",
+      "evidence": "016_verification.json",
+      "name": "unadjudicated_detected_and_recorded",
+      "passed": true
+    },
+    {
+      "detail": "逐篇决定 JSON 往返一致",
+      "evidence": "016_screening_ta.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 151/151 通过",
+      "evidence": "016_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准，便于人工复核",
+      "evidence": "016_screening_report.md",
+      "name": "report_contains_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "016_screening_report.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物 016_screening_ta.csv 存在",
+      "evidence": "016_title_abstract_screening/outputs/016_screening_ta.csv",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 9 个，实际存在 9 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:00:53+00:00",
+  "metrics": {
+    "cohens_kappa": 0.224382,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "016_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/016_input.json",
+        "rows": 1,
+        "sha256": "9d3ddb9770146ab0b6544d1a85a2deae18c3fc291f7ca9b74d4d69733beb1e2e"
+      }
+    ],
+    "decisions_total": 147,
+    "disagreement_count": 38,
+    "excluded": 21,
+    "included": 28,
+    "mode": "real",
+    "pending": 98,
+    "percent_agreement": 0.741497,
+    "prisma_conserved": true,
+    "reason_violations": 0,
+    "records_total": 147,
+    "self_test_passed": 151,
+    "self_test_total": 151,
+    "stage_binding_ok": true,
+    "unadjudicated_count": 38
+  },
+  "mode": "real",
+  "note": "两阶段规则判定、双人标记、仲裁状态与 PRISMA 计数均由输入真实复算；程序不代写研究内容，未仲裁分歧如实保留",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "title_abstract_screening",
+  "started_at": "2026-12-27T05:00:52+00:00",
+  "step": 16
+}

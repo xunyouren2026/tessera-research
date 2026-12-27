@@ -1,0 +1,277 @@
+{
+  "bare_numbers": [],
+  "config": {
+    "abs_tolerance": 1e-06,
+    "cite_gap_max_chars": 24,
+    "discussion_marker_count": 38
+  },
+  "dangling_rows": [],
+  "dimensions": [
+    "results_discussion_separation",
+    "number_source_keys",
+    "number_recompute",
+    "negative_coverage",
+    "table_narrative_consistency",
+    "hypothesis_mapping",
+    "section_numbering",
+    "terminology_consistency"
+  ],
+  "hypothesis_mapping": {
+    "comparison": {
+      "dangling": [],
+      "missing": [],
+      "referenced": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "registered": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    "fully_mapped": true,
+    "per_section": [
+      {
+        "hypothesis_ids": [
+          "H1"
+        ],
+        "kind": "results",
+        "number": "3.1"
+      },
+      {
+        "hypothesis_ids": [
+          "H2"
+        ],
+        "kind": "results",
+        "number": "3.2"
+      },
+      {
+        "hypothesis_ids": [
+          "H3"
+        ],
+        "kind": "results",
+        "number": "3.3"
+      },
+      {
+        "hypothesis_ids": [],
+        "kind": "discussion",
+        "number": "4"
+      }
+    ],
+    "section_declared": [
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "tagged_in_text": [
+      "H1",
+      "H2",
+      "H3"
+    ]
+  },
+  "input_fingerprint": "cf117f398a70a75e916bbba709db993d0f20a824acd7bfc1d0cdb63a7f340092",
+  "issues": [],
+  "mismatch_rows": [],
+  "negative_coverage": {
+    "fully_covered": true,
+    "missing": [],
+    "positive_only_bias": false,
+    "present": [
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "registered": [
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "registered_count": 3,
+    "rows": [
+      {
+        "appears_in_text": true,
+        "finding_id": "N1",
+        "hypothesis_id": "H2",
+        "kind": "no_significant_difference",
+        "marker": "NEG:N1",
+        "occurrences": 1,
+        "source_file": "RF3",
+        "statement": "分层 A 两组差异未达显著"
+      },
+      {
+        "appears_in_text": true,
+        "finding_id": "N2",
+        "hypothesis_id": "H3",
+        "kind": "below_threshold",
+        "marker": "NEG:N2",
+        "occurrences": 1,
+        "source_file": "RF4",
+        "statement": "低资源条件下改进方法未达阈值"
+      },
+      {
+        "appears_in_text": true,
+        "finding_id": "N3",
+        "hypothesis_id": "H1",
+        "kind": "no_improvement",
+        "marker": "NEG:N3",
+        "occurrences": 2,
+        "source_file": "RF2",
+        "statement": "子集 B 上改进方法相对基线无提升"
+      }
+    ],
+    "tag_occurrences": 4,
+    "unregistered_tags": []
+  },
+  "numbering": {
+    "continuous": true,
+    "issues": [],
+    "numbers": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "4"
+    ]
+  },
+  "separation": {
+    "discussion_marker_hits": 6,
+    "discussion_section_count": 1,
+    "has_discussion": true,
+    "has_results": true,
+    "hits": [],
+    "markers_used": [
+      "可能",
+      "或许",
+      "似乎",
+      "推测",
+      "推断",
+      "暗示",
+      "提示",
+      "意味着",
+      "归因于",
+      "有待",
+      "尚需",
+      "大概是",
+      "可以解释为",
+      "我们认为",
+      "我们推测",
+      "有望",
+      "倾向于",
+      "不排除",
+      "疑似",
+      "presumably",
+      "suggest",
+      "suggests",
+      "indicate",
+      "indicates",
+      "imply",
+      "implies",
+      "likely",
+      "unlikely",
+      "may",
+      "might",
+      "could",
+      "appears",
+      "speculate",
+      "hypothesize",
+      "we believe",
+      "we interpret",
+      "it seems",
+      "potential explanation"
+    ],
+    "result_section_count": 3
+  },
+  "slug": "results_chapter",
+  "spec_acceptance": "结果与讨论分离；每个数字可回溯到具体文件；阴性结果同样呈现",
+  "step": 67,
+  "summary": {
+    "bare_number_count": 0,
+    "dangling_key_count": 0,
+    "discussion_marker_hits_in_results": 0,
+    "discussion_section_count": 1,
+    "hypothesis_dangling": 0,
+    "hypothesis_missing": 0,
+    "issue_total": 0,
+    "matched_count": 12,
+    "mismatch_count": 0,
+    "negative_missing": 0,
+    "negative_registered": 3,
+    "number_statement_count": 12,
+    "numbering_issue_count": 0,
+    "result_section_count": 3,
+    "section_count": 4,
+    "table_number_count": 10,
+    "terminology_issue_count": 0,
+    "uncited_table_number_count": 0
+  },
+  "table_consistency": {
+    "consistent": true,
+    "narrative_number_count": 12,
+    "table_number_count": 10,
+    "table_values": [
+      {
+        "section_number": "3.1",
+        "table_index": 1,
+        "value": 0.72
+      },
+      {
+        "section_number": "3.1",
+        "table_index": 1,
+        "value": 0.86
+      },
+      {
+        "section_number": "3.1",
+        "table_index": 1,
+        "value": 0.14
+      },
+      {
+        "section_number": "3.1",
+        "table_index": 2,
+        "value": 12.0
+      },
+      {
+        "section_number": "3.1",
+        "table_index": 2,
+        "value": 9.0
+      },
+      {
+        "section_number": "3.1",
+        "table_index": 2,
+        "value": 21.0
+      },
+      {
+        "section_number": "3.2",
+        "table_index": 1,
+        "value": 0.03
+      },
+      {
+        "section_number": "3.2",
+        "table_index": 1,
+        "value": 0.41
+      },
+      {
+        "section_number": "3.3",
+        "table_index": 1,
+        "value": 0.61
+      },
+      {
+        "section_number": "3.3",
+        "table_index": 1,
+        "value": 0.7
+      }
+    ],
+    "uncited_table_numbers": {}
+  },
+  "terminology_check": {
+    "canonical_counts": {
+      "准确率": 4,
+      "改进方法": 3,
+      "评测集": 1
+    },
+    "consistent": true,
+    "issues": [],
+    "term_count": 3
+  },
+  "version_tag": "RC-067-SELFTEST-v1"
+}

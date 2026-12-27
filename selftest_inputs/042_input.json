@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "step": 42,
+  "title": "规则修正评测样本（合成）",
+  "description": "用于验证规则修正代码路径的合成材料：含 v1/v2 规则集、固定评测样本、抽检错误案例与规则修订记录。所有计数由程序对实际记录复算得到，材料本身不含任何结论。",
+  "config": {
+    "confidence_level": 0.95,
+    "range_low": 0.0,
+    "range_high": 1000000.0,
+    "diff_context": 3
+  },
+  "required_fields": ["id", "value", "unit", "doi"],
+  "evaluation_samples": [
+    {"record_id": "REC-0001", "fields": {"id": "REC-0001", "value": "12.5", "unit": "mmol/l", "doi": "10.1000/a1"}},
+    {"record_id": "REC-0002", "fields": {"id": " REC-0002 ", "value": "7", "unit": "mg/dl", "doi": "10.1000/a2"}},
+    {"record_id": "REC-0003", "fields": {"id": "REC-0003", "value": "3.14", "unit": "kpa", "doi": " DOI:10.1000/a3 "}},
+    {"record_id": "REC-0004", "fields": {"id": "REC-0004", "value": "2500", "unit": "u/l", "doi": "10.1000/a4"}},
+    {"record_id": "REC-0005", "fields": {"id": "REC-0005", "value": "0.5", "unit": "kg", "doi": "10.1000/a5"}},
+    {"record_id": "REC-0006", "fields": {"id": "REC-0006", "value": "42", "unit": "mmol/l", "doi": "10.1000/a6"}},
+    {"record_id": "REC-0007", "fields": {"id": "REC-0007", "value": 9.9, "unit": "kg", "doi": "10.1000/a7"}},
+    {"record_id": "REC-0008", "fields": {"id": "REC-0008", "value": 9.9, "unit": "kg", "doi": "10.1000/a8"}}
+  ],
+  "rules_v1": [
+    {"rule_id": "R-VAL-00", "condition": "field == 'value'", "action": "identity", "applies_to": ["value"], "version": "v1", "evidence_ref": "EC-0001", "params": {}},
+    {"rule_id": "R-UNIT-00", "condition": "field == 'unit'", "action": "identity", "applies_to": ["unit"], "version": "v1", "evidence_ref": "EC-0002", "params": {}},
+    {"rule_id": "R-TRIM-00", "condition": "field == 'id'", "action": "identity", "applies_to": ["id"], "version": "v1", "evidence_ref": "EC-0004", "params": {}},
+    {"rule_id": "R-DROP-00", "condition": "field == 'doi'", "action": "identity", "applies_to": ["doi"], "version": "v1", "evidence_ref": "EC-0006", "params": {}}
+  ],
+  "rules_v2": [
+    {"rule_id": "R-VAL-00", "condition": "field == 'value' AND is_str(value)", "action": "coerce_number", "applies_to": ["value"], "version": "v2", "evidence_ref": "EC-0001", "params": {}},
+    {"rule_id": "R-UNIT-00", "condition": "field == 'unit' AND is_synonym(value)", "action": "normalize_unit", "applies_to": ["unit"], "version": "v2", "evidence_ref": "EC-0002", "params": {}},
+    {"rule_id": "R-DOI-01", "condition": "field == 'doi' AND NOT doi_ok(value)", "action": "reformat_doi", "applies_to": ["doi"], "version": "v2", "evidence_ref": "EC-0003", "params": {}},
+    {"rule_id": "R-TRIM-00", "condition": "has_space(value)", "action": "strip", "applies_to": ["id", "value", "unit", "doi"], "version": "v2", "evidence_ref": "EC-0004", "params": {}},
+    {"rule_id": "R-BAD-01", "condition": "field == 'value' AND record_id == 'REC-0008'", "action": "append_suffix", "applies_to": ["value"], "version": "v2", "evidence_ref": "EC-0005", "params": {"suffix": "_x"}}
+  ],
+  "error_cases": [
+    {"case_id": "EC-0001", "record_id": "REC-0001", "error_type": "value_as_string", "rule_id": "R-VAL-00", "observed": "12.5"},
+    {"case_id": "EC-0002", "record_id": "REC-0002", "error_type": "unit_case", "rule_id": "R-UNIT-00", "observed": "mg/dl"},
+    {"case_id": "EC-0003", "record_id": "REC-0003", "error_type": "doi_bad", "rule_id": "R-DOI-01", "observed": " DOI:10.1000/a3 "},
+    {"case_id": "EC-0004", "record_id": "REC-0002", "error_type": "whitespace", "rule_id": "R-TRIM-00", "observed": " REC-0002 "},
+    {"case_id": "EC-0005", "record_id": "REC-0008", "error_type": "type_mismatch", "rule_id": "R-BAD-01", "observed": "9.9"},
+    {"case_id": "EC-0006", "record_id": "REC-0007", "error_type": "none", "rule_id": "R-DROP-00", "observed": ""}
+  ],
+  "rule_revisions": [
+    {"revision_id": "RV-0001", "rule_id": "R-VAL-00", "change_type": "modified", "trigger_case_id": "EC-0001", "detail": "数值字段新增强制类型转换动作"},
+    {"revision_id": "RV-0002", "rule_id": "R-UNIT-00", "change_type": "modified", "trigger_case_id": "EC-0002", "detail": "单位字段新增同义词归一化动作"},
+    {"revision_id": "RV-0003", "rule_id": "R-TRIM-00", "change_type": "modified", "trigger_case_id": "EC-0004", "detail": "去空格动作扩展到全部文本字段"},
+    {"revision_id": "RV-0004", "rule_id": "R-DOI-01", "change_type": "added", "trigger_case_id": "EC-0003", "detail": "新增 DOI 前缀与空白规范化规则"},
+    {"revision_id": "RV-0005", "rule_id": "R-BAD-01", "change_type": "added", "trigger_case_id": "EC-0005", "detail": "针对某记录的取值修订（用于演示回归检测）"},
+    {"revision_id": "RV-0006", "rule_id": "R-DROP-00", "change_type": "deleted", "trigger_case_id": "EC-0006", "detail": "删除对干净记录无作用的旧规则"}
+  ]
+}

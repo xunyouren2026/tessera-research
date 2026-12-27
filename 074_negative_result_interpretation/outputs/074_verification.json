@@ -1,0 +1,118 @@
+{
+  "analysis_id": "selfcheck-074-negative-interpretation",
+  "hash_chain": {
+    "genesis": "3d2df3e12d7bd04bf83a891b71dd3a1678fac88235da6392d28c250bcf64d805",
+    "head": "dcb8647457c03d24018b3a82f7741744bf02a0e832f413da011af983ff7c3225",
+    "length": 4,
+    "mismatches": [],
+    "ok": true
+  },
+  "per_test_recomputation": [
+    {
+      "audits": 1,
+      "consistency_overall": true,
+      "flagged_audits": 1,
+      "supported_cause_ids": [
+        "HYPOTHESIS_NOT_SUPPORTED"
+      ],
+      "test_id": "T1",
+      "verdict_class": "证据不支持所关注的效应水平"
+    },
+    {
+      "audits": 1,
+      "consistency_overall": true,
+      "flagged_audits": 1,
+      "supported_cause_ids": [
+        "INSUFFICIENT_POWER"
+      ],
+      "test_id": "T2",
+      "verdict_class": "现有数据不足以判定"
+    },
+    {
+      "audits": 1,
+      "consistency_overall": true,
+      "flagged_audits": 1,
+      "supported_cause_ids": [
+        "METHOD_INSENSITIVE"
+      ],
+      "test_id": "T3",
+      "verdict_class": "方法灵敏度不足，读数不可据以判定假设"
+    },
+    {
+      "audits": 1,
+      "consistency_overall": true,
+      "flagged_audits": 1,
+      "supported_cause_ids": [
+        "INSUFFICIENT_POWER",
+        "METHOD_INSENSITIVE"
+      ],
+      "test_id": "T4",
+      "verdict_class": "方法灵敏度不足，读数不可据以判定假设"
+    }
+  ],
+  "self_test": {
+    "passed": 108,
+    "total": 108
+  },
+  "statement": "所有核验项均基于真实计算与产物内容，缺一即判不合格",
+  "step": 74,
+  "summary": {
+    "all_negative": true,
+    "cause_counts": {
+      "HYPOTHESIS_NOT_SUPPORTED": 1,
+      "INSUFFICIENT_POWER": 2,
+      "METHOD_INSENSITIVE": 2
+    },
+    "distinct_supported_causes": 3,
+    "statement_flagged": 4,
+    "statement_total": 4,
+    "test_total": 4,
+    "verdict_counts": {
+      "方法灵敏度不足，读数不可据以判定假设": 2,
+      "现有数据不足以判定": 1,
+      "证据不支持所关注的效应水平": 1
+    }
+  },
+  "upstream_cross_references": {
+    "available": 2,
+    "future_steps_skipped": [
+      77
+    ],
+    "note": "上游缺失不作失败；未来步骤不可作为上游，如实记录不可用状态",
+    "records": [
+      {
+        "available": true,
+        "content_kind": "json",
+        "path": "E:/research_project/070_hypothesis_testing/outputs/070_tests.json",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "6f884ef8adb48b137cec345ab93efe7763fe3dd11d6ef417ec23021eaed2dbed",
+        "step": 70
+      },
+      {
+        "available": true,
+        "content_kind": "text",
+        "path": "E:/research_project/030_power_analysis/outputs/030_power.md",
+        "reason": "upstream_artifact_present",
+        "referenced": true,
+        "sha256": "e8d960b3ed455e8317868697f303c0577d43858e84c0c92a26c5d510db51d0ee",
+        "step": 30
+      },
+      {
+        "available": false,
+        "content_kind": "",
+        "path": "",
+        "reason": "future_or_self_step_cannot_be_upstream",
+        "referenced": false,
+        "sha256": "",
+        "step": 77
+      }
+    ],
+    "targets": [
+      70,
+      30,
+      77
+    ],
+    "unavailable": 1
+  }
+}

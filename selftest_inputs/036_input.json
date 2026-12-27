@@ -1,0 +1,197 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "设计修订状态机与影响面自检课题（合成材料）",
+  "from_version": "v1",
+  "to_version": "v2",
+  "reference_date": "2026-02-01",
+  "failure_points": [
+    {
+      "id": "F01",
+      "title": "预实验样本量不足以检出目标差异",
+      "component": "var.sample_size",
+      "source": "pilot_run",
+      "severity": "high",
+      "observed_at": "2026-01-12",
+      "description": "预实验阶段按原设计纳入的样本未达到分析所需的最小规模，需登记处置。"
+    },
+    {
+      "id": "F02",
+      "title": "主要终点测量存在轻度读数漂移",
+      "component": "metric.primary_endpoint",
+      "source": "pilot_run",
+      "severity": "medium",
+      "observed_at": "2026-01-14",
+      "description": "测量流程在两次预跑间出现读数漂移，团队评估后决定接受该风险并留痕。"
+    },
+    {
+      "id": "F03",
+      "title": "纳入条件过窄导致招募缓慢",
+      "component": "cond.inclusion_criteria",
+      "source": "recruitment_log",
+      "severity": "high",
+      "observed_at": "2026-01-16",
+      "description": "纳入条件限制了合格受试者数量，需要对设计条目做变更。"
+    },
+    {
+      "id": "F04",
+      "title": "随机化脚本在边界输入下报错",
+      "component": "proc.randomization",
+      "source": "unit_test",
+      "severity": "low",
+      "observed_at": "2026-01-18",
+      "description": "随机化实现已修复并通过回归测试，处置为已解决。"
+    },
+    {
+      "id": "F05",
+      "title": "随访窗口与主要终点时点不一致",
+      "component": "var.followup_duration",
+      "source": "protocol_review",
+      "severity": "medium",
+      "observed_at": "2026-01-20",
+      "description": "随访时长与终点评估时点不匹配，需要变更设计条目。"
+    },
+    {
+      "id": "F06",
+      "title": "外部数据源授权存在不确定性",
+      "component": "stage.ethics_review",
+      "source": "compliance_check",
+      "severity": "medium",
+      "observed_at": "2026-01-22",
+      "description": "外部数据授权尚未完全落实，团队决定以限定条件接受风险。"
+    }
+  ],
+  "dispositions": [
+    {
+      "failure_id": "F01",
+      "state": "resolved",
+      "decision_by": "设计负责人",
+      "decided_at": "2026-01-25",
+      "evidence_ref": "EV-PILOT-001",
+      "rationale": "已完成样本量重算并把修订写入 v2 设计草稿，预实验阻塞解除。",
+      "resolution_note": "按重算结果更新样本量参数并归档复算记录。"
+    },
+    {
+      "failure_id": "F02",
+      "state": "accepted_risk",
+      "decision_by": "方法学负责人",
+      "decided_at": "2026-01-25",
+      "evidence_ref": "EV-DRIFT-002",
+      "rationale": "漂移幅度在预先设定的可容忍范围内，增加校准步骤后保留原测量口径。",
+      "risk_level": "medium"
+    },
+    {
+      "failure_id": "F03",
+      "state": "design_change",
+      "decision_by": "设计负责人",
+      "decided_at": "2026-01-26",
+      "evidence_ref": "EV-RECRUIT-003",
+      "rationale": "放宽纳入条件以扩大合格池，同时补充分层约束。",
+      "changes": [
+        {
+          "item_id": "C01",
+          "kind": "condition",
+          "target": "cond.inclusion_criteria",
+          "before": "年龄 18-45 岁且无合并用药",
+          "after": "年龄 18-60 岁且合并用药稳定者允许",
+          "before_version": "v1",
+          "after_version": "v2",
+          "rationale": "扩大合格受试者范围"
+        },
+        {
+          "item_id": "C02",
+          "kind": "process",
+          "target": "proc.recruitment_flow",
+          "before": "单中心连续入组",
+          "after": "多中心分层入组并设置预筛",
+          "before_version": "v1",
+          "after_version": "v2",
+          "rationale": "提升招募吞吐并保留分层"
+        }
+      ]
+    },
+    {
+      "failure_id": "F04",
+      "state": "resolved",
+      "decision_by": "工程负责人",
+      "decided_at": "2026-01-26",
+      "evidence_ref": "EV-UNIT-004",
+      "rationale": "边界输入缺陷已修复，回归用例全部通过。",
+      "resolution_note": "补齐边界条件处理并纳入回归集。"
+    },
+    {
+      "failure_id": "F05",
+      "state": "design_change",
+      "decision_by": "设计负责人",
+      "decided_at": "2026-01-27",
+      "evidence_ref": "EV-PROTO-005",
+      "rationale": "统一随访窗口与终点评估时点。",
+      "changes": [
+        {
+          "item_id": "C03",
+          "kind": "variable",
+          "target": "var.followup_duration",
+          "before": "随访 8 周",
+          "after": "随访 12 周",
+          "before_version": "v1",
+          "after_version": "v2",
+          "rationale": "与终点时点对齐"
+        },
+        {
+          "item_id": "C04",
+          "kind": "metric",
+          "target": "metric.primary_endpoint",
+          "before": "第 8 周量表评分",
+          "after": "第 12 周量表评分",
+          "before_version": "v1",
+          "after_version": "v2",
+          "rationale": "与随访窗口对齐"
+        }
+      ]
+    },
+    {
+      "failure_id": "F06",
+      "state": "accepted_risk",
+      "decision_by": "合规负责人",
+      "decided_at": "2026-01-27",
+      "evidence_ref": "EV-COMPLY-006",
+      "rationale": "授权流程在 v2 执行期内可完成；若延迟则启用本地替代数据并留痕。",
+      "risk_level": "high"
+    }
+  ],
+  "dependency_graph": {
+    "nodes": [
+      "var.sample_size",
+      "var.followup_duration",
+      "metric.primary_endpoint",
+      "metric.secondary_endpoint",
+      "cond.inclusion_criteria",
+      "cond.exclusion_criteria",
+      "proc.recruitment_flow",
+      "proc.randomization",
+      "stage.data_collection",
+      "stage.stat_analysis",
+      "stage.reporting",
+      "stage.ethics_review",
+      "stage.pilot_run",
+      "stage.final_design"
+    ],
+    "edges": [
+      ["var.sample_size", "stage.stat_analysis"],
+      ["var.sample_size", "stage.data_collection"],
+      ["var.followup_duration", "stage.data_collection"],
+      ["metric.primary_endpoint", "stage.stat_analysis"],
+      ["metric.primary_endpoint", "stage.reporting"],
+      ["metric.secondary_endpoint", "stage.reporting"],
+      ["cond.inclusion_criteria", "proc.recruitment_flow"],
+      ["cond.exclusion_criteria", "proc.recruitment_flow"],
+      ["proc.recruitment_flow", "stage.data_collection"],
+      ["proc.randomization", "stage.stat_analysis"],
+      ["stage.data_collection", "stage.stat_analysis"],
+      ["stage.stat_analysis", "stage.reporting"],
+      ["stage.pilot_run", "stage.final_design"],
+      ["stage.ethics_review", "stage.final_design"],
+      ["stage.reporting", "stage.final_design"]
+    ]
+  }
+}

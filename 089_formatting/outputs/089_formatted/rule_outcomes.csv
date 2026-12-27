@@ -1,0 +1,16 @@
+rule_id,check_item,rule_type,target,required,status,measured,expected,detail,failed_owners
+VR-02,摘要长度,min_length,manuscript.abstract,0,fail,43.0000,>=97.0000,1 项短于 97 字符：MS-001(43),MS-001
+VR-03,关键词数量,count_min,manuscript.keywords,0,fail,2.0000,>=16.0000,条目数 2 < 下限 16,
+VR-04,文献条目数,count_min,references.entries,0,fail,2.0000,>=16.0000,条目数 2 < 下限 16,
+VR-05,文献 DOI 格式,regex,references.doi,0,pass,2.0000,==2.0000,"2 项全部匹配 /^10\.\d{4,9}/\S+$/",
+VR-06,图题注齐全,presence,figures.captions,0,pass,1.0000,==1.0000,1 项全部非空,
+VR-07,表列定义,presence,tables.columns,0,pass,1.0000,==1.0000,1 项全部非空,
+VR-08,补充材料自带说明,presence,supplements.standalone_notes,0,pass,1.0000,==1.0000,1 项全部非空,
+VR-09,数据声明必备字段,presence,data_availability.fields,0,pass,4.0000,==4.0000,4 项全部非空,
+VR-10,贡献声明非空,presence,contributions.descriptions,0,pass,2.0000,==2.0000,2 项全部非空,
+VR-11,图归属分节可解析,cross_reference,figures.sections,0,pass,1.0000,==1.0000,1 个引用均可解析到 sections 表,
+VR-12,正文引用可解析,cross_reference,manuscript.citations,0,fail,0.0000,==1.0000,1 个引用在 references 表中不存在：ref_a→ref_a,ref_a→ref_a
+VR-13,文献引用键唯一,unique_keys,references.doi,0,pass,2.0000,==2.0000,2 项的编号与取值均唯一,
+VR-14,补充材料数量,count_min,supplements.titles,0,fail,1.0000,>=10.0000,条目数 1 < 下限 10,
+VR-15,图数量,count_min,figures.captions,0,fail,1.0000,>=10.0000,条目数 1 < 下限 10,
+VR-16,关键词上限,count_max,manuscript.keywords,1,pass,2.0000,<=31.0000,条目数 2 ≤ 上限 31,

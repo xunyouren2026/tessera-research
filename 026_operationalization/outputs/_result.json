@@ -1,0 +1,193 @@
+{
+  "acceptance_criteria": "IV/DV/控制/混杂四类齐全；每个变量有可操作测量定义",
+  "artifacts": [
+    "026_variables.json",
+    "026_variables.csv",
+    "026_unit_conversions.json",
+    "026_unit_conversions.csv",
+    "026_metric_bridge.json",
+    "026_metric_bridge.csv",
+    "026_causal_graph.json",
+    "026_collinearity.json",
+    "026_dimension_checks.json",
+    "026_operations_check.json",
+    "026_verification.json",
+    "026_self_test.json",
+    "026_variables.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 026_variables.json 存在且 artifact 字段与规格一致",
+      "evidence": "026_variables.json",
+      "name": "main_artifact_is_valid_json",
+      "passed": true
+    },
+    {
+      "detail": "四类计数 {'IV': 3, 'DV': 2, 'CONTROL': 2, 'CONFOUNDER': 2}，缺失 []",
+      "evidence": "026_variables.json",
+      "name": "four_role_classes_complete",
+      "passed": true
+    },
+    {
+      "detail": "重复 []，非法 []",
+      "evidence": "026_variables.csv",
+      "name": "all_variable_ids_unique_and_valid",
+      "passed": true
+    },
+    {
+      "detail": "操作性定义合格 9/9，四要素 ['method', 'unit', 'source', 'timepoint']",
+      "evidence": "026_variables.csv",
+      "name": "every_variable_operationally_defined",
+      "passed": true
+    },
+    {
+      "detail": "角色冲突 0 处",
+      "evidence": "026_verification.json",
+      "name": "no_iv_dv_role_conflict",
+      "passed": true
+    },
+    {
+      "detail": "量纲一致 9/9，问题 0 条",
+      "evidence": "026_dimension_checks.json",
+      "name": "dimension_consistency_all_pass",
+      "passed": true
+    },
+    {
+      "detail": "从单位换算表复算 1 h -> s 应为 3600",
+      "evidence": "026_unit_conversions.csv",
+      "name": "unit_conversion_1h_equals_3600s",
+      "passed": true
+    },
+    {
+      "detail": "因果边校验问题 0 条，有环 False",
+      "evidence": "026_causal_graph.json",
+      "name": "causal_graph_valid_and_acyclic",
+      "passed": true
+    },
+    {
+      "detail": "已绑定 ['V08', 'V09'] / 需绑定 ['V08', 'V09']",
+      "evidence": "026_causal_graph.json",
+      "name": "all_confounders_bound_to_iv_dv",
+      "passed": true
+    },
+    {
+      "detail": "允许 8/8 条，越界 0 条",
+      "evidence": "026_operations_check.json",
+      "name": "declared_operations_within_levels",
+      "passed": true
+    },
+    {
+      "detail": "变量对 36/36，命中 5 对",
+      "evidence": "026_collinearity.json",
+      "name": "collinearity_matrix_complete",
+      "passed": true
+    },
+    {
+      "detail": "桥接记录 9/9，主指标标记 1 条",
+      "evidence": "026_metric_bridge.json",
+      "name": "metric_bridge_complete_for_027",
+      "passed": true
+    },
+    {
+      "detail": "主产物 dataset 反序列化后与写入内容一致",
+      "evidence": "026_variables.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "CSV 行数 9 应等于变量数 9",
+      "evidence": "026_variables.csv",
+      "name": "variables_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "报告含全部变量 ID、原始验收标准与数据来源声明",
+      "evidence": "026_variables.md",
+      "name": "markdown_contains_all_variables_and_criteria",
+      "passed": true
+    },
+    {
+      "detail": "阻塞错误 0 条",
+      "evidence": "026_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 115/115 通过",
+      "evidence": "026_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 026_variables.json 存在",
+      "evidence": "026_operationalization/outputs/026_variables.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 13 个，实际存在 13 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:02+00:00",
+  "metrics": {
+    "blocking_error_count": 0,
+    "causal_edge_count": 4,
+    "collinearity_flagged": 5,
+    "collinearity_pair_count": 36,
+    "confounder_binding_count": 2,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "026_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/026_input.json",
+        "rows": 1,
+        "sha256": "2aa7b27a3a9646cbd3fb1e0303ccf9bdc56346f765dbec1db1a38022f89cb0cd"
+      }
+    ],
+    "metric_bridge_count": 9,
+    "mode": "real",
+    "operational_count": 9,
+    "role_counts": {
+      "CONFOUNDER": 2,
+      "CONTROL": 2,
+      "DV": 2,
+      "IV": 3
+    },
+    "self_test_passed": 115,
+    "self_test_total": 115,
+    "unit_count": 26,
+    "variable_count": 9
+  },
+  "mode": "real",
+  "note": "变量、测量方式、控制策略与因果方向均来自输入材料；程序只做结构化、量纲/层级/操作性/共线/因果绑定校验与验收，不代写研究内容",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "operationalization",
+  "started_at": "2026-12-27T05:01:02+00:00",
+  "step": 26
+}

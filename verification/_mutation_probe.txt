@@ -1,0 +1,21 @@
+probed=18 detected_perturbation=16
+  001 base_failed=0 perturbed_failed=0 err=ConfirmationError: 输入明确标注 confirmed=false，不得进入预检索
+  005 base_failed=0 perturbed_failed=0 err=-
+  015 base_failed=0 perturbed_failed=0 err=DedupSchemaError: selftest 输入必须标注 synthetic=true
+  020 base_failed=0 perturbed_failed=0 err=ClusterSchemaError: 输入材料不满足 020 前置校验，停止产出：
+  - 文档数 11 少于要求 2
+  030 base_failed=0 perturbed_failed=0 err=PowerInputError: 自检模式要求输入标记 synthetic=true
+  032 base_failed=0 perturbed_failed=0 err=AnnotationSchemaError: category_values 含未知类别 'neg'
+  043 base_failed=0 perturbed_failed=0 err=-
+  047 base_failed=0 perturbed_failed=0 err=UnitTestInputError: 047_input.json 必须显式标注 synthetic=true
+  060 base_failed=0 perturbed_failed=0 err=AlgorithmConfigError: weights[irrelevant] 维度不合规
+  070 base_failed=0 perturbed_failed=0 err=TestSpecificationError: 自检材料必须显式标注 synthetic=true
+  073 base_failed=0 perturbed_failed=0 err=DistributionInputError: selftest 模式输入必须显式标注 synthetic=true
+  076 base_failed=0 perturbed_failed=0 err=DiscussionInputError: selftest 模式输入必须显式标注 synthetic=true
+  079 base_failed=0 perturbed_failed=0 err=DowngradeInputError: duplicate_comment_jaccard 必须位于 (0,1]
+  085 base_failed=0 perturbed_failed=0 err=PolicyError: tol_abs 必须是 >= 0 的有限数
+  089 base_failed=0 perturbed_failed=8 err=-
+  092 base_failed=0 perturbed_failed=0 err=ReviewSchemaError: near_duplicate_threshold 必须落在 (0, 1] 区间
+  097 base_failed=0 perturbed_failed=0 err=CoreQuestionError: 核心问题 Q2 依赖的 Q1 不在核心问题清单中
+  100 base_failed=0 perturbed_failed=0 err=ManifestConsistencyError: 文件清单缺少必需角色：final_thesis_body
+SOME_BLIND

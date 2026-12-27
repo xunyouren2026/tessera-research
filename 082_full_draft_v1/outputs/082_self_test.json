@@ -1,0 +1,872 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual": "full_draft_v1",
+      "expected": "full_draft_v1",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": "082_draft_v1.pdf",
+      "expected": "082_draft_v1.pdf",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": "%PDF-1.4\n",
+      "expected": "%PDF-1.4\n",
+      "name": "pdf_header_constant",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "normalize_space_collapses",
+      "passed": true
+    },
+    {
+      "actual": "ABC123",
+      "expected": "ABC123",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_known_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty_prefix",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "similarity_one_char_diff",
+      "passed": true
+    },
+    {
+      "actual": 3.0,
+      "expected": 3.0,
+      "name": "mean_of_values",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dense_numbers_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "dense_numbers_false",
+      "passed": true
+    },
+    {
+      "actual": "深度学习",
+      "expected": "深度学习",
+      "name": "variant_index_maps_dl",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "variant_index_no_conflict",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "variant_conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "乙",
+        "甲"
+      ],
+      "expected": [
+        "乙",
+        "甲"
+      ],
+      "name": "variant_conflict_canonicals",
+      "passed": true
+    },
+    {
+      "actual": "深度学习",
+      "expected": "深度学习",
+      "name": "chain_resolved_transitively",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "chain_recorded",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "chain_no_cycle",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "cycle_detected",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "canonicalize_total",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "canonicalize_no_surface_left",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "canonicalize_single_pass",
+      "passed": true
+    },
+    {
+      "actual": [
+        "DL"
+      ],
+      "expected": [
+        "DL"
+      ],
+      "name": "residual_detected_before",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "residual_cleared_after",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "residual_masks_canonical_substring",
+      "passed": true
+    },
+    {
+      "actual": [
+        "深度學习"
+      ],
+      "expected": [
+        "深度學习"
+      ],
+      "name": "near_variant_found",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "near_variant_similarity",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "symbol_ascii_boundary",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "symbol_greek_literal",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "symbol_subscript",
+      "passed": true
+    },
+    {
+      "actual": [
+        "β"
+      ],
+      "expected": [
+        "β"
+      ],
+      "name": "symbol_undefined_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "symbol_usage_count",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "symbol_defined_unused",
+      "passed": true
+    },
+    {
+      "actual": [
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        1
+      ],
+      "name": "figure_numbers_reading_order",
+      "passed": true
+    },
+    {
+      "actual": {
+        "1": 2,
+        "2": 1
+      },
+      "expected": {
+        "1": 2,
+        "2": 1
+      },
+      "name": "numbering_follows_first_appearance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numbering_order_differs_flag",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "numbering_still_dense",
+      "passed": true
+    },
+    {
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "name": "numbering_gap_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "numbering_gap_blocks_ok",
+      "passed": true
+    },
+    {
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "name": "numbering_duplicate_detected",
+      "passed": true
+    },
+    {
+      "actual": [
+        5
+      ],
+      "expected": [
+        5
+      ],
+      "name": "numbering_unresolved_reference",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Fig2"
+      ],
+      "expected": [
+        "Fig2"
+      ],
+      "name": "numbering_unreferenced_listed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "numbering_rewrite_hits",
+      "passed": true
+    },
+    {
+      "actual": "见Figure 1 与 Figure 2",
+      "expected": "见Figure 1 与 Figure 2",
+      "name": "numbering_rewrite_prefix",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "table_numbering_ok",
+      "passed": true
+    },
+    {
+      "actual": "Table 1",
+      "expected": "Table 1",
+      "name": "table_label_text",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a2020",
+        "b2021"
+      ],
+      "expected": [
+        "a2020",
+        "b2021"
+      ],
+      "name": "bracket_group_at_prefix",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a2020",
+        "b2021"
+      ],
+      "expected": [
+        "a2020",
+        "b2021"
+      ],
+      "name": "bracket_group_comma",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a2020",
+        "b2021"
+      ],
+      "expected": [
+        "a2020",
+        "b2021"
+      ],
+      "name": "citation_order_dedup",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a2020": 1,
+        "b2021": 2
+      },
+      "expected": {
+        "a2020": 1,
+        "b2021": 2
+      },
+      "name": "citation_numbers",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "citation_no_unresolved",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "citation_no_dangling",
+      "passed": true
+    },
+    {
+      "actual": [
+        "c2022"
+      ],
+      "expected": [
+        "c2022"
+      ],
+      "name": "citation_unresolved_key",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "citation_bare_unknown_not_flagged",
+      "passed": true
+    },
+    {
+      "actual": [
+        "b2021"
+      ],
+      "expected": [
+        "b2021"
+      ],
+      "name": "citation_dangling_reference",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a2020"
+      ],
+      "expected": [
+        "a2020"
+      ],
+      "name": "citation_duplicate_reference",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_wellformed_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_wellformed_false",
+      "passed": true
+    },
+    {
+      "actual": [
+        "a2020"
+      ],
+      "expected": [
+        "a2020"
+      ],
+      "name": "doi_malformed_reported",
+      "passed": true
+    },
+    {
+      "actual": "见 [1] 与 [2]",
+      "expected": "见 [1] 与 [2]",
+      "name": "citation_bare_rewrite",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "citation_bare_hits",
+      "passed": true
+    },
+    {
+      "actual": "[1, 2]",
+      "expected": "[1, 2]",
+      "name": "citation_group_rewrite",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "integration_section_count",
+      "passed": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "integration_replacements",
+      "passed": true
+    },
+    {
+      "actual": {},
+      "expected": {},
+      "name": "integration_residual_none",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "integration_figure_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "integration_table_ok",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "integration_citation_unresolved_none",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "integration_error_total",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "integration_no_dangling",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "integration_dl_removed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "integration_figure_label_rewritten",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "integration_citation_numeric",
+      "passed": true
+    },
+    {
+      "actual": "4a2c7611072763248b569802c5d8eb98aea2db4a16027abd84d047564e1994a5",
+      "expected": "4a2c7611072763248b569802c5d8eb98aea2db4a16027abd84d047564e1994a5",
+      "name": "integration_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes_with_body",
+      "passed": true
+    },
+    {
+      "actual": {
+        "body": "正文",
+        "id": "x",
+        "order": 3,
+        "source": "input",
+        "title": "标题"
+      },
+      "expected": {
+        "body": "正文",
+        "id": "x",
+        "order": 3,
+        "source": "input",
+        "title": "标题"
+      },
+      "name": "section_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "canonical": "规范",
+        "definition": "定义",
+        "scope": [
+          "intro"
+        ],
+        "variants": [
+          "变体"
+        ]
+      },
+      "expected": {
+        "canonical": "规范",
+        "definition": "定义",
+        "scope": [
+          "intro"
+        ],
+        "variants": [
+          "变体"
+        ]
+      },
+      "name": "term_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "code": "figure_number_gap",
+        "detail": "缺号",
+        "evidence": "082_numbering.csv",
+        "severity": "error",
+        "subject": "figure:2"
+      },
+      "expected": {
+        "code": "figure_number_gap",
+        "detail": "缺号",
+        "evidence": "082_numbering.csv",
+        "severity": "error",
+        "subject": "figure:2"
+      },
+      "name": "issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "caption": "题注",
+        "declared_number": 1,
+        "headers": [
+          "a",
+          "b"
+        ],
+        "id": "Tab1",
+        "rows": [
+          [
+            "1",
+            "2"
+          ]
+        ],
+        "section_id": "methods"
+      },
+      "expected": {
+        "caption": "题注",
+        "declared_number": 1,
+        "headers": [
+          "a",
+          "b"
+        ],
+        "id": "Tab1",
+        "rows": [
+          [
+            "1",
+            "2"
+          ]
+        ],
+        "section_id": "methods"
+      },
+      "name": "table_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "declared": [
+          1,
+          2
+        ],
+        "duplicates": [],
+        "gaps": [],
+        "id_number_mismatch": [],
+        "kind": "figure",
+        "mapping": {
+          "1": 2,
+          "2": 1
+        },
+        "ok": true,
+        "order_differs": false,
+        "prefix": "Figure",
+        "skipped": [],
+        "text_order": [
+          2,
+          1
+        ],
+        "unreferenced": [],
+        "unresolved": []
+      },
+      "expected": {
+        "declared": [
+          1,
+          2
+        ],
+        "duplicates": [],
+        "gaps": [],
+        "id_number_mismatch": [],
+        "kind": "figure",
+        "mapping": {
+          "1": 2,
+          "2": 1
+        },
+        "ok": true,
+        "order_differs": false,
+        "prefix": "Figure",
+        "skipped": [],
+        "text_order": [
+          2,
+          1
+        ],
+        "unreferenced": [],
+        "unresolved": []
+      },
+      "name": "numbering_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "bundle_roundtrip_sections",
+      "passed": true
+    },
+    {
+      "actual": "4a2c7611072763248b569802c5d8eb98aea2db4a16027abd84d047564e1994a5",
+      "expected": "4a2c7611072763248b569802c5d8eb98aea2db4a16027abd84d047564e1994a5",
+      "name": "bundle_roundtrip_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": "a\\(b\\)c",
+      "expected": "a\\(b\\)c",
+      "name": "pdf_escape_parentheses",
+      "passed": true
+    },
+    {
+      "actual": "a\\\\b",
+      "expected": "a\\\\b",
+      "name": "pdf_escape_backslash",
+      "passed": true
+    },
+    {
+      "actual": "深度学习 v1",
+      "expected": "深度学习 v1",
+      "name": "transliterate_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "wrap_width_respected",
+      "passed": true
+    },
+    {
+      "actual": [
+        "Figure 1"
+      ],
+      "expected": [
+        "Figure 1"
+      ],
+      "name": "wrap_keeps_short_label",
+      "passed": true
+    },
+    {
+      "actual": "PDFBuildError",
+      "expected": "PDFBuildError",
+      "name": "raises_PDFBuildError_build_pdf_document",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_header_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_eof_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_xref_offset_correct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_all_object_offsets_correct",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_size_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_page_count_matches",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "pdf_page_objects_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_ascii_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_all_checks_ok",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "pdf_layout_object_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_has_figure_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pdf_text_has_section_id",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_corrupt_offset_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_corrupt_header_detected",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "pdf_truncated_eof_detected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_all_sections",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_body",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_term_table",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "issue_rows_match",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "numbering_rows_count",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "generated_at": "2026-12-27T04:27:28+00:00",
+  "passed": 109,
+  "step": "082",
+  "total": 109
+}

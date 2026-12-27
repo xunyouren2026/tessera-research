@@ -1,0 +1,73 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "四段式综述综合自检课题",
+  "form_version": "1.0.0",
+  "authorship": {
+    "author": "synthetic_reviewer_A",
+    "status": "drafted",
+    "evidence_ref": "024_input.json",
+    "recorded_at": "2026-11-15T00:00:00Z"
+  },
+  "config": {
+    "min_claim_chars": 10,
+    "min_section_chars": 60,
+    "min_claims_per_section": 2,
+    "min_references": 4,
+    "min_citations_per_claim": 1,
+    "author_density_max": 0.25,
+    "author_enumeration_max": 1,
+    "dedupe_similarity": 0.9,
+    "cluster_jaccard": 0.45,
+    "min_topic_coverage": 0.5
+  },
+  "references": [
+    {"id": "R01", "authors": ["A. Alvarez", "B. Borges"], "year": 2018, "title": "结构化流程对测量口径的影响", "venue": "合成期刊甲", "doi": "10.0240/synth.r01"},
+    {"id": "R02", "authors": ["C. Chen", "D. Dubois"], "year": 2019, "title": "基线设定与论断方向的关系", "venue": "合成期刊乙", "doi": "10.0240/synth.r02"},
+    {"id": "R03", "authors": ["E. Eriksen"], "year": 2020, "title": "数据前提的记录规范", "venue": "合成会议录甲", "doi": "10.0240/synth.r03"},
+    {"id": "R04", "authors": ["F. Fischer", "G. Gupta"], "year": 2020, "title": "跨来源测量口径的比较", "venue": "合成期刊丙", "doi": "10.0240/synth.r04"},
+    {"id": "R05", "authors": ["H. Hernandez"], "year": 2021, "title": "论断稳定性的复核方法", "venue": "合成期刊丁", "doi": "10.0240/synth.r05"},
+    {"id": "R06", "authors": ["I. Ivanov", "J. Jensen"], "year": 2022, "title": "基线设定敏感性的讨论", "venue": "合成会议录乙", "doi": "10.0240/synth.r06"},
+    {"id": "R07", "authors": ["K. Kim"], "year": 2023, "title": "数据前提清单的构建", "venue": "合成期刊戊", "doi": "10.0240/synth.r07"},
+    {"id": "R08", "authors": ["L. Lopez", "M. Muller"], "year": 2024, "title": "分歧来源与未决问题", "venue": "合成期刊己", "doi": "10.0240/synth.r08"}
+  ],
+  "sections": {
+    "question": {
+      "title": "研究问题与分析脉络",
+      "theme": ["测量口径", "基线设定", "数据前提", "论断稳定性"],
+      "claims": [
+        {"id": "Q1", "text": "本综述关注测量口径的选择如何改变论断的表达形式与可比性 [R01][R02]。", "citations": ["R01", "R02"], "polarity": "neutral", "strength": "moderate", "topic": "测量口径", "relates_to": []},
+        {"id": "Q2", "text": "基线设定的差异使得跨来源的论断需要在统一前提下讨论 [R03][R04]。", "citations": ["R03", "R04"], "polarity": "neutral", "strength": "moderate", "topic": "基线设定", "relates_to": []},
+        {"id": "Q3", "text": "数据前提的透明程度决定了论断稳定性可被复核的范围 [R05]。", "citations": ["R05"], "polarity": "neutral", "strength": "weak", "topic": "数据前提", "relates_to": []}
+      ]
+    },
+    "consensus": {
+      "title": "领域共识",
+      "theme": ["测量口径", "一致", "基线设定", "可复核性"],
+      "claims": [
+        {"id": "C1", "text": "多数纳入来源采用一致的测量口径定义来组织主论断 [R01][R03]。", "citations": ["R01", "R03"], "polarity": "support", "strength": "strong", "topic": "测量口径", "relates_to": []},
+        {"id": "C2", "text": "在给定基线设定下，跨来源对主论断方向的表述保持一致 [R02][R04][R06]。", "citations": ["R02", "R04", "R06"], "polarity": "support", "strength": "strong", "topic": "基线设定", "relates_to": []},
+        {"id": "C2D", "text": "在给定基线设定下，跨来源对主论断方向的表述保持基本一致 [R02][R04][R06]。", "citations": ["R02", "R04", "R06"], "polarity": "support", "strength": "strong", "topic": "基线设定", "relates_to": []},
+        {"id": "C3", "text": "数据前提被显式记录时，论断的可复核性得到普遍承认 [R05][R07]。", "citations": ["R05", "R07"], "polarity": "support", "strength": "moderate", "topic": "数据前提", "relates_to": []}
+      ]
+    },
+    "contradiction": {
+      "title": "矛盾与分歧",
+      "theme": ["分歧", "方向", "测量口径", "基线设定"],
+      "claims": [
+        {"id": "X1", "text": "关于测量口径是否应统一，不同来源给出方向相反的说明 [R02][R08]。", "citations": ["R02", "R08"], "polarity": "contradict", "strength": "strong", "topic": "测量口径", "relates_to": ["C1"]},
+        {"id": "X2", "text": "基线设定的改变在部分来源中与主论断方向不一致 [R04][R06]。", "citations": ["R04", "R06"], "polarity": "contradict", "strength": "moderate", "topic": "基线设定", "relates_to": ["C2"]},
+        {"id": "X3", "text": "数据前提的记录粒度在来源间存在分歧 [R05][R07]。", "citations": ["R05", "R07"], "polarity": "mixed", "strength": "weak", "topic": "数据前提", "relates_to": ["C3"]}
+      ]
+    },
+    "gap": {
+      "title": "研究空白",
+      "theme": ["空白", "复核", "分层", "清单"],
+      "claims": [
+        {"id": "G1", "text": "上述分歧尚未在统一测量口径下被系统复核，构成一处研究空白 [R08]。", "citations": ["R08"], "polarity": "neutral", "strength": "weak", "topic": "测量口径", "relates_to": ["X1"]},
+        {"id": "G2", "text": "基线设定变化对论断方向的影响缺少分层记录 [R03][R06]。", "citations": ["R03", "R06"], "polarity": "neutral", "strength": "moderate", "topic": "基线设定", "relates_to": ["X2"]},
+        {"id": "G3", "text": "数据前提的记录规范尚未形成可共享的清单 [R07]。", "citations": ["R07"], "polarity": "neutral", "strength": "weak", "topic": "数据前提", "relates_to": ["X3", "C3"]}
+      ]
+    }
+  }
+}

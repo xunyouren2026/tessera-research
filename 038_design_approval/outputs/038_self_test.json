@@ -1,0 +1,1154 @@
+{
+  "cases": [
+    {
+      "actual": "design_approval",
+      "expected": "design_approval",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "038_approval.md",
+      "expected": "038_approval.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": [
+        "BLOCKED",
+        "OPEN"
+      ],
+      "expected": [
+        "BLOCKED",
+        "OPEN"
+      ],
+      "name": "gate_states_two",
+      "passed": true
+    },
+    {
+      "actual": [
+        "info",
+        "minor",
+        "major",
+        "blocking"
+      ],
+      "expected": [
+        "info",
+        "minor",
+        "major",
+        "blocking"
+      ],
+      "name": "severity_order",
+      "passed": true
+    },
+    {
+      "actual": [
+        "CLOSED",
+        "RESOLVED"
+      ],
+      "expected": [
+        "CLOSED",
+        "RESOLVED"
+      ],
+      "name": "terminal_states",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "fold_text_nfkc",
+      "passed": true
+    },
+    {
+      "actual": "a study of x",
+      "expected": "a study of x",
+      "name": "normalize_title",
+      "passed": true
+    },
+    {
+      "actual": [
+        "设计",
+        "审批"
+      ],
+      "expected": [
+        "设计",
+        "审批"
+      ],
+      "name": "tokenize_cjk",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2026",
+      "expected": "hello-world-2026",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "truncate_short",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "truncate_long_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leap_2024",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "leap_1900",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "leap_2000",
+      "passed": true
+    },
+    {
+      "actual": 29,
+      "expected": 29,
+      "name": "days_feb_leap",
+      "passed": true
+    },
+    {
+      "actual": 28,
+      "expected": 28,
+      "name": "days_feb_common",
+      "passed": true
+    },
+    {
+      "actual": 30,
+      "expected": 30,
+      "name": "days_apr",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "days_invalid_month",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_pad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_bad_month",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_bad_day",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_noleap",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_no_pad",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_junk",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_none",
+      "passed": true
+    },
+    {
+      "actual": "2026-03-14",
+      "expected": "2026-03-14",
+      "name": "parse_iso",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_not_after_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "date_not_after_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "role_advisor_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "role_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "staff_id_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "staff_id_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "email_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "email_bad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "item_id_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "item_id_bad_space",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "identity_all_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "identity_flags_problems",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_same",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": 0.5000000005,
+      "expected": 0.5,
+      "name": "normal_cdf_0",
+      "passed": true
+    },
+    {
+      "actual": 0.9750021738917761,
+      "expected": 0.9750021,
+      "name": "normal_cdf_196",
+      "passed": true
+    },
+    {
+      "actual": 0.024997826108223875,
+      "expected": 0.0249979,
+      "name": "normal_cdf_neg196",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "erf_symmetry",
+      "passed": true
+    },
+    {
+      "actual": "blocking",
+      "expected": "blocking",
+      "name": "severity_explicit",
+      "passed": true
+    },
+    {
+      "actual": "major",
+      "expected": "major",
+      "name": "severity_keyword",
+      "passed": true
+    },
+    {
+      "actual": "info",
+      "expected": "info",
+      "name": "severity_default",
+      "passed": true
+    },
+    {
+      "actual": "P0",
+      "expected": "P0",
+      "name": "priority_blocking",
+      "passed": true
+    },
+    {
+      "actual": "P3",
+      "expected": "P3",
+      "name": "priority_info",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "severity_rank",
+      "passed": true
+    },
+    {
+      "actual": "TASK-038-007",
+      "expected": "TASK-038-007",
+      "name": "task_id_format",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "state_terminal_resolved",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "state_terminal_open",
+      "passed": true
+    },
+    {
+      "actual": [
+        "IN_PROGRESS",
+        "CLOSED"
+      ],
+      "expected": [
+        "IN_PROGRESS",
+        "CLOSED"
+      ],
+      "name": "transitions_open",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "transitions_resolved",
+      "passed": true
+    },
+    {
+      "actual": {
+        "confirmed_by": "甲",
+        "confirmed_on": "2026-10-20",
+        "written_opinion": "同意方案"
+      },
+      "expected": {
+        "confirmed_by": "甲",
+        "confirmed_on": "2026-10-20",
+        "written_opinion": "同意方案"
+      },
+      "name": "written_conf_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "研究问题",
+        "confirmation": {
+          "confirmed_by": "甲",
+          "confirmed_on": "2026-10-20",
+          "written_opinion": "同意方案"
+        },
+        "confirmed": true,
+        "content": "问题表述",
+        "evidence_refs": [
+          "037#s1",
+          "matrix#r1"
+        ],
+        "item_id": "APR-001",
+        "mandatory": true,
+        "severity_hint": "info"
+      },
+      "expected": {
+        "category": "研究问题",
+        "confirmation": {
+          "confirmed_by": "甲",
+          "confirmed_on": "2026-10-20",
+          "written_opinion": "同意方案"
+        },
+        "confirmed": true,
+        "content": "问题表述",
+        "evidence_refs": [
+          "037#s1",
+          "matrix#r1"
+        ],
+        "item_id": "APR-001",
+        "mandatory": true,
+        "severity_hint": "info"
+      },
+      "name": "approval_item_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "item_strong_confirmed_true",
+      "passed": true
+    },
+    {
+      "actual": {
+        "date_valid": true,
+        "effectively_confirmed": false,
+        "item_id": "APR-001",
+        "missing_fields": [
+          "意见文本"
+        ],
+        "opinion_chars": 0
+      },
+      "expected": {
+        "date_valid": true,
+        "effectively_confirmed": false,
+        "item_id": "APR-001",
+        "missing_fields": [
+          "意见文本"
+        ],
+        "opinion_chars": 0
+      },
+      "name": "verdict_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "author": "甲",
+        "item_id": "APR-001",
+        "opinion_id": "OP-1",
+        "raised_on": "2026-10-20",
+        "severity": "major",
+        "text": "意见"
+      },
+      "expected": {
+        "author": "甲",
+        "item_id": "APR-001",
+        "opinion_id": "OP-1",
+        "raised_on": "2026-10-20",
+        "severity": "major",
+        "text": "意见"
+      },
+      "name": "opinion_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "opened_on": "2026-11-15",
+        "owner": "甲",
+        "priority": "P1",
+        "reason": "缺意见",
+        "source_item_id": "APR-003",
+        "state": "OPEN",
+        "task_id": "TASK-038-001"
+      },
+      "expected": {
+        "opened_on": "2026-11-15",
+        "owner": "甲",
+        "priority": "P1",
+        "reason": "缺意见",
+        "source_item_id": "APR-003",
+        "state": "OPEN",
+        "task_id": "TASK-038-001"
+      },
+      "name": "task_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "blocked_actions": [
+          "进入阶段四：系统实现"
+        ],
+        "confirmed_count": 1,
+        "evaluated_at": "2026-11-15",
+        "fingerprint": "abc",
+        "mandatory_total": 3,
+        "round_no": 2,
+        "state": "BLOCKED",
+        "unconfirmed_ids": [
+          "APR-003",
+          "APR-004"
+        ]
+      },
+      "expected": {
+        "blocked_actions": [
+          "进入阶段四：系统实现"
+        ],
+        "confirmed_count": 1,
+        "evaluated_at": "2026-11-15",
+        "fingerprint": "abc",
+        "mandatory_total": 3,
+        "round_no": 2,
+        "state": "BLOCKED",
+        "unconfirmed_ids": [
+          "APR-003",
+          "APR-004"
+        ]
+      },
+      "name": "gate_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "gate_coverage",
+      "passed": true
+    },
+    {
+      "actual": {
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "items": [
+          {
+            "category": "研究问题",
+            "confirmation": {
+              "confirmed_by": "甲",
+              "confirmed_on": "2026-10-20",
+              "written_opinion": "同意方案"
+            },
+            "confirmed": true,
+            "content": "问题表述",
+            "evidence_refs": [
+              "037#s1",
+              "matrix#r1"
+            ],
+            "item_id": "APR-001",
+            "mandatory": true,
+            "severity_hint": "info"
+          }
+        ],
+        "notice": "n",
+        "opinions": [
+          {
+            "author": "甲",
+            "item_id": "APR-001",
+            "opinion_id": "OP-1",
+            "raised_on": "2026-10-20",
+            "severity": "major",
+            "text": "意见"
+          }
+        ],
+        "prior_fingerprint": "x",
+        "project_title": "P",
+        "review_policy": {
+          "date_format": "YYYY-MM-DD"
+        },
+        "reviewer": {
+          "affiliation": "院",
+          "email": "a@example.edu",
+          "name": "甲",
+          "role": "advisor",
+          "staff_id": "SUP-0001"
+        },
+        "round_no": 2,
+        "upstream_available": false,
+        "upstream_origin": "UNAVAILABLE"
+      },
+      "expected": {
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "items": [
+          {
+            "category": "研究问题",
+            "confirmation": {
+              "confirmed_by": "甲",
+              "confirmed_on": "2026-10-20",
+              "written_opinion": "同意方案"
+            },
+            "confirmed": true,
+            "content": "问题表述",
+            "evidence_refs": [
+              "037#s1",
+              "matrix#r1"
+            ],
+            "item_id": "APR-001",
+            "mandatory": true,
+            "severity_hint": "info"
+          }
+        ],
+        "notice": "n",
+        "opinions": [
+          {
+            "author": "甲",
+            "item_id": "APR-001",
+            "opinion_id": "OP-1",
+            "raised_on": "2026-10-20",
+            "severity": "major",
+            "text": "意见"
+          }
+        ],
+        "prior_fingerprint": "x",
+        "project_title": "P",
+        "review_policy": {
+          "date_format": "YYYY-MM-DD"
+        },
+        "reviewer": {
+          "affiliation": "院",
+          "email": "a@example.edu",
+          "name": "甲",
+          "role": "advisor",
+          "staff_id": "SUP-0001"
+        },
+        "round_no": 2,
+        "upstream_available": false,
+        "upstream_origin": "UNAVAILABLE"
+      },
+      "name": "record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": "APR-001",
+      "expected": "APR-001",
+      "name": "record_lookup",
+      "passed": true
+    },
+    {
+      "actual": "APR-002",
+      "expected": "APR-002",
+      "name": "build_item_id",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_item_confirmed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_missing_id_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_missing_refs_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "quad_all_present",
+      "passed": true
+    },
+    {
+      "actual": [
+        "确认布尔"
+      ],
+      "expected": [
+        "确认布尔"
+      ],
+      "name": "quad_missing_bool",
+      "passed": true
+    },
+    {
+      "actual": [
+        "确认人"
+      ],
+      "expected": [
+        "确认人"
+      ],
+      "name": "quad_missing_by",
+      "passed": true
+    },
+    {
+      "actual": [
+        "有效日期"
+      ],
+      "expected": [
+        "有效日期"
+      ],
+      "name": "quad_missing_date",
+      "passed": true
+    },
+    {
+      "actual": [
+        "意见文本"
+      ],
+      "expected": [
+        "意见文本"
+      ],
+      "name": "quad_missing_opinion",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "quad_all_missing_count",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "quad_all_missing_confirmed",
+      "passed": true
+    },
+    {
+      "actual": "6aa2dbc2b2dd07918256d9c7f7bbc508ce22ae34107f96ef7fe4bd402ef3ce5e",
+      "expected": "6aa2dbc2b2dd07918256d9c7f7bbc508ce22ae34107f96ef7fe4bd402ef3ce5e",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_round_sensitive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_content_sensitive",
+      "passed": true
+    },
+    {
+      "actual": "{\"a\":2,\"b\":1}",
+      "expected": "{\"a\":2,\"b\":1}",
+      "name": "canonical_json_sorted",
+      "passed": true
+    },
+    {
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "name": "gate_blocked_state",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "gate_blocked_mandatory",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "gate_blocked_confirmed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "M2"
+      ],
+      "expected": [
+        "M2"
+      ],
+      "name": "gate_blocked_unconfirmed",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_blocked_actions_nonempty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "gate_blocked_is_open_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_blocked_intercept",
+      "passed": true
+    },
+    {
+      "actual": "OPEN",
+      "expected": "OPEN",
+      "name": "gate_open_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_open_confirmed_all",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "gate_open_no_unconfirmed",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "gate_open_no_blocked_actions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_open_is_open",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_open_allows_action",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "gate_open_coverage_one",
+      "passed": true
+    },
+    {
+      "actual": "OPEN",
+      "expected": "OPEN",
+      "name": "gate_optional_does_not_block",
+      "passed": true
+    },
+    {
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "name": "gate_no_mandatory_blocked",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "branch_open_reachable",
+      "passed": true
+    },
+    {
+      "actual": "OPEN",
+      "expected": "OPEN",
+      "name": "branch_open_state",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "branch_does_not_mutate_real",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "tasks_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "M2",
+        "O1"
+      ],
+      "expected": [
+        "M2",
+        "O1"
+      ],
+      "name": "tasks_sources",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tasks_all_open",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tasks_have_owner",
+      "passed": true
+    },
+    {
+      "actual": "P3",
+      "expected": "P3",
+      "name": "task_priority_from_severity",
+      "passed": true
+    },
+    {
+      "actual": "P0",
+      "expected": "P0",
+      "name": "task_priority_p0",
+      "passed": true
+    },
+    {
+      "actual": "IN_PROGRESS",
+      "expected": "IN_PROGRESS",
+      "name": "transition_open_to_progress",
+      "passed": true
+    },
+    {
+      "actual": "RESOLVED",
+      "expected": "RESOLVED",
+      "name": "transition_progress_to_resolved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_terminal_is_terminal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_terminal_rejects",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_illegal_jump",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "transition_unknown_state",
+      "passed": true
+    },
+    {
+      "actual": "OPEN",
+      "expected": "OPEN",
+      "name": "transition_original_unchanged",
+      "passed": true
+    },
+    {
+      "actual": "OPEN",
+      "expected": "OPEN",
+      "name": "transition_return_to_open",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "severity_total",
+      "passed": true
+    },
+    {
+      "actual": {
+        "blocking": 2,
+        "info": 1,
+        "major": 0,
+        "minor": 0
+      },
+      "expected": {
+        "blocking": 2,
+        "info": 1,
+        "major": 0,
+        "minor": 0
+      },
+      "name": "severity_counts",
+      "passed": true
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.666667,
+      "name": "severity_risk_ratio",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "duplicate_opinions_found",
+      "passed": true
+    },
+    {
+      "actual": [
+        "OP2",
+        "OP3"
+      ],
+      "expected": [
+        "OP2",
+        "OP3"
+      ],
+      "name": "duplicate_ids",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "items_csv_row_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "name": "items_csv_effectively_confirmed",
+      "passed": true
+    },
+    {
+      "actual": "blocking",
+      "expected": "blocking",
+      "name": "opinions_csv_sorted_desc",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "task_records_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "task_record_keys",
+      "passed": true
+    },
+    {
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "name": "gate_json_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "gate_json_current_real",
+      "passed": true
+    },
+    {
+      "actual": 38,
+      "expected": 38,
+      "name": "approval_json_step",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "approval_json_has_gate",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "verification_identity_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_gate_state",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_has_task_heading",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "markdown_states_written_quad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "selftest_case_count_ge_40",
+      "passed": true
+    }
+  ],
+  "passed": 143,
+  "total": 143
+}

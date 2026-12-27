@@ -1,0 +1,228 @@
+{
+  "api_version": "1.0.0",
+  "action": "run",
+  "ok": true,
+  "error": "",
+  "data": {
+    "step": 10,
+    "slug": "supervisor_review",
+    "passed": true,
+    "ok": true,
+    "blocked": false,
+    "error": "",
+    "note": "评审意见全部来自输入材料；程序只做记录、schema 校验、状态机闭环校验、分类统计与多格式渲染，不替导师评审，不把未闭环项记为已闭环",
+    "artifacts": [
+      "010_review_notes.json",
+      "010_review_comments.csv",
+      "010_closure_trace.jsonl",
+      "010_review_stats.json",
+      "010_review_notes.txt",
+      "010_review_table.html",
+      "010_verification.json",
+      "010_self_test.json",
+      "010_review_notes.md"
+    ],
+    "metrics": {
+      "requires_human": true,
+      "program_role": "record_and_validate_only",
+      "review_generated_by": "HUMAN_SUPERVISOR_VIA_INPUT",
+      "reviewer": "学生自审（AI 研究智能体代笔，非导师本人；待导师签字确认）",
+      "review_date": "2026-11-17",
+      "document_ref": "009_proposal_v1.pdf",
+      "total_comments": 6,
+      "severity_counts": {
+        "必须改": 3,
+        "建议改": 2,
+        "讨论": 1
+      },
+      "closed_count": 0,
+      "unclosed_count": 6,
+      "unclosed_ids": [
+        "RC01",
+        "RC02",
+        "RC03",
+        "RC04",
+        "RC05",
+        "RC06"
+      ],
+      "closure_rate": 0.0,
+      "must_fix_total": 3,
+      "must_fix_closed": 0,
+      "must_fix_closure_rate": 0.0,
+      "weighted_open_score": 14.0,
+      "actionable_count": 6,
+      "duplicate_pairs": 0,
+      "state_machine_trace_records": 6,
+      "revision_cross_check_resolved": true,
+      "schema_error_count": 0,
+      "self_test_passed": 103,
+      "self_test_total": 103,
+      "data_origin": "RESEARCHER_INPUT",
+      "data_origins": [
+        {
+          "name": "010_input",
+          "path": "inputs/010_input.json",
+          "rows": 1,
+          "sha256": "4de118d2fd6ff123221d0690f4bf0b36d7cbe31261ca5f2a08a925d66d059800",
+          "origin": "RESEARCHER_INPUT"
+        }
+      ],
+      "mode": "real"
+    },
+    "checks": [
+      {
+        "name": "comment_schema_no_errors",
+        "passed": true,
+        "detail": "元数据/意见/状态轨迹校验 error 级问题 0 条",
+        "evidence": "010_verification.json"
+      },
+      {
+        "name": "every_comment_has_six_required_fields",
+        "passed": true,
+        "detail": "6/6 条意见六字段齐全",
+        "evidence": "010_review_notes.json"
+      },
+      {
+        "name": "comment_ids_unique",
+        "passed": true,
+        "detail": "意见编号 6/6 唯一且格式合规",
+        "evidence": "010_review_comments.csv"
+      },
+      {
+        "name": "severity_values_all_valid",
+        "passed": true,
+        "detail": "三档严重度分布 {'必须改': 3, '建议改': 2, '讨论': 1}",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "every_comment_actionable",
+        "passed": true,
+        "detail": "可执行意见 6/6",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "reviewer_and_date_valid",
+        "passed": true,
+        "detail": "审阅人=True，审阅日期可解析=True",
+        "evidence": "010_review_notes.json"
+      },
+      {
+        "name": "document_ref_and_evidence_refs_present",
+        "passed": true,
+        "detail": "被审文档引用合规=True，逐条证据引用合规=True",
+        "evidence": "010_review_comments.csv"
+      },
+      {
+        "name": "state_transitions_all_legal",
+        "passed": true,
+        "detail": "逐条轨迹合法 6/6，末态与登记状态一致",
+        "evidence": "010_closure_trace.jsonl"
+      },
+      {
+        "name": "closure_status_covers_all_comments",
+        "passed": true,
+        "detail": "闭环状态表 6 条，意见 6 条",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "unclosed_detection_consistent",
+        "passed": true,
+        "detail": "未闭环 ['RC01', 'RC02', 'RC03', 'RC04', 'RC05', 'RC06']，闭环 0 + 未闭环 6 = 6",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "closure_rate_recompute",
+        "passed": true,
+        "detail": "闭环率 0.000000 与 closed/total 一致",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "must_fix_closure_rate_recorded_honestly",
+        "passed": true,
+        "detail": "必须改 3 条，已闭环 0 条，闭环率 0.000000（如实记录）",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "revision_ids_all_resolve",
+        "passed": true,
+        "detail": "回执交叉校验 all_resolved=True，孤儿 []",
+        "evidence": "010_verification.json"
+      },
+      {
+        "name": "severity_counts_sum_matches_total",
+        "passed": true,
+        "detail": "三档计数之和 6 = 总数 6",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "weighted_open_score_recompute",
+        "passed": true,
+        "detail": "加权未闭环分 14.0 与重算一致",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "no_duplicate_comments",
+        "passed": true,
+        "detail": "重复意见对 0 组",
+        "evidence": "010_review_stats.json"
+      },
+      {
+        "name": "closure_trace_covers_all_comments",
+        "passed": true,
+        "detail": "状态机轨迹 6 条覆盖 6 条意见",
+        "evidence": "010_closure_trace.jsonl"
+      },
+      {
+        "name": "structured_json_roundtrip",
+        "passed": true,
+        "detail": "评审记录顶层聚合 JSON 往返一致",
+        "evidence": "010_review_notes.json"
+      },
+      {
+        "name": "multi_format_artifacts_present",
+        "passed": true,
+        "detail": "md/json/csv/jsonl/txt/html 等多格式产物齐全",
+        "evidence": "010_review_notes.md"
+      },
+      {
+        "name": "module_self_test_all_passed",
+        "passed": true,
+        "detail": "内嵌自测 103/103 通过",
+        "evidence": "010_self_test.json"
+      },
+      {
+        "name": "main_artifact_exists",
+        "passed": true,
+        "detail": "主产物 010_review_notes.md 存在",
+        "evidence": "010_supervisor_review/outputs/010_review_notes.md"
+      },
+      {
+        "name": "declared_artifacts_exist",
+        "passed": true,
+        "detail": "声明产物 9 个，实际存在 9 个",
+        "evidence": ""
+      },
+      {
+        "name": "no_placeholder_in_artifacts",
+        "passed": true,
+        "detail": "产物无占位符",
+        "evidence": ""
+      },
+      {
+        "name": "has_acceptance_checks",
+        "passed": true,
+        "detail": "本步骤自定义验收断言 20 条（要求 >= 3）",
+        "evidence": ""
+      },
+      {
+        "name": "has_data_provenance",
+        "passed": true,
+        "detail": "数据血缘 1 条，来源 ['RESEARCHER_INPUT']",
+        "evidence": "_result.json"
+      }
+    ],
+    "started_at": "2026-11-17T06:41:43+00:00",
+    "finished_at": "2026-11-17T06:41:43+00:00",
+    "mode": "real"
+  }
+}

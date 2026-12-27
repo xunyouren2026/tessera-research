@@ -1,0 +1,560 @@
+{
+  "allocation_balance": {
+    "allowed_deviation": 3.5999999999999996,
+    "block_size": 10,
+    "chi_square": 0.0,
+    "coefficient_of_variation": 0.0,
+    "expected_per_condition": {
+      "C01": 24.0,
+      "C02": 24.0,
+      "C03": 24.0,
+      "C04": 24.0,
+      "C05": 24.0
+    },
+    "max_abs_deviation": 0.0,
+    "max_stratum_deviation": 0.0,
+    "per_condition": {
+      "C01": 24,
+      "C02": 24,
+      "C03": 24,
+      "C04": 24,
+      "C05": 24
+    },
+    "stratum_count": 2,
+    "tolerance_ratio": 0.15,
+    "total_units": 120,
+    "within_tolerance": true
+  },
+  "condition_graph": {
+    "edges": [
+      {
+        "factor": "chirality",
+        "from": "C01",
+        "kind": "control_anchor",
+        "to": "C02"
+      },
+      {
+        "factor": "catechol",
+        "from": "C02",
+        "kind": "control_anchor",
+        "to": "C03"
+      },
+      {
+        "factor": "orientation",
+        "from": "C03",
+        "kind": "single_factor",
+        "to": "C04"
+      },
+      {
+        "factor": "orientation",
+        "from": "C03",
+        "kind": "single_factor",
+        "to": "C05"
+      },
+      {
+        "factor": "orientation",
+        "from": "C04",
+        "kind": "single_factor",
+        "to": "C05"
+      }
+    ],
+    "nodes": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05"
+    ]
+  },
+  "conditions": [
+    {
+      "allocated": 24,
+      "combination_key": "catechol=low|chirality=rac|orientation=deg0",
+      "condition_id": "C01",
+      "confounder_ids": [
+        "CF01",
+        "CF02"
+      ],
+      "confounder_note_count": 2,
+      "confounder_notes": [
+        {
+          "confounder_id": "CF01",
+          "control_action": "湿度协变量记录并分层",
+          "reason": "固定测试舱湿度在同一区间，使湿度不随条件变化"
+        },
+        {
+          "confounder_id": "CF02",
+          "control_action": "膜厚逐片抽检",
+          "reason": "统一涂布工艺把干膜厚度控制在窄区间内"
+        }
+      ],
+      "factor_levels": {
+        "catechol": "low",
+        "chirality": "rac",
+        "orientation": "deg0"
+      },
+      "is_control_anchor": true,
+      "name": "rac_low_neg",
+      "purpose": "提供外消旋、无儿茶酚增强、0° 取向的阴性参照，界定搭接剪切强度的背景下限",
+      "rationale": "该组合不启用同手性配对与儿茶酚增强两项待测机制，用作判断背景响应幅度的阴性锚点",
+      "type": "negative_control"
+    },
+    {
+      "allocated": 24,
+      "combination_key": "catechol=low|chirality=homo|orientation=deg0",
+      "condition_id": "C02",
+      "confounder_ids": [
+        "CF02",
+        "CF03"
+      ],
+      "confounder_note_count": 2,
+      "confounder_notes": [
+        {
+          "confounder_id": "CF02",
+          "control_action": "膜厚匹配到目标值",
+          "reason": "同手性与外消旋用同一涂布厚度目标值，排除厚度混淆手性效应"
+        },
+        {
+          "confounder_id": "CF03",
+          "control_action": "同一基底批次",
+          "reason": "两类配对使用同一批抛光基底，排除基底粗糙度差异"
+        }
+      ],
+      "factor_levels": {
+        "catechol": "low",
+        "chirality": "homo",
+        "orientation": "deg0"
+      },
+      "is_control_anchor": true,
+      "name": "homo_low_baseline",
+      "purpose": "与 C01 仅差 chirality 的基线条件，用于在同一剪切指标下估计手性主效应（对应 027-M01）",
+      "rationale": "保留低儿茶酚与 0° 取向，仅把配对改为同手性，构成单因子可比对 C01-C02",
+      "type": "baseline"
+    },
+    {
+      "allocated": 24,
+      "combination_key": "catechol=high|chirality=homo|orientation=deg0",
+      "condition_id": "C03",
+      "confounder_ids": [
+        "CF01",
+        "CF02"
+      ],
+      "confounder_note_count": 2,
+      "confounder_notes": [
+        {
+          "confounder_id": "CF01",
+          "control_action": "交替顺序平衡",
+          "reason": "高低儿茶酚组在同一湿度舱内交替测试，排除湿度漂移"
+        },
+        {
+          "confounder_id": "CF02",
+          "control_action": "膜厚协变量校正",
+          "reason": "儿茶酚用量变化可能改变膜厚，故逐片测厚并纳入协变量"
+        }
+      ],
+      "factor_levels": {
+        "catechol": "high",
+        "chirality": "homo",
+        "orientation": "deg0"
+      },
+      "is_control_anchor": false,
+      "name": "homo_high_treatment",
+      "purpose": "主处理条件：同手性加高儿茶酚交联、0° 取向；与 C02 仅差 catechol，估计儿茶酚增强效应",
+      "rationale": "在基线上只提升儿茶酚交联密度，构成单因子可比对 C02-C03，并作为取向消融的参照",
+      "type": "treatment"
+    },
+    {
+      "allocated": 24,
+      "combination_key": "catechol=high|chirality=homo|orientation=deg90",
+      "condition_id": "C04",
+      "confounder_ids": [
+        "CF03",
+        "CF01"
+      ],
+      "confounder_note_count": 2,
+      "confounder_notes": [
+        {
+          "confounder_id": "CF03",
+          "control_action": "基底批次固定",
+          "reason": "同一批基底装配不同取向，排除基底沟槽形貌随取向变化"
+        },
+        {
+          "confounder_id": "CF01",
+          "control_action": "湿度区间分层",
+          "reason": "不同取向试片在同一湿度条件下测试，排除湿度与取向混淆"
+        }
+      ],
+      "factor_levels": {
+        "catechol": "high",
+        "chirality": "homo",
+        "orientation": "deg90"
+      },
+      "is_control_anchor": false,
+      "name": "homo_high_deg90_ablation",
+      "purpose": "取向消融条件：把 0° 改为 90°，与 C03 仅差 orientation，估计取向各向异性效应（对应 027-M02）",
+      "rationale": "移除平行取向增益后测垂直方向强度，构成单因子可比对 C03-C04",
+      "type": "ablation"
+    },
+    {
+      "allocated": 24,
+      "combination_key": "catechol=high|chirality=homo|orientation=deg45",
+      "condition_id": "C05",
+      "confounder_ids": [
+        "CF02",
+        "CF03"
+      ],
+      "confounder_note_count": 2,
+      "confounder_notes": [
+        {
+          "confounder_id": "CF02",
+          "control_action": "膜厚目标值统一",
+          "reason": "与 C03/C04 统一膜厚目标值，排除厚度造成取向间差异"
+        },
+        {
+          "confounder_id": "CF03",
+          "control_action": "同一基底批次",
+          "reason": "同一抛光基底批次装配 45° 取向，排除基底差异"
+        }
+      ],
+      "factor_levels": {
+        "catechol": "high",
+        "chirality": "homo",
+        "orientation": "deg45"
+      },
+      "is_control_anchor": false,
+      "name": "homo_high_deg45_pos",
+      "purpose": "阳性参照条件：同手性加高儿茶酚、45° 中间取向，预期强度高于阴性参照，确认检测体系有响应",
+      "rationale": "45° 为中间取向水平，与 C03/C04 各差一个取向因子，构成单因子可比对，验证体系可检出取向梯度",
+      "type": "positive_control"
+    }
+  ],
+  "confounder_binding": {
+    "all_bound": true,
+    "binding_level": "BOUND_TO_UPSTREAM_026",
+    "declared_confounder_count": 3,
+    "declared_confounder_ids": [
+      "CF01",
+      "CF02",
+      "CF03"
+    ],
+    "min_notes_required": 1,
+    "min_reason_chars": 6,
+    "per_condition": {
+      "C01": {
+        "confounder_ids": [
+          "CF01",
+          "CF02"
+        ],
+        "note_count": 2
+      },
+      "C02": {
+        "confounder_ids": [
+          "CF02",
+          "CF03"
+        ],
+        "note_count": 2
+      },
+      "C03": {
+        "confounder_ids": [
+          "CF01",
+          "CF02"
+        ],
+        "note_count": 2
+      },
+      "C04": {
+        "confounder_ids": [
+          "CF03",
+          "CF01"
+        ],
+        "note_count": 2
+      },
+      "C05": {
+        "confounder_ids": [
+          "CF02",
+          "CF03"
+        ],
+        "note_count": 2
+      }
+    },
+    "unresolved_bindings": [],
+    "unresolved_count": 0,
+    "upstream_026_available": true
+  },
+  "confounder_declarations": [
+    {
+      "confounder_id": "CF01",
+      "control_strategy": "测试舱湿度纳入协变量并按湿度区间分层随机化；对应 026-V08",
+      "name": "环境湿度",
+      "source": "INPUT_DECLARED"
+    },
+    {
+      "confounder_id": "CF02",
+      "control_strategy": "膜厚仪逐片抽检并作为协变量；对应 026-V09",
+      "name": "涂层厚度",
+      "source": "INPUT_DECLARED"
+    },
+    {
+      "confounder_id": "CF03",
+      "control_strategy": "同一抛光工艺固定 Ra 窄区间并抽检；对应 026-V06",
+      "name": "基底表面粗糙度",
+      "source": "INPUT_DECLARED"
+    }
+  ],
+  "control_coverage": {
+    "all_five_types": true,
+    "control_count": 2,
+    "control_ids": [
+      "C01",
+      "C02"
+    ],
+    "has_baseline": true,
+    "has_negative_control": true,
+    "has_negative_or_baseline": true,
+    "has_positive_control": true,
+    "ok": true,
+    "types_present": [
+      "ablation",
+      "baseline",
+      "negative_control",
+      "positive_control",
+      "treatment"
+    ]
+  },
+  "data_origin": "RESEARCHER_INPUT",
+  "factor_space": {
+    "adopted_conditions": 5,
+    "adopted_in_space": 5,
+    "adopted_unique_keys": 5,
+    "coverage": 0.2777777777777778,
+    "duplicate_condition_keys": 0,
+    "duplicate_removed": 0,
+    "enumerated_raw": 18,
+    "removed_keys": [],
+    "space_keys": [
+      "catechol=high|chirality=hetero|orientation=deg0",
+      "catechol=high|chirality=hetero|orientation=deg45",
+      "catechol=high|chirality=hetero|orientation=deg90",
+      "catechol=high|chirality=homo|orientation=deg0",
+      "catechol=high|chirality=homo|orientation=deg45",
+      "catechol=high|chirality=homo|orientation=deg90",
+      "catechol=high|chirality=rac|orientation=deg0",
+      "catechol=high|chirality=rac|orientation=deg45",
+      "catechol=high|chirality=rac|orientation=deg90",
+      "catechol=low|chirality=hetero|orientation=deg0",
+      "catechol=low|chirality=hetero|orientation=deg45",
+      "catechol=low|chirality=hetero|orientation=deg90",
+      "catechol=low|chirality=homo|orientation=deg0",
+      "catechol=low|chirality=homo|orientation=deg45",
+      "catechol=low|chirality=homo|orientation=deg90",
+      "catechol=low|chirality=rac|orientation=deg0",
+      "catechol=low|chirality=rac|orientation=deg45",
+      "catechol=low|chirality=rac|orientation=deg90"
+    ],
+    "total_combinations": 18
+  },
+  "factors": [
+    {
+      "levels": [
+        "rac",
+        "homo",
+        "hetero"
+      ],
+      "name": "chirality",
+      "role": "independent"
+    },
+    {
+      "levels": [
+        "deg0",
+        "deg45",
+        "deg90"
+      ],
+      "name": "orientation",
+      "role": "independent"
+    },
+    {
+      "levels": [
+        "low",
+        "high"
+      ],
+      "name": "catechol",
+      "role": "independent"
+    }
+  ],
+  "generated_at": "2026-12-27T05:01:03+00:00",
+  "notice": "非合成材料，但不是新采集的实验数据：本条件矩阵由研究者（research_agent 代执行）依据本课题 026 变量操作化、027 预注册冻结的主次指标，把『同手性/方向对粘接强度的影响』设计成一组单因子阶梯对照条件。因子名与水平值为 ASCII 短名（chirality/orientation/catechol），逐项对应 026 中文变量，已在 factors[].description 与 conditions[].purpose 中注明。每个条件的 confounder_notes 说明该组合排除/固定了哪个混杂（对应 026 的 V07/V08/V09 控制项与 023 隐含假设）。total_sample_size 与 seed 为设计参数，allocation 由程序确定性生成，不是真实受试者数据。血缘承接 026/027（RESEARCHER_INPUT），不引用与本课题无关的 007 RAG 假设产物。研究内核：把 022 的两条『指标错配伪矛盾』转化为在同一切削指标下只差一个因子的可判定对照（C01→C02 测手性效应对应 M01，C03→C04 测取向效应对应 M02）。",
+  "pairwise_comparability": {
+    "comparable_count": 5,
+    "control_anchor_edges": 2,
+    "min_comparable_pairs": 1,
+    "non_comparable_count": 5,
+    "pair_count": 10,
+    "pairs": [
+      {
+        "comparable": true,
+        "condition_a": "C01",
+        "condition_b": "C02",
+        "differing_count": 1,
+        "differing_factors": [
+          "chirality"
+        ],
+        "relation": "control_anchor"
+      },
+      {
+        "comparable": false,
+        "condition_a": "C01",
+        "condition_b": "C03",
+        "differing_count": 2,
+        "differing_factors": [
+          "catechol",
+          "chirality"
+        ],
+        "relation": "multi_factor"
+      },
+      {
+        "comparable": false,
+        "condition_a": "C01",
+        "condition_b": "C04",
+        "differing_count": 3,
+        "differing_factors": [
+          "catechol",
+          "chirality",
+          "orientation"
+        ],
+        "relation": "multi_factor"
+      },
+      {
+        "comparable": false,
+        "condition_a": "C01",
+        "condition_b": "C05",
+        "differing_count": 3,
+        "differing_factors": [
+          "catechol",
+          "chirality",
+          "orientation"
+        ],
+        "relation": "multi_factor"
+      },
+      {
+        "comparable": true,
+        "condition_a": "C02",
+        "condition_b": "C03",
+        "differing_count": 1,
+        "differing_factors": [
+          "catechol"
+        ],
+        "relation": "control_anchor"
+      },
+      {
+        "comparable": false,
+        "condition_a": "C02",
+        "condition_b": "C04",
+        "differing_count": 2,
+        "differing_factors": [
+          "catechol",
+          "orientation"
+        ],
+        "relation": "multi_factor"
+      },
+      {
+        "comparable": false,
+        "condition_a": "C02",
+        "condition_b": "C05",
+        "differing_count": 2,
+        "differing_factors": [
+          "catechol",
+          "orientation"
+        ],
+        "relation": "multi_factor"
+      },
+      {
+        "comparable": true,
+        "condition_a": "C03",
+        "condition_b": "C04",
+        "differing_count": 1,
+        "differing_factors": [
+          "orientation"
+        ],
+        "relation": "single_factor"
+      },
+      {
+        "comparable": true,
+        "condition_a": "C03",
+        "condition_b": "C05",
+        "differing_count": 1,
+        "differing_factors": [
+          "orientation"
+        ],
+        "relation": "single_factor"
+      },
+      {
+        "comparable": true,
+        "condition_a": "C04",
+        "condition_b": "C05",
+        "differing_count": 1,
+        "differing_factors": [
+          "orientation"
+        ],
+        "relation": "single_factor"
+      }
+    ],
+    "single_factor_edges": 3
+  },
+  "project_title": "手性比例与方向对胶黏剂粘接强度的影响（028 条件设计：单因子阶梯对照矩阵）",
+  "randomization": {
+    "allocation_fingerprint": "105e7ac63783c6d8",
+    "block_repeats": 2,
+    "block_size": 10,
+    "condition_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05"
+    ],
+    "conservation": {
+      "all_in_declared_conditions": true,
+      "observed_sum": 120,
+      "ok": true,
+      "per_condition": {
+        "C01": 24,
+        "C02": 24,
+        "C03": 24,
+        "C04": 24,
+        "C05": 24
+      },
+      "records_count": 120,
+      "total_sample_size": 120
+    },
+    "method": "stratified_permuted_block",
+    "record_count": 120,
+    "seed": 20261118,
+    "strata": [
+      "batch=B1",
+      "batch=B2"
+    ],
+    "stratum_sizes": {
+      "batch=B1": 60,
+      "batch=B2": 60
+    },
+    "total_sample_size": 120,
+    "weights": {
+      "C01": 1,
+      "C02": 1,
+      "C03": 1,
+      "C04": 1,
+      "C05": 1
+    }
+  },
+  "schema_issues": [],
+  "slug": "condition_design",
+  "spec_acceptance": "至少含阴性/基线对照；每个条件说明排除什么混杂",
+  "spec_duty": "设计基线/改进/人工参考等对照条件",
+  "statement": "本文件把录入的条件设计结构化为可复算矩阵；随机化序列是分配方案而非已入组事实，混杂说明是设计声明而非混杂已控制",
+  "step": 28,
+  "upstream_status": {
+    "confounder_source": "",
+    "detail": "",
+    "upstream_026": "present",
+    "upstream_027": "present"
+  }
+}

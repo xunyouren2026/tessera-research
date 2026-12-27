@@ -1,0 +1,2032 @@
+{
+  "cases": [
+    {
+      "actual": "annotation_protocol_v1",
+      "expected": "annotation_protocol_v1",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "031_annotation_v1.md",
+      "expected": "031_annotation_v1.md",
+      "name": "spec_artifact_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "spec_acceptance_nonempty",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "required_tag_fields_len",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "four_elements_len",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_similarity_kitten",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_empty_both",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_martha",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "token_jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "token_jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "abc",
+      "expected": "abc",
+      "name": "nfkc_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": "a b",
+      "expected": "a b",
+      "name": "whitespace_collapse",
+      "passed": true
+    },
+    {
+      "actual": "xy",
+      "expected": "xy",
+      "name": "canonical_punct_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "canonical_diff",
+      "passed": true
+    },
+    {
+      "actual": "中文label",
+      "expected": "中文label",
+      "name": "canonical_keeps_cjk",
+      "passed": true
+    },
+    {
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "sha256_empty",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "name": "percentile_max",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "disjoint_count_two",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "disjoint_count_merged",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tag_id_valid",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "tag_id_invalid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "locator_valid_page",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "locator_valid_para",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "locator_invalid",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "name": "parse_version_v",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "name": "parse_version_plain",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_version_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": -1,
+      "expected": -1,
+      "name": "compare_version_lt",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "compare_version_gt",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "compare_version_eq",
+      "passed": true
+    },
+    {
+      "actual": "v1.0.1",
+      "expected": "v1.0.1",
+      "name": "bump_patch",
+      "passed": true
+    },
+    {
+      "actual": "v1.1.0",
+      "expected": "v1.1.0",
+      "name": "bump_minor",
+      "passed": true
+    },
+    {
+      "actual": "v2.0.0",
+      "expected": "v2.0.0",
+      "name": "bump_major",
+      "passed": true
+    },
+    {
+      "actual": "v1.2.3",
+      "expected": "v1.2.3",
+      "name": "normalize_version",
+      "passed": true
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "name": "resolve_config_default",
+      "passed": true
+    },
+    {
+      "actual": 20,
+      "expected": 20,
+      "name": "resolve_config_override",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "resolve_config_clamp",
+      "passed": true
+    },
+    {
+      "actual": [
+        "scope",
+        "overlap",
+        "exception",
+        "temporal"
+      ],
+      "expected": [
+        "scope",
+        "overlap",
+        "exception",
+        "temporal"
+      ],
+      "name": "resolve_config_categories",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "flow_shortest_path_len",
+      "passed": true
+    },
+    {
+      "actual": "archived",
+      "expected": "archived",
+      "name": "flow_shortest_path_terminal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "flow_reachable_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "flow_reachable_false",
+      "passed": true
+    },
+    {
+      "actual": {
+        "locator": "corpusA:p.12",
+        "note": "合成样例",
+        "source": "corpusA",
+        "text": "本方法达到较高准确率"
+      },
+      "expected": {
+        "locator": "corpusA:p.12",
+        "note": "合成样例",
+        "source": "corpusA",
+        "text": "本方法达到较高准确率"
+      },
+      "name": "roundtrip_example",
+      "passed": true
+    },
+    {
+      "actual": {
+        "covers": [
+          "scope",
+          "overlap"
+        ],
+        "rule_id": "B01",
+        "text": "复述他人观点归 background"
+      },
+      "expected": {
+        "covers": [
+          "scope",
+          "overlap"
+        ],
+        "rule_id": "B01",
+        "text": "复述他人观点归 background"
+      },
+      "name": "roundtrip_boundary_rule",
+      "passed": true
+    },
+    {
+      "actual": {
+        "ambiguity_guide": "存疑查 B01",
+        "boundary_rules": [
+          {
+            "covers": [
+              "scope",
+              "overlap"
+            ],
+            "rule_id": "B01",
+            "text": "复述他人观点归 background"
+          },
+          {
+            "covers": [
+              "exception"
+            ],
+            "rule_id": "B02",
+            "text": "致谢不算本类"
+          },
+          {
+            "covers": [
+              "temporal"
+            ],
+            "rule_id": "B03",
+            "text": "跨领域历史归本类"
+          }
+        ],
+        "definition": "句子中可被证据支持或反驳的实质性主张",
+        "id": "T01",
+        "mutually_exclusive_with": [
+          "T02"
+        ],
+        "name": "claim",
+        "negative_examples": [
+          {
+            "locator": "corpusA:s004",
+            "note": "合成样例",
+            "source": "corpusA",
+            "text": "本节介绍相关工作"
+          },
+          {
+            "locator": "corpusB:L45",
+            "note": "合成样例",
+            "source": "corpusB",
+            "text": "实验在一台工作站完成"
+          }
+        ],
+        "parent": "",
+        "positive_examples": [
+          {
+            "locator": "corpusA:p.12",
+            "note": "合成样例",
+            "source": "corpusA",
+            "text": "本方法达到较高准确率"
+          },
+          {
+            "locator": "corpusA:s003",
+            "note": "合成样例",
+            "source": "corpusA",
+            "text": "扩大样本降低估计方差"
+          }
+        ],
+        "version": "v1.0.0"
+      },
+      "expected": {
+        "ambiguity_guide": "存疑查 B01",
+        "boundary_rules": [
+          {
+            "covers": [
+              "scope",
+              "overlap"
+            ],
+            "rule_id": "B01",
+            "text": "复述他人观点归 background"
+          },
+          {
+            "covers": [
+              "exception"
+            ],
+            "rule_id": "B02",
+            "text": "致谢不算本类"
+          },
+          {
+            "covers": [
+              "temporal"
+            ],
+            "rule_id": "B03",
+            "text": "跨领域历史归本类"
+          }
+        ],
+        "definition": "句子中可被证据支持或反驳的实质性主张",
+        "id": "T01",
+        "mutually_exclusive_with": [
+          "T02"
+        ],
+        "name": "claim",
+        "negative_examples": [
+          {
+            "locator": "corpusA:s004",
+            "note": "合成样例",
+            "source": "corpusA",
+            "text": "本节介绍相关工作"
+          },
+          {
+            "locator": "corpusB:L45",
+            "note": "合成样例",
+            "source": "corpusB",
+            "text": "实验在一台工作站完成"
+          }
+        ],
+        "parent": "",
+        "positive_examples": [
+          {
+            "locator": "corpusA:p.12",
+            "note": "合成样例",
+            "source": "corpusA",
+            "text": "本方法达到较高准确率"
+          },
+          {
+            "locator": "corpusA:s003",
+            "note": "合成样例",
+            "source": "corpusA",
+            "text": "扩大样本降低估计方差"
+          }
+        ],
+        "version": "v1.0.0"
+      },
+      "name": "roundtrip_tag",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudication_basis": [
+          "标签定义",
+          "边界规则",
+          "既有正例与反例"
+        ],
+        "adjudicator": "第二标注员",
+        "archive": "写入分歧案例台账并关联协议指纹",
+        "initial_state": "detected",
+        "states": [
+          "detected",
+          "clarifying",
+          "adjudicating",
+          "archived"
+        ],
+        "terminal_state": "archived",
+        "trigger_conditions": [
+          "标注者对归属存疑",
+          "命中两个互斥标签"
+        ]
+      },
+      "expected": {
+        "adjudication_basis": [
+          "标签定义",
+          "边界规则",
+          "既有正例与反例"
+        ],
+        "adjudicator": "第二标注员",
+        "archive": "写入分歧案例台账并关联协议指纹",
+        "initial_state": "detected",
+        "states": [
+          "detected",
+          "clarifying",
+          "adjudicating",
+          "archived"
+        ],
+        "terminal_state": "archived",
+        "trigger_conditions": [
+          "标注者对归属存疑",
+          "命中两个互斥标签"
+        ]
+      },
+      "name": "roundtrip_ambiguity_flow",
+      "passed": true
+    },
+    {
+      "actual": {
+        "ambiguity_flow": {
+          "adjudication_basis": [
+            "标签定义",
+            "边界规则",
+            "既有正例与反例"
+          ],
+          "adjudicator": "第二标注员",
+          "archive": "写入分歧案例台账并关联协议指纹",
+          "initial_state": "detected",
+          "states": [
+            "detected",
+            "clarifying",
+            "adjudicating",
+            "archived"
+          ],
+          "terminal_state": "archived",
+          "trigger_conditions": [
+            "标注者对归属存疑",
+            "命中两个互斥标签"
+          ]
+        },
+        "annotation_target": "论文句子功能类型",
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "tags": [
+          {
+            "ambiguity_guide": "存疑查 B01",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "scope",
+                  "overlap"
+                ],
+                "rule_id": "B01",
+                "text": "复述他人观点归 background"
+              },
+              {
+                "covers": [
+                  "exception"
+                ],
+                "rule_id": "B02",
+                "text": "致谢不算本类"
+              },
+              {
+                "covers": [
+                  "temporal"
+                ],
+                "rule_id": "B03",
+                "text": "跨领域历史归本类"
+              }
+            ],
+            "definition": "句子中可被证据支持或反驳的实质性主张",
+            "id": "T01",
+            "mutually_exclusive_with": [
+              "T02"
+            ],
+            "name": "claim",
+            "negative_examples": [
+              {
+                "locator": "corpusA:s004",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "本节介绍相关工作"
+              },
+              {
+                "locator": "corpusB:L45",
+                "note": "合成样例",
+                "source": "corpusB",
+                "text": "实验在一台工作站完成"
+              }
+            ],
+            "parent": "",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.12",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "本方法达到较高准确率"
+              },
+              {
+                "locator": "corpusA:s003",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "扩大样本降低估计方差"
+              }
+            ],
+            "version": "v1.0.0"
+          },
+          {
+            "ambiguity_guide": "存疑查 B04",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "overlap",
+                  "exception"
+                ],
+                "rule_id": "B04",
+                "text": "含新判断改判 claim"
+              },
+              {
+                "covers": [
+                  "scope"
+                ],
+                "rule_id": "B05",
+                "text": "术语解释归本类"
+              }
+            ],
+            "definition": "介绍领域现状或通用常识且不构成新主张的陈述",
+            "id": "T02",
+            "mutually_exclusive_with": [
+              "T01"
+            ],
+            "name": "background",
+            "negative_examples": [
+              {
+                "locator": "corpusA:s005",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "我们证明估计量一致"
+              },
+              {
+                "locator": "corpusC:p.8",
+                "note": "合成样例",
+                "source": "corpusC",
+                "text": "A 组均值比 B 组高"
+              }
+            ],
+            "parent": "",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.3",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "该方向近年受到关注"
+              },
+              {
+                "locator": "corpusB:para7",
+                "note": "合成样例",
+                "source": "corpusB",
+                "text": "传统方法依赖人工特征"
+              }
+            ],
+            "version": "v1.0.0"
+          },
+          {
+            "ambiguity_guide": "存疑查 B07",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "scope",
+                  "overlap"
+                ],
+                "rule_id": "B07",
+                "text": "须含可解析数值"
+              },
+              {
+                "covers": [
+                  "exception"
+                ],
+                "rule_id": "B09",
+                "text": "仅编号不算"
+              }
+            ],
+            "definition": "包含具体数值或量级比较结果的 claim 子类",
+            "id": "T03",
+            "mutually_exclusive_with": [
+              "T04"
+            ],
+            "name": "claim_quant",
+            "negative_examples": [
+              {
+                "locator": "corpusB:L46",
+                "note": "合成样例",
+                "source": "corpusB",
+                "text": "该方法有一定优势"
+              }
+            ],
+            "parent": "T01",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.14",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "提升 12 个百分点"
+              },
+              {
+                "locator": "corpusC:s011",
+                "note": "合成样例",
+                "source": "corpusC",
+                "text": "阈值设为 0.05"
+              }
+            ],
+            "version": "v1.0.0"
+          },
+          {
+            "ambiguity_guide": "存疑查 B10",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "scope",
+                  "overlap"
+                ],
+                "rule_id": "B10",
+                "text": "无数值的方向判断"
+              },
+              {
+                "covers": [
+                  "temporal"
+                ],
+                "rule_id": "B12",
+                "text": "跨段定性总结"
+              }
+            ],
+            "definition": "仅作性质或方向判断而不含具体数值的子类",
+            "id": "T04",
+            "mutually_exclusive_with": [
+              "T03"
+            ],
+            "name": "claim_qual",
+            "negative_examples": [
+              {
+                "locator": "corpusA:p.17",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "从 0.80 提升到 0.91"
+              }
+            ],
+            "parent": "T01",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.16",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "收敛速度优于对照"
+              }
+            ],
+            "version": "v1.0.0"
+          }
+        ],
+        "title": "合成自检手册",
+        "version": "v1.0.0"
+      },
+      "expected": {
+        "ambiguity_flow": {
+          "adjudication_basis": [
+            "标签定义",
+            "边界规则",
+            "既有正例与反例"
+          ],
+          "adjudicator": "第二标注员",
+          "archive": "写入分歧案例台账并关联协议指纹",
+          "initial_state": "detected",
+          "states": [
+            "detected",
+            "clarifying",
+            "adjudicating",
+            "archived"
+          ],
+          "terminal_state": "archived",
+          "trigger_conditions": [
+            "标注者对归属存疑",
+            "命中两个互斥标签"
+          ]
+        },
+        "annotation_target": "论文句子功能类型",
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "tags": [
+          {
+            "ambiguity_guide": "存疑查 B01",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "scope",
+                  "overlap"
+                ],
+                "rule_id": "B01",
+                "text": "复述他人观点归 background"
+              },
+              {
+                "covers": [
+                  "exception"
+                ],
+                "rule_id": "B02",
+                "text": "致谢不算本类"
+              },
+              {
+                "covers": [
+                  "temporal"
+                ],
+                "rule_id": "B03",
+                "text": "跨领域历史归本类"
+              }
+            ],
+            "definition": "句子中可被证据支持或反驳的实质性主张",
+            "id": "T01",
+            "mutually_exclusive_with": [
+              "T02"
+            ],
+            "name": "claim",
+            "negative_examples": [
+              {
+                "locator": "corpusA:s004",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "本节介绍相关工作"
+              },
+              {
+                "locator": "corpusB:L45",
+                "note": "合成样例",
+                "source": "corpusB",
+                "text": "实验在一台工作站完成"
+              }
+            ],
+            "parent": "",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.12",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "本方法达到较高准确率"
+              },
+              {
+                "locator": "corpusA:s003",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "扩大样本降低估计方差"
+              }
+            ],
+            "version": "v1.0.0"
+          },
+          {
+            "ambiguity_guide": "存疑查 B04",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "overlap",
+                  "exception"
+                ],
+                "rule_id": "B04",
+                "text": "含新判断改判 claim"
+              },
+              {
+                "covers": [
+                  "scope"
+                ],
+                "rule_id": "B05",
+                "text": "术语解释归本类"
+              }
+            ],
+            "definition": "介绍领域现状或通用常识且不构成新主张的陈述",
+            "id": "T02",
+            "mutually_exclusive_with": [
+              "T01"
+            ],
+            "name": "background",
+            "negative_examples": [
+              {
+                "locator": "corpusA:s005",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "我们证明估计量一致"
+              },
+              {
+                "locator": "corpusC:p.8",
+                "note": "合成样例",
+                "source": "corpusC",
+                "text": "A 组均值比 B 组高"
+              }
+            ],
+            "parent": "",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.3",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "该方向近年受到关注"
+              },
+              {
+                "locator": "corpusB:para7",
+                "note": "合成样例",
+                "source": "corpusB",
+                "text": "传统方法依赖人工特征"
+              }
+            ],
+            "version": "v1.0.0"
+          },
+          {
+            "ambiguity_guide": "存疑查 B07",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "scope",
+                  "overlap"
+                ],
+                "rule_id": "B07",
+                "text": "须含可解析数值"
+              },
+              {
+                "covers": [
+                  "exception"
+                ],
+                "rule_id": "B09",
+                "text": "仅编号不算"
+              }
+            ],
+            "definition": "包含具体数值或量级比较结果的 claim 子类",
+            "id": "T03",
+            "mutually_exclusive_with": [
+              "T04"
+            ],
+            "name": "claim_quant",
+            "negative_examples": [
+              {
+                "locator": "corpusB:L46",
+                "note": "合成样例",
+                "source": "corpusB",
+                "text": "该方法有一定优势"
+              }
+            ],
+            "parent": "T01",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.14",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "提升 12 个百分点"
+              },
+              {
+                "locator": "corpusC:s011",
+                "note": "合成样例",
+                "source": "corpusC",
+                "text": "阈值设为 0.05"
+              }
+            ],
+            "version": "v1.0.0"
+          },
+          {
+            "ambiguity_guide": "存疑查 B10",
+            "boundary_rules": [
+              {
+                "covers": [
+                  "scope",
+                  "overlap"
+                ],
+                "rule_id": "B10",
+                "text": "无数值的方向判断"
+              },
+              {
+                "covers": [
+                  "temporal"
+                ],
+                "rule_id": "B12",
+                "text": "跨段定性总结"
+              }
+            ],
+            "definition": "仅作性质或方向判断而不含具体数值的子类",
+            "id": "T04",
+            "mutually_exclusive_with": [
+              "T03"
+            ],
+            "name": "claim_qual",
+            "negative_examples": [
+              {
+                "locator": "corpusA:p.17",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "从 0.80 提升到 0.91"
+              }
+            ],
+            "parent": "T01",
+            "positive_examples": [
+              {
+                "locator": "corpusA:p.16",
+                "note": "合成样例",
+                "source": "corpusA",
+                "text": "收敛速度优于对照"
+              }
+            ],
+            "version": "v1.0.0"
+          }
+        ],
+        "title": "合成自检手册",
+        "version": "v1.0.0"
+      },
+      "name": "roundtrip_protocol",
+      "passed": true
+    },
+    {
+      "actual": {
+        "message": "定义过短",
+        "path": "T01.definition",
+        "severity": "error"
+      },
+      "expected": {
+        "message": "定义过短",
+        "path": "T01.definition",
+        "severity": "error"
+      },
+      "name": "roundtrip_schema_issue",
+      "passed": true
+    },
+    {
+      "actual": {
+        "neg_index": 1,
+        "negative_text": "a",
+        "normalized": "a",
+        "pos_index": 0,
+        "positive_text": "a",
+        "reasons": [
+          "normalized_equal"
+        ],
+        "severity": "error",
+        "tag_id": "T01",
+        "tag_name": "claim"
+      },
+      "expected": {
+        "neg_index": 1,
+        "negative_text": "a",
+        "normalized": "a",
+        "pos_index": 0,
+        "positive_text": "a",
+        "reasons": [
+          "normalized_equal"
+        ],
+        "severity": "error",
+        "tag_id": "T01",
+        "tag_name": "claim"
+      },
+      "name": "roundtrip_conflict_record",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category_coverage": 1.0,
+        "covered_categories": [
+          "exception",
+          "overlap",
+          "scope",
+          "temporal"
+        ],
+        "empty_rules": [],
+        "per_tag": [
+          {
+            "covers": [
+              "exception",
+              "overlap",
+              "scope",
+              "temporal"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 3,
+            "tag_id": "T01",
+            "total_rules": 3
+          },
+          {
+            "covers": [
+              "exception",
+              "overlap",
+              "scope"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 2,
+            "tag_id": "T02",
+            "total_rules": 2
+          },
+          {
+            "covers": [
+              "exception",
+              "overlap",
+              "scope"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 2,
+            "tag_id": "T03",
+            "total_rules": 2
+          },
+          {
+            "covers": [
+              "overlap",
+              "scope",
+              "temporal"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 2,
+            "tag_id": "T04",
+            "total_rules": 2
+          }
+        ],
+        "tag_coverage": 1.0,
+        "total_categories": 4
+      },
+      "expected": {
+        "category_coverage": 1.0,
+        "covered_categories": [
+          "exception",
+          "overlap",
+          "scope",
+          "temporal"
+        ],
+        "empty_rules": [],
+        "per_tag": [
+          {
+            "covers": [
+              "exception",
+              "overlap",
+              "scope",
+              "temporal"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 3,
+            "tag_id": "T01",
+            "total_rules": 3
+          },
+          {
+            "covers": [
+              "exception",
+              "overlap",
+              "scope"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 2,
+            "tag_id": "T02",
+            "total_rules": 2
+          },
+          {
+            "covers": [
+              "exception",
+              "overlap",
+              "scope"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 2,
+            "tag_id": "T03",
+            "total_rules": 2
+          },
+          {
+            "covers": [
+              "overlap",
+              "scope",
+              "temporal"
+            ],
+            "has_rule": true,
+            "nonempty_rules": 2,
+            "tag_id": "T04",
+            "total_rules": 2
+          }
+        ],
+        "tag_coverage": 1.0,
+        "total_categories": 4
+      },
+      "name": "roundtrip_boundary_coverage",
+      "passed": true
+    },
+    {
+      "actual": {
+        "asymmetries": [],
+        "components": [
+          [
+            "T01",
+            "T02",
+            "T03",
+            "T04"
+          ]
+        ],
+        "cycles": [],
+        "degree": {
+          "T01": 3,
+          "T02": 1,
+          "T03": 2,
+          "T04": 2
+        },
+        "hierarchy_conflicts": [],
+        "hierarchy_edges": [
+          [
+            "T03",
+            "T01"
+          ],
+          [
+            "T04",
+            "T01"
+          ]
+        ],
+        "mutual_edges": [
+          [
+            "T01",
+            "T02"
+          ],
+          [
+            "T03",
+            "T04"
+          ]
+        ],
+        "nodes": [
+          "T01",
+          "T02",
+          "T03",
+          "T04"
+        ],
+        "self_parents": [],
+        "unknown_targets": []
+      },
+      "expected": {
+        "asymmetries": [],
+        "components": [
+          [
+            "T01",
+            "T02",
+            "T03",
+            "T04"
+          ]
+        ],
+        "cycles": [],
+        "degree": {
+          "T01": 3,
+          "T02": 1,
+          "T03": 2,
+          "T04": 2
+        },
+        "hierarchy_conflicts": [],
+        "hierarchy_edges": [
+          [
+            "T03",
+            "T01"
+          ],
+          [
+            "T04",
+            "T01"
+          ]
+        ],
+        "mutual_edges": [
+          [
+            "T01",
+            "T02"
+          ],
+          [
+            "T03",
+            "T04"
+          ]
+        ],
+        "nodes": [
+          "T01",
+          "T02",
+          "T03",
+          "T04"
+        ],
+        "self_parents": [],
+        "unknown_targets": []
+      },
+      "name": "roundtrip_relation_graph",
+      "passed": true
+    },
+    {
+      "actual": {
+        "coverage": 1.0,
+        "missing": [],
+        "rows": [
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.12",
+            "note": "合成样例",
+            "provenance_key": "9223fcf0191605e188d44c793c44402df5b720d7a0d0046566033f5a4505b874",
+            "source": "corpusA",
+            "tag_id": "T01",
+            "text": "本方法达到较高准确率",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "positive",
+            "locator": "corpusA:s003",
+            "note": "合成样例",
+            "provenance_key": "dc90480b8c4113ab561a3431aa6100b442ea59fd5079743a57676f97048bc106",
+            "source": "corpusA",
+            "tag_id": "T01",
+            "text": "扩大样本降低估计方差",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusA:s004",
+            "note": "合成样例",
+            "provenance_key": "f278d6be9796ad272b1d55455137de6680baad193b2a79b270a5981ab732b59e",
+            "source": "corpusA",
+            "tag_id": "T01",
+            "text": "本节介绍相关工作",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "negative",
+            "locator": "corpusB:L45",
+            "note": "合成样例",
+            "provenance_key": "54ccea2474439cc3817c46d6ec466ffcf2b98e7336c65a29378eed5d17cb5645",
+            "source": "corpusB",
+            "tag_id": "T01",
+            "text": "实验在一台工作站完成",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.3",
+            "note": "合成样例",
+            "provenance_key": "ea92c6fc43961048ad8a5d7b5308506bd9e660948f372377a3e0358d82d67963",
+            "source": "corpusA",
+            "tag_id": "T02",
+            "text": "该方向近年受到关注",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "positive",
+            "locator": "corpusB:para7",
+            "note": "合成样例",
+            "provenance_key": "dbc0723b4015f1b3c115dfc3519f79d37bb2a9590fe35e91b36eeda86fc7656d",
+            "source": "corpusB",
+            "tag_id": "T02",
+            "text": "传统方法依赖人工特征",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusA:s005",
+            "note": "合成样例",
+            "provenance_key": "ece58b69f9015202874097956fbfd874abc08834e703d027e6b647290ec89dbb",
+            "source": "corpusA",
+            "tag_id": "T02",
+            "text": "我们证明估计量一致",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "negative",
+            "locator": "corpusC:p.8",
+            "note": "合成样例",
+            "provenance_key": "b71ae749896639042ed053003d13443a6f9d1558c37f71c15126af48a8779666",
+            "source": "corpusC",
+            "tag_id": "T02",
+            "text": "A 组均值比 B 组高",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.14",
+            "note": "合成样例",
+            "provenance_key": "2d05689a679721641daa3b62bd7dea7746924c20484742c75f17895853420cee",
+            "source": "corpusA",
+            "tag_id": "T03",
+            "text": "提升 12 个百分点",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "positive",
+            "locator": "corpusC:s011",
+            "note": "合成样例",
+            "provenance_key": "ed988b64d0c640f1e95b52018ea77fa9118f1a2b6472e52094eed0291d1e92ee",
+            "source": "corpusC",
+            "tag_id": "T03",
+            "text": "阈值设为 0.05",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusB:L46",
+            "note": "合成样例",
+            "provenance_key": "79061a8f4be943aecb2e5fe9bbe63833daa6937a4082625ea9077d13e1d55658",
+            "source": "corpusB",
+            "tag_id": "T03",
+            "text": "该方法有一定优势",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.16",
+            "note": "合成样例",
+            "provenance_key": "8ea4b7ef14cf342da838eb9c06768a2d8269532e2b83cf1357338e34e971fcd9",
+            "source": "corpusA",
+            "tag_id": "T04",
+            "text": "收敛速度优于对照",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusA:p.17",
+            "note": "合成样例",
+            "provenance_key": "ad6190e39249fdee462df889156159b3a926c011d1bfc5c2fab2a49200724a0b",
+            "source": "corpusA",
+            "tag_id": "T04",
+            "text": "从 0.80 提升到 0.91",
+            "valid": true
+          }
+        ],
+        "total": 13
+      },
+      "expected": {
+        "coverage": 1.0,
+        "missing": [],
+        "rows": [
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.12",
+            "note": "合成样例",
+            "provenance_key": "9223fcf0191605e188d44c793c44402df5b720d7a0d0046566033f5a4505b874",
+            "source": "corpusA",
+            "tag_id": "T01",
+            "text": "本方法达到较高准确率",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "positive",
+            "locator": "corpusA:s003",
+            "note": "合成样例",
+            "provenance_key": "dc90480b8c4113ab561a3431aa6100b442ea59fd5079743a57676f97048bc106",
+            "source": "corpusA",
+            "tag_id": "T01",
+            "text": "扩大样本降低估计方差",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusA:s004",
+            "note": "合成样例",
+            "provenance_key": "f278d6be9796ad272b1d55455137de6680baad193b2a79b270a5981ab732b59e",
+            "source": "corpusA",
+            "tag_id": "T01",
+            "text": "本节介绍相关工作",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "negative",
+            "locator": "corpusB:L45",
+            "note": "合成样例",
+            "provenance_key": "54ccea2474439cc3817c46d6ec466ffcf2b98e7336c65a29378eed5d17cb5645",
+            "source": "corpusB",
+            "tag_id": "T01",
+            "text": "实验在一台工作站完成",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.3",
+            "note": "合成样例",
+            "provenance_key": "ea92c6fc43961048ad8a5d7b5308506bd9e660948f372377a3e0358d82d67963",
+            "source": "corpusA",
+            "tag_id": "T02",
+            "text": "该方向近年受到关注",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "positive",
+            "locator": "corpusB:para7",
+            "note": "合成样例",
+            "provenance_key": "dbc0723b4015f1b3c115dfc3519f79d37bb2a9590fe35e91b36eeda86fc7656d",
+            "source": "corpusB",
+            "tag_id": "T02",
+            "text": "传统方法依赖人工特征",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusA:s005",
+            "note": "合成样例",
+            "provenance_key": "ece58b69f9015202874097956fbfd874abc08834e703d027e6b647290ec89dbb",
+            "source": "corpusA",
+            "tag_id": "T02",
+            "text": "我们证明估计量一致",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "negative",
+            "locator": "corpusC:p.8",
+            "note": "合成样例",
+            "provenance_key": "b71ae749896639042ed053003d13443a6f9d1558c37f71c15126af48a8779666",
+            "source": "corpusC",
+            "tag_id": "T02",
+            "text": "A 组均值比 B 组高",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.14",
+            "note": "合成样例",
+            "provenance_key": "2d05689a679721641daa3b62bd7dea7746924c20484742c75f17895853420cee",
+            "source": "corpusA",
+            "tag_id": "T03",
+            "text": "提升 12 个百分点",
+            "valid": true
+          },
+          {
+            "index": 1,
+            "kind": "positive",
+            "locator": "corpusC:s011",
+            "note": "合成样例",
+            "provenance_key": "ed988b64d0c640f1e95b52018ea77fa9118f1a2b6472e52094eed0291d1e92ee",
+            "source": "corpusC",
+            "tag_id": "T03",
+            "text": "阈值设为 0.05",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusB:L46",
+            "note": "合成样例",
+            "provenance_key": "79061a8f4be943aecb2e5fe9bbe63833daa6937a4082625ea9077d13e1d55658",
+            "source": "corpusB",
+            "tag_id": "T03",
+            "text": "该方法有一定优势",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "positive",
+            "locator": "corpusA:p.16",
+            "note": "合成样例",
+            "provenance_key": "8ea4b7ef14cf342da838eb9c06768a2d8269532e2b83cf1357338e34e971fcd9",
+            "source": "corpusA",
+            "tag_id": "T04",
+            "text": "收敛速度优于对照",
+            "valid": true
+          },
+          {
+            "index": 0,
+            "kind": "negative",
+            "locator": "corpusA:p.17",
+            "note": "合成样例",
+            "provenance_key": "ad6190e39249fdee462df889156159b3a926c011d1bfc5c2fab2a49200724a0b",
+            "source": "corpusA",
+            "tag_id": "T04",
+            "text": "从 0.80 提升到 0.91",
+            "valid": true
+          }
+        ],
+        "total": 13
+      },
+      "name": "roundtrip_provenance_report",
+      "passed": true
+    },
+    {
+      "actual": {
+        "adjudicator": "第二标注员",
+        "archive_ref": "写入分歧案例台账并关联协议指纹",
+        "basis": [
+          "标签定义",
+          "边界规则",
+          "既有正例与反例"
+        ],
+        "case_id": "AMB-031-001",
+        "created_at": "2026-12-27T04:37:20+00:00",
+        "current_state": "archived",
+        "evidence_ref": "写入分歧案例台账并关联协议指纹",
+        "history": [
+          {
+            "actor": "标注者",
+            "basis": [],
+            "evidence_ref": "",
+            "from": "detected",
+            "to": "clarifying",
+            "ts": "2026-12-27T04:37:20+00:00"
+          },
+          {
+            "actor": "第二标注员",
+            "basis": [
+              "标签定义",
+              "边界规则",
+              "既有正例与反例"
+            ],
+            "evidence_ref": "",
+            "from": "clarifying",
+            "to": "adjudicating",
+            "ts": "2026-12-27T04:37:20+00:00"
+          },
+          {
+            "actor": "第二标注员",
+            "basis": [],
+            "evidence_ref": "写入分歧案例台账并关联协议指纹",
+            "from": "adjudicating",
+            "to": "archived",
+            "ts": "2026-12-27T04:37:20+00:00"
+          }
+        ],
+        "terminal_state": "archived",
+        "trigger": "标注者对归属存疑"
+      },
+      "expected": {
+        "adjudicator": "第二标注员",
+        "archive_ref": "写入分歧案例台账并关联协议指纹",
+        "basis": [
+          "标签定义",
+          "边界规则",
+          "既有正例与反例"
+        ],
+        "case_id": "AMB-031-001",
+        "created_at": "2026-12-27T04:37:20+00:00",
+        "current_state": "archived",
+        "evidence_ref": "写入分歧案例台账并关联协议指纹",
+        "history": [
+          {
+            "actor": "标注者",
+            "basis": [],
+            "evidence_ref": "",
+            "from": "detected",
+            "to": "clarifying",
+            "ts": "2026-12-27T04:37:20+00:00"
+          },
+          {
+            "actor": "第二标注员",
+            "basis": [
+              "标签定义",
+              "边界规则",
+              "既有正例与反例"
+            ],
+            "evidence_ref": "",
+            "from": "clarifying",
+            "to": "adjudicating",
+            "ts": "2026-12-27T04:37:20+00:00"
+          },
+          {
+            "actor": "第二标注员",
+            "basis": [],
+            "evidence_ref": "写入分歧案例台账并关联协议指纹",
+            "from": "adjudicating",
+            "to": "archived",
+            "ts": "2026-12-27T04:37:20+00:00"
+          }
+        ],
+        "terminal_state": "archived",
+        "trigger": "标注者对归属存疑"
+      },
+      "name": "roundtrip_ambiguity_case",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "tag_elements_good_no_error",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "tag_elements_all_missing_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tag_elements_missing_definition",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tag_elements_missing_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tag_elements_missing_negative",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tag_elements_missing_boundary",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "all_tag_elements_duplicate_id",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conflict_exact",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conflict_after_normalization",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conflict_after_canonical",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "conflict_none",
+      "passed": true
+    },
+    {
+      "actual": "error",
+      "expected": "error",
+      "name": "conflict_severity_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "conflict_reason_normalized",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "boundary_tag_coverage_full",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "boundary_category_coverage_full",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "boundary_no_empty_rules",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "boundary_empty_rule_detected",
+      "passed": true
+    },
+    {
+      "actual": 0.25,
+      "expected": 0.25,
+      "name": "boundary_category_partial",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "ambiguity_flow_valid_no_error",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ambiguity_flow_missing_adjudicator",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ambiguity_flow_terminal_has_outgoing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ambiguity_terminal_rejects_action",
+      "passed": true
+    },
+    {
+      "actual": "archived",
+      "expected": "archived",
+      "name": "ambiguity_case_final_state",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "ambiguity_case_history_len",
+      "passed": true
+    },
+    {
+      "actual": "第二标注员",
+      "expected": "第二标注员",
+      "name": "ambiguity_case_adjudicator_set",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ambiguity_try_advance_rejected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ambiguity_reject_reason_token",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "relation_no_cycles",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "relation_mutual_edges",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "relation_hierarchy_edges",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "relation_no_asymmetry",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "relation_no_hierarchy_conflict",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "relation_components",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "relation_cycle_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "relation_asymmetry_detected",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "relation_hierarchy_mutual_conflict",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "provenance_all_traceable",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "provenance_total",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "provenance_no_missing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "provenance_missing_locator",
+      "passed": true
+    },
+    {
+      "actual": "7f29a33db2ce8718",
+      "expected": "7f29a33db2ce8718",
+      "name": "provenance_key_stable",
+      "passed": true
+    },
+    {
+      "actual": "0948bfe46ebb93acbb8ef11f6b78ab642d5f882393afaac7b362f2b8156be39d",
+      "expected": "0948bfe46ebb93acbb8ef11f6b78ab642d5f882393afaac7b362f2b8156be39d",
+      "name": "fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 64,
+      "expected": 64,
+      "name": "fingerprint_len",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_changes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "fingerprint_hex_only",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "completeness_full",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "completeness_zero",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "completeness_partial",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_fingerprint",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_all_tags",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_acceptance",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_markdown_has_terminal_reject",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "render_tag_rows_count",
+      "passed": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "render_example_rows_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_relation_rows_nonempty",
+      "passed": true
+    },
+    {
+      "actual": "0948bfe46ebb93acbb8ef11f6b78ab642d5f882393afaac7b362f2b8156be39d",
+      "expected": "0948bfe46ebb93acbb8ef11f6b78ab642d5f882393afaac7b362f2b8156be39d",
+      "name": "render_protocol_json_fingerprint",
+      "passed": true
+    }
+  ],
+  "passed": 117,
+  "total": 117
+}

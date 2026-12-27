@@ -1,0 +1,252 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "题录/摘要双阶段筛查自检课题",
+  "protocol": "双人独立标记 + 可解释规则引擎 + 两阶段流转 + 仲裁状态机 + PRISMA 守恒",
+  "reference_date": "2026-11-15",
+  "source_label": "015 去重集（自检合成副本，非科研证据）",
+  "reviewer_roster": ["R1", "R2", "R3"],
+  "min_inclusion_hits": 2,
+  "criteria": [
+    {
+      "criterion_id": "INC_T1",
+      "kind": "inclusion",
+      "field": "title",
+      "operator": "contains_any",
+      "terms": ["named entity recognition", "ner", "large language model"],
+      "expected": "",
+      "weight": 2,
+      "priority": 10,
+      "reason_code": "TOPIC_TITLE_HIT",
+      "description": "题名录入阶段命中主题词即直接纳入"
+    },
+    {
+      "criterion_id": "INC_A1",
+      "kind": "inclusion",
+      "field": "abstract",
+      "operator": "contains_any",
+      "terms": ["named entity recognition", "large language model", "low resource", "chinese", "prompt tuning"],
+      "expected": "",
+      "weight": 2,
+      "priority": 9,
+      "reason_code": "TOPIC_ABSTRACT_HIT",
+      "description": "摘要阶段命中主题词补足纳入证据"
+    },
+    {
+      "criterion_id": "EXC_TYPE",
+      "kind": "exclusion",
+      "field": "any",
+      "operator": "contains_any",
+      "terms": ["survey", "review paper", "bibliometric", "systematic review"],
+      "expected": "",
+      "weight": 0,
+      "priority": 30,
+      "reason_code": "WRONG_PUBLICATION_TYPE",
+      "description": "综述/述评类出版物类型排除"
+    },
+    {
+      "criterion_id": "EXC_DOMAIN",
+      "kind": "exclusion",
+      "field": "any",
+      "operator": "contains_any",
+      "terms": ["protein folding", "image segmentation", "weather forecasting", "speech recognition"],
+      "expected": "",
+      "weight": 0,
+      "priority": 29,
+      "reason_code": "OUT_OF_SCOPE",
+      "description": "研究主题明显超出综述范围"
+    },
+    {
+      "criterion_id": "EXC_PREPRINT",
+      "kind": "exclusion",
+      "field": "source_db",
+      "operator": "in",
+      "terms": ["preprint", "biorxiv"],
+      "expected": "",
+      "weight": 0,
+      "priority": 28,
+      "reason_code": "NOT_PEER_REVIEWED",
+      "description": "预印本来源未经同行评审"
+    },
+    {
+      "criterion_id": "EXC_YEAR",
+      "kind": "exclusion",
+      "field": "year",
+      "operator": "lte",
+      "terms": [],
+      "expected": "2015",
+      "weight": 0,
+      "priority": 27,
+      "reason_code": "OUT_OF_TIME_WINDOW",
+      "description": "发表年份低于时间窗下限"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "TA001",
+      "title": "Low-resource Chinese NER with large language model",
+      "abstract": "We apply prompt tuning for Chinese named entity recognition under low resource settings.",
+      "doi": "10.1000/ta001", "year": 2023, "venue": "ACL", "source_db": "PubMed",
+      "reviewer_a": "include", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA002",
+      "title": "Named entity recognition using prompt tuning",
+      "abstract": "A large language model approach to sequence labelling with demonstrations.",
+      "doi": "10.1000/ta002", "year": 2022, "venue": "EMNLP", "source_db": "IEEE",
+      "reviewer_a": "include", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA003",
+      "title": "A survey of named entity recognition",
+      "abstract": "This survey summarises recent named entity recognition publications.",
+      "doi": "10.1000/ta003", "year": 2021, "venue": "CSUR", "source_db": "ACM",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA004",
+      "title": "Protein folding with deep networks",
+      "abstract": "We predict tertiary structure from amino acid sequences.",
+      "doi": "10.1000/ta004", "year": 2020, "venue": "Bioinformatics", "source_db": "PubMed",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA005",
+      "title": "Contrastive learning of entity representations",
+      "abstract": "We study named entity recognition under low resource settings with contrastive objectives.",
+      "doi": "10.1000/ta005", "year": 2023, "venue": "NAACL", "source_db": "ACM",
+      "reviewer_a": "include", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA006",
+      "title": "Transfer learning for text classification",
+      "abstract": "Using a large language model for low resource transfer tasks.",
+      "doi": "10.1000/ta006", "year": 2024, "venue": "arXiv notes", "source_db": "arXiv",
+      "reviewer_a": "include", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "R3", "adjudication_action": "resolve",
+      "adjudication_note": "仲裁员复核摘要后认定主题相关，纳入", "adjudicated_decision": "include"
+    },
+    {
+      "record_id": "TA007",
+      "title": "Active learning under low resource",
+      "abstract": "This systematic review covers active learning annotation strategies.",
+      "doi": "10.1000/ta007", "year": 2019, "venue": "JMLR", "source_db": "IEEE",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA008",
+      "title": "Large language model driven NER",
+      "abstract": "Prompt based named entity recognition with a large language model backbone.",
+      "doi": "10.1000/ta008", "year": 2023, "venue": "ACL", "source_db": "PubMed",
+      "reviewer_a": "include", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA009",
+      "title": "NER for clinical notes",
+      "abstract": "We tag clinical entities in discharge summaries with a neural tagger.",
+      "doi": "10.1000/ta009", "year": 2022, "venue": "JAMIA", "source_db": "PubMed",
+      "reviewer_a": "include", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "R3", "adjudication_action": "resolve",
+      "adjudication_note": "仲裁员核对协议后判定临床笔记主题超范围", "adjudicated_decision": "exclude"
+    },
+    {
+      "record_id": "TA010",
+      "title": "Review paper on entity linking",
+      "abstract": "A review paper of entity linking benchmarks and datasets.",
+      "doi": "10.1000/ta010", "year": 2021, "venue": "CSUR", "source_db": "ACM",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA011",
+      "title": "Preprint on sequence tagging",
+      "abstract": "We describe a sequence tagging model for noisy user generated text.",
+      "doi": "10.1000/ta011", "year": 2024, "venue": "bioRxiv", "source_db": "preprint",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA012",
+      "title": "Early work on entity extraction",
+      "abstract": "A rule based system for extracting entity mentions from newswire.",
+      "doi": "10.1000/ta012", "year": 2013, "venue": "ANLP", "source_db": "IEEE",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA013",
+      "title": "Self-training for cross-lingual tagging",
+      "abstract": "We adapt Chinese prompt tuning methods for cross-lingual sequence labelling.",
+      "doi": "10.1000/ta013", "year": 2020, "venue": "COLING", "source_db": "ACM",
+      "reviewer_a": "include", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "R3", "adjudication_action": "escalate",
+      "adjudication_note": "需第三方复核，暂未闭环", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA014",
+      "title": "Meta-learning for text classification",
+      "abstract": "A large language model study with prompt tuning across many tasks.",
+      "doi": "10.1000/ta014", "year": 2023, "venue": "ICLR", "source_db": "arXiv",
+      "reviewer_a": "include", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA015",
+      "title": "Representation learning for vision",
+      "abstract": "We address image segmentation benchmarks with self supervised features.",
+      "doi": "10.1000/ta015", "year": 2022, "venue": "CVPR", "source_db": "IEEE",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA016",
+      "title": "A note on annotation tooling",
+      "abstract": "We describe a spreadsheet workflow without empirical evaluation.",
+      "doi": "10.1000/ta016", "year": 2021, "venue": "Workshop", "source_db": "CNKI",
+      "reviewer_a": "exclude", "reviewer_b": "exclude",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA017",
+      "title": "Editorial on dataset curation",
+      "abstract": "This editorial outlines general considerations for data stewardship.",
+      "doi": "10.1000/ta017", "year": 2020, "venue": "Editorial", "source_db": "CNKI",
+      "reviewer_a": "exclude", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "R3", "adjudication_action": "escalate",
+      "adjudication_note": "编辑按主题相关性存在分歧，待复核", "adjudicated_decision": ""
+    },
+    {
+      "record_id": "TA018",
+      "title": "Position paper on reproducibility",
+      "abstract": "General discussion of reporting practices in empirical studies.",
+      "doi": "10.1000/ta018", "year": 2022, "venue": "Workshop", "source_db": "ACM",
+      "reviewer_a": "include", "reviewer_b": "include",
+      "reviewer_a_id": "R1", "reviewer_b_id": "R2",
+      "arbiter_id": "", "adjudication_action": "", "adjudication_note": "", "adjudicated_decision": ""
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "commitment_ids": [
+    "CM-04"
+  ],
+  "data_point_total": 2,
+  "declared_environment_diffs": [],
+  "declared_protocol_diffs": [
+    {
+      "key": "rounds",
+      "reason": "合成声明：长时程重复实验按缩减轮次执行，其余参数与主实验一致。"
+    }
+  ],
+  "environment_components": {},
+  "environment_consistent": true,
+  "environment_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "environment_fingerprint_matches_main": true,
+  "environment_id": "SYN-ENV-SUPP",
+  "execution_id": "SE-04",
+  "experiment_name": "合成重复实验丁",
+  "failure_reason": "合成未完成说明：受排期限制只完成了前一轮，第二轮未排到机时。",
+  "finished_at": "2026-02-13T11:00:00+00:00",
+  "issue_codes": [
+    "PROTOCOL_PARAMETER_DIFFERENCE"
+  ],
+  "metric_names": [
+    "合成主指标"
+  ],
+  "metrics": {
+    "合成主指标": [
+      0.68,
+      0.69
+    ]
+  },
+  "note": "合成执行记录：未完成的实验同样登记，并声明了轮次差异。",
+  "operator": "synthetic-operator",
+  "outcome": {
+    "commitment_ids": [
+      "CM-04"
+    ],
+    "data_point_total": 2,
+    "environment_consistent": true,
+    "environment_differences": [],
+    "environment_differences_declared": [],
+    "environment_fingerprint_matches": true,
+    "environment_undeclared_differences": [],
+    "execution_id": "SE-04",
+    "experiment_name": "合成重复实验丁",
+    "failure_reason": "合成未完成说明：受排期限制只完成了前一轮，第二轮未排到机时。",
+    "issue_codes": [
+      "PROTOCOL_PARAMETER_DIFFERENCE"
+    ],
+    "protocol_consistent": true,
+    "protocol_differences": [
+      {
+        "key": "rounds",
+        "kind": "value_mismatch",
+        "main_value": 3,
+        "other_value": 2
+      }
+    ],
+    "protocol_differences_declared": [
+      {
+        "key": "rounds",
+        "kind": "value_mismatch",
+        "main_value": 3,
+        "other_value": 2,
+        "reason": "合成声明：长时程重复实验按缩减轮次执行，其余参数与主实验一致。"
+      }
+    ],
+    "protocol_ref_matches": true,
+    "protocol_undeclared_differences": [],
+    "statistics": [
+      {
+        "baseline_available": true,
+        "baseline_mean": 0.72,
+        "ci_lower": 0.68,
+        "ci_upper": 0.69,
+        "cohens_d": -2.415229,
+        "comparison_available": true,
+        "degrees_freedom": 4.5,
+        "difference_from_baseline": -0.035,
+        "hedges_g": -2.033877,
+        "maximum": 0.69,
+        "mean": 0.685,
+        "median": 0.685,
+        "metric_name": "合成主指标",
+        "minimum": 0.68,
+        "p_value_two_sided": 0.009909,
+        "point_count": 2,
+        "relative_difference": -0.048611,
+        "standard_error": 0.005,
+        "stdev": 0.007071,
+        "t_interval_lower": 0.621469,
+        "t_interval_upper": 0.748531,
+        "t_statistic": -4.041452
+      }
+    ],
+    "status": "incomplete",
+    "status_label": "未完成"
+  },
+  "protocol_consistent": true,
+  "protocol_fingerprint": "1a5996c962f98202fa833967e2a13d40156aa388bab8dd7c69be75aa9fd15de5",
+  "protocol_params": {
+    "batch_size": 32,
+    "conditions": [
+      "合成条件一",
+      "合成条件二"
+    ],
+    "rounds": 2,
+    "seed": 20261115
+  },
+  "protocol_ref": "056",
+  "protocol_reference_matches_main": true,
+  "record_sha256": "9ba44c9f808b3aa6ff465171e498bed4a34f63816e1a13d8bc10a36fa8c95ba2",
+  "started_at": "2026-02-13T09:00:00+00:00",
+  "status": "incomplete",
+  "status_label": "未完成"
+}

@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "integrity_notice": "【043 索引构建诚信范式】本索引由研究者（research_agent 代执行）依据本课题 021-037 真实上游文本（文献题名/主张/方法章节等）构建：语料取自 inputs/021_input.json 的 5 条候选主张 statement 原文、024_review_synthesis/outputs/024_review_draft.md 的综述主张句、037_method_chapter_draft/outputs/037_method_chapter.md 的 3.1/3.3/3.8 节正文，以及 verification/021_source_verification.md 与 verification/021_source_crossref_raw.json 中经 Crossref 官方 API 核验真实存在的文献题名（P01/P02/P05/P06/P07/P08）。共 18 条，text 均为上述真实文件的逐字子串，未编造文献、未照抄 selftest 的英文检索教程语料（Inverted index maps/BM25 ranking/doc_01-doc_11）。性质：本课题 038 设计审批人工闸门 gate=BLOCKED（confirmed_count=0/8），阶段四为能力地图演练语境，043 索引为 dry-run 演练索引，用于验证纯标准库倒排索引/BM25 打分/AND-OR-NOT 查询/抽样验证代码路径真实可执行；索引与查询结果为演练验证，不构成科研结论，也不冒充真实检索系统生产索引。参数（k1=1.5、b=0.75、idf_smoothing=lucene、seed=20261118）与版本/SHA-256 登记仅用于可复现，与数据真实性或结论有效性无关。上游披露：007 产物实为 RAG 主题（检索增强对事实性错误率的影响），与本课题无关，血缘只引用本课题 021-037；027 指标定义的变量交叉核验为 LOCAL_REGISTRY_FALLBACK（upstream_available=false），如实记录该血缘瑕疵；所有确认/审批均为研究者自审（research_agent 代执行，非导师本人），不构成真实导师或伦理审批。synthetic 字段与 notice 为实现的固定合成材料标记，本 integrity_notice 与 corpus_description 才是本步真实诚信披露；data_origin=RESEARCHER_INPUT 仅表示输入由研究者录入，不代表真实实验数据或真实生产索引。",
+  "corpus_description": "Dry-run 演练索引语料（非生产检索系统、非科研结论）：18 条文档的 text 全部逐字取自本课题 021-037 真实上游文本——021 五条候选主张 statement（C021-c01..c05）、024 综述主张句（C024-Q1/C024-C1/C024-C3/C024-X1）、037 方法章节 3.1/3.3/3.8 节正文（C037-3.1/C037-3.3/C037-3.8），以及经 Crossref 核验真实存在的英文文献题名（REF-P01/P02/P05/P06/P07/P08，来自 verification/021_source_verification.md 与 021_source_crossref_raw.json）。中文按单字切分、英文按词切分。抽样查询词均为语料中实际出现的字/词，expected_doc_ids 为按实现真实计算出的 top-k 文档 id。",
+  "corpus": [
+    {"id": "C021-c01", "text": "同手性配对在界面粘附中显著强于异手性或外消旋配对（对映选择性粘附）"},
+    {"id": "C021-c02", "text": "分子手性可向介观/超分子结构传递并调控细胞行为"},
+    {"id": "C021-c03", "text": "儿茶酚/多巴胺官能化与超分子交联可增强软材料的水下/组织粘附"},
+    {"id": "C021-c04", "text": "分子手性的绝对左右方向（L/D 或 left/right）本身即可跨体系普适预测粘接强度大小"},
+    {"id": "C021-c05", "text": "上下左右方向对胶黏剂宏观粘接强度存在单调影响"},
+    {"id": "C024-Q1", "text": "本问题聚焦手性比例（同手性-异手性配对）如何改变界面粘接强度，宏观测量的选择直接决定结论表达"},
+    {"id": "C024-C1", "text": "在同手性膜体系中，同手性配对的界面粘附显著强于异手性或外消旋配对，且经宏观实验与显微验证"},
+    {"id": "C024-C3", "text": "取向或对准状态能够显著调制粘附，平行构型通常给出更强粘附、垂直构型更弱"},
+    {"id": "C024-X1", "text": "同手性被报告为强粘附，而外消旋被报告为结合能与模量增加；二者方向相反但测量对象不同，构成指标错配的伪矛盾而非真对立"},
+    {"id": "C037-3.1", "text": "本研究对象为胶原基粘接材料搭接剪切试片，属自建实验的规划样本（非实测）。核心自变量为手性配对类型与相对取向角，主因变量为搭接剪切粘接强度（kPa），次因变量为界面断裂能。"},
+    {"id": "C037-3.3", "text": "变量与操作化承接 026 的 9 个变量：手性配对类型（三水平 homo/rac/hetero）、相对取向角（三档 0/45/90 度）、儿茶酚交联密度（摩尔百分比）为自变量；搭接剪切粘接强度（主）与界面断裂能为因变量"},
+    {"id": "C037-3.8", "text": "复现环境为 python 3.13.12、stdlib-only（无第三方科学计算依赖），固定随机种子 20261118，章节号 3。"},
+    {"id": "REF-P01", "text": "Chirality-Driven Adhesion: Enantioselectivity at the Surface of Fluorous Binaphthyl Amphiphile Films"},
+    {"id": "REF-P02", "text": "Solvent-Driven Competition of Chirality Transfer in Cyanostilbene-Based Dipeptide Amphiphiles and Correlating Supramolecular Helicity with Cell Proliferation"},
+    {"id": "REF-P05", "text": "Colloidal Supramolecular Cross-Linkers: A Versatile Platform for Physical Condensation of Oligopeptide Segments into All-Underwater Adhesives"},
+    {"id": "REF-P06", "text": "Strain-engineered fabrication of high-density aligned graphene-based nanoscrolls via UV-tunable adhesive tapes"},
+    {"id": "REF-P07", "text": "Single-Helical Dopamine-g-Curdlan Hydrogels Showing High Adhesiveness and Injectability"},
+    {"id": "REF-P08", "text": "Transient chirality in the gelation of adhesive spinner monolayers"}
+  ],
+  "build_params": {
+    "k1": 1.5,
+    "b": 0.75,
+    "idf_smoothing": "lucene",
+    "remove_stopwords": true,
+    "lowercase": true,
+    "seed": 20261118,
+    "top_k_default": 5
+  },
+  "sampled_queries": [
+    {"id": "q1", "query": "手 AND 粘", "expected_doc_ids": ["C021-c01", "C024-C1", "C024-Q1", "C021-c04", "C037-3.1"], "top_k": 5, "note": "中文单字 AND：同手性配对界面粘附/粘接主张真实命中（探针 top5）"},
+    {"id": "q2", "query": "粘 OR 附", "expected_doc_ids": ["C021-c01", "C024-C3", "C021-c03", "C024-C1", "C024-X1"], "top_k": 5, "note": "中文单字 OR：粘附相关主张并集（探针 top5）"},
+    {"id": "q3", "query": "手 AND NOT 左", "expected_doc_ids": ["C024-C1", "C024-Q1", "C021-c01", "C021-c02", "C024-X1"], "top_k": 5, "note": "中文 AND+NOT：含手性但排除绝对左右方向命题（探针 top5）"},
+    {"id": "q4", "query": "向 AND 强", "expected_doc_ids": ["C021-c05", "C021-c04", "C024-C3", "C024-X1", "C037-3.3"], "top_k": 5, "note": "中文单字 AND：方向与强度相关真实命中（探针 top5）"},
+    {"id": "q5", "query": "chirality AND adhesion", "expected_doc_ids": ["REF-P01"], "top_k": 5, "note": "英文文献题名 AND：chirality 与 adhesion 同现，唯一命中 REF-P01（探针 top1）"},
+    {"id": "q6", "query": "adhesion OR adhesiveness", "expected_doc_ids": ["REF-P01", "REF-P07"], "top_k": 5, "note": "英文 OR：粘附词根并集命中 REF-P01/REF-P07（探针 top2）"},
+    {"id": "q7", "query": "chirality AND NOT adhesion", "expected_doc_ids": ["REF-P08", "REF-P02"], "top_k": 5, "note": "英文 AND+NOT：含 chirality 但排除 adhesion 题名（探针 top2）"},
+    {"id": "q8", "query": "gelation AND spinner", "expected_doc_ids": ["REF-P08"], "top_k": 5, "note": "英文 AND：凝胶化与纺丝单分子层题名，唯一命中 REF-P08（探针 top1）"},
+    {"id": "q9", "query": "supramolecular AND helicity", "expected_doc_ids": ["REF-P02"], "top_k": 5, "note": "英文 AND：超分子螺旋题名，唯一命中 REF-P02（探针 top1）"},
+    {"id": "q10", "query": "nonexistenttermxyz", "expected_doc_ids": [], "top_k": 3, "note": "覆盖度探针：词项不在词表，期望零命中，不计入命中计数"}
+  ]
+}

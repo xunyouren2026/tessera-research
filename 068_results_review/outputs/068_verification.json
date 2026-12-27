@@ -1,0 +1,459 @@
+{
+  "data_origin": "SYNTHETIC_SELFTEST",
+  "difference": {
+    "duplicate_result_ids": [],
+    "missing_ids": [
+      "C03",
+      "C06",
+      "C09",
+      "C12"
+    ],
+    "orphan_tested_ids": [],
+    "tested_ids": [
+      "C01",
+      "C02",
+      "C04",
+      "C05",
+      "C07",
+      "C08",
+      "C10",
+      "C11"
+    ],
+    "universe_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12"
+    ]
+  },
+  "draft_reservation_audit": {
+    "checked": 4,
+    "gaps": [
+      "C09",
+      "C12"
+    ],
+    "items": [
+      {
+        "condition_id": "C03",
+        "fabrication_free": true,
+        "marker_ok": true,
+        "marker_tokens": [
+          "待补",
+          "未测"
+        ],
+        "reserved": true,
+        "source_line": "- [C03] 温度 / 40C ：待补测（未测）。该条件本轮未纳入，结果待补，暂不作推断。",
+        "verdict": "qualified"
+      },
+      {
+        "condition_id": "C06",
+        "fabrication_free": true,
+        "marker_ok": true,
+        "marker_tokens": [
+          "待补",
+          "未测"
+        ],
+        "reserved": true,
+        "source_line": "- [C06] 样本量 / 中 ：待补测（未测）。该条件本轮未纳入，结果待补，暂不作推断。",
+        "verdict": "qualified"
+      },
+      {
+        "condition_id": "C09",
+        "fabrication_free": true,
+        "marker_ok": false,
+        "marker_tokens": [],
+        "reserved": false,
+        "source_line": "",
+        "verdict": "absent"
+      },
+      {
+        "condition_id": "C12",
+        "fabrication_free": true,
+        "marker_ok": false,
+        "marker_tokens": [],
+        "reserved": false,
+        "source_line": "",
+        "verdict": "absent"
+      }
+    ],
+    "passed": false,
+    "qualified_count": 2
+  },
+  "final_reservation_audit": {
+    "checked": 4,
+    "gaps": [],
+    "items": [
+      {
+        "condition_id": "C03",
+        "fabrication_free": true,
+        "marker_ok": true,
+        "marker_tokens": [
+          "待补",
+          "未测"
+        ],
+        "reserved": true,
+        "source_line": "- [C03] 维度=温度 / 取值=40C / 来源=实验方案§3.2(合成) ：待补测（未测）。该条件本轮未纳入已测集合，结果待补，暂不作推断，预留位供补测后填写。",
+        "verdict": "qualified"
+      },
+      {
+        "condition_id": "C06",
+        "fabrication_free": true,
+        "marker_ok": true,
+        "marker_tokens": [
+          "待补",
+          "未测"
+        ],
+        "reserved": true,
+        "source_line": "- [C06] 维度=样本量 / 取值=中 / 来源=预注册矩阵v1(合成) ：待补测（未测）。该条件本轮未纳入已测集合，结果待补，暂不作推断，预留位供补测后填写。",
+        "verdict": "qualified"
+      },
+      {
+        "condition_id": "C09",
+        "fabrication_free": true,
+        "marker_ok": true,
+        "marker_tokens": [
+          "待补",
+          "未测"
+        ],
+        "reserved": true,
+        "source_line": "- [C09] 维度=数据切分 / 取值=时间 / 来源=实验方案§4.1(合成) ：待补测（未测）。该条件本轮未纳入已测集合，结果待补，暂不作推断，预留位供补测后填写。",
+        "verdict": "qualified"
+      },
+      {
+        "condition_id": "C12",
+        "fabrication_free": true,
+        "marker_ok": true,
+        "marker_tokens": [
+          "待补",
+          "未测"
+        ],
+        "reserved": true,
+        "source_line": "- [C12] 维度=评估轮次 / 取值=多轮 / 来源=评审清单(合成) ：待补测（未测）。该条件本轮未纳入已测集合，结果待补，暂不作推断，预留位供补测后填写。",
+        "verdict": "qualified"
+      }
+    ],
+    "passed": true,
+    "qualified_count": 4
+  },
+  "frozen_universe_sha256": "e23565465665be155aecce03a497282a632fa0d10e438ab7fcbd3a0a554a298f",
+  "result_coverage": [
+    {
+      "condition_id": "C01",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "温度",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-001",
+      "value": "25C"
+    },
+    {
+      "condition_id": "C02",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "温度",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-002",
+      "value": "30C"
+    },
+    {
+      "condition_id": "C03",
+      "coverage_ok": true,
+      "declared_tested": false,
+      "dimension": "温度",
+      "has_result_ref": false,
+      "result_record_count": 0,
+      "result_refs": "",
+      "value": "40C"
+    },
+    {
+      "condition_id": "C04",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "温度",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-003",
+      "value": "45C"
+    },
+    {
+      "condition_id": "C05",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "样本量",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-004",
+      "value": "小"
+    },
+    {
+      "condition_id": "C06",
+      "coverage_ok": true,
+      "declared_tested": false,
+      "dimension": "样本量",
+      "has_result_ref": false,
+      "result_record_count": 0,
+      "result_refs": "",
+      "value": "中"
+    },
+    {
+      "condition_id": "C07",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "样本量",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-005",
+      "value": "大"
+    },
+    {
+      "condition_id": "C08",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "数据切分",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-006",
+      "value": "随机"
+    },
+    {
+      "condition_id": "C09",
+      "coverage_ok": true,
+      "declared_tested": false,
+      "dimension": "数据切分",
+      "has_result_ref": false,
+      "result_record_count": 0,
+      "result_refs": "",
+      "value": "时间"
+    },
+    {
+      "condition_id": "C10",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "数据切分",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-007",
+      "value": "分层"
+    },
+    {
+      "condition_id": "C11",
+      "coverage_ok": true,
+      "declared_tested": true,
+      "dimension": "评估轮次",
+      "has_result_ref": true,
+      "result_record_count": 1,
+      "result_refs": "RES-008",
+      "value": "单轮"
+    },
+    {
+      "condition_id": "C12",
+      "coverage_ok": true,
+      "declared_tested": false,
+      "dimension": "评估轮次",
+      "has_result_ref": false,
+      "result_record_count": 0,
+      "result_refs": "",
+      "value": "多轮"
+    }
+  ],
+  "review_record_validation": [
+    {
+      "decision": "reviewed",
+      "index": 1,
+      "problems": [],
+      "review_id": "RV-01",
+      "target_condition_id": "C01",
+      "valid": true
+    },
+    {
+      "decision": "reserve_needed",
+      "index": 2,
+      "problems": [],
+      "review_id": "RV-02",
+      "target_condition_id": "C03",
+      "valid": true
+    },
+    {
+      "decision": "reserve_needed",
+      "index": 3,
+      "problems": [],
+      "review_id": "RV-03",
+      "target_condition_id": "C06",
+      "valid": true
+    },
+    {
+      "decision": "reserve_needed",
+      "index": 4,
+      "problems": [],
+      "review_id": "RV-04",
+      "target_condition_id": "C09",
+      "valid": true
+    },
+    {
+      "decision": "reserve_needed",
+      "index": 5,
+      "problems": [],
+      "review_id": "RV-05",
+      "target_condition_id": "C12",
+      "valid": true
+    },
+    {
+      "decision": "reviewed",
+      "index": 6,
+      "problems": [],
+      "review_id": "RV-06",
+      "target_condition_id": "C07",
+      "valid": true
+    }
+  ],
+  "state_machine": {
+    "log": [
+      {
+        "accepted": true,
+        "action": "review",
+        "condition_id": "C01",
+        "from": "pending",
+        "reason": "ok",
+        "to": "reviewed"
+      },
+      {
+        "accepted": true,
+        "action": "review",
+        "condition_id": "C03",
+        "from": "pending",
+        "reason": "ok",
+        "to": "reviewed"
+      },
+      {
+        "accepted": true,
+        "action": "review",
+        "condition_id": "C06",
+        "from": "pending",
+        "reason": "ok",
+        "to": "reviewed"
+      },
+      {
+        "accepted": true,
+        "action": "review",
+        "condition_id": "C07",
+        "from": "pending",
+        "reason": "ok",
+        "to": "reviewed"
+      },
+      {
+        "accepted": true,
+        "action": "review",
+        "condition_id": "C09",
+        "from": "pending",
+        "reason": "ok",
+        "to": "reviewed"
+      },
+      {
+        "accepted": true,
+        "action": "review",
+        "condition_id": "C12",
+        "from": "pending",
+        "reason": "ok",
+        "to": "reviewed"
+      },
+      {
+        "accepted": true,
+        "action": "reserve",
+        "condition_id": "C03",
+        "from": "reviewed",
+        "reason": "ok",
+        "to": "reserved"
+      },
+      {
+        "accepted": true,
+        "action": "reserve",
+        "condition_id": "C06",
+        "from": "reviewed",
+        "reason": "ok",
+        "to": "reserved"
+      },
+      {
+        "accepted": true,
+        "action": "reserve",
+        "condition_id": "C09",
+        "from": "reviewed",
+        "reason": "ok",
+        "to": "reserved"
+      },
+      {
+        "accepted": true,
+        "action": "reserve",
+        "condition_id": "C12",
+        "from": "reviewed",
+        "reason": "ok",
+        "to": "reserved"
+      }
+    ],
+    "rejected": [
+      {
+        "accepted": false,
+        "action": "reserve",
+        "condition_id": "C03",
+        "from": "reserved",
+        "reason": "terminal_state",
+        "to": "reserved"
+      },
+      {
+        "accepted": false,
+        "action": "reserve",
+        "condition_id": "C06",
+        "from": "reserved",
+        "reason": "terminal_state",
+        "to": "reserved"
+      },
+      {
+        "accepted": false,
+        "action": "reserve",
+        "condition_id": "C09",
+        "from": "reserved",
+        "reason": "terminal_state",
+        "to": "reserved"
+      },
+      {
+        "accepted": false,
+        "action": "reserve",
+        "condition_id": "C12",
+        "from": "reserved",
+        "reason": "terminal_state",
+        "to": "reserved"
+      }
+    ],
+    "states": {
+      "C01": "reviewed",
+      "C02": "pending",
+      "C03": "reserved",
+      "C04": "pending",
+      "C05": "pending",
+      "C06": "reserved",
+      "C07": "reviewed",
+      "C08": "pending",
+      "C09": "reserved",
+      "C10": "pending",
+      "C11": "pending",
+      "C12": "reserved"
+    },
+    "terminal_ids": [
+      "C03",
+      "C06",
+      "C09",
+      "C12"
+    ]
+  },
+  "step": 68,
+  "upstream_067_available": true
+}

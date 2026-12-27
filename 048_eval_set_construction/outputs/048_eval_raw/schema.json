@@ -1,0 +1,140 @@
+{
+  "fields": [
+    {
+      "description": "样本唯一 ID",
+      "name": "sample_id",
+      "required": true,
+      "type": "string"
+    },
+    {
+      "allowed": [
+        "typical",
+        "boundary",
+        "adversarial"
+      ],
+      "description": "三类之一，由可解释规则判定",
+      "name": "category",
+      "required": true,
+      "type": "enum"
+    },
+    {
+      "description": "来源标识",
+      "name": "source_id",
+      "required": true,
+      "type": "string"
+    },
+    {
+      "description": "来源定位（池内索引/字段）",
+      "name": "source_locator",
+      "required": true,
+      "type": "string"
+    },
+    {
+      "description": "样本文本",
+      "name": "text",
+      "required": "text_or_features",
+      "type": "string"
+    },
+    {
+      "description": "样本特征向量",
+      "name": "features",
+      "required": "text_or_features",
+      "type": "array<float>"
+    },
+    {
+      "name": "difficulty",
+      "range": [
+        0.0,
+        1.0
+      ],
+      "required": true,
+      "type": "float"
+    },
+    {
+      "name": "ood_score",
+      "range": [
+        0.0,
+        1.0
+      ],
+      "required": false,
+      "type": "float"
+    },
+    {
+      "name": "collected_at",
+      "required": true,
+      "type": "iso_datetime"
+    },
+    {
+      "allowed": [
+        "Apache-2.0",
+        "CC-BY-4.0",
+        "CC-BY-SA-4.0",
+        "CC0-1.0",
+        "MIT",
+        "proprietary-eval",
+        "unknown",
+        "unverified"
+      ],
+      "name": "license",
+      "required": true,
+      "type": "string"
+    },
+    {
+      "allowed": [
+        "dev",
+        "eval",
+        "train"
+      ],
+      "name": "split",
+      "required": true,
+      "type": "enum"
+    },
+    {
+      "name": "category_rule",
+      "required": true,
+      "type": "string"
+    },
+    {
+      "name": "category_reason",
+      "required": true,
+      "type": "string"
+    },
+    {
+      "name": "category_signals",
+      "required": true,
+      "type": "array<string>"
+    },
+    {
+      "name": "norm_fingerprint",
+      "required": true,
+      "type": "sha256"
+    },
+    {
+      "name": "token_fingerprint",
+      "required": true,
+      "type": "sha256"
+    },
+    {
+      "name": "sample_sha256",
+      "required": true,
+      "type": "sha256"
+    }
+  ],
+  "note": "评估集未标注：不含参考输出或标签列；类别为构建期可解释标注",
+  "required_fields": [
+    "sample_id",
+    "category",
+    "source_id",
+    "text",
+    "difficulty",
+    "collected_at",
+    "license"
+  ],
+  "schema_version": "1.0",
+  "step": 48,
+  "text_or_feature": [
+    "text",
+    "features"
+  ],
+  "unlabeled": true
+}

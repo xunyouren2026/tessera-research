@@ -1,0 +1,2002 @@
+{
+  "blocked_by": [],
+  "decision_note": "本结论仅依据账本/验收文件/产物存在性与代码声明的上游步号得出，不调用模型、不联网、不替用户做科研判断；产物存在不代表科研结论正确。",
+  "delivery_contract": {
+    "done": "已据账本/验收/产物/上游依赖定位到下一步 001，依据 [HUMAN_GATE_PENDING]，全程纯读、零模型、零联网",
+    "next_material": "按 inputs/001_*.json 契约录入真实材料；该文件字段见对应 SKILL.md 的「输入」节",
+    "not_done_and_blocked": "无缺料；该步为人工闸门，程序不代签；未联网检索、未调用模型，自检产物非科研证据"
+  },
+  "domain": "",
+  "fact": {
+    "artifact_exists": true,
+    "artifact_mtime": 1798345859.819,
+    "artifact_rel": "001_directions.md",
+    "ledger_status": "待验证",
+    "phase": 1,
+    "requires_human": true,
+    "result_blocked": false,
+    "result_mode": "real",
+    "result_passed": true,
+    "slug": "topic_scoping",
+    "step": "001",
+    "upstream_newer": [],
+    "upstream_steps": [],
+    "verification_failed": [],
+    "verification_ok": true
+  },
+  "goal": "",
+  "goal_label": "",
+  "has_materials": true,
+  "inputs_available": true,
+  "missing_inputs": [],
+  "next_candidates": [
+    2,
+    3,
+    4
+  ],
+  "per_step": [
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345859.819,
+      "artifact_rel": "001_directions.md",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "topic_scoping",
+      "step": "001",
+      "upstream_newer": [],
+      "upstream_steps": [],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345860.351,
+      "artifact_rel": "002_search_log.md",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "preliminary_search",
+      "step": "002",
+      "upstream_newer": [],
+      "upstream_steps": [],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345861.103,
+      "artifact_rel": "003_abstract_screening.csv",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "abstract_screening",
+      "step": "003",
+      "upstream_newer": [],
+      "upstream_steps": [
+        2
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345609.978,
+      "artifact_rel": "004_read_matrix.csv",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "deep_read_matrix",
+      "step": "004",
+      "upstream_newer": [],
+      "upstream_steps": [
+        3
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345610.077,
+      "artifact_rel": "005_gap_list.json",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "gap_identification",
+      "step": "005",
+      "upstream_newer": [],
+      "upstream_steps": [
+        4
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345610.177,
+      "artifact_rel": "006_research_question.md",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "research_question",
+      "step": "006",
+      "upstream_newer": [],
+      "upstream_steps": [
+        5
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345610.243,
+      "artifact_rel": "007_hypotheses.json",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "subquestions_hypotheses",
+      "step": "007",
+      "upstream_newer": [],
+      "upstream_steps": [
+        6
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345610.365,
+      "artifact_rel": "008_feasibility.md",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "feasibility_assessment",
+      "step": "008",
+      "upstream_newer": [],
+      "upstream_steps": [
+        6,
+        7
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345862.373,
+      "artifact_rel": "009_proposal_v1.pdf",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "proposal_draft_v1",
+      "step": "009",
+      "upstream_newer": [
+        5,
+        8
+      ],
+      "upstream_steps": [
+        5,
+        8
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345867.056,
+      "artifact_rel": "010_review_notes.md",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "supervisor_review",
+      "step": "010",
+      "upstream_newer": [],
+      "upstream_steps": [
+        9
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345872.064,
+      "artifact_rel": "011_proposal_v2.pdf",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "proposal_revision",
+      "step": "011",
+      "upstream_newer": [],
+      "upstream_steps": [
+        9,
+        10
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345872.947,
+      "artifact_rel": "012_defense_qa.md",
+      "ledger_status": "待验证",
+      "phase": 1,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "proposal_defense",
+      "step": "012",
+      "upstream_newer": [],
+      "upstream_steps": [
+        11
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345873.432,
+      "artifact_rel": "013_protocol.md",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "search_strategy",
+      "step": "013",
+      "upstream_newer": [
+        6
+      ],
+      "upstream_steps": [
+        6
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345611.013,
+      "artifact_rel": "014_raw_exports",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "search_execution",
+      "step": "014",
+      "upstream_newer": [],
+      "upstream_steps": [
+        13
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346060.193,
+      "artifact_rel": "015_prisma_counts.json",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "deduplication",
+      "step": "015",
+      "upstream_newer": [
+        14
+      ],
+      "upstream_steps": [
+        14
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346070.968,
+      "artifact_rel": "016_screening_ta.csv",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "title_abstract_screening",
+      "step": "016",
+      "upstream_newer": [],
+      "upstream_steps": [
+        15
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346401.961,
+      "artifact_rel": "017_fulltexts",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "fulltext_retrieval",
+      "step": "017",
+      "upstream_newer": [],
+      "upstream_steps": [
+        16
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346071.966,
+      "artifact_rel": "018_screening_ft.csv",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "fulltext_screening",
+      "step": "018",
+      "upstream_newer": [
+        17
+      ],
+      "upstream_steps": [
+        16,
+        17
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346072.528,
+      "artifact_rel": "019_extractions.json",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "structured_extraction",
+      "step": "019",
+      "upstream_newer": [],
+      "upstream_steps": [
+        18
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346078.592,
+      "artifact_rel": "020_clusters.md",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "literature_clustering",
+      "step": "020",
+      "upstream_newer": [],
+      "upstream_steps": [
+        19
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346146.455,
+      "artifact_rel": "021_consensus.md",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "consensus_identification",
+      "step": "021",
+      "upstream_newer": [],
+      "upstream_steps": [
+        20
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346147.193,
+      "artifact_rel": "022_contradictions.json",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "contradiction_identification",
+      "step": "022",
+      "upstream_newer": [],
+      "upstream_steps": [
+        19
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346147.491,
+      "artifact_rel": "023_assumptions.md",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "implicit_assumptions",
+      "step": "023",
+      "upstream_newer": [],
+      "upstream_steps": [
+        21,
+        22
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346147.847,
+      "artifact_rel": "024_review_draft.md",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "review_synthesis",
+      "step": "024",
+      "upstream_newer": [],
+      "upstream_steps": [
+        19,
+        23
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346149.087,
+      "artifact_rel": "025_review_notes.md",
+      "ledger_status": "待验证",
+      "phase": 2,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "supervisor_review_review",
+      "step": "025",
+      "upstream_newer": [],
+      "upstream_steps": [
+        24
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346155.132,
+      "artifact_rel": "026_variables.json",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "operationalization",
+      "step": "026",
+      "upstream_newer": [
+        7
+      ],
+      "upstream_steps": [
+        7
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346159.348,
+      "artifact_rel": "027_metrics.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "metric_definition",
+      "step": "027",
+      "upstream_newer": [],
+      "upstream_steps": [
+        26
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346159.632,
+      "artifact_rel": "028_conditions.json",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "condition_design",
+      "step": "028",
+      "upstream_newer": [],
+      "upstream_steps": [
+        27
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346160.033,
+      "artifact_rel": "029_data_plan.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "data_source_design",
+      "step": "029",
+      "upstream_newer": [],
+      "upstream_steps": [
+        28
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346240.623,
+      "artifact_rel": "030_power.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "power_analysis",
+      "step": "030",
+      "upstream_newer": [],
+      "upstream_steps": [
+        27
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346240.955,
+      "artifact_rel": "031_annotation_v1.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "annotation_protocol_v1",
+      "step": "031",
+      "upstream_newer": [],
+      "upstream_steps": [
+        28,
+        29
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346241.611,
+      "artifact_rel": "032_kappa.json",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "interannotator_pilot",
+      "step": "032",
+      "upstream_newer": [],
+      "upstream_steps": [
+        31
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346245.229,
+      "artifact_rel": "033_annotation_v2.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "annotation_protocol_v2",
+      "step": "033",
+      "upstream_newer": [],
+      "upstream_steps": [
+        32
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346249.453,
+      "artifact_rel": "034_pilot_logs",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "pilot_experiment",
+      "step": "034",
+      "upstream_newer": [],
+      "upstream_steps": [
+        29,
+        33
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345323.464,
+      "artifact_rel": "035_failures.jsonl",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "failure_point_log",
+      "step": "035",
+      "upstream_newer": [
+        34
+      ],
+      "upstream_steps": [
+        34
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346260.898,
+      "artifact_rel": "036_design_v2.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "design_revision",
+      "step": "036",
+      "upstream_newer": [],
+      "upstream_steps": [
+        35
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346261.188,
+      "artifact_rel": "037_method_chapter.md",
+      "ledger_status": "待验证",
+      "phase": 3,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "method_chapter_draft",
+      "step": "037",
+      "upstream_newer": [],
+      "upstream_steps": [
+        26,
+        36
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346261.686,
+      "artifact_rel": "038_approval.md",
+      "ledger_status": "未开始",
+      "phase": 3,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": false,
+      "slug": "design_approval",
+      "step": "038",
+      "upstream_newer": [],
+      "upstream_steps": [
+        37
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346262.068,
+      "artifact_rel": "039_raw_data",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "raw_data_collection",
+      "step": "039",
+      "upstream_newer": [],
+      "upstream_steps": [
+        29
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346262.4,
+      "artifact_rel": "040_structured",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": false,
+      "slug": "structuring_script",
+      "step": "040",
+      "upstream_newer": [],
+      "upstream_steps": [
+        39
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346263.067,
+      "artifact_rel": "041_spotcheck.md",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "manual_spotcheck",
+      "step": "041",
+      "upstream_newer": [],
+      "upstream_steps": [
+        40
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346265.278,
+      "artifact_rel": "042_structured_v2",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "rule_correction",
+      "step": "042",
+      "upstream_newer": [],
+      "upstream_steps": [
+        41
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346268.76,
+      "artifact_rel": "043_index",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "index_building",
+      "step": "043",
+      "upstream_newer": [],
+      "upstream_steps": [
+        42
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346270.729,
+      "artifact_rel": "044_baseline",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "baseline_implementation",
+      "step": "044",
+      "upstream_newer": [],
+      "upstream_steps": [
+        28
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346271.626,
+      "artifact_rel": "045_validator",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "core_validator",
+      "step": "045",
+      "upstream_newer": [],
+      "upstream_steps": [
+        27
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346273.882,
+      "artifact_rel": "046_improved",
+      "ledger_status": "待验证",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "real",
+      "result_passed": true,
+      "slug": "improved_implementation",
+      "step": "046",
+      "upstream_newer": [],
+      "upstream_steps": [
+        36,
+        44
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345642.905,
+      "artifact_rel": "047_tests",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "unit_tests",
+      "step": "047",
+      "upstream_newer": [],
+      "upstream_steps": [
+        44,
+        45,
+        46
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345643.674,
+      "artifact_rel": "048_eval_raw",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "eval_set_construction",
+      "step": "048",
+      "upstream_newer": [],
+      "upstream_steps": [
+        27
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345643.867,
+      "artifact_rel": "049_annotations_v1.json",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "eval_set_annotation",
+      "step": "049",
+      "upstream_newer": [],
+      "upstream_steps": [
+        48
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345644.112,
+      "artifact_rel": "050_agreement.json",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "second_annotator",
+      "step": "050",
+      "upstream_newer": [],
+      "upstream_steps": [
+        49
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345644.602,
+      "artifact_rel": "051_gold.json",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "gold_standard",
+      "step": "051",
+      "upstream_newer": [],
+      "upstream_steps": [
+        49,
+        50
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345644.835,
+      "artifact_rel": "052_run_outputs",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "pilot_run_outputs",
+      "step": "052",
+      "upstream_newer": [],
+      "upstream_steps": [
+        44,
+        46,
+        51
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798346381.475,
+      "artifact_rel": "053_env_snapshot.json",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "environment_snapshot",
+      "step": "053",
+      "upstream_newer": [],
+      "upstream_steps": [
+        52
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.074,
+      "artifact_rel": "054_tag.txt",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "version_tag",
+      "step": "054",
+      "upstream_newer": [],
+      "upstream_steps": [
+        39,
+        53
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.195,
+      "artifact_rel": "055_impl_chapter.md",
+      "ledger_status": "未开始",
+      "phase": 4,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "implementation_chapter",
+      "step": "055",
+      "upstream_newer": [],
+      "upstream_steps": [
+        39,
+        54
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.299,
+      "artifact_rel": "056_protocol.md",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "experiment_protocol",
+      "step": "056",
+      "upstream_newer": [],
+      "upstream_steps": [
+        55
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.364,
+      "artifact_rel": "057_baseline_results.json",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "baseline_full_run",
+      "step": "057",
+      "upstream_newer": [],
+      "upstream_steps": [
+        51,
+        56
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.443,
+      "artifact_rel": "058_improved_results.json",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "improved_full_run",
+      "step": "058",
+      "upstream_newer": [],
+      "upstream_steps": [
+        51,
+        56,
+        57
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.547,
+      "artifact_rel": "059_discrepancy_review.md",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "discrepancy_review",
+      "step": "059",
+      "upstream_newer": [],
+      "upstream_steps": [
+        57,
+        58
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.62,
+      "artifact_rel": "060_ablation.json",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "ablation_study",
+      "step": "060",
+      "upstream_newer": [],
+      "upstream_steps": [
+        46
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.775,
+      "artifact_rel": "061_sensitivity.json",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "sensitivity_study",
+      "step": "061",
+      "upstream_newer": [],
+      "upstream_steps": [
+        58
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1794748498.994,
+      "artifact_rel": "062_failure_cases.jsonl",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "failure_case_library",
+      "step": "062",
+      "upstream_newer": [],
+      "upstream_steps": [
+        57,
+        61
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345645.953,
+      "artifact_rel": "063_failure_distribution.csv",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "failure_classification",
+      "step": "063",
+      "upstream_newer": [],
+      "upstream_steps": [
+        62
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.043,
+      "artifact_rel": "064_integrity_report.json",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "record_integrity_check",
+      "step": "064",
+      "upstream_newer": [],
+      "upstream_steps": [
+        57,
+        58
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.252,
+      "artifact_rel": "065_backup_manifest.json",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "data_backup",
+      "step": "065",
+      "upstream_newer": [],
+      "upstream_steps": [
+        39,
+        64
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.364,
+      "artifact_rel": "066_tag.txt",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "results_version_tag",
+      "step": "066",
+      "upstream_newer": [],
+      "upstream_steps": [
+        57,
+        65
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.443,
+      "artifact_rel": "067_results_chapter.md",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "results_chapter",
+      "step": "067",
+      "upstream_newer": [],
+      "upstream_steps": [
+        57,
+        66
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.538,
+      "artifact_rel": "068_results_review.md",
+      "ledger_status": "未开始",
+      "phase": 5,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "results_review",
+      "step": "068",
+      "upstream_newer": [],
+      "upstream_steps": [
+        67
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.66,
+      "artifact_rel": "069_descriptive.csv",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "descriptive_stats",
+      "step": "069",
+      "upstream_newer": [],
+      "upstream_steps": [
+        57,
+        58
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.819,
+      "artifact_rel": "070_tests.json",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "hypothesis_testing",
+      "step": "070",
+      "upstream_newer": [],
+      "upstream_steps": [
+        69
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.905,
+      "artifact_rel": "071_assumptions.json",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "assumption_checks",
+      "step": "071",
+      "upstream_newer": [],
+      "upstream_steps": [
+        70
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345646.999,
+      "artifact_rel": "072_robustness.json",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "sensitivity_analysis",
+      "step": "072",
+      "upstream_newer": [],
+      "upstream_steps": [
+        70
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345647.097,
+      "artifact_rel": "073_failure_figs",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "failure_distribution",
+      "step": "073",
+      "upstream_newer": [],
+      "upstream_steps": [
+        62,
+        63
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345647.185,
+      "artifact_rel": "074_negative.md",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "negative_result_interpretation",
+      "step": "074",
+      "upstream_newer": [],
+      "upstream_steps": [
+        30,
+        70
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345647.259,
+      "artifact_rel": "075_baseline_table.md",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "baseline_comparison",
+      "step": "075",
+      "upstream_newer": [],
+      "upstream_steps": [
+        22,
+        70
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345647.383,
+      "artifact_rel": "076_discussion.md",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "discussion_chapter",
+      "step": "076",
+      "upstream_newer": [],
+      "upstream_steps": [
+        69,
+        75
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345647.62,
+      "artifact_rel": "077_limitations.md",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "limitations_section",
+      "step": "077",
+      "upstream_newer": [],
+      "upstream_steps": [
+        72,
+        74,
+        75
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345647.837,
+      "artifact_rel": "078_redteam.md",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "red_team_review",
+      "step": "078",
+      "upstream_newer": [],
+      "upstream_steps": [
+        76,
+        77
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345648.074,
+      "artifact_rel": "079_downgrade_log.json",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "claim_downgrade",
+      "step": "079",
+      "upstream_newer": [],
+      "upstream_steps": [
+        78
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345648.251,
+      "artifact_rel": "080_approval.md",
+      "ledger_status": "未开始",
+      "phase": 6,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "discussion_approval",
+      "step": "080",
+      "upstream_newer": [],
+      "upstream_steps": [
+        79
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345648.433,
+      "artifact_rel": "081_venue.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "target_venue_selection",
+      "step": "081",
+      "upstream_newer": [],
+      "upstream_steps": [
+        80
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345648.633,
+      "artifact_rel": "082_draft_v1.pdf",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "full_draft_v1",
+      "step": "082",
+      "upstream_newer": [],
+      "upstream_steps": [
+        67,
+        76,
+        77,
+        81
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345648.871,
+      "artifact_rel": "083_abstract_intro.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "abstract_intro",
+      "step": "083",
+      "upstream_newer": [],
+      "upstream_steps": [
+        82
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345649.117,
+      "artifact_rel": "084_citation_check.json",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "citation_verification",
+      "step": "084",
+      "upstream_newer": [],
+      "upstream_steps": [
+        82
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345649.427,
+      "artifact_rel": "085_consistency.json",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": false,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "internal_consistency",
+      "step": "085",
+      "upstream_newer": [],
+      "upstream_steps": [
+        82
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345649.913,
+      "artifact_rel": "086_sim_review.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "simulated_review",
+      "step": "086",
+      "upstream_newer": [],
+      "upstream_steps": [
+        82,
+        85
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345650.108,
+      "artifact_rel": "087_revision_log.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "revision_by_review",
+      "step": "087",
+      "upstream_newer": [],
+      "upstream_steps": [
+        86
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345650.333,
+      "artifact_rel": "088_final_review.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "final_supervisor_review",
+      "step": "088",
+      "upstream_newer": [],
+      "upstream_steps": [
+        87
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345650.524,
+      "artifact_rel": "089_formatted",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "formatting",
+      "step": "089",
+      "upstream_newer": [],
+      "upstream_steps": [
+        88
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345650.653,
+      "artifact_rel": "090_submission_receipt.pdf",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "submission",
+      "step": "090",
+      "upstream_newer": [],
+      "upstream_steps": [
+        89
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345650.941,
+      "artifact_rel": "091_qa_bank.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "defense_prep_v1",
+      "step": "091",
+      "upstream_newer": [],
+      "upstream_steps": [
+        82
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345651.478,
+      "artifact_rel": "092_review_classification.md",
+      "ledger_status": "未开始",
+      "phase": 7,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "review_classification",
+      "step": "092",
+      "upstream_newer": [],
+      "upstream_steps": [],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345652.779,
+      "artifact_rel": "093_response_v1.md",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "response_letter_v1",
+      "step": "093",
+      "upstream_newer": [],
+      "upstream_steps": [
+        92
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345654.758,
+      "artifact_rel": "094_supplementary",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "supplementary_experiments",
+      "step": "094",
+      "upstream_newer": [],
+      "upstream_steps": [
+        93
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345656.782,
+      "artifact_rel": "095_response_final.md",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "response_letter_final",
+      "step": "095",
+      "upstream_newer": [],
+      "upstream_steps": [
+        93,
+        94
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345657.472,
+      "artifact_rel": "096_resubmission.pdf",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "resubmission",
+      "step": "096",
+      "upstream_newer": [],
+      "upstream_steps": [
+        95
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345657.701,
+      "artifact_rel": "097_thesis_draft.pdf",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "thesis_integration",
+      "step": "097",
+      "upstream_newer": [],
+      "upstream_steps": [
+        94
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345657.854,
+      "artifact_rel": "098_slides.pdf",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "defense_slides",
+      "step": "098",
+      "upstream_newer": [],
+      "upstream_steps": [
+        97
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345658.026,
+      "artifact_rel": "099_mock_defense.md",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "mock_defense",
+      "step": "099",
+      "upstream_newer": [],
+      "upstream_steps": [
+        91,
+        98
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    },
+    {
+      "artifact_exists": true,
+      "artifact_mtime": 1798345658.286,
+      "artifact_rel": "100_final_thesis.pdf",
+      "ledger_status": "未开始",
+      "phase": 8,
+      "requires_human": true,
+      "result_blocked": false,
+      "result_mode": "selftest",
+      "result_passed": true,
+      "slug": "final_defense",
+      "step": "100",
+      "upstream_newer": [],
+      "upstream_steps": [
+        97,
+        99
+      ],
+      "verification_failed": [],
+      "verification_ok": true
+    }
+  ],
+  "reason": "步骤 001 已到「待验证」且为人工闸门，程序不代签，需人工确认后再推进",
+  "reason_code": "HUMAN_GATE_PENDING",
+  "recommended_slug": "topic_scoping",
+  "recommended_step": 1,
+  "requires_human": true,
+  "rollback_candidates": [
+    9,
+    13,
+    15,
+    18,
+    26,
+    35
+  ],
+  "schema": "research-workflow-100/next-step/v1",
+  "upstream_ready": true
+}

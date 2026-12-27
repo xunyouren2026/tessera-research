@@ -1,0 +1,602 @@
+{
+  "attribution_findings": [],
+  "conservation": {
+    "ok": true,
+    "per_dimension": {
+      "category": {
+        "bin_sum": 24,
+        "ids_match_library": true,
+        "sum_matches_total": true
+      },
+      "cause": {
+        "bin_sum": 24,
+        "ids_match_library": true,
+        "sum_matches_total": true
+      },
+      "detected_by": {
+        "bin_sum": 24,
+        "ids_match_library": true,
+        "sum_matches_total": true
+      },
+      "severity": {
+        "bin_sum": 24,
+        "ids_match_library": true,
+        "sum_matches_total": true
+      },
+      "stage": {
+        "bin_sum": 24,
+        "ids_match_library": true,
+        "sum_matches_total": true
+      }
+    },
+    "source_case_ids": [
+      "FC-0001",
+      "FC-0002",
+      "FC-0003",
+      "FC-0004",
+      "FC-0005",
+      "FC-0006",
+      "FC-0007",
+      "FC-0008",
+      "FC-0009",
+      "FC-0010",
+      "FC-0011",
+      "FC-0012",
+      "FC-0013",
+      "FC-0014",
+      "FC-0015",
+      "FC-0016",
+      "FC-0017",
+      "FC-0018",
+      "FC-0019",
+      "FC-0020",
+      "FC-0021",
+      "FC-0022",
+      "FC-0023",
+      "FC-0024"
+    ],
+    "total_cases": 24
+  },
+  "data_notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "dimensions": [
+    {
+      "bins": [
+        {
+          "case_ids": [
+            "FC-0001",
+            "FC-0002",
+            "FC-0003",
+            "FC-0004",
+            "FC-0005",
+            "FC-0006",
+            "FC-0007",
+            "FC-0008"
+          ],
+          "count": 8,
+          "label": "reasoning",
+          "proportion": 0.333333,
+          "rank": 1
+        },
+        {
+          "case_ids": [
+            "FC-0009",
+            "FC-0010",
+            "FC-0011",
+            "FC-0012",
+            "FC-0013",
+            "FC-0014"
+          ],
+          "count": 6,
+          "label": "tool_call",
+          "proportion": 0.25,
+          "rank": 2
+        },
+        {
+          "case_ids": [
+            "FC-0015",
+            "FC-0016",
+            "FC-0017",
+            "FC-0018"
+          ],
+          "count": 4,
+          "label": "timeout",
+          "proportion": 0.166667,
+          "rank": 3
+        },
+        {
+          "case_ids": [
+            "FC-0019",
+            "FC-0020",
+            "FC-0021"
+          ],
+          "count": 3,
+          "label": "data_format",
+          "proportion": 0.125,
+          "rank": 4
+        },
+        {
+          "case_ids": [
+            "FC-0022",
+            "FC-0023"
+          ],
+          "count": 2,
+          "label": "knowledge",
+          "proportion": 0.083333,
+          "rank": 5
+        },
+        {
+          "case_ids": [
+            "FC-0024"
+          ],
+          "count": 1,
+          "label": "environment",
+          "proportion": 0.041667,
+          "rank": 6
+        }
+      ],
+      "dimension": "category",
+      "gini": 0.333333,
+      "hhi": 0.225694,
+      "normalized_entropy": 0.899021,
+      "shannon_entropy": 2.323935,
+      "top1_share": 0.333333,
+      "total": 24
+    },
+    {
+      "bins": [
+        {
+          "case_ids": [
+            "FC-0002",
+            "FC-0005",
+            "FC-0008",
+            "FC-0011",
+            "FC-0013",
+            "FC-0016",
+            "FC-0019",
+            "FC-0020",
+            "FC-0023"
+          ],
+          "count": 9,
+          "label": "medium",
+          "proportion": 0.375,
+          "rank": 1
+        },
+        {
+          "case_ids": [
+            "FC-0001",
+            "FC-0004",
+            "FC-0007",
+            "FC-0009",
+            "FC-0010",
+            "FC-0015",
+            "FC-0017",
+            "FC-0022"
+          ],
+          "count": 8,
+          "label": "high",
+          "proportion": 0.333333,
+          "rank": 2
+        },
+        {
+          "case_ids": [
+            "FC-0006",
+            "FC-0014",
+            "FC-0018",
+            "FC-0021"
+          ],
+          "count": 4,
+          "label": "low",
+          "proportion": 0.166667,
+          "rank": 3
+        },
+        {
+          "case_ids": [
+            "FC-0003",
+            "FC-0012",
+            "FC-0024"
+          ],
+          "count": 3,
+          "label": "critical",
+          "proportion": 0.125,
+          "rank": 4
+        }
+      ],
+      "dimension": "severity",
+      "gini": 0.229167,
+      "hhi": 0.295139,
+      "normalized_entropy": 0.932393,
+      "shannon_entropy": 1.864787,
+      "top1_share": 0.375,
+      "total": 24
+    },
+    {
+      "bins": [
+        {
+          "case_ids": [
+            "FC-0001",
+            "FC-0002",
+            "FC-0004",
+            "FC-0007",
+            "FC-0010",
+            "FC-0012",
+            "FC-0016",
+            "FC-0022"
+          ],
+          "count": 8,
+          "label": "inference",
+          "proportion": 0.333333,
+          "rank": 1
+        },
+        {
+          "case_ids": [
+            "FC-0005",
+            "FC-0011",
+            "FC-0015",
+            "FC-0017",
+            "FC-0019",
+            "FC-0023"
+          ],
+          "count": 6,
+          "label": "retrieval",
+          "proportion": 0.25,
+          "rank": 2
+        },
+        {
+          "case_ids": [
+            "FC-0003",
+            "FC-0008",
+            "FC-0013",
+            "FC-0018",
+            "FC-0021"
+          ],
+          "count": 5,
+          "label": "evaluation",
+          "proportion": 0.208333,
+          "rank": 3
+        },
+        {
+          "case_ids": [
+            "FC-0009",
+            "FC-0014",
+            "FC-0020",
+            "FC-0024"
+          ],
+          "count": 4,
+          "label": "setup",
+          "proportion": 0.166667,
+          "rank": 4
+        },
+        {
+          "case_ids": [
+            "FC-0006"
+          ],
+          "count": 1,
+          "label": "reporting",
+          "proportion": 0.041667,
+          "rank": 5
+        }
+      ],
+      "dimension": "stage",
+      "gini": 0.266667,
+      "hhi": 0.246528,
+      "normalized_entropy": 0.913746,
+      "shannon_entropy": 2.121654,
+      "top1_share": 0.333333,
+      "total": 24
+    },
+    {
+      "bins": [
+        {
+          "case_ids": [
+            "FC-0009",
+            "FC-0010",
+            "FC-0012",
+            "FC-0014",
+            "FC-0015",
+            "FC-0016",
+            "FC-0017",
+            "FC-0024"
+          ],
+          "count": 8,
+          "label": "external_service",
+          "proportion": 0.333333,
+          "rank": 1
+        },
+        {
+          "case_ids": [
+            "FC-0001",
+            "FC-0002",
+            "FC-0004",
+            "FC-0007",
+            "FC-0013",
+            "FC-0022"
+          ],
+          "count": 6,
+          "label": "model_limit",
+          "proportion": 0.25,
+          "rank": 2
+        },
+        {
+          "case_ids": [
+            "FC-0019",
+            "FC-0020",
+            "FC-0021",
+            "FC-0023"
+          ],
+          "count": 4,
+          "label": "data_issue",
+          "proportion": 0.166667,
+          "rank": 3
+        },
+        {
+          "case_ids": [
+            "FC-0003",
+            "FC-0005",
+            "FC-0008",
+            "FC-0011"
+          ],
+          "count": 4,
+          "label": "prompt_issue",
+          "proportion": 0.166667,
+          "rank": 4
+        },
+        {
+          "case_ids": [
+            "FC-0006",
+            "FC-0018"
+          ],
+          "count": 2,
+          "label": "unknown",
+          "proportion": 0.083333,
+          "rank": 5
+        }
+      ],
+      "dimension": "cause",
+      "gini": 0.233333,
+      "hhi": 0.236111,
+      "normalized_entropy": 0.942631,
+      "shannon_entropy": 2.188722,
+      "top1_share": 0.333333,
+      "total": 24
+    },
+    {
+      "bins": [
+        {
+          "case_ids": [
+            "FC-0001",
+            "FC-0003",
+            "FC-0007",
+            "FC-0009",
+            "FC-0011",
+            "FC-0012",
+            "FC-0017",
+            "FC-0023",
+            "FC-0024"
+          ],
+          "count": 9,
+          "label": "assertion",
+          "proportion": 0.375,
+          "rank": 1
+        },
+        {
+          "case_ids": [
+            "FC-0002",
+            "FC-0005",
+            "FC-0006",
+            "FC-0013",
+            "FC-0018",
+            "FC-0022"
+          ],
+          "count": 6,
+          "label": "manual_review",
+          "proportion": 0.25,
+          "rank": 2
+        },
+        {
+          "case_ids": [
+            "FC-0004",
+            "FC-0008",
+            "FC-0010",
+            "FC-0015",
+            "FC-0016"
+          ],
+          "count": 5,
+          "label": "metric_threshold",
+          "proportion": 0.208333,
+          "rank": 3
+        },
+        {
+          "case_ids": [
+            "FC-0014",
+            "FC-0019",
+            "FC-0020",
+            "FC-0021"
+          ],
+          "count": 4,
+          "label": "schema_validator",
+          "proportion": 0.166667,
+          "rank": 4
+        }
+      ],
+      "dimension": "detected_by",
+      "gini": 0.166667,
+      "hhi": 0.274306,
+      "normalized_entropy": 0.966466,
+      "shannon_entropy": 1.932932,
+      "top1_share": 0.375,
+      "total": 24
+    }
+  ],
+  "figure_trace": [
+    {
+      "bar_count": 6,
+      "dimension": "category",
+      "expected_bins": 6,
+      "ok": true,
+      "per_bin_match": true,
+      "svg_file": "073_failure_figs/fig_by_category.svg"
+    },
+    {
+      "bar_count": 4,
+      "dimension": "severity",
+      "expected_bins": 4,
+      "ok": true,
+      "per_bin_match": true,
+      "svg_file": "073_failure_figs/fig_by_severity.svg"
+    },
+    {
+      "bar_count": 5,
+      "dimension": "stage",
+      "expected_bins": 5,
+      "ok": true,
+      "per_bin_match": true,
+      "svg_file": "073_failure_figs/fig_by_stage.svg"
+    }
+  ],
+  "interpretation": [
+    {
+      "dimension": "category",
+      "line_id": "INT-category-HEAD",
+      "rank_value": 0,
+      "referenced_counts": [
+        24
+      ],
+      "text": "维度 category 共覆盖 24 条失败案例，分为 6 个取值。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-01",
+      "rank_value": 1,
+      "referenced_counts": [
+        8,
+        24
+      ],
+      "text": "维度 category 的取值 reasoning 出现 8 次，占比 33.333300%，按计数排名第 1。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-02",
+      "rank_value": 2,
+      "referenced_counts": [
+        6,
+        24
+      ],
+      "text": "维度 category 的取值 tool_call 出现 6 次，占比 25.000000%，按计数排名第 2。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-03",
+      "rank_value": 3,
+      "referenced_counts": [
+        4,
+        24
+      ],
+      "text": "维度 category 的取值 timeout 出现 4 次，占比 16.666700%，按计数排名第 3。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-04",
+      "rank_value": 4,
+      "referenced_counts": [
+        3,
+        24
+      ],
+      "text": "维度 category 的取值 data_format 出现 3 次，占比 12.500000%，按计数排名第 4。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-05",
+      "rank_value": 5,
+      "referenced_counts": [
+        2,
+        24
+      ],
+      "text": "维度 category 的取值 knowledge 出现 2 次，占比 8.333300%，按计数排名第 5。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-06",
+      "rank_value": 6,
+      "referenced_counts": [
+        1,
+        24
+      ],
+      "text": "维度 category 的取值 environment 出现 1 次，占比 4.166700%，按计数排名第 6。"
+    },
+    {
+      "dimension": "category",
+      "line_id": "INT-category-DISP",
+      "rank_value": 0,
+      "referenced_counts": [
+        24
+      ],
+      "text": "维度 category 的归一化熵为 0.899021，HHI 为 0.225694，Gini 为 0.333333，首位占比为 0.333333。"
+    },
+    {
+      "dimension": "severity",
+      "line_id": "INT-severity-HEAD",
+      "rank_value": 0,
+      "referenced_counts": [
+        24
+      ],
+      "text": "维度 severity 共覆盖 24 条失败案例，分为 4 个取值。"
+    },
+    {
+      "dimension": "severity",
+      "line_id": "INT-severity-01",
+      "rank_value": 1,
+      "referenced_counts": [
+        9,
+        24
+      ],
+      "text": "维度 severity 的取值 medium 出现 9 次，占比 37.500000%，按计数排名第 1。"
+    },
+    {
+      "dimension": "severity",
+      "line_id": "INT-severity-02",
+      "rank_value": 2,
+      "referenced_counts": [
+        8,
+        24
+      ],
+      "text": "维度 severity 的取值 high 出现 8 次，占比 33.333300%，按计数排名第 2。"
+    },
+    {
+      "dimension": "severity",
+      "line_id": "INT-severity-03",
+      "rank_value": 3,
+      "referenced_counts": [
+        4,
+        24
+      ],
+      "text": "维度 severity 的取值 low 出现 4 次，占比 16.666700%，按计数排名第 3。"
+    }
+  ],
+  "interpretation_within_data": true,
+  "methodology": {
+    "entropy": "H=-sum(p_i*log2(p_i))",
+    "gini": "sorted-count weighted Gini",
+    "hhi": "sum(p_i^2)",
+    "normalized_entropy": "H/log2(k)",
+    "traceability": "每根柱 data-count/data-label/data-case-ids 可反解并与案例库逐箱比对"
+  },
+  "slug": "failure_distribution",
+  "step": 73,
+  "synthetic": true,
+  "upstream_refs": [
+    {
+      "artifact": "062_failure_cases.jsonl",
+      "available": true,
+      "note": "upstream_present_cross_referenced;rows=8",
+      "sha256": "e39f7f8bd9264c5b44c02df609a16f2bac5bbd228aca942a98982d82e1316916",
+      "step": 62
+    },
+    {
+      "artifact": "063_failure_distribution.csv",
+      "available": true,
+      "note": "upstream_present_cross_referenced;rows=5",
+      "sha256": "0512e759a53a8e43c6287cbca3fe97c7fd0a70654cac00be5a8b4bae0f93e649",
+      "step": 63
+    }
+  ]
+}

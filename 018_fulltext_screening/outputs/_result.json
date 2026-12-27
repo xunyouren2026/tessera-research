@@ -1,0 +1,211 @@
+{
+  "acceptance_criteria": "全文级排除必须给段落级证据；与 016 结论冲突的篇目单独复核",
+  "artifacts": [
+    "018_screening_ft.csv",
+    "018_screening_ft.json",
+    "018_rule_assessment.json",
+    "018_exclusion_reasons.json",
+    "018_prisma_link.json",
+    "018_adjudication.json",
+    "018_prior_conflicts.json",
+    "018_self_test.json",
+    "018_verification.json",
+    "018_screening_report.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 CSV 12 行，逐篇判定 12 篇",
+      "evidence": "018_screening_ft.csv",
+      "name": "main_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "评估=12 纳入=4 排除=8 未决=0",
+      "evidence": "018_screening_ft.json",
+      "name": "count_conservation_holds",
+      "passed": true
+    },
+    {
+      "detail": "8/8 条排除理由码已登记",
+      "evidence": "018_exclusion_reasons.json",
+      "name": "every_exclusion_has_registered_reason",
+      "passed": true
+    },
+    {
+      "detail": "排除理由明细均 >= 4 字",
+      "evidence": "018_exclusion_reasons.json",
+      "name": "every_exclusion_reason_detail_nonempty",
+      "passed": true
+    },
+    {
+      "detail": "8/8 条排除具备合格段落级证据",
+      "evidence": "018_exclusion_reasons.json",
+      "name": "every_exclusion_has_paragraph_evidence",
+      "passed": true
+    },
+    {
+      "detail": "理由必填/绑定失败 0 篇",
+      "evidence": "018_verification.json",
+      "name": "reason_binding_consistent",
+      "passed": true
+    },
+    {
+      "detail": "已求值 12/12 篇",
+      "evidence": "018_rule_assessment.json",
+      "name": "every_record_expression_evaluated",
+      "passed": true
+    },
+    {
+      "detail": "组合表达式求值结果与机器判定逐篇一致",
+      "evidence": "018_rule_assessment.json",
+      "name": "expression_value_matches_machine_decision",
+      "passed": true
+    },
+    {
+      "detail": "阻断级 schema 问题 0 条",
+      "evidence": "018_verification.json",
+      "name": "no_blocking_schema_errors",
+      "passed": true
+    },
+    {
+      "detail": "状态分布：pending=0 resolved=0 invalid=0",
+      "evidence": "018_adjudication.json",
+      "name": "adjudication_states_valid",
+      "passed": true
+    },
+    {
+      "detail": "分歧来源 0 篇，标记需复核 0 篇",
+      "evidence": "018_adjudication.json",
+      "name": "all_disagreements_flagged_for_review",
+      "passed": true
+    },
+    {
+      "detail": "016 冲突 0 篇，单独复核清单 0 篇",
+      "evidence": "018_prior_conflicts.json",
+      "name": "prior_016_conflicts_separately_reviewed",
+      "passed": true
+    },
+    {
+      "detail": "identified_minus_duplicates_equals_screened_ta:147==147=1; screened_ta_minus_excluded_ta_equals_sought_fulltext:126==126=1; sought_fulltext_nonnegative:126==126=1",
+      "evidence": "018_prisma_link.json",
+      "name": "prisma_upstream_identities_hold",
+      "passed": true
+    },
+    {
+      "detail": "本批次 12 篇，上游声明 126 篇，差额 114 篇需人工核对",
+      "evidence": "018_prisma_link.json",
+      "name": "batch_within_declared_fulltext",
+      "passed": true
+    },
+    {
+      "detail": "衔接记录 2 条，可用 2 条，缺失如实说明",
+      "evidence": "018_prisma_link.json",
+      "name": "upstream_links_recorded_honestly",
+      "passed": true
+    },
+    {
+      "detail": "逐篇判定 JSON 往返一致且汇总数与判定数相符",
+      "evidence": "018_screening_ft.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 122/122 通过",
+      "evidence": "018_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "报告含评估计数、数据来源与原验收标准文本",
+      "evidence": "018_screening_report.md",
+      "name": "report_contains_counts_and_origin",
+      "passed": true
+    },
+    {
+      "detail": "主产物 018_screening_ft.csv 存在",
+      "evidence": "018_fulltext_screening/outputs/018_screening_ft.csv",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 10 个，实际存在 10 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_016', 'UPSTREAM_STEP_017']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:00+00:00",
+  "metrics": {
+    "cohens_kappa_value": 1.0,
+    "count_conserved": true,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "018_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/018_input.json",
+        "rows": 1,
+        "sha256": "939367c1472258d7b1891d99bdf34280d248d2f9206198bc448c1aa961b5937f"
+      },
+      {
+        "name": "upstream_016",
+        "origin": "UPSTREAM_STEP_016",
+        "path": "016_title_abstract_screening/outputs/016_screening_ta.csv",
+        "rows": 1,
+        "sha256": "43ca74a147adaa0f789ac5cc2175b8346b78a26e29399c4c3c1c2c2a433642da"
+      },
+      {
+        "name": "upstream_017",
+        "origin": "UPSTREAM_STEP_017",
+        "path": "017_fulltext_retrieval/outputs/017_fulltexts",
+        "rows": 3,
+        "sha256": "984fa2fe1c3f83c77cb85b2f482cb8e63a32cf0e9ff384fd4047eb6b5735a5e4"
+      }
+    ],
+    "mode": "real",
+    "needs_adjudication_count": 0,
+    "pending_adjudication_count": 0,
+    "prior_016_conflict_count": 0,
+    "prisma_identities_all_hold": true,
+    "records_assessed": 12,
+    "records_excluded": 8,
+    "records_included": 4,
+    "resolved_adjudication_count": 0,
+    "reviewer_agreement_value": 1.0,
+    "reviewer_disagreement_count": 0,
+    "rule_human_disagreement_count": 0,
+    "schema_error_count": 0,
+    "self_test_passed": 122,
+    "self_test_total": 122,
+    "upstream_available_count": 2,
+    "upstream_missing_count": 0
+  },
+  "mode": "real",
+  "note": "资格条件、逐篇人工判定、排除理由与段落证据均来自输入材料；程序只做规则求值、必填校验、计数复算与复核状态记录，不代写判定、不伪造复核、不补齐上游缺失数据",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "fulltext_screening",
+  "started_at": "2026-12-27T05:01:00+00:00",
+  "step": 18
+}

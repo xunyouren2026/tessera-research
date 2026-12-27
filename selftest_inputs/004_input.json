@@ -1,0 +1,163 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "project_title": "科研智能体可信度 · 精读矩阵自检语料",
+  "reading_protocol": "每篇精读提取问题/方法/结论/局限四列，局限必须绑定页码、段落与原文引句，并能在原文摘录中逐字定位",
+  "reference_date": "2026-01-22",
+  "missing_token": "__MISSING__",
+  "papers": [
+    {
+      "paper_id": "P01", "title": "Hallucination Detection in Research Agents",
+      "doi": "10.5000/p01", "year": 2024, "venue": "Proc. Agent Systems",
+      "question": "如何检测科研智能体生成内容中的引用幻觉",
+      "method": "基于证据审计与检索验证的二阶段检测流程",
+      "conclusion": "加入检索验证环节后，引用幻觉的检出覆盖率有所上升",
+      "limitation": "实验仅在英文摘要集合上完成，未覆盖全文与多语种材料",
+      "source": {"page": "p.4", "section": "讨论与局限", "paragraph": 3,
+                 "quote": "本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料"},
+      "fulltext_excerpt": "第3段：我们在三个公开数据集上评估了检测流程，加入检索验证环节后引用幻觉的检出覆盖率有所上升。需要指出的是，本实验仅在英文摘要集合上完成，尚未覆盖全文与多语种材料，结论的外推范围因此受限。后续工作将扩充语料。"
+    },
+    {
+      "paper_id": "P02", "title": "Reproducibility of Literature Reviews",
+      "doi": "https://doi.org/10.5000/P02", "year": 2023, "venue": "Systematic Reviews",
+      "question": "系统性文献综述为何难以按原流程复现",
+      "method": "对五十篇已发表综述做流程复盘与去重审计",
+      "conclusion": "检索协议记录缺失是复现差异的主要来源之一",
+      "limitation": "样本仅取自单一学科，未检验跨学科情形下的差异",
+      "source": {"page": "pp.5-6", "section": "局限性", "paragraph": 2,
+                 "quote": "我们的样本仅取自单一学科，尚未检验跨学科情形下的差异"},
+      "fulltext_excerpt": "第2段：复盘显示多数综述未完整记录检索式与时间窗，检索协议记录缺失是复现差异的主要来源之一。必须承认，我们的样本仅取自单一学科，尚未检验跨学科情形下的差异，因而结论适用范围有限。"
+    },
+    {
+      "paper_id": "P03", "title": "Claim Verification for Scientific Text",
+      "doi": "DOI: 10.5000/p03", "year": 2025, "venue": "ACL Findings",
+      "question": "怎样自动核验科学文本中的论断与证据是否一致",
+      "method": "论断抽取后与结构化证据图谱逐条比对",
+      "conclusion": "证据图谱方法覆盖了大部分可形式化的论断",
+      "limitation": "效果依赖结构化知识库质量，稀疏领域表现不稳定",
+      "source": {"page": "p.2", "section": "讨论", "paragraph": 4,
+                 "quote": "本方法的效果依赖结构化知识库质量，在稀疏领域表现不稳定"},
+      "fulltext_excerpt": "第4段：在标准测试集上，证据图谱方法覆盖了大部分可形式化的论断，错误主要集中在隐式推理句。我们同时观察到，本方法的效果依赖结构化知识库质量，在稀疏领域表现不稳定，这一约束限制了实际部署范围。"
+    },
+    {
+      "paper_id": "P04", "title": "Retrieval-Augmented Research Agents",
+      "doi": "", "year": 2024, "venue": "AAAI",
+      "question": "检索增强能否提升科研智能体回答的可核验性",
+      "method": "设置含检索与不含检索的对照实验并比较证据引用率",
+      "conclusion": "含检索组的回答附带可定位证据的比例更高",
+      "limitation": "评测集规模较小且由作者自行构造",
+      "source": {"page": "p.7", "section": "威胁到效度", "paragraph": 1,
+                 "quote": "本研究的评测集规模较小且由作者自行构造，可能存在选择偏差"},
+      "fulltext_excerpt": "第1段：对照实验显示，含检索组的回答附带可定位证据的比例更高，差异在两个子集上均保持一致。但本研究的评测集规模较小且由作者自行构造，可能存在选择偏差，读者应谨慎解读泛化能力。"
+    },
+    {
+      "paper_id": "P05", "title": "Citation Graph Deduplication",
+      "doi": "10.5000/p05", "year": 2022, "venue": "Scientometrics",
+      "question": "如何降低引文图合并时的重复记录比例",
+      "method": "对 DOI 与题名双重规范化后用并查集连通分量合并",
+      "conclusion": "双重规范化可去除多数跨库导出的重复记录",
+      "limitation": "对非英文题名与缺失 DOI 的记录召回不足",
+      "source": {"page": "p.4", "section": "局限", "paragraph": 5,
+                 "quote": "该方法对非英文题名与缺失 DOI 的记录召回不足"},
+      "fulltext_excerpt": "第5段：在四个数据库的导出样本上，双重规范化可去除多数跨库导出的重复记录，精确率保持在较高水平。不过该方法对非英文题名与缺失 DOI 的记录召回不足，仍需人工复核兜底。"
+    },
+    {
+      "paper_id": "P06", "title": "Measuring Factuality in Summaries",
+      "doi": "10.5000/p06", "year": 2023, "venue": "TACL",
+      "question": "如何度量生成摘要中的事实一致性",
+      "method": "把摘要拆成原子事实并逐条对照源文核查",
+      "conclusion": "原子事实核查结果与人工评分呈中等相关",
+      "limitation": "原子事实的拆分边界带有标注主观性",
+      "source": {"page": "pp.6-7", "section": "讨论", "paragraph": 2,
+                 "quote": "原子事实的拆分边界带有标注主观性，不同标注者可能给出不同切分"},
+      "fulltext_excerpt": "第2段：原子事实核查结果与人工评分呈中等相关，说明自动指标具备一定参考价值。我们也要强调，原子事实的拆分边界带有标注主观性，不同标注者可能给出不同切分，这会影响指标的可重复性。"
+    },
+    {
+      "paper_id": "P07", "title": "Evidence Audit of Agent Outputs",
+      "doi": "10.5000/p07", "year": 2024, "venue": "J. Data Provenance",
+      "question": "如何为智能体输出建立可追溯的证据链",
+      "method": "记录引用链并为每条证据标注来源强度",
+      "conclusion": "证据链可定位多数错误论断的源头",
+      "limitation": "溯源标注需要人工训练数据，冷启动成本较高",
+      "source": {"page": "p.1", "section": "引言与局限", "paragraph": 6,
+                 "quote": "溯源标注需要人工训练数据，冷启动成本较高"},
+      "fulltext_excerpt": "第6段：在回放实验中，证据链可定位多数错误论断的源头，审计耗时低于人工逐条检查。局限在于溯源标注需要人工训练数据，冷启动成本较高，小规模团队难以直接复用。"
+    },
+    {
+      "paper_id": "P08", "title": "Hallucination in Long-Form Generation",
+      "doi": "10.5000/p08", "year": 2025, "venue": "EMNLP",
+      "question": "长文本生成中的幻觉在篇章位置上如何分布",
+      "method": "按段落切分后统计幻觉出现位置与密度",
+      "conclusion": "幻觉密度在中后段高于开篇段落",
+      "limitation": "未控制领域差异与写作风格两个变量",
+      "source": {"page": "p.9", "section": "局限与未来工作", "paragraph": 3,
+                 "quote": "本研究未控制领域差异与写作风格两个变量，位置效应可能被混淆"},
+      "fulltext_excerpt": "第3段：统计结果显示幻觉密度在中后段高于开篇段落，提示生成过程存在累积误差。需要说明的是，本研究未控制领域差异与写作风格两个变量，位置效应可能被混淆，结论需在更均衡的语料上再验证。"
+    },
+    {
+      "paper_id": "P09", "title": "Benchmarking Reproducibility",
+      "doi": "10.5000/p09", "year": 2021, "venue": "Digital Libraries",
+      "question": "如何对研究工作的可复现性做基准化评测",
+      "method": "设计包含环境与数据血缘条目的可复现性评分卡",
+      "conclusion": "评分卡在两组样本间呈现可用区分度",
+      "limitation": "各条目权重由专家设定，缺少数据驱动的校准",
+      "source": {"page": "p.8", "section": "讨论", "paragraph": 4,
+                 "quote": "评分卡各条目权重由专家设定，缺少数据驱动的校准过程"},
+      "fulltext_excerpt": "第4段：评分卡在两组样本间呈现可用区分度，能够标识出关键材料缺失的工作。然而评分卡各条目权重由专家设定，缺少数据驱动的校准过程，跨领域迁移时须重新审视权重。"
+    },
+    {
+      "paper_id": "P10", "title": "Verifying Claims with Retrieval",
+      "doi": "10.5000/p10", "year": 2022, "venue": "SIGIR",
+      "question": "检索召回质量对论断核验上限有何影响",
+      "method": "固定阅读器并逐档扰动检索召回数量观察判定变化",
+      "conclusion": "召回不足是制约核验正确率的主要瓶颈",
+      "limitation": "依赖单一检索库，未评估跨库融合的收益",
+      "source": {"page": "p.3", "section": "局限性", "paragraph": 2,
+                 "quote": "实验依赖单一检索库，未评估跨库融合可能带来的收益"},
+      "fulltext_excerpt": "第2段：逐档扰动实验表明，召回不足是制约核验正确率的主要瓶颈，阅读器改进带来的增益相对有限。此外实验依赖单一检索库，未评估跨库融合可能带来的收益，这一因素可能改变瓶颈判断。"
+    },
+    {
+      "paper_id": "P11", "title": "Literature Screening at Scale",
+      "doi": "10.5000/p11", "year": 2024, "venue": "J. Evidence Synthesis",
+      "question": "大规模文献筛查中如何控制误纳入与误排除",
+      "method": "双人独立标记并以一致性阈值触发第三方裁决",
+      "conclusion": "一致性阈值可过滤多数明显误判记录",
+      "limitation": "双标与裁决流程明显增加了时间与人力成本",
+      "source": {"page": "p.10", "section": "实践局限", "paragraph": 1,
+                 "quote": "双标与裁决流程明显增加了时间与人力成本，难以在紧急筛查中铺开"},
+      "fulltext_excerpt": "第1段：在两轮真实筛查中，一致性阈值可过滤多数明显误判记录，纳入集合的稳定性得到改善。代价是双标与裁决流程明显增加了时间与人力成本，难以在紧急筛查中铺开，需权衡时效与严谨。"
+    },
+    {
+      "paper_id": "P12", "title": "Self-Consistency in Agent Reasoning",
+      "doi": "10.5000/p12", "year": 2025, "venue": "ICML",
+      "question": "多次采样投票能否降低智能体推理错误",
+      "method": "对同一问题多次采样并按多数票聚合答案",
+      "conclusion": "投票提升了答案稳定性但推理开销同步上升",
+      "limitation": "未结合外部证据，无法纠正系统性事实错误",
+      "source": {"page": "p.11", "section": "讨论", "paragraph": 5,
+                 "quote": "该方法未结合外部证据，因而无法纠正模型共有的系统性事实错误"},
+      "fulltext_excerpt": "第5段：多数票聚合让答案稳定性提升，但推理开销同步上升，收益随采样次数递减。更重要的是，该方法未结合外部证据，因而无法纠正模型共有的系统性事实错误，这是自一致方法的固有边界。"
+    },
+    {
+      "paper_id": "P13", "title": "Annotation Cost in Screening Pipelines",
+      "doi": "10.5000/p13", "year": 2023, "venue": "Workshop Notes",
+      "question": "标注成本如何随筛查轮次变化",
+      "method": "记录三轮筛查的人工耗时与标注条数",
+      "conclusion": "单条标注耗时随轮次下降",
+      "limitation": "缺少可定位的原文局限引句，无法证明来自原文",
+      "source": {"page": "p.2", "section": "讨论", "paragraph": 2, "quote": ""},
+      "fulltext_excerpt": "第2段：随着标注员熟悉界面，单条标注耗时随轮次下降，第三轮趋于稳定。文中未给出独立的局限性段落。"
+    },
+    {
+      "paper_id": "P14", "title": "Cross-Lingual Evidence Retrieval",
+      "doi": "10.5000/p14", "year": 2024, "venue": "IR Journal",
+      "question": "跨语言检索能否召回更多证据",
+      "method": "在两种语言查询间做互译扩展并比较召回",
+      "conclusion": "互译扩展带来一定召回提升",
+      "limitation": "原文摘录中并不存在所填引句，可追溯性校验应当失败",
+      "source": {"page": "p.6", "section": "局限", "paragraph": 3,
+                 "quote": "该方法在极低资源语言上完全失效且无任何补救措施"},
+      "fulltext_excerpt": "第3段：互译扩展在两种语言上带来一定召回提升，但对翻译质量较为敏感。我们仅在中等资源语言上完成实验，更低资源的情形留待后续。"
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "cases": [
+    {
+      "actual": 40,
+      "expected": 40,
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "structuring_script",
+      "expected": "structuring_script",
+      "name": "spec_slug_matches",
+      "passed": true
+    },
+    {
+      "actual": 40,
+      "expected": 40,
+      "name": "step_num_literal",
+      "passed": true
+    },
+    {
+      "actual": "040_structured",
+      "expected": "040_structured",
+      "name": "artifact_dir_matches_spec",
+      "passed": true
+    },
+    {
+      "actual": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "expected": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+      "name": "selftest_notice_exact",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "core_files_count_ge_2",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "allowed_types_count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten_sitting",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 20.0,
+      "expected": 20.0,
+      "name": "percentile_median",
+      "passed": true
+    },
+    {
+      "actual": 1.75,
+      "expected": 1.75,
+      "name": "percentile_quarter",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "percentile_min",
+      "passed": true
+    },
+    {
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "name": "sha256_abc_known",
+      "passed": true
+    },
+    {
+      "actual": "d8497d9d82770a70729261095aa98f7ef5154d7af499f8037b6ca250296785a6",
+      "expected": "d8497d9d82770a70729261095aa98f7ef5154d7af499f8037b6ca250296785a6",
+      "name": "sha256_obj_sorted_keys",
+      "passed": true
+    },
+    {
+      "actual": "a b c",
+      "expected": "a b c",
+      "name": "normalize_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "id_no",
+      "expected": "id_no",
+      "name": "normalize_key_spaces",
+      "passed": true
+    },
+    {
+      "actual": "编号",
+      "expected": "编号",
+      "name": "normalize_key_cjk",
+      "passed": true
+    },
+    {
+      "actual": "ABC",
+      "expected": "ABC",
+      "name": "fold_unicode_fullwidth",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_missing_na",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "is_missing_empty",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "is_missing_realvalue",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "coerce_int_plain",
+      "passed": true
+    },
+    {
+      "actual": -7,
+      "expected": -7,
+      "name": "coerce_int_signed",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "coerce_int_floatlike",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_int_reject_frac",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_int_reject_word",
+      "passed": true
+    },
+    {
+      "actual": 3.5,
+      "expected": 3.5,
+      "name": "coerce_float_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_float_reject_nan",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_float_reject_word",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_bool_true_yes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_bool_true_cn",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "coerce_bool_false_zero",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_bool_reject",
+      "passed": true
+    },
+    {
+      "actual": "2025-01-11",
+      "expected": "2025-01-11",
+      "name": "coerce_date_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_date_reject_slash",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "coerce_date_reject_calendar",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_delimited_row_count",
+      "passed": true
+    },
+    {
+      "actual": "1,5",
+      "expected": "1,5",
+      "name": "parse_delimited_quoted_comma",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_delimited_comment_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "parse_delimited_header_count",
+      "passed": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "parse_delimited_accounting",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "parse_fixed_width_row_count",
+      "passed": true
+    },
+    {
+      "actual": "A001",
+      "expected": "A001",
+      "name": "parse_fixed_width_slice",
+      "passed": true
+    },
+    {
+      "actual": "B",
+      "expected": "B",
+      "name": "parse_fixed_width_group",
+      "passed": true
+    },
+    {
+      "actual": "2",
+      "expected": "2",
+      "name": "parse_json_scalar_int",
+      "passed": true
+    },
+    {
+      "actual": "true",
+      "expected": "true",
+      "name": "parse_json_scalar_bool",
+      "passed": true
+    },
+    {
+      "actual": "",
+      "expected": "",
+      "name": "parse_json_scalar_null",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "build_schema_field_count",
+      "passed": true
+    },
+    {
+      "actual": "bca1a48ef982907db8424e6b3f6ab7a299a7f99bbdfbb0ea5140c495a16a42ec",
+      "expected": "bca1a48ef982907db8424e6b3f6ab7a299a7f99bbdfbb0ea5140c495a16a42ec",
+      "name": "schema_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "schema_fingerprint_version_sensitive",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "schema_definition_valid",
+      "passed": true
+    },
+    {
+      "actual": "group",
+      "expected": "group",
+      "name": "alias_map_grp",
+      "passed": true
+    },
+    {
+      "actual": " X-9 ",
+      "expected": " X-9 ",
+      "name": "mapping_alias_target",
+      "passed": true
+    },
+    {
+      "actual": "keep",
+      "expected": "keep",
+      "name": "mapping_unmapped_preserved",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "convert_row_success_no_issue",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_row_typed_float",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_row_enum_violation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_row_range_violation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_row_type_failure",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "convert_row_required_missing",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "pipeline_record_count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "pipeline_success_count",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "pipeline_failed_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_stats_conserved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_totals_conserved",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "pipeline_failures_nonempty",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "name": "stable_sort_key_value",
+      "passed": true
+    },
+    {
+      "actual": "failed",
+      "expected": "failed",
+      "name": "uniqueness_marks_duplicate",
+      "passed": true
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "name": "uniqueness_first_kept",
+      "passed": true
+    },
+    {
+      "actual": "d08116ada9a8697002f9827fc99026f2e15f7a3cdef95def51775ff5b686aca2",
+      "expected": "d08116ada9a8697002f9827fc99026f2e15f7a3cdef95def51775ff5b686aca2",
+      "name": "content_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_csv_roundtrip_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_csv_header_ok",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_jsonl_line_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_jsonl_parseable",
+      "passed": true
+    },
+    {
+      "actual": {
+        "a": 1,
+        "b": [
+          2,
+          3
+        ]
+      },
+      "expected": {
+        "a": 1,
+        "b": [
+          2,
+          3
+        ]
+      },
+      "name": "render_json_parseable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_md_has_heading",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_fixed_width_uniform_length",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "render_delimited_header",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "core_render_deterministic",
+      "passed": true
+    },
+    {
+      "actual": "66a1d6903b4fed7023df9b31c5d89b90406f71f85970d98a212fbbd6c532f3f5",
+      "expected": "66a1d6903b4fed7023df9b31c5d89b90406f71f85970d98a212fbbd6c532f3f5",
+      "name": "core_overall_hash_equal",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "scan_nondeterminism_clean",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "scan_nondeterminism_detects_timestamp",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "index_file_count",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "index_has_sha256",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "all_bytes_includes_rerun_and_index",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "deterministic_rerun_identical",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "deterministic_rerun_two_runs",
+      "passed": true
+    },
+    {
+      "actual": "66a1d6903b4fed7023df9b31c5d89b90406f71f85970d98a212fbbd6c532f3f5",
+      "expected": "66a1d6903b4fed7023df9b31c5d89b90406f71f85970d98a212fbbd6c532f3f5",
+      "name": "deterministic_rerun_hash_equal",
+      "passed": true
+    },
+    {
+      "actual": "b5c5b7d89c17349550f4d778f4e2a1e76f285b6216530ac9f3cfc68ca01821dd",
+      "expected": "b5c5b7d89c17349550f4d778f4e2a1e76f285b6216530ac9f3cfc68ca01821dd",
+      "name": "repro_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "cbda2070f94589d6d02ee0c7e1e42cd1ea3025e22f4c0bb679f1fbe22b1cdf8d",
+      "expected": "cbda2070f94589d6d02ee0c7e1e42cd1ea3025e22f4c0bb679f1fbe22b1cdf8d",
+      "name": "repro_script_sha_matches_file",
+      "passed": true
+    },
+    {
+      "actual": {
+        "aliases": [
+          "val",
+          "value"
+        ],
+        "enum": [],
+        "maximum": 100.0,
+        "minimum": 0.0,
+        "name": "score",
+        "required": true,
+        "type": "float",
+        "unique": false
+      },
+      "expected": {
+        "aliases": [
+          "val",
+          "value"
+        ],
+        "enum": [],
+        "maximum": 100.0,
+        "minimum": 0.0,
+        "name": "score",
+        "required": true,
+        "type": "float",
+        "unique": false
+      },
+      "name": "dataclass_fieldspec_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "fields": [
+          {
+            "aliases": [
+              "id"
+            ],
+            "enum": [],
+            "maximum": null,
+            "minimum": null,
+            "name": "record_id",
+            "required": true,
+            "type": "string",
+            "unique": true
+          },
+          {
+            "aliases": [
+              "grp"
+            ],
+            "enum": [
+              "A",
+              "B"
+            ],
+            "maximum": null,
+            "minimum": null,
+            "name": "group",
+            "required": true,
+            "type": "enum",
+            "unique": false
+          },
+          {
+            "aliases": [
+              "val"
+            ],
+            "enum": [],
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "name": "score",
+            "required": true,
+            "type": "float",
+            "unique": false
+          }
+        ],
+        "fingerprint": "bca1a48ef982907db8424e6b3f6ab7a299a7f99bbdfbb0ea5140c495a16a42ec",
+        "name": "toy",
+        "version": "1.0.0"
+      },
+      "expected": {
+        "fields": [
+          {
+            "aliases": [
+              "id"
+            ],
+            "enum": [],
+            "maximum": null,
+            "minimum": null,
+            "name": "record_id",
+            "required": true,
+            "type": "string",
+            "unique": true
+          },
+          {
+            "aliases": [
+              "grp"
+            ],
+            "enum": [
+              "A",
+              "B"
+            ],
+            "maximum": null,
+            "minimum": null,
+            "name": "group",
+            "required": true,
+            "type": "enum",
+            "unique": false
+          },
+          {
+            "aliases": [
+              "val"
+            ],
+            "enum": [],
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "name": "score",
+            "required": true,
+            "type": "float",
+            "unique": false
+          }
+        ],
+        "fingerprint": "bca1a48ef982907db8424e6b3f6ab7a299a7f99bbdfbb0ea5140c495a16a42ec",
+        "name": "toy",
+        "version": "1.0.0"
+      },
+      "name": "dataclass_schema_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "columns": [],
+        "delimiter": ",",
+        "format": "delimited",
+        "has_header": true,
+        "order": 0,
+        "skip_lines": 0,
+        "source_id": "toy_csv",
+        "text": "id,grp,val\nX-1,A,10.0\nX-2,C,5.0\nX-3,B,abc\n"
+      },
+      "expected": {
+        "columns": [],
+        "delimiter": ",",
+        "format": "delimited",
+        "has_header": true,
+        "order": 0,
+        "skip_lines": 0,
+        "source_id": "toy_csv",
+        "text": "id,grp,val\nX-1,A,10.0\nX-2,C,5.0\nX-3,B,abc\n"
+      },
+      "name": "dataclass_sourcespec_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "cells": {
+          "id": "X-1"
+        },
+        "line_no": 3,
+        "order": 0,
+        "raw_text": "X-1,A,10.0",
+        "source_id": "s"
+      },
+      "expected": {
+        "cells": {
+          "id": "X-1"
+        },
+        "line_no": 3,
+        "order": 0,
+        "raw_text": "X-1,A,10.0",
+        "source_id": "s"
+      },
+      "name": "dataclass_rawrow_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "issues": [],
+        "line_no": 2,
+        "raw_cells": {
+          "grp": "A",
+          "id": "X-1",
+          "val": "10.0"
+        },
+        "raw_text": "X-1,A,10.0",
+        "source_id": "toy_csv",
+        "source_order": 0,
+        "status": "success",
+        "unmapped": {},
+        "values": {
+          "group": "A",
+          "record_id": "X-1",
+          "score": 10.0
+        }
+      },
+      "expected": {
+        "issues": [],
+        "line_no": 2,
+        "raw_cells": {
+          "grp": "A",
+          "id": "X-1",
+          "val": "10.0"
+        },
+        "raw_text": "X-1,A,10.0",
+        "source_id": "toy_csv",
+        "source_order": 0,
+        "status": "success",
+        "unmapped": {},
+        "values": {
+          "group": "A",
+          "record_id": "X-1",
+          "score": 10.0
+        }
+      },
+      "name": "dataclass_unifiedrecord_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field": "score",
+        "message": "too big",
+        "raw_value": "130.5",
+        "rule": "max",
+        "severity": "error"
+      },
+      "expected": {
+        "field": "score",
+        "message": "too big",
+        "raw_value": "130.5",
+        "rule": "max",
+        "severity": "error"
+      },
+      "name": "dataclass_validationissue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "field": "group",
+        "line_no": 3,
+        "message": "枚举值不在允许集合 ['A', 'B']",
+        "raw_value": "C",
+        "record_id": "X-2",
+        "rule": "enum",
+        "source_id": "toy_csv",
+        "status": "failed"
+      },
+      "expected": {
+        "field": "group",
+        "line_no": 3,
+        "message": "枚举值不在允许集合 ['A', 'B']",
+        "raw_value": "C",
+        "record_id": "X-2",
+        "rule": "enum",
+        "source_id": "toy_csv",
+        "status": "failed"
+      },
+      "name": "dataclass_failuredetail_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "conserved": true,
+        "per_source": [
+          {
+            "blank_lines": 1,
+            "comment_lines": 0,
+            "conserved": true,
+            "data_rows": 3,
+            "failed": 2,
+            "format": "delimited",
+            "header_lines": 1,
+            "line_accounting_ok": true,
+            "line_semantics": "physical_text_lines",
+            "order": 0,
+            "physical_lines": 5,
+            "skipped": 0,
+            "skipped_rows": [],
+            "source_id": "toy_csv",
+            "structural_lines": 2,
+            "success": 1
+          }
+        ],
+        "totals": {
+          "conserved": true,
+          "data_rows": 3,
+          "failed": 2,
+          "physical_lines": 5,
+          "skipped": 0,
+          "sources": 1,
+          "success": 1
+        }
+      },
+      "expected": {
+        "conserved": true,
+        "per_source": [
+          {
+            "blank_lines": 1,
+            "comment_lines": 0,
+            "conserved": true,
+            "data_rows": 3,
+            "failed": 2,
+            "format": "delimited",
+            "header_lines": 1,
+            "line_accounting_ok": true,
+            "line_semantics": "physical_text_lines",
+            "order": 0,
+            "physical_lines": 5,
+            "skipped": 0,
+            "skipped_rows": [],
+            "source_id": "toy_csv",
+            "structural_lines": 2,
+            "success": 1
+          }
+        ],
+        "totals": {
+          "conserved": true,
+          "data_rows": 3,
+          "failed": 2,
+          "physical_lines": 5,
+          "skipped": 0,
+          "sources": 1,
+          "success": 1
+        }
+      },
+      "name": "dataclass_parsestats_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "combined_fingerprint": "b5c5b7d89c17349550f4d778f4e2a1e76f285b6216530ac9f3cfc68ca01821dd",
+        "input_sha256": "69e4538d5b517d169d958fda249dced02f6688b254c23e8260dd3d5de563d30a",
+        "parameters": {
+          "comment_prefixes": [
+            "#"
+          ],
+          "enum_case_sensitive": true,
+          "field_count": 3,
+          "missing_tokens": [
+            "",
+            "NA",
+            "N/A",
+            "null",
+            "NULL",
+            "none",
+            "None",
+            "-",
+            "?"
+          ],
+          "output_delimiter": "|",
+          "schema_version": "1.0.0",
+          "sort_by": "source_order_line_no",
+          "source_count": 1,
+          "step": 40
+        },
+        "parameters_sha256": "13e46cbfd9b6dcab6699795e8f80bce226f9a0b82944862ec703bd8982e59fc4",
+        "script_path": "040_structuring_script/s040_structuring_script.py",
+        "script_sha256": "cbda2070f94589d6d02ee0c7e1e42cd1ea3025e22f4c0bb679f1fbe22b1cdf8d"
+      },
+      "expected": {
+        "combined_fingerprint": "b5c5b7d89c17349550f4d778f4e2a1e76f285b6216530ac9f3cfc68ca01821dd",
+        "input_sha256": "69e4538d5b517d169d958fda249dced02f6688b254c23e8260dd3d5de563d30a",
+        "parameters": {
+          "comment_prefixes": [
+            "#"
+          ],
+          "enum_case_sensitive": true,
+          "field_count": 3,
+          "missing_tokens": [
+            "",
+            "NA",
+            "N/A",
+            "null",
+            "NULL",
+            "none",
+            "None",
+            "-",
+            "?"
+          ],
+          "output_delimiter": "|",
+          "schema_version": "1.0.0",
+          "sort_by": "source_order_line_no",
+          "source_count": 1,
+          "step": 40
+        },
+        "parameters_sha256": "13e46cbfd9b6dcab6699795e8f80bce226f9a0b82944862ec703bd8982e59fc4",
+        "script_path": "040_structuring_script/s040_structuring_script.py",
+        "script_sha256": "cbda2070f94589d6d02ee0c7e1e42cd1ea3025e22f4c0bb679f1fbe22b1cdf8d"
+      },
+      "name": "dataclass_reprofingerprint_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "validate_payload_ok",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_payload_reject_bad_sources",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_schema_reject_bad_type",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "rerun_result_consistent",
+      "passed": true
+    }
+  ],
+  "passed": 104,
+  "total": 104
+}

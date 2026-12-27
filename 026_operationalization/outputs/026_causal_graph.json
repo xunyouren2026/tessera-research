@@ -1,0 +1,137 @@
+{
+  "adjacency": {
+    "V01": [
+      "V04",
+      "V05"
+    ],
+    "V02": [
+      "V04"
+    ],
+    "V03": [
+      "V04"
+    ],
+    "V04": [],
+    "V05": [],
+    "V06": [],
+    "V07": [],
+    "V08": [],
+    "V09": []
+  },
+  "confounder_bindings": [
+    {
+      "binding_id": "B1",
+      "confounder_id": "V08",
+      "dv_id": "V04",
+      "iv_id": "V01",
+      "mechanism": "湿度同时影响手性膜界面水化状态与搭接剪切读数"
+    },
+    {
+      "binding_id": "B2",
+      "confounder_id": "V09",
+      "dv_id": "V04",
+      "iv_id": "V02",
+      "mechanism": "涂层厚度随取向装配变化并直接影响剪切强度"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E1",
+      "from_id": "V01",
+      "kind": "causal",
+      "note": "手性配对类型对决剪切强度的方向性声明（对应 021-c01）",
+      "to_id": "V04"
+    },
+    {
+      "edge_id": "E2",
+      "from_id": "V02",
+      "kind": "causal",
+      "note": "相对取向角对同一粘接强度指标的方向性声明（对应 021-c05/023-a03）",
+      "to_id": "V04"
+    },
+    {
+      "edge_id": "E3",
+      "from_id": "V03",
+      "kind": "causal",
+      "note": "儿茶酚交联密度对粘接强度的方向性声明（对应 021-c03）",
+      "to_id": "V04"
+    },
+    {
+      "edge_id": "E4",
+      "from_id": "V01",
+      "kind": "causal",
+      "note": "手性配对类型对界面断裂能的方向性声明（主指标敏感性检验）",
+      "to_id": "V05"
+    }
+  ],
+  "has_cycle": false,
+  "indegree": {
+    "V01": 0,
+    "V02": 0,
+    "V03": 0,
+    "V04": 3,
+    "V05": 1,
+    "V06": 0,
+    "V07": 0,
+    "V08": 0,
+    "V09": 0
+  },
+  "mermaid": "graph LR\n    V01[\"V01 手性配对类型\"]\n    V02[\"V02 相对取向角\"]\n    V03[\"V03 儿茶酚交联密度\"]\n    V04[\"V04 搭接剪切粘接强度\"]\n    V05[\"V05 界面断裂能\"]\n    V06[\"V06 基底表面粗糙度Ra\"]\n    V07[\"V07 固化温度\"]\n    V08[\"V08 环境湿度\"]\n    V09[\"V09 涂层厚度\"]\n    V01 -->|causal| V04\n    V02 -->|causal| V04\n    V03 -->|causal| V04\n    V01 -->|causal| V05\n    V08 -.->|confounds| V01\n    V08 -.->|confounds| V04\n    V09 -.->|confounds| V02\n    V09 -.->|confounds| V04",
+  "nodes": [
+    {
+      "id": "V01",
+      "name": "手性配对类型",
+      "role": "IV"
+    },
+    {
+      "id": "V02",
+      "name": "相对取向角",
+      "role": "IV"
+    },
+    {
+      "id": "V03",
+      "name": "儿茶酚交联密度",
+      "role": "IV"
+    },
+    {
+      "id": "V04",
+      "name": "搭接剪切粘接强度",
+      "role": "DV"
+    },
+    {
+      "id": "V05",
+      "name": "界面断裂能",
+      "role": "DV"
+    },
+    {
+      "id": "V06",
+      "name": "基底表面粗糙度Ra",
+      "role": "CONTROL"
+    },
+    {
+      "id": "V07",
+      "name": "固化温度",
+      "role": "CONTROL"
+    },
+    {
+      "id": "V08",
+      "name": "环境湿度",
+      "role": "CONFOUNDER"
+    },
+    {
+      "id": "V09",
+      "name": "涂层厚度",
+      "role": "CONFOUNDER"
+    }
+  ],
+  "outdegree": {
+    "V01": 2,
+    "V02": 1,
+    "V03": 1,
+    "V04": 0,
+    "V05": 0,
+    "V06": 0,
+    "V07": 0,
+    "V08": 0,
+    "V09": 0
+  }
+}

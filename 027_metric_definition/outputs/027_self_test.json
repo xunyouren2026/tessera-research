@@ -1,0 +1,1237 @@
+{
+  "cases": [
+    {
+      "actual": "metric_definition",
+      "expected": "metric_definition",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "027_metrics.md",
+      "expected": "027_metrics.md",
+      "name": "artifact_rel_matches",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "direction_enum_contains_higher",
+      "passed": true
+    },
+    {
+      "actual": [
+        "primary",
+        "secondary"
+      ],
+      "expected": [
+        "primary",
+        "secondary"
+      ],
+      "name": "metric_type_enum",
+      "passed": true
+    },
+    {
+      "actual": [
+        "*",
+        "+",
+        "-",
+        "/"
+      ],
+      "expected": [
+        "*",
+        "+",
+        "-",
+        "/"
+      ],
+      "name": "operators_enum",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-05T09:00:00+00:00",
+      "expected": "2026-01-05T09:00:00+00:00",
+      "name": "parse_iso_z",
+      "passed": true
+    },
+    {
+      "actual": 28800.0,
+      "expected": 28800.0,
+      "name": "parse_iso_offset",
+      "passed": true
+    },
+    {
+      "actual": "2026-01-05T00:00:00+00:00",
+      "expected": "2026-01-05T00:00:00+00:00",
+      "name": "parse_date_only",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_bad_timestamp",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "timestamp_strict_before_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "timestamp_strict_before_false",
+      "passed": true
+    },
+    {
+      "actual": "2026-02-01T00:00:00+00:00",
+      "expected": "2026-02-01T00:00:00+00:00",
+      "name": "earliest_timestamp",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "earliest_timestamp_empty",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LPAREN",
+        "VAR",
+        "OP",
+        "VAR",
+        "RPAREN",
+        "OP",
+        "VAR",
+        "END"
+      ],
+      "expected": [
+        "LPAREN",
+        "VAR",
+        "OP",
+        "VAR",
+        "RPAREN",
+        "OP",
+        "VAR",
+        "END"
+      ],
+      "name": "tokenize_kinds",
+      "passed": true
+    },
+    {
+      "actual": [
+        "3.5",
+        "*",
+        "x",
+        ""
+      ],
+      "expected": [
+        "3.5",
+        "*",
+        "x",
+        ""
+      ],
+      "name": "tokenize_decimal_number",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_reject_attribute",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_reject_semicolon",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_reject_exponent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "tokenize_reject_empty",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formula_charset_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "formula_charset_bad",
+      "passed": true
+    },
+    {
+      "actual": 14.0,
+      "expected": 14.0,
+      "name": "parse_precedence",
+      "passed": true
+    },
+    {
+      "actual": 20.0,
+      "expected": 20.0,
+      "name": "parse_parentheses",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "parse_left_associative",
+      "passed": true
+    },
+    {
+      "actual": 5.0,
+      "expected": 5.0,
+      "name": "parse_unary_minus",
+      "passed": true
+    },
+    {
+      "actual": 7.0,
+      "expected": 7.0,
+      "name": "parse_double_negation",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_missing_paren",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "parse_adjacent_operands",
+      "passed": true
+    },
+    {
+      "actual": [
+        "fn",
+        "fp",
+        "tn",
+        "tp"
+      ],
+      "expected": [
+        "fn",
+        "fp",
+        "tn",
+        "tp"
+      ],
+      "name": "extract_variables_sorted",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "ast_leaf_count",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "eval_known_ab_over_c",
+      "passed": true
+    },
+    {
+      "actual": 0.75,
+      "expected": 0.75,
+      "name": "eval_known_ratio",
+      "passed": true
+    },
+    {
+      "actual": 2.5,
+      "expected": 2.5,
+      "name": "eval_known_percent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "division_by_zero_probe",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "division_by_zero_literal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "missing_variable",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "boolean_value_rejected",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "evaluate_metric_samples_matched",
+      "passed": true
+    },
+    {
+      "actual": 2.0,
+      "expected": 2.0,
+      "name": "evaluate_metric_samples_value",
+      "passed": true
+    },
+    {
+      "actual": "(a+b)/c",
+      "expected": "(a+b)/c",
+      "name": "canonical_whitespace",
+      "passed": true
+    },
+    {
+      "actual": "a+b",
+      "expected": "a+b",
+      "name": "canonical_commutative",
+      "passed": true
+    },
+    {
+      "actual": "(a+b)/c",
+      "expected": "(a+b)/c",
+      "name": "canonical_idempotent",
+      "passed": true
+    },
+    {
+      "actual": "14",
+      "expected": "14",
+      "name": "const_fold_arithmetic",
+      "passed": true
+    },
+    {
+      "actual": "x",
+      "expected": "x",
+      "name": "const_fold_unit",
+      "passed": true
+    },
+    {
+      "actual": "a-(b-c)",
+      "expected": "a-(b-c)",
+      "name": "canonical_paren_preserved",
+      "passed": true
+    },
+    {
+      "actual": "778e2f0c25f151c33648cd2c6a7db4c527219f51ebd45a71756c524c6eb1388d",
+      "expected": "778e2f0c25f151c33648cd2c6a7db4c527219f51ebd45a71756c524c6eb1388d",
+      "name": "formula_fingerprint_equivalent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "formula_fingerprint_differs",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "metric_fingerprint_changes_on_formula",
+      "passed": true
+    },
+    {
+      "actual": "6063d42f5a4202367faebd994cefbd2e6f04581afbc1496e6903fe2f0e06534a",
+      "expected": "6063d42f5a4202367faebd994cefbd2e6f04581afbc1496e6903fe2f0e06534a",
+      "name": "metricset_fingerprint_order_independent",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedupe_detects_equivalent",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "dedupe_no_false_positive",
+      "passed": true
+    },
+    {
+      "actual": {},
+      "expected": {},
+      "name": "dim_count_ratio",
+      "passed": true
+    },
+    {
+      "actual": {
+        "count": 1,
+        "time": -1
+      },
+      "expected": {
+        "count": 1,
+        "time": -1
+      },
+      "name": "dim_count_per_time",
+      "passed": true
+    },
+    {
+      "actual": "count/time",
+      "expected": "count/time",
+      "name": "dim_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dim_equal_zero_exponent",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "dim_mismatch_raises",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "validate_direction_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "validate_direction_bad",
+      "passed": true
+    },
+    {
+      "actual": "range_max",
+      "expected": "range_max",
+      "name": "interpret_optimum_high",
+      "passed": true
+    },
+    {
+      "actual": "range_min",
+      "expected": "range_min",
+      "name": "interpret_optimum_low",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "dimension_consistency_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dimension_consistency_flags",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "primary_exactly_one",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "primary_zero_fails",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "primary_two_fails",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "predeclaration_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "predeclaration_late_fails",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "freeze_clean_when_unchanged",
+      "passed": true
+    },
+    {
+      "actual": "dcad6789735eb65610bc113adc58a34de35d73a1ba5bd73f6795eac125645dc8",
+      "expected": "dcad6789735eb65610bc113adc58a34de35d73a1ba5bd73f6795eac125645dc8",
+      "name": "freeze_recorded_matches_frozen",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "freeze_integrity_ok",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "freeze_detects_formula_change",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "freeze_lists_change",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "freeze_detects_primary_switch",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "variable_references_ok",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "variable_references_missing",
+      "passed": true
+    },
+    {
+      "actual": [
+        "tn",
+        "tp"
+      ],
+      "expected": [
+        "tn",
+        "tp"
+      ],
+      "name": "upstream_extract_mapping",
+      "passed": true
+    },
+    {
+      "actual": [
+        "x",
+        "y"
+      ],
+      "expected": [
+        "x",
+        "y"
+      ],
+      "name": "upstream_extract_list",
+      "passed": true
+    },
+    {
+      "actual": "UPSTREAM_026",
+      "expected": "UPSTREAM_026",
+      "name": "build_source_upstream_label",
+      "passed": true
+    },
+    {
+      "actual": "LOCAL_REGISTRY_FALLBACK",
+      "expected": "LOCAL_REGISTRY_FALLBACK",
+      "name": "build_source_fallback_label",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_source_fallback_note",
+      "passed": true
+    },
+    {
+      "actual": [
+        "tn"
+      ],
+      "expected": [
+        "tn"
+      ],
+      "name": "build_source_upstream_missing_local",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_division_by_zero_intercepted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_security_intercepted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_syntax_intercepted",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "probe_all_intercepted",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "approval_record_valid",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "approval_incomplete_coverage",
+      "passed": true
+    },
+    {
+      "actual": {
+        "kind": "VAR",
+        "position": 3,
+        "value": "tp"
+      },
+      "expected": {
+        "kind": "VAR",
+        "position": 3,
+        "value": "tp"
+      },
+      "name": "token_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "VAR",
+                "value": "a"
+              },
+              {
+                "children": [],
+                "kind": "VAR",
+                "value": "b"
+              }
+            ],
+            "kind": "BINARY",
+            "value": "+"
+          },
+          {
+            "children": [],
+            "kind": "VAR",
+            "value": "c"
+          }
+        ],
+        "kind": "BINARY",
+        "value": "/"
+      },
+      "expected": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "kind": "VAR",
+                "value": "a"
+              },
+              {
+                "children": [],
+                "kind": "VAR",
+                "value": "b"
+              }
+            ],
+            "kind": "BINARY",
+            "value": "+"
+          },
+          {
+            "children": [],
+            "kind": "VAR",
+            "value": "c"
+          }
+        ],
+        "kind": "BINARY",
+        "value": "/"
+      },
+      "name": "formula_node_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "description": "说明",
+        "dimension": {
+          "count": 1
+        },
+        "name": "tp",
+        "role": "DV",
+        "unit": "count"
+      },
+      "expected": {
+        "description": "说明",
+        "dimension": {
+          "count": 1
+        },
+        "name": "tp",
+        "role": "DV",
+        "unit": "count"
+      },
+      "name": "variable_spec_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "expected": 2.0,
+        "label": "t1",
+        "note": "用例",
+        "values": {
+          "a": 2.0,
+          "b": 4.0
+        }
+      },
+      "expected": {
+        "expected": 2.0,
+        "label": "t1",
+        "note": "用例",
+        "values": {
+          "a": 2.0,
+          "b": 4.0
+        }
+      },
+      "name": "metric_sample_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "direction": "higher_is_better",
+        "expected_dimension": {},
+        "formula": "(a+b)/c",
+        "metric_id": "F1",
+        "metric_type": "primary",
+        "name": "完整指标",
+        "notes": "备注",
+        "range_max": 1.0,
+        "range_min": 0.0,
+        "samples": [
+          {
+            "expected": 2.0,
+            "label": "t1",
+            "note": "用例",
+            "values": {
+              "a": 2.0,
+              "b": 4.0
+            }
+          }
+        ],
+        "unit": "ratio",
+        "variables": [
+          "a",
+          "b",
+          "c"
+        ],
+        "version": "1.2"
+      },
+      "expected": {
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "direction": "higher_is_better",
+        "expected_dimension": {},
+        "formula": "(a+b)/c",
+        "metric_id": "F1",
+        "metric_type": "primary",
+        "name": "完整指标",
+        "notes": "备注",
+        "range_max": 1.0,
+        "range_min": 0.0,
+        "samples": [
+          {
+            "expected": 2.0,
+            "label": "t1",
+            "note": "用例",
+            "values": {
+              "a": 2.0,
+              "b": 4.0
+            }
+          }
+        ],
+        "unit": "ratio",
+        "variables": [
+          "a",
+          "b",
+          "c"
+        ],
+        "version": "1.2"
+      },
+      "name": "metric_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "approved_at": "2026-01-06T10:00:00+00:00",
+        "approver": "自检角色",
+        "covered_metric_ids": [
+          "P1"
+        ],
+        "evidence_ref": "prereg/027/frozen.json",
+        "method": "书面",
+        "statement": "确认"
+      },
+      "expected": {
+        "approved_at": "2026-01-06T10:00:00+00:00",
+        "approver": "自检角色",
+        "covered_metric_ids": [
+          "P1"
+        ],
+        "evidence_ref": "prereg/027/frozen.json",
+        "method": "书面",
+        "statement": "确认"
+      },
+      "name": "approval_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "frozen_metrics": [
+          {
+            "declared_at": "2026-01-05T09:00:00+00:00",
+            "direction": "higher_is_better",
+            "expected_dimension": {},
+            "formula": "(a+b)/c",
+            "metric_id": "F1",
+            "metric_type": "primary",
+            "name": "完整指标",
+            "notes": "备注",
+            "range_max": 1.0,
+            "range_min": 0.0,
+            "samples": [
+              {
+                "expected": 2.0,
+                "label": "t1",
+                "note": "用例",
+                "values": {
+                  "a": 2.0,
+                  "b": 4.0
+                }
+              }
+            ],
+            "unit": "ratio",
+            "variables": [
+              "a",
+              "b",
+              "c"
+            ],
+            "version": "1.2"
+          }
+        ],
+        "notes": "声明",
+        "primary_metric_id": "F1",
+        "protocol_id": "PR1",
+        "recorded_fingerprint": "abc123"
+      },
+      "expected": {
+        "declared_at": "2026-01-05T09:00:00+00:00",
+        "frozen_metrics": [
+          {
+            "declared_at": "2026-01-05T09:00:00+00:00",
+            "direction": "higher_is_better",
+            "expected_dimension": {},
+            "formula": "(a+b)/c",
+            "metric_id": "F1",
+            "metric_type": "primary",
+            "name": "完整指标",
+            "notes": "备注",
+            "range_max": 1.0,
+            "range_min": 0.0,
+            "samples": [
+              {
+                "expected": 2.0,
+                "label": "t1",
+                "note": "用例",
+                "values": {
+                  "a": 2.0,
+                  "b": 4.0
+                }
+              }
+            ],
+            "unit": "ratio",
+            "variables": [
+              "a",
+              "b",
+              "c"
+            ],
+            "version": "1.2"
+          }
+        ],
+        "notes": "声明",
+        "primary_metric_id": "F1",
+        "protocol_id": "PR1",
+        "recorded_fingerprint": "abc123"
+      },
+      "name": "declaration_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "expect_exception": "division_by_zero",
+        "formula": "(a+b)/(c-c)",
+        "note": "分母恒零",
+        "probe_id": "PZ",
+        "values": {
+          "a": 2.0,
+          "b": 4.0,
+          "c": 3.0
+        }
+      },
+      "expected": {
+        "expect_exception": "division_by_zero",
+        "formula": "(a+b)/(c-c)",
+        "note": "分母恒零",
+        "probe_id": "PZ",
+        "values": {
+          "a": 2.0,
+          "b": 4.0,
+          "c": 3.0
+        }
+      },
+      "name": "formula_probe_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "abs_error": 0.0,
+        "computed": 2.0,
+        "error": "",
+        "expected": 2.0,
+        "matched": true,
+        "metric_id": "S1",
+        "sample_label": "t1",
+        "values": {
+          "a": 2.0,
+          "b": 4.0,
+          "c": 3.0
+        }
+      },
+      "expected": {
+        "abs_error": 0.0,
+        "computed": 2.0,
+        "error": "",
+        "expected": 2.0,
+        "matched": true,
+        "metric_id": "S1",
+        "sample_label": "t1",
+        "values": {
+          "a": 2.0,
+          "b": 4.0,
+          "c": 3.0
+        }
+      },
+      "name": "evaluation_outcome_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "level": "error",
+        "message": "说明",
+        "path": "metrics[0]"
+      },
+      "expected": {
+        "level": "error",
+        "message": "说明",
+        "path": "metrics[0]"
+      },
+      "name": "validation_issue_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "changes": [],
+        "clean": true,
+        "current_count": 1,
+        "current_fingerprint": "f1",
+        "frozen_count": 1,
+        "frozen_fingerprint": "f1",
+        "primary_current": "F1",
+        "primary_declared": "F1",
+        "recorded_fingerprint": "f1"
+      },
+      "expected": {
+        "changes": [],
+        "clean": true,
+        "current_count": 1,
+        "current_fingerprint": "f1",
+        "frozen_count": 1,
+        "frozen_fingerprint": "f1",
+        "primary_current": "F1",
+        "primary_declared": "F1",
+        "recorded_fingerprint": "f1"
+      },
+      "name": "freeze_record_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": {
+        "approval": {
+          "approved_at": "2026-01-06T10:00:00+00:00",
+          "approver": "自检角色",
+          "covered_metric_ids": [
+            "P1"
+          ],
+          "evidence_ref": "prereg/027/frozen.json",
+          "method": "书面",
+          "statement": "确认"
+        },
+        "config": {
+          "value_tolerance": 1e-09
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "declaration": {
+          "declared_at": "2026-01-05T09:00:00+00:00",
+          "frozen_metrics": [
+            {
+              "declared_at": "2026-01-05T09:00:00+00:00",
+              "direction": "higher_is_better",
+              "expected_dimension": {},
+              "formula": "(a+b)/c",
+              "metric_id": "F1",
+              "metric_type": "primary",
+              "name": "完整指标",
+              "notes": "备注",
+              "range_max": 1.0,
+              "range_min": 0.0,
+              "samples": [
+                {
+                  "expected": 2.0,
+                  "label": "t1",
+                  "note": "用例",
+                  "values": {
+                    "a": 2.0,
+                    "b": 4.0
+                  }
+                }
+              ],
+              "unit": "ratio",
+              "variables": [
+                "a",
+                "b",
+                "c"
+              ],
+              "version": "1.2"
+            }
+          ],
+          "notes": "声明",
+          "primary_metric_id": "F1",
+          "protocol_id": "PR1",
+          "recorded_fingerprint": "abc123"
+        },
+        "formula_probes": [
+          {
+            "expect_exception": "division_by_zero",
+            "formula": "(a+b)/(c-c)",
+            "note": "分母恒零",
+            "probe_id": "PZ",
+            "values": {
+              "a": 2.0,
+              "b": 4.0,
+              "c": 3.0
+            }
+          }
+        ],
+        "metrics": [
+          {
+            "declared_at": "2026-01-05T09:00:00+00:00",
+            "direction": "higher_is_better",
+            "expected_dimension": {},
+            "formula": "(a+b)/c",
+            "metric_id": "F1",
+            "metric_type": "primary",
+            "name": "完整指标",
+            "notes": "备注",
+            "range_max": 1.0,
+            "range_min": 0.0,
+            "samples": [
+              {
+                "expected": 2.0,
+                "label": "t1",
+                "note": "用例",
+                "values": {
+                  "a": 2.0,
+                  "b": 4.0
+                }
+              }
+            ],
+            "unit": "ratio",
+            "variables": [
+              "a",
+              "b",
+              "c"
+            ],
+            "version": "1.2"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检",
+        "result_timestamps": [
+          "2026-02-01T00:00:00+00:00"
+        ],
+        "synthetic": true,
+        "upstream_note": "缺失",
+        "upstream_source": "LOCAL_REGISTRY_FALLBACK",
+        "variables": [
+          {
+            "description": "说明",
+            "dimension": {
+              "count": 1
+            },
+            "name": "tp",
+            "role": "DV",
+            "unit": "count"
+          }
+        ]
+      },
+      "expected": {
+        "approval": {
+          "approved_at": "2026-01-06T10:00:00+00:00",
+          "approver": "自检角色",
+          "covered_metric_ids": [
+            "P1"
+          ],
+          "evidence_ref": "prereg/027/frozen.json",
+          "method": "书面",
+          "statement": "确认"
+        },
+        "config": {
+          "value_tolerance": 1e-09
+        },
+        "data_origin": "SYNTHETIC_SELFTEST",
+        "declaration": {
+          "declared_at": "2026-01-05T09:00:00+00:00",
+          "frozen_metrics": [
+            {
+              "declared_at": "2026-01-05T09:00:00+00:00",
+              "direction": "higher_is_better",
+              "expected_dimension": {},
+              "formula": "(a+b)/c",
+              "metric_id": "F1",
+              "metric_type": "primary",
+              "name": "完整指标",
+              "notes": "备注",
+              "range_max": 1.0,
+              "range_min": 0.0,
+              "samples": [
+                {
+                  "expected": 2.0,
+                  "label": "t1",
+                  "note": "用例",
+                  "values": {
+                    "a": 2.0,
+                    "b": 4.0
+                  }
+                }
+              ],
+              "unit": "ratio",
+              "variables": [
+                "a",
+                "b",
+                "c"
+              ],
+              "version": "1.2"
+            }
+          ],
+          "notes": "声明",
+          "primary_metric_id": "F1",
+          "protocol_id": "PR1",
+          "recorded_fingerprint": "abc123"
+        },
+        "formula_probes": [
+          {
+            "expect_exception": "division_by_zero",
+            "formula": "(a+b)/(c-c)",
+            "note": "分母恒零",
+            "probe_id": "PZ",
+            "values": {
+              "a": 2.0,
+              "b": 4.0,
+              "c": 3.0
+            }
+          }
+        ],
+        "metrics": [
+          {
+            "declared_at": "2026-01-05T09:00:00+00:00",
+            "direction": "higher_is_better",
+            "expected_dimension": {},
+            "formula": "(a+b)/c",
+            "metric_id": "F1",
+            "metric_type": "primary",
+            "name": "完整指标",
+            "notes": "备注",
+            "range_max": 1.0,
+            "range_min": 0.0,
+            "samples": [
+              {
+                "expected": 2.0,
+                "label": "t1",
+                "note": "用例",
+                "values": {
+                  "a": 2.0,
+                  "b": 4.0
+                }
+              }
+            ],
+            "unit": "ratio",
+            "variables": [
+              "a",
+              "b",
+              "c"
+            ],
+            "version": "1.2"
+          }
+        ],
+        "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+        "project_title": "自检",
+        "result_timestamps": [
+          "2026-02-01T00:00:00+00:00"
+        ],
+        "synthetic": true,
+        "upstream_note": "缺失",
+        "upstream_source": "LOCAL_REGISTRY_FALLBACK",
+        "variables": [
+          {
+            "description": "说明",
+            "dimension": {
+              "count": 1
+            },
+            "name": "tp",
+            "role": "DV",
+            "unit": "count"
+          }
+        ]
+      },
+      "name": "metrics_dataset_roundtrip",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "self_test_case_count_at_least_40",
+      "passed": true
+    }
+  ],
+  "passed": 100,
+  "step": 27,
+  "total": 100
+}

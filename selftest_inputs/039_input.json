@@ -1,0 +1,172 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "batch": {
+    "batch_id": "SYN-BATCH-039-001",
+    "collected_at": "2026-11-15T08:00:00+00:00",
+    "collector": "synthetic_pipeline_agent",
+    "protocol_ref": "029_data_plan.md"
+  },
+  "licenses": [
+    {
+      "license_id": "LIC-CC-BY-4",
+      "name": "CC-BY-4.0",
+      "requires_attribution": true,
+      "allows_redistribution": true
+    },
+    {
+      "license_id": "LIC-CC0-1",
+      "name": "CC0-1.0",
+      "requires_attribution": false,
+      "allows_redistribution": true
+    }
+  ],
+  "raw_files": [
+    {
+      "source_id": "SRC-STATION-ALPHA",
+      "filename": "station_alpha.csv",
+      "format": "csv",
+      "source_uri": "synthetic://station/alpha/readings",
+      "license_id": "LIC-CC-BY-4",
+      "collected_at": "2026-11-15T08:05:00+00:00",
+      "content": "record_id,temperature_c,salinity_psu,depth_m\nA001,18.4,34.2,12.0\nA002,19.1,34.5,15.5\nA003,17.8,34.0,9.0\n"
+    },
+    {
+      "source_id": "SRC-STATION-BETA",
+      "filename": "station_beta.csv",
+      "format": "csv",
+      "source_uri": "synthetic://station/beta/readings",
+      "license_id": "LIC-CC-BY-4",
+      "collected_at": "2026-11-15T08:12:00+00:00",
+      "content": "record_id,temperature_c,salinity_psu,depth_m\nB001,20.2,35.1,22.0\nB002,19.6,34.8,18.5\nB003,21.0,35.4,25.0\n"
+    },
+    {
+      "source_id": "SRC-STATION-GAMMA",
+      "filename": "station_gamma.csv",
+      "format": "csv",
+      "source_uri": "synthetic://station/gamma/readings",
+      "license_id": "LIC-CC-BY-4",
+      "collected_at": "2026-11-15T08:19:00+00:00",
+      "content": "record_id,temperature_c,salinity_psu,depth_m\nC001,16.5,33.6,7.0\nC002,17.2,33.9,10.5\nC003,15.9,33.3,5.0\n"
+    },
+    {
+      "source_id": "SRC-FIELD-NOTES",
+      "filename": "field_notes.txt",
+      "format": "txt",
+      "source_uri": "synthetic://field/notes",
+      "license_id": "LIC-CC0-1",
+      "collected_at": "2026-11-15T08:25:00+00:00",
+      "content": "现场记录（合成自检材料）：三处站位采样，温度单位摄氏度，盐度单位 PSU，深度单位米。\n本文件为只读留存的原始文本，不参与表头一致性比对。\n"
+    }
+  ],
+  "data_dictionary": [
+    {
+      "field_name": "record_id",
+      "dtype": "string",
+      "unit": "",
+      "value_range": "regex:^[A-Z][0-9]{3}$",
+      "missing_code": "NA",
+      "source_file": "station_alpha.csv",
+      "description": "站位观测记录唯一编号"
+    },
+    {
+      "field_name": "temperature_c",
+      "dtype": "float",
+      "unit": "degC",
+      "value_range": "numeric:10.0:25.0",
+      "missing_code": "-999",
+      "source_file": "station_alpha.csv",
+      "description": "现场测得水温"
+    },
+    {
+      "field_name": "salinity_psu",
+      "dtype": "float",
+      "unit": "PSU",
+      "value_range": "numeric:30.0:38.0",
+      "missing_code": "-999",
+      "source_file": "station_alpha.csv",
+      "description": "实用盐度读数"
+    },
+    {
+      "field_name": "depth_m",
+      "dtype": "float",
+      "unit": "m",
+      "value_range": "numeric:0.0:50.0",
+      "missing_code": "-999",
+      "source_file": "station_alpha.csv",
+      "description": "采样点水深"
+    },
+    {
+      "field_name": "record_id",
+      "dtype": "string",
+      "unit": "",
+      "value_range": "regex:^[A-Z][0-9]{3}$",
+      "missing_code": "NA",
+      "source_file": "station_beta.csv",
+      "description": "站位观测记录唯一编号"
+    },
+    {
+      "field_name": "temperature_c",
+      "dtype": "float",
+      "unit": "degC",
+      "value_range": "numeric:10.0:25.0",
+      "missing_code": "-999",
+      "source_file": "station_beta.csv",
+      "description": "现场测得水温"
+    },
+    {
+      "field_name": "salinity_psu",
+      "dtype": "float",
+      "unit": "PSU",
+      "value_range": "numeric:30.0:38.0",
+      "missing_code": "-999",
+      "source_file": "station_beta.csv",
+      "description": "实用盐度读数"
+    },
+    {
+      "field_name": "depth_m",
+      "dtype": "float",
+      "unit": "m",
+      "value_range": "numeric:0.0:50.0",
+      "missing_code": "-999",
+      "source_file": "station_beta.csv",
+      "description": "采样点水深"
+    },
+    {
+      "field_name": "record_id",
+      "dtype": "string",
+      "unit": "",
+      "value_range": "regex:^[A-Z][0-9]{3}$",
+      "missing_code": "NA",
+      "source_file": "station_gamma.csv",
+      "description": "站位观测记录唯一编号"
+    },
+    {
+      "field_name": "temperature_c",
+      "dtype": "float",
+      "unit": "degC",
+      "value_range": "numeric:10.0:25.0",
+      "missing_code": "-999",
+      "source_file": "station_gamma.csv",
+      "description": "现场测得水温"
+    },
+    {
+      "field_name": "salinity_psu",
+      "dtype": "float",
+      "unit": "PSU",
+      "value_range": "numeric:30.0:38.0",
+      "missing_code": "-999",
+      "source_file": "station_gamma.csv",
+      "description": "实用盐度读数"
+    },
+    {
+      "field_name": "depth_m",
+      "dtype": "float",
+      "unit": "m",
+      "value_range": "numeric:0.0:50.0",
+      "missing_code": "-999",
+      "source_file": "station_gamma.csv",
+      "description": "采样点水深"
+    }
+  ]
+}

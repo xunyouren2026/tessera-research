@@ -1,0 +1,269 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC SELF-TEST MATERIAL - NOT RESEARCH EVIDENCE",
+  "batch_label": "合成自检批次",
+  "thresholds": {
+    "min_revised_chars": 6,
+    "strict_original_grade": true,
+    "allow_identical_revised_text": false,
+    "require_hedge_marker": true,
+    "hedge_required_at_or_below": "C",
+    "duplicate_comment_jaccard": 0.95,
+    "max_text_shrink_ratio": 0.5
+  },
+  "claims": [
+    {
+      "claim_id": "SC01",
+      "grade": "C",
+      "text": "合成表述一：合成分组与合成标记之间存在关联。",
+      "evidence_ids": [
+        "SE1"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC02",
+      "grade": "B",
+      "text": "合成表述二：合成干预导致合成结局发生变化。",
+      "evidence_ids": [
+        "SE2"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC03",
+      "grade": "A",
+      "text": "合成表述三：该合成机制可推广到全部合成场景。",
+      "evidence_ids": [
+        "SE3"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC04",
+      "grade": "D",
+      "text": "合成分组的合成取值高于合成对照。",
+      "evidence_ids": [
+        "SE4"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC05",
+      "grade": "C",
+      "text": "合成评分与合成等级之间呈单调关系。",
+      "evidence_ids": [
+        "SE5"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC06",
+      "grade": "B",
+      "text": "合成处理使合成指标升高。",
+      "evidence_ids": [],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC07",
+      "grade": "D",
+      "text": "合成样本中观察到合成副产物。",
+      "evidence_ids": [
+        "SE7"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC08",
+      "grade": "A",
+      "text": "合成通路是合成效应的唯一原因。",
+      "evidence_ids": [
+        "SE8"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC09",
+      "grade": "C",
+      "text": "合成条件改变时合成读数同步变化。",
+      "evidence_ids": [
+        "SE9"
+      ],
+      "history": [],
+      "source": "合成自检材料",
+      "note": ""
+    },
+    {
+      "claim_id": "SC10",
+      "grade": "B",
+      "text": "合成重复实验给出一致的合成读数。",
+      "evidence_ids": [
+        "SE10"
+      ],
+      "history": [
+        {
+          "kind": "INITIAL_GRADE",
+          "seq": 0,
+          "claim_id": "SC10",
+          "source_comment_id": "",
+          "prev_grade": "",
+          "new_grade": "B",
+          "reason": "合成自检材料的初始登记",
+          "ts": "2020-01-01T00:00:00+00:00",
+          "prev_text_sha256": "",
+          "new_text_sha256": ""
+        }
+      ],
+      "source": "合成自检材料",
+      "note": ""
+    }
+  ],
+  "comments": [
+    {
+      "comment_id": "RC01",
+      "claim_id": "SC03",
+      "original_grade": "A",
+      "suggested_grade": "C",
+      "comment_type": "extrapolation",
+      "reason": "该表述把合成机制外推到全部场景，超出合成子集记录能支持的范围。",
+      "revised_text": "在合成子集内，该合成机制可能与合成结局存在关联。",
+      "reviewer": "合成审阅人甲",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 1,
+      "note": ""
+    },
+    {
+      "comment_id": "RC02",
+      "claim_id": "SC02",
+      "original_grade": "B",
+      "suggested_grade": "D",
+      "comment_type": "overstated",
+      "reason": "合成干预与结局的证据为观察性记录，因果方向未被设计支持。",
+      "revised_text": "合成干预与合成结局同时出现变化，尚不能判断方向。",
+      "reviewer": "合成审阅人甲",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 2,
+      "note": ""
+    },
+    {
+      "comment_id": "RC03",
+      "claim_id": "SC06",
+      "original_grade": "B",
+      "suggested_grade": "E",
+      "comment_type": "evidence_unsupported",
+      "reason": "该断言无已登记证据，按证据不支持处理，只保留观察记录。",
+      "revised_text": "合成处理与合成指标的关系目前仅能作为观察记录，尚未验证。",
+      "reviewer": "合成审阅人乙",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 3,
+      "note": ""
+    },
+    {
+      "comment_id": "RC04",
+      "claim_id": "SC01",
+      "original_grade": "C",
+      "suggested_grade": "D",
+      "comment_type": "overstated",
+      "reason": "合成标记的组间差异未给出方向，关联强度被写成了比较。",
+      "revised_text": "合成标记在合成分组中的分布可能不同，差异方向不确定。",
+      "reviewer": "合成审阅人乙",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 4,
+      "note": ""
+    },
+    {
+      "comment_id": "RC05",
+      "claim_id": "SC04",
+      "original_grade": "D",
+      "suggested_grade": "E",
+      "comment_type": "uncertainty_missing",
+      "reason": "合成取值差异仅为记录，缺少不确定性与范围限定。",
+      "revised_text": "合成分组的合成取值与合成对照的差异仅为观察记录，不能据此推断。",
+      "reviewer": "合成审阅人丙",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 5,
+      "note": ""
+    },
+    {
+      "comment_id": "RC06",
+      "claim_id": "SC05",
+      "original_grade": "C",
+      "suggested_grade": "C",
+      "comment_type": "wording",
+      "reason": "复核后认为该表述强度与证据匹配，无需降级。",
+      "revised_text": "",
+      "reviewer": "合成审阅人丙",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 6,
+      "note": ""
+    },
+    {
+      "comment_id": "RC07",
+      "claim_id": "SC08",
+      "original_grade": "A",
+      "suggested_grade": "E",
+      "comment_type": "extrapolation",
+      "reason": "机制断言只来自同时出现的观察，不能支撑通路归因。",
+      "revised_text": "合成通路与合成效应可能同时出现，不能排除其他来源，机制尚不能确认。",
+      "reviewer": "合成审阅人甲",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 7,
+      "note": ""
+    },
+    {
+      "comment_id": "RC08",
+      "claim_id": "SC10",
+      "original_grade": "B",
+      "suggested_grade": "C",
+      "comment_type": "overstated",
+      "reason": "第一段合成重复仅支持关联，建议先降到关联级。",
+      "revised_text": "合成重复实验的合成读数可能一致，但仅在合成子集内观察到。",
+      "reviewer": "合成审阅人乙",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 8,
+      "note": ""
+    },
+    {
+      "comment_id": "RC09",
+      "claim_id": "SC10",
+      "original_grade": "C",
+      "suggested_grade": "D",
+      "comment_type": "uncertainty_missing",
+      "reason": "同一主张复核显示差异可被合成噪声解释，继续降到描述级。",
+      "revised_text": "合成重复实验的合成读数差异可能来自合成噪声，有待更多重复。",
+      "reviewer": "合成审阅人丙",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 9,
+      "note": ""
+    },
+    {
+      "comment_id": "RC10",
+      "claim_id": "SC09",
+      "original_grade": "C",
+      "suggested_grade": "D",
+      "comment_type": "overstated",
+      "reason": "合成读数同步变化缺少方向证据，因果措辞过强。",
+      "revised_text": "合成条件改变时合成读数可能同步变化，尚不能确认因果关系。",
+      "reviewer": "合成审阅人甲",
+      "issued_at": "2020-01-01T00:00:00+00:00",
+      "order_index": 10,
+      "note": ""
+    }
+  ]
+}

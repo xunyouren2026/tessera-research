@@ -1,0 +1,201 @@
+{
+  "acceptance_criteria": "每条引用有存在性+支持度结论；格式错误/不支持项列修订清单",
+  "artifacts": [
+    "084_citation_details.csv",
+    "084_revision_list.csv",
+    "084_citation_check.json",
+    "084_citation_check.md",
+    "084_self_test.json",
+    "084_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "题录 6 条，均含存在性结论与非空说明、支持度结论=True",
+      "evidence": "084_citation_check.json",
+      "name": "every_reference_has_both_conclusions",
+      "passed": true
+    },
+    {
+      "detail": "正文引用 9 条，均含支持度结论与说明=True",
+      "evidence": "084_citation_details.csv",
+      "name": "every_citation_has_support_conclusion",
+      "passed": true
+    },
+    {
+      "detail": "逐条重算存在性结论与记录一致=True（6 条）",
+      "evidence": "084_citation_check.json",
+      "name": "existence_verdict_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "重算 DOI 合规 6 条，记录 6，逐条一致=True",
+      "evidence": "084_citation_check.json",
+      "name": "doi_flags_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "重算 9 条已解析引用的支持度，不一致 无",
+      "evidence": "084_citation_check.json",
+      "name": "support_scores_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "问题 4 项需修订，清单 4 项，逐项一致=True",
+      "evidence": "084_revision_list.csv",
+      "name": "revision_list_covers_issues",
+      "passed": true
+    },
+    {
+      "detail": "CSV 4 行 / JSON 4 项，ID 与代码逐行一致=True",
+      "evidence": "084_revision_list.csv",
+      "name": "revision_csv_matches_json",
+      "passed": true
+    },
+    {
+      "detail": "明细 CSV 9 行 / 引用 9 条；逐行一致=True",
+      "evidence": "084_citation_details.csv",
+      "name": "detail_csv_matches_citations",
+      "passed": true
+    },
+    {
+      "detail": "存在性分项和 6/6，支持度分项和 9/9，严重度和 5/5",
+      "evidence": "084_citation_check.json",
+      "name": "stats_consistent",
+      "passed": true
+    },
+    {
+      "detail": "约束 12 行，必备项齐备=True，逐行可复算=True，未通过 0 项",
+      "evidence": "084_citation_check.json",
+      "name": "constraint_table_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "重算 4fa5f4cfef54799e… vs 记录 4fa5f4cfef54799e…",
+      "evidence": "084_citation_check.json",
+      "name": "fingerprint_recomputable",
+      "passed": true
+    },
+    {
+      "detail": "存在性段落含 6/6 个键，支持度段落非空=True，报告含未联网声明=True",
+      "evidence": "084_citation_check.md",
+      "name": "report_states_conclusions_and_scope",
+      "passed": true
+    },
+    {
+      "detail": "scope=offline_metadata_rules_only，network_checked=False",
+      "evidence": "084_citation_check.json",
+      "name": "network_scope_declared",
+      "passed": true
+    },
+    {
+      "detail": "9 条引用与题录键集合一致，悬空项均标注 citation_dangling=True",
+      "evidence": "084_citation_check.json",
+      "name": "citation_resolution_consistent",
+      "passed": true
+    },
+    {
+      "detail": "上游 082_full_draft_v1/outputs/082_references.csv SHA 一致=True，键匹配 0",
+      "evidence": "084_citation_check.json",
+      "name": "upstream_record_consistent",
+      "passed": true
+    },
+    {
+      "detail": "模式 selftest，合成声明=存在",
+      "evidence": "084_citation_check.md",
+      "name": "mode_notice_consistent",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 149/149 通过，要求 >= 40 且全过",
+      "evidence": "084_self_test.json",
+      "name": "module_self_test_sufficient",
+      "passed": true
+    },
+    {
+      "detail": "主产物 084_citation_check.json 存在",
+      "evidence": "084_citation_verification/outputs/084_citation_check.json",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 17 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 2 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_082']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:29+00:00",
+  "metrics": {
+    "citation_total": 9,
+    "constraint_failed": 0,
+    "constraint_total": 12,
+    "dangling_total": 0,
+    "data_origins": [
+      {
+        "name": "084_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/084_input.json",
+        "rows": 1,
+        "sha256": "020ab775f6268ec93cc8e8406618bba5057ff22744af973038aeb2e540984daa"
+      },
+      {
+        "name": "upstream_082",
+        "origin": "UPSTREAM_STEP_082",
+        "path": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+        "rows": 1,
+        "sha256": "b2c875caccf57f59a8807901e0ea8859cb67dcff8f920e5e1a85a0337f21fdaa"
+      }
+    ],
+    "doi_valid_rate": 1.0,
+    "error_total": 0,
+    "existence_consistent_rate": 1.0,
+    "fingerprint": "4fa5f4cfef54799e1f590dc2f92911c6288ee78fe146a4e55af9dece2126f600",
+    "info_total": 2,
+    "issue_total": 5,
+    "mode": "selftest",
+    "network_checked": false,
+    "out_of_context_total": 0,
+    "reference_total": 6,
+    "revision_total": 4,
+    "score_max": 0.922581,
+    "score_mean": 0.899333,
+    "score_min": 0.875472,
+    "self_test_passed": 149,
+    "self_test_total": 149,
+    "support_classified_rate": 1.0,
+    "uncited_total": 0,
+    "unsupported_rate": 0.0,
+    "upstream_available": true,
+    "upstream_missing_keys": 6,
+    "verification_scope": "offline_metadata_rules_only",
+    "warning_total": 3
+  },
+  "mode": "selftest",
+  "note": "逐条给出存在性（离线元数据口径）与支持度结论；未联网核验，DOI 格式合法不等于文献存在；修订清单由字段问题与不支持/弱支持/断章取义项推导",
+  "ok": true,
+  "passed": true,
+  "requires_human": false,
+  "slug": "citation_verification",
+  "started_at": "2026-12-27T04:27:29+00:00",
+  "step": 84
+}

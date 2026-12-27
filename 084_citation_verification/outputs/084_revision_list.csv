@@ -1,0 +1,5 @@
+revision_id,target_type,target_key,issue_code,severity,field,detail,action,evidence
+V001,reference,syn2023unc,author_style,warning,authors,作者书写需规范：['Zhang'],把作者统一为“姓 + 首字母”或完整中文姓名，去掉 et al,084_revision_list.csv
+V002,reference,syn2024robust,title_style,warning,title,标题以句点结尾,去掉标题末尾句点，并核对大小写,084_revision_list.csv
+V003,global,step:082,upstream_reference_missing,warning,key,"6 个引用键未出现在 082 参考文献表：['syn2019base', 'syn2020survey', 'syn2021seg', 'syn2022eval', 'syn2023unc', 'syn2024robust']",该键未出现在 082 参考文献表中：核对两处题录,084_revision_list.csv
+V004,reference,syn2020survey,volume_missing,info,volume,题录没有卷号,补卷号（若该刊有卷号）,084_revision_list.csv

@@ -1,0 +1,67 @@
+{
+  "algorithm": "有向依赖图 BFS 最短深度 + Kahn 拓扑排序 + DFS 三色环检测",
+  "impact": {
+    "affected_nodes": [
+      "stage.data_collection",
+      "stage.final_design",
+      "stage.stat_analysis"
+    ],
+    "changed_target_count": 1,
+    "cycle_detection_performed": true,
+    "cycles": [],
+    "depths": {
+      "stage.data_collection": 1,
+      "stage.final_design": 2,
+      "stage.stat_analysis": 1,
+      "var.sample_size": 0
+    },
+    "has_cycle": false,
+    "impact_scores": {
+      "stage.data_collection": 0.874928,
+      "stage.final_design": 0.788145,
+      "stage.stat_analysis": 0.874928,
+      "var.sample_size": 0.933193
+    },
+    "max_depth": 2,
+    "per_change": [
+      {
+        "affected": [
+          "stage.data_collection",
+          "stage.final_design",
+          "stage.stat_analysis"
+        ],
+        "failure_id": "DES-0002",
+        "item_id": "CH-SIZE-01",
+        "kind": "variable",
+        "kind_label": "变量",
+        "mapped": true,
+        "max_depth": 2,
+        "reachable": [
+          "stage.data_collection",
+          "stage.final_design",
+          "stage.stat_analysis",
+          "var.sample_size"
+        ],
+        "target": "var.sample_size"
+      }
+    ],
+    "reachable_count": 4,
+    "start_nodes": [
+      "var.sample_size"
+    ],
+    "topological_order": [
+      "cond.orientation",
+      "proc.annotation",
+      "proc.data_validation",
+      "var.chirality_ratio",
+      "cond.chirality",
+      "metric.primary_endpoint",
+      "var.sample_size",
+      "stage.data_collection",
+      "stage.stat_analysis",
+      "stage.final_design"
+    ],
+    "unmapped_targets": []
+  },
+  "note": "边方向表示变更影响的传播方向；深度为距最近变更源的最短边数"
+}

@@ -1,0 +1,142 @@
+{
+  "claim_count": 4,
+  "claims": [
+    {
+      "canonical_unit": "kg_per_0.2mg_cm2",
+      "canonical_value": null,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F01",
+      "conditions": [
+        "homochiral_pairing"
+      ],
+      "definition": "同手性配对界面粘附",
+      "dimension": "unknown",
+      "evidence_refs": [
+        "doi:10.1002/adma.73961",
+        "019_extraction_table.json#P01"
+      ],
+      "matched_terms": [
+        "increase",
+        "increased"
+      ],
+      "method": "macroscopic_adhesion_and_AFM",
+      "metric": "macroscale_adhesion",
+      "polarity": "increase",
+      "polarity_confidence": 1.0,
+      "population": "fluoroalkylated_binaphthyl_amphiphile_film",
+      "sample_desc": "轴手性氟烷基两亲膜",
+      "sample_size": 0,
+      "source": "Crossref DOI 10.1002/adma.73961 (Adv. Mater. 2026) abstract",
+      "stance_raw": "support",
+      "statement": "同手性膜呈现强界面粘附并可承重 3 kg/0.2 mg·cm^-2，异手性或外消旋配对几乎无粘附",
+      "study_id": "P01",
+      "topic": "chirality_vs_adhesion_strength",
+      "unit": "kg_per_0.2mg_cm2",
+      "value": 3.0
+    },
+    {
+      "canonical_unit": "",
+      "canonical_value": null,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F02",
+      "conditions": [
+        "racemic_L_plus_D",
+        "tyrosinase_oxidative_polymerization"
+      ],
+      "definition": "薄膜弹性模量/刚度（非宏观粘接强度）",
+      "dimension": "unknown",
+      "evidence_refs": [
+        "doi:10.1038/s41467-023-38845-3"
+      ],
+      "matched_terms": [
+        "increase",
+        "increased",
+        "increases",
+        "stronger",
+        "增加",
+        "提高",
+        "更强"
+      ],
+      "method": "enzymatic_oxidative_polymerization",
+      "metric": "elastic_modulus",
+      "polarity": "increase",
+      "polarity_confidence": 1.0,
+      "population": "L-DOPA_self_assembled_film",
+      "sample_desc": "L-DOPA 酶氧化聚合自组装膜",
+      "sample_size": 0,
+      "source": "Crossref DOI 10.1038/s41467-023-38845-3 (Nat. Commun. 2023) abstract",
+      "stance_raw": "oppose",
+      "statement": "L+D 外消旋混合物共组装的氧化产物结合能增加、分子间作用力更强，显著提高弹性模量（刚度），但未直接测量宏观粘接强度",
+      "study_id": "DOPA-POLY",
+      "topic": "chirality_vs_adhesion_strength",
+      "unit": "",
+      "value": null
+    },
+    {
+      "canonical_unit": "orders_of_magnitude",
+      "canonical_value": null,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F03",
+      "conditions": [
+        "parallel_groove_alignment"
+      ],
+      "definition": "粘附各向异性系数=最大粘附/最小粘附",
+      "dimension": "unknown",
+      "evidence_refs": [
+        "doi:10.1002/admi.201801268"
+      ],
+      "matched_terms": [],
+      "method": "moire_pattern_alignment_dry_adhesion",
+      "metric": "adhesion_force",
+      "polarity": "unknown",
+      "polarity_confidence": 0.0,
+      "population": "rectangular_grooved_polymer_surfaces",
+      "sample_desc": "同矩形沟槽 PDMS 类聚合物表面",
+      "sample_size": 0,
+      "source": "Crossref DOI 10.1002/admi.201801268 (Adv. Mater. Interfaces 2018) abstract",
+      "stance_raw": "support",
+      "statement": "两相同矩形沟槽聚合物表面：沟槽彼此平行时粘附最强，垂直交叉时最弱，改变对准状态可使粘附件变化超过两个数量级",
+      "study_id": "ORIENT-GROOVE",
+      "topic": "orientation_vs_adhesion_anisotropy",
+      "unit": "orders_of_magnitude",
+      "value": 2.0
+    },
+    {
+      "canonical_unit": "fraction",
+      "canonical_value": 0.5,
+      "ci_high": null,
+      "ci_low": null,
+      "claim_id": "F04",
+      "conditions": [
+        "director_perpendicular_to_substrate"
+      ],
+      "definition": "探针粘性测试 tack 能",
+      "dimension": "proportion",
+      "evidence_refs": [
+        "arXiv:1208.2348"
+      ],
+      "matched_terms": [
+        "larger"
+      ],
+      "method": "nematic_dumbbell_constitutive_model_probe_tack",
+      "metric": "tack_energy",
+      "polarity": "increase",
+      "polarity_confidence": 1.0,
+      "population": "nematic_liquid_crystal_elastomer",
+      "sample_desc": "向列相 LCE 压敏胶模型",
+      "sample_size": 0,
+      "source": "arXiv:1208.2348 (Tack energy and switchable adhesion of liquid crystal elastomers) abstract",
+      "stance_raw": "support",
+      "statement": "向列型液晶弹性体：指向矢平行于基底时 tack energy 比各向同性状态高两倍以上，垂直时比各向同性低约 50%",
+      "study_id": "ORIENT-LCE",
+      "topic": "orientation_vs_adhesion_anisotropy",
+      "unit": "%",
+      "value": 50.0
+    }
+  ],
+  "data_origin": "RESEARCHER_INPUT",
+  "step": 22
+}

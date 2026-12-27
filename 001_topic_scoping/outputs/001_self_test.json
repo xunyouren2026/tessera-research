@@ -1,0 +1,578 @@
+{
+  "cases": [
+    {
+      "actual": "topic_scoping",
+      "expected": "topic_scoping",
+      "name": "spec_num_matches",
+      "passed": true
+    },
+    {
+      "actual": "10.1234/abc.2025",
+      "expected": "10.1234/abc.2025",
+      "name": "doi_from_url",
+      "passed": true
+    },
+    {
+      "actual": "10.5555/xyz_1",
+      "expected": "10.5555/xyz_1",
+      "name": "doi_prefixed",
+      "passed": true
+    },
+    {
+      "actual": "10.1000/182",
+      "expected": "10.1000/182",
+      "name": "doi_bare",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "doi_reject_cjk",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "doi_validate_good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "doi_validate_bad",
+      "passed": true
+    },
+    {
+      "actual": "https://doi.org/10.1000/182",
+      "expected": "https://doi.org/10.1000/182",
+      "name": "doi_resolve_url",
+      "passed": true
+    },
+    {
+      "actual": "2401.01234v2",
+      "expected": "2401.01234v2",
+      "name": "arxiv_new",
+      "passed": true
+    },
+    {
+      "actual": "2305.12345",
+      "expected": "2305.12345",
+      "name": "arxiv_abs_url",
+      "passed": true
+    },
+    {
+      "actual": "cs.lg/0101001",
+      "expected": "cs.lg/0101001",
+      "name": "arxiv_old",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "arxiv_invalid",
+      "passed": true
+    },
+    {
+      "actual": "https://example.com/path",
+      "expected": "https://example.com/path",
+      "name": "url_normalize",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "url_invalid",
+      "passed": true
+    },
+    {
+      "actual": "0306406152",
+      "expected": "0306406152",
+      "name": "isbn10_valid",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "isbn10_invalid",
+      "passed": true
+    },
+    {
+      "actual": "9783161484100",
+      "expected": "9783161484100",
+      "name": "isbn13_valid",
+      "passed": true
+    },
+    {
+      "actual": "doi",
+      "expected": "doi",
+      "name": "classify_doi",
+      "passed": true
+    },
+    {
+      "actual": "event",
+      "expected": "event",
+      "name": "classify_event",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "classify_event_bad_raises",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_iso",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-04",
+      "expected": "2025-03-04",
+      "name": "date_slash",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-01",
+      "expected": "2025-03-01",
+      "name": "date_month",
+      "passed": true
+    },
+    {
+      "actual": "2025-01-01",
+      "expected": "2025-01-01",
+      "name": "date_year",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_cn",
+      "passed": true
+    },
+    {
+      "actual": "2025-03-14",
+      "expected": "2025-03-14",
+      "name": "date_datetime",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "date_invalid_raises",
+      "passed": true
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "name": "months_between",
+      "passed": true
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "name": "months_between_partial",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "recent_true",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "recent_false",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "recent_future_tolerance",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_kitten",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "levenshtein_empty",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "levenshtein_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "name": "normalized_sim",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaro_identical",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "jaro_winkler_ge_jaro",
+      "passed": true
+    },
+    {
+      "actual": 0.9611111111111111,
+      "expected": 0.9611111111111111,
+      "name": "jaro_winkler_value",
+      "passed": true
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "name": "jaccard_identical",
+      "passed": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "jaccard_disjoint",
+      "passed": true
+    },
+    {
+      "actual": "af63f54c86021707",
+      "expected": "af63f54c86021707",
+      "name": "title_fingerprint_stable",
+      "passed": true
+    },
+    {
+      "actual": "hello-world-2025",
+      "expected": "hello-world-2025",
+      "name": "slugify",
+      "passed": true
+    },
+    {
+      "actual": "doi",
+      "expected": "doi",
+      "name": "build_evidence_kind",
+      "passed": true
+    },
+    {
+      "actual": "2025-06-01",
+      "expected": "2025-06-01",
+      "name": "build_evidence_date",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "build_evidence_no_verify_yet",
+      "passed": true
+    },
+    {
+      "actual": "format_valid_local",
+      "expected": "format_valid_local",
+      "name": "offline_level",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "offline_no_metadata_claim",
+      "passed": true
+    },
+    {
+      "actual": "https://doi.org/10.1000/182",
+      "expected": "https://doi.org/10.1000/182",
+      "name": "offline_url",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "build_evidence_requires_date",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_keeps_one",
+      "passed": true
+    },
+    {
+      "actual": "duplicate_identifier",
+      "expected": "duplicate_identifier",
+      "name": "dedup_reason",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "dedup_fuzzy",
+      "passed": true
+    },
+    {
+      "actual": "fuzzy_duplicate",
+      "expected": "fuzzy_duplicate",
+      "name": "dedup_fuzzy_reason",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "conflict_detected",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "schema_no_errors",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "confirmation_valid",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "confirmation_invalid_detected",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "score_two",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "score_ranked_first",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "score_bounded",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "score_more_evidence_higher",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "score_summary_total",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "render_evidence_rows",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "render_direction_rows",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_both_directions",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_verification_levels",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "report_has_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "actual": {
+        "created_at": "",
+        "evidence": [
+          {
+            "date": "2025-06-01",
+            "direction_id": "D1",
+            "identifier": "10.1000/182",
+            "kind": "doi",
+            "metadata_verified": false,
+            "note": "",
+            "raw": "10.1000/182",
+            "title": "",
+            "url": "https://doi.org/10.1000/182",
+            "venue": "",
+            "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+            "verification_level": "format_valid_local"
+          },
+          {
+            "date": "2025-09-01",
+            "direction_id": "D1",
+            "identifier": "2401.01234",
+            "kind": "arxiv",
+            "metadata_verified": false,
+            "note": "",
+            "raw": "arXiv:2401.01234",
+            "title": "",
+            "url": "https://arxiv.org/abs/2401.01234",
+            "venue": "",
+            "verification_detail": "arXiv ID 语法通过；未联网核对元数据",
+            "verification_level": "format_valid_local"
+          }
+        ],
+        "id": "D1",
+        "keywords": [],
+        "motivation": "因为近年出现可核验的方法学缺口，值得现在研究",
+        "title": "可信科研智能体"
+      },
+      "expected": {
+        "created_at": "",
+        "evidence": [
+          {
+            "date": "2025-06-01",
+            "direction_id": "D1",
+            "identifier": "10.1000/182",
+            "kind": "doi",
+            "metadata_verified": false,
+            "note": "",
+            "raw": "10.1000/182",
+            "title": "",
+            "url": "https://doi.org/10.1000/182",
+            "venue": "",
+            "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+            "verification_level": "format_valid_local"
+          },
+          {
+            "date": "2025-09-01",
+            "direction_id": "D1",
+            "identifier": "2401.01234",
+            "kind": "arxiv",
+            "metadata_verified": false,
+            "note": "",
+            "raw": "arXiv:2401.01234",
+            "title": "",
+            "url": "https://arxiv.org/abs/2401.01234",
+            "venue": "",
+            "verification_detail": "arXiv ID 语法通过；未联网核对元数据",
+            "verification_level": "format_valid_local"
+          }
+        ],
+        "id": "D1",
+        "keywords": [],
+        "motivation": "因为近年出现可核验的方法学缺口，值得现在研究",
+        "title": "可信科研智能体"
+      },
+      "name": "roundtrip_direction",
+      "passed": true
+    },
+    {
+      "actual": {
+        "date": "2025-06-01",
+        "direction_id": "D1",
+        "identifier": "10.1000/182",
+        "kind": "doi",
+        "metadata_verified": false,
+        "note": "",
+        "raw": "10.1000/182",
+        "title": "",
+        "url": "https://doi.org/10.1000/182",
+        "venue": "",
+        "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+        "verification_level": "format_valid_local"
+      },
+      "expected": {
+        "date": "2025-06-01",
+        "direction_id": "D1",
+        "identifier": "10.1000/182",
+        "kind": "doi",
+        "metadata_verified": false,
+        "note": "",
+        "raw": "10.1000/182",
+        "title": "",
+        "url": "https://doi.org/10.1000/182",
+        "venue": "",
+        "verification_detail": "DOI 语法与注册者前缀规则通过；仅本地格式校验，未联网核对元数据",
+        "verification_level": "format_valid_local"
+      },
+      "name": "roundtrip_evidence",
+      "passed": true
+    },
+    {
+      "actual": "doi:10.1000/182",
+      "expected": "doi:10.1000/182",
+      "name": "identifier_key_stable",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "summarize_dates",
+      "passed": true
+    },
+    {
+      "actual": "crossref_verified",
+      "expected": "crossref_verified",
+      "name": "crossref_fake_ok",
+      "passed": true
+    },
+    {
+      "actual": "A Real Title",
+      "expected": "A Real Title",
+      "name": "crossref_fake_metadata",
+      "passed": true
+    },
+    {
+      "actual": "network_unavailable",
+      "expected": "network_unavailable",
+      "name": "crossref_network_error",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "crossref_never_fakes_verified",
+      "passed": true
+    },
+    {
+      "actual": "unverifiable",
+      "expected": "unverifiable",
+      "name": "crossref_bad_doi_no_network",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "online_sets_metadata_verified",
+      "passed": true
+    },
+    {
+      "actual": "crossref_verified",
+      "expected": "crossref_verified",
+      "name": "online_level",
+      "passed": true
+    }
+  ],
+  "passed": 79,
+  "total": 79
+}

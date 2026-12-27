@@ -1,0 +1,227 @@
+{
+  "acceptance_criteria": "每个弱点（未复算/矛盾/阴性/缺基线）至少一题；答不知道的预案成文",
+  "artifacts": [
+    "091_qa_bank.md",
+    "091_qa_bank.json",
+    "091_weakness_coverage.csv",
+    "091_fallback_plans.csv",
+    "091_self_test.json",
+    "091_verification.json"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 091_qa_bank.md 字符 5246，问题 8 条，缺失编号 []",
+      "evidence": "091_qa_bank.md",
+      "name": "qa_bank_contains_every_question",
+      "passed": true
+    },
+    {
+      "detail": "弱点 6 条，未覆盖（覆盖差集）[]；产物记录 []",
+      "evidence": "091_weakness_coverage.csv",
+      "name": "every_weakness_has_at_least_one_question",
+      "passed": true
+    },
+    {
+      "detail": "规格点名类型 ('uncalculated', 'contradiction', 'negative', 'missing_baseline')，本步已登记分母的类型 ['contradiction', 'missing_baseline', 'negative', 'uncalculated']，缺登记类型 []",
+      "evidence": "091_qa_bank.json",
+      "name": "mandatory_weakness_types_have_denominator",
+      "passed": true
+    },
+    {
+      "detail": "类型 6 类，分母合计 6（弱点总数 6），与产物一致=True",
+      "evidence": "091_qa_bank.json",
+      "name": "type_denominators_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "逐类复算覆盖率与分母自洽=True，类型数 6",
+      "evidence": "091_qa_bank.json",
+      "name": "coverage_ratios_consistent_with_denominators",
+      "passed": true
+    },
+    {
+      "detail": "按类型权重复算加权覆盖指数 1.0，产物记录 1.0",
+      "evidence": "091_qa_bank.json",
+      "name": "weighted_coverage_index_recomputed",
+      "passed": true
+    },
+    {
+      "detail": "问题 8 道，孤立问题 []；产物记录 []",
+      "evidence": "091_qa_bank.json",
+      "name": "every_question_targets_weakness_or_method_point",
+      "passed": true
+    },
+    {
+      "detail": "悬空弱点引用 []，悬空方法学要点引用 []；产物记录 []",
+      "evidence": "091_qa_bank.json",
+      "name": "no_dangling_question_references",
+      "passed": true
+    },
+    {
+      "detail": "承认不知道 3 题，预案未成文 []；产物记录 []",
+      "evidence": "091_fallback_plans.csv",
+      "name": "admit_unknown_questions_have_complete_plan",
+      "passed": true
+    },
+    {
+      "detail": "预案 3 条，未在主产物中出现的 []",
+      "evidence": "091_qa_bank.md",
+      "name": "fallback_plan_text_written_in_artifact",
+      "passed": true
+    },
+    {
+      "detail": "有据可答 5 题，承认不知道 3 题，合计 8 / 题目总数 8",
+      "evidence": "091_qa_bank.json",
+      "name": "answer_kind_partition_complete",
+      "passed": true
+    },
+    {
+      "detail": "缺回答要点的问题 []；产物记录 []",
+      "evidence": "091_qa_bank.json",
+      "name": "every_question_has_answer_points",
+      "passed": true
+    },
+    {
+      "detail": "复算顺序 ['Q-01', 'Q-04', 'Q-07']…，产物顺序 ['Q-01', 'Q-04', 'Q-07']…，分数单调=True",
+      "evidence": "091_qa_bank.json",
+      "name": "priority_order_recomputed_and_stable",
+      "passed": true
+    },
+    {
+      "detail": "覆盖矩阵 CSV 6 行 / 弱点 6 条，逐行复算一致=True",
+      "evidence": "091_weakness_coverage.csv",
+      "name": "coverage_csv_matches_recomputation",
+      "passed": true
+    },
+    {
+      "detail": "预案清单 CSV 3 行 / 承认不知道 3 题",
+      "evidence": "091_fallback_plans.csv",
+      "name": "fallback_plan_csv_matches_admit_questions",
+      "passed": true
+    },
+    {
+      "detail": "主产物与结构化载荷均声明「程序不替人答辩、回答质量由答辩人评估」",
+      "evidence": "091_qa_bank.md",
+      "name": "human_review_boundary_declared",
+      "passed": true
+    },
+    {
+      "detail": "upstream_082 可用=True；upstream_077 可用=True；不可用时均写明原因，且与磁盘事实一致",
+      "evidence": "091_qa_bank.json",
+      "name": "upstream_availability_recorded_truthfully",
+      "passed": true
+    },
+    {
+      "detail": "缺口总条数 产物 0 / 复算 0，主产物含缺口清单章节",
+      "evidence": "091_qa_bank.json",
+      "name": "gap_report_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 133/133 通过",
+      "evidence": "091_self_test.json",
+      "name": "selftest_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "磁盘复算 5 项，一致=True",
+      "evidence": "091_verification.json",
+      "name": "artifacts_recomputed_from_disk_consistent",
+      "passed": true
+    },
+    {
+      "detail": "数据来源标记 SYNTHETIC_SELFTEST，主产物同步声明=True",
+      "evidence": "091_qa_bank.json",
+      "name": "data_origin_declared",
+      "passed": true
+    },
+    {
+      "detail": "主产物 091_qa_bank.md 存在",
+      "evidence": "091_defense_prep_v1/outputs/091_qa_bank.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 6 个，实际存在 6 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 21 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['SYNTHETIC_SELFTEST', 'UPSTREAM_STEP_077', 'UPSTREAM_STEP_082']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T04:27:31+00:00",
+  "metrics": {
+    "answer_admit_total": 3,
+    "answer_evidence_total": 5,
+    "covered_weakness_total": 6,
+    "dangling_ref_total": 0,
+    "data_origins": [
+      {
+        "name": "091_input",
+        "origin": "SYNTHETIC_SELFTEST",
+        "path": "selftest_inputs/091_input.json",
+        "rows": 1,
+        "sha256": "7ce67dfdaf3739df86e26a5fd736545eb9531628e01b5a020891e9f7bbfa4d34"
+      },
+      {
+        "name": "upstream_082",
+        "origin": "UPSTREAM_STEP_082",
+        "path": "082_full_draft_v1/outputs/082_draft_v1.pdf",
+        "rows": 1,
+        "sha256": "b2c875caccf57f59a8807901e0ea8859cb67dcff8f920e5e1a85a0337f21fdaa"
+      },
+      {
+        "name": "upstream_077",
+        "origin": "UPSTREAM_STEP_077",
+        "path": "077_limitations_section/outputs/077_limitations.md",
+        "rows": 1,
+        "sha256": "1a4b8b21f6bc168e21495d1d13611e6a52c3da59d2fbc3881b3dd2272360e6f4"
+      }
+    ],
+    "fingerprint": "3dc7c21741fdda5c188313838bdda2286b7e29d4171a86d1ecdcdb1e0ab5fb19",
+    "gap_total": 0,
+    "manuscript_point_total": 3,
+    "method_point_total": 3,
+    "missing_plan_total": 0,
+    "mode": "selftest",
+    "orphan_question_total": 0,
+    "plan_complete_ratio": 1.0,
+    "plan_total": 3,
+    "question_total": 8,
+    "self_test_passed": 133,
+    "self_test_total": 133,
+    "type_denominator_total": 6,
+    "uncovered_weakness_total": 0,
+    "upstream_draft_available": true,
+    "upstream_limitations_available": true,
+    "weakness_total": 6,
+    "weighted_coverage_index": 1.0
+  },
+  "mode": "selftest",
+  "note": "题库只做覆盖计算与缺口检出：没有代写结论、没有代替答辩、没有伪造上游；每个弱点是否被问到、承认不知道时预案是否成文均可由产物复算。回答质量与最终签署由答辩人本人负责。",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "defense_prep_v1",
+  "started_at": "2026-12-27T04:27:30+00:00",
+  "step": 91
+}

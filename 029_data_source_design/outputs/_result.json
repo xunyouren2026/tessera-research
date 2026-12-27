@@ -1,0 +1,208 @@
+{
+  "acceptance_criteria": "来源合法可核（许可/伦理）；采集字段与 026 变量一一对应",
+  "artifacts": [
+    "029_data_plan.json",
+    "029_sources.csv",
+    "029_fields.csv",
+    "029_compliance.csv",
+    "029_reliability.csv",
+    "029_variable_mapping.json",
+    "029_ethics_triggers.json",
+    "029_compliance_checklist.json",
+    "029_self_test.json",
+    "029_verification.json",
+    "029_data_plan.md"
+  ],
+  "blocked": false,
+  "checks": [
+    {
+      "detail": "主产物 029_data_plan.md 存在且与 spec_of(29).artifact_rel 一致",
+      "evidence": "029_data_plan.md",
+      "name": "main_artifact_named_by_spec",
+      "passed": true
+    },
+    {
+      "detail": "1/1 个来源许可证属于允许枚举",
+      "evidence": "029_ethics_triggers.json",
+      "name": "every_source_license_in_allowed_enum",
+      "passed": true
+    },
+    {
+      "detail": "触发伦理审查的来源均具备格式合法的审批号",
+      "evidence": "029_ethics_triggers.json",
+      "name": "ethics_approval_present_when_required",
+      "passed": true
+    },
+    {
+      "detail": "合规来源 1/1",
+      "evidence": "029_compliance.csv",
+      "name": "no_non_compliant_sources",
+      "passed": true
+    },
+    {
+      "detail": "一一对应=True，缺失 0 个，多余 0 个",
+      "evidence": "029_variable_mapping.json",
+      "name": "variable_field_one_to_one",
+      "passed": true
+    },
+    {
+      "detail": "字段类型/单位/取值范围不一致 0 项",
+      "evidence": "029_variable_mapping.json",
+      "name": "no_field_definition_mismatch",
+      "passed": true
+    },
+    {
+      "detail": "疑似重复来源 0 组（仅标记不删除）",
+      "evidence": "029_verification.json",
+      "name": "no_duplicate_sources",
+      "passed": true
+    },
+    {
+      "detail": "采样计划阻断级问题 0 条",
+      "evidence": "029_verification.json",
+      "name": "every_source_has_valid_sampling_plan",
+      "passed": true
+    },
+    {
+      "detail": "脱敏计划阻断级问题 0 条",
+      "evidence": "029_verification.json",
+      "name": "sensitive_sources_have_desensitization",
+      "passed": true
+    },
+    {
+      "detail": "阻断级未决项 0 条",
+      "evidence": "029_compliance_checklist.json",
+      "name": "no_blocking_unresolved_items",
+      "passed": true
+    },
+    {
+      "detail": "全部来源可靠性已按公开公式分级且分数在 [0,1]",
+      "evidence": "029_reliability.csv",
+      "name": "all_reliability_tiers_valid",
+      "passed": true
+    },
+    {
+      "detail": "结构化 JSON 反序列化后与写入内容一致",
+      "evidence": "029_data_plan.json",
+      "name": "structured_json_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": "字段 CSV 行数 9 应等于采集字段总数 9",
+      "evidence": "029_fields.csv",
+      "name": "field_csv_row_count_matches",
+      "passed": true
+    },
+    {
+      "detail": "Markdown 报告包含全部数据源 ID",
+      "evidence": "029_data_plan.md",
+      "name": "report_contains_all_source_ids",
+      "passed": true
+    },
+    {
+      "detail": "报告声明数据来源 RESEARCHER_INPUT",
+      "evidence": "029_data_plan.md",
+      "name": "report_declares_data_origin",
+      "passed": true
+    },
+    {
+      "detail": "报告回写原始验收标准，便于人工复核",
+      "evidence": "029_data_plan.md",
+      "name": "report_states_acceptance_criterion",
+      "passed": true
+    },
+    {
+      "detail": "可选上游 026/028 的存在性如实记录（缺失不阻塞）",
+      "evidence": "029_verification.json",
+      "name": "upstream_status_recorded",
+      "passed": true
+    },
+    {
+      "detail": "内嵌自测 110/110 通过",
+      "evidence": "029_self_test.json",
+      "name": "module_self_test_all_passed",
+      "passed": true
+    },
+    {
+      "detail": "主产物 029_data_plan.md 存在",
+      "evidence": "029_data_source_design/outputs/029_data_plan.md",
+      "name": "main_artifact_exists",
+      "passed": true
+    },
+    {
+      "detail": "声明产物 11 个，实际存在 11 个",
+      "evidence": "",
+      "name": "declared_artifacts_exist",
+      "passed": true
+    },
+    {
+      "detail": "产物无占位符",
+      "evidence": "",
+      "name": "no_placeholder_in_artifacts",
+      "passed": true
+    },
+    {
+      "detail": "本步骤自定义验收断言 18 条（要求 >= 3）",
+      "evidence": "",
+      "name": "has_acceptance_checks",
+      "passed": true
+    },
+    {
+      "detail": "数据血缘 3 条，来源 ['RESEARCHER_INPUT', 'UPSTREAM_STEP_026', 'UPSTREAM_STEP_028']",
+      "evidence": "_result.json",
+      "name": "has_data_provenance",
+      "passed": true
+    }
+  ],
+  "error": "",
+  "finished_at": "2026-12-27T05:01:03+00:00",
+  "metrics": {
+    "compliant_source_count": 1,
+    "data_origin": "RESEARCHER_INPUT",
+    "data_origins": [
+      {
+        "name": "029_input",
+        "origin": "RESEARCHER_INPUT",
+        "path": "inputs/029_input.json",
+        "rows": 1,
+        "sha256": "81f181a5acd7c5b0041e84a88d17fc9d4b3c350858b495f5d8c18c88255d8be9"
+      },
+      {
+        "name": "upstream_026",
+        "origin": "UPSTREAM_STEP_026",
+        "path": "026_operationalization/outputs/026_variables.json",
+        "rows": 1,
+        "sha256": "5792d978f105287f9beb9f577ee0a6b8513c6d0de453cce1e18adfbd2769fe10"
+      },
+      {
+        "name": "upstream_028",
+        "origin": "UPSTREAM_STEP_028",
+        "path": "028_condition_design/outputs/028_conditions.json",
+        "rows": 1,
+        "sha256": "1b16ce834c16b60d92d34f92b96839f9288b0969f37290ddf56b124588a55eb7"
+      }
+    ],
+    "duplicate_source_count": 0,
+    "extra_field_count": 0,
+    "field_count": 9,
+    "field_definition_mismatch_count": 0,
+    "mapping_one_to_one": true,
+    "missing_field_count": 0,
+    "mode": "real",
+    "self_test_passed": 110,
+    "self_test_total": 110,
+    "source_count": 1,
+    "unresolved_item_count": 0,
+    "upstream_026_available": true,
+    "upstream_028_available": true,
+    "variable_count": 9
+  },
+  "mode": "real",
+  "note": "来源、字段、变量、许可证、审批号均来自输入材料；程序只做结构化、合法可核校验与一一对应复算，不代写研究内容、不代替人工审批",
+  "ok": true,
+  "passed": true,
+  "requires_human": true,
+  "slug": "data_source_design",
+  "started_at": "2026-12-27T05:01:03+00:00",
+  "step": 29
+}
